@@ -461,7 +461,11 @@
   "b77f81e1d6f3": 1795867941.9906878,
   "8d603518bfdf": 1795867949.4831378,
   "a74cdbd6d088": 1795872152.4287493,
-  "a0ecd02f3eea": 1795872154.1028867
+  "a0ecd02f3eea": 1795872154.1028867,
+  "a4c639d10b83": 1795875480.8476837,
+  "f33e5137c802": 1795875480.8476837,
+  "277e78e19888": 1795875872.3829696,
+  "79c2ef16f558": 1795875874.0699751
  },
  "sent": [
   {
@@ -2362,6 +2366,24 @@
    "game": "Grand Theft Auto 6",
    "event": "gta 6 characters jason and mandy lore analysis",
    "msg": 714
+  },
+  {
+   "id": "277e78e19888",
+   "ts": 1795875872.869872,
+   "source": "Gematsu",
+   "title": "The Eminence in Shadow: Phantom Echoes launches May 13, 2027",
+   "game": "The Eminence in Shadow: Phantom Echoes",
+   "event": "the eminence in shadow phantom echoes release date",
+   "msg": 715
+  },
+  {
+   "id": "79c2ef16f558",
+   "ts": 1795875874.4876804,
+   "source": "IGN",
+   "title": "Concern for Rumored The Simpsons: Hit & Run Remake Amid Radical Game Cancelation",
+   "game": "The Simpsons: Hit & Run",
+   "event": "rumored simpsons hit and run remake concern cancellation",
+   "msg": 716
   }
  ],
  "pending": {
@@ -4259,7 +4281,27 @@
    "image": "https://assetsio.gnwcdn.com/gta-6-pipework-meeting-mandy.jpg?width=690&quality=85&format=jpg&auto=webp",
    "ts": 1795872154.5732272,
    "msg": 714
+  },
+  "277e78e19888": {
+   "url": "https://www.gematsu.com/2026/11/the-eminence-in-shadow-phantom-echoes-launches-may-13-2027",
+   "source": "Gematsu",
+   "title": "The Eminence in Shadow: Phantom Echoes launches May 13, 2027",
+   "summary": "Roguelite action game The Eminence in Shadow: Phantom Echoes will launch for PlayStation 5, Switch …",
+   "content": "Roguelite action game The Eminence in Shadow: Phantom Echoes will launch for PlayStation 5, Switch … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/11/The-Eminence-in-Shadow-Date_11-28-26.jpg",
+   "ts": 1795875872.869878,
+   "msg": 715
+  },
+  "79c2ef16f558": {
+   "url": "https://www.ign.com/articles/radical-entertainment-layoffs-simpsons-hit-run-remake-cancellation",
+   "source": "IGN",
+   "title": "Concern for Rumored The Simpsons: Hit & Run Remake Amid Radical Game Cancelation",
+   "summary": "There is fresh concern that the rumored The Simpsons: Hit & Run remake has been canceled after comments from its developer suggested a significant project had fallen by the wayside.",
+   "content": "There is fresh concern that the rumored The Simpsons: Hit & Run remake has been canceled after comments from its developer suggested a significant project had fallen by the wayside. The GTA-style The Simpsons game from 2003 — considered a classic by many — was rumored to make a comeback soon, but those hopes might have just been dashed. The game’s original development team, Radical Entertainment, reformed earlier this year as New Radical Games , but now it has had a mystery project canceled. Vancouver-based Radical was acquired by Activision in 2008, and was shuttered little more than five years later after living out its final years as a Destiny support studio. While the studio also brought us other beloved open-world games like Prototype and Scarface: The World Is Yours, many believed the studio’s resurrection meant only one thing: The Simpsons: Hit & Run was coming back. These rumors were fuelled by comments from The Simpsons creator Matt Groening earlier this year. \"I think the original game is coming back in some form,” he said during a Disney talk panel. Unfortunately, the unannounced project, whatever it was, has been cancelled. “It seems that not even a fantastic project with an absolutely incredible team is immune from the current state of the industry right now, as what we were working on at New Radical Games (although mind-blowingly awesome) was part of a whole gaggle of cancellations. A gaggle, I say!” said Darren Evenson, a developer from the original team, who also joined the studio for its rebirth. “Oh, you silly suits with spreadsheets… will you EVER learn? If you don’t make the game, you can’t make the money… and if you don’t make the money, then you don’t get the power… and… well, there’s more to that quote, but I digress.” It isn’t confirmed what game the team was working on, but considering Groening’s comments, it’s no surprise people are assuming it's The Simpsons: Hit & Run Remake everyone was excited for. IGN reached out to Evenson for more information, but non-disclosure agreements forbid him from revealing any details about the game. “The industry has really been rough the past handful of years... nothing like it was a couple decades back, which I lovingly refer to as the ‘Golden Era,' haha,” he said. “Unfortunately, I can't talk about what the project was, or provide any actual details about anything. But one day I hope this game can be made, because it was gonna be great!” Before Radical Entertainment, in its original form, was moved on to work on Destiny, the studio was working on The Simpsons: Hit & Run 2 and Scarface 2, but both projects were cancelled by Activision. It isn’t clear which publisher funded and pulled the plug on the latest game from the studio.",
+   "image": "https://assets-prd.ignimgs.com/2026/03/13/simpsons-hit-and-run-remake-1677768262562-1773425381087.png",
+   "ts": 1795875874.4876852,
+   "msg": 716
   }
  },
- "updated_at": "2026-11-28T13:26:30Z"
+ "updated_at": "2026-11-28T14:28:30Z"
 }
