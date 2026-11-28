@@ -483,7 +483,10 @@
   "9a13978a62b5": 1795889537.3139386,
   "8817ccc951f4": 1795892313.6704931,
   "7536cbc8e41f": 1795892313.670523,
-  "edb03b58a1a2": 1795892313.6705291
+  "edb03b58a1a2": 1795892313.6705291,
+  "8733f376f264": 1795895282.8663971,
+  "2c284f0eef58": 1795895439.952411,
+  "dce47ed0cb21": 1795895439.9524395
  },
  "sent": [
   {
@@ -2501,6 +2504,15 @@
    "game": "No Man's Sky",
    "event": "no mans sky ps5 qssr visual upgrade announced",
    "msg": 727
+  },
+  {
+   "id": "dce47ed0cb21",
+   "ts": 1795895440.4306011,
+   "source": "Polygon",
+   "title": "2026's Best Silksong Replacement Is Officially A Hit On Steam",
+   "game": "Well Dweller",
+   "event": "well dweller becomes hit on steam",
+   "msg": 728
   }
  ],
  "pending": {
@@ -4528,7 +4540,17 @@
    "image": "https://assetsio.gnwcdn.com/Screenshot-2026-11-28-at-17.55.34.png?width=690&quality=85&format=jpg&auto=webp",
    "ts": 1795889537.6490996,
    "msg": 727
+  },
+  "dce47ed0cb21": {
+   "url": "https://www.polygon.com/well-dweller-silksong-replacement/",
+   "source": "Polygon",
+   "title": "2026's Best Silksong Replacement Is Officially A Hit On Steam",
+   "summary": "Well Dweller has become one of the best Metroidvanias of 2026, and is a must-play for fans of the genre.",
+   "content": "After a long, long wait, Hollow Knight: Silksong finally launched a year ago, and we're already getting DLC soon with December's Sea of Sorrows expansion . But you shouldn't let your anticipation overlook one of the best Metroidvanias of 2026: Well Dweller , from developer Kyle Thompson. Following its September release, Well Dweller is currently sitting at 98% \"overwhelmingly positive\" reviews on Steam based on more than 2,000 reviews.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/10/silksong-1.jpg",
+   "ts": 1795895440.4306064,
+   "msg": 728
   }
  },
- "updated_at": "2026-11-28T19:02:28Z"
+ "updated_at": "2026-11-28T19:54:36Z"
 }
