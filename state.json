@@ -454,7 +454,9 @@
   "ea5d5671a092": 1795858633.5222461,
   "51c7d8be85c0": 1795861821.3668828,
   "ca4c3d167a6b": 1795861821.3668828,
-  "a45eb2763ada": 1795861826.7927928
+  "a45eb2763ada": 1795861826.7927928,
+  "a0ab27643a64": 1795865159.9041784,
+  "9cbd02bd4578": 1795865164.1261988
  },
  "sent": [
   {
@@ -2328,6 +2330,15 @@
    "game": "All Will Rise",
    "event": "all will rise deckbuilding game impressions",
    "msg": 711
+  },
+  {
+   "id": "9cbd02bd4578",
+   "ts": 1795865164.5829477,
+   "source": "Eurogamer",
+   "title": "ArcheAge Chronicles developer XL Games faces major layoffs and possible closure after disappointing sales",
+   "game": "ArcheAge Chronicles",
+   "event": "xl games layoffs possible closure archeage chronicles",
+   "msg": 712
   }
  ],
  "pending": {
@@ -4195,7 +4206,17 @@
    "image": "https://assetsio.gnwcdn.com/all-will-rise-artwork-(2).jpg?width=690&quality=85&format=jpg&auto=webp",
    "ts": 1795861827.1353774,
    "msg": 711
+  },
+  "9cbd02bd4578": {
+   "url": "https://www.eurogamer.net/archeage-chronicles-xl-games-restructuring-layoffs-closure",
+   "source": "Eurogamer",
+   "title": "ArcheAge Chronicles developer XL Games faces major layoffs and possible closure after disappointing sales",
+   "summary": "XL Games, the South Korean studio behind ArcheAge Chronicles, is planning a major restructuring and has not ruled out closing altogether after the game failed to meet sales expectations. Read more",
+   "content": "",
+   "image": "https://assetsio.gnwcdn.com/ss_92e884b876577a333b3fb6d34775f2e793d58917.1920x1080.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "ts": 1795865164.5829537,
+   "msg": 712
   }
  },
- "updated_at": "2026-11-28T10:34:22Z"
+ "updated_at": "2026-11-28T11:30:00Z"
 }
