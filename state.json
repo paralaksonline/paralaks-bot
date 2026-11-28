@@ -459,7 +459,9 @@
   "9cbd02bd4578": 1795865164.1261988,
   "55b981765f6c": 1795867941.9906878,
   "b77f81e1d6f3": 1795867941.9906878,
-  "8d603518bfdf": 1795867949.4831378
+  "8d603518bfdf": 1795867949.4831378,
+  "a74cdbd6d088": 1795872152.4287493,
+  "a0ecd02f3eea": 1795872154.1028867
  },
  "sent": [
   {
@@ -2342,6 +2344,24 @@
    "game": "ArcheAge Chronicles",
    "event": "xl games layoffs possible closure archeage chronicles",
    "msg": 712
+  },
+  {
+   "id": "a74cdbd6d088",
+   "ts": 1795872152.902765,
+   "source": "Polygon",
+   "title": "007 First Light's Brilliant Tutorial Is a Game Direction Miracle",
+   "game": "007 First Light",
+   "event": "io interactive explains 007 first light tutorial development",
+   "msg": 713
+  },
+  {
+   "id": "a0ecd02f3eea",
+   "ts": 1795872154.573223,
+   "source": "Eurogamer",
+   "title": "It looks like GTA 6's Jason and Mandy might have had a history after all",
+   "game": "Grand Theft Auto 6",
+   "event": "gta 6 characters jason and mandy lore analysis",
+   "msg": 714
   }
  ],
  "pending": {
@@ -4219,7 +4239,27 @@
    "image": "https://assetsio.gnwcdn.com/ss_92e884b876577a333b3fb6d34775f2e793d58917.1920x1080.jpg?width=690&quality=85&format=jpg&auto=webp",
    "ts": 1795865164.5829537,
    "msg": 712
+  },
+  "a74cdbd6d088": {
+   "url": "https://www.polygon.com/007-first-lights-tutorial-interview-io-interactive/",
+   "source": "Polygon",
+   "title": "007 First Light's Brilliant Tutorial Is a Game Direction Miracle",
+   "summary": "The 007 First Light tutorial is the platonic ideal of a perfect video game tutorial. IO Interactive reveals how it came together.",
+   "content": "How did James Bond become James Bond? Through a 1980s movie montage, of course! Come on. Everyone knows that one.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/ss_43c8cf3875cb6643ac7d8244e9fd39381609814a-1920x1080.jpg",
+   "ts": 1795872152.9027689,
+   "msg": 713
+  },
+  "a0ecd02f3eea": {
+   "url": "https://www.eurogamer.net/gta-6-jason-mandy-history-lucia-meditation-dialogue",
+   "source": "Eurogamer",
+   "title": "It looks like GTA 6's Jason and Mandy might have had a history after all",
+   "summary": "Warning: spoilers for GTA 6 follow. Read more",
+   "content": "",
+   "image": "https://assetsio.gnwcdn.com/gta-6-pipework-meeting-mandy.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "ts": 1795872154.5732272,
+   "msg": 714
   }
  },
- "updated_at": "2026-11-28T12:16:23Z"
+ "updated_at": "2026-11-28T13:26:30Z"
 }
