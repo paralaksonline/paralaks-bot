@@ -487,7 +487,9 @@
   "8733f376f264": 1795895282.8663971,
   "2c284f0eef58": 1795895439.952411,
   "dce47ed0cb21": 1795895439.9524395,
-  "2aaa52b8d52f": 1795898095.5592756
+  "2aaa52b8d52f": 1795898095.5592756,
+  "e31ed4ce5085": 1795906716.9190822,
+  "163b091b3fbb": 1795906716.9191132
  },
  "sent": [
   {
@@ -2523,6 +2525,15 @@
    "game": "Fortnite",
    "event": "fortnite pirate shop token drop rate increased",
    "msg": 729
+  },
+  {
+   "id": "163b091b3fbb",
+   "ts": 1795906717.284052,
+   "source": "Polygon",
+   "title": "Fortnite Officially Teases Its Biggest Live Event Yet with Surprise Guest",
+   "game": "Fortnite",
+   "event": "fortnite teases biggest live event with surprise guest",
+   "msg": 730
   }
  ],
  "pending": {
@@ -4570,7 +4581,17 @@
    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/fortnite-out-of-time-loading-screen.jpg",
    "ts": 1795898096.106043,
    "msg": 729
+  },
+  "163b091b3fbb": {
+   "url": "https://www.polygon.com/fortnite-out-of-time-event-teaser-captain-x-reveal/",
+   "source": "Polygon",
+   "title": "Fortnite Officially Teases Its Biggest Live Event Yet with Surprise Guest",
+   "summary": "Epic Games will reveal the identity of Captain X before he performs a one-of-a-kind live show during Fortnite's Out of Time event.",
+   "content": "The end of a chapter is arguably the biggest day of the year for Fortnite players. It not only means the current season and Battle Pass will be renewed, but it also resets Battle Royale as Fortnite enters a new stage of its story. The island is replaced, and players get to see the map that they'll play on for the entirety of the year.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/fortnite-override-1.jpg",
+   "ts": 1795906717.2840571,
+   "msg": 730
   }
  },
- "updated_at": "2026-11-28T22:17:09Z"
+ "updated_at": "2026-11-28T23:02:32Z"
 }
