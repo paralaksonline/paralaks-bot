@@ -467,7 +467,10 @@
   "277e78e19888": 1795875872.3829696,
   "79c2ef16f558": 1795875874.0699751,
   "15b73d291c7d": 1795878617.6261537,
-  "c577953f1653": 1795878619.2926257
+  "c577953f1653": 1795878619.2926257,
+  "d755f36ab955": 1795881114.7942102,
+  "e6f50809d4a0": 1795881163.737134,
+  "228be7318e53": 1795881166.4555051
  },
  "sent": [
   {
@@ -2404,6 +2407,24 @@
    "game": "Marvel Snap",
    "event": "marvel snap black friday deal error",
    "msg": 718
+  },
+  {
+   "id": "e6f50809d4a0",
+   "ts": 1795881165.2554119,
+   "source": "Polygon",
+   "title": "Xbox players Angry They Aren't Getting The Next Official Yooka-Laylee Release",
+   "game": "Yooka-Laylee and the Impossible Lair",
+   "event": "definitive edition not coming to xbox consoles",
+   "msg": 719
+  },
+  {
+   "id": "228be7318e53",
+   "ts": 1795881166.8697147,
+   "source": "VGC",
+   "title": "GTA 6: All Peewees Billboard locations, rewards",
+   "game": "Grand Theft Auto VI",
+   "event": "gta 6 all peewees billboard locations and rewards",
+   "msg": 720
   }
  ],
  "pending": {
@@ -4341,7 +4362,27 @@
    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/25437723/marvel_snap_spotlight_cache_may_2024_key_art.jpeg",
    "ts": 1795878619.6272233,
    "msg": 718
+  },
+  "e6f50809d4a0": {
+   "url": "https://www.polygon.com/yooka-laylee-and-the-impossible-lair-no-xbox-port/",
+   "source": "Polygon",
+   "title": "Xbox players Angry They Aren't Getting The Next Official Yooka-Laylee Release",
+   "summary": "Yooka-Laylee and the Impossible Lair: Definitive Edition is not coming to Xbox consoles",
+   "content": "Yooka-Laylee and the Impossible Lair : Definitive Edition is skipping Microsoft's gaming platforms, and Xbox players aren't happy because Playtonic has typically released games in this Banjo-Kazooie spiritual successor series on Xbox consoles.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/impossible-lair.png",
+   "ts": 1795881165.2554166,
+   "msg": 719
+  },
+  "228be7318e53": {
+   "url": "https://www.videogameschronicle.com/guide/gta-6-peewees-billboard-locations-rewards/",
+   "source": "VGC",
+   "title": "GTA 6: All Peewees Billboard locations, rewards",
+   "summary": "How to find every Peewees Billboard location and get all possible rewards in Grand Theft Auto 6",
+   "content": "How to find every Peewees Billboard location and get all possible rewards in Grand Theft Auto 6… Source",
+   "image": "https://www.videogameschronicle.com/files/2026/11/GTA-6-All-Peewees-Billboard-locations-rewards-9.jpg",
+   "ts": 1795881166.86972,
+   "msg": 720
   }
  },
- "updated_at": "2026-11-28T15:14:15Z"
+ "updated_at": "2026-11-28T15:56:42Z"
 }
