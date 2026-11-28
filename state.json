@@ -489,7 +489,10 @@
   "dce47ed0cb21": 1795895439.9524395,
   "2aaa52b8d52f": 1795898095.5592756,
   "e31ed4ce5085": 1795906716.9190822,
-  "163b091b3fbb": 1795906716.9191132
+  "163b091b3fbb": 1795906716.9191132,
+  "4f661a0912ba": 1795909006.3477592,
+  "553a52ca5e91": 1795909006.3477592,
+  "264d0ff70c43": 1795909009.1870973
  },
  "sent": [
   {
@@ -2534,6 +2537,15 @@
    "game": "Fortnite",
    "event": "fortnite teases biggest live event with surprise guest",
    "msg": 730
+  },
+  {
+   "id": "264d0ff70c43",
+   "ts": 1795909009.6250987,
+   "source": "Polygon",
+   "title": "Steam's 20th Best-Rated Game Ever Is a Free Stealth Sim You've Never Played",
+   "game": "The WereCleaner",
+   "event": "the werecleaner steam highest rated free game",
+   "msg": 731
   }
  ],
  "pending": {
@@ -4591,7 +4603,17 @@
    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/fortnite-override-1.jpg",
    "ts": 1795906717.2840571,
    "msg": 730
+  },
+  "264d0ff70c43": {
+   "url": "https://www.polygon.com/werecleaner-steam-free-stealth-game/",
+   "source": "Polygon",
+   "title": "Steam's 20th Best-Rated Game Ever Is a Free Stealth Sim You've Never Played",
+   "summary": "The WereCleaner is the 20th highest rated game on Steam, but chances are you haven't played it. Oh, and it's also free.",
+   "content": "There are more than 12,000 free games on Steam . Some of them are incredibly popular — Apex Legends , Dota 2 , and Marvel Rivals , to name a few — and for good reason. However, Steam is also often flooded with thousands of free games that aren't worth the time of day. Then there's a third category, which is where The WereCleaner fits: phenomenal free games that, for one reason or another, didn't get the attention they deserved on launch.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/the-werecleaner-rec.jpg",
+   "ts": 1795909009.625103,
+   "msg": 731
   }
  },
- "updated_at": "2026-11-28T23:02:32Z"
+ "updated_at": "2026-11-28T23:40:45Z"
 }
