@@ -465,7 +465,9 @@
   "a4c639d10b83": 1795875480.8476837,
   "f33e5137c802": 1795875480.8476837,
   "277e78e19888": 1795875872.3829696,
-  "79c2ef16f558": 1795875874.0699751
+  "79c2ef16f558": 1795875874.0699751,
+  "15b73d291c7d": 1795878617.6261537,
+  "c577953f1653": 1795878619.2926257
  },
  "sent": [
   {
@@ -2384,6 +2386,24 @@
    "game": "The Simpsons: Hit & Run",
    "event": "rumored simpsons hit and run remake concern cancellation",
    "msg": 716
+  },
+  {
+   "id": "15b73d291c7d",
+   "ts": 1795878618.0925024,
+   "source": "IGN",
+   "title": "GTA 6’s Criminal Profile Isn’t a Morality Spectrum – It’s an RPG Class System",
+   "game": "GTA 6",
+   "event": "gta 6 criminal profile acts as rpg class system",
+   "msg": 717
+  },
+  {
+   "id": "c577953f1653",
+   "ts": 1795878619.6272192,
+   "source": "Polygon",
+   "title": "Marvel Snap's Black Friday Deal Went Terribly Wrong",
+   "game": "Marvel Snap",
+   "event": "marvel snap black friday deal error",
+   "msg": 718
   }
  ],
  "pending": {
@@ -4301,7 +4321,27 @@
    "image": "https://assets-prd.ignimgs.com/2026/03/13/simpsons-hit-and-run-remake-1677768262562-1773425381087.png",
    "ts": 1795875874.4876852,
    "msg": 716
+  },
+  "15b73d291c7d": {
+   "url": "https://www.ign.com/articles/gta-6s-criminal-profile-isnt-a-morality-spectrum-its-an-rpg-class-system",
+   "source": "IGN",
+   "title": "GTA 6’s Criminal Profile Isn’t a Morality Spectrum – It’s an RPG Class System",
+   "summary": "Doing violent crimes changes your criminal profile in GTA 6, but this isn't a punishment for being \"evil\" - it's a new take on the RPG class system.",
+   "content": "This is an opinion piece from writer Samuel Horti. IGN's opinion columns represent the personal viewpoints of the writer, drawing on their own experiences and research to explore the exciting world of video games. GTA 6 is a tender love story about a couple clinging to each other through chaos, about the impossible lengths people go for their families, about second chances and forgiveness, about the small moments of romance – watching TV entwined on the sofa, holding hands on the beach, an unexpected compliment – in which relationships bloom. It is also a game where you can grab a bystander with a digger's claw and squeeze until their head pops. Modern GTA games have sometimes struggled to square attempts at serious protagonists, or at least protagonists with any depth or humanity, with their inevitable open-world crime sprees. It's hard to take a potentially poignant cut-scene seriously when you've just mowed down 25 pedestrians with a machine gun, and pelted another dozen with RPGs. GTA 6's main characters, Lucia and Jason, are the deepest, most human protagonists in the series so far. They are relatable and grounded, kind and loyal, silly in spurts. The early goings task Jason with fixing up his leaking, ramshackle house in service of Lucia, so she has something resembling a home to return to from prison – later, they hear a friend is grieving and immediately rush to his side for his favorite activity, a fishing trip. You'd think, to make that work, Rockstar would need you to be a nice, moral person in the open world. After all, this GTA is clearly more concerned with consequences than ever before: its criminal profile system ranks you from \"professional\" to \"psycho\" depending on your aggression, and appears to want to constrain your most perverse instincts. Too much random killing makes you \"irredeemable\", with permanent narrative and gameplay consequences. But I've been playing a pair of criminals who, while not savage psychopaths, are violent at the first opportunity. And I've discovered that GTA 6 not only allows this, but wallows in it – and yet somehow steel feels narratively coherent. See, I don't think criminal profile is a morality system, as others have suggested. I think it's actually a role-playing class system. Its different levels are archetypes, suggestions for you to follow, or to pick and choose your behaviour from – the fact that you can reach psychopathic levels of violence is implicit permission to act out and still rationalize your actions within the game's framework. The criminal profile's different levels are role-playing game archetypes to pick and choose your behaviour from. About 35 hours in, my Jason and Lucia are both \"violent\", although Jason has see-sawed in and out of \"psycho\". I've got there without rampaging through the streets, and I've even opted for stealth whenever possible (albeit, silent headshots instead of non-lethal chokes). They are, however, utterly ruthless. Any spark of trouble is snuffed out by a bullet from one of their pistols. Insults are punishable by death. A man who follows Lucia into an alleyway, leering and asking where the nearest ATM is, gets a bullet between the eyes before he finishes his question. A woman who pulls out a baseball bat after a car crash is promptly deleted. Criminals breaking into a secure van find themselves robbed and murdered. It's headshots whenever possible, and enemies who are incapacitated by bullets to their limbs are executed when they're on the floor, John Wick style (Rockstar built animations specifically for this). I've never once felt judged or penalised for my actions. It actually feels like Rockstar gives you both the opportunity and the provocation to be a monster: random NPCs are more aggressive, and some will even start shooting if you crash into them. I've watched somebody break into my car's trunk, I've been hauled off my bike by a pair of criminals, and seen another duo fleeing a robbery, carrying a tempting bag of cash. In all t",
+   "image": "https://assets-prd.ignimgs.com/2026/11/26/gta-6-robbery-1795698467947.jpg",
+   "ts": 1795878618.092508,
+   "msg": 717
+  },
+  "c577953f1653": {
+   "url": "https://www.polygon.com/marvel-snap-black-friday-deal-problem/",
+   "source": "Polygon",
+   "title": "Marvel Snap's Black Friday Deal Went Terribly Wrong",
+   "summary": "Marvel Snap's anticipated Black Friday discounts didn't happen for most players",
+   "content": "Marvel Snap players had been saving up for Black Friday deals on Collector's Packs that could net them new cards. When the daily reset that was supposed to kick off the discount finally rolled around, though, something went wrong.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/25437723/marvel_snap_spotlight_cache_may_2024_key_art.jpeg",
+   "ts": 1795878619.6272233,
+   "msg": 718
   }
  },
- "updated_at": "2026-11-28T14:28:30Z"
+ "updated_at": "2026-11-28T15:14:15Z"
 }
