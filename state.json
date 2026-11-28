@@ -474,7 +474,11 @@
   "d9454c368b7d": 1795884214.557678,
   "62b70e869f58": 1795884216.2482517,
   "343899e2a04d": 1795884217.925718,
-  "7c4cf8c4a494": 1795884219.626899
+  "7c4cf8c4a494": 1795884219.626899,
+  "4cb41d568025": 1795886736.4090576,
+  "e2866586ebd5": 1795886869.7732737,
+  "d8a0269ace33": 1795886869.7733066,
+  "b9efd4fd3847": 1795886871.5279331
  },
  "sent": [
   {
@@ -2456,6 +2460,24 @@
    "game": "Grand Theft Auto 6",
    "event": "gta 6 all paranormal and creepy missions guide",
    "msg": 723
+  },
+  {
+   "id": "d8a0269ace33",
+   "ts": 1795886870.32782,
+   "source": "Polygon",
+   "title": "GTA 6's Long Development Cycle Even Made Rockstar Question If It Would Ever Launch",
+   "game": "Grand Theft Auto VI",
+   "event": "gta 6 long development cycle rockstar doubts release",
+   "msg": 724
+  },
+  {
+   "id": "b9efd4fd3847",
+   "ts": 1795886872.0375915,
+   "source": "Polygon",
+   "title": "Persona Studio Director Wants Younger Developers To Help Shape Persona 6",
+   "game": "Persona 6",
+   "event": "persona studio director wants younger developers persona 6",
+   "msg": 725
   }
  ],
  "pending": {
@@ -4443,7 +4465,27 @@
    "image": "https://www.videogameschronicle.com/files/2026/11/GTA-6-Marbelle-Hotel-Silent-Hill-4.jpg",
    "ts": 1795884218.4267879,
    "msg": 723
+  },
+  "d8a0269ace33": {
+   "url": "https://www.polygon.com/gta-6-rockstar-questioning-launch/",
+   "source": "Polygon",
+   "title": "GTA 6's Long Development Cycle Even Made Rockstar Question If It Would Ever Launch",
+   "summary": "Rockstar's Rob Nelson admitted that some within studio felt like GTA 6's launch day would never come",
+   "content": "While Grand Theft Auto 6 is real, out now, and breaking all sorts of records with how well it's selling , it felt like the game might never be released at some points during its lengthy 13-year development. In a recent interview, Rockstar co-studio head Rob Nelson revealed that even those within Rockstar sometimes felt that way about GTA 6 .",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/cal_hampton_03.jpg",
+   "ts": 1795886870.3278255,
+   "msg": 724
+  },
+  "b9efd4fd3847": {
+   "url": "https://www.polygon.com/persona-6-next-generation-of-devs/",
+   "source": "Polygon",
+   "title": "Persona Studio Director Wants Younger Developers To Help Shape Persona 6",
+   "summary": "Kazuhisa Wada hopes future generations of developers can give Persona 6 and other titles 'their own spin and their own flavor'",
+   "content": "P-Studio chief director Kazuhisa Wada shared his hopes for the future of the Persona series, including Persona 6 , in a new interview with IGN. After reflecting on his own journey as a developer, Wada voiced his openness to letting Atlus and P-Studio's next generation of developers influence the direction of Persona 6 and the future of the popular RPG franchise.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/06/screenshot-2026-06-07-at-1-58-16-pm.png",
+   "ts": 1795886872.0375967,
+   "msg": 725
   }
  },
- "updated_at": "2026-11-28T16:47:34Z"
+ "updated_at": "2026-11-28T17:31:48Z"
 }
