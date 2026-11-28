@@ -486,7 +486,8 @@
   "edb03b58a1a2": 1795892313.6705291,
   "8733f376f264": 1795895282.8663971,
   "2c284f0eef58": 1795895439.952411,
-  "dce47ed0cb21": 1795895439.9524395
+  "dce47ed0cb21": 1795895439.9524395,
+  "2aaa52b8d52f": 1795898095.5592756
  },
  "sent": [
   {
@@ -2513,6 +2514,15 @@
    "game": "Well Dweller",
    "event": "well dweller becomes hit on steam",
    "msg": 728
+  },
+  {
+   "id": "2aaa52b8d52f",
+   "ts": 1795898096.1060336,
+   "source": "Polygon",
+   "title": "Fortnite Pirate Shop Token Gets Highest Odds Yet Ahead of End of Chapter Live Event",
+   "game": "Fortnite",
+   "event": "fortnite pirate shop token drop rate increased",
+   "msg": 729
   }
  ],
  "pending": {
@@ -4550,7 +4560,17 @@
    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/10/silksong-1.jpg",
    "ts": 1795895440.4306064,
    "msg": 728
+  },
+  "2aaa52b8d52f": {
+   "url": "https://www.polygon.com/fortnite-pirate-shop-token-odd-boost-out-of-time-event/",
+   "source": "Polygon",
+   "title": "Fortnite Pirate Shop Token Gets Highest Odds Yet Ahead of End of Chapter Live Event",
+   "summary": "As Chapter 7 reaches the end, Epic Games will give Fortnite players a final chance to nab the Pirate Shop Access token with its best drop rate yet.",
+   "content": "Fortnite 's mini-season comes to an end next Saturday with the Out of Time live event. This will be one for the ( Fortnite ) history books. The Mega Chest that's been taking up a big chunk of the map for weeks now will finally open. Even more exciting than that will be the revelation of the mystery artist behind the Captain X mask. This will all take place during a one-time musical event, the perfect way to transition to Chapter 8.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/fortnite-out-of-time-loading-screen.jpg",
+   "ts": 1795898096.106043,
+   "msg": 729
   }
  },
- "updated_at": "2026-11-28T19:54:36Z"
+ "updated_at": "2026-11-28T20:38:52Z"
 }
