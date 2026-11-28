@@ -478,7 +478,9 @@
   "4cb41d568025": 1795886736.4090576,
   "e2866586ebd5": 1795886869.7732737,
   "d8a0269ace33": 1795886869.7733066,
-  "b9efd4fd3847": 1795886871.5279331
+  "b9efd4fd3847": 1795886871.5279331,
+  "d9e9e28f72e5": 1795889535.7061646,
+  "9a13978a62b5": 1795889537.3139386
  },
  "sent": [
   {
@@ -2478,6 +2480,24 @@
    "game": "Persona 6",
    "event": "persona studio director wants younger developers persona 6",
    "msg": 725
+  },
+  {
+   "id": "d9e9e28f72e5",
+   "ts": 1795889536.1138167,
+   "source": "Polygon",
+   "title": "Fire Emblem: Fortune’s Weave’s Fan-Favorite Hero Is Definitely a Secret Vampire",
+   "game": "Fire Emblem: Fortune's Weave",
+   "event": "fire emblem fortunes weave fan favorite hero vampire theory",
+   "msg": 726
+  },
+  {
+   "id": "9a13978a62b5",
+   "ts": 1795889537.649094,
+   "source": "Eurogamer",
+   "title": "No Man's Sky's QSSR upgrade on PS5 is \"night and day\", says Hello Games developer",
+   "game": "No Man's Sky",
+   "event": "no mans sky ps5 qssr visual upgrade announced",
+   "msg": 727
   }
  ],
  "pending": {
@@ -4485,7 +4505,27 @@
    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/06/screenshot-2026-06-07-at-1-58-16-pm.png",
    "ts": 1795886872.0375967,
    "msg": 725
+  },
+  "d9e9e28f72e5": {
+   "url": "https://www.polygon.com/fire-emblem-fortunes-weave-dietrich-vampire/",
+   "source": "Polygon",
+   "title": "Fire Emblem: Fortune’s Weave’s Fan-Favorite Hero Is Definitely a Secret Vampire",
+   "summary": "Dietrich’s got long hair, is universally considered to be sexy, and talks about blood a lot. What more evidence do you need?",
+   "content": "Ever since the release of Fire Emblem: Fortune’s Weave back in September, fans of the series have been arguing about which of the Four Flame Lords they like best. For my money, it’s Dietrich. That’s mostly because his route features the best supporting cast (i.e. Fabio and Esmeralda) and includes the most lore that connects to Three Houses . I also prefer Dietrich because I’m 100% convinced that he is a vampire, even if Fortune’s Weave never comes out and says so explicitly. In honor of Polygon’s annual Fangsgiving extravaganza, here are five reasons why Dietrich is totally a vampire.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/fire-emblem-fortune-s-weave-outfits.jpg",
+   "ts": 1795889536.1138237,
+   "msg": 726
+  },
+  "9a13978a62b5": {
+   "url": "https://www.eurogamer.net/no-mans-sky-qssr-ps5-upscaling-hello-games",
+   "source": "Eurogamer",
+   "title": "No Man's Sky's QSSR upgrade on PS5 is \"night and day\", says Hello Games developer",
+   "summary": "Hello Games has confirmed that its procedurally generated space sim, No Man's Sky , is getting a major visual upgrade on PS5 as it swaps its existing upscaling for Sony's new Quick Spectral Super Resolution (QSSR) tech. Read more",
+   "content": "",
+   "image": "https://assetsio.gnwcdn.com/Screenshot-2026-11-28-at-17.55.34.png?width=690&quality=85&format=jpg&auto=webp",
+   "ts": 1795889537.6490996,
+   "msg": 727
   }
  },
- "updated_at": "2026-11-28T17:31:48Z"
+ "updated_at": "2026-11-28T18:16:13Z"
 }
