@@ -511,7 +511,12 @@
   "90d53573a338": 1795958886.5070403,
   "8c8bdcd09a81": 1795962210.423626,
   "30e38caea937": 1795965087.4955058,
-  "c912cb91e476": 1795965089.1311758
+  "c912cb91e476": 1795965089.1311758,
+  "20a508e056c9": 1795968063.21767,
+  "69ad128dfe03": 1795968064.935412,
+  "b0c5911c6fa6": 1795968066.6298218,
+  "b3711b6c35cf": 1795968068.3458319,
+  "c3cb26893658": 1795968070.0375905
  },
  "sent": [
   {
@@ -2610,6 +2615,51 @@
    "game": "Grand Theft Auto 6",
    "event": "gta 6 polygon editorial opinion",
    "msg": 736
+  },
+  {
+   "id": "20a508e056c9",
+   "ts": 1795968063.7352834,
+   "source": "Polygon",
+   "title": "RuneScape Hack Potentially Exposes Millions Of Player Account Emails",
+   "game": "RuneScape",
+   "event": "runescape hack exposes player account emails",
+   "msg": 737
+  },
+  {
+   "id": "69ad128dfe03",
+   "ts": 1795968065.4297078,
+   "source": "Eurogamer",
+   "title": "Leaked footage reportedly shows Orca, EA's cancelled open-world Star Wars game",
+   "game": "Star Wars",
+   "event": "ea cancelled star wars game footage leaked",
+   "msg": 738
+  },
+  {
+   "id": "b0c5911c6fa6",
+   "ts": 1795968067.1457338,
+   "source": "Gematsu",
+   "title": "Fatal Fury: City of the Wolves DLC character Reina launches December 17; Season 4 announced",
+   "game": "Fatal Fury: City of the Wolves",
+   "event": "fatal fury city of the wolves reina release date season 4 announced",
+   "msg": 739
+  },
+  {
+   "id": "b3711b6c35cf",
+   "ts": 1795968068.8374932,
+   "source": "Eurogamer",
+   "title": "Ubisoft has buried $500,000 of treasure in the Caribbean for a real-life Assassin's Creed Black Flag Resynced hunt",
+   "game": "Assassin's Creed Black Flag Resynced",
+   "event": "ubisoft buries treasure for assassins creed hunt",
+   "msg": 740
+  },
+  {
+   "id": "c3cb26893658",
+   "ts": 1795968070.4643393,
+   "source": "Polygon",
+   "title": "Meet the Game Awards Prediction Site That's More Accurate Than Kalshi and Polymarket",
+   "game": "",
+   "event": "stageselect game awards predictions accuracy",
+   "msg": 741
   }
  ],
  "pending": {
@@ -4727,7 +4777,57 @@
    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/ultimate_edition_stock_305_04.jpg",
    "ts": 1795965089.5979693,
    "msg": 736
+  },
+  "20a508e056c9": {
+   "url": "https://www.polygon.com/runescape-hack-exposes/",
+   "source": "Polygon",
+   "title": "RuneScape Hack Potentially Exposes Millions Of Player Account Emails",
+   "summary": "Jagex is telling RuneScape players to double down on account security after a recent hack",
+   "content": "RuneScape has been hacked, so Jagex is asking players to change their passwords and look out for phishing emails. It's also teasing some sort of \"Make Good\" for the players impacted by it.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/runescape-animated-show.jpg",
+   "ts": 1795968063.7352939,
+   "msg": 737
+  },
+  "69ad128dfe03": {
+   "url": "https://www.eurogamer.net/star-wars-orca-leaked-footage-ea-cancelled-ragtag",
+   "source": "Eurogamer",
+   "title": "Leaked footage reportedly shows Orca, EA's cancelled open-world Star Wars game",
+   "summary": "Footage that appears to show Orca, a cancelled open-world Star Wars game from EA, has surfaced online. Read more",
+   "content": "",
+   "image": "https://assetsio.gnwcdn.com/Screenshot-2026-11-29-at-15.22.30.png?width=690&quality=85&format=jpg&auto=webp",
+   "ts": 1795968065.4297132,
+   "msg": 738
+  },
+  "b0c5911c6fa6": {
+   "url": "https://www.gematsu.com/2026/11/fatal-fury-city-of-the-wolves-dlc-character-reina-launches-december-17-season-4-announced",
+   "source": "Gematsu",
+   "title": "Fatal Fury: City of the Wolves DLC character Reina launches December 17; Season 4 announced",
+   "summary": "Fatal Fury: City of the Wolves Season 3 downloadable content character Reina from the Tekken …",
+   "content": "Fatal Fury: City of the Wolves Season 3 downloadable content character Reina from the Tekken … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/11/Reina-DLC-Fatal-Fury_11-29-26.jpg",
+   "ts": 1795968067.1457381,
+   "msg": 739
+  },
+  "b3711b6c35cf": {
+   "url": "https://www.eurogamer.net/assassins-creed-black-flag-resynced-treasure-hunt-500000",
+   "source": "Eurogamer",
+   "title": "Ubisoft has buried $500,000 of treasure in the Caribbean for a real-life Assassin's Creed Black Flag Resynced hunt",
+   "summary": "Ubisoft has buried a real treasure chest worth $500,000 somewhere in the Caribbean, and Assassin's Creed fans are being challenged to find it. Read more",
+   "content": "",
+   "image": "https://assetsio.gnwcdn.com/black-flag-resynced-screen-crop-sowrd-1.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "ts": 1795968068.837498,
+   "msg": 740
+  },
+  "c3cb26893658": {
+   "url": "https://www.polygon.com/goty-game-awards-predictions-stageselect-kalshi-polymarket/",
+   "source": "Polygon",
+   "title": "Meet the Game Awards Prediction Site That's More Accurate Than Kalshi and Polymarket",
+   "summary": "StageSelect has proven itself much better than the prediction markets at call TGA GOTY nominations",
+   "content": "StageSelect is a video game award predictions site in the style of the movie-focused Gold Derby or Award Expert. The site was launched earlier this year as a personal project by Bluesky user CyanLimes, and at the moment it's pretty simple, with a small but growing community of somewhere between 200 and 300 accounts, CyanLimes told me over direct message.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/zelda-ocarina-4.jpg",
+   "ts": 1795968070.464344,
+   "msg": 741
   }
  },
- "updated_at": "2026-11-29T15:15:25Z"
+ "updated_at": "2026-11-29T16:05:06Z"
 }
