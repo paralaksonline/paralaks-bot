@@ -506,7 +506,9 @@
   "5da13810a001": 1795948515.4293745,
   "9fe8d42ded48": 1795951664.4211917,
   "cdf98c13b839": 1795954715.8600035,
-  "60b76622194b": 1795954720.021322
+  "60b76622194b": 1795954720.021322,
+  "72786cab15f9": 1795958886.507009,
+  "90d53573a338": 1795958886.5070403
  },
  "sent": [
   {
@@ -2578,6 +2580,15 @@
    "game": "MindsEye",
    "event": "youtuber sued by mindseye developer build a rocket boy",
    "msg": 733
+  },
+  {
+   "id": "90d53573a338",
+   "ts": 1795958887.0054085,
+   "source": "Eurogamer",
+   "title": "Grand Theft Auto 6 is what happens when fidelity becomes game design",
+   "game": "Grand Theft Auto 6",
+   "event": "grand theft auto 6 visual fidelity design analysis",
+   "msg": 734
   }
  ],
  "pending": {
@@ -4665,7 +4676,17 @@
    "image": "https://assetsio.gnwcdn.com/MindsEye-cover-art-showing-two-male-characters-with-their-backs-to-each-other-holding-guns-as-drones-fly-around-them.jpg?width=690&quality=85&format=jpg&auto=webp",
    "ts": 1795954720.5939796,
    "msg": 733
+  },
+  "90d53573a338": {
+   "url": "https://www.eurogamer.net/gta-6-fidelity-design-beauty",
+   "source": "Eurogamer",
+   "title": "Grand Theft Auto 6 is what happens when fidelity becomes game design",
+   "summary": "I'll be honest: I am a bit of a fidelity hater. Or at least I've come to hate how much people have seemed to care about it. Too often, I thought, the word \"beautiful\" had been conflated with \"high fidelity\" in how we spoke about video games. Games were – still are – called beautiful because they have elaborate particle physics and rounded edges, denser-than-average tree foliage or especially crystalline water. But I always thought that kind of missed the point. Beauty isn't just about appearance but about meaning , about something going on beneath the surface, however pretty that surface is, which makes that surface matter. It's context that gives things their beauty. Read more",
+   "content": "",
+   "image": "https://assetsio.gnwcdn.com/GTA-6-review-8.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "ts": 1795958887.0054128,
+   "msg": 734
   }
  },
- "updated_at": "2026-11-29T12:22:37Z"
+ "updated_at": "2026-11-29T13:32:03Z"
 }
