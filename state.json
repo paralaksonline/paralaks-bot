@@ -521,7 +521,9 @@
   "aab65cd16c30": 1795971094.0823393,
   "e2d2d56789f0": 1795973901.434716,
   "54b16bb9543a": 1795973903.1713476,
-  "5b9f16e58597": 1795976593.9911778
+  "5b9f16e58597": 1795976593.9911778,
+  "fb579ece2042": 1795980584.3791966,
+  "bf6faf4502b3": 1795980584.379227
  },
  "sent": [
   {
@@ -2692,6 +2694,15 @@
    "game": "Fortnite",
    "event": "fortnite chapter 7 map fragment locations",
    "msg": 744
+  },
+  {
+   "id": "bf6faf4502b3",
+   "ts": 1795980584.7262561,
+   "source": "Gematsu",
+   "title": "This Week’s Japanese Game Releases: Dragon Quest Monsters: The Withered World, Monster Hunter Wilds for Switch 2, more",
+   "game": "",
+   "event": "weekly japanese game releases schedule announced",
+   "msg": 745
   }
  ],
  "pending": {
@@ -4889,7 +4900,17 @@
    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/jlee_261101_1001_fn_mapfragment0.jpg",
    "ts": 1795976594.408815,
    "msg": 744
+  },
+  "bf6faf4502b3": {
+   "url": "https://www.gematsu.com/2026/11/this-weeks-japanese-game-releases-dragon-quest-monsters-the-withered-world-monster-hunter-wilds-for-switch-2-more",
+   "source": "Gematsu",
+   "title": "This Week’s Japanese Game Releases: Dragon Quest Monsters: The Withered World, Monster Hunter Wilds for Switch 2, more",
+   "summary": "Dragon Quest Monsters: The Withered World for PlayStation 5, Xbox Series, Switch 2, Switch, and …",
+   "content": "Dragon Quest Monsters: The Withered World for PlayStation 5, Xbox Series, Switch 2, Switch, and … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/11/Weekly-Japanese-Game-Releases_11-29-26.jpg",
+   "ts": 1795980584.7262626,
+   "msg": 745
   }
  },
- "updated_at": "2026-11-29T18:27:10Z"
+ "updated_at": "2026-11-29T19:33:40Z"
 }
