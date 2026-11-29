@@ -529,7 +529,10 @@
   "8530704295b5": 1795986614.9825888,
   "17d4caff94d4": 1795986666.266758,
   "05c166aef39a": 1795986667.8497465,
-  "a9901f02d278": 1795989836.4464028
+  "a9901f02d278": 1795989836.4464028,
+  "b4ec57bac0fb": 1795995310.8811994,
+  "79a55ed990be": 1795995310.8811994,
+  "9cdc835261c2": 1795995315.343183
  },
  "sent": [
   {
@@ -2736,6 +2739,15 @@
    "game": "Red Dead Redemption 2",
    "event": "red dead redemption 2 steam player count record",
    "msg": 748
+  },
+  {
+   "id": "9cdc835261c2",
+   "ts": 1795995315.8950202,
+   "source": "IGN",
+   "title": "Fanatical's Black Friday Sale Has Thousands of PC Game Deals",
+   "game": "",
+   "event": "fanatical black friday sale pc game deals",
+   "msg": 749
   }
  ],
  "pending": {
@@ -4973,7 +4985,17 @@
    "image": "https://assets-prd.ignimgs.com/2021/07/05/rdr21280-1540446855527-1625498596567.jpg",
    "ts": 1795986668.2056684,
    "msg": 748
+  },
+  "9cdc835261c2": {
+   "url": "https://www.ign.com/articles/fanatical-black-friday-sale-pc-game-deals-2026",
+   "source": "IGN",
+   "title": "Fanatical's Black Friday Sale Has Thousands of PC Game Deals",
+   "summary": "",
+   "content": "Steam games are almost always on sale, but some of the best deals of the year come during Black Friday . That's true again this year with Fanatical's Black Friday sale, which offers discounts on thousands of games. And you'll get a chance to win free games or coupons after buying. Check out some of our favorite deals below. Save on 2026's Biggest Games with Fanatical's Black Friday Sale Fanatical's sale includes some of the biggest releases of 2026, like Star Wars: Galactic Racer and Ace Combat 8. Galactic Racer is one of the best racing games of the year and takes a surprising amount of inspiration from the Burnout series. And the long-awaited Ace Combat 8 delivered, scoring a 9/10 in our review . One of my favorite deals is Doom: The Dark Ages Premium Edition for $30. That nabs you the base game and its Revelations expansion. We gave the expansion a 9/10 in our review , writing, \"Doom: The Dark Ages’ action was already among the best in the genre, and the Revelations DLC elevates it even further by fusing it with just the right amount of Doom Eternal.\" Death Stranding 2: On The Beach is on sale for a bit over $41. My favorite game of 2025, it finally made the jump to PC this March. Death Stranding 2 expands upon the original Death Stranding in a brilliant way, offering immense player freedom that's hard to beat. Don't miss out on these savings, as you have just a few more days before these deals are gone. Every order gets to spin to win Steam games, coupons, and other prizes, too, so this is one of the best times of the year to buy Steam games at Fanatical!",
+   "image": "https://assets-prd.ignimgs.com/2026/11/29/fanatical-logo-1795981947834.png",
+   "ts": 1795995315.8950262,
+   "msg": 749
   }
  },
- "updated_at": "2026-11-29T22:54:54Z"
+ "updated_at": "2026-11-29T23:39:12Z"
 }
