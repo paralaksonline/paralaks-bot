@@ -493,7 +493,10 @@
   "4f661a0912ba": 1795909006.3477592,
   "553a52ca5e91": 1795909006.3477592,
   "264d0ff70c43": 1795909009.1870973,
-  "65c6f19a7741": 1795911616.830247
+  "65c6f19a7741": 1795911616.830247,
+  "f786937c3b5a": 1795916852.3625948,
+  "ad2e6165f8d5": 1795916858.7040148,
+  "55cc4ffaf4f9": 1795916860.2295554
  },
  "sent": [
   {
@@ -2547,6 +2550,15 @@
    "game": "The WereCleaner",
    "event": "the werecleaner steam highest rated free game",
    "msg": 731
+  },
+  {
+   "id": "ad2e6165f8d5",
+   "ts": 1795916859.0294383,
+   "source": "Polygon",
+   "title": "Balatro Meets Burnout in Steam's Latest 'Overwhelmingly Positive' Sleeper Hit",
+   "game": "Driving Rogue",
+   "event": "driving rogue becomes steam sleeper hit",
+   "msg": 732
   }
  ],
  "pending": {
@@ -4614,7 +4626,17 @@
    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/the-werecleaner-rec.jpg",
    "ts": 1795909009.625103,
    "msg": 731
+  },
+  "ad2e6165f8d5": {
+   "url": "https://www.polygon.com/driving-rogue-steam-racing-game/",
+   "source": "Polygon",
+   "title": "Balatro Meets Burnout in Steam's Latest 'Overwhelmingly Positive' Sleeper Hit",
+   "summary": "Driving Rogue is a stunning new Steam roguelike driving game that's become one of the best-rated new Steam games.",
+   "content": "A lot of us have been busy playing Grand Theft Auto 6 for a week and counting now, which has been quite the ride. But honestly, sometimes it all gets to be a bit much. However exciting that other game’s robberies, carjackings, scuba diving, and shopping excursions might be, sometimes a person just wants a few minutes of pure adrenaline.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/driving-rogue-1.jpg",
+   "ts": 1795916859.029443,
+   "msg": 732
   }
  },
- "updated_at": "2026-11-29T00:24:11Z"
+ "updated_at": "2026-11-29T01:51:34Z"
 }
