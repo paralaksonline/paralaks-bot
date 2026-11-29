@@ -509,7 +509,9 @@
   "60b76622194b": 1795954720.021322,
   "72786cab15f9": 1795958886.507009,
   "90d53573a338": 1795958886.5070403,
-  "8c8bdcd09a81": 1795962210.423626
+  "8c8bdcd09a81": 1795962210.423626,
+  "30e38caea937": 1795965087.4955058,
+  "c912cb91e476": 1795965089.1311758
  },
  "sent": [
   {
@@ -2590,6 +2592,24 @@
    "game": "Grand Theft Auto 6",
    "event": "grand theft auto 6 visual fidelity design analysis",
    "msg": 734
+  },
+  {
+   "id": "30e38caea937",
+   "ts": 1795965087.9310699,
+   "source": "Polygon",
+   "title": "GTA 6 Caused An Underrated Carly Rae Jepsen Song To Blow Up On The Charts",
+   "game": "Grand Theft Auto 6",
+   "event": "gta 6 carly rae jepsen song",
+   "msg": 735
+  },
+  {
+   "id": "c912cb91e476",
+   "ts": 1795965089.5979667,
+   "source": "Polygon",
+   "title": "I’ve Never Liked GTA Games. GTA 6 Changed My Mind",
+   "game": "Grand Theft Auto 6",
+   "event": "gta 6 polygon editorial opinion",
+   "msg": 736
   }
  ],
  "pending": {
@@ -4687,7 +4707,27 @@
    "image": "https://assetsio.gnwcdn.com/GTA-6-review-8.jpg?width=690&quality=85&format=jpg&auto=webp",
    "ts": 1795958887.0054128,
    "msg": 734
+  },
+  "30e38caea937": {
+   "url": "https://www.polygon.com/gta-6-carly-rae-jepsen-song-popularity/",
+   "source": "Polygon",
+   "title": "GTA 6 Caused An Underrated Carly Rae Jepsen Song To Blow Up On The Charts",
+   "summary": "Run Away With Me is getting a new wave of fans after being featured in GTA 6",
+   "content": "Many of the musical artists on the Grand Theft Auto 6 soundtrack are seeing a boost on the charts after being featured in the game. In particular, a Carly Rae Jepsen song that never really caught on in 2015 blew up on the UK charts after playing during a key moment in GTA 6 .",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/lucia_caminos_09.jpg",
+   "ts": 1795965087.9310744,
+   "msg": 735
+  },
+  "c912cb91e476": {
+   "url": "https://www.polygon.com/patch-notes-gta-6-convert/",
+   "source": "Polygon",
+   "title": "I’ve Never Liked GTA Games. GTA 6 Changed My Mind",
+   "summary": "Rockstar Games' series left me cold until Grand Theft Auto 6 melted my defences and showed me what the games really are",
+   "content": "Patch Notes is a weekly newsletter bringing you the best of Polygon, sent on Fridays and published on the site on Sundays. You can subscribe here .",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/ultimate_edition_stock_305_04.jpg",
+   "ts": 1795965089.5979693,
+   "msg": 736
   }
  },
- "updated_at": "2026-11-29T14:27:24Z"
+ "updated_at": "2026-11-29T15:15:25Z"
 }
