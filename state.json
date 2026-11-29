@@ -504,7 +504,9 @@
   "592657a9d226": 1795941772.134861,
   "41a39300f30c": 1795945113.2106893,
   "5da13810a001": 1795948515.4293745,
-  "9fe8d42ded48": 1795951664.4211917
+  "9fe8d42ded48": 1795951664.4211917,
+  "cdf98c13b839": 1795954715.8600035,
+  "60b76622194b": 1795954720.021322
  },
  "sent": [
   {
@@ -2567,6 +2569,15 @@
    "game": "Driving Rogue",
    "event": "driving rogue becomes steam sleeper hit",
    "msg": 732
+  },
+  {
+   "id": "60b76622194b",
+   "ts": 1795954720.593974,
+   "source": "Eurogamer",
+   "title": "YouTuber sued by MindsEye developer Build a Rocket Boy says he'll likely lose his home even if he wins",
+   "game": "MindsEye",
+   "event": "youtuber sued by mindseye developer build a rocket boy",
+   "msg": 733
   }
  ],
  "pending": {
@@ -4644,7 +4655,17 @@
    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/driving-rogue-1.jpg",
    "ts": 1795916859.029443,
    "msg": 732
+  },
+  "60b76622194b": {
+   "url": "https://www.eurogamer.net/cyberboi-build-a-rocket-boy-mindseye-lawsuit-home",
+   "source": "Eurogamer",
+   "title": "YouTuber sued by MindsEye developer Build a Rocket Boy says he'll likely lose his home even if he wins",
+   "summary": "A YouTuber being sued by MindsEye developer Build a Rocket Boy (BARB) says he is likely to lose his home, even if he wins the case. Read more",
+   "content": "",
+   "image": "https://assetsio.gnwcdn.com/MindsEye-cover-art-showing-two-male-characters-with-their-backs-to-each-other-holding-guns-as-drones-fly-around-them.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "ts": 1795954720.5939796,
+   "msg": 733
   }
  },
- "updated_at": "2026-11-29T11:31:39Z"
+ "updated_at": "2026-11-29T12:22:37Z"
 }
