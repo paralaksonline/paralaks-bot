@@ -516,7 +516,9 @@
   "69ad128dfe03": 1795968064.935412,
   "b0c5911c6fa6": 1795968066.6298218,
   "b3711b6c35cf": 1795968068.3458319,
-  "c3cb26893658": 1795968070.0375905
+  "c3cb26893658": 1795968070.0375905,
+  "66196086efd2": 1795971094.0823066,
+  "aab65cd16c30": 1795971094.0823393
  },
  "sent": [
   {
@@ -2660,6 +2662,15 @@
    "game": "",
    "event": "stageselect game awards predictions accuracy",
    "msg": 741
+  },
+  {
+   "id": "aab65cd16c30",
+   "ts": 1795971094.6610453,
+   "source": "Eurogamer",
+   "title": "Supermassive hasn't given up on horror, as job listing reveals unannounced \"psychological horror adventure\"",
+   "game": "",
+   "event": "supermassive games unannounced psychological horror game",
+   "msg": 742
   }
  ],
  "pending": {
@@ -4827,7 +4838,17 @@
    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/zelda-ocarina-4.jpg",
    "ts": 1795968070.464344,
    "msg": 741
+  },
+  "aab65cd16c30": {
+   "url": "https://www.eurogamer.net/supermassive-games-unannounced-psychological-horror-job-listing",
+   "source": "Eurogamer",
+   "title": "Supermassive hasn't given up on horror, as job listing reveals unannounced \"psychological horror adventure\"",
+   "summary": "A new job listing suggests Supermassive Games has another psychological horror adventure in the works. Read more",
+   "content": "",
+   "image": "https://assetsio.gnwcdn.com/directive-8020-header.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "ts": 1795971094.661051,
+   "msg": 742
   }
  },
- "updated_at": "2026-11-29T16:05:06Z"
+ "updated_at": "2026-11-29T16:55:30Z"
 }
