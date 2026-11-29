@@ -518,7 +518,9 @@
   "b3711b6c35cf": 1795968068.3458319,
   "c3cb26893658": 1795968070.0375905,
   "66196086efd2": 1795971094.0823066,
-  "aab65cd16c30": 1795971094.0823393
+  "aab65cd16c30": 1795971094.0823393,
+  "e2d2d56789f0": 1795973901.434716,
+  "54b16bb9543a": 1795973903.1713476
  },
  "sent": [
   {
@@ -2671,6 +2673,15 @@
    "game": "",
    "event": "supermassive games unannounced psychological horror game",
    "msg": 742
+  },
+  {
+   "id": "e2d2d56789f0",
+   "ts": 1795973901.971229,
+   "source": "Polygon",
+   "title": "10 Years Ago, Final Fantasy Proved All the Haters Wrong in One Unexpected Way",
+   "game": "Final Fantasy 15",
+   "event": "final fantasy 15 cast anniversary retrospectives",
+   "msg": 743
   }
  ],
  "pending": {
@@ -4848,7 +4859,17 @@
    "image": "https://assetsio.gnwcdn.com/directive-8020-header.jpg?width=690&quality=85&format=jpg&auto=webp",
    "ts": 1795971094.661051,
    "msg": 742
+  },
+  "e2d2d56789f0": {
+   "url": "https://www.polygon.com/final-fantasy-15-10th-anniversary/",
+   "source": "Polygon",
+   "title": "10 Years Ago, Final Fantasy Proved All the Haters Wrong in One Unexpected Way",
+   "summary": "The Final Fantasy 15 multimedia project may not have lived up to its biggest ambitions, but the core four castmembers are still worth celebrating",
+   "content": "For better and worse, the team behind the Final Fantasy series has never been afraid to take risks. Back in 2016, Square Enix had wide-ranging plans for a Final Fantasy 15 multimedia universe , which included a feature film, an animated series, several rounds of DLC, multiple mobile games, a dedicated multiplayer expansion, and even a PSVR fishing spinoff. Each of those endeavors was met with varying degrees of skepticism from longtime fans. But ahead of launch, there was one thing about FF15 pretty much everyone could agree to dislike. There were no girls allowed on this adventure: the playable characters are a tight-knit group of four men. Despite all the early grumbling, this bold storytelling choice actually turned out to be the best thing about the game.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/3479352/final-fantasy-15-demo-screenshot-13_1280.0.jpg",
+   "ts": 1795973901.9712338,
+   "msg": 743
   }
  },
- "updated_at": "2026-11-29T16:55:30Z"
+ "updated_at": "2026-11-29T17:42:18Z"
 }
