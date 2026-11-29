@@ -525,7 +525,10 @@
   "fb579ece2042": 1795980584.3791966,
   "bf6faf4502b3": 1795980584.379227,
   "88c40af10549": 1795983757.8489587,
-  "0a51fc1c1d80": 1795983757.8489892
+  "0a51fc1c1d80": 1795983757.8489892,
+  "8530704295b5": 1795986614.9825888,
+  "17d4caff94d4": 1795986666.266758,
+  "05c166aef39a": 1795986667.8497465
  },
  "sent": [
   {
@@ -2714,6 +2717,24 @@
    "game": "The Elder Scrolls VI",
    "event": "todd howard elder scrolls 6 development progress update",
    "msg": 746
+  },
+  {
+   "id": "17d4caff94d4",
+   "ts": 1795986666.649663,
+   "source": "IGN",
+   "title": "Get 9 Destiny 2 Expansions and DLC Packs for Just $17 in Humble’s Latest Black Friday Bundle",
+   "game": "Destiny 2",
+   "event": "destiny 2 humble bundle discount offer",
+   "msg": 747
+  },
+  {
+   "id": "05c166aef39a",
+   "ts": 1795986668.2056663,
+   "source": "IGN",
+   "title": "Red Dead Redemption 2 Reaches New Steam Player Peak as Rockstar Fans Await GTA 6 PC Port",
+   "game": "Red Dead Redemption 2",
+   "event": "red dead redemption 2 steam player count record",
+   "msg": 748
   }
  ],
  "pending": {
@@ -4931,7 +4952,27 @@
    "image": "https://assets-prd.ignimgs.com/2026/11/03/celebrating-40-years-of-bethesda-game-studios-7-46-screenshot-1793718533009.png",
    "ts": 1795983758.4214096,
    "msg": 746
+  },
+  "17d4caff94d4": {
+   "url": "https://www.ign.com/articles/destiny-2-humble-bundle-black-friday-deal",
+   "source": "IGN",
+   "title": "Get 9 Destiny 2 Expansions and DLC Packs for Just $17 in Humble’s Latest Black Friday Bundle",
+   "summary": "Get nine Destiny 2 expansions and DLC packs, including Renegades and The Final Shape, for just $17 in Humble’s Black Friday and Cyber Monday sale.",
+   "content": "If you’re looking to catch up on Destiny 2 but are put off by the prices of all the expansion content over the years, Humble has a great gaming bundle just in time for the last day of the Black Friday weekend. Normally $145 worth of DLC, Humble's Destiny 2 Expansions Bundle 2026 is going for just $17 . That's $130 off of eight years of Destiny 2 content – nine expansions for less than the standard price of the Renegades DLC alone. These are Steam Keys, and you'll need to redeem them before June 1, 2027. That’s an even better deal than Humble’s last Destiny 2 bundle IGN covered in April , where you needed to spend at least $20 to get the following nine pieces of DLC. This time around, there's just one tier to pay for the whole package: Destiny 2: Renegades Destiny 2: The Edge of Fate Destiny 2: The Final Shape Destiny 2: Lightfall Destiny 2: The Witch Queen Destiny 2: Bungie 30th Anniversary Pack Destiny 2: Beyond Light Destiny 2: Shadowkeep Pack Destiny 2: Forsaken Pack It’s an interesting time to jump into the franchise. While developer Bungie originally ended support for the game , its studio head and head of product declared months later that it wasn’t done with the Destiny franchise after all . Whether that means the series will return with a Destiny 3 or just more content for Destiny 2 is unclear. Lastly, a portion of your purchase goes towards the Bungie Foundation's Little Lights program , which is described thusly: \"The Little Lights Program reduces distress and suffering in children by providing patients with fully customized, age-appropriate entertainment that allows for distraction, therapeutic play, and a sense of normalcy that is vital to creating a positive experience in an otherwise scary and stressful situation.\" Disclosure: Humble Bundle is owned by Ziff Davis, the parent company of IGN. Humble Bundle and IGN operate completely independently, and no special consideration is given to Humble Bundle announcements or promotions for coverage",
+   "image": "https://assets-prd.ignimgs.com/2026/11/29/destiny-2-black-friday-holiday-encore-bundle-1795977060829.jpeg",
+   "ts": 1795986666.6496692,
+   "msg": 747
+  },
+  "05c166aef39a": {
+   "url": "https://www.ign.com/articles/red-dead-redemption-2-reaches-new-steam-player-peak-as-rockstar-fans-await-gta-6-pc-port",
+   "source": "IGN",
+   "title": "Red Dead Redemption 2 Reaches New Steam Player Peak as Rockstar Fans Await GTA 6 PC Port",
+   "summary": "Red Dead Redemption 2 has reached a new player peak on Steam as fans await the announcement of a GTA 6 PC port from Rockstar Games.",
+   "content": "Red Dead Redemption 2 has reached a new player peak on Steam as fans await the announcement of a GTA 6 PC port from Rockstar Games. It's been seven years since the developer brought its critically acclaimed cowboy simulator to PC, but that hasn't stopped it from reaching new heights on Steam. As the long-awaited new Grand Theft Auto game finally made its console debut, Red Dead Redemption 2 has now rocketed to a peak of 105,000 concurrent players (via SteamDB ). That's about 6,000 more players than the previous peak it reached in February 2025 and 50,000 more than the numbers it reached after its 2019 launch. A well-timed Black Friday sale, which sees its price lowered until December 7, has certainly contributed to the boost, but it's clear GTA 6 has impacted the gaming space in more ways than one. Rockstar fans are taking the time to return to Arthur Morgan's western tale just to relive some of the studio's strongest story moments while also comparing it to the highs and lows of Jason and Lucia's adventure. Seeing how a developer's new game stacks up to the rest of its catalog is a natural response, but there's also a good chance part of the sequel's spike in interest on PC comes from those just hoping to feel something as we pass another week without any news of a GTA 6 port. Rockstar has notoriously skipped out on simultaneous PC releases for its biggest games at launch, with GTA 6 doing nothing to break that trend. As the 13-year wait came to an end for PlayStation 5 and Xbox Series X/S players November 19, users elsewhere have only had rumors to cling to as they look for Rockstar to share an official update. GTA and Red Dead Redemption games have eventually come to PC, though some have taken longer to make the jump than others . With no official word from Rockstar, though, Red Dead Redemption 2 is the closest thing everyone has to official support for the time being. Of course, that doesn't mean some aren't doing their best to come up with unofficial ports. Vibecoders across the internet have raced to use AI to release their own GTA 6 PC ports for the masses. It's something Rockstar’s parent company, Take-Two Interactive, has scrambled to put a lid on , but even as attempts have been shut down , some have insisted they'll persevere . Former Rockstar technical director Obbe Vermeij told Rock Paper Shotgun early this month that the studio is likely aiming to produce a PC port sooner rather than later as AI-generated game clones continue to flood the market. GamesBeat reported in October that the developers were hoping to launch a PC version in Q1 2027 . All of that said, Red Dead Redemption 2 is far from the worst way PC players can spend their time waiting. Like GTA 6 , IGN awarded it a 10/10 review . At the time of its original release in 2018, we said it was \"a game of rare quality; a meticulously polished open-world ode to the outlaw era.\"",
+   "image": "https://assets-prd.ignimgs.com/2021/07/05/rdr21280-1540446855527-1625498596567.jpg",
+   "ts": 1795986668.2056684,
+   "msg": 748
   }
  },
- "updated_at": "2026-11-29T20:26:35Z"
+ "updated_at": "2026-11-29T21:15:04Z"
 }
