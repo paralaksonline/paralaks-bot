@@ -523,7 +523,9 @@
   "54b16bb9543a": 1795973903.1713476,
   "5b9f16e58597": 1795976593.9911778,
   "fb579ece2042": 1795980584.3791966,
-  "bf6faf4502b3": 1795980584.379227
+  "bf6faf4502b3": 1795980584.379227,
+  "88c40af10549": 1795983757.8489587,
+  "0a51fc1c1d80": 1795983757.8489892
  },
  "sent": [
   {
@@ -2703,6 +2705,15 @@
    "game": "",
    "event": "weekly japanese game releases schedule announced",
    "msg": 745
+  },
+  {
+   "id": "0a51fc1c1d80",
+   "ts": 1795983758.421404,
+   "source": "IGN",
+   "title": "Todd Howard Promises The Elder Scrolls 6: Sentinel Progress Is Moving 'at a Really Good Clip,' Says Bethesda Is Where It 'Planned to Be'",
+   "game": "The Elder Scrolls VI",
+   "event": "todd howard elder scrolls 6 development progress update",
+   "msg": 746
   }
  ],
  "pending": {
@@ -4910,7 +4921,17 @@
    "image": "https://www.gematsu.com/wp-content/uploads/2026/11/Weekly-Japanese-Game-Releases_11-29-26.jpg",
    "ts": 1795980584.7262626,
    "msg": 745
+  },
+  "0a51fc1c1d80": {
+   "url": "https://www.ign.com/articles/todd-howard-promises-the-elder-scrolls-6-sentinel-progress-is-moving-at-a-really-good-clip-says-bethesda-is-where-it-planned-to-be",
+   "source": "IGN",
+   "title": "Todd Howard Promises The Elder Scrolls 6: Sentinel Progress Is Moving 'at a Really Good Clip,' Says Bethesda Is Where It 'Planned to Be'",
+   "summary": "Bethesda boss Todd Howard has delivered a status update for The Elder Scrolls 6: Sentinel, promising the team is \"where we planned to be\" at this stage in development.",
+   "content": "Bethesda boss Todd Howard has delivered a status update for The Elder Scrolls 6: Sentinel , promising the team is \"where we planned to be\" at this stage in development. The Elder Scrolls 6 was announced in 2018, and all these years later, we still haven't seen much from it. Howard shared a sneak peek behind the scenes as part of a new interview with The Washington Post , and while he still wasn't willing to share a release date, he assured patient (and impatient) fans that Bethesda feels good about the progress it's made so far. \"Every day, we're working on it,\" he said. \"That's our main focus. The majority of the studio is on it. … We are creating a lot of it at a really good clip, playing the game every day.\" Fans have gotten two The Elder Scrolls 6 teasers in the last eight years: one for its announcement, and one just a few weeks ago . Although neither provided much in terms of plot or gameplay details, the most recent update did see Bethesda confirm its 'Sentinel' subtitle while giving players at least something to spin theories from. While some concerned themselves with what the latest teaser means for the new fantasy RPG's place in the timeline , others were just happy to learn that the game would be set in Hammerfell. Getting to discover a completely new region in Tamriel spells an adventure filled with new battles to fight and caves to explore, and Howard said it's something that's been in the cards for ages. \"We've known for a very, very, very long time that it's Hammerfell, and what the game was, and the themes and story,\" he explained. \"We always start with the world. What are you going to be exploring, and what is the tone?\" It's been 15 years since The Elder Scrolls 5: Skyrim launched for PlayStation 3 and Xbox 360-era devices. A decade and a half without a brand-new installment has left fans hoping Bethesda won't leave them waiting for a release date for too much longer. Unfortunately, Howard declined to share any specific launch plans during his Washington Post interview, suggesting there's still quite a bit of waiting to do. \"The only thing I can say is we are where we planned to be,\" he said. \"We're very happy with how it's looking.\" Some, including Bloomberg reporter Jason Schreier , aren't expecting The Elder Scrolls 6: Sentinel to launch for at least another two years . On the bright side, at least Bethesda has some new merch , right? While we continue the long wait for a drop of gameplay, you can see everything we know about how the new game's lore connects to the rest of the franchise . You can also catch up on what Skyrim's game director is hoping to see in Sentinel .",
+   "image": "https://assets-prd.ignimgs.com/2026/11/03/celebrating-40-years-of-bethesda-game-studios-7-46-screenshot-1793718533009.png",
+   "ts": 1795983758.4214096,
+   "msg": 746
   }
  },
- "updated_at": "2026-11-29T19:33:40Z"
+ "updated_at": "2026-11-29T20:26:35Z"
 }
