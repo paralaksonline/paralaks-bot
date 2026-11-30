@@ -628,7 +628,10 @@
   "89a588560ad1": 1796074037.218361,
   "93b7a2a70bed": 1796074037.2183926,
   "6e602eda61d3": 1796077938.2415655,
-  "29b63524e154": 1796078126.988871
+  "29b63524e154": 1796078126.988871,
+  "0a24b54128e6": 1796081731.49678,
+  "9098354dea47": 1796081738.5101786,
+  "9d07eb37fae2": 1796081740.1966186
  },
  "sent": [
   {
@@ -3303,6 +3306,24 @@
    "game": "World of Warcraft",
    "event": "world of warcraft talebound mode announced",
    "msg": 800
+  },
+  {
+   "id": "9098354dea47",
+   "ts": 1796081738.9964771,
+   "source": "Eurogamer",
+   "title": "World of Warcraft boss is now in charge of Blizzard's legacy games, including Starcraft and Diablo: \"I'm assembling a team\"",
+   "game": "",
+   "event": "holly longdale assigned to blizzard legacy games",
+   "msg": 801
+  },
+  {
+   "id": "9d07eb37fae2",
+   "ts": 1796081740.7654932,
+   "source": "Polygon",
+   "title": "Pokémon Go Officially Returns 4 Pokémon Missing Since 2019",
+   "game": "Pokémon GO",
+   "event": "pokemon go returns four missing pokemon in raid event",
+   "msg": 802
   }
  ],
  "pending": {
@@ -6060,7 +6081,27 @@
    "image": "https://assetsio.gnwcdn.com/warcraft-talebound.png?width=690&quality=85&format=jpg&auto=webp",
    "ts": 1796073863.6952507,
    "msg": 800
+  },
+  "9098354dea47": {
+   "url": "https://www.eurogamer.net/world-of-warcraft-boss-blizzard-legacy-games-starcraft-diablo",
+   "source": "Eurogamer",
+   "title": "World of Warcraft boss is now in charge of Blizzard's legacy games, including Starcraft and Diablo: \"I'm assembling a team\"",
+   "summary": "Some behind-the-scenes reshuffling will affect World of Warcraft's internal leadership. Long-time game director Ion Hazzikostas is WoW's new executive producer, taking over for Holly Longdale, who's now in charge of \"assembling a team\" dedicated to Blizzard's legacy games. Read more",
+   "content": "",
+   "image": "https://assetsio.gnwcdn.com/starcraft-2030-blizzard-dan-hay.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "ts": 1796081738.9964812,
+   "msg": 801
+  },
+  "9d07eb37fae2": {
+   "url": "https://www.polygon.com/pokemon-go-armored-mewtwo-clone-special-raid-day-december-2026/",
+   "source": "Polygon",
+   "title": "Pokémon Go Officially Returns 4 Pokémon Missing Since 2019",
+   "summary": "Clone Pokémon and Armored Mewtwo make their long-awaited return to Pokémon Go in December 2026 during a special raid day event.",
+   "content": "For the past seven years, a handful of Pokémon have remained elusive to many Pokémon Go players: Armored Mewtwo and a quartet of Clone Pokémon. That group of rare pocket monsters is finally returning to the mobile gotta-catch-'em-all game, developer Scopely Explore announced Monday, during a special raid day in December.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/13050321/pikachu_review_lead.jpg",
+   "ts": 1796081740.7654982,
+   "msg": 802
   }
  },
- "updated_at": "2026-11-30T22:39:22Z"
+ "updated_at": "2026-11-30T23:39:37Z"
 }
