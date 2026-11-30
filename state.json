@@ -613,7 +613,10 @@
   "4a94a8edb0da": 1796067785.324751,
   "ccb1a0e2540b": 1796067785.3248684,
   "4e3e6e343ef1": 1796067785.3248765,
-  "d05c36030999": 1796067787.0274215
+  "d05c36030999": 1796067787.0274215,
+  "1d48a2b449e9": 1796070611.8615422,
+  "99e19ea8f48b": 1796070613.5012813,
+  "61c83da1b08d": 1796070613.5013509
  },
  "sent": [
   {
@@ -3225,6 +3228,24 @@
    "game": "Phantom Blade Zero",
    "event": "phantom blade zero new gameplay content in development",
    "msg": 793
+  },
+  {
+   "id": "1d48a2b449e9",
+   "ts": 1796070612.3011472,
+   "source": "Eurogamer",
+   "title": "Gears of War: E-Day's second season goes big on nostalgia as the series turns 20, with fan-favourite characters, old maps, and more",
+   "game": "Gears of War: E-Day",
+   "event": "gears of war eday season two announced",
+   "msg": 794
+  },
+  {
+   "id": "61c83da1b08d",
+   "ts": 1796070613.942751,
+   "source": "Polygon",
+   "title": "GTA 6 Will Be Getting ‘Sideways Expansion’ DLC Sooner Than You Think",
+   "game": "Grand Theft Auto VI",
+   "event": "gta 6 sideways expansion dlc reported",
+   "msg": 795
   }
  ],
  "pending": {
@@ -5912,7 +5933,27 @@
    "image": "https://www.gematsu.com/wp-content/uploads/2026/11/Phantom-Blade-Zero_11-30-26.jpg",
    "ts": 1796067787.511366,
    "msg": 793
+  },
+  "1d48a2b449e9": {
+   "url": "https://www.eurogamer.net/gears-of-war-eday-second-season-horde-characters",
+   "source": "Eurogamer",
+   "title": "Gears of War: E-Day's second season goes big on nostalgia as the series turns 20, with fan-favourite characters, old maps, and more",
+   "summary": "Gears of War: E-Day 's second season is further doubling down on nostalgia with a nice, meaty update. To celebrate the series' 20th anniversary, developer The Coalition is bringing back fan favourite characters from the original Xbox 360 trilogy, while adding new maps, modes and a fifth Horde Siege class. Read more",
+   "content": "",
+   "image": "https://assetsio.gnwcdn.com/Gears-of-War-E-Day-(3).jpg?width=690&quality=85&format=jpg&auto=webp",
+   "ts": 1796070612.3011513,
+   "msg": 794
+  },
+  "61c83da1b08d": {
+   "url": "https://www.polygon.com/gta-6-dlc-sideways-expansion-rockstar-games/",
+   "source": "Polygon",
+   "title": "GTA 6 Will Be Getting ‘Sideways Expansion’ DLC Sooner Than You Think",
+   "summary": "Bloomberg's Jason Schreier has revealed that Rockstar isn't moving on to a new game just yet",
+   "content": "It's only been a little more than a week since the launch of Grand Theft Auto 6 , but that hasn't stopped members of the gaming media from asking the team at Rockstar Games what they've got planned next. During a recent episode of the podcast Pablo Torre Finds Out , Bloomberg reporter Jason Schreier told Torre that senior Rockstar staff told him they have no plans to move on to an entirely new game at this stage.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/grand-theft-auto-6-jason-with-helmet.jpg",
+   "ts": 1796070613.9427545,
+   "msg": 795
   }
  },
- "updated_at": "2026-11-30T19:47:04Z"
+ "updated_at": "2026-11-30T20:34:10Z"
 }
