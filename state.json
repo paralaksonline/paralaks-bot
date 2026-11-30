@@ -552,7 +552,12 @@
   "7a4f0a5e34f8": 1796039521.420497,
   "86f02df4778c": 1796039523.045274,
   "d73d417aeb1b": 1796039523.045338,
-  "4add0997d8bd": 1796039523.0453434
+  "4add0997d8bd": 1796039523.0453434,
+  "2f6228d8a2a5": 1796043377.1844096,
+  "489c63b4f46c": 1796043544.2413712,
+  "69e8b369957a": 1796043544.2414024,
+  "89646248a8e6": 1796043544.24141,
+  "b76b839aca55": 1796043545.937507
  },
  "sent": [
   {
@@ -2840,6 +2845,24 @@
    "game": "",
    "event": "metro closes gamecentral games journalism",
    "msg": 757
+  },
+  {
+   "id": "89646248a8e6",
+   "ts": 1796043544.7373905,
+   "source": "VGC",
+   "title": "GTA 6 Manhunt mission: How to find Hyde Island and kill the Hunter",
+   "game": "Grand Theft Auto VI",
+   "event": "gta 6 manhunt mission hyde island guide",
+   "msg": 758
+  },
+  {
+   "id": "b76b839aca55",
+   "ts": 1796043546.3804634,
+   "source": "Eurogamer",
+   "title": "Todd Howard confirms The Elder Scrolls 6: Sentinel definitely takes place in Hammerfell, insists Bethesda's progress is \"where we planned to be\"",
+   "game": "The Elder Scrolls VI",
+   "event": "the elder scrolls 6 set in hammerfell",
+   "msg": 759
   }
  ],
  "pending": {
@@ -5167,7 +5190,27 @@
    "image": "https://www.videogameschronicle.com/files/2026/11/metro-gamecentra.jpg",
    "ts": 1796039523.484369,
    "msg": 757
+  },
+  "89646248a8e6": {
+   "url": "https://www.videogameschronicle.com/guide/gta-6-manhunt-mission-how-to-find-hyde-island-and-kill-the-hunter/",
+   "source": "VGC",
+   "title": "GTA 6 Manhunt mission: How to find Hyde Island and kill the Hunter",
+   "summary": "How to find Hyde Island, kill the Hunter and get the Island Poacher FF-50",
+   "content": "How to find Hyde Island, kill the Hunter and get the Island Poacher FF-50… Source",
+   "image": "https://www.videogameschronicle.com/files/2026/11/gta-6-manhunt-mission-guide-16.jpg",
+   "ts": 1796043544.7373958,
+   "msg": 758
+  },
+  "b76b839aca55": {
+   "url": "https://www.eurogamer.net/bethesda-elder-scrolls-6-sentinel-region-map",
+   "source": "Eurogamer",
+   "title": "Todd Howard confirms The Elder Scrolls 6: Sentinel definitely takes place in Hammerfell, insists Bethesda's progress is \"where we planned to be\"",
+   "summary": "Bethesda boss Todd Howard has confirmed The Elder Scrolls 6: Sentinel definitely takes place in the region of Hammerfell - a setting heavily suggested but never, seemingly, outright confirmed until now. Read more",
+   "content": "",
+   "image": "https://assetsio.gnwcdn.com/es-6-header.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "ts": 1796043546.3804677,
+   "msg": 759
   }
  },
- "updated_at": "2026-11-30T11:55:59Z"
+ "updated_at": "2026-11-30T13:03:02Z"
 }
