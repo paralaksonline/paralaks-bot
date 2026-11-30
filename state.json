@@ -541,7 +541,8 @@
   "7fd29325da7a": 1796010988.4340303,
   "a3de49ae150f": 1796010993.0228853,
   "72e38afd9014": 1796010993.0229146,
-  "6d1637d00f23": 1796015175.4929245
+  "6d1637d00f23": 1796015175.4929245,
+  "f8c10b4bb980": 1796026269.76192
  },
  "sent": [
   {
@@ -2775,6 +2776,15 @@
    "game": "Ratatan",
    "event": "ratatan sales top 200000",
    "msg": 751
+  },
+  {
+   "id": "f8c10b4bb980",
+   "ts": 1796026270.2709296,
+   "source": "Polygon",
+   "title": "Mortal Kombat Creators Join Forces to Save a Real 6-Year-Old Boy Named Raiden",
+   "game": "Mortal Kombat",
+   "event": "mortal kombat creators raiden charity fundraiser",
+   "msg": 752
   }
  ],
  "pending": {
@@ -5042,7 +5052,17 @@
    "image": "https://www.gematsu.com/wp-content/uploads/2026/11/Ratatan-Sales_11-29-26_Top.jpg",
    "ts": 1796010993.413652,
    "msg": 751
+  },
+  "f8c10b4bb980": {
+   "url": "https://www.polygon.com/mortal-kombat-fight4-raiden-charity-auction/",
+   "source": "Polygon",
+   "title": "Mortal Kombat Creators Join Forces to Save a Real 6-Year-Old Boy Named Raiden",
+   "summary": "The Raiden Science Foundation's Mortal Kombat-themed auction and fundraiser aims to raise at least $500,000 by the end of the year",
+   "content": "Ed Boon and John Tobias, co-creators of the Mortal Kombat franchise, are putting their support behind the Fight4Raiden charity auction . The Raiden Science Foundation is holding the auction to raise money for gene therapy research.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/raiden-with-mk.png",
+   "ts": 1796026270.2709339,
+   "msg": 752
   }
  },
- "updated_at": "2026-11-30T06:25:10Z"
+ "updated_at": "2026-11-30T08:15:06Z"
 }
