@@ -557,7 +557,20 @@
   "489c63b4f46c": 1796043544.2413712,
   "69e8b369957a": 1796043544.2414024,
   "89646248a8e6": 1796043544.24141,
-  "b76b839aca55": 1796043545.937507
+  "b76b839aca55": 1796043545.937507,
+  "14a54564128d": 1796048574.0115035,
+  "c6351f114fc4": 1796048750.799141,
+  "62be7327eb4e": 1796048752.4738462,
+  "1519b789ab92": 1796048754.1071775,
+  "39cab4576ad6": 1796048755.7397265,
+  "56c229745aac": 1796048757.4625793,
+  "30f84ef22731": 1796048759.1379201,
+  "ae3897f57f82": 1796048760.7670248,
+  "697dff9de868": 1796048762.4081678,
+  "f29d6ae1e0a4": 1796048921.2065246,
+  "1ace5fcf98df": 1796048921.206557,
+  "f97240435fb4": 1796048922.976692,
+  "0661a6945098": 1796048924.6173627
  },
  "sent": [
   {
@@ -2863,6 +2876,105 @@
    "game": "The Elder Scrolls VI",
    "event": "the elder scrolls 6 set in hammerfell",
    "msg": 759
+  },
+  {
+   "id": "c6351f114fc4",
+   "ts": 1796048751.273702,
+   "source": "Gematsu",
+   "title": "Little Re-collector launches December 24 for PC, later for Switch",
+   "game": "Little Re-collector",
+   "event": "little re collector pc release date announced",
+   "msg": 760
+  },
+  {
+   "id": "62be7327eb4e",
+   "ts": 1796048752.907082,
+   "source": "Gematsu",
+   "title": "WPCA: World Phasebound Control Authority ‘Red Mask Standard Spectrum’ gameplay",
+   "game": "WPCA: World Phasebound Control Authority",
+   "event": "wpca world phasebound control authority gameplay released",
+   "msg": 761
+  },
+  {
+   "id": "1519b789ab92",
+   "ts": 1796048754.539629,
+   "source": "IGN",
+   "title": "GTA 6 Lets You Completely Mess Up One of the Most Hype Parts of the Game",
+   "game": "Grand Theft Auto VI",
+   "event": "gta 6 mission choice alters key moment",
+   "msg": 762
+  },
+  {
+   "id": "39cab4576ad6",
+   "ts": 1796048756.2624743,
+   "source": "IGN",
+   "title": "GTA 6 Soundtrack the First Video Game Album Ever to Hit Official Billboard Number 1",
+   "game": "Grand Theft Auto VI",
+   "event": "gta 6 soundtrack hits billboard number 1",
+   "msg": 763
+  },
+  {
+   "id": "56c229745aac",
+   "ts": 1796048757.9378335,
+   "source": "IGN",
+   "title": "Rockstar Just Killed the GTA 6 First-Person Glitch, Sparking Community Debate",
+   "game": "Grand Theft Auto VI",
+   "event": "rockstar patches gta 6 first person glitch",
+   "msg": 764
+  },
+  {
+   "id": "30f84ef22731",
+   "ts": 1796048759.566928,
+   "source": "IGN",
+   "title": "Unofficial Lucia Pops Up in Vikings vs Falcons NFL Game, as GTA 6 Mania Permeates Popular Culture",
+   "game": "Grand Theft Auto VI",
+   "event": "unofficial lucia appears at nfl game",
+   "msg": 765
+  },
+  {
+   "id": "ae3897f57f82",
+   "ts": 1796048761.208072,
+   "source": "IGN",
+   "title": "After Studio Closure and the Death of Mass Effect 5, EA Nukes Official BioWare Website Only for Fans to Save It",
+   "game": "Mass Effect 5",
+   "event": "ea shuts down bioware website fans save it",
+   "msg": 766
+  },
+  {
+   "id": "697dff9de868",
+   "ts": 1796048762.9621177,
+   "source": "IGN",
+   "title": "Yes, Different Weather Effects Make It Harder To Pilot Aircraft in GTA 6",
+   "game": "Grand Theft Auto VI",
+   "event": "weather effects impact aircraft piloting gta 6",
+   "msg": 767
+  },
+  {
+   "id": "1ace5fcf98df",
+   "ts": 1796048921.77659,
+   "source": "Eurogamer",
+   "title": "GTA 6 players on Xbox Series X/S are already 100 percenting Rockstar's massive game and unlocking its 55 achievements, just nine days after release",
+   "game": "Grand Theft Auto VI",
+   "event": "gta 6 achievements 100 percent completed by player",
+   "msg": 768
+  },
+  {
+   "id": "f97240435fb4",
+   "ts": 1796048923.4172773,
+   "source": "Eurogamer",
+   "title": "Milki Delivery captures the quiet magic of a good bicycle and a close community",
+   "game": "Milki Delivery",
+   "event": "milki delivery indie game spotlight",
+   "msg": 769
+  },
+  {
+   "id": "0661a6945098",
+   "ts": 1796048925.1184466,
+   "source": "Gematsu",
+   "title": "Jurassic World Evolution 3 DLC ‘Sanctuary Expansion’ announced",
+   "game": "Jurassic World Evolution 3",
+   "event": "jurassic world evolution 3 sanctuary expansion dlc announced",
+   "msg": 770
   }
  ],
  "pending": {
@@ -5210,7 +5322,117 @@
    "image": "https://assetsio.gnwcdn.com/es-6-header.jpg?width=690&quality=85&format=jpg&auto=webp",
    "ts": 1796043546.3804677,
    "msg": 759
+  },
+  "c6351f114fc4": {
+   "url": "https://www.gematsu.com/2026/11/little-re-collector-launches-december-24-for-pc-later-for-switch",
+   "source": "Gematsu",
+   "title": "Little Re-collector launches December 24 for PC, later for Switch",
+   "summary": "Side-scrolling treasure hunting action game Little Re-collector will launch for PC via Steam on December 24 …",
+   "content": "Side-scrolling treasure hunting action game Little Re-collector will launch for PC via Steam on December 24 … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/11/Little-Re-collector-Date_11-30-26.jpg",
+   "ts": 1796048751.2737052,
+   "msg": 760
+  },
+  "62be7327eb4e": {
+   "url": "https://www.gematsu.com/2026/11/wpca-world-phasebound-control-authority-red-mask-standard-spectrum-gameplay",
+   "source": "Gematsu",
+   "title": "WPCA: World Phasebound Control Authority ‘Red Mask Standard Spectrum’ gameplay",
+   "summary": "Publisher KRAFTON and developer 5minlab have released a seven-minute gameplay video for cooperative supernatural anomaly …",
+   "content": "Publisher KRAFTON and developer 5minlab have released a seven-minute gameplay video for cooperative supernatural anomaly … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/11/WPCA-Gameplay_11-30-26.jpg",
+   "ts": 1796048752.907085,
+   "msg": 761
+  },
+  "1519b789ab92": {
+   "url": "https://www.ign.com/articles/gta-6-lets-you-completely-mess-up-one-of-the-most-hype-parts-of-the-game",
+   "source": "IGN",
+   "title": "GTA 6 Lets You Completely Mess Up One of the Most Hype Parts of the Game",
+   "summary": "A mission in Chapter 2 of GTA 6 can end very differently if you don't know what you're doing, ruining one of the game's key moments.",
+   "content": "GTA 6 starts slow, but as soon as you finish Chapter 1 , those lazy days of lifting weights and obeying traffic laws quickly come to an end. Warning! Spoilers for GTA 6 follow. In Chapter 2 , we switch over to Lucia as Jason recovers from his wounds. But still, the game hasn't truly begun. It's only when Jason is back on his feet that everything comes together and he finally agrees to let Lucia into his world of criminality. This happens during the mission Breakfast Run , and many players are pointing to this as one of the most hype moments of GTA 6, at least so far. Here, we see Jason and Lucia complete their first joint hold-up, robbing a restaurant before speeding away from the cops. We then get a compilation of the pair going on a crime spree, robbing a bunch of businesses before making their way back to their motel room. The best part of this compilation is that it's playable. While the music blasts in the background, we control the pair as they make their money, learning how to pull off these heists for the first time. However, this raises an obvious question: what happens if you fail? Well, unlike other missions, this won't give you a game over. Instead, you have to live with your mistake and narrowly escape the cops with nothing to show for yourself. The best part of all this is that Rockstar accounted for this, giving you a unique cutscene that most of us will never see. Instead of returning to the motel triumphant and confident in their new criminal enterprise, they walk in silently, and very much embarrassed. In the cutscene, it looks like Jason is about to give us some constructive criticism, but Lucia cuts him off. So, Jason goes to the toilet, and the scene ends. In GTA 6's Breakfast Run mission if you fail all of the robberies then you will get an alternative cutscene with Jason and Lucia disappointed with how it went instead of the money celebration scene. https://t.co/zpNapZl7oC — ThisGenGaming (@ThisGenGamingYT) November 26, 2026 We've verified this actually works. We did absolutely nothing on the first few robberies, letting the timer run down, not taking anything or threatening anyone. It cuts the mission in half, you hear sirens and then have to escape the cops, rather than Lucia and Jason automatically doing it. Now, if you got this outcome, you have probably just missed one of the coolest scenes in the game. The story sets up how Jason and Lucia were initially driven apart because he wanted to keep her out of this side of his life. Lucia is eager to prove herself, so hearing her say \"this is a long time coming\" before successfully pulling off her first hold-up is pure catharsis. If you did fail this mission, though, fret not, as it won't have a long-lasting impact on the pair's relationship. Just do what you can to improve it outside of this mission by spending time together, responding to each other's texts, and maybe even giving hold-ups another go. We’ve got the Official Grand Theft Auto 6 guide here on IGN, complete with comprehensive walkthroughs up to Chapter 5 , guides for the Optional Missions and Illegal Operations you’ll find in Leonida, and much more. Just getting started in Chapter 1 ? Check out our Beginner's Guide - 67 Tips and Tricks , and make a note of the Best Free Weapons to Find Early . If you're already driving all around Leonida and want to know everything there is to find and do, see the Leonida interactive map .",
+   "image": "https://assets-prd.ignimgs.com/2026/11/27/gta-6-jason-and-lucia-1795799950723.jpg",
+   "ts": 1796048754.5396316,
+   "msg": 762
+  },
+  "39cab4576ad6": {
+   "url": "https://www.ign.com/articles/gta-6-soundtrack-billboard-number-1",
+   "source": "IGN",
+   "title": "GTA 6 Soundtrack the First Video Game Album Ever to Hit Official Billboard Number 1",
+   "summary": "GTA 6: The Album is officially the first game soundtrack to land at No. 1 on the Billboard 200 albums chart. In fact, it’s the first game soundtrack to even crack the top 20.",
+   "content": "GTA 6 : The Album is officially the first game soundtrack to land at No. 1 on the Billboard 200 albums chart. In fact, it’s the first game soundtrack to even crack the top 20. Unlike most video game soundtracks, GTA 6’s features original songs from famous artists. Headed up by French electronic duo Justice, the game is stuffed full of original songs from an all-star lineup. Dua Lipa, Future, Lana Del Rey, Travis Scott, Morgan Wallen, and SZA all feature on the tracklist. According to Billboard , streams, purchases, and plays of the album were equivalent to 165,000 album sales for the week ending November 26. Of those, 85,000 were actual album sales, while 80.79 million on-demand streams equaled 78,000 album sales. The remaining 2,000 sales were downloads. It’s the biggest week, by units, for a multi-artist soundtrack since A Star Was Born, the Lady Gaga-fronted musical, which recorded 231,000 equivalent album sales in a week in 2018. GTA 6: The Album is the fourth game soundtrack to crack the top 50 of the Billboard 200. The previous highest was cheating a bit and still didn’t get close. BTS World held the previous record, coming in at No. 26 in 2019. Clair Obscur: Expedition 33 peaked at No. 29 in February this year. Back in 2012, Halo 4 managed to come in at No. 50 on the Billboard 200. We’ve got the Official Grand Theft Auto 6 guide here on IGN, complete with comprehensive walkthroughs up to Chapter 5 , guides for the Optional Missions and Illegal Operations you’ll find in Leonida, and much more. Just getting started in Chapter 1 ? Check out our Beginner's Guide - 67 Tips and Tricks , and make a note of the Best Free Weapons to Find Early . If you're already driving all around Leonida and want to know everything there is to find and do, see the Leonida interactive map .",
+   "image": "https://assets-prd.ignimgs.com/2026/11/30/gtavi-48-1796038589795.jpg",
+   "ts": 1796048756.2624772,
+   "msg": 763
+  },
+  "56c229745aac": {
+   "url": "https://www.ign.com/articles/rockstar-gta-6-first-person-glitch-patch-update",
+   "source": "IGN",
+   "title": "Rockstar Just Killed the GTA 6 First-Person Glitch, Sparking Community Debate",
+   "summary": "The latest GTA 6 patch made a big change to the game: it killed the first-person glitch people had been using ever since the game came out.",
+   "content": "The latest GTA 6 patch made a big change to the game: it killed the first-person glitch people had been using ever since the game came out. Rockstar’s crime epic did not launch with an official first-person mode, but players soon discovered a way to switch from the default third-person perspective via a few fiddly button presses. And, of course, players immediately used this forced first-person perspective to try to see Jason and Lucia naked in the shower . Under normal circumstances, can Jason and Lucia get naked in GTA 6? We've got the answer . Today’s patch, update 01.003.000, makes a long list of fixes to the game. As well as a further fix for the weather, the patch takes aim at the first-person glitch. Here's the relevant section from the official patch notes , via Rockstar: Fixed an issue that resulted in the player being stuck in a first-person view after using the in-game phone In GTA 6, the perspective switches to first-person when you pull up your phone while driving. This puts the camera behind the wheel, which in turn makes it harder to drive while checking your texts. The first-person glitch involved pressing either Circle or B to put the phone away, while spamming the ‘Camera’ button. This would lock you into first-person mode — even dying wouldn’t reset it. It was a little buggy, with some jank to be found with aiming a weapon, or certain animations not quite agreeing with this glitched version of first-person. But it was good enough to give players a glimpse at what the future may look like for GTA 6 (GTA 5 didn’t receive an official first-person perspective until it was released on PS4 and Xbox One in 2014, a year after its first launch). Early reaction to the removal of the first-person GTA 6 glitch is mixed . Some are calling Rockstar the “fun police,” pointing out that as a single-player only game, GTA 6 offers no competitive advantage when playing in first-person. Others, though, are saying it shouldn’t come as a surprise to see Rockstar fix what was essentially a buggy experience made available via an unintended glitch. “No fun allowed,” one person said. “Honestly why do they care so much? It's a single player-game smh,” another added. “Because it wasn't finished (buggy animations) and didn't meet their criteria, most likely,” another replied. “They are saving it for PC release. I am calling it here,” another predicted. “Fun while it lasted. What a shame,” another said. One player said the removal of the first-person glitch had ruined the game for them. “I’ve literally done 90% of my playthrough in fp and I cannot stand third-person driving,” they said. “The immersion is just so much better across the board. Can’t believe they’re actually removing it, this will half kill the game for me. Hell even a bonnet cam was in literally every GTA up until this one. Luckily I’ve read the patch notes before updating so I guess I’ll just be playing offline for a while seeing as I’ve not experienced any of the other apparent glitches they patched. What a joke.” Whatever your thoughts, officially at least, the first-person glitch is gone. Will Rockstar also take action against money glitches and other unintended gameplay in future patches? We’ll have to wait and see. We’ve got the Official Grand Theft Auto 6 guide here on IGN, complete with comprehensive walkthroughs up to Chapter 5 , guides for the Optional Missions and Illegal Operations you’ll find in Leonida, and much more. Just getting started in Chapter 1 ? Check out our Beginner's Guide - 67 Tips and Tricks , and make a note of the Best Free Weapons to Find Early . If you're already driving all around Leonida and want to know everything there is to find and do, see the Leonida interactive map .",
+   "image": "https://assets-prd.ignimgs.com/2026/11/30/gtavi-21-1796040880071.jpg",
+   "ts": 1796048757.9378374,
+   "msg": 764
+  },
+  "30f84ef22731": {
+   "url": "https://www.ign.com/articles/vikings-vs-falcons-nfl-game-gta-6-graphic",
+   "source": "IGN",
+   "title": "Unofficial Lucia Pops Up in Vikings vs Falcons NFL Game, as GTA 6 Mania Permeates Popular Culture",
+   "summary": "Yesterday, the Minnesota Vikings took on the Atlanta Falcons in an NFL game that saw the Vikings secure a 28-14 win. But GTA 6 players noticed something strange as the winning team tried to hype up the audience: a surprise appearance from a very unofficial Lucia.",
+   "content": "Yesterday, the Minnesota Vikings took on the Atlanta Falcons in an NFL game that saw the Vikings secure a 28-14 win. But GTA 6 players noticed something strange as the winning team tried to hype up the audience. As reported by NFL podcaster and writer Jason Harmon on X / Twitter, the Vikings’ graphics team displayed a decibel counter some way into the game, prompting fans to make as much noise as possible. The motivation? Keeping GTA 6’s Lucia happy. @JasonHarmonNFL @bizz_785 I actually couldn’t believe what I was seeing https://t.co/ehMzRwM1Ap — WyDawg🧻 (@DaddyWyDawg) November 29, 2026 With a copy of the mission card in GTA 6, the graphic asked fans to “make a ton of noise,” with a picture of Lucia as her in-game icon next to it. Below that was a love heart with a note: \"Lucia will appreciate this.\" Warning! Spoilers for GTA 6 follow. Early on in GTA 6, players are tasked with getting the house ready for Lucia as she leaves prison. You get a range of optional objectives, such as buying flowers and fixing up the house, and the game tells you Lucia will appreciate your efforts, with the same heart icon displayed in-game. In the bottom of the card in the NFL game, the message said: “Scream as loud as you can & make a ton of noise. The Falcons will not appreciate this.” While it’s obviously just a bit of fun, fans realized on closer inspection that the graphic was likely made with AI. “That ain’t our baddie,” said one X / Twitter poster who zoomed in on the Lucia icon. “That’s Sucia.” “Vikings need to work on their Lucia a bit,” said one fan . “Imagine being hammered at the game today after a week of playing this game nonstop and seeing this lmao,” said another fan . @JasonHarmonNFL That ain’t our baddie That’s Sucia https://t.co/5gFHdNLUjF — Kaydom & Kaydas (@Metanoiz) November 29, 2026 Just getting started in GTA 6 or wondering what to do next? Check out the Official Grand Theft Auto 6 guide right here on IGN. If you're still getting your bearings, discover GTA's new systems with the Beginner's Guide - 67 Tips and Tricks , or get all the details on the first chapters with the Chapter 1 Guide and Tips , Chapter 2 Guide and Tips , and Chapter 3 Guide and Tips . If you're already driving all around Leonida and want to know everything there is to find and do, see the Leonida interactive map .",
+   "image": "https://assets-prd.ignimgs.com/2026/11/26/gtavi-38-1795726955205.jpg",
+   "ts": 1796048759.5669312,
+   "msg": 765
+  },
+  "ae3897f57f82": {
+   "url": "https://www.ign.com/articles/bioware-blog-shut-down-fans-save",
+   "source": "IGN",
+   "title": "After Studio Closure and the Death of Mass Effect 5, EA Nukes Official BioWare Website Only for Fans to Save It",
+   "summary": "EA shut down the BioWare blog, making it redirect to a post confirming the studio has shut down. Now, fans have saved it",
+   "content": "Last week, EA unceremoniously pulled the entire BioWare website. Now, clicking on any page or previous blog post will redirect you to the statement confirming that BioWare has been shut down, erasing years' worth of the studio's history. However, BioWare fans quickly stepped up to make sure that these old blog posts weren't gone for good. The #SaveMassEffect movement has archived the site, preserving posts that go back as far as 2008, and leaving them online for everyone to access. \"Following the shutdown of BioWare's official website on November 26, the #SaveMassEffect community took action to preserve 18 years of the studio's digital heritage,\" a post on the #SaveMassEffect website reads. \"Through Vigil's Archive, hundreds of publications, development insights, announcements and memories are once again accessible to the public.\" The BioWare Blog Archive is easy to navigate, and is much quicker than going through the Wayback Machine to access old posts. Everything is included, from the welcome post made on October 31, 2008, to N7 Day celebrations in 2025, a little under a year before the studio would be shut down. Over the years, BioWare would use its blog to reveal features about its upcoming games, give us updates on development, and share insights from those who were working on these projects — all of which could have been lost, since EA hasn't shared an archive itself. One page of the BioWare site that EA has continued to maintain is the merch store. Controversially, this is still being updated with new Mass Effect and Dragon Age merch , a move that has been widely criticised by fans. With Dragon Age Day fast approaching on December 4, it's likely that more merch will be released, as we saw with Mass Effect's N7 Day. However, since the rest of the blog has been taken down, it doesn't seem that EA has anything planned for the community outside of this. Meanwhile, the #SaveMassEffect group has continued to fight for the future of the series. Their petition has amassed 337,597 signatures at the time of writing, following a highly publicised promotional campaign in various regions. Fans in Canada have even petitioned the government to step in and preserve BioWare and its work .",
+   "image": "https://assets-prd.ignimgs.com/2026/10/30/ss-4b2b412307b72a21f68148c32fab7a278875d139-1920x1080-1793370780028.jpg",
+   "ts": 1796048761.2080748,
+   "msg": 766
+  },
+  "697dff9de868": {
+   "url": "https://www.ign.com/articles/gta-6-flying-aircrafts-weather-effects",
+   "source": "IGN",
+   "title": "Yes, Different Weather Effects Make It Harder To Pilot Aircraft in GTA 6",
+   "summary": "Flying in GTA 6 is impacted by the weather, so you shouldn't always make your escape by helicopter.",
+   "content": "As we all expected, GTA 6 doubles down on realism even more than Rockstar's previous games. That means that things that were easier in GTA 5 are much harder this time around, whether it's evading the police or making sure your car doesn't get totaled after one crash. However, there's another change that's so subtle that you may not have noticed it just yet, but I promise that you've felt it. That is the change to aircraft piloting, which means that the handling is impacted by weather effects. So, even if you're piloting the same plane or helicopter you have before, it can feel wildly different depending on the day. Technical director of physics, Ben Lyons, said in comments sent to reviewers including IGN ahead of GTA 6's release that Rockstar \"completely rewrote\" the vehicle simulation for every vehicle type, in order to add more \"detail and realism, as well as more \"authenticity and believability.\" Lyons then went on to explain just how this works when you're flying over Leonida: \"The aircrafts simulate each individual air foil, propeller, and control surface, as well as different types of engines, all of which can be affected by turbulence from clouds and different weather conditions,\" So, flying on a clear day should feel different from going out during a storm — something that I am sure many of us can attest to as we find ourselves struggling to pilot an aircraft we were controlling just fine a few days ago. The physics at play go further still. \"We can get a higher-fidelity experience because of this, allowing us to simulate the effects of damage and breaking on each individual part of the aircraft in more realistic and variable ways, which you will have to fight against to avoid crashing,\" Lyons said. That one is less surprising — of course a helicopter is harder to control if it's taken heavy damage. It makes navigating out of enemy fire all the more urgent, since your entire getaway plan will be thrown out of the window if your propeller has taken enough hits to make flying a useless endeavour. So, there you go, you might not suck at flying after all. You just have to be smarter about when you take to the skies, and know when to give up on a vehicle that's taken too much damage. Elsewhere, Rockstar just released a new GTA 6 patch that makes a long list of fixes. Check out the patch notes here , as well as fan reaction to the end of GTA 6's popular first-person glitch . We’ve got the Official Grand Theft Auto 6 guide here on IGN, complete with comprehensive walkthroughs up to Chapter 5 , guides for the Optional Missions and Illegal Operations you’ll find in Leonida, and much more. Just getting started in Chapter 1 ? Check out our Beginner's Guide - 67 Tips and Tricks , and make a note of the Best Free Weapons to Find Early . If you're already driving all around Leonida and want to know everything there is to find and do, see the Leonida interactive map .",
+   "image": "https://assets-prd.ignimgs.com/2026/11/30/mount-kalaga-national-park-02-1796042352453.jpg",
+   "ts": 1796048762.9621215,
+   "msg": 767
+  },
+  "1ace5fcf98df": {
+   "url": "https://www.eurogamer.net/grand-theft-auto-6-xbox-first-mythic-achivement-unlocked",
+   "source": "Eurogamer",
+   "title": "GTA 6 players on Xbox Series X/S are already 100 percenting Rockstar's massive game and unlocking its 55 achievements, just nine days after release",
+   "summary": "Grand Theft Auto 6 officially released for PlayStation 5 and Xbox Series X/S on 19th November. Just nine days later, one dedicated Xbox player has managed to unlock all 55 in-game achievements, also becoming the first person to earn GTA 6's Mythic Achievement. Read more",
+   "content": "",
+   "image": "https://assetsio.gnwcdn.com/GTA6_5nov-(21).jpg?width=690&quality=85&format=jpg&auto=webp",
+   "ts": 1796048921.7765934,
+   "msg": 768
+  },
+  "f97240435fb4": {
+   "url": "https://www.eurogamer.net/milki-delivery-now-playing",
+   "source": "Eurogamer",
+   "title": "Milki Delivery captures the quiet magic of a good bicycle and a close community",
+   "summary": "A sound has repeated for the past decade. A series of clicks, smooth enough to be a continuous beat; the pleasing rhythm that accompanies coasting on a good bicycle. In reality, the noise comes from the bicycle's hub and the better the bike, the more pawls and ratchet teeth it has and, with it, a more satisfying buzz. In my memory, it's the white noise reverberating beneath hundreds of journeys: gently rattling my body as sun bakes the asphalt; joining with the steady applause of summer showers; even audible above the rumble of cars passing a little too close . Read more",
+   "content": "",
+   "image": "https://assetsio.gnwcdn.com/milki-delivery-header2.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "ts": 1796048923.4172819,
+   "msg": 769
+  },
+  "0661a6945098": {
+   "url": "https://www.gematsu.com/2026/11/jurassic-world-evolution-3-dlc-sanctuary-expansion-announced",
+   "source": "Gematsu",
+   "title": "Jurassic World Evolution 3 DLC ‘Sanctuary Expansion’ announced",
+   "summary": "Frontier Developments have announced Jurassic World Evolution 3 downloadable content “Sanctuary Expansion.” It will launch …",
+   "content": "Frontier Developments have announced Jurassic World Evolution 3 downloadable content “Sanctuary Expansion.” It will launch … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/11/Jurassic-World-3-Sanctuary-Expansion_11-30-26.jpg",
+   "ts": 1796048925.1184504,
+   "msg": 770
   }
  },
- "updated_at": "2026-11-30T13:03:02Z"
+ "updated_at": "2026-11-30T14:32:41Z"
 }
