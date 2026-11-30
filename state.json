@@ -542,7 +542,10 @@
   "a3de49ae150f": 1796010993.0228853,
   "72e38afd9014": 1796010993.0229146,
   "6d1637d00f23": 1796015175.4929245,
-  "f8c10b4bb980": 1796026269.76192
+  "f8c10b4bb980": 1796026269.76192,
+  "69022f89f6a6": 1796031831.1759536,
+  "0ad6e44070e5": 1796031934.4019072,
+  "cfb155403107": 1796031935.9830089
  },
  "sent": [
   {
@@ -2785,6 +2788,24 @@
    "game": "Mortal Kombat",
    "event": "mortal kombat creators raiden charity fundraiser",
    "msg": 752
+  },
+  {
+   "id": "0ad6e44070e5",
+   "ts": 1796031934.782884,
+   "source": "IGN",
+   "title": "Bethesda Says 'Nobody's Forcing Anybody to Build Anything They Don't Want to' Amid Focus on Major Franchises Like Fallout",
+   "game": "Fallout",
+   "event": "bethesda comments on studio developer freedom",
+   "msg": 753
+  },
+  {
+   "id": "cfb155403107",
+   "ts": 1796031936.4153094,
+   "source": "Eurogamer",
+   "title": "PC players missing out on GTA 6 flock to Red Dead Redemption 2 on Steam, pushing it to its highest concurrent player-count ever",
+   "game": "Red Dead Redemption 2",
+   "event": "red dead redemption 2 breaks steam player record",
+   "msg": 754
   }
  ],
  "pending": {
@@ -5062,7 +5083,27 @@
    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/raiden-with-mk.png",
    "ts": 1796026270.2709339,
    "msg": 752
+  },
+  "0ad6e44070e5": {
+   "url": "https://www.ign.com/articles/bethesda-says-nobodys-forcing-anybody-to-build-anything-they-dont-want-to-amid-focus-on-major-franchises-like-fallout",
+   "source": "IGN",
+   "title": "Bethesda Says 'Nobody's Forcing Anybody to Build Anything They Don't Want to' Amid Focus on Major Franchises Like Fallout",
+   "summary": "Bethesda Softworks has declared \"nobody's forcing anybody to build anything they don't want to build\" after the studio promised to deliver a range of new Fallout games earlier this year.",
+   "content": "Bethesda Softworks has declared \"nobody's forcing anybody to build anything they don't want to build\" after the studio promised to deliver a range of new Fallout games earlier this year. Company president Jill Braff touched on its fresh strategy to focus on major franchises during a conversation with The Washington Post . Her comments on the matter follow confirmation that Fallout 5, a new Fallout game from Obsidian Entertainment, and Fallout 3 and New Vegas remasters were all in development back in July. While news of new Fallout games was sure to please the post-apocalyptic series' army of fans, some saw the new roadmap as a sign that Bethesda was steering away from more unique experiences. Worse yet, after Bloomberg reported that Obsidian had canceled Avowed 2 to accommodate the new strategy, the fear was that developers were being guided away from the games they were truly interested in. Today, while also confirming that Microsoft's ZeniMax Media is now working under the name 'Bethesda Softworks,' Braff assured players that \"nobody's forcing anybody to build anything they don't want to build.\" \"It's not about volume,\" she elaborated. \"It's about quality and a steady pace so that we do have steady revenue, steady player involvement.\" Bethesda's core Game Studios team isn't the only wing leaning harder into its biggest franchises. Following a separate Bloomberg report, which said the studio had shifted its focus to series like The Elder Scrolls, Doom, Quake, and Wolfenstein, the company's MachineGames confirmed that Wolfenstein 3 was officially in development . An Elder Scrolls 6: Sentinel update – the first notable news for the new installment in years – arrived around that same time. At the time of this piece's publication, we've only gotten a taste of what this new approach entails, but it's clear major changes are happening behind the scenes at Microsoft. As sweeping layoffs have continued to rock thousands throughout 2026, developers from across Xbox Game Studios were reportedly being guided to speed up development on other key properties like Halo . IGN reported that Bethesda had begun to implement the new strategy in July , telling staff that it would be focusing on its \"strongest franchises\" for the foreseeable future. While Bethesda opens the Fallout game floodgates, work on the third season of its TV show remains underway. For a better look at everything going on inside the company, click here . You can also click here to see everything studio boss Todd Howard has said about Fallout 5 .",
+   "image": "https://assets-prd.ignimgs.com/2024/04/15/fallout-new-vegas-season-2-thumb-1713210577643.jpg",
+   "ts": 1796031934.7828891,
+   "msg": 753
+  },
+  "cfb155403107": {
+   "url": "https://www.eurogamer.net/red-dead-redemption-2-steam-peak-concurrent-record-grand-theft-auto-6",
+   "source": "Eurogamer",
+   "title": "PC players missing out on GTA 6 flock to Red Dead Redemption 2 on Steam, pushing it to its highest concurrent player-count ever",
+   "summary": "The focus might be on Grand Theft Auto 6 at the moment, but Red Dead Redemption 2 just broke its all-time peak concurrent player record on Steam. Read more",
+   "content": "",
+   "image": "https://assetsio.gnwcdn.com/rdr2476298253_epic_games_wishlist_rdr2_2560x1440_v01_2560x1440_2a9ebe1f7ee202102555be202d5632ec.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "ts": 1796031936.4153144,
+   "msg": 754
   }
  },
- "updated_at": "2026-11-30T08:15:06Z"
+ "updated_at": "2026-11-30T09:49:32Z"
 }
