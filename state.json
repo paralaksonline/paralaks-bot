@@ -570,7 +570,22 @@
   "f29d6ae1e0a4": 1796048921.2065246,
   "1ace5fcf98df": 1796048921.206557,
   "f97240435fb4": 1796048922.976692,
-  "0661a6945098": 1796048924.6173627
+  "0661a6945098": 1796048924.6173627,
+  "447d61172f2c": 1796052959.1909976,
+  "1761b6dda38c": 1796052959.1909976,
+  "9061d5284415": 1796052959.1909976,
+  "1ba1b2a1ae69": 1796053100.7306654,
+  "c8ea1289d8ff": 1796053102.4565046,
+  "fb7a9e9582e3": 1796053104.1385093,
+  "b98fd9eacd45": 1796053105.8502784,
+  "b9b9b9218034": 1796053107.5379064,
+  "07d38ec2c3a3": 1796053107.5379767,
+  "68e2048d4738": 1796053109.2948594,
+  "d26f985d4aa8": 1796053109.2949295,
+  "6e3df393896c": 1796053299.0604143,
+  "36a5d4cca326": 1796053299.0604496,
+  "dcfb97f8f306": 1796053299.060458,
+  "88643315c6cc": 1796053299.060464
  },
  "sent": [
   {
@@ -2975,6 +2990,60 @@
    "game": "Jurassic World Evolution 3",
    "event": "jurassic world evolution 3 sanctuary expansion dlc announced",
    "msg": 770
+  },
+  {
+   "id": "1ba1b2a1ae69",
+   "ts": 1796053101.2563486,
+   "source": "IGN",
+   "title": "Metroid Prime 4: Beyond Drops to $30 on Switch 2 for Cyber Monday",
+   "game": "Metroid Prime 4: Beyond",
+   "event": "metroid prime 4 beyond discounted for cyber monday",
+   "msg": 771
+  },
+  {
+   "id": "c8ea1289d8ff",
+   "ts": 1796053102.9383824,
+   "source": "VGC",
+   "title": "Fanatical’s latest Build Your Own Killer Bundle lets you pick and choose from 30 games for as low as $0.95 per title",
+   "game": "",
+   "event": "fanatical build your own killer bundle announced",
+   "msg": 772
+  },
+  {
+   "id": "fb7a9e9582e3",
+   "ts": 1796053104.6501863,
+   "source": "Eurogamer",
+   "title": "Stranger Than Heaven boss says the game's controversial fighting controls are \"common sense\", despite how unusual they are",
+   "game": "Stranger Than Heaven",
+   "event": "stranger than heaven boss defends controversial fighting controls",
+   "msg": 773
+  },
+  {
+   "id": "b98fd9eacd45",
+   "ts": 1796053106.337773,
+   "source": "IGN",
+   "title": "Dragon Quest Monsters: The Withered World Review",
+   "game": "Dragon Quest Monsters: The Withered World",
+   "event": "dragon quest monsters the withered world review published",
+   "msg": 774
+  },
+  {
+   "id": "07d38ec2c3a3",
+   "ts": 1796053108.0947456,
+   "source": "Polygon",
+   "title": "Fortnite Infinite Officially Announced with Massive Changes Teased",
+   "game": "Fortnite",
+   "event": "fortnite infinite officially announced with massive changes",
+   "msg": 775
+  },
+  {
+   "id": "88643315c6cc",
+   "ts": 1796053299.583161,
+   "source": "Polygon",
+   "title": "Pokémon Winds and Waves Officially Reveals New Look at Gen 10 Starters",
+   "game": "Pokémon Winds and Waves",
+   "event": "pokemon winds and waves reveals gen 10 starters",
+   "msg": 776
   }
  ],
  "pending": {
@@ -5432,7 +5501,67 @@
    "image": "https://www.gematsu.com/wp-content/uploads/2026/11/Jurassic-World-3-Sanctuary-Expansion_11-30-26.jpg",
    "ts": 1796048925.1184504,
    "msg": 770
+  },
+  "1ba1b2a1ae69": {
+   "url": "https://www.ign.com/articles/metroid-prime-4-beyond-drops-to-30-on-switch-2-for-cyber-monday",
+   "source": "IGN",
+   "title": "Metroid Prime 4: Beyond Drops to $30 on Switch 2 for Cyber Monday",
+   "summary": "Metroid Prime 4: Beyond is down to $29.50 on Switch 2 in the Cyber Monday sales. But, we expect this deal to sell out fast.",
+   "content": "Walmart has Metroid Prime 4: Beyond for Nintendo Switch 2 for just $29.50 , and this is one of those deals I'd strongly recommend jumping on sooner rather than later. This is a digital code, delivered directly to your email, so you won't have to wait around for a physical copy to arrive in the post. At less than $30, it's also a pretty fantastic opportunity to pick up one of Nintendo's biggest recent releases for a fraction of its usual price. Last time we saw digital Nintendo Switch and Switch 2 games discounted this heavily , stock disappeared incredibly quickly. These sorts of offers have become something of a rarity, particularly when it comes to newer Nintendo releases, so I wouldn't expect this particular Walmart deal to hang around for very long. If you've been holding off on picking up Metroid Prime 4: Beyond, this is probably one of the best opportunities you're going to get at such a low price point. I cannot reiterate enough how much of a great deal this is. Now you might be wondering how a digital code could sell out? Well, tell that to the Donkey Kong Bananza, Kirby Air Riders, and Super Mario Jamboree deals last week. All down to $30, all selling out super fast. It seemed like Walmart either made an error, or there's a hidden \"limited\" number of codes they will sell at this price as part of the sale. Missed Out? Here's Your Backup Option If Walmart's digital codes sell out before you get a chance to grab one, don't panic just yet. You can also pick up Metroid Prime 4: Beyond for a little more through Woot's Cyber Monday sale . Woot is owned by Amazon, and its sales are often a decent place to look for discounted games and hardware when the bigger retailers have run out of stock. It's not quite as good as Walmart's $29.50 offer, naturally, but it's worth keeping in your back pocket if the cheaper digital code disappears. I'd still make Walmart your first port of call, though. At this price, I wouldn't be surprised if it sells out sooner rather than later. For more Nintendo deals, check out my top picks for the best Switch 2 Cyber Monday deals . Follow IGN's Black Friday Coverage The IGN Deals team has over 30 years of combined experience finding the best discounts and preorders available online. If you want the latest updates from our trusted team, here’s how to follow our coverage: Sign up for our IGN Deals Newsletter Set IGN as a preferred source in Google Follow us on social media IGN Deals on X IGN Deals on Instagram IGN Deals on Facebook IGN Deals on TikTok",
+   "image": "https://assets-prd.ignimgs.com/2026/06/23/metroid-prime-4-ign-prime-day-deal-4-1782216788899.png",
+   "ts": 1796053101.2563553,
+   "msg": 771
+  },
+  "c8ea1289d8ff": {
+   "url": "https://www.videogameschronicle.com/news/fanaticals-latest-build-your-own-killer-bundle-lets-you-pick-and-choose-from-30-games-for-as-low-as-0-95-per-title/",
+   "source": "VGC",
+   "title": "Fanatical’s latest Build Your Own Killer Bundle lets you pick and choose from 30 games for as low as $0.95 per title",
+   "summary": "Games include TMNT Splintered Fate, LOTR Return to Moria and Speedball",
+   "content": "Games include TMNT Splintered Fate, LOTR Return to Moria and Speedball… Source",
+   "image": "https://www.videogameschronicle.com/files/2026/11/af4335c6-64d5-4e0a-a1f1-1373e41a8239.jpeg",
+   "ts": 1796053102.9383874,
+   "msg": 772
+  },
+  "fb7a9e9582e3": {
+   "url": "https://www.eurogamer.net/stranger-than-heaven-unusual-controls-rgg-studio-explantion",
+   "source": "Eurogamer",
+   "title": "Stranger Than Heaven boss says the game's controversial fighting controls are \"common sense\", despite how unusual they are",
+   "summary": "Stranger Than Heaven, the next game from Yakuza and Like a Dragon developer RGG Studio, has a particularly unusual control set-up for its brawling - here, individual limbs are mapped to a controller's shoulder buttons - and executive director Masayoshi Yokoyama has explained why. Read more",
+   "content": "",
+   "image": "https://assetsio.gnwcdn.com/Stranger-Than-Heaven-Preview-3.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "ts": 1796053104.6501899,
+   "msg": 773
+  },
+  "b98fd9eacd45": {
+   "url": "https://www.ign.com/articles/dragon-quest-monsters-the-withered-world-review",
+   "source": "IGN",
+   "title": "Dragon Quest Monsters: The Withered World Review",
+   "summary": "Dragon Quest Monsters: The Withered World's story leaves much to be desired, but its deep and customizable monster-wrangling system and rewarding fights means it's ultimately a compelling monster tamer.",
+   "content": "In the early days of the monster-taming craze of the '90s, I watched what felt like every company around try its hand at the formula to get their slice of the pie. Square Enix, or just Enix at the time, merged the world of its already popular Dragon Quest/Warrior RPG series with monster taming through its Dragon Quest Monsters spin-offs. Now, more than 25 years after that original Game Boy Color game, the series continues with Dragon Quest Monsters: The Withered World, and it has sunk its slimy, smiley claws deep into me. Even with its odd rough bits here and there, it delivers a level of customization and tweaking for your squad of monsters rarely seen, making it stand out among its peers. In The Withered World, you play as either Bianca or Nera, young girls who arrive in a strange world after a mysterious bridge of light appears in their rooms, with both seeking a magical cure that will help their ailing fathers. For longtime fans of the RPG series, these two should be familiar, as both of them (and Nera’s sister Debora, who tags along) are heroines in Dragon Quest V. Here, though, they are rambunctious youngsters just trying to save their dads and, in the process, the foreign world they find themselves in. At the start, you are able to pick who you begin playing as, with both having slight differences. Bianca favors Dragon, Beast, and Undead monsters and occasionally helps heal or buff the strength of your party, while Nera prefers Slimes, Nature, and Material monsters and helps revive or restore MP to the party. You eventually can switch between the two, but even by the end of the game, I could barely tell what benefits their favored monsters really gave you. The story of The Withered World was the weakest and most underwhelming aspect, however. After a quick quiz to determine your starting monster, you're employed by the king to handle the menacing dark crystals that have tainted the world's monsters and inhabitants. Turns out the best person for the job happens to be children who recently gained the power to tame—or wrangle, in this case—wild monsters. Who needs armed soldiers when you have a couple of girls with smiley blue monsters? Over the course of the next 25-ish hours, you discover more about the two guardians of this world, the Archangels—err, I mean “ArchEAGLES”—Lucifus and Michelos, one of whom has been corrupted (I’ll let you guess who.) The story flow is largely repetitive – you go through a new land, with a dungeon at the end you need to fight through, a boss to defeat, and then the next tier of Monster Arena to complete before being granted access to the next area. Rinse and repeat without much deviation in formula. The end result isn’t particularly notable either, with some questions—such as the nature of the corrupting force—left unanswered. Occasionally, a special Joint Battle will occur, a new type of battle in The Withered World that brings multiple teams of monsters together to take on a giant monster. These spiced things up but were woefully uncommon and underutilized. The story of The Withered World was the weakest and most underwhelming aspect. The oddly biblical aspects are starkly contrasted by the tone of the people you meet and enemies you face. You have grannies who run a fan club using terms like “stan” and phrases like “I can’t even,” or an influencer type who needs your help clearing meteocite at the “best selfie backdrop” in the fruit-and-vegetable-themed Lushland, with its boss who calls you “mid.” The Monsters spin-offs have always taken a few more liberties than the mainline games – heck, Dragon Quest Monsters: Joker on Nintendo DS had you get around to the various islands riding a jet ski, but I think contemporary phrases and dialogue clash in a way that's rather cringeworthy. All of this, though, plays second slime to the real stars of Dragon Quest Monsters: The Withered World – its monsters and raising them. For those who may not be familiar with the Dragon Quest Monster series, your",
+   "image": "https://assets-prd.ignimgs.com/2026/11/27/dragon-quest-monsters-the-withered-world-blogroll-1795755438093.jpg",
+   "ts": 1796053106.3377798,
+   "msg": 774
+  },
+  "07d38ec2c3a3": {
+   "url": "https://www.polygon.com/fortnite-infinite-season-1-announcement-reveal/",
+   "source": "Polygon",
+   "title": "Fortnite Infinite Officially Announced with Massive Changes Teased",
+   "summary": "Epic Games has officially announced Fortnite Infinite, a new beginning for the Battle Royale.",
+   "content": "Fortnite Chapter 7 comes to an end with the Out of Time live event on Saturday . The Mega Chest will open, and Captain X's identity will be revealed, thus concluding the Fortnite Treasure Hunters storyline. Epic Games has been teasing Out of Time as the biggest event in history, and now it's clear. This isn't just a new chapter that's coming; it's a whole different game: Fortnite Infinite .",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/fortnite-infinite.jpg",
+   "ts": 1796053108.0947504,
+   "msg": 775
+  },
+  "88643315c6cc": {
+   "url": "https://www.polygon.com/pokemon-winds-waves-starters-new-look-evergreen-music-video/",
+   "source": "Polygon",
+   "title": "Pokémon Winds and Waves Officially Reveals New Look at Gen 10 Starters",
+   "summary": "The new Pokémon music video \"Evergreen\" shared a new look at Winds and Wave starters, who will debut in generation 10 next year.",
+   "content": "The Pokémon Company released a new music video called \"Evergreen\" by the band Official Hige Dandism on Monday, the culmination of a countdown that began in October. The music video is heartwarming and the song a bop, but, more importantly, it ends with a new look at the starters for next year's Pokémon Winds and Waves . Their cuteness knows no bounds.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/pokemon-winds-and-waves.png",
+   "ts": 1796053299.5831645,
+   "msg": 776
   }
  },
- "updated_at": "2026-11-30T14:32:41Z"
+ "updated_at": "2026-11-30T15:45:35Z"
 }
