@@ -606,7 +606,14 @@
   "15aa5c63a8dc": 1796063764.3048563,
   "b7425aa682b5": 1796063764.3048873,
   "6a0bf545f717": 1796063766.0984592,
-  "f1979c839e47": 1796063766.0985281
+  "f1979c839e47": 1796063766.0985281,
+  "6766272e2dcb": 1796067769.0637946,
+  "dac49b5e223f": 1796067769.0637946,
+  "ad0ce1f12bc0": 1796067783.5987248,
+  "4a94a8edb0da": 1796067785.324751,
+  "ccb1a0e2540b": 1796067785.3248684,
+  "4e3e6e343ef1": 1796067785.3248765,
+  "d05c36030999": 1796067787.0274215
  },
  "sent": [
   {
@@ -3191,6 +3198,33 @@
    "game": "GTA 6",
    "event": "gta 6 mushroom trip secret mission stamina boost guide",
    "msg": 790
+  },
+  {
+   "id": "ad0ce1f12bc0",
+   "ts": 1796067784.124601,
+   "source": "IGN",
+   "title": "Rockstar Kills GTA 6 Xbox 60fps Glitch With Latest Patch",
+   "game": "Grand Theft Auto VI",
+   "event": "gta 6 xbox 60fps glitch patched",
+   "msg": 791
+  },
+  {
+   "id": "4e3e6e343ef1",
+   "ts": 1796067785.8272228,
+   "source": "Polygon",
+   "title": "Sorry, GTA 6 Will Never Be a Great RPG",
+   "game": "Grand Theft Auto VI",
+   "event": "gta 6 rpg mechanics open world commentary",
+   "msg": 792
+  },
+  {
+   "id": "d05c36030999",
+   "ts": 1796067787.5113626,
+   "source": "Gematsu",
+   "title": "Phantom Blade Zero “new gameplay content” in development",
+   "game": "Phantom Blade Zero",
+   "event": "phantom blade zero new gameplay content in development",
+   "msg": 793
   }
  ],
  "pending": {
@@ -5848,7 +5882,37 @@
    "image": "https://www.videogameschronicle.com/files/2026/11/gta-6-mushroom-trip-secret-mission-5.jpg",
    "ts": 1796063766.8228183,
    "msg": 790
+  },
+  "ad0ce1f12bc0": {
+   "url": "https://www.ign.com/articles/rockstar-kills-gta-6-xbox-60fps-glitch-with-latest-patch",
+   "source": "IGN",
+   "title": "Rockstar Kills GTA 6 Xbox 60fps Glitch With Latest Patch",
+   "summary": "Shortly after launch, GTA 6 players found a glitch that unlocks the game's framerate on Xbox Series X, but Rockstar has now patched it out of the game.",
+   "content": "Shortly after launch, GTA 6 players found a glitch that unlocks the game's framerate on Xbox Series X, but Rockstar has now patched it out of the game. Rockstar addressed the fix in the patch notes for GTA 6 update 01.003.000 , writing: \"Fixed an issue that resulted in incorrect framerate on Xbox Series X and S consoles after resuming the game.\" The way the glitch worked was booting the game when your Xbox was set to a 60Hz output, returning to the home page, swapping the console to 120Hz mode, launching another game, and then using Quick Resume to boot GTA 6 with an unlocked framerate. But, while that glitch made it theoretically possible to play GTA 6 at 60 fps, the game was only really able to hit that number when you were in the middle of the water and looking straight up at the sky. The rest of the time, GTA 6 peaked at around 40 fps, with the same performance dips in particularly busy sections of the world. GTA 6's performance has been a hot-button topic since the game launched targeting 30 fps on all consoles, including the PS5 Pro. And while this 60 fps glitch offered glimmer of hope that a higher framerate version of GTA 6 was possible, at the end of the day it just made it clear that 60 fps wasn't possible on current-generation consoles. Rockstar recently said that despite its slightly more powerful CPU, the PS5 Pro just isn't powerful enough to run GTA 6's complex simulations at 60 fps. Instead, anyone hoping to play the game at a higher framerate will likely have to wait until either the PC port comes out or the inevitable next-gen ports for the PS6 and whatever Xbox ends up calling Project Helix. But, the PC version may come out a bit earlier than previous Rockstar PC ports. Ahead of GTA 6's launch, former Rockstar technical director Obbe Vermeij told Rock Paper Shotgun that Rockstar may port the game to PC earlier than anticipated due to AI recompilations and ports. And while the company hasn't confirmed that approach, Take-Two is working to fight a wave of AI-accelerated GTA 6 PC ports that keep popping up across the internet, including one from a 15-year-old hobbyist. We’ve got the Official Grand Theft Auto 6 guide here on IGN, complete with comprehensive walkthroughs up to Chapter 5 , guides for the Optional Missions and Illegal Operations you’ll find in Leonida, and much more. Just getting started in Chapter 1 ? Check out our Beginner's Guide - 67 Tips and Tricks , and make a note of the Best Free Weapons to Find Early . If you're already driving all around Leonida and want to know everything there is to find and do, see the Leonida interactive map .",
+   "image": "https://assets-prd.ignimgs.com/2026/11/30/gtavi-18-1796059994242.jpg",
+   "ts": 1796067784.1246095,
+   "msg": 791
+  },
+  "4e3e6e343ef1": {
+   "url": "https://www.polygon.com/gta-6-no-crime-treasure-hunting/",
+   "source": "Polygon",
+   "title": "Sorry, GTA 6 Will Never Be a Great RPG",
+   "summary": "GTA 6 may feature a huge open world, but it still forces players into a life of crime, even when alternatives exist.",
+   "content": "Grand Theft Auto 6 was already the game of the decade before it even launched. Rockstar Games promised the game’s world would feature a never-before-seen level of depth and detail, and as the millions of players who have visited Leonida during the past week can say, the developer delivered.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/gta-6-jason-and-lucia-2.jpg",
+   "ts": 1796067785.8272266,
+   "msg": 792
+  },
+  "d05c36030999": {
+   "url": "https://www.gematsu.com/2026/11/phantom-blade-zero-new-gameplay-content-in-development",
+   "source": "Gematsu",
+   "title": "Phantom Blade Zero “new gameplay content” in development",
+   "summary": "“New gameplay content” for Phantom Blade Zero is currently in development, S-GAME announced in a …",
+   "content": "“New gameplay content” for Phantom Blade Zero is currently in development, S-GAME announced in a … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/11/Phantom-Blade-Zero_11-30-26.jpg",
+   "ts": 1796067787.511366,
+   "msg": 793
   }
  },
- "updated_at": "2026-11-30T18:40:03Z"
+ "updated_at": "2026-11-30T19:47:04Z"
 }
