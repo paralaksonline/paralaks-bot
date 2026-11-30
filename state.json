@@ -546,7 +546,13 @@
   "69022f89f6a6": 1796031831.1759536,
   "0ad6e44070e5": 1796031934.4019072,
   "cfb155403107": 1796031935.9830089,
-  "edefb30fe094": 1796036311.2776089
+  "edefb30fe094": 1796036311.2776089,
+  "dee1c9f6d808": 1796039511.8343673,
+  "8f2e64130dfd": 1796039519.800836,
+  "7a4f0a5e34f8": 1796039521.420497,
+  "86f02df4778c": 1796039523.045274,
+  "d73d417aeb1b": 1796039523.045338,
+  "4add0997d8bd": 1796039523.0453434
  },
  "sent": [
   {
@@ -2807,6 +2813,33 @@
    "game": "Red Dead Redemption 2",
    "event": "red dead redemption 2 breaks steam player record",
    "msg": 754
+  },
+  {
+   "id": "8f2e64130dfd",
+   "ts": 1796039520.2203934,
+   "source": "Polygon",
+   "title": "Fortnite Event Teaser Might Officially Give Away Captain X's True Identity",
+   "game": "Fortnite",
+   "event": "fortnite live event teaser captain x identity",
+   "msg": 755
+  },
+  {
+   "id": "7a4f0a5e34f8",
+   "ts": 1796039521.8451772,
+   "source": "IGN",
+   "title": "GTA 6 Update 01.003.000 Rolling Out Now — No Patch Notes Yet",
+   "game": "Grand Theft Auto VI",
+   "event": "gta 6 update 01.003.000 released",
+   "msg": 756
+  },
+  {
+   "id": "4add0997d8bd",
+   "ts": 1796039523.4843664,
+   "source": "VGC",
+   "title": "Metro closes GameCentral after 16 years of coverage",
+   "game": "",
+   "event": "metro closes gamecentral games journalism",
+   "msg": 757
   }
  ],
  "pending": {
@@ -5104,7 +5137,37 @@
    "image": "https://assetsio.gnwcdn.com/rdr2476298253_epic_games_wishlist_rdr2_2560x1440_v01_2560x1440_2a9ebe1f7ee202102555be202d5632ec.jpg?width=690&quality=85&format=jpg&auto=webp",
    "ts": 1796031936.4153144,
    "msg": 754
+  },
+  "8f2e64130dfd": {
+   "url": "https://www.polygon.com/fortnite-event-captain-x-teaser-toronto-drake/",
+   "source": "Polygon",
+   "title": "Fortnite Event Teaser Might Officially Give Away Captain X's True Identity",
+   "summary": "Epic Games put a billboard in Toronto to promote the upcoming Fortnite live event, but it may have just unveiled Captain X's true self.",
+   "content": "The build-up to Dec. 5 has been unlike anything the Fortnite community has seen. Fans all over the world have been eagerly awaiting this day, not only because it marks the start of a new chapter in Fortnite or because Pirate Shop Access token odds will be at an all-time high, but also because the identity of Captain X, the mysterious antagonist in Fortnite Treasure Hunters, will finally be revealed with a spectacular end-of-season live event.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/captain-x-fortnite-teaser.jpg",
+   "ts": 1796039520.2203956,
+   "msg": 755
+  },
+  "7a4f0a5e34f8": {
+   "url": "https://www.ign.com/articles/gta-6-update-01003000-out-now-patch-notes",
+   "source": "IGN",
+   "title": "GTA 6 Update 01.003.000 Rolling Out Now — No Patch Notes Yet",
+   "summary": "GTA 6’s second post-launch update, 01.003.000, is rolling out now, although Rockstar has yet to release patch notes.",
+   "content": "GTA 6’s second post-launch update is rolling out now, although Rockstar has yet to release patch notes. Update 01.003.000, which weighs in at 1.178GB, is being made available to download. It follows hot on the heels of GTA 6’s first post-launch update , 01.002.002, which made a short number of fixes, including to weather not changing for extended periods. We expect Rockstar to post the patch notes for this latest patch later today, and we’ll update the article here when the studio does so. Some players have said that the GTA 6 visuals were “downgraded” with the release of the latest patch, although there’s no firm evidence for it. There are lots of other claims catching on across social media, including consoles reportedly struggling to cope with the game, varied weather effects continuing to fail to kick in , and the odd bug here and there. It will be interesting to see if the patch addresses any of these apparent issues, if at all. And there remains the ongoing issue with security, where Rockstar Games and parent company Take-Two face an uphill battle against vibecoded PC ports , some of which are reportedly nearing release. There are also concerns around the security of the PS5 itself, in terms of a jailbreak potentially being made available for the firmware GTA 6 requires to run. Either way, we’ll have the patch notes ready for you as soon as they’re available. While you wait to find out, check out Rockstar’s explanation for why darts didn’t make it into GTA 6 , why Jason has such a lowkey personality , and much more. We’ve got the Official Grand Theft Auto 6 guide here on IGN, complete with comprehensive walkthroughs up to Chapter 5 , guides for the Optional Missions and Illegal Operations you’ll find in Leonida, and much more. Just getting started in Chapter 1 ? Check out our Beginner's Guide - 67 Tips and Tricks , and make a note of the Best Free Weapons to Find Early . If you're already driving all around Leonida and want to know everything there is to find and do, see the Leonida interactive map .",
+   "image": "https://assets-prd.ignimgs.com/2026/11/30/gtavi-41-1796034610933.jpg",
+   "ts": 1796039521.8451798,
+   "msg": 756
+  },
+  "4add0997d8bd": {
+   "url": "https://www.videogameschronicle.com/news/metro-closes-gamecentral-after-16-years-of-coverage/",
+   "source": "VGC",
+   "title": "Metro closes GameCentral after 16 years of coverage",
+   "summary": "Metro's games closure is the latest example of the games media being downsized",
+   "content": "Metro's games closure is the latest example of the games media being downsized… Source",
+   "image": "https://www.videogameschronicle.com/files/2026/11/metro-gamecentra.jpg",
+   "ts": 1796039523.484369,
+   "msg": 757
   }
  },
- "updated_at": "2026-11-30T11:02:26Z"
+ "updated_at": "2026-11-30T11:55:59Z"
 }
