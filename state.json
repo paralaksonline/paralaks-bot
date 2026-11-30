@@ -602,7 +602,11 @@
   "c069ac34b7ee": 1796060373.3527384,
   "7c2a205ab41b": 1796060375.1411233,
   "eaded063cfe7": 1796060376.9181592,
-  "64b334e47c4a": 1796060378.6847365
+  "64b334e47c4a": 1796060378.6847365,
+  "15aa5c63a8dc": 1796063764.3048563,
+  "b7425aa682b5": 1796063764.3048873,
+  "6a0bf545f717": 1796063766.0984592,
+  "f1979c839e47": 1796063766.0985281
  },
  "sent": [
   {
@@ -3169,6 +3173,24 @@
    "game": "",
    "event": "the game awards announces 2026 goty nominees",
    "msg": 788
+  },
+  {
+   "id": "b7425aa682b5",
+   "ts": 1796063764.8983512,
+   "source": "Eurogamer",
+   "title": "Arc Raiders PvE returns as a permanent map condition in December, after 86% of surveyed players asked for it to stay",
+   "game": "Arc Raiders",
+   "event": "arc raiders adds permanent pve map condition in december",
+   "msg": 789
+  },
+  {
+   "id": "f1979c839e47",
+   "ts": 1796063766.8228133,
+   "source": "VGC",
+   "title": "GTA 6 Mushroom Trip: Find the secret mission and get a permanent Stamina boost",
+   "game": "GTA 6",
+   "event": "gta 6 mushroom trip secret mission stamina boost guide",
+   "msg": 790
   }
  ],
  "pending": {
@@ -5806,7 +5828,27 @@
    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/19487157/bg_primary_hero_desktop.jpg",
    "ts": 1796060377.4846022,
    "msg": 788
+  },
+  "b7425aa682b5": {
+   "url": "https://www.eurogamer.net/arc-raiders-pve-returns-permanent-map",
+   "source": "Eurogamer",
+   "title": "Arc Raiders PvE returns as a permanent map condition in December, after 86% of surveyed players asked for it to stay",
+   "summary": "Embark Studios' famously PvPvE extraction shooter Arc Raiders is adding a permanent PvE map condition next month, after the vast majority of surveyed players asked for a less aggressive way to play the game. Read more",
+   "content": "",
+   "image": "https://assetsio.gnwcdn.com/arc-raiders-headline.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "ts": 1796063764.8983643,
+   "msg": 789
+  },
+  "f1979c839e47": {
+   "url": "https://www.videogameschronicle.com/guide/gta-6-mushroom-trip-secret-mission/",
+   "source": "VGC",
+   "title": "GTA 6 Mushroom Trip: Find the secret mission and get a permanent Stamina boost",
+   "summary": "Learn how to complete the obstacle course, pull the lever and unlock the Stamina boost and secret tattoo.",
+   "content": "Learn how to complete the obstacle course, pull the lever and unlock the Stamina boost and secret tattoo. Source",
+   "image": "https://www.videogameschronicle.com/files/2026/11/gta-6-mushroom-trip-secret-mission-5.jpg",
+   "ts": 1796063766.8228183,
+   "msg": 790
   }
  },
- "updated_at": "2026-11-30T17:43:33Z"
+ "updated_at": "2026-11-30T18:40:03Z"
 }
