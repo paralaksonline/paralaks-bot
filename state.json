@@ -585,7 +585,15 @@
   "6e3df393896c": 1796053299.0604143,
   "36a5d4cca326": 1796053299.0604496,
   "dcfb97f8f306": 1796053299.060458,
-  "88643315c6cc": 1796053299.060464
+  "88643315c6cc": 1796053299.060464,
+  "92ef032b12c1": 1796056585.3472366,
+  "54ebcd503732": 1796056587.2183764,
+  "51baf54bd069": 1796056588.956691,
+  "4470703ff0b7": 1796056588.956789,
+  "c810f7e962b2": 1796056588.9567983,
+  "76ec93761567": 1796056588.956803,
+  "7046c0412d70": 1796056590.7114575,
+  "3aae63ab2c1b": 1796056592.4529095
  },
  "sent": [
   {
@@ -3044,6 +3052,51 @@
    "game": "Pokémon Winds and Waves",
    "event": "pokemon winds and waves reveals gen 10 starters",
    "msg": 776
+  },
+  {
+   "id": "92ef032b12c1",
+   "ts": 1796056586.0182376,
+   "source": "VGC",
+   "title": "GTA 6: All Randy’s Wish List car locations",
+   "game": "Grand Theft Auto 6",
+   "event": "gta 6 all randys wish list car locations",
+   "msg": 777
+  },
+  {
+   "id": "54ebcd503732",
+   "ts": 1796056587.7565734,
+   "source": "Gematsu",
+   "title": "Devolver Direct: Volvy’s Game Factory set for December 3",
+   "game": "",
+   "event": "devolver direct volvys game factory december 3",
+   "msg": 778
+  },
+  {
+   "id": "76ec93761567",
+   "ts": 1796056589.5113287,
+   "source": "Polygon",
+   "title": "All Port Gellhorn standout vehicles in GTA 6",
+   "game": "Grand Theft Auto 6",
+   "event": "gta 6 all port gellhorn standout vehicles guide",
+   "msg": 779
+  },
+  {
+   "id": "7046c0412d70",
+   "ts": 1796056591.2527976,
+   "source": "Polygon",
+   "title": "It’s the End of an Era for Fallout and Elder Scrolls Publisher Zenimax",
+   "game": "",
+   "event": "zenimax media changes name to bethesda softworks",
+   "msg": 780
+  },
+  {
+   "id": "3aae63ab2c1b",
+   "ts": 1796056593.0307453,
+   "source": "Gematsu",
+   "title": "Attack on Titan 3 demo launches December 1",
+   "game": "Attack on Titan 3",
+   "event": "attack on titan 3 demo launches december 1",
+   "msg": 781
   }
  ],
  "pending": {
@@ -5561,7 +5614,57 @@
    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/pokemon-winds-and-waves.png",
    "ts": 1796053299.5831645,
    "msg": 776
+  },
+  "92ef032b12c1": {
+   "url": "https://www.videogameschronicle.com/guide/gta-6-randys-wish-list-car-locations/",
+   "source": "VGC",
+   "title": "GTA 6: All Randy’s Wish List car locations",
+   "summary": "Where to find every car on Randy's Wish List in Grand Theft Auto 6",
+   "content": "Where to find every car on Randy's Wish List in Grand Theft Auto 6… Source",
+   "image": "https://www.videogameschronicle.com/files/2026/11/Grand-Theft-Auto-VI_20261130123325.jpg",
+   "ts": 1796056586.0182424,
+   "msg": 777
+  },
+  "54ebcd503732": {
+   "url": "https://www.gematsu.com/2026/11/devolver-direct-volvys-game-factory-set-for-december-3",
+   "source": "Gematsu",
+   "title": "Devolver Direct: Volvy’s Game Factory set for December 3",
+   "summary": "Devolver Digital will host Devolver Direct: Volvy’s Game Factory on December 3 at 2:00 p.m. …",
+   "content": "Devolver Digital will host Devolver Direct: Volvy’s Game Factory on December 3 at 2:00 p.m. Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/11/Devolver-Direct-Ann_11-30-26.jpg",
+   "ts": 1796056587.756577,
+   "msg": 778
+  },
+  "76ec93761567": {
+   "url": "https://www.polygon.com/gta-6-standout-vehicles-port-gellhorn-locations-list-grand-theft-auto/",
+   "source": "Polygon",
+   "title": "All Port Gellhorn standout vehicles in GTA 6",
+   "summary": "This is a guide listing where to find all of the standout vehicles in Port Gellhorn in GTA 6.",
+   "content": "There are 31 Port Gellhorn standout vehicles in Grand Theft Auto 6 , ranging from a colorful mobility scooter and multiple unique bicycles to some of the fastest cars in the game, thanks to the nearby racetrack. While this guide focuses on Port Gellhorn, it also includes the surrounding areas of Draper Island, Wild Hog Point, Gellhorn Raceway, and it encroaches very slightly into Frogswater.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/gta-6-standout-vehicles-port-gellhorn-header.jpg",
+   "ts": 1796056589.5113323,
+   "msg": 779
+  },
+  "7046c0412d70": {
+   "url": "https://www.polygon.com/zenimax-bethesda-softworks-name-change-fallout-elder-scrolls/",
+   "source": "Polygon",
+   "title": "It’s the End of an Era for Fallout and Elder Scrolls Publisher Zenimax",
+   "summary": "Fallout and Elder Scrolls publisher ZeniMax officially changes name to Bethesda Softworks under Xbox ownership",
+   "content": "2026 marks the 40th anniversary of Bethesda Softworks , the company behind series such as Fallout and The Elder Scrolls . For most of its existence , Bethesda has been a subsidiary of ZeniMax Media, which was purchased by Xbox in 2021 , creating a nesting doll of corporate names. The one gamers know best, however, is still Bethesda Softworks. To celebrate its 40th anniversary, the company is making one major change to simplify things.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/12/fallouts2tbimage3_3000.jpg",
+   "ts": 1796056591.2528014,
+   "msg": 780
+  },
+  "3aae63ab2c1b": {
+   "url": "https://www.gematsu.com/2026/11/attack-on-titan-3-demo-launches-december-1",
+   "source": "Gematsu",
+   "title": "Attack on Titan 3 demo launches December 1",
+   "summary": "A demo for publisher Koei Tecmo and developer Omega Force’s Attack on Titan 3 will …",
+   "content": "A demo for publisher Koei Tecmo and developer Omega Force’s Attack on Titan 3 will … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/11/Attack-Titan-3-Demo_11-30-26.jpg",
+   "ts": 1796056593.0307481,
+   "msg": 781
   }
  },
- "updated_at": "2026-11-30T15:45:35Z"
+ "updated_at": "2026-11-30T16:40:28Z"
 }
