@@ -533,7 +533,11 @@
   "b4ec57bac0fb": 1795995310.8811994,
   "79a55ed990be": 1795995310.8811994,
   "9cdc835261c2": 1795995315.343183,
-  "dda9e26457cb": 1795998299.9885416
+  "dda9e26457cb": 1795998299.9885416,
+  "4e5e6148301a": 1796003571.4580448,
+  "51d438eae71e": 1796003585.0828965,
+  "e9789eb92acf": 1796003585.0829234,
+  "c0616234380b": 1796003585.0829313
  },
  "sent": [
   {
@@ -2749,6 +2753,15 @@
    "game": "",
    "event": "fanatical black friday sale pc game deals",
    "msg": 749
+  },
+  {
+   "id": "c0616234380b",
+   "ts": 1796003585.406473,
+   "source": "Gematsu",
+   "title": "Seasons of Books and Keys launches January 28, 2027",
+   "game": "Seasons of Books and Keys",
+   "event": "seasons of books and keys release date announced",
+   "msg": 750
   }
  ],
  "pending": {
@@ -4996,7 +5009,17 @@
    "image": "https://assets-prd.ignimgs.com/2026/11/29/fanatical-logo-1795981947834.png",
    "ts": 1795995315.8950262,
    "msg": 749
+  },
+  "c0616234380b": {
+   "url": "https://www.gematsu.com/2026/11/seasons-of-books-and-keys-launches-january-28-2027",
+   "source": "Gematsu",
+   "title": "Seasons of Books and Keys launches January 28, 2027",
+   "summary": "Seasons of Books and Keys, a “drama-like adventure” adaptation of the Honobu Yonezawa mystery novel …",
+   "content": "Seasons of Books and Keys, a “drama-like adventure” adaptation of the Honobu Yonezawa mystery novel … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/11/Seasons-Books-Keys-Date_11-29-26.jpg",
+   "ts": 1796003585.4064765,
+   "msg": 750
   }
  },
- "updated_at": "2026-11-30T00:28:54Z"
+ "updated_at": "2026-11-30T01:57:01Z"
 }
