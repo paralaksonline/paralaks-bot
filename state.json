@@ -756,7 +756,15 @@
   "09265a0fbad7": 1796161208.2228339,
   "ae55ad581ab4": 1796161209.7995234,
   "6a296db24876": 1796161211.3601923,
-  "c1e873caa886": 1796161344.3149111
+  "c1e873caa886": 1796161344.3149111,
+  "e4c87f536706": 1796167232.6944177,
+  "4e0f96e49cef": 1796167262.2498493,
+  "753c2828d0c5": 1796167263.9949024,
+  "b588ca1c6471": 1796167265.7388608,
+  "892a023bec5d": 1796167265.7389379,
+  "73f0d9bb907b": 1796167265.7389472,
+  "abac454c5133": 1796167267.5165257,
+  "c17c77a51dc5": 1796167269.2644026
  },
  "sent": [
   {
@@ -3926,54 +3934,54 @@
    "game": "Grand Theft Auto 6",
    "event": "gta 6 first nonlethal run completed",
    "msg": 855
+  },
+  {
+   "id": "4e0f96e49cef",
+   "ts": 1796167262.7946596,
+   "source": "IGN",
+   "title": "Police Department Reports Drop in Crime-Related Calls Following GTA 6 Release",
+   "game": "Grand Theft Auto VI",
+   "event": "police report drop in crime calls after gta 6 launch",
+   "msg": 856
+  },
+  {
+   "id": "753c2828d0c5",
+   "ts": 1796167264.5387259,
+   "source": "IGN",
+   "title": "Rappers Who Play GTA 6's Real Dimez Throw Party Dedicated to Their Characters",
+   "game": "Grand Theft Auto VI",
+   "event": "real dimez voice actors throw party for gta 6 characters",
+   "msg": 857
+  },
+  {
+   "id": "73f0d9bb907b",
+   "ts": 1796167266.3164115,
+   "source": "IGN",
+   "title": "GTA 6 Is So Realistic That It's Leaving Real-Life Experts in Awe Over Details Like Radio Towers and Rock Formations",
+   "game": "Grand Theft Auto VI",
+   "event": "gta 6 realism impresses real life experts",
+   "msg": 858
+  },
+  {
+   "id": "abac454c5133",
+   "ts": 1796167268.0641735,
+   "source": "IGN",
+   "title": "Four Worlds, One Canvas: Petit Planet, Cartoon Saloon, Story of Seasons, and Terraria Paint Their Ideal Worlds",
+   "game": "",
+   "event": "developers discuss ideal worlds in games feature",
+   "msg": 859
+  },
+  {
+   "id": "c17c77a51dc5",
+   "ts": 1796167269.8051698,
+   "source": "Polygon",
+   "title": "Call of Duty’s DMZ Mode is Finally Giving Fans What They Want",
+   "game": "Call of Duty: Modern Warfare IV",
+   "event": "call of duty dmz mode adds pve lobbies in season 1 reloaded",
+   "msg": 860
   }
  ],
  "pending": {
-  "f43e47a2c2d6": {
-   "url": "https://www.ign.com/articles/crazy-secretive-gta-6-voice-actor-reveals-details-of-rockstars-humongous-nda",
-   "source": "IGN",
-   "title": "'Crazy Secretive' — GTA 6 Voice Actor Reveals Details of Rockstar's 'Humongous' NDA",
-   "summary": "A voice actor who appeared in GTA 6 described the wild non-disclosure agreement she had to sign before working on the game, calling the project “crazy secretive.”",
-   "content": "A voice actor who appeared in GTA 6 described the wild non-disclosure agreement she had to sign before working on the game, calling the project “crazy secretive.” Issa Lopez is a voice actor who plays a radio host on GTA 6’s fictional Cocoteo FM radio station, a Latin channel that plays reggaeton and dembow tracks featuring Spanish-speaking artists from the Caribbean and Latin America. In a November 20 interview with Page Six , Lopez revealed that she recorded her lines for the station as recently as September 2026, and said the NDA she was made to sign before officially performing the part was comparable to the process of purchasing a home or a vehicle. “Have you ever signed papers to buy a house? To buy a car? You know, it’s thick! It was a pretty humongous pack of papers that came with it. But I mean, it’s worth it! And I didn’t have to wait like all these other folks. Some of these folks have been working on this for like 10–11 years, you know what I mean?” she said. She went on to describe the recording process for her lines, saying that she hadn’t seen anything until the day of the performance. With no time to prepare, she was essentially “put on the spot” — but she was so excited about the opportunity that she didn’t mind. “In my usual voiceover gigs — let’s say you want me to do a commercial for you. I get a Zoom [link] maybe the day before, maybe the same day I get the script,” she explained. “Everything was like, popped up on the screen. It was mad cool. It was like, ‘You ready? And I’m like, ‘Uh-huh.’ You press a button and then boop, it pops on the screen, they say hello, and there’s a bunch of people in your ear. And they’re like, ‘Okay, here it is,’ and that’s when you see it. You are put on the spot. And you better bring it. And after that, I don’t know — whatever was in front of my face disappeared. “ Lopez revealed that she wasn’t told what the project was for, but figured it out based on context clues from an email titled “heard by millions,” saying she “read it and knew what it was for.” She also didn’t know that Bad Bunny would be co-hosting the Cocoteo station alongside her, leading to a wild realization once Rockstar released the radio stations before the game actually came out. “We knew nothing. I saw the liners, and when I saw the liners I was like, ‘Okay, I know why I got the gig.’ ‘Cause it was like Puerto Rican dot com. It was super easy. But it was so cool, because Rockstar let me be myself. …they were like, ‘Issa, we want natural. Whatever you got, we want,'\" she said. The actors in GTA 6 were extremely secretive about their involvement in the project. Most notably, actress Manni L. Perez, who plays Lucia, was under immense pressure after fans sleuthed her social media accounts and figured out it was her before she could officially reveal the information. Now, she’s up for best performance at The Game Awards, which is one of eight nominations the game has secured mere weeks before the show takes place this December. Other performers who have finally revealed their involvement in the game are Mandy’s actress, Lexie Shoaibi , as well as the voice and performance artist for Jason Duval, Dylan Rourke . Rockstar released the full credits for the game, too, which you can check out here — just beware of spoilers if you haven’t finished it yet. Just getting started in GTA 6 or wondering what to do next? Check out the Official Grand Theft Auto 6 guide right here on IGN. If you're still getting your bearings, discover GTA's new systems with the Beginner's Guide - 67 Tips and Tricks , or get all the details on the first chapters with the Chapter 1 Guide and Tips , Chapter 2 Guide and Tips , and Chapter 3 Guide and Tips . If you're already driving all around Leonida and want to know everything there is to find and do, see the Leonida interactive map . Image Credits: Issavoice, Instagram",
-   "image": "https://assets-prd.ignimgs.com/2026/11/24/gta-6-voice-actor-reveals-nda-1795552285222.jpg",
-   "ts": 1795560258.7035472
-  },
-  "6adfec3a19f9": {
-   "url": "https://www.polygon.com/gta-6-reveal-map-best-method-defog-tips/",
-   "source": "Polygon",
-   "title": "Best way to reveal the map in GTA 6",
-   "summary": "Revealing the GTA 6 map takes a very long time. Here's the best method to remove the fog, so you can see the entire map and everything it has to offer",
-   "content": "Revealing your map in Grand Theft Auto 6 is no easy task, as the map is huge . Defogging the map isn't necessary to complete the game, but it's nice to see what each area has to offer. By uncovering it, you can see every clothing store, gas station, Pay 'N' Spray, and more.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/flying-whale-dodo-plane_gta6.jpg",
-   "ts": 1795560260.2289946
-  },
-  "cdfae641408c": {
-   "url": "https://www.videogameschronicle.com/news/gta-6-has-more-framerate-drops-on-ps5-than-xbox-series-x-according-to-analysis/",
-   "source": "VGC",
-   "title": "GTA 6 has more framerate drops on PS5 than Xbox Series X, according to analysis",
-   "summary": "It looks like Xbox Series X can maintain 30fps more reliably than PS5",
-   "content": "It looks like Xbox Series X can maintain 30fps more reliably than PS5… Source",
-   "image": "https://www.videogameschronicle.com/files/2026/11/GTA-6-Xbox.jpg",
-   "ts": 1795560261.7642016
-  },
-  "9d5f82def64a": {
-   "url": "https://www.polygon.com/gta-6-vice-city-portal-easter-egg-location-walkthrough-how-to-open/",
-   "source": "Polygon",
-   "title": "Vice City portal Easter egg location in GTA 6",
-   "summary": "Here's how to start and complete the Vice City portal easter egg in GTA 6 and the rewards you receive from it.",
-   "content": "The Vice City portal Easter egg is a unique event in Grand Theft Auto 6 that lets you travel through time. It might not look like it, but the existence of a secret portal in Leonida is quite plausible, considering the UFOs appearing in the skies and the forgotten haunted hotels you can visit.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/gta6_guide_vicecityportal_lead.jpg",
-   "ts": 1795560263.3072038
-  },
-  "a1e78003f5cb": {
-   "url": "https://www.videogameschronicle.com/news/cyberpunk-2s-development-team-has-grown-with-plans-to-get-even-bigger-next-year/",
-   "source": "VGC",
-   "title": "Cyberpunk 2’s development team has grown, with plans to get even bigger next year",
-   "summary": "Almost 200 developers are working on Cyberpunk 2",
-   "content": "Almost 200 developers are working on Cyberpunk 2… Source",
-   "image": "https://www.videogameschronicle.com/files/2025/04/cyberpunk.jpg",
-   "ts": 1795560264.8390734
-  },
   "566c5890be61": {
    "url": "https://www.videogameschronicle.com/guide/should-you-participate-in-the-safe-word-mission-in-gta-6/",
    "source": "VGC",
@@ -6810,7 +6818,57 @@
    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/jason_and_lucia_02.jpg",
    "ts": 1796161344.6532547,
    "msg": 855
+  },
+  "4e0f96e49cef": {
+   "url": "https://www.ign.com/articles/police-department-reports-drop-in-crime-related-calls-following-gta-6-release",
+   "source": "IGN",
+   "title": "Police Department Reports Drop in Crime-Related Calls Following GTA 6 Release",
+   "summary": "A local police department says emergency calls dropped noticeably after the GTA 6 launch, joking that residents are too busy playing Rockstar's new release.",
+   "content": "After decades of video games being blamed for real-world crime, one police department is entertaining the possibility that the release of Grand Theft Auto 6 might actually be having the opposite effect. The Greensboro Police Department in North Carolina has shared some interesting statistics on its official X account, revealing a drop in calls for service across several categories in the week following the release of Rockstar's latest game. Calls relating to auto theft were down 33%, robbery was down 50%, vehicle burglary was down 6%, vandalism was down 25%, and fights were down 50%. Apparently, it's much more convenient to steal a car from the comfort of your own sofa. For the record, we cannot confirm if GTA 6 𝙒𝘼𝙎 the cause, but it's awfully suspicious. 🤔 In a few key metrics, our calls for service dropped after GTA 6 was released last week...which is good. Thank you for taking the time to help Lucia get her chores done and get Jason's house in Key Lento fixed up. — Greensboro Police Department (@GSO_Police) December 1, 2026 \"For the record, we cannot confirm if GTA 6 WAS the cause, but it's awfully suspicious,\" the department wrote. \"Thank you for taking the time to help Lucia get her chores done and get Jason's house in Key Lento fixed up.\" It would appear there are a few GTA fans among Greensboro's finest, too. The department has been regularly referencing the game on social media since its release, including chastising someone for running a red light while officers were trying to watch a GTA 6 walkthrough. In another post, the department asked anyone who had taken their newfound knowledge of the narcotics trade into the real world to come in and share their business plan. Of course, a week's worth of data from one city is hardly enough to establish a link between the release of GTA 6 and a reduction in criminal activity, however entertaining the theory might be. That being said, a Virginia man claimed to be one of the game's dual protagonists, Jason Duval, when he was caught in the middle of a crime spree on Thanksgiving morning, having carjacked a Lyft driver's vehicle and robbed two homes before getting cuffed by local authorities. Still, given how much time I've spent sneaking into the back of liquor stores for a grand jackpot of $93, selling Randy mangled super cars and getting anime tattoos, I can certainly see how someone might struggle to find the time to commit any actual crimes. Just getting started in GTA 6 or wondering what to do next? Check out the Official Grand Theft Auto 6 guide right here on IGN. If you're still getting your bearings, discover GTA's new systems with the Beginner's Guide - 67 Tips and Tricks , or get all the details on the first chapters with the Chapter 1 Guide and Tips , Chapter 2 Guide and Tips , and Chapter 3 Guide and Tips . If you're already driving all around Leonida and want to know everything there is to find and do, see the Leonida interactive map .",
+   "image": "https://assets-prd.ignimgs.com/2026/12/01/gta-6-escape-cops-header-1796156536904.webp",
+   "ts": 1796167262.7946644,
+   "msg": 856
+  },
+  "753c2828d0c5": {
+   "url": "https://www.ign.com/articles/rappers-who-play-gta-6s-real-dimez-throw-party-dedicated-to-their-characters",
+   "source": "IGN",
+   "title": "Rappers Who Play GTA 6's Real Dimez Throw Party Dedicated to Their Characters",
+   "summary": "The voice actors and real-life rappers behind GTA 6’s rap duo Real Dimez threw a party at a club in honor of their characters.",
+   "content": "The voice actors and real-life rappers behind GTA 6’s rap duo Real Dimez threw a party at a club in honor of their characters. If you’ve been playing GTA 6 , you’re likely familiar with the Real Dimez. This musical duo makes their appearance in Chapter 3, where Jason and Lucia get roped into a few missions involving them and their feud with fellow music artist DWNPLY. The Real Dimez are made up of fictional characters Bae-Luxe and Roxy Rashad, but their voice actors are real rappers from Miami: Hood Brat and Krissy Celess. These two artists have been excitedly sharing the news of their involvement in Rockstar’s latest game on social media, and Krissy Celess has even been streaming herself playing it on her Kick channel. & we had a time — bomb ass (@KrissyCeless1) December 1, 2026 In fact, Krissy even live streamed a party themed after the Real Dimez, which was held at the Dream Restaurant and Hookah Lounge in Hollywood, Florida, complete with signs featuring artwork of her and Hood Brat’s GTA 6 characters. Hood Brat also streamed the party on her own Kick channel, which looks just like a scene from the game — especially given that the DJs played music from the Real Dimez that the rap duo made specifically for the game. Hood Brat even teased potential appearances at conventions like Comic Con, and Krissy Celess showed up on stream with popular broadcaster DDG during his playthrough of the game (during which she accidentally leaked the appearance of another rapper in the game, much to his chagrin ). Warning: Spoilers for GTA 6 ahead! Players are first introduced to the Real Dimez in Chapter 3, where Jason's friend and label owner, Dre'Quan, asks him to help the group choose a hook for their new song. Depending on which hook you choose, that version of the song will continue to show up throughout the rest of the game in clubs and radio stations. Hood Brat and Krissy Celess are just one of several real-life artists who play a role in GTA 6. Rapper Sexyy Red also shows up in a mission where she plays herself; Denzel Curry plays DWNPLAY, the rival of the Real Dimez. Kodak Black is another big name who plays a character in the game, who even hosts a secret, unlockable radio station. Including Kodak Black, a slew of other high-profile music artists serve as hosts for the various radio stations players can listen to as they make their way through Leonida: Bad Bunny, JT, Burna Boy, Trick Daddy, Trina, and Lana Del Rey are just a few of the celebrities who lent their voice to these stations. You can read the game's full credits here , but be warned: they might include spoilers for the game. Just getting started in GTA 6 or wondering what to do next? Check out the Official Grand Theft Auto 6 guide right here on IGN. If you're still getting your bearings, discover GTA's new systems with the Beginner's Guide - 67 Tips and Tricks , or get all the details on the first chapters with the Chapter 1 Guide and Tips , Chapter 2 Guide and Tips , and Chapter 3 Guide and Tips . If you're already driving all around Leonida and want to know everything there is to find and do, see the Leonida interactive map .",
+   "image": "https://assets-prd.ignimgs.com/2026/12/01/rappers-real-dimez-club-party-1796157272854.jpg",
+   "ts": 1796167264.5387318,
+   "msg": 857
+  },
+  "73f0d9bb907b": {
+   "url": "https://www.ign.com/articles/gta-6-is-so-realistic-that-its-leaving-real-life-experts-in-awe-over-details-like-radio-towers-and-rock-formations",
+   "source": "IGN",
+   "title": "GTA 6 Is So Realistic That It's Leaving Real-Life Experts in Awe Over Details Like Radio Towers and Rock Formations",
+   "summary": "GTA 6 is so realistic that it’s stunning real-life experts across numerous different fields, including geologists and tower technicians.",
+   "content": "GTA 6 is so realistic that it’s stunning real-life experts across numerous different fields, including geologists and tower technicians. Rockstar’s latest game is being praised as a technological marvel; its graphics are so lifelike that many players have a hard time telling the difference between screenshots from GTA 6 and photos taken from real life, not to mention the extreme depth of its map and its oodles of realistic NPCs. In fact, some experts in extremely specific fields say the team at Rockstar paid such close attention to detail that they even got the smallest, most easily-overlooked parts of the game’s environment correct. One of these experts is a content creator and tower technician who goes by the screenname ‘MrMcg92’ on YouTube, who went viral after his excited analysis of a random tower in the game took social media by storm. The technician praised Rockstar for earthing each of the tower’s legs — which, in layman’s terms, means providing cables of a low-resistance electrical current into the ground to give stronger currents an easy outlet into the earth. This is helpful when lightning strikes the tower or a fault occurs in the line, as it helps protect the rest of the equipment and reduces harmful voltages around the base of the tower. Everything from the lug nuts to the clamps and the light at the top of the tower were accurate to real life, leaving the YouTuber stunned. Rockstar could have simply made its best possible approximation to a general tower and called it a day; the sheer amount of things they got right with a tiny thing like this goes to show how closely they paid attention to their real-world resources. “This looks impeccable,” the technician said. “The detail is insane. These boys are cooking — they’ve even got the fiber optic sign on it. This looks great.” I've now seen both a Tower Technician and a Doctor of Geology demonstrate how GTA VI was made with a level of care and attention to detail that most of us can't even begin to comprehend. https://t.co/LkYA6N4f99 — Del (@TheCartelDel) December 1, 2026 A geologist has also praised the game for its realistic rock formations; Luisa the Scottish Geologist did a deep dive on GTA 6’s landscapes in Mount Kalaga, North Kelly County, and Manifest Canyon, praising their layers of Limestone and Sandstone deposits, which reflect the actual bedrock of Florida. “The detail in the geology here is absolutely amazing,” she said. Other experts, however, were left confused by some of Rockstar’s inconsistencies where other fields are concerned. For instance, a plumber went viral after critiquing a confusing water heater in the game, and you’ve probably heard people bellyaching on social media over Jason’s cringe-worthy home improvement skills. (As someone with extensive experience in renovating homes, I’m astounded that Jason not only failed to mix the paint, but that he didn’t put up any masking tape to protect the outlets in his bedroom — and don’t get me started on those shingles!) That being said, Jason isn’t an expert in these things, so in a way, it actually is accurate to someone who doesn’t really know what they’re doing. Regardless, it's clear that Rockstar put tons of time and effort into getting as much of the game's environment as accurate to real life as they could, which accounts for its lengthy development. It was time and effort well spent, as the game has officially become the single largest entertainment launch in history, raking in over $3.79 billion in its first day , alone. Just getting started in GTA 6 or wondering what to do next? Check out the Official Grand Theft Auto 6 guide right here on IGN. If you're still getting your bearings, discover GTA's new systems with the Beginner's Guide - 67 Tips and Tricks , or get all the details on the first chapters with the Chapter 1 Guide and Tips , Chapter 2 Guide and Tips , and Chapter 3 Guide and Tips . If you're already driving all around Leonida and want to know everything there is to find and do, ",
+   "image": "https://assets-prd.ignimgs.com/2026/12/01/gta-6-experts-astounded-detail-1796161578668.jpg",
+   "ts": 1796167266.316416,
+   "msg": 858
+  },
+  "abac454c5133": {
+   "url": "https://www.ign.com/articles/four-worlds-one-canvas-petit-planet-cartoon-saloon-story-of-seasons-and-terraria-paint-their-ideal-worlds",
+   "source": "IGN",
+   "title": "Four Worlds, One Canvas: Petit Planet, Cartoon Saloon, Story of Seasons, and Terraria Paint Their Ideal Worlds",
+   "summary": "",
+   "content": "True artists are uniquely capable of expressing similar concepts and themes in very different but equally beautiful ways. They pour their passion and creativity into the art they create, giving all of us a glimpse into their hearts and how they view the world. Four creative teams recently illustrated exactly that, as they exchanged original artwork that shows their vision of the ideal world. Called \"Somewhere Else,\" it includes the creative teams of video games Petit Planet, Story of Seasons, and Terraria, and animation studio Cartoon Saloon. The idea originated with CiCi, the producer of Petit Planet, a cozy life sim game that releases December 4 and is focused on offering players a peaceful and comforting place where they can relax and recharge after a long day. That's Petit Planet's concept of the ideal world, but they wanted to see what other creators envisioned. So CiCi invited the other three teams to take part, and each piece of art gives us a glimpse into what the members of each team value and provides context for their other creative endeavors. When Worlds Collide Cartoon Saloon is an Academy Award-nominated animation studio whose films had a profound impact on CiCi and played a large part in the development of the producer's fairytale-inspired art style, which is why they were invited to take part in this art exchange. The studio's contribution to the exchange, personally drawn by Cartoon Saloon director and co-founder Tomm Moore, combines the worlds seen in three of its films: The Secret of Kells, Song of the Sea, and Wolfwalkers. While each film has its own story, characters, lore, and artistic languages, the illustration explores what would happen if the boundaries between those worlds were removed. \"My ideal 'somewhere else' would be imagining what might happen if the universes of my three films collided and merged,\" Moore said. CiCi personally drew Petit Planet's response illustration, which focused on one of those films: The Secret of Kells. It was inspired by a specific poster that drew CiCi to the film and led to research into the Celtic traditions behind it, which became an important influence on the producer's taste in art. The composition of the piece is based on that original poster, but replaces its characters with Oumuamua and Archibo from Petit Planet. CiCi's concept casts Oumuamua as a messenger from a distant star, arriving in the world of Celtic art. It represents both an encounter between worlds and the personal journey of CiCi's art over time. Cartoon Saloon's work opened the door to that creativity years ago, and CiCi is honoring that inspiration with original creations and imbuing them with the spirit intended for the game. Ultimately, the theme is one of hope and togetherness, recognizing that different cultures and identities can enrich one another. When you're open to experiencing new things and welcoming people from different backgrounds, you can learn more about the world and be richer for it. A World of Kindness and Companionship Story of Seasons is a long-running farming sim series well known for its cozy worlds that depict stress-free pastoral life, and the Story of Seasons team's artwork contribution to the exchange reflects those same values. It depicts a calm, simple life where people form unbreakable bonds with animal companions and the nature that surrounds them. Its message is obvious: The ideal life isn't one that requires some extraordinary quest or grand achievement. You can find it by simply being in tune with your environment and appreciating what you have. Story of Seasons producer Hikaru Nakano shared his view of the ideal world: \"Story of Seasons is a game in which a young farmer arrives in an unfamiliar town, starts from scratch, grows into an independent farmer, and gradually becomes part of the local community, allowing players to experience another life of their own. In that sense, I believe that life itself is what Story of Seasons is all about. And the greatest joy o",
+   "image": "https://assets-prd.ignimgs.com/2026/11/30/article-cover-1796076310157.png",
+   "ts": 1796167268.064178,
+   "msg": 859
+  },
+  "c17c77a51dc5": {
+   "url": "https://www.polygon.com/modern-warfare-4-dmz-pve-mode-update/",
+   "source": "Polygon",
+   "title": "Call of Duty’s DMZ Mode is Finally Giving Fans What They Want",
+   "summary": "Call of Duty’s DMZ mode is adding PvE lobbies in Hajin with Modern Warfare 4 Season 1 Reloaded, giving players a way to avoid PvP combat.",
+   "content": "Call of Duty is making a significant change to its DMZ extraction mode , giving players the option to avoid fighting other human players.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/modern-warfare-4-dmz-comms-modules-header.jpg",
+   "ts": 1796167269.805173,
+   "msg": 860
   }
  },
- "updated_at": "2026-12-01T21:46:20Z"
+ "updated_at": "2026-12-01T23:25:06Z"
 }
