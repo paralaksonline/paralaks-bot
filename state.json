@@ -674,7 +674,40 @@
   "684bb74d08da": 1796126087.6577497,
   "4ccd187432de": 1796126087.6577814,
   "a74629c09b3c": 1796126087.6577885,
-  "557e3e2d972f": 1796126089.3181214
+  "557e3e2d972f": 1796126089.3181214,
+  "1673a67d5754": 1796132555.1314075,
+  "d0a6b2028117": 1796132555.1314075,
+  "f7c1d398f872": 1796132555.1314075,
+  "644c94795c8e": 1796132555.1314075,
+  "7ffc0e977b3b": 1796132555.1314075,
+  "63fbc2b4f33f": 1796132555.1314075,
+  "5612954f09f3": 1796132555.1314075,
+  "a7e51fdf9daf": 1796132555.1314075,
+  "b2b133067b53": 1796132555.1314075,
+  "21787912b2a3": 1796132555.1314075,
+  "c5fcc347056d": 1796132555.1314075,
+  "2eaf5f3a198f": 1796132555.1314075,
+  "c71b2c46e42d": 1796132555.1314075,
+  "98267212fa2f": 1796132555.1314075,
+  "d0429893f261": 1796132555.1314075,
+  "55a7d64b3cc8": 1796132555.1314075,
+  "f6ff0b19bc7f": 1796132555.1314075,
+  "c61feeb95321": 1796132555.1314075,
+  "02f84f45d126": 1796132555.1314075,
+  "f771ca491759": 1796132555.1314075,
+  "b2d67581c92e": 1796132555.1314075,
+  "47068338e835": 1796132651.2428663,
+  "3758018482ce": 1796132652.9659274,
+  "e1b38175263f": 1796132654.6573176,
+  "cebe911e4b23": 1796132654.6574204,
+  "fb0d1a2725eb": 1796132656.2930593,
+  "8ce84ec7df2f": 1796132657.9274492,
+  "5446c8810f5c": 1796132659.5590434,
+  "10b5c9e3ade4": 1796132661.2182672,
+  "4062b28048fc": 1796132720.7172549,
+  "4fac91474722": 1796132722.4355326,
+  "9b3bd781a98d": 1796132724.1714196,
+  "abf09f37aa3b": 1796132725.8497877
  },
  "sent": [
   {
@@ -3529,108 +3562,108 @@
    "game": "Witch the Showdown",
    "event": "witch the showdown adds switch 2 version",
    "msg": 820
+  },
+  {
+   "id": "47068338e835",
+   "ts": 1796132651.7658076,
+   "source": "Gematsu",
+   "title": "Railborn launches in Early Access in spring 2027",
+   "game": "Railborn",
+   "event": "railborn early access release date spring 2027",
+   "msg": 821
+  },
+  {
+   "id": "3758018482ce",
+   "ts": 1796132653.4572027,
+   "source": "Gematsu",
+   "title": "Jubutsu Chan: Cursed Desktop Pets announced for PC",
+   "game": "Jubutsu Chan: Cursed Desktop Pets",
+   "event": "jubutsu chan cursed desktop pets announced for pc",
+   "msg": 822
+  },
+  {
+   "id": "cebe911e4b23",
+   "ts": 1796132655.0929399,
+   "source": "Gematsu",
+   "title": "MoonHack launches in summer 2027",
+   "game": "MoonHack",
+   "event": "moonhack launches in summer 2027 for pc",
+   "msg": 823
+  },
+  {
+   "id": "fb0d1a2725eb",
+   "ts": 1796132656.7273333,
+   "source": "Gematsu",
+   "title": "Little Cheese Works launches in 2027",
+   "game": "Little Cheese Works",
+   "event": "little cheese works launches in 2027 for pc",
+   "msg": 824
+  },
+  {
+   "id": "8ce84ec7df2f",
+   "ts": 1796132658.358922,
+   "source": "Gematsu",
+   "title": "Bloodbreaker: Labyrinth of the Witch launches in July 2027 for PS5, Xbox Series, Switch 2, Switch, and PC",
+   "game": "Bloodbreaker: Labyrinth of the Witch",
+   "event": "bloodbreaker labyrinth of the witch launches july 2027",
+   "msg": 825
+  },
+  {
+   "id": "5446c8810f5c",
+   "ts": 1796132660.018156,
+   "source": "Gematsu",
+   "title": "Ironwing Valiant: Record of Astera public playtest updated with new mechs, arena fights, more",
+   "game": "Ironwing Valiant: Record of Astera",
+   "event": "ironwing valiant record of astera public playtest updated",
+   "msg": 826
+  },
+  {
+   "id": "10b5c9e3ade4",
+   "ts": 1796132661.6728423,
+   "source": "Gematsu",
+   "title": "Dressmaker free update launches December 5",
+   "game": "Dressmaker",
+   "event": "dressmaker free update launches december 5",
+   "msg": 827
+  },
+  {
+   "id": "4062b28048fc",
+   "ts": 1796132721.235424,
+   "source": "Gematsu",
+   "title": "Co-op demolition and exploration game JUNKERS announced for PC",
+   "game": "JUNKERS",
+   "event": "junkers cooperative demolition and exploration game announced",
+   "msg": 828
+  },
+  {
+   "id": "4fac91474722",
+   "ts": 1796132722.9713058,
+   "source": "Eurogamer",
+   "title": "GTA 6 reportedly captured 40% of all playtime across PS5 and Xbox Series X/S during its launch week",
+   "game": "Grand Theft Auto 6",
+   "event": "gta 6 captured 40 percent of playtime at launch",
+   "msg": 829
+  },
+  {
+   "id": "9b3bd781a98d",
+   "ts": 1796132724.649694,
+   "source": "Gematsu",
+   "title": "Magical Girl Taboo Village launches April 27, 2027 for PC, later for Switch",
+   "game": "Magical Girl Taboo Village",
+   "event": "magical girl taboo village release date announced",
+   "msg": 830
+  },
+  {
+   "id": "abf09f37aa3b",
+   "ts": 1796132726.312114,
+   "source": "Gematsu",
+   "title": "Voivod: The Nuclear Warrior launches January 26, 2027",
+   "game": "Voivod: The Nuclear Warrior",
+   "event": "voivod the nuclear warrior launch date announced",
+   "msg": 831
   }
  ],
  "pending": {
-  "73635f50ed86": {
-   "url": "https://www.eurogamer.net/xbox-live-helix-killing-paid-membership",
-   "source": "Eurogamer",
-   "title": "Microsoft reportedly looked into killing paid multiplayer for next-gen Xbox Helix consoles",
-   "summary": "A new report from Windows Central details how Xbox was reportedly looking into removing the paywall that prevents players without Xbox Live from playing online games, only to potentially renege on its decision sometime during production of the next-gen device. Read more",
-   "content": "",
-   "image": "https://assetsio.gnwcdn.com/sharma-gold.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "ts": 1795517500.3335404
-  },
-  "8388ee38815d": {
-   "url": "https://www.eurogamer.net/gta-6-deluxe-edition-soundtrack-23-extra-tracks",
-   "source": "Eurogamer",
-   "title": "Rockstar Games reveals 23 extra tracks in GTA 6's deluxe edition soundtrack, featuring Denzel Curry, HEALTH, and more",
-   "summary": "For those of you out there in love with Grand Theft Auto 6 's soundtrack, you'll be happy to know that Rockstar Games have revealed an additional 23 tracks as part of the game's deluxe edition album. Read more",
-   "content": "",
-   "image": "https://assetsio.gnwcdn.com/grand-theft-auto-6-nightclub-scene.png?width=690&quality=85&format=jpg&auto=webp",
-   "ts": 1795517501.922239
-  },
-  "d04b353ea8e2": {
-   "url": "https://www.polygon.com/gta-6-biggest-launch-in-ps-history/",
-   "source": "Polygon",
-   "title": "GTA 6 is Officially the Biggest Launch in PlayStation History",
-   "summary": "Sony just shared some mind-boggling stats about GTA 6 launch, making it the most impressive in PlayStation history.",
-   "content": "It's not exactly a secret that Grand Theft Auto 6 is the most anticipated game of the past decade. Thanks to the long wait and Rockstar Games' excellent hype campaign, it seems everyone with a PS5 (and a few Xbox owners, too) is playing GTA 6 now. But what does that translate to in terms of numbers? That's what the PlayStation Blog just revealed.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/vintage_vice_city_pack_exclusive_looks_01-1.jpg",
-   "ts": 1795517503.51354
-  },
-  "3b9973608985": {
-   "url": "https://www.polygon.com/fortnite-scott-pilgrim-confirmed/",
-   "source": "Polygon",
-   "title": "Scott Pilgrim Is Officially Coming to Fortnite",
-   "summary": "Ramona's exes won't be the only opponents Scott Pilgrim must face as he jumps onto the Battle Royale island in Fortnite.",
-   "content": "Anime style has been the main focus in Fortnite Treasure Hunters due to its crossover with One Piece . However, Epic Games is now changing lanes and bringing a beloved new IP into Fortnite . As confirmed by series creator Bryan Lee O'Malley, Scott Pilgrim is coming to Fortnite soon.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/03/mv5bnjrlnzhkntmtmmexmi00otu2lwfkyjutmdzjnzk2odk0mgezxkeyxkfqcgc-_v1_.jpg",
-   "ts": 1795517505.1202943
-  },
-  "71bd250dd032": {
-   "url": "https://www.videogameschronicle.com/news/cyberpunk-2-creative-director-jokes-that-hes-cancelling-the-game-after-playing-gta-6/",
-   "source": "VGC",
-   "title": "Cyberpunk 2 creative director jokes that he’s cancelling the game after playing GTA 6",
-   "summary": "Igor Sarzyński says Rockstar's game is \"the single greatest artistic achievement in history\"",
-   "content": "Igor Sarzyński says Rockstar's game is \"the single greatest artistic achievement in history\" Source",
-   "image": "https://www.videogameschronicle.com/files/2025/04/cyberpunk.jpg",
-   "ts": 1795517506.6902494
-  },
-  "cefa0243066a": {
-   "url": "https://www.eurogamer.net/warhammer-40000-boltgun-2-now-playing",
-   "source": "Eurogamer",
-   "title": "Warhammer 40,000: Boltgun 2 captures the franchise's bloody absurdity like nothing else",
-   "summary": "Warhammer 40,000 is a universe of two distinct moods. On the one hand, it's a grimdark future of serious, solemn stories where trillions die in galactic wars of attrition; of tragedies and insurmountable threats. But there's also the other side of Warhammer 40,000, where goofy hilarity and gory absurdity lies. Where Orks paint their cars go-faster red, and where chainaxe-wielding Khorne Berserkers indulge in gleeful hyperviolence. Read more",
-   "content": "",
-   "image": "https://assetsio.gnwcdn.com/boltgun-2-header.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "ts": 1795520941.6223452
-  },
-  "ecf7ec6cb7aa": {
-   "url": "https://www.eurogamer.net/gta-6-players-getting-very-good-at-heists-despite-challenges",
-   "source": "Eurogamer",
-   "title": "GTA 6 players are already starting to get very good at heists, despite all the new challenges Rockstar has added to the game",
-   "summary": "Grand Theft Auto 6 has been out for a little while now, and already players are showing off their skills when it comes to the game's many heists. Despite the challenges in getting away clean, some are proving it's possible. Read more",
-   "content": "",
-   "image": "https://assetsio.gnwcdn.com/grand-theft-auto-6-lucia-jason-masks.png?width=690&quality=85&format=jpg&auto=webp",
-   "ts": 1795524624.3640683
-  },
-  "98cca609875f": {
-   "url": "https://www.polygon.com/gta-6-grand-theft-auto-first-weekend-sales/",
-   "source": "Polygon",
-   "title": "GTA 6 Is Bigger Than Taylor Swift, Analysts Say",
-   "summary": "GTA 6's launch smashed the revenue record of Taylor Swift's Eras Tour, while leaving Spider-Man: Brand New Day and The Odyssey in the dust, too",
-   "content": "Taylor Swift is one of the biggest music artists in modern times. From 2023 to late 2024, the Eras Tour took her all over the world to play nearly 150 shows for millions of fans. It was a monumental moment in her career, and it earned $2 billion in ticket sales , becoming the highest-grossing tour of all time. Grand Theft Auto 6 grossed double that amount, in just four days.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/ambrosia_06.jpg",
-   "ts": 1795524626.0483277
-  },
-  "a8b52e4d96f4": {
-   "url": "https://www.gematsu.com/2026/11/showa-american-story-delayed-to-october-28-2027",
-   "source": "Gematsu",
-   "title": "Showa American Story delayed to October 28, 2027",
-   "summary": "Publisher 4Divinity and developer NEKCOM Games have delayed “post-apocalyptic romance RPG” and “alternate history ensemble …",
-   "content": "Publisher 4Divinity and developer NEKCOM Games have delayed “post-apocalyptic romance RPG” and “alternate history ensemble … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/11/Showa-American-Story-Date_11-24-26.jpg",
-   "ts": 1795529330.5623884
-  },
-  "963b6b2d51fc": {
-   "url": "https://www.videogameschronicle.com/guide/can-you-buy-houses-in-gta-6-property-garages-and-safehouses-explained/",
-   "source": "VGC",
-   "title": "Can you buy houses in GTA 6? Property, garages and safehouses explained",
-   "summary": "Here's how buying houses works in GTA 6",
-   "content": "Here's how buying houses works in GTA 6… Source",
-   "image": "https://www.videogameschronicle.com/files/2026/11/can-you-buy-houses-gta-6-1.jpg",
-   "ts": 1795536946.402691
-  },
-  "e9672de5414b": {
-   "url": "https://www.videogameschronicle.com/guide/where-to-get-the-car-key-cloner-in-gta-6/",
-   "source": "VGC",
-   "title": "Where To Get The Car Key Cloner In GTA 6",
-   "summary": "Here's where to get the Car Key Cloner in GTA 6",
-   "content": "Here's where to get the Car Key Cloner in GTA 6… Source",
-   "image": "https://www.videogameschronicle.com/files/2026/11/GTA-6-key-cloner-5.jpg",
-   "ts": 1795536948.1651022
-  },
   "bfc495153021": {
    "url": "https://www.polygon.com/pokemon-november-countdown-music-video/",
    "source": "Polygon",
@@ -6378,7 +6411,117 @@
    "image": "https://www.gematsu.com/wp-content/uploads/2026/11/Witch-Showdown_12-01-26.jpg",
    "ts": 1796126089.7728179,
    "msg": 820
+  },
+  "47068338e835": {
+   "url": "https://www.gematsu.com/2026/12/railborn-launches-in-early-access-in-spring-2027",
+   "source": "Gematsu",
+   "title": "Railborn launches in Early Access in spring 2027",
+   "summary": "Railborn, a survival game where you build a train from scratch to stay alive, will …",
+   "content": "Railborn, a survival game where you build a train from scratch to stay alive, will … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/11/Railborn-EA_12-01-26.jpg",
+   "ts": 1796132651.7658188,
+   "msg": 821
+  },
+  "3758018482ce": {
+   "url": "https://www.gematsu.com/2026/12/jubutsu-chan-cursed-desktop-pets-announced-for-pc",
+   "source": "Gematsu",
+   "title": "Jubutsu Chan: Cursed Desktop Pets announced for PC",
+   "summary": "C#4R4CT3R, the studio behind the upcoming Rain98, has announced Jubutsu Chan: Cursed Desktop Pets, an …",
+   "content": "4R4CT3R, the studio behind the upcoming Rain98, has announced Jubutsu Chan: Cursed Desktop Pets, an … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/11/Jubutsu-chan-Ann_12-01-26.jpg",
+   "ts": 1796132653.4572082,
+   "msg": 822
+  },
+  "cebe911e4b23": {
+   "url": "https://www.gematsu.com/2026/12/moonhack-launches-in-summer-2027",
+   "source": "Gematsu",
+   "title": "MoonHack launches in summer 2027",
+   "summary": "MoonHack, an “emotional cyber-noir adventure game,” will launch for PC via Steam in summer 2027, …",
+   "content": "MoonHack, an “emotional cyber-noir adventure game,” will launch for PC via Steam in summer 2027… Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/11/MoonHack-Release-Window_12-01-26.jpg",
+   "ts": 1796132655.0929441,
+   "msg": 823
+  },
+  "fb0d1a2725eb": {
+   "url": "https://www.gematsu.com/2026/12/little-cheese-works-launches-in-2027",
+   "source": "Gematsu",
+   "title": "Little Cheese Works launches in 2027",
+   "summary": "Cooperative action game Little Cheese Works will launch for PC via Steam in 2027, publisher …",
+   "content": "Cooperative action game Little Cheese Works will launch for PC via Steam in 2027, publisher … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/11/Little-Cheese-Works_12-01-26.jpg",
+   "ts": 1796132656.7273371,
+   "msg": 824
+  },
+  "8ce84ec7df2f": {
+   "url": "https://www.gematsu.com/2026/12/bloodbreaker-labyrinth-of-the-witch-launches-in-july-2027-for-ps5-xbox-series-switch-2-switch-and-pc",
+   "source": "Gematsu",
+   "title": "Bloodbreaker: Labyrinth of the Witch launches in July 2027 for PS5, Xbox Series, Switch 2, Switch, and PC",
+   "summary": "Metroidvania / side-scrolling action adventure game Bloodbreaker: Labyrinth of the Witch will launch for PlayStation …",
+   "content": "Metroidvania / side-scrolling action adventure game Bloodbreaker: Labyrinth of the Witch will launch for PlayStation … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/11/Bloodbreaker_12-01-26.jpg",
+   "ts": 1796132658.358926,
+   "msg": 825
+  },
+  "5446c8810f5c": {
+   "url": "https://www.gematsu.com/2026/12/ironwing-valiant-record-of-astera-public-playtest-updated-with-new-mechs-arena-fights-more",
+   "source": "Gematsu",
+   "title": "Ironwing Valiant: Record of Astera public playtest updated with new mechs, arena fights, more",
+   "summary": "Tiger Team has announced a public playtest update for Japanese-inspired mecha action RPG Ironwing Valiant: …",
+   "content": "Tiger Team has announced a public playtest update for Japanese-inspired mecha action RPG Ironwing Valiant… Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/11/Ironwing-Valiant_12-01-26.jpg",
+   "ts": 1796132660.0181596,
+   "msg": 826
+  },
+  "10b5c9e3ade4": {
+   "url": "https://www.gematsu.com/2026/12/dressmaker-free-update-launches-december-5",
+   "source": "Gematsu",
+   "title": "Dressmaker free update launches December 5",
+   "summary": "Publisher Free Lives and developer Cozy Lives will release a free update for dressmaking simulation …",
+   "content": "Publisher Free Lives and developer Cozy Lives will release a free update for dressmaking simulation … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/11/Dressmaker-Update_12-01-26.jpg",
+   "ts": 1796132661.6728468,
+   "msg": 827
+  },
+  "4062b28048fc": {
+   "url": "https://www.gematsu.com/2026/12/co-op-demolition-and-exploration-game-junkers-announced-for-pc",
+   "source": "Gematsu",
+   "title": "Co-op demolition and exploration game JUNKERS announced for PC",
+   "summary": "Publisher and developer ROGUE GERBIL STUDIO have announced cooperative demolition and exploration game JUNKERS. It …",
+   "content": "Publisher and developer ROGUE GERBIL STUDIO have announced cooperative demolition and exploration game JUNKERS. It … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/11/JUNKERS-Ann_12-01-26.jpg",
+   "ts": 1796132721.235427,
+   "msg": 828
+  },
+  "4fac91474722": {
+   "url": "https://www.eurogamer.net/grand-theft-auto-6-40-percent-playtime-ps5-xbox-series-x-s",
+   "source": "Eurogamer",
+   "title": "GTA 6 reportedly captured 40% of all playtime across PS5 and Xbox Series X/S during its launch week",
+   "summary": "Everyone knows Grand Theft Auto 6 sold incredibly well at launch - it shifted over 32.5m copies by Rockstar's count - but beyond the money and sales, it reportedly also managed a different sort of record as players dropped everything to focus on the highly anticipated game. Read more",
+   "content": "",
+   "image": "https://assetsio.gnwcdn.com/GTA6_5nov-(1).jpg?width=690&quality=85&format=jpg&auto=webp",
+   "ts": 1796132722.9713087,
+   "msg": 829
+  },
+  "9b3bd781a98d": {
+   "url": "https://www.gematsu.com/2026/12/magical-girl-taboo-village-launches-april-27-2027-for-pc-later-for-switch",
+   "source": "Gematsu",
+   "title": "Magical Girl Taboo Village launches April 27, 2027 for PC, later for Switch",
+   "summary": "Folk horror suspense visual novel Magical Girl Taboo Village will launch for PC via Steam …",
+   "content": "Folk horror suspense visual novel Magical Girl Taboo Village will launch for PC via Steam … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/11/Magical-Girl-Taboo-Village-Date_12-01-26.jpg",
+   "ts": 1796132724.6496973,
+   "msg": 830
+  },
+  "abf09f37aa3b": {
+   "url": "https://www.gematsu.com/2026/12/voivod-the-nuclear-warrior-launches-january-26-2027",
+   "source": "Gematsu",
+   "title": "Voivod: The Nuclear Warrior launches January 26, 2027",
+   "summary": "Metroidvania / side-scrolling action adventure game Voivod: The Nuclear Warrior will launch for PlayStation 5, …",
+   "content": "Metroidvania / side-scrolling action adventure game Voivod: The Nuclear Warrior will launch for PlayStation 5… Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/11/Voivod-Dated_11-11-26.jpg",
+   "ts": 1796132726.3121173,
+   "msg": 831
   }
  },
- "updated_at": "2026-12-01T11:58:45Z"
+ "updated_at": "2026-12-01T13:49:22Z"
 }
