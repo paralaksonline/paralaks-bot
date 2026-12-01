@@ -725,7 +725,24 @@
   "9213f49bdc50": 1796140638.2133832,
   "c92b78490a7d": 1796140638.21341,
   "4e042c346226": 1796140639.8075738,
-  "11801b47ace8": 1796140641.502215
+  "11801b47ace8": 1796140641.502215,
+  "ce96b3ce79ff": 1796147033.251794,
+  "90fbaecfdc0a": 1796147033.251794,
+  "c826cc856db9": 1796147033.251794,
+  "db15a1f7e464": 1796147033.251794,
+  "a00695957dc8": 1796147033.251794,
+  "f2a518b1f6b5": 1796147033.251794,
+  "0d45113a8239": 1796147033.251794,
+  "86513f387305": 1796147126.0856771,
+  "2c58fdc69b96": 1796147127.8646119,
+  "b35d28a9aba7": 1796147130.1434395,
+  "4fcabc7c1765": 1796147131.8330169,
+  "64ba38c835d3": 1796147133.5966592,
+  "bd40336ef4a8": 1796147135.292723,
+  "67222783d939": 1796147135.292793,
+  "92bf6d45f774": 1796147137.2001288,
+  "25fbacb497cb": 1796147433.0516198,
+  "4c9db16c55d0": 1796147434.7950876
  },
  "sent": [
   {
@@ -3742,90 +3759,90 @@
    "game": "Teamfight Tactics",
    "event": "tft set 19 release time and schedule",
    "msg": 838
+  },
+  {
+   "id": "86513f387305",
+   "ts": 1796147126.6644816,
+   "source": "IGN",
+   "title": "Subnautica 2: Tar Trek Is its Biggest Update Yet and Adds Several New Biomes and a Very Scary Squid",
+   "game": "Subnautica 2",
+   "event": "subnautica 2 tar trek update adds new biomes and creatures",
+   "msg": 839
+  },
+  {
+   "id": "2c58fdc69b96",
+   "ts": 1796147128.9433067,
+   "source": "IGN",
+   "title": "World of Warcraft Gets a Roguelite Game Mode Today",
+   "game": "World of Warcraft",
+   "event": "world of warcraft gets temporary roguelite mode talebound",
+   "msg": 840
+  },
+  {
+   "id": "b35d28a9aba7",
+   "ts": 1796147130.6329029,
+   "source": "Polygon",
+   "title": "Pokémon TCG Pocket’s Next Set Leaks Online",
+   "game": "Pokémon TCG Pocket",
+   "event": "pokemon tcg pocket next set leaks online",
+   "msg": 841
+  },
+  {
+   "id": "4fcabc7c1765",
+   "ts": 1796147132.396527,
+   "source": "Polygon",
+   "title": "Skyrim’s Massive Oblivion Mod Finally Has a Release Date ‘Locked In’",
+   "game": "Skyrim",
+   "event": "skyblivion mod release date set for 2027",
+   "msg": 842
+  },
+  {
+   "id": "64ba38c835d3",
+   "ts": 1796147134.0926042,
+   "source": "Eurogamer",
+   "title": "61% of Steam users reckon Valve has a \"monopoly\", but most don't really care because the user experience is so good",
+   "game": "",
+   "event": "steam users survey shows view on valve monopoly",
+   "msg": 843
+  },
+  {
+   "id": "67222783d939",
+   "ts": 1796147136.0000095,
+   "source": "Eurogamer",
+   "title": "Monster Hunter Wilds' expansion, Ascendance, isn't just adding new stuff: it's also addressing one of my main complaints about the base game",
+   "game": "Monster Hunter Wilds",
+   "event": "monster hunter wilds expansion ascendance addresses player feedback",
+   "msg": 844
+  },
+  {
+   "id": "92bf6d45f774",
+   "ts": 1796147137.7020178,
+   "source": "Polygon",
+   "title": "Blizzard Shakeup Suggests Diablo and StarCraft Will Get the WoW: Forever Treatment",
+   "game": "World of Warcraft",
+   "event": "blizzard restructure places holly longdale in charge of legacy games",
+   "msg": 845
+  },
+  {
+   "id": "25fbacb497cb",
+   "ts": 1796147433.594956,
+   "source": "Polygon",
+   "title": "Pokémon Go 'Tropical Paradise' event guide",
+   "game": "Pokémon GO",
+   "event": "pokemon go tropical paradise event guide",
+   "msg": 846
+  },
+  {
+   "id": "4c9db16c55d0",
+   "ts": 1796147435.3957376,
+   "source": "Gematsu",
+   "title": "Game Pass adds There Are No Ghosts at the Grand, Schedule I, Doki Doki Literature Club Plus!, and more in early to mid December",
+   "game": "",
+   "event": "xbox game pass early to mid december additions announced",
+   "msg": 847
   }
  ],
  "pending": {
-  "5369499c4efb": {
-   "url": "https://www.polygon.com/gta-6-fake-looney-tunes-wall-where-is-map-location-car-crash-videos/",
-   "source": "Polygon",
-   "title": "This GTA 6 Moment Is A Trolling Master Class From Rockstar",
-   "summary": "GTA 6 keep crashing at the same place, and they're blaming Rockstar Games for tricking them",
-   "content": "Have you ever seen those classic Looney Tunes cartoons where the murderous Wile E. Coyote dashes after the infuriating Road Runner? Usually, a high-speed chase ends with an unexpected comic twist , such as a bundle of dynamite exploding at the wrong time . Perhaps the most famous gag from these iconic animated shorts is the one where the plotting Coyote is tricked into running headfirst into a canyon wall painted to look like the entry to a tunnel.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/gta6looney.JPG",
-   "ts": 1795540955.4544644
-  },
-  "de9dca79731e": {
-   "url": "https://www.gematsu.com/2026/11/demon-tides-coming-to-ps5-switch-2-and-switch-on-january-21-2027",
-   "source": "Gematsu",
-   "title": "Demon Tides coming to PS5, Switch 2, and Switch on January 21, 2027",
-   "summary": "Publisher PM Studios and developer Fabraz will release open-world 3D platformer Demon Tides for PlayStation …",
-   "content": "Publisher PM Studios and developer Fabraz will release open-world 3D platformer Demon Tides for PlayStation … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/11/Demon-Tides-Consoles_11-24-26.jpg",
-   "ts": 1795540957.1916685
-  },
-  "9259c0358563": {
-   "url": "https://www.ign.com/articles/should-you-trust-halifax-in-gta-6",
-   "source": "IGN",
-   "title": "Should You Trust Halifax in GTA 6?",
-   "summary": "Should you trust Halifax in GTA 6's chapter three mission, Dubious Provenance? We have the answer.",
-   "content": "Warning: Spoilers for the Dubious Provenance mission in chapter three of GTA 6 follow. GTA 6 is full of choices, big and small. In fact, the whole way you choose to play the game is a choice, whether that be as an ultraviolet psychopath or a more professional class of criminal. Or if you decide that Jason and Lucia are a couple hopelessly head-over-heels in love, or more platonic partners in crime. Some choices, however, are much more binary, with instant effects tied to them. One of the clearest examples of this is presented to you during a chapter three mission called Dubious Provenance. Should you trust Halifax or not? The answer is twofold: the smart decision is to reject his offer, but the much more fun option is to place your faith in him. Let me explain. Dubious Provenance kicks off by driving all the way to the fancy town of Capri, found in the east of Leonida, and home to the sort of houses Jason and Lucia can only dream of living in at this point in their story. Just by the centre of town is an antiques store where you’re tasked with bringing the mysterious statue that has fallen into your possession to be valued. Halifax, a man with a fairly convincing British accent, overhears your conversation with the shop’s owner, Evelyn, and offers you a deal. While she isn’t interested in the statue, he most definitely is, telling you that he will get it valued for you if you hand it over. Now, despite his smart appearance, all is not what it seems with Halifax, and without spoiling it too much, he’s not exactly the antiques expert he claims to be. The smart, and arguably correct, choice from a story perspective is to reject him. But the much more fun and beneficial option (if you’re a collectibles hunter) is to accept. Accepting adds a couple more main missions to the Dubious Provenance story rather than just ending it there and then. You’ll also receive the Crowex Octane “Bobby Ambrose” unique watch in return. This is a missable collectible otherwise. But more importantly, you get two more very fun missions to play through. The first includes a stealthy infiltration and a massive, and I mean, massive revelation about Halifax. The second is one of the best chase sequences in GTA 6, scored hilariously to a great bit of contrapuntal music. For full spoilers and a step-by-step guide, you can check out our walkthrough . If you reject, you won’t get the watch, but you will have a second shot at playing through these missions. Halifax will later contact you and give you the option to phone him if you change your mind, transforming these main missions into optional ones. These must be completed by the end of chapter three , or they’ll disappear forever, though. Ultimately, the choice to accept or reject comes down to whether you want the watch or not. Of course, you can choose to just never contact him again if you’re desperate to progress through the story as quickly as possible, but you will miss out on a great bit of fun as a result. So, should you trust Halifax during Dubious Provenance? I’d say yes; it’s a much more fun road to take if you’re looking to squeeze every bit of enjoyment out of GTA 6. Plus, who could ever resist a moustache like that? Just getting started in GTA 6 or wondering what to do next? Check out the Official Grand Theft Auto 6 guide right here on IGN. If you're still getting your bearings, discover GTA's new systems with the Beginner's Guide - 67 Tips and Tricks , or get all the details on the first chapters with the Chapter 1 Guide and Tips and Chapter 2 Guide and Tips . If you're already driving all around Leonida and want to know everything there is to find and do, see the Leonida interactive map .",
-   "image": "https://assets-prd.ignimgs.com/2026/11/24/halifax-1795537599565.jpg",
-   "ts": 1795547041.9448166
-  },
-  "d8fe3705a9c1": {
-   "url": "https://www.ign.com/articles/real-life-strip-club-says-its-had-hundreds-of-inquiries-from-gta-6-fans-as-pornhub-traffic-plummets",
-   "source": "IGN",
-   "title": "Real Life Strip Club Says It's Had 'Hundreds of Inquiries' From GTA 6 Fans, as Pornhub Traffic Plummets",
-   "summary": "Strip Clubs are part of the very DNA of GTA 6, and exotic dance chain Spearmint Rhino is making the most of it, hiring a choreographer to recreate the moves of the in-game dancers for its patrons. According to the club, it's in response to a wave of requests from visitors and people sliding into its DMs.",
-   "content": "Strip Clubs are part of the very DNA of GTA 6 , and exotic dance chain Spearmint Rhino is making the most of it, hiring a choreographer to recreate the moves of the in-game dancers for its patrons. According to the club, it's in response to a wave of requests from visitors and people sliding into its DMs. \"I’m fascinated with the attention to detail from Rockstar,\" said the head choreographer, Brooke Wilde. \"I spent hours in Jack of Hearts and Delights Cabaret, mastering each performance to bring back to Spearmint, and now obsessed gamers can put down their controllers, get out of the bedroom, and experience their favourite virtual lap dances with the Spearmint Rhino girls in the real world. While the in-game strip clubs are addictive, nothing beats the real thing.” While we can't be sure exactly how many people are reaching out to their local strip joints for IRL GTA-inspired bodily contact, you have to respect the hustle. It's also an interesting counterpoint given GTA 6's impact on another part of the adult entertainment industry, with Mashable reporting that Pornhub saw a 15.5% drop an hour after the game was released on November 19. Spearmint Rhino's relationship with the series actually goes back to 2013 and GTA 5, when Rockstar used a play on the name of the clubs, Vanilla Rhino, and Rockstar has said that developers for GTA 6 visited strip clubs in Miami and Florida (where Spearmint Rhino has one of its venues) for research purposes. In GTA 6, Jason and Lucia can both go to strip clubs either together as a couple or individually, and can opt-in for VIP lap dances. As explained in our GTA 6 sex and romance guide , you can throw money at dancers, and if you throw most of your money at one dancer they will remove some of their clothes. “While gamers across the world immerse themselves in virtual worlds, demand for authentic real-world experiences has never been higher and we’ve had hundreds of inquiries from GTA 6 fans,\" explained the company president and COO, Kathy Vercher. \"Strip clubs are such an iconic feature in the franchise, and Spearmint Rhino is uniquely positioned to create a real-world experience for gamers. Thanks to the dedication of our Chief Choreographer, Brooke, we’ve been able to bring the in-game lap dance experience into our venues worldwide, with such accuracy that gamers are guaranteed to get a mindblowing real-life experience.” Just getting started in GTA 6 or wondering what to do next? Check out the Official Grand Theft Auto 6 guide right here on IGN. If you're still getting your bearings, discover GTA's new systems with the Beginner's Guide - 67 Tips and Tricks , or get all the details on the first chapters with the Chapter 1 Guide and Tips , Chapter 2 Guide and Tips , and Chapter 3 Guide and Tips . If you're already driving all around Leonida and want to know everything there is to find and do, see the Leonida interactive map .",
-   "image": "https://assets-prd.ignimgs.com/2026/11/24/gta-6-ign-1795542340689.jpg",
-   "ts": 1795547045.2083101
-  },
-  "cd4fc1e5571c": {
-   "url": "https://www.eurogamer.net/gta-6-call-of-duty-fortnite-fc-27-daily-players-alinea",
-   "source": "Eurogamer",
-   "title": "GTA 6 launch knocked Call of Duty's daily players down 42 percent, Alinea estimates",
-   "summary": "Grand Theft Auto 6 's launch took a big bite out of Call of Duty’s player base, according to new estimates from Alinea Analytics, and four days on, it still hasn't recovered. Read more",
-   "content": "",
-   "image": "https://assetsio.gnwcdn.com/Screenshot-2026-11-24-at-17.54.07.png?width=690&quality=85&format=jpg&auto=webp",
-   "ts": 1795547046.8381894
-  },
-  "e5d983fc01c6": {
-   "url": "https://www.polygon.com/gta-6-bugs-glitches/",
-   "source": "Polygon",
-   "title": "GTA 6 Has Recaptured the Beautifully Borked Energy of Skyrim",
-   "summary": "The technically astonishing Grand Theft Auto 6 isn't without its bugs, and those glitches give it the charm of an Elder Scrolls game.",
-   "content": "Grand Theft Auto 6 is a towering technological achievement. It is an open-world game made up of criss-crossing emergent systems that make it feel like life is unfolding all around you, whether you’re there to see it or not. It’s not easy to pull off something so complex — and players are learning that in real time. A few days into its lifespan, players are already finding a host of quirks and bugs that are turning the hyperrealistic GTA 6 into a slapstick comedy show.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/grand-theft-auto-6-grassrivers-chase.jpg",
-   "ts": 1795547048.4737136
-  },
-  "52532ec402cc": {
-   "url": "https://www.gematsu.com/2026/11/the-wolf-among-us-remastered-for-switch-launches-november-29",
-   "source": "Gematsu",
-   "title": "The Wolf Among Us Remastered for Switch launches November 29",
-   "summary": "The Switch version of The Wolf Among Us Remastered will launch via Nintendo eShop on …",
-   "content": "The Switch version of The Wolf Among Us Remastered will launch via Nintendo eShop on … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/11/TWAUR-Switch_11-24-26.jpg",
-   "ts": 1795547050.1183484
-  },
-  "06789b213a90": {
-   "url": "https://www.eurogamer.net/cd-projekt-red-cdpr-witcher-3-4-gta-5-6",
-   "source": "Eurogamer",
-   "title": "You can expect a similar leap between The Witcher 3 and The Witcher 4 as there is between GTA 5 and GTA 6, CD Projekt Red says",
-   "summary": "CD Projekt Red has said people can expect a similar qualitative and technological leap from The Witcher 3 to The Witcher 4 as has been witnessed between Grand Theft Auto 5 and Grand Theft Auto 6 . Read more",
-   "content": "",
-   "image": "https://assetsio.gnwcdn.com/ciri-the-witcher-4.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "ts": 1795547051.7693117
-  },
-  "96d3c2148c80": {
-   "url": "https://www.eurogamer.net/steam-awards-2026-nominations-open-hall-of-fame",
-   "source": "Eurogamer",
-   "title": "The Steam Awards turn 10 with throwback categories and a Game of the Year Hall of Fame",
-   "summary": "Nominations for the 2026 Steam Awards are now open, and to mark the event's 10th anniversary, Valve has brought back some categories from years past and added a Hall of Fame. Read more",
-   "content": "",
-   "image": "https://assetsio.gnwcdn.com/Screenshot-2026-11-24-at-18.32.30.png?width=690&quality=85&format=jpg&auto=webp",
-   "ts": 1795547288.1201756
-  },
   "0f24ea27b621": {
    "url": "https://www.videogameschronicle.com/news/cdpr-has-entered-a-marketing-agreement-with-sony-for-the-witcher-4/",
    "source": "VGC",
@@ -6609,7 +6626,97 @@
    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/c31535ee876aaaa636616f9144e49734b34fee82-1920x1080.webp",
    "ts": 1796140641.8516896,
    "msg": 838
+  },
+  "86513f387305": {
+   "url": "https://www.ign.com/articles/subnautica-2-tar-trek-is-its-biggest-update-yet-and-adds-several-new-biomes-and-a-very-scary-squid",
+   "source": "IGN",
+   "title": "Subnautica 2: Tar Trek Is its Biggest Update Yet and Adds Several New Biomes and a Very Scary Squid",
+   "summary": "After crafting a new depth module for the Tadpole that increased my safe dive depth to 800 meters, as opposed to the 450 meters of the previous version, I set to exploring the new Tar Delta region. This is always one of my favorite moments in a new Subnautica playthrough: imagining how much new stuff I can find now that I can explore so much deeper than before. And like the first game, Subnautica 2 doesn't disappoint with the wonders and dangers a few more fathoms hide.",
+   "content": "Key Preview Takeaways: A new tar-themed region expands the size of Subnautica 2's map significantly. Big story revelations reframe what we're doing on Proteus. The Collector Leviathan is one of the scariest creatures Unknown Worlds has ever devised. Subnautica 2 has always had big shoes to fill… or, fins I guess? Especially when it comes to the iconic and bone-chilling apex predators from the first game, like the Reaper leviathan. But in the 2.0 update for the Early Access version, entitled Tar Trek, I think we might have a new friend truly worthy of my thalassophobic nightmares. And coming along with him is a significant map expansion featuring some new areas that aren't quite like anything we've seen in this series before. Getting Sticky With It Let me be honest up-front here: I wasn't even going to play Subnautica 2 until it released out of Early Access so I could experience the whole story all at once. But it was so tempting that I did end up putting about six hours, mostly messing around and building stuff, into the original release. I mostly avoided following the story so as not to spoil myself. And that meant that jumping right into a pre-made save for Tar Trek was a little bit like reading the first 20 pages of a book, and then suddenly skipping to page 100. For that, and general spoiler reasons, I'm not going to talk too much about the story side of this update. But it's impossible to ignore that we're dealing with some massive alien megastructures this time around, like a colossal underwater power plant bigger than anything in the first game – except maybe the wreck of the Aurora. Guiding me down into the depths was a familiar set of breadcrumbs in the form of black boxes and audio memos left by the colonists who came before me. There is a pretty big and pretty dark plot reveal fairly shortly into this chapter that reframes what we're even doing on Proteus. Without saying exactly what it is, it did make me stop in my tracks and really think for a minute about where the story was headed. Subnautica 1 was all about escaping its watery planet. I have a feeling Subnautica 2 is going to be quite different. New Depths After crafting a new depth module for the Tadpole that increased my safe dive depth to 800 meters, as opposed to the 450 meters of the previous version, I set to exploring the new Tar Delta region. This is always one of my favorite moments in a new Subnautica playthrough: imagining how much new stuff I can find now that I can explore so much deeper than before. And like the first game, Subnautica 2 doesn't disappoint with the wonders and dangers a few more fathoms hide. The delta is made up of six subregions, characterized by rivers of sticky tar that flow along the sea floor and even create formations like waterfalls in some areas. It really feels distinct from anything we've seen in Subnautica previously. And, of course, it's populated by a whole host of new creatures and resources. There's a giant squid in the room I haven't addressed yet: the Collector Leviathan. Tar eels live beneath the grime itself and can spit tar at your submersible to temporarily blind you. Outside of the Tadpole, they can also simply eat you, as I discovered to my dismay. Unlike some of the smaller predators in earlier biomes who might take a little nibble and swim off, it only takes a couple chomps from the tar eel to send you back to the bioprinter. One area is populated by the dried-out remains of Great Jaws, which appear to be giant clam-like creatures. I haven't seen any living ones yet. But the fossilized specimens contain one of the two new resources needed to craft the next tier of gear and tech modules. I also found plans for something called a Resource Crusher in the vicinity, but I never actually built one to find out what it does. Bigger Problems Now, there's a giant squid in the room I haven't addressed yet: the Collector Leviathan. This huge, bioluminescent, squid-like creature patrols the whole Tar Delta region and e",
+   "image": "https://assets-prd.ignimgs.com/2026/11/30/subnautica2-1796074007451.jpg",
+   "ts": 1796147126.664495,
+   "msg": 839
+  },
+  "2c58fdc69b96": {
+   "url": "https://www.ign.com/articles/world-of-warcraft-gets-a-roguelite-game-mode-today",
+   "source": "IGN",
+   "title": "World of Warcraft Gets a Roguelite Game Mode Today",
+   "summary": "World of Warcraft Midnight: Echoes of the Worldcore, or patch 12.1.7, launches today, and while it moves the story of Midnight forward — ironically by going back to The War Within zone of Dornogal — the real highlight is Talebound, a temporary roguelite game mode.",
+   "content": "World of Warcraft Forever blew up last month, becoming the biggest launch in WoW history , but retail (or modern) WoW has continued cooking in the background. And today, the game is getting an entirely new game mode, at least for a while. World of Warcraft Midnight: Echoes of the Worldcore , or patch 12.1.7, launches today, and while it moves the story of Midnight forward — ironically by going back to The War Within zone of Dornogal — the real highlight is Talebound, a temporary roguelite game mode. Talebound will live in the World of Warcraft client, and to access it you just need to go to 'Game Mode' on the top of the screen and then select 'Talebound.' It's a roguelite built into WoW, and you'll play as one of three bespoke classes (Witch, Slayer, and Inquisitor), and try to progress as far as you can in one of four stories. You'll return to a hub between each run, and you'll be able to upgrade abilities and buy equipment that'll help you progress further next time, just like any other roguelite. But while this game mode exists on its own, you'll earn a currency that you can spend on things like mounts, transmog and housing items that you can buy on your actual retail toons. Blizzard hasn't announced an end date for Talebound, but there are a lot of rewards to buy, and my past experience doesn't exactly fill me with confidence that this game mode is going to stick around for the long term. After all, Talebound is not the first extra game mode Blizzard has released for retail WoW. Back in 2024, Blizzard released Plunderstorm, a Battle Royale mode that was around for about six weeks, and had a lot of pirate-themed cosmetics that you could earn. Blizzard did bring it back for a while in 2025, so it might end up being some kind of recurring event. Beyond the new Roguelite mode, WoW is getting a new chapter to the Midnight story campaign, new Lorewalking Quests, and the Turbulent Timeways event is returning. This time around, the reward is the 'Markeet of the Infinite' mount, which is basically a giant eagle with an Infinite Dragonflight colorway. It does look nice, but it looks like another recolor of the existing eagle mounts from Dragonflight. It's far from the worst mount added to the game recently, though. There won't be any new dungeons or raids with this update, those will be coming in patch 12.2 sometime early next year. However, it does sound like that update is going to be pretty significant, with Blizzard even coming out and saying that it's going to make raids have less punishing 'one-shot' mechanics . So, we'll just have to wait and see how that plays out next season.",
+   "image": "https://assets-prd.ignimgs.com/2026/12/01/c2plhucsvmad1789246424707-1796141005118.avif",
+   "ts": 1796147128.943312,
+   "msg": 840
+  },
+  "b35d28a9aba7": {
+   "url": "https://www.polygon.com/pokemon-tcg-pocket-new-set-legend-of-the-silver-ocean-lugia/",
+   "source": "Polygon",
+   "title": "Pokémon TCG Pocket’s Next Set Leaks Online",
+   "summary": "Pokémon TCG Pocket’s YouTube account accidentally announced the game’s next set before deleting the video.",
+   "content": "It seems the Pokémon YouTube channel accidentally leaked Pokémon TCG Pocket 's next set early with a trailer that was removed about 45 minutes after it was posted. Titled Legend of the Silver Ocean, the new set will be released on Dec. 16, 2026. It’s centered on the Johto region's Lugia, which will receive its second ex card. While the trailer was quickly delisted, the fan wiki Serebii compiled all the new cards announced so far.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/lugia-screenshot.jpg",
+   "ts": 1796147130.6329072,
+   "msg": 841
+  },
+  "4fcabc7c1765": {
+   "url": "https://www.polygon.com/skyrim-skyblivion-oblivion-mod-release-date-announced/",
+   "source": "Polygon",
+   "title": "Skyrim’s Massive Oblivion Mod Finally Has a Release Date ‘Locked In’",
+   "summary": "Skyrim’s massive Skyblivion mod that remakes The Elder Scrolls 4 will officially release in 2027",
+   "content": "Elder Scrolls fans are finally getting a long-awaited release next year, but it isn't The Elder Scrolls 6: Sentinel . Skyblivion , the massive community mod that recreates Oblivion within Skyrim ' s engine, has announced that it has set a release date , though the team isn't revealing the exact date just yet . We do know that it will release in the first quarter of next year, with more news to come soon.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/10/skyrim-card-art-unrelenting-force-1.jpg",
+   "ts": 1796147132.3965318,
+   "msg": 842
+  },
+  "64ba38c835d3": {
+   "url": "https://www.eurogamer.net/steam-monopoly-player-survey-platform-features",
+   "source": "Eurogamer",
+   "title": "61% of Steam users reckon Valve has a \"monopoly\", but most don't really care because the user experience is so good",
+   "summary": "Steam's dominance of the PC platform has often been described as a functional monopoly, given the store's sheer scale and reach compared to all its competitors. That sentiment is most frequently shared by game developers, publishers, and industry watchers, but new research has shown players agree - even if they won't change where they buy their games. Read more",
+   "content": "",
+   "image": "https://assetsio.gnwcdn.com/steam_share_image.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "ts": 1796147134.0926087,
+   "msg": 843
+  },
+  "67222783d939": {
+   "url": "https://www.eurogamer.net/monster-hunter-wilds-ascendance-saturation-filter-changes",
+   "source": "Eurogamer",
+   "title": "Monster Hunter Wilds' expansion, Ascendance, isn't just adding new stuff: it's also addressing one of my main complaints about the base game",
+   "summary": "Today, Capcom posted an announcement about how it's leveraging community voices in the development of Monster Hunter Wilds Ascendance to - hopefully - make a better final product. This isn't a surprise: the release of the base game was marred by various controversies - from a lack of challenge to poor performance , the game attracted a lot of negative attention in its first few months on sale. Read more",
+   "content": "",
+   "image": "https://assetsio.gnwcdn.com/MH_Wilds_Ascendance.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "ts": 1796147136.0000138,
+   "msg": 844
+  },
+  "92bf6d45f774": {
+   "url": "https://www.polygon.com/blizzard-wow-forever-diablo-starcraft-holly-longdale/",
+   "source": "Polygon",
+   "title": "Blizzard Shakeup Suggests Diablo and StarCraft Will Get the WoW: Forever Treatment",
+   "summary": "World of Warcraft producer Holly Longdale has a new job overseeing legacy games in Blizzard's other franchises",
+   "content": "Holly Longdale, who has been Blizzard's head producer on World of Warcraft since 2022 and who oversaw the incredibly successful launch of WoW: Forever this year, has a new job at Blizzard with intriguing ramifications for the studio's future plans.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/wow_forever_dwarfshaman_launchart-1.png",
+   "ts": 1796147137.7020226,
+   "msg": 845
+  },
+  "25fbacb497cb": {
+   "url": "https://www.polygon.com/pokemon-go-tropical-paradise-event-shiny-pyukumuku/",
+   "source": "Polygon",
+   "title": "Pokémon Go 'Tropical Paradise' event guide",
+   "summary": "Our Pokémon Go guide explains how to find a Pyukumuku and the other bonuses as part of the \"Tropical Paradise\" event.",
+   "content": "Pokémon Go is kicking off December with a tropical event, \"Tropical Paradise,\" featuring the debut of Pyukumuku . This event runs from Dec. 1-7 , and also includes the debut of Super Max Level Mega Slowbro .",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/unnamed.jpg",
+   "ts": 1796147433.5949607,
+   "msg": 846
+  },
+  "4c9db16c55d0": {
+   "url": "https://www.gematsu.com/2026/12/game-pass-adds-there-are-no-ghosts-at-the-grand-schedule-i-doki-doki-literature-club-plus-and-more-in-early-to-mid-december",
+   "source": "Gematsu",
+   "title": "Game Pass adds There Are No Ghosts at the Grand, Schedule I, Doki Doki Literature Club Plus!, and more in early to mid December",
+   "summary": "Microsoft has announced new titles coming to Game Pass in early to mid December, including …",
+   "content": "Microsoft has announced new titles coming to Game Pass in early to mid December, including … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Xbox-Game-Pass_12-01-26.jpg",
+   "ts": 1796147435.395742,
+   "msg": 847
   }
  },
- "updated_at": "2026-12-01T16:01:19Z"
+ "updated_at": "2026-12-01T17:54:32Z"
 }
