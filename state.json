@@ -651,7 +651,9 @@
   "d2ab0d25c4a5": 1796093136.7553434,
   "5ac159688f5b": 1796093138.3517492,
   "094ae7dc0279": 1796100123.4277322,
-  "dfa16bfab7bb": 1796108338.5842755
+  "dfa16bfab7bb": 1796108338.5842755,
+  "c3bb14c73da5": 1796117604.9434197,
+  "d2f81d068478": 1796117604.9434536
  },
  "sent": [
   {
@@ -3425,18 +3427,18 @@
    "game": "Pururun Pose Show",
    "event": "pururun pose show announced for pc",
    "msg": 811
+  },
+  {
+   "id": "d2f81d068478",
+   "ts": 1796117605.3596942,
+   "source": "Eurogamer",
+   "title": "Valve cancels February 2027 Steam Next Fest because it can't handle the number of game and demo submissions, but stops short of mentioning AI slop",
+   "game": "Steam",
+   "event": "valve cancels february 2027 steam next fest",
+   "msg": 812
   }
  ],
  "pending": {
-  "c40f8eb35d99": {
-   "url": "https://www.eurogamer.net/dawn-of-war-4-trailer-vashtorr-chaos-tease",
-   "source": "Eurogamer",
-   "title": "Dawn of War 4's newest trailer teases the appearance of a fan-favourite character in the game's post-launch DLC",
-   "summary": "As Dawn of War 4 's December release date inches ever closer, a new trailer appears to have teased a fan-favourite character's inclusion in the RTS's first post-launch DLC. Read more",
-   "content": "",
-   "image": "https://assetsio.gnwcdn.com/Warhammer-40%2C000_-Dawn-of-War-4---Official-Announcement-Trailer-_-gamescom-2025-0-16-screenshot.png?width=690&quality=85&format=jpg&auto=webp",
-   "ts": 1795463686.1619604
-  },
   "525ba0d2fc75": {
    "url": "https://www.ign.com/articles/family-friendly-fortnite-streamer-viral-gta-6-zoo-rampage",
    "source": "IGN",
@@ -6265,7 +6267,17 @@
    "image": "https://www.gematsu.com/wp-content/uploads/2026/11/Pururun-Pose-Show-Ann_11-30-26.jpg",
    "ts": 1796093137.1516502,
    "msg": 811
+  },
+  "d2f81d068478": {
+   "url": "https://www.eurogamer.net/steam-next-fest-february-2027-cancelled",
+   "source": "Eurogamer",
+   "title": "Valve cancels February 2027 Steam Next Fest because it can't handle the number of game and demo submissions, but stops short of mentioning AI slop",
+   "summary": "Valve has announced that Steam Next Fest's upcoming February 2027 edition has been cancelled. Next Fests are events where game developers release demos to promote their upcoming games and solicit player feedback. Read more",
+   "content": "",
+   "image": "https://assetsio.gnwcdn.com/steam-next-fest-october-2023-logo.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "ts": 1796117605.3596995,
+   "msg": 812
   }
  },
- "updated_at": "2026-12-01T07:02:53Z"
+ "updated_at": "2026-12-01T09:37:21Z"
 }
