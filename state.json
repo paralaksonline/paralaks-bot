@@ -707,7 +707,25 @@
   "4062b28048fc": 1796132720.7172549,
   "4fac91474722": 1796132722.4355326,
   "9b3bd781a98d": 1796132724.1714196,
-  "abf09f37aa3b": 1796132725.8497877
+  "abf09f37aa3b": 1796132725.8497877,
+  "97bd46d3ad65": 1796140524.92088,
+  "c0762d81d308": 1796140524.92088,
+  "db0b978923c6": 1796140524.92088,
+  "5e6149bd07ab": 1796140524.92088,
+  "9f23e18f26a4": 1796140524.92088,
+  "ddba9a809fe5": 1796140524.92088,
+  "361f6c012982": 1796140579.589072,
+  "a8c0cbd30c9b": 1796140581.15715,
+  "b294e1d3e58c": 1796140581.1572237,
+  "e20854150afd": 1796140582.8547642,
+  "0f490001b577": 1796140584.4070277,
+  "a3fe60590433": 1796140584.4070966,
+  "d92bb4dfc360": 1796140584.4071047,
+  "9ed602f5a899": 1796140585.9844444,
+  "9213f49bdc50": 1796140638.2133832,
+  "c92b78490a7d": 1796140638.21341,
+  "4e042c346226": 1796140639.8075738,
+  "11801b47ace8": 1796140641.502215
  },
  "sent": [
   {
@@ -3661,72 +3679,72 @@
    "game": "Voivod: The Nuclear Warrior",
    "event": "voivod the nuclear warrior launch date announced",
    "msg": 831
+  },
+  {
+   "id": "361f6c012982",
+   "ts": 1796140579.9570248,
+   "source": "IGN",
+   "title": "Swery Says He Might Have to Stop Playing GTA 6 Because of NPC Road Rage",
+   "game": "GTA 6",
+   "event": "swery might stop playing gta 6 due to npc road rage",
+   "msg": 832
+  },
+  {
+   "id": "b294e1d3e58c",
+   "ts": 1796140581.6546462,
+   "source": "Gematsu",
+   "title": "Demon Turf coming to Switch 2 on December 22",
+   "game": "Demon Turf",
+   "event": "demon turf coming to switch 2 on december 22",
+   "msg": 833
+  },
+  {
+   "id": "e20854150afd",
+   "ts": 1796140583.2068944,
+   "source": "IGN",
+   "title": "GTA 6 Players Are Already Pulling Off Ridiculously Stylish Heists That Even Rockstar Probably Never Saw Coming",
+   "game": "GTA 6",
+   "event": "gta 6 players pulling off stylish heists",
+   "msg": 834
+  },
+  {
+   "id": "d92bb4dfc360",
+   "ts": 1796140584.784314,
+   "source": "Gematsu",
+   "title": "Lufia I & II: The Sinistrals Saga launches April 22, 2027",
+   "game": "Lufia I & II: The Sinistrals Saga",
+   "event": "lufia i and ii the sinistrals saga launches april 22 2027",
+   "msg": 835
+  },
+  {
+   "id": "c92b78490a7d",
+   "ts": 1796140638.6074436,
+   "source": "Eurogamer",
+   "title": "Just hours after Rockstar patched out a first-person glitch in GTA 6, intrepid players have found another one",
+   "game": "Grand Theft Auto 6",
+   "event": "gta 6 first person glitch patched new one found",
+   "msg": 836
+  },
+  {
+   "id": "4e042c346226",
+   "ts": 1796140640.3020828,
+   "source": "Gematsu",
+   "title": "Second Stone adds PS5, Xbox Series, and Switch 2 versions",
+   "game": "Second Stone",
+   "event": "second stone adds ps5 xbox series switch 2 versions",
+   "msg": 837
+  },
+  {
+   "id": "11801b47ace8",
+   "ts": 1796140641.851685,
+   "source": "Polygon",
+   "title": "What time does TFT Set 19 release in your time zone?",
+   "game": "Teamfight Tactics",
+   "event": "tft set 19 release time and schedule",
+   "msg": 838
   }
  ],
  "pending": {
-  "bfc495153021": {
-   "url": "https://www.polygon.com/pokemon-november-countdown-music-video/",
-   "source": "Polygon",
-   "title": "Pokémon’s Hyped Countdown Might Be Leading to a Letdown",
-   "summary": "Pokémon's social media has counting down toward something happening on Nov. 30, and it looks like the announcement will just be a music video.",
-   "content": "In October and early November, The Pokémon Company started counting down toward the end of the month, as noted by Serebii webmaster Joe Merrick . Using Poké Ball-themed logos created for the franchise's 30th anniversary , Pokémon teased some sort of announcement for Nov. 30 at 14:00 UTC.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/untitled-design-2.png",
-   "ts": 1795536950.0360458
-  },
-  "98855ca828cc": {
-   "url": "https://www.polygon.com/mass-effect-universe-returning-squad-members-mass-effect-3-ending/",
-   "source": "Polygon",
-   "title": "Canceled Mass Effect Addressed Squad Members’ Fates, Writer Reveals",
-   "summary": "A writer on the canceled Mass Effect: Universe hinted at how the game would handle returning characters and Mass Effect 3's ending.",
-   "content": "Following the cancellation of the fifth mainline Mass Effect game, Mass Effect: Universe , fans can't help but wonder what could have been. In a recent Reddit AMA , Universe writer Cat Valente answered questions about the sequel, including how it would have addressed squad mates’ fates and Mass Effect 3 ’s controversial endings. Valente is an award-winning sci-fi and fantasy author and a Mass Effect series veteran, having previously written the 2018 novel Mass Effect: Annihilation . She worked on Universe for three years.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/me-universe-liara-16-9.jpg",
-   "ts": 1795540795.6332824
-  },
-  "e62602da3146": {
-   "url": "https://www.ign.com/articles/gta-6-red-dead-redemption-2-easter-eggs-secrets-details",
-   "source": "IGN",
-   "title": "The Definitive Proof That GTA 6 and Red Dead Redemption Share The Same Universe",
-   "summary": "Here are the seven easter eggs in GTA 6 that prove Red Dead Redemption and Grand Theft Auto take place in the same universe.",
-   "content": "From action movies to popular memes, there are dozens and dozens of Easter eggs and references to wider pop culture in GTA 6. But Rockstar has also slipped in more than a few nods to some of the studio’s previous games within Leonida. There’s a Manhunt-themed tattoo, for example, and a ludicrously convoluted secret that has already been unearthed involving a portal back to the days of Vice City. But one series is showing up more than others: Red Dead Redemption. We’re still working our way through finding all of them, as is the rest of the internet, but so far we’ve found seven secrets that relate to the developer’s beloved Western games. From hats and guns to road names and license plates, here are seven Red Dead Easter eggs in GTA 6. Valentine Drive If you’re looking for hidden details about Red Dead, the Western-themed Frontier Mini Golf course is a natural place to start. While none of the holes directly tell the tale of Red Dead Revolver, Red Dead Redemption, or its prequel—aside from squinting at hole four and seeing a snowy train wreck as a tangential nod to RDR2’s prologue—there are still things to find. We’ll get on to who can be seen roaming it in a moment, but before you even set foot inside, an Easter egg can be found. That’s because the attraction itself is located on Valentine Drive, a reference to the first major town you explore in Chapter 1 of Red Dead Redemption 2’s story. This is the location where Arthur famously drinks a few too many beers, has a bit of a dance, and looks for his friend, Lenny. Sadly, alcohol doesn’t seem to be served at this Mini Golf, although there’s nothing stopping you from bringing your own six-pack in. Tiny Arthur Morgan Once you’re on the course, though, a little friend with a familiar face riding on his back may well walk up to you. A small chihuahua with a cowboy toy, dressed in remarkably similar clothing to what Red Dead Redemption 2 protagonist Arthur Morgan wore in many of the game’s trailers. Feel free to give the little guy a pet, too, and his gun-toting rider will look like he’s giving it a little “yeehaw”. Adorable. Arthur’s Hat Perhaps more life-sized Arthur Morgan Easter eggs are more your thing, though. Well, get yourself over to Port Gellhorn to get your hands on, and head in, one such thing. Follow the trail of signs and balloons to find a resident looking to get rid of any old tat. Hidden amongst it all, though, is a real treasure. No, not the cow-patterned Hawaiian shirt, but something that will make fans of Red Dead Redemption 2’s hearts flutter a little: a genuine cowboy hat. Not just any cowboy, either, but Arthur himself. The dark brown colour, complete with twisted rope around the rim, is unmistakable, and is now Jason or Lucia’s to wear whenever they like. An absolute bargain at $35, too. Duke Arms As if we needed any further proof that the Grand Theft Auto and Red Dead Redemption stories take place in the same universe, the Duke Arms Company cements this. At any of Leonida’s Ammu-Nation stores, you can find weapons made by the same gun company that produced the Duke 1853 Navy Revolver in Red Dead Online. On the packaging found inside GTA 6’s gun stores, you can also spot 1853 written out in Roman numerals (MDCCCLIII) on the boxes. It just can’t be a coincidence. Flaco Hern á ndez and Blackwater “The Cowboy’s Prayer is To Die Young” is a Wild West-set novel of which you can read a few pages in GTA 6. There are a few fun little details hidden within. First, a mention of Blackwater, the port city from Red Dead Redemption and its prequel, where John Marston chooses to build his ranch near to. But there’s also a familiar name to those who chose to fully engage with RDR2’s side activities. Flaco Hernández was an infamous outlaw who you can meet during the 2018 game’s “The Noblest of Men, and a Woman” stranger mission. At the end of that story, you knock on his cabin by Cairn Lake and defeat him in a duel. The book in GTA 6 recounts all of these details, confirming",
-   "image": "https://assets-prd.ignimgs.com/2026/11/24/red-dead-blog-1795529199286.jpg",
-   "ts": 1795540797.4529288
-  },
-  "53c16a430722": {
-   "url": "https://www.gematsu.com/2026/11/atomic-heart-the-cube-teaser-trailer-archive-file-1",
-   "source": "Gematsu",
-   "title": "Atomic Heart: The CUBE teaser trailer ‘Archive File #1’",
-   "summary": "Mundfish has released a new teaser trailer for June 2025-announced multiplayer RPG Atomic Heart: The …",
-   "content": "Mundfish has released a new teaser trailer for June 2025-announced multiplayer RPG Atomic Heart: The … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/11/Atomic-Heart-Teaser_11-24-26.jpg",
-   "ts": 1795540799.1900208
-  },
-  "a00a2b7de5df": {
-   "url": "https://www.polygon.com/pokemon-go-twilight-wishes-pass-sun-moon-umbreon-espeon/",
-   "source": "Polygon",
-   "title": "Pokémon Go 'Twilight Wishes' event guide",
-   "summary": "Here's everything you need to know about Pokémon Go's \"Twilight Wishes\" event, including how to get the sun and moon crown Pikachu.",
-   "content": "Pokémon Go ’s \"Twilight Wishes\" event is here to wrap up the \"Twilight Trails\" season. Running from Nov. 24-30 , this event brings back the Pokémon featured in the previous events throughout the season, and marks the return of Espeon and Umbreon in their themed scarfs, as well as Pikachu in their sun and moon crowns.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/unnamed-4.jpg",
-   "ts": 1795540800.9980311
-  },
-  "9f487804d853": {
-   "url": "https://www.gematsu.com/2026/11/paper-shredder-launches-january-12-2027",
-   "source": "Gematsu",
-   "title": "Paper Shredder launches January 12, 2027",
-   "summary": "Incremental game Paper Shredder will launch for Xbox Series and PC via Steam and Microsoft …",
-   "content": "Incremental game Paper Shredder will launch for Xbox Series and PC via Steam and Microsoft … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/11/Paper-Shredder-Date_11-24-26.jpg",
-   "ts": 1795540803.0014172
-  },
-  "57aa9f72654c": {
-   "url": "https://www.polygon.com/playstation-marathon-symbiosis-update-bishop-shell-trailer/",
-   "source": "Polygon",
-   "title": "Bungie Officially Shows Off Marathon’s Most Exciting Update Feature",
-   "summary": "PlayStation’s extraction shooter, Marathon shows off Bishop shell coming in massive Symbiosis update",
-   "content": "Marathon 's big Symbiosis update has been teased for weeks, but now it's almost here. Developer Bungie is set to release the major overhaul of its extraction shooter on Dec. 8, bringing plenty of new features such as dedicated PvE. One of the biggest additions, however, is an entirely new shell (think of these as Marathon 's character classes) called Bishop. Now Bungie has shared our best look at Bishop yet.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/04/marathon-_-official-announce-trailer-0-3-screenshot.png",
-   "ts": 1795540953.7160077
-  },
   "5369499c4efb": {
    "url": "https://www.polygon.com/gta-6-fake-looney-tunes-wall-where-is-map-location-car-crash-videos/",
    "source": "Polygon",
@@ -6521,7 +6539,77 @@
    "image": "https://www.gematsu.com/wp-content/uploads/2026/11/Voivod-Dated_11-11-26.jpg",
    "ts": 1796132726.3121173,
    "msg": 831
+  },
+  "361f6c012982": {
+   "url": "https://www.ign.com/articles/swery-says-he-might-have-to-stop-playing-gta-6-because-of-npc-road-rage",
+   "source": "IGN",
+   "title": "Swery Says He Might Have to Stop Playing GTA 6 Because of NPC Road Rage",
+   "summary": "Deadly Premonition creator Swery says he might have to stop playing GTA 6 because of all the abuse he's getting from NPCs.",
+   "content": "Since GTA 6 burst onto consoles on November 19, game developers have been sharing their own impressions of Rockstar’s long-awaited tour-de-force. This includes Japanese game creator and writer Hidetaka Suehiro, AKA Swery65, known for creating a wide variety of eccentric titles with cult followings, including the Twin Peaks-inspired Deadly Premonition series. Swery praised GTA 6 in Japanese when it first launched, saying: “GTA 6 feels really good. Beyond just being realistic or beautiful, the character modelling is excellent. They are appealing and have a certain depth to them,” adding in English that it was “great work.” From Swery’s official X / Twitter account, it seems he spent a lot of time in Leonida on GTA 6's launch day. He posted about being shocked at how many hours he put in, before booting up the PS5 again to play some more GTA 6 instead of going to bed. However, you can have too much of a good thing. By November 26, dealing with errands outside the game had made Swery feel less like driving around in GTA 6. “Today I cleared a bunch of real-life errand quests like ‘Head to point A,’ and, ‘Next, go to point B.’ I drove so much I’m completely wiped out, so I’m not playing GTA 6 tonight…” he tweeted . By November 29, he confessed that GTA 6’s motorists were really getting to him. “I’m in Chapter 3 of GTA 6. I’ll just be driving around and people swear at me, honk at me, sometimes even chase me in their cars. It’s really wearing me down. Turning off subtitles helped a little, but hearing all that abuse still gets to me. I’m not sure I can keep playing.” However, commenters weighed in that the road rage in GTA 6 also felt like a realistic, if somewhat exaggerated, representation of what it feels like to drive around large American cities like Miami. “I'm very impressed how the AI actually chooses to just break the road laws and run red lights or break (sic) check people like assholes,” one person said. GTA 6's Leonida is, after all, based on an over-the-top version of Florida. Swery is well-known for creating eccentric (and often amusingly janky) games populated by odd characters including stealth action title Spy Fiction and The Good Life, which features the most charmingly picturebook English village whose inhabitants just happen to turn into cute animals at night. In recent years, he’s made limb-losing VR poker game Death Game Hotel and 2025’s Hotel Barcelona , a slasherflick-inspired action roguelike made in collaboration with fellow game creator Suda51. This complaint about GTA 6’s motorists from Swery is quite funny to anyone who has played his over-the-top games, as you will either love the quirkiness or find them annoying as heck. I’m personally ready to make a Sinner’s Sandwich as a late Thanksgiving treat and tell you what Mr. Stewart said. Since GTA 6’s release, many other game developers have been praising the game’s realism. This includes Naughty Dog’s Michael Barcley, who described how GTA 6 had raised the bar : “I’ve made video games for 19 years and GTA 6 appears to me as a Bugatti Veyron would to a nervous Victorian child.” He also praised the game’s realistic lighting. “I'm always astonished that their environmental lighting is mostly dynamic and looks as good if not better than most baked lighting,” he said on X / Twitter, before continuing : \"They do matte style overcast lighting during cloudy days that looks so realistic I just sit and look at the street.\" We’ve got the Official Grand Theft Auto 6 guide here on IGN, complete with comprehensive walkthroughs up to Chapter 5 , guides for the Optional Missions and Illegal Operations you’ll find in Leonida, and much more. Just getting started in Chapter 1 ? Check out our Beginner's Guide - 67 Tips and Tricks , and make a note of the Best Free Weapons to Find Early . If you're already driving all around Leonida and want to know everything there is to find and do, see the Leonida interactive map .",
+   "image": "https://assets-prd.ignimgs.com/2026/12/01/gtavi-15-1796129075003.jpg",
+   "ts": 1796140579.9570322,
+   "msg": 832
+  },
+  "b294e1d3e58c": {
+   "url": "https://www.gematsu.com/2026/12/demon-turf-coming-to-switch-2-on-december-22",
+   "source": "Gematsu",
+   "title": "Demon Turf coming to Switch 2 on December 22",
+   "summary": "Publisher Playtonic Friends and developer Fabraz will release Demon Turf – Nintendo Switch 2 Edition on …",
+   "content": "Publisher Playtonic Friends and developer Fabraz will release Demon Turf – Nintendo Switch 2 Edition on … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/11/Demon-Turf-Switch-2_12-01-26.jpg",
+   "ts": 1796140581.6546507,
+   "msg": 833
+  },
+  "e20854150afd": {
+   "url": "https://www.ign.com/articles/gta-6-players-share-best-heists-getaways",
+   "source": "IGN",
+   "title": "GTA 6 Players Are Already Pulling Off Ridiculously Stylish Heists That Even Rockstar Probably Never Saw Coming",
+   "summary": "GTA 6 players are pulling off perfect heists with creative strategies none of us saw coming.",
+   "content": "As I write this, GTA 6 hasn't even been out for two weeks. And yet, some players seem to already know the game like the back of their hand, pulling off heists using tricks that many of us would never even think of. Warning! GTA 6 spoilers follow. Most of these tricks are centred around the heists and hold-ups you can pull off across Leonida. Once you have access to all the tools you need, you can rob any business you like; the hard part is getting away unscathed, and with all of your loot in hand. But some of you just make it look easy, while the rest of us can only look on in awe, so we thought it would be fun to create a roundup of the most stylish GTA 6 heists we've seen so far. Most stylish GTA 6 heists from across social media First up are the creative getaways. There are a few floating around right now, with the most popular looking like something straight out of a heist movie. I present you with my most elaborate extract technique by u/AuthenticWeeb in GTA6 This getaway, from Redditor AuthenticWeeb, requires some prep work. The player has Jason camped out in a truck far away from the business they just robbed. Lucia makes her way over to Jason by bike, evading the cops. They then have Lucia hop into the back of a truck, which Jason drives away to safety, keeping Lucia out of the police's line of sight. A smiliar method comes courtesy of streamer NickEh30 — who you may know as the guy who is playing GTA 6 like a serial killer . Don't worry, you don't need to adopt all of his methods for this bank robbery strat, you just need access to both Jason and Lucia, and have one of them in a tow truck. Here, NickEh30 has Lucia rob the bank, speed away in her car, and then swap to Jason. Jason then uses his truck to tow Lucia away in her own car. Then, pull over and have them swap outfits, and the cops are none the wiser. NickEh30 pulls off a PERFECT silent heist in GTA 6, using a GENIUS tow truck escape 🤯 https://t.co/QMuo7gnCJY — KickChamp (@Kick_Champ) November 28, 2026 Another method is to give the cops something else to worry about. One player does that by luring them into a gang's territory, creating a fight between the police and the gang. In the confusion and violence that ensues, it's easier for Jason and Lucia to make their escape. 😳 UN JOUEUR TROUVE UNE TECHNIQUE DE GÉNIE POUR ÉCHAPPER À 5 ÉTOILES DE POLICE DANS GTA 6 ! Il attire les policiers vers un repaire de gang, provoque un affrontement entre les deux camps et en profite pour s’échapper. https://t.co/zB5hUUGUbQ — La Twitchance (@LaTwitchance) November 30, 2026 Then, we have the only strat here that I can personally attest to: escaping by boat. If you can find one, it's always worth it, as the cops seem to struggle to mobilise coastguard support. And even when they do, you have much more space to play around with. Normally, you'd have to make your way to a dock and hope there's a boat there for the taking. However, streamer Cash Nasty managed to work with what he had. When he came across another car towing a boat, he quickly carjacked them, and then drove straight into the ocean, with the cops already hot on his tail. He crashes into the water, forcing Jason out of the car, but the boat lands perfectly, ready for him to jump on and make his way to safety. CashNasty pulled off a 200 IQ escape in GTA 6 after getting chased by cops and realizing he could use a boat attached to a truck to make his getaway on the water 😭🔥 https://t.co/8LpoMox1px — Salt 💫 (@ilySalt) November 22, 2026 Finally, we have to spotlight the heists that are pulled off so flawlessly that you don't quite know how they pulled them off. First up, there's this one with a solo Lucia, which gets a shoutout for no other reason than it begins and ends with Lucia calmly smoking a cigarette. Considering all the high speed chases we end up in, it's a great flex to make it look this effortless. Solo Lucia Jewelry Store Robbery (Clean Getaway) Working on faster cleaner runs but learning how to get out before a",
+   "image": "https://assets-prd.ignimgs.com/2026/12/01/gtavi-18-1796133698825.jpg",
+   "ts": 1796140583.2069054,
+   "msg": 834
+  },
+  "d92bb4dfc360": {
+   "url": "https://www.gematsu.com/2026/12/lufia-i-ii-the-sinistrals-saga-launches-april-22-2027",
+   "source": "Gematsu",
+   "title": "Lufia I & II: The Sinistrals Saga launches April 22, 2027",
+   "summary": "Lufia I & II: The Sinistrals Saga will launch for PlayStation 5, Switch 2, Switch, …",
+   "content": "Lufia I & II: The Sinistrals Saga will launch for PlayStation 5, Switch 2, Switch… Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Lufia-1-2-Date_12-01-26.jpg",
+   "ts": 1796140584.7843187,
+   "msg": 835
+  },
+  "c92b78490a7d": {
+   "url": "https://www.eurogamer.net/gta-6-first-person-glitch-take-two",
+   "source": "Eurogamer",
+   "title": "Just hours after Rockstar patched out a first-person glitch in GTA 6, intrepid players have found another one",
+   "summary": "Yesterday, Rockstar pushed out GTA 6's biggest update yet . The patch addressed many issues - including a glitch that sort-of let you play the game in 60FPS mode on Xbox Series X/S - but the most headline-catching fix related to a sneaky first-person mode players had managed to activate via using their in-game phones. Read more",
+   "content": "",
+   "image": "https://assetsio.gnwcdn.com/Pink-Growler-dog-drawing.png?width=690&quality=85&format=jpg&auto=webp",
+   "ts": 1796140638.6074476,
+   "msg": 836
+  },
+  "4e042c346226": {
+   "url": "https://www.gematsu.com/2026/12/second-stone-adds-ps5-xbox-series-and-switch-2-versions",
+   "source": "Gematsu",
+   "title": "Second Stone adds PS5, Xbox Series, and Switch 2 versions",
+   "summary": "Action RPG Second Stone will launch for PlayStation 5, Xbox Series, and Switch 2 alongside …",
+   "content": "Action RPG Second Stone will launch for PlayStation 5, Xbox Series, and Switch 2 alongside … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Second-Stone-Consoles-Announce_12-01-26.jpg",
+   "ts": 1796140640.3020866,
+   "msg": 837
+  },
+  "11801b47ace8": {
+   "url": "https://www.polygon.com/teamfight-tactics-tft-set-19-prismatic-tours-release-time/",
+   "source": "Polygon",
+   "title": "What time does TFT Set 19 release in your time zone?",
+   "summary": "TFT Set 19: \"Prismatic Tours\" is coming on Wed. Dec. 2, along with the return of a beloved mechanic. Here's what time you can play in your time zone.",
+   "content": "Teamfight Tactics Set 19 , also known as \" Prismatic Tours ,\" is going live on Wednesday, Dec. 2 with patch 19.1.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/c31535ee876aaaa636616f9144e49734b34fee82-1920x1080.webp",
+   "ts": 1796140641.8516896,
+   "msg": 838
   }
  },
- "updated_at": "2026-12-01T13:49:22Z"
+ "updated_at": "2026-12-01T16:01:19Z"
 }
