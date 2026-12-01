@@ -746,7 +746,17 @@
   "96a62c3c3194": 1796153689.2959328,
   "1a0e8a05420a": 1796153689.2959328,
   "3ea848a008fa": 1796153689.2959328,
-  "4a6a69eca969": 1796153689.2959328
+  "4a6a69eca969": 1796153689.2959328,
+  "aaf48cc23f67": 1796161027.8634353,
+  "a1b319195c0e": 1796161201.7405663,
+  "817eab443dae": 1796161203.3933165,
+  "e27f56cc2dcc": 1796161203.3933883,
+  "d0bd0ac063c5": 1796161204.9821172,
+  "a789a8665301": 1796161206.6750102,
+  "09265a0fbad7": 1796161208.2228339,
+  "ae55ad581ab4": 1796161209.7995234,
+  "6a296db24876": 1796161211.3601923,
+  "c1e873caa886": 1796161344.3149111
  },
  "sent": [
   {
@@ -3844,81 +3854,81 @@
    "game": "",
    "event": "xbox game pass early to mid december additions announced",
    "msg": 847
+  },
+  {
+   "id": "a1b319195c0e",
+   "ts": 1796161202.1931908,
+   "source": "IGN",
+   "title": "There Is No GTA 6 Graphics Downgrade, Tech Experts Say — It's Just Cloudy",
+   "game": "Grand Theft Auto VI",
+   "event": "gta 6 graphics downgrade claims debunked",
+   "msg": 848
+  },
+  {
+   "id": "e27f56cc2dcc",
+   "ts": 1796161203.781996,
+   "source": "IGN",
+   "title": "GTA 6 Streaming on Steam Deck: Better Than It Has Any Right to Be",
+   "game": "Grand Theft Auto VI",
+   "event": "gta 6 steam deck streaming performance review",
+   "msg": 849
+  },
+  {
+   "id": "d0bd0ac063c5",
+   "ts": 1796161205.4748795,
+   "source": "IGN",
+   "title": "There Might Be Hope for Arkane's Blade After All, as Xbox Nears Deal",
+   "game": "Marvel's Blade",
+   "event": "marvels blade project safe as xbox nears deal",
+   "msg": 850
+  },
+  {
+   "id": "a789a8665301",
+   "ts": 1796161207.0227375,
+   "source": "Polygon",
+   "title": "Fortnite 'Out of Time' Chapter Finale event start time in your time zone",
+   "game": "Fortnite",
+   "event": "fortnite out of time chapter finale event schedule",
+   "msg": 851
+  },
+  {
+   "id": "09265a0fbad7",
+   "ts": 1796161208.5993853,
+   "source": "Polygon",
+   "title": "Stardew Valley Creator Officially Teases Something Big for Long-awaited Update",
+   "game": "Stardew Valley",
+   "event": "stardew valley 1.7 update teased by creator",
+   "msg": 852
+  },
+  {
+   "id": "ae55ad581ab4",
+   "ts": 1796161210.1600835,
+   "source": "IGN",
+   "title": "Kirby and the World Beyond Is Up for Preorder – but Physical Copies Are Game-Key Cards",
+   "game": "Kirby and the World Beyond",
+   "event": "kirby and the world beyond preorders open with key cards",
+   "msg": 853
+  },
+  {
+   "id": "6a296db24876",
+   "ts": 1796161211.7280152,
+   "source": "Polygon",
+   "title": "Marathon’s Massive Symbiosis Update Is Only the Start, Bungie Teases",
+   "game": "Marathon",
+   "event": "marathon symbiosis update announced by bungie",
+   "msg": 854
+  },
+  {
+   "id": "c1e873caa886",
+   "ts": 1796161344.6532505,
+   "source": "Polygon",
+   "title": "GTA 6 Player Has Already Finished the World's First Nonlethal Run",
+   "game": "Grand Theft Auto 6",
+   "event": "gta 6 first nonlethal run completed",
+   "msg": 855
   }
  ],
  "pending": {
-  "0f24ea27b621": {
-   "url": "https://www.videogameschronicle.com/news/cdpr-has-entered-a-marketing-agreement-with-sony-for-the-witcher-4/",
-   "source": "VGC",
-   "title": "CDPR has entered a marketing agreement with Sony for The Witcher 4",
-   "summary": "Like GTA 6, Sony has an exclusive marketing deal for The Witcher 4",
-   "content": "Like GTA 6, Sony has an exclusive marketing deal for The Witcher 4… Source",
-   "image": "https://www.videogameschronicle.com/files/2024/12/The-Witcher-4-1.jpeg",
-   "ts": 1795547289.7514918
-  },
-  "de99d1837fbe": {
-   "url": "https://www.gematsu.com/2026/11/lords-of-the-fallen-ii-launches-in-april-2027",
-   "source": "Gematsu",
-   "title": "Lords of the Fallen II launches in April 2027",
-   "summary": "Soulslike action RPG Lords of the Fallen II will launch for PlayStation 5, Xbox Series, Switch …",
-   "content": "Soulslike action RPG Lords of the Fallen II will launch for PlayStation 5, Xbox Series, Switch … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/11/LotF2-Window_11-24-26.jpg",
-   "ts": 1795547291.4143705
-  },
-  "b46dedd8a05e": {
-   "url": "https://www.polygon.com/gta-6-player-data-taking-it-slow-progress/",
-   "source": "Polygon",
-   "title": "GTA 6 Data Reveals Only 40% of Players Have Cleared Chapter 2",
-   "summary": "Grand Theft Auto 6 achievement data shows that only 40% of players have reached Chapter 3.",
-   "content": "If your feed is full of clips and streams from people who’ve already gone deep into Grand Theft Auto 6 , here’s some reassurance: most players aren’t as far along as you probably think.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/grand-theft-auto-6-jason-with-gun.jpg",
-   "ts": 1795550810.420045
-  },
-  "89991132dfb2": {
-   "url": "https://www.polygon.com/gta-6-jason-lucia-dialogue/",
-   "source": "Polygon",
-   "title": "The One Thing to Know About Jason and Lucia Before You Play Too Much GTA 6",
-   "summary": "Grand Theft Auto 6 hides some key character details behind moments you'll only see when Jason and Lucia are together.",
-   "content": "Even after clearing Grand Theft Auto 6 ’s long story, I keep finding myself drawn back to Leonida. That’s thanks in large part to Jason and Lucia, a pair of charismatic protagonists that I genuinely enjoy spending time with. While you can treat them as independent characters and take them out on solo adventures, GTA 6 shines brightest when you travel around Leonida as a pair. In fact, you’re bound to miss a whole lot if you aren’t letting Jason and Lucia enjoy a date from time to time.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/grand-theft-auto-6-jason-and-lucia-holding-hands.jpg",
-   "ts": 1795550811.9753332
-  },
-  "c77d02ebbf8b": {
-   "url": "https://www.ign.com/articles/over-half-of-gta-6-watch-time-came-from-viewers-under-25-years-old",
-   "source": "IGN",
-   "title": "Over Half of GTA 6 Watch Time Came From Viewers Under 25 Years Old",
-   "summary": "The bulk of fans watching streams of GTA 6 are under 25 years old, according to recent stats compiled by StreamsCharts.",
-   "content": "The bulk of fans watching streams of GTA 6 are under 25 years old, according to recent stats compiled by StreamsCharts. After 13 long years, GTA 6 is finally out in the wild. Rockstar’s highly-anticipated release has already broken numerous records, one of the most impressive being that it became the single most popular game ever on both Twitch and Kick just 26 hours after its global release. Now that it’s had a little time to breathe, more data is rolling in, including information about who’s watching streamers play the game. StreamsCharts , a data analytics company that studies games-focused streaming platforms, discovered that most viewers of GTA 6 broadcasts tend to trend under the age of 25. According to Streamlabs’ stats, 30.8% of viewers in GTA 6 streams are 20 - 24 years old, making up the bulk of those watching the game across Kick, Twitch, and YouTube. (Painfully, StreamsCharts pointed out that these players were in elementary school when GTA 5 came out.) 16.8% of these viewers are 17 - 19, with 8.5% accounting for viewers 16 or under. The second-largest age range watching GTA 6 streams are viewers aged 25 - 29. 11.6% of viewers are 30 - 34, and the numbers keep dropping from there. StreamsCharts also found that an overwhelming majority of these viewers are single men, accounting for 83.8% of the gender divide. That’s not to say that gals aren’t also watching streamers play Rockstar’s latest; 14% of viewers are female, and if you’ve been on social media lately, you’ve probably seen a fair few female players showing off their outfits for Jason and Lucia or the viral conversation about how it’s, oddly, comparable to a crime-focused version of The Sims. Perhaps unsurprisingly, the United States makes up the bulk of GTA 6 viewership. Brazil isn’t far behind, coming in at 12.4% of the game’s total audience; Spain and Germany follow at 6.9% and 6.8%, respectively. Certain games have also experienced a drop in viewership following GTA 6’s release. StreamsCharts found that GTA 5 had the sharpest drop-off on Twitch, followed by the platform’s Just Chatting category and World of Warcraft. The GTA hype train is in full swing, and it’s making big bucks for Rockstar. The company reportedly made a staggering $3.79 billion from the game in just 24 hours, making it the single biggest entertainment launch in history. Internet provider Comcast even revealed that it experienced its highest-traffic day ever as players downloaded the game to their consoles, and PlayStation confirmed that GTA 6 was its biggest game launch in the company’s history. Just getting started in GTA 6 or wondering what to do next? Check out the Official Grand Theft Auto 6 guide right here on IGN. If you're still getting your bearings, discover GTA's new systems with the Beginner's Guide - 67 Tips and Tricks , or get all the details on the first chapters with the Chapter 1 Guide and Tips , Chapter 2 Guide and Tips , and Chapter 3 Guide and Tips . If you're already driving all around Leonida and want to know everything there is to find and do, see the Leonida interactive map .",
-   "image": "https://assets-prd.ignimgs.com/2026/11/17/gta-6-spekulationen-beziehungssystem-1794933650291.jpg",
-   "ts": 1795553871.6867373
-  },
-  "71f0f740f4a7": {
-   "url": "https://www.polygon.com/gta-6-sales-gta-5-record/",
-   "source": "Polygon",
-   "title": "GTA 6's Staggering Sales Still Might Never Catch GTA 5",
-   "summary": "Grand Theft Auto 6 smashed records for an entertainment launch, but GTA 5's lifetime sales might still be tough to beat",
-   "content": "Take-Two said that GTA 6 sold 32.5 million copies during its pre-release period, and that through the end of launch day on Nov. 19, it had racked up $3.79 billion in revenue.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/ultimate_edition_saras_salon_03.jpg",
-   "ts": 1795553873.2458143
-  },
-  "8d5470a0c1d8": {
-   "url": "https://www.videogameschronicle.com/guide/gta-6-chapter-5-mission-list-every-mission-in-order-point-of-no-return/",
-   "source": "VGC",
-   "title": "GTA 6 Chapter 5 Mission List: Every Mission in Order & Point Of No Return",
-   "summary": "How many missions are in GTA 6 Chapter 5? All missions listed",
-   "content": "How many missions are in GTA 6 Chapter 5? Source",
-   "image": "https://www.videogameschronicle.com/files/2026/11/gta-6-chapter-5-mission-list-3.jpg",
-   "ts": 1795557019.769803
-  },
-  "cdf8ec2943d6": {
-   "url": "https://www.ign.com/articles/cyberpunk-2-is-still-a-ways-out-but-cd-projekt-red-says-its-rpgs-will-come-out-faster-in-the-future",
-   "source": "IGN",
-   "title": "Cyberpunk 2 Is Still a Ways Out, but CD Projekt Red Says Its RPGs Will Come Out Faster in the Future",
-   "summary": "We are still two years out from The Witcher 4, but Ciri's big breakout adventure isn't the only massive RPG cooking at CD Projekt Red. It sounds like development on Cyberpunk 2 is carrying on smoothly, though it's still very early in its development cycle.",
-   "content": "We are still two years out from The Witcher 4 , but Ciri's big breakout adventure isn't the only massive RPG cooking at CD Projekt Red. It sounds like development on Cyberpunk 2 is carrying on smoothly, though it's still very early in its development cycle. In a November 24 earnings call , CD Projekt Red VP of Strategy & Investor Relations Karolina Gnaś said the team is \"making good progress with Cyberpunk 2, we are happy with where we are, but it's still too early to give a specific date and plan on when we will move onto full production.\" Although she couldn't provide a clear date when we'll hear more about the game, she did add that the studio plans to have around 200 developers by the end of 2026 and 320 by the end of next year. It is admittedly a bit early to expect any kind of information about the Cyberpunk sequel, but it has been simmering in the background since at least 2022 , and it sounds like CD Projekt Red wants to speed up development of its massive RPGs. In its consolidated earnings report , CD Projekt Red admitted that most of its games \"normally take 3 to 6 years to produce,\" mostly due to working on one game at a time. But that strategy has since changed. In that same report, the company said, \"At the moment, the CD Projekt Red studio is working in parallel on several productions (also in collaboration with external development teams) and supporting products, which is expected to translate into shorter intervals between the releases of subsequent titles in the future.\" Whether or not that new timeline will affect Cyberpunk 2 is the question. But even if that faster development timeline is in effect for Cyberpunk 2, it's likely we'll still have to wait a while to actually see it in the wild. In an earnings report last year, when Cyberpunk 2 entered pre-production, CD Projekt CEO Michał Nowakowski suggested that CDPR's games take four or five years to move from pre-production to release, which would put the game somewhere in 2030 or 2031. And given that the game still hasn't entered full production, it isn't likely we're going to see some sort of rapid release after the Witcher 4 in 2028. We're probably going to be waiting a little while longer for Cyberpunk 2, but it's already sounding like the game is taking shape. Just last month, associate game director Pawel Sasko revealed that a lot of the developers working on Cyberpunk 2 are former modders. Sasko went on to claim that \"the modding community is really keeping [Cyberpunk 2077] alive,\" so hopefully that energy translates to Cyberpunk 2 – whenever it comes out.",
-   "image": "https://assets-prd.ignimgs.com/2025/11/26/ss-b20689e73e3ac19bcc5fad2c18d0353c769de144-1920x1080-1764175642324.jpg",
-   "ts": 1795560257.164561
-  },
   "f43e47a2c2d6": {
    "url": "https://www.ign.com/articles/crazy-secretive-gta-6-voice-actor-reveals-details-of-rockstars-humongous-nda",
    "source": "IGN",
@@ -6720,7 +6730,87 @@
    "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Xbox-Game-Pass_12-01-26.jpg",
    "ts": 1796147435.395742,
    "msg": 847
+  },
+  "a1b319195c0e": {
+   "url": "https://www.ign.com/articles/there-is-no-gta-6-graphics-downgrade-tech-experts-say-its-just-cloudy",
+   "source": "IGN",
+   "title": "There Is No GTA 6 Graphics Downgrade, Tech Experts Say — It's Just Cloudy",
+   "summary": "Ever since GTA 6's first patch was released, a theory about an apparent graphics \"downgrade\" emerged online. However, it turns out that there was actually no downgrade at all. Rather, the weather just started changing.",
+   "content": "Ever since GTA 6's first patch was released, a theory about an apparent graphics \"downgrade\" emerged online. However, it turns out that there was actually no downgrade at all. Rather, the weather just started changing. After hearing about the controversy the folks over at Digital Foundry put the supposed downgrade to the test, comparing footage from patch 1.002.002 to their launch footage, and it turns out there is virtually no difference. According to DF, shadows, global illumination, textures and crowd density are all unchanged over the launch build, and the only real difference is that weather changes more often now – and that was the whole point of patch 1.002.002. Rockstar released patch 1.002.002 on November 23 , and one of the headline changes was fixing \"an issue that resulted in the weather not changing for extended periods.\" And, due to the way the game's RTGI works, a cloudy day is going to change the way lighting appears in the game pretty dramatically, and according to DF's testing, that's where the bulk of the difference lies. It also turns out that GTA 6 doesn't save the exact weather conditions when you load up a save. DF's Oliver Mackenzie mentioned in the accompanying video that \"it's not actually that unusual in GTA 6 to load up the same shot on the same game version, or even on two different game versions, and get slightly different weather patterns.\" So, what's likely happening is that after update, people loaded up their saves, and the lighting changed the way the game looked a bit, and people assumed the worst. Realistically, if Rockstar was going to adjust the way the game looks to make it run better, it would probably put that in the patch notes, as it'd be a pretty significant change. And with all the talk about frame drops on the PS5, I don't know why Rockstar would be shy about admitting it was making some graphics tweaks in the first place. But in the week since patch 1.002.002, Rockstar has again updated GTA 6, with patch 1.003.000 , which did technically make a performance tweak by killing a first-person glitch and the unlocked frame rate glitch on Xbox Series X . But just like the patch that preceded it, Rockstar seems more interested in fixing gameplay bugs than tweaking the graphics presentation right now. We’ve got the Official Grand Theft Auto 6 guide here on IGN, complete with comprehensive walkthroughs up to Chapter 5 , guides for the Optional Missions and Illegal Operations you’ll find in Leonida, and much more. Just getting started in Chapter 1 ? Check out our Beginner's Guide - 67 Tips and Tricks , and make a note of the Best Free Weapons to Find Early . If you're already driving all around Leonida and want to know everything there is to find and do, see the Leonida interactive map .",
+   "image": "https://assets-prd.ignimgs.com/2026/12/01/gtavi-55-1796143641187.jpg",
+   "ts": 1796161202.1931994,
+   "msg": 848
+  },
+  "e27f56cc2dcc": {
+   "url": "https://www.ign.com/articles/gta-6-steam-deck-streaming-impressions",
+   "source": "IGN",
+   "title": "GTA 6 Streaming on Steam Deck: Better Than It Has Any Right to Be",
+   "summary": "After 20 hours of streaming GTA 6 to a Steam Deck from an Xbox Series S, here is how performance, 60fps streaming, and visuals hold up.",
+   "content": "I’ve put more than 50 hours into GTA 6 so far, and at least 20 of those have been spent playing on a Steam Deck. Whether repairing Jason’s house, going on a car chase with Brian, raiding stash houses, or nabbing cars for Moses, I’ve spent hour after hour lying on my couch with my trusty handheld inches from my face streaming the biggest game of the last decade from my Xbox Series S. Why on earth would I take this massive game, exquisitely detailed and optimized, stream it over (admittedly pretty fast) Wi-Fi and squash it down to a 7.4-inch screen? I guess the answer is I wanted to see if I could. I’m a handheld gamer at heart. Growing up, while all my friends were tethered to their Super Nintendo or SEGA Genesis consoles, I more often than not found myself in the back of my parents’ Volvo station wagon with my trusty SEGA Game Gear loaded up with Sonic 2, NBA Jam, or Mortal Kombat. That portable, tactile sense of gaming is something that never truly left me, and I still find myself playing handheld games as much as I possibly can. Plus, I have a teenager in my house so prime gaming hours on the household Xbox Series X are often spoken for, especially during Thanksgiving break. Star Wars Jedi: Survivor, Hogwarts Legacy, and 007 First Light are all games I played a substantial portion of on my Steam Deck. So when the game of the decade came out a week before last, I knew I was going to have to try it on the Deck. I played the first few hours of GTA 6 directly from my Xbox, but once I got the feel of the controls and the world of Leonida, I booted up the XBPlay app and started streaming the game to my Steam Deck. And you know what? It ran pretty well! I was able to take Lucia from the Starlet motel to Port Gellhorn, grab a taco, steal a variety of vehicles including a luxury SUV, a scooter, and a cherry picker, drive all the way to Vice City, knock over a fire hydrant, beat up a lifeguard, and dip my toes into the ocean, all without a hitch. Would I want to play the entire game this way? No. There’s absolutely no comparison between playing the game directly from a console and streaming it to a handheld with a 1280x800 resolution. The graphics aren’t as crisp, there are occasional jitters, and you lose some of the immersive detail that’s essential to the game. But if you’re really into handheld gaming like I am, playing GTA 6 on the Steam Deck is a great experience. For the vast majority of the time I spent playing on the Steam Deck, the game had zero lag. Jason and Lucia moved through the map swiftly and cleanly. The vehicles handled the same, the landscapes loaded smoothly, and graphics were above average for what the Steam Deck has to offer. Whether freely exploring numerous areas of the map, picking up guns and ammo, grabbing an empanada at a Cuban restaurant, or letting ⅓ of a bachelor party get eaten by a shark, I was frequently impressed by the relatively frictionless experience of a handheld GTA 6. The Steam Deck streamed consistently at 60fps, so GTA 6’s native 30fps held up nicely throughout. There were some moments, like during the Chapter 1 mission Hey Arnold!, where pops of severe lag meant I had to restart a mission. Some of the moments in GTA 6 that contain the most detail or processing power, like in a cutscene where Jason is staring out a window while rain pours down, are best viewed on the most high-powered console you can get your hands on. But those incidents were few and far between, in contrast to some of the other AAA titles I’ve streamed to the Steam Deck (the number of times my Hogwarts Legacy character randomly took off on their own with zero joystick input would make your head spin). If you’re pressed for couch space in front of your main console, enjoy gaming while lying flat on your back, or just prefer the overall experience of handheld gaming like I do, streaming GTA 6 to a Steam Deck is a great way to scratch that itch without sacrificing too much of what makes the game great. It’s no substitute for",
+   "image": "https://assets-prd.ignimgs.com/2026/11/30/gta6-steamdeck-blogroll2-1796077467685.jpg",
+   "ts": 1796161203.782003,
+   "msg": 849
+  },
+  "d0bd0ac063c5": {
+   "url": "https://www.ign.com/articles/there-might-be-hope-for-arkanes-blade-after-all-as-xbox-nears-deal",
+   "source": "IGN",
+   "title": "There Might Be Hope for Arkane's Blade After All, as Xbox Nears Deal",
+   "summary": "Ever since Xbox started its 'reset,' Marvel's Blade, developed by Arkane, has been hanging in the balance. But while it's still likely that Xbox is going to sell Arkane off, it's starting to look like Blade is actually going to come out.",
+   "content": "Ever since Xbox started its big reset, Marvel's Blade, developed by Arkane, has been hanging in the balance. But while it's still likely that Xbox is going to sell Arkane off, it's starting to look like Blade is actually going to come out. Xbox is actively considering a deal to sell Arkane, according to a new report from The Verge , even though it isn't likely to be fully signed until after Xbox's consultation period with Arkane Lyon's union council later this month. According to the report, the deal is with an unnamed party, and would allow the developer to finish Blade and release it, with a day-one launch on Xbox Game Pass. This isn't the first time Microsoft has considered deals to sell off Arkane. Xbox has been trying to offload the studio since June as part of its grand Reset, which has seen the company close down Ninja Theory and offload studios like Double Fine and Compulsion Games. Just last month, a report from Bloomberg highlighted that Ubisoft was one of the likely suitors for Arkane Lyon, but according to this new report from The Verge, that's not the offer that Xbox is considering this time around. Regardless, development on Marvel's Blade has been rocky. The game was first revealed back at The Game Awards in 2023, and at the time, it seemed like a heavy hitter for Xbox. But according to The Verge's sources, the game has run over budget, which the Arkane Lyon union is blaming on Xbox itself. The union shared an open letter about the game's production problems last month , saying, \"Microsoft is actually why those economic reasons even exist. Because after freezing hiring for 19 months, which artificially caused delay and additional cost, Microsoft now use those same delay and additional cost as a reason to close down the studio.\" Only time will tell if this mystery deal will actually happen, though. There's absolutely a chance that it falls through, but given the studio's history with games like Dishonored 2 and Deathloop, this Blade game could end up being incredible . It just needs to make it across the finish line in an era where Xbox is doing everything it can to stem the bleeding.",
+   "image": "https://assets-prd.ignimgs.com/2026/11/03/blade-blogroll-1702003922219-1793739341910.jpg",
+   "ts": 1796161205.474883,
+   "msg": 850
+  },
+  "a789a8665301": {
+   "url": "https://www.polygon.com/fortnite-out-of-time-chapter-finale-treasure-hour-bonus/",
+   "source": "Polygon",
+   "title": "Fortnite 'Out of Time' Chapter Finale event start time in your time zone",
+   "summary": "Log in to Fortnite during the \"Out of Time\" Chapter Finale event to get a free gold captain skin, and to see the end of this Fortnite era.",
+   "content": "Fortnite 's Chapter 7 mini season is coming to a close, and Fortnite Infinite Season 1 will take its place. Before all that, there'll be a huge end-of-chapter event called \"Out of Time,\" so you'll want to hop in to see the identity of Captain X, watch a musical performance, and experience this limited-time cinematic in real time.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/hyeoog6xeaapwjt.jpg",
+   "ts": 1796161207.0227416,
+   "msg": 851
+  },
+  "09265a0fbad7": {
+   "url": "https://www.polygon.com/stardew-valley-1-7-update-joja-run-pierre-tease/",
+   "source": "Polygon",
+   "title": "Stardew Valley Creator Officially Teases Something Big for Long-awaited Update",
+   "summary": "Stardew Valley creator ConcernedApe’s cryptic tease has fans hoping for a new Joja run in massive 1.7 update",
+   "content": "Over a decade after its initial release, Stardew Valley is still getting substantial updates even while its creator works on his next project. Developer Eric \"ConcernedApe\" Barone has been teasing Stardew Valley 's update 1.7 for about a year now, and it looks to be another massive update to the cozy life-sim. It has already been confirmed that it will add two new marriage candidates.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/22217274/Stardew_Valley_Beginner_s_guide_Polygon.jpg",
+   "ts": 1796161208.599389,
+   "msg": 852
+  },
+  "ae55ad581ab4": {
+   "url": "https://www.ign.com/articles/kirby-and-the-world-beyond-is-up-for-preorder-and-physical-copies-are-game-key-cards",
+   "source": "IGN",
+   "title": "Kirby and the World Beyond Is Up for Preorder – but Physical Copies Are Game-Key Cards",
+   "summary": "",
+   "content": "Kirby and the World Beyond is set to release exclusively for Nintendo Switch 2 on March 4, 2027 . It’s the pink puffball's first open-world 3D adventure, and preorders are now live ( see it at Amazon ) . Notably, physical copies are Game-Key Cards rather than cartridges containing the game itself (more about that below). And if you're looking to add more color to your Switch 2 setup, pink Kirby Edition Joy-Con 2 ( see at Nintendo ) are also out the same day. Let’s dive in. Kirby and the World Beyond Physical Copy (Game-Key Card) - $79.99 Get it at Amazon Get it at Nintendo Store Digital Copy - $69.99 Get it at Nintendo Store - $69.99 As Nintendo has been doing for a while now, physical copies of Kirby and the World Beyond cost $10 more than digital copies. I'll add more retailers above as the listings go live. Joy-Con 2 Kirby Edition Get at Nintendo Store - $109.99 These Kirby Edition Joy-Con 2 controllers are out the same day. They’re pink and covered in subtle stars, with a little Kirby on the bottom of the left half. They’re not cheap, though, at $110 for a pair – that's $10 more than usual. A Game-Key Card? Really? Yes, really. The 'physical' version of Kirby and the World Beyond is a Game-Key Card. That means that while you need the cartridge to play, it doesn't actually contain the game; you'll still have to download it the first time you insert the card. This is the first time Nintendo has released a first-party game as a Game-Key Card. Before this, its physical carts have always, you know, contained the game. I’m not sure why this one doesn't, seeing as Nintendo Kirby and the World Beyond is only listed at 9.7gb. It makes sense for larger file sizes, since they make cartridges more expensive – that's why many third-party physical releases come as Game-Key Cards. But this isn’t a big game at all. For comparison, Kirby Air Riders, whose cart includes the full game, is 21.9GB. Despite that this is a Game-Key Card, Nintendo is still charging $10 more for physical copies . What Is Kirby and the World Beyond? In Kirby and the World Beyond, Kirby discovers a giant wall surrounding Dream Land. So he teams up with “the mysterious” Thelecia to figure out what’s going on beyond the wall. It turns out, some villainous characters are destroying Dream Land beyond the wall, so it's up to you to stop them. This is a Kirby game, so of course you can use Kirby’s vacuum breath to suck up enemies and absorb their powers. This time around, Nintendo says, you can also “transform certain Copy Abilities with Star Energy to give them even greater power.” The examples Nintendo has shown so far include the Ultra Sword Star Form, which gives you an enormous sword that lets you destroy the walls dividing Dream Land and slash through giant trees. Then there’s Titan Star Form, which has you become a giant boulder that can crush obstacles and enemies alike. More Preorder Guides",
+   "image": "https://assets-prd.ignimgs.com/2026/12/01/kirby-world-beyond-preorder-1796145764710.png",
+   "ts": 1796161210.160087,
+   "msg": 853
+  },
+  "6a296db24876": {
+   "url": "https://www.polygon.com/marathon-symbiosis-anniversary-update-details-playstation-bungie/",
+   "source": "Polygon",
+   "title": "Marathon’s Massive Symbiosis Update Is Only the Start, Bungie Teases",
+   "summary": "Marathon’s Symbiosis update will help Bungie build toward a 2.0 expereince for the extraction shooter’s upcoming anniversary",
+   "content": "Bungie is one week away from releasing the Symbiosis update for Marathon , but that will just be the beginning of the studio's plans for overhauling its troubled extraction shooter. Ahead of the update's Dec. 8 release, Bungie shared a lengthy behind-the-scenes video with insights into Symbiosis ' development . While much of the video details the many new modes and features coming to Marathon with the update, developers also discuss something even bigger planned for the game's anniversary next year.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/04/marathon-rooks-ganging-up-header-2.jpg",
+   "ts": 1796161211.7280195,
+   "msg": 854
+  },
+  "c1e873caa886": {
+   "url": "https://www.polygon.com/gta-6-nonlethal-playthrough-interview/",
+   "source": "Polygon",
+   "title": "GTA 6 Player Has Already Finished the World's First Nonlethal Run",
+   "summary": "Grand Theft Auto 6 features ways to approach combat nonlethally, and one player just completed the game without fatally wounding anyone.",
+   "content": "Shortly after I documented my misadventures, GTA 6 player Gabriel Harry set a challenge for himself. A little over a week later, Harry has completed a fully nonlethal playthrough of GTA 6 , attaining full story completion without a single kill recorded in his stats. (And with just a few save scums along the way.)",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/jason_and_lucia_02.jpg",
+   "ts": 1796161344.6532547,
+   "msg": 855
   }
  },
- "updated_at": "2026-12-01T19:41:08Z"
+ "updated_at": "2026-12-01T21:46:20Z"
 }
