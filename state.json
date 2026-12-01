@@ -653,7 +653,28 @@
   "094ae7dc0279": 1796100123.4277322,
   "dfa16bfab7bb": 1796108338.5842755,
   "c3bb14c73da5": 1796117604.9434197,
-  "d2f81d068478": 1796117604.9434536
+  "d2f81d068478": 1796117604.9434536,
+  "230bc13813a3": 1796125726.3540342,
+  "fc8d346c6b2a": 1796125726.3540342,
+  "ecf697970cc7": 1796125726.3540342,
+  "0181ad33ffa9": 1796125726.3540342,
+  "3241b0301350": 1796125726.3540342,
+  "8c58db70fedb": 1796125726.3540342,
+  "914d5877a0e1": 1796125726.3540342,
+  "c0bd5e93d19d": 1796125726.3540342,
+  "7c576fe0f81c": 1796125726.3540342,
+  "bc6ff9912709": 1796125854.2029006,
+  "c88e1175bd75": 1796125855.873098,
+  "c69c203d6182": 1796125857.532004,
+  "3e657c6b7b63": 1796125857.5321126,
+  "e1f9da559164": 1796125859.1679711,
+  "097edc0f5f22": 1796125859.1681063,
+  "7ab2c9f5d02b": 1796125860.809884,
+  "d9ba60e890ab": 1796125862.445971,
+  "684bb74d08da": 1796126087.6577497,
+  "4ccd187432de": 1796126087.6577814,
+  "a74629c09b3c": 1796126087.6577885,
+  "557e3e2d972f": 1796126089.3181214
  },
  "sent": [
   {
@@ -3436,81 +3457,81 @@
    "game": "Steam",
    "event": "valve cancels february 2027 steam next fest",
    "msg": 812
+  },
+  {
+   "id": "bc6ff9912709",
+   "ts": 1796125854.6729636,
+   "source": "Gematsu",
+   "title": "Professor Layton to Tsukiyomi no Kaguyahime announced",
+   "game": "Professor Layton to Tsukiyomi no Kaguyahime",
+   "event": "professor layton to tsukiyomi no kaguyahime announced",
+   "msg": 813
+  },
+  {
+   "id": "c88e1175bd75",
+   "ts": 1796125856.3318646,
+   "source": "Gematsu",
+   "title": "Alchemy-driven roguelite action game Lumora: Mistbreakers announced for PS5, PC",
+   "game": "Lumora: Mistbreakers",
+   "event": "lumora mistbreakers announced for ps5 and pc",
+   "msg": 814
+  },
+  {
+   "id": "3e657c6b7b63",
+   "ts": 1796125857.9678602,
+   "source": "IGN",
+   "title": "Hela: of Mice & Magic Review",
+   "game": "Hela: of Mice & Magic",
+   "event": "hela of mice and magic review",
+   "msg": 815
+  },
+  {
+   "id": "097edc0f5f22",
+   "ts": 1796125859.6097517,
+   "source": "Gematsu",
+   "title": "Arisen Force: Vonimir launches January 18, 2027 for PS5, Switch, and PC, later for Xbox Series",
+   "game": "Arisen Force: Vonimir",
+   "event": "arisen force vonimir release date announced",
+   "msg": 816
+  },
+  {
+   "id": "7ab2c9f5d02b",
+   "ts": 1796125861.2458756,
+   "source": "Polygon",
+   "title": "All active Escape From Tarkov codes and rewards",
+   "game": "Escape From Tarkov",
+   "event": "escape from tarkov active promo codes guide",
+   "msg": 817
+  },
+  {
+   "id": "d9ba60e890ab",
+   "ts": 1796125862.9059787,
+   "source": "Polygon",
+   "title": "Forget Elden Ring, This Difficult Fashion Game Will Crush You",
+   "game": "Dressmaker",
+   "event": "dressmaker steam breakout hit opinion piece",
+   "msg": 818
+  },
+  {
+   "id": "a74629c09b3c",
+   "ts": 1796126088.117998,
+   "source": "VGC",
+   "title": "Sega has earned the top rating in Japan’s Pride Index for the eighth year in a row for its LGBTQ+ workplace initiatives",
+   "game": "Sega",
+   "event": "sega earns top rating in japans pride index",
+   "msg": 819
+  },
+  {
+   "id": "557e3e2d972f",
+   "ts": 1796126089.7728138,
+   "source": "Gematsu",
+   "title": "Witch the Showdown adds Switch 2 version",
+   "game": "Witch the Showdown",
+   "event": "witch the showdown adds switch 2 version",
+   "msg": 820
   }
  ],
  "pending": {
-  "525ba0d2fc75": {
-   "url": "https://www.ign.com/articles/family-friendly-fortnite-streamer-viral-gta-6-zoo-rampage",
-   "source": "IGN",
-   "title": "Family-Friendly Fortnite Streamer Goes Viral After Picking Up GTA 6 And Performing the Ultimate Heelturn, Including a Bloody Zoo Rampage",
-   "summary": "Nice-guy Fortnite streamer Nick Eh 30 has gone viral after trying GTA 6 — and immediately pushing the violence in Rockstar's game to its limit.",
-   "content": "Nice-guy Fortnite streamer Nick Eh 30 has gone viral after trying GTA 6 — and immediately pushing the violence in Rockstar's game to its limit. For almost a decade, cheery Canadian streamer Nicholas \" Nick Eh 30 \" Amyoony has amassed a community of millions around his family-friendly Fortnite streams. His personal brand is based on pushing positivity, he's known for never swearing on camera, and he's become one of the few Twitch stars partnered with Epic Games to get a skin of himself made available in-game. So it has, understandably, come as something of a surprise to see wholesome Nick Eh 30 embracing the most dastardly deeds GTA 6 has on offer: kicking pet dogs to death in the street , shooting animals in the zoo , and walking down the length of a train executing every passenger at point blank range . As someone who has followed Nick Eh 30 for a while, seeing him wandering around GTA 6's world eliminating swathes of its animal population while chuckling to himself is indeed odd to see. Social media is awash with similar reactions, with posts from his followers stating things like: \"IN WHAT UNIVERSE DO YOU NEED TO BE DOING THIS\" and \"Years of building ramps in Fortnite could not prepare chat for this.\" But this is all clearly intentional, down to his streams being labelled as humorously promising \"family friendly GTA\" gameplay (I'm not sure there's any such thing). And the fact this has led people to actually discuss his streams and share clips further has only proven why he's likely doing this. NickEh30 takes a taser to the Zoo in GTA VI https://t.co/4SAVgUCjYm — yoxic (@yoxics) November 22, 2026 All of that said, it's still a surprise to see Nick squarely aiming for the game's brutal \"Irredeemable\" criminal profile rating — a label that Rockstar has actually made quite difficult to achieve unless you really, really want to play the game as bloodily as possible. It's this, seemingly, which has led to clips of Nick playing fetch with dogs using lumps of C4 , and throwing random NPCs from buildings . Just getting started in GTA 6 or wondering what to do next? Check out the Official Grand Theft Auto 6 guide right here on IGN. If you're still getting your bearings, discover GTA's new systems with the Beginner's Guide - 67 Tips and Tricks , or get all the details on the first chapters with the Chapter 1 Guide and Tips , Chapter 2 Guide and Tips , and Chapter 3 Guide and Tips . If you're already driving all around Leonida and want to know everything there is to find and do, see the Leonida interactive map .",
-   "image": "https://assets-prd.ignimgs.com/2026/11/23/screenshot-2026-11-23-185649-1795460219133.png",
-   "ts": 1795463689.3745744
-  },
-  "b282138ac307": {
-   "url": "https://www.eurogamer.net/activision-banjo-kazooie-iconic-gaming-franchise",
-   "source": "Eurogamer",
-   "title": "Activision calls Banjo-Kazooie one of its \"iconic gaming franchises,\" raising hopes for long-awaited new game",
-   "summary": "Banjo-Kazooie - the iconic Rare platformer starring an absent-minded bear and the sassy red bird he carries in a backpack - has been on hiatus for years, but a new Activision job listing has raised hopes for a new game. Read more",
-   "content": "",
-   "image": "https://assetsio.gnwcdn.com/bj-freezeezy.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "ts": 1795463690.963778
-  },
-  "bb76b270d17c": {
-   "url": "https://www.polygon.com/gta-6-hacker-released-prison-sentence/",
-   "source": "Polygon",
-   "title": "GTA 6 Hacker Officially Walks Free After Judge's Final Warning",
-   "summary": "Arion Kurtaj, the hacker behind the 2022 GTA 6 leak, walks free after sentencing, with restrictions on his online activity.",
-   "content": "The man responsible for one of the biggest Grand Theft Auto 6 leaks is finally out of prison, and the judge had one very simple message for him: Don't do it again, mister.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/jasonrob.jpg",
-   "ts": 1795463711.6467805
-  },
-  "43e4866e781e": {
-   "url": "https://www.videogameschronicle.com/guide/who-plays-mandy-in-gta-6/",
-   "source": "VGC",
-   "title": "Who Plays Mandy in GTA 6?",
-   "summary": "Here's who plays Mandy in GTA 6",
-   "content": "Here's who plays Mandy in GTA 6… Source",
-   "image": "https://www.videogameschronicle.com/files/2026/11/GTA-6-Mandy-Actress.jpg",
-   "ts": 1795463713.2485168
-  },
-  "71adb839b0f9": {
-   "url": "https://www.gematsu.com/2026/11/vtuber-visual-novels-rabbitfoot-gakuen-tokimeki-no-oto-and-rabbitfoot-gakuen-yasuragi-no-koe-announced-for-ps4-switch-pc-ios-and-android",
-   "source": "Gematsu",
-   "title": "VTuber visual novels Rabbitfoot Gakuen: Tokimeki no Oto and Rabbitfoot Gakuen: Yasuragi no Koe announced for PS4, Switch, PC, iOS, and Android",
-   "summary": "Rabbitfoot has announced Rabbitfoot Gakuen: Tokimeki no Oto and Rabbitfoot Gakuen: Yasuragi no Koe, a …",
-   "content": "Rabbitfoot has announced Rabbitfoot Gakuen: Tokimeki no Oto and Rabbitfoot Gakuen: Yasuragi no Koe, a … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/11/Rabbitfoot-Gakuen-Ann_11-23-26.jpg",
-   "ts": 1795510517.3246367
-  },
-  "f40abc5666b4": {
-   "url": "https://www.gematsu.com/2026/11/hot-spring-bathhouse-life-simulation-game-fluffy-hot-spring-announced-for-pc",
-   "source": "Gematsu",
-   "title": "Hot spring bathhouse life simulation game Fluffy Hot Spring announced for PC",
-   "summary": "Ogu and the Secret Forest developers Sinkhole Studio and Moonlab Studio have announced Fluffy Hot …",
-   "content": "Ogu and the Secret Forest developers Sinkhole Studio and Moonlab Studio have announced Fluffy Hot … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/11/Fluffy-Hot-Spring-Ann_11-24-26.jpg",
-   "ts": 1795510519.0530608
-  },
-  "22dff3a4c595": {
-   "url": "https://www.eurogamer.net/gta-6-cyberleek-leaked-xbox-build-ported-pc",
-   "source": "Eurogamer",
-   "title": "Modders already have GTA 6 running on PC, after CyberLeek released a full Xbox build of the game",
-   "summary": "A PC version of Grand Theft Auto 6 - one from unofficial sources, at least - may be closer than we thought. After suddenly returning last week with a near-full build of the Xbox version , notorious leaker CyberLeek has now posted the missing piece they intentionally held back: the game's executable (.exe) file. Read more",
-   "content": "",
-   "image": "https://assetsio.gnwcdn.com/GTA6_5nov-(14).jpg?width=690&quality=85&format=jpg&auto=webp",
-   "ts": 1795514252.4506373
-  },
-  "818029fae1f5": {
-   "url": "https://www.videogameschronicle.com/news/wave-race-blue-storm-is-the-12th-gamecube-game-to-be-added-to-switch-onlines-library/",
-   "source": "VGC",
-   "title": "Wave Race Blue Storm is the 12th GameCube game to be added to Switch Online’s library",
-   "summary": "It's the first time Nintendo's racing sequel has been re-released in 25 years",
-   "content": "It's the first time Nintendo's racing sequel has been re-released in 25 years… Source",
-   "image": "https://www.videogameschronicle.com/files/2026/11/wave-race-blue-storm.jpg",
-   "ts": 1795514254.0096664
-  },
   "73635f50ed86": {
    "url": "https://www.eurogamer.net/xbox-live-helix-killing-paid-membership",
    "source": "Eurogamer",
@@ -6277,7 +6298,87 @@
    "image": "https://assetsio.gnwcdn.com/steam-next-fest-october-2023-logo.jpg?width=690&quality=85&format=jpg&auto=webp",
    "ts": 1796117605.3596995,
    "msg": 812
+  },
+  "bc6ff9912709": {
+   "url": "https://www.gematsu.com/2026/12/professor-layton-to-tsukiyomi-no-kaguyahime-announced",
+   "source": "Gematsu",
+   "title": "Professor Layton to Tsukiyomi no Kaguyahime announced",
+   "summary": "LEVEL-5 has announced Professor Layton to Tsukiyomi no Kaguyahime, the next entry in the Professor …",
+   "content": "LEVEL-5 has announced Professor Layton to Tsukiyomi no Kaguyahime, the next entry in the Professor … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Professor-Layton-Tsukiyomi-no-Kaguyahime-Ann_12-01-26_002.jpg",
+   "ts": 1796125854.6729739,
+   "msg": 813
+  },
+  "c88e1175bd75": {
+   "url": "https://www.gematsu.com/2026/12/alchemy-driven-roguelite-action-game-lumora-mistbreakers-announced-for-ps5-pc",
+   "source": "Gematsu",
+   "title": "Alchemy-driven roguelite action game Lumora: Mistbreakers announced for PS5, PC",
+   "summary": "Asterigos: Curse of the Stars developer Acme Gamestudio has announced alchemy-driven roguelite action game Lumora: …",
+   "content": "Asterigos: Curse of the Stars developer Acme Gamestudio has announced alchemy-driven roguelite action game Lumora… Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Lumora-Ann_12-01-26.jpg",
+   "ts": 1796125856.3318691,
+   "msg": 814
+  },
+  "3e657c6b7b63": {
+   "url": "https://www.ign.com/articles/hela-of-mice-magic-review",
+   "source": "IGN",
+   "title": "Hela: of Mice & Magic Review",
+   "summary": "A co-op puzzle platformer that believes in the joy that comes from making the world a better place.",
+   "content": "My wife is a practicing witch. People look at me kinda weird when I say that, but don’t get it twisted: we don’t live in a creepy house in the woods. She doesn’t worship a snake god. Banish from your mind the stereotypes and judgments. What I’ve learned from her is that magic is like karma; you get back what you put into the world. Do I believe in it? I don’t know. But I know our lives have been better since she started trying to use it to help the people around her. In Hela: of Mice & Magic, magic is an act of service. A Song that is starting to fade, and little things restore it: performing Rituals, befriending animals, doing favors for others. Spending time in Hela's gorgeous world is compelling. Discovering its secrets is exciting. Solving its puzzles is compelling. But all of that is in service of making life better for the people, animals, and magical beings who live there. That's what kept me coming back. In Hela, sorcery is a Song played by The Witch for as long as she can remember. Her charge is to maintain the Harmony that powers the Instrument that produces it, but age and sickness have caught up with her, and she hasn't gone out into the world in a long time. With the last of her magic, she crafts two magical, frog-shaped backpacks and gives them to a pair of mice living in her house so they can serve as her familiars. Their job is to be her eyes and ears in the world, to venture where she cannot, and bring things back into balance. It's a charming setup for a story. Hela's plot is fairly simple; the focus is on the world and the characters. But it gets you going. Things are harder as a mouse. The Witch's house is small, there to get you comfortable, but even simply walking from the chair where she rests to the counter where she crafts her potions is a trek: across the floor, past the massive cauldron, up the small steps designed just for me, beyond scattered mushrooms and jars, and finally to the place where a statue of a frog dispenses ingredients. So the first time I step outside her home, I'm overwhelmed. The world is massive, and I am so small. How can I possibly restore a Song built from the energy of all this? Where would I even start? Thankfully, the Witch has given me everything I need. I can use the tongue from my frog-shaped backpack to swing from high places or scurry up trees, provided I have enough stamina – if I run out, I slide gently down the bark. My frog backpack wheezes as I try to catch my breath. And then we try again, resting on branches along the way, segmenting the climb. Things you take for granted are a much bigger challenge when you're a mouse; the fun comes from that reframed perspective. “How do I get there? How do I move that?” As I travel, I collect mushrooms, flowers, the feathers of birds, rose petals that dance in the wind. I run after them, hoping to get close enough for my frog's tongue to snatch them out of the air before the breeze carries them away. Hela is often quietly beautiful. Hela is often quietly beautiful. A potion, though, requires more than flowers and feathers. Real magic takes Glimmer. It is the power behind any spell, the energy that fuels the cauldron and turns our ordinary ingredients into something extraordinary. I find it in the world, there for the taking, resting atop bridges, floating over babbling streams, hiding in tree branches, concealed by leaves. You learn to see it by being in tune with the world, and charting the unknown. It's a way to get you off the beaten path, to explore a shiny thing you see out of the corner of your eye. The Instrument may be silent, but the world still overflows with magic. But gathering enough for what I need this way is slow going. The real power comes from completing Rituals, small puzzles that require you to solve problems in the world. The more complex the Ritual, the more Glimmer is trapped inside. All are functionally simple: hit these targets in the time limit, have a mouse stand in each target at the same time, and ",
+   "image": "https://assets-prd.ignimgs.com/2026/12/01/hela-of-mice-and-magic-blogroll-01-1796104414453.jpg",
+   "ts": 1796125857.9678748,
+   "msg": 815
+  },
+  "097edc0f5f22": {
+   "url": "https://www.gematsu.com/2026/12/arisen-force-vonimir-launches-january-18-2027-for-ps5-switch-and-pc-later-for-xbox-series",
+   "source": "Gematsu",
+   "title": "Arisen Force: Vonimir launches January 18, 2027 for PS5, Switch, and PC, later for Xbox Series",
+   "summary": "Fantasy action RPG Arisen Force: Vonimir will launch for PlayStation 5, Switch, and PC via …",
+   "content": "Fantasy action RPG Arisen Force: Vonimir will launch for PlayStation 5, Switch, and PC via … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Arisen-Force-Vonimiri-Date_12-01-26.jpg",
+   "ts": 1796125859.6097572,
+   "msg": 816
+  },
+  "7ab2c9f5d02b": {
+   "url": "https://www.polygon.com/escape-from-tarkov-promo-codes-list-active-expired/",
+   "source": "Polygon",
+   "title": "All active Escape From Tarkov codes and rewards",
+   "summary": "A guide listing all currently active promo codes for Escape From Tarkov and how to redeem them.",
+   "content": "Escape From Tarkov promo codes are used in the classic extraction shooter for all sorts of rewards. From in-game gear and weapons to currency, cosmetics, and more, redeeming as many of these Tarkov codes as you can will set you up for your next raid. Especially since these goodies don't actually require a successful extraction to obtain them.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/escape-from-tarkov-codes-header.jpg",
+   "ts": 1796125861.2458823,
+   "msg": 817
+  },
+  "d9ba60e890ab": {
+   "url": "https://www.polygon.com/dressmaker-impressions/",
+   "source": "Polygon",
+   "title": "Forget Elden Ring, This Difficult Fashion Game Will Crush You",
+   "summary": "Breakout Steam hit Dressmaker proves that left-field game concepts can lead to surprising design innovations.",
+   "content": "For the past month, much of my gaming time has been occupied by The Legend of Zelda: Ocarina of Time and Grand Theft Auto 6 . But a very different game has remained in the back of my mind while my hands were busy: Dressmaker .",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/dressmaker-purple-dress.jpg",
+   "ts": 1796125862.9059844,
+   "msg": 818
+  },
+  "a74629c09b3c": {
+   "url": "https://www.videogameschronicle.com/news/sega-has-earned-the-top-rating-in-japans-pride-index-for-the-eighth-year-in-a-row-for-its-lgbtq-workplace-initiatives/",
+   "source": "VGC",
+   "title": "Sega has earned the top rating in Japan’s Pride Index for the eighth year in a row for its LGBTQ+ workplace initiatives",
+   "summary": "The Pride Index evaluates how well Japanese workplaces support their LGBTQ+ staff",
+   "content": "The Pride Index evaluates how well Japanese workplaces support their LGBTQ+ staff… Source",
+   "image": "https://www.videogameschronicle.com/files/2026/12/sega-pride.jpg",
+   "ts": 1796126088.118002,
+   "msg": 819
+  },
+  "557e3e2d972f": {
+   "url": "https://www.gematsu.com/2026/12/witch-the-showdown-adds-switch-2-version",
+   "source": "Gematsu",
+   "title": "Witch the Showdown adds Switch 2 version",
+   "summary": "Fast-paced, high-difficulty parry-action deckbuilder Witch the Showdown will launch for Switch alongside its PlayStation 5, …",
+   "content": "Fast-paced, high-difficulty parry-action deckbuilder Witch the Showdown will launch for Switch alongside its PlayStation 5… Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/11/Witch-Showdown_12-01-26.jpg",
+   "ts": 1796126089.7728179,
+   "msg": 820
   }
  },
- "updated_at": "2026-12-01T09:37:21Z"
+ "updated_at": "2026-12-01T11:58:45Z"
 }
