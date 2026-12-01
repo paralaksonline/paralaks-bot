@@ -631,7 +631,13 @@
   "29b63524e154": 1796078126.988871,
   "0a24b54128e6": 1796081731.49678,
   "9098354dea47": 1796081738.5101786,
-  "9d07eb37fae2": 1796081740.1966186
+  "9d07eb37fae2": 1796081740.1966186,
+  "c04c90ebc839": 1796085179.4958096,
+  "010aaf5f46ff": 1796085337.5212398,
+  "40aa034ca694": 1796085339.1939864,
+  "caf811fda470": 1796085340.8240607,
+  "9e498a7c3a37": 1796085340.8241408,
+  "3683b93117d9": 1796085342.4639087
  },
  "sent": [
   {
@@ -3324,6 +3330,33 @@
    "game": "Pokémon GO",
    "event": "pokemon go returns four missing pokemon in raid event",
    "msg": 802
+  },
+  {
+   "id": "010aaf5f46ff",
+   "ts": 1796085337.9938686,
+   "source": "IGN",
+   "title": "Select Star Wars Eclipse Developers Laid Off Following Planned Quantic Dream Redundancies",
+   "game": "Star Wars Eclipse",
+   "event": "star wars eclipse developers laid off",
+   "msg": 803
+  },
+  {
+   "id": "40aa034ca694",
+   "ts": 1796085339.6238477,
+   "source": "IGN",
+   "title": "Dogs Mourn Their Dead Owners if Players Kill Them in GTA 6, and Fans Are Divided",
+   "game": "Grand Theft Auto VI",
+   "event": "gta 6 dogs mourn dead owners detail",
+   "msg": 804
+  },
+  {
+   "id": "9e498a7c3a37",
+   "ts": 1796085341.2637794,
+   "source": "IGN",
+   "title": "Rockstar Plans to Use GTA 6's Foundation to Make Games Much Faster, Compares Future to GTA's Fast PS2 Dev Cycle",
+   "game": "Grand Theft Auto VI",
+   "event": "rockstar plans faster development cycles like ps2",
+   "msg": 805
   }
  ],
  "pending": {
@@ -6101,7 +6134,37 @@
    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/13050321/pikachu_review_lead.jpg",
    "ts": 1796081740.7654982,
    "msg": 802
+  },
+  "010aaf5f46ff": {
+   "url": "https://www.ign.com/articles/select-star-wars-eclipse-developers-laid-off-following-planned-quantic-dream-redundancies",
+   "source": "IGN",
+   "title": "Select Star Wars Eclipse Developers Laid Off Following Planned Quantic Dream Redundancies",
+   "summary": "The team behind Star Wars Eclipse has lost some staff following planned job redundancies at Quantic Dream.",
+   "content": "The team behind Star Wars Eclipse has lost some staff following planned job redundancies at Quantic Dream. Last week, the lead VFX supervisor on Star Wars Eclipse, Florent Ducasse, shared on LinkedIn that his role was cut, with his last day being December 1. He has been with the studio since the beginning of 2022, meaning he's worked on the project since its earliest days. However, Ducasse isn't the only person on the Star Wars Eclipse team to have lost their job; speaking with Bespin Bulletin , French game union STJV noted that others will follow in the weeks to come, with some expected to stay on until January. These layoffs were part of planned job cuts and aren't necessarily \"new,\" but they do create some concern over how Star Wars Eclipse is progressing. The project was first announced in late 2021 as an ambitious new action/adventure game in the sci-fi series featuring Quantic Dream's signature branching narrative approach to storytelling. It will also be set during the franchise's High Republic era, which has only been briefly covered in The Acolyte, Star Wars Jedi: Survivor, and some novels. We haven't seen anything new on this game in five years, and although Quantic Dream has reassured fans for years that it's still happening and they have what they need to pull it off , we still know next to nothing about it. When all is said and done, roughly 100 employees will be let go from Quantic Dream. Not all of those people are working on Star Wars Eclipse, but that's still a pretty significant chunk, overall. The studio's official website says they have over 500 employees, which means this could be as much as a quarter of their staff being cut in total. Quantic Dream is best known for narrative-driven games like Heavy Rain and Detroit: Become Human, both of which were well-liked and commercially successful. However, the studio has made some poor investments since then with the now-canceled Spellcasters Chronicles . The studio has also published ill-fated games developed by other teams, such as Dustborn, which peaked on Steam with 83 players at launch. Needless to say, things have been rocky; Star Wars Eclipse could be the hit the team needs, but it's a matter of overcoming the odds and getting it out the door while also meeting fans' expectations.",
+   "image": "https://assets-prd.ignimgs.com/2026/11/30/star-wars-eclipse-droid-1796073768449.jpg",
+   "ts": 1796085337.993876,
+   "msg": 803
+  },
+  "40aa034ca694": {
+   "url": "https://www.ign.com/articles/dogs-mourn-their-dead-owners-if-players-kill-them-in-gta-6-and-fans-are-divided",
+   "source": "IGN",
+   "title": "Dogs Mourn Their Dead Owners if Players Kill Them in GTA 6, and Fans Are Divided",
+   "summary": "GTA 6 players are at odds after discovering a tear-jerking detail in the game that happens when you kill a dog’s owner.",
+   "content": "GTA 6 players are at odds after discovering a tear-jerking detail in the game that happens when you kill a dog’s owner. Rockstar has really accounted for everything, including how dogs react when you murder their owners. As verified by staff at IGN, if you kill a person walking their dog, the dog will walk over to their body and begin whining, tucking its tail and lowering its ears while sniffing the corpse before laying down beside it as if it's waiting for their owner to wake up. It’s a heartbreaking response, but it isn’t the only way dogs react to their owners getting killed or knocked out; if you get too close to your NPC victim after taking them out, their furry friend will attack you instead of grieving. This is one of many other discoveries that players are still coming across in Rockstar’s latest GTA game, which is packed to the brim full of small details. This particular one, however, is leaving players divided, with some joking that it has them “second guessing their moral decisions in a game called Grand Theft Auto.” “I'm telling myself he's just knocked out for my sanity,” one viewer commented under a clip of a player capturing the moment a dog began mourning their dead owner. “This is actually the saddest organic interaction I've seen so far, holy s**t,” another wrote . Another user shared their experience killing a dog owner that they claimed was abusive toward their pet: “I kept playing fetch with this dog so it wouldn’t alert the owner… and then I killed the owner and the dog was SO SAD. What’s crazy is that the owner was abusive, but the dog still loved her.” 🚨 Player mata um NPC que passeava com seu cachorro em GTA VI e fica impressionado com a reação do cão https://t.co/SEgqjutpuT — Zeca (@tmr6dlr) November 28, 2026 DOGS MOURN THEIR OWNER IN GTA 6😭??? https://t.co/2j7mGYEOft — 𝗱𝗮𝗻𝗻𝘆🫧💚 (@beyoncegarden) November 28, 2026 As previously mentioned, GTA 6 is chock-full of little things like this that make its world feel truly alive. For instance, its animators created three separate animations for every item interaction in the game, depending on whether or not a player isn’t holding anything, has their left hand full, or their right hand full. No expense was spared for this game, and it shows in moments like these… even if they’re a bit sad. Speaking of animals in GTA 6, you can read our full list of all the animal species in the game here, and cast your vote on whether you’re team jetski dog or police cat . Thus far, you can’t take a canine partner in crime with you on missions, but given Rockstar’s latest reveal about its future “sideways expansions” for the game, it’s possible that this could change later down the line. Just getting started in GTA 6 or wondering what to do next? Check out the Official Grand Theft Auto 6 guide right here on IGN. If you're still getting your bearings, discover GTA's new systems with the Beginner's Guide - 67 Tips and Tricks , or get all the details on the first chapters with the Chapter 1 Guide and Tips , Chapter 2 Guide and Tips , and Chapter 3 Guide and Tips . If you're already driving all around Leonida and want to know everything there is to find and do, see the Leonida interactive map .",
+   "image": "https://assets-prd.ignimgs.com/2026/11/30/gta-6-fan-survey-shows-players-would-give-up-pets-1796074878354.jpg",
+   "ts": 1796085339.6238537,
+   "msg": 804
+  },
+  "9e498a7c3a37": {
+   "url": "https://www.ign.com/articles/rockstar-plans-to-use-gta-6s-foundation-to-make-games-much-faster-compares-future-to-gtas-fast-ps2-dev-cycle",
+   "source": "IGN",
+   "title": "Rockstar Plans to Use GTA 6's Foundation to Make Games Much Faster, Compares Future to GTA's Fast PS2 Dev Cycle",
+   "summary": "Rockstar Games will use the foundation it created for GTA 6 to make games faster, even comparing its future aspirations to the fast development cycles of GTA's PS2 era.",
+   "content": "Rockstar Games will use the foundation it created for GTA 6 to make games faster, even comparing its future aspirations to the fast development cycles of GTA's PS2 era. When speaking on the Pablo Torre Finds Out podcast , Bloomberg journalist Jason Schreier was asked how long he thinks it will take before Rockstar makes another big game. He noted that he asked Rockstar this very question when he visited their studio earlier this fall, and they were surprisingly upfront. Schreier stated that Rockstar won't take another eight years making its next game, but instead will use everything it has built for GTA 6 for \"sideways expansion.\" Some might hear the word \"expansion\" and think this is in direct reference to episodic DLC content, like GTA 4 or Red Dead Redemption's Undead Nightmare. While that's totally possible and not out of the question, it seems more like the tools, ideas, and systems that gave birth to GTA 6's nuanced NPCs and world could be used to make new games. Whether that be the next Red Dead, GTA 6 expansions, GTA 7, or a brand-new IP remains to be seen, but what's even more interesting is that Rockstar compared its aspirations for the future to a different time in its history. The studio operated excessively fast during the PS2 era, releasing GTA 3, Vice City, and San Andreas in the span of four years. The studio could do this because it was able to iterate upon each game without starting from scratch. When you look at GTA 5 and Red Dead Redemption 2, they're vastly different games, and it's clear Rockstar spent a lot of time innovating and paving the way for something new. Given GTA 6 feels like a game that is 10 - 20 years ahead of every other title in the industry, it makes sense for Rockstar to iterate upon what it has already created. Not only will it make future games presumably cheaper, but it also has a lot of teams that it can spread out for smaller-scale games before returning to an all-encompassing project that requires another gargantuan leap forward. So, what's next? It's anyone's guess. Could we get GTA 6: Liberty City, which effectively serves as a spin-off of the game while telling a new story in a different location but with the same core mechanics? It certainly sounds like that's at least a possibility with Rockstar's vision of the future. Rockstar's original vision of GTA 6 also reportedly intended to allow players to fly between Florida and South America for drug-running missions, but that was scaled back. Maybe that could return in a big expansion, potentially with new characters. There will also almost certainly be an online version of GTA 6, but Rockstar hasn't said much about what that will look like. Some feared that the original version of GTA Online showed that the studio was moving beyond its story-driven roots, but GTA 6 launching without an online mode seems to spit in the face of that notion. Whether GTA 6 Online consumes everyone at Rockstar remains to be seen, but lessons appear to have been learned on how to multitask and how to not get stuck in one project at Rockstar. Just getting started in GTA 6 or wondering what to do next? Check out the Official Grand Theft Auto 6 guide right here on IGN. If you're still getting your bearings, discover GTA's new systems with the Beginner's Guide - 67 Tips and Tricks , or get all the details on the first chapters with the Chapter 1 Guide and Tips , Chapter 2 Guide and Tips , and Chapter 3 Guide and Tips . If you're already driving all around Leonida and want to know everything there is to find and do, see the Leonida interactive map .",
+   "image": "https://assets-prd.ignimgs.com/2026/11/30/gta-6-jason-fire-1796076907877.jpg",
+   "ts": 1796085341.263784,
+   "msg": 805
   }
  },
- "updated_at": "2026-11-30T23:39:37Z"
+ "updated_at": "2026-12-01T00:39:37Z"
 }
