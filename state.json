@@ -771,7 +771,9 @@
   "87e24c283885": 1796181846.0798004,
   "21ef70611f48": 1796181891.3232272,
   "74be3c879f99": 1796181892.9986699,
-  "a1257666d2b6": 1796181894.5774927
+  "a1257666d2b6": 1796181894.5774927,
+  "6bb13d915678": 1796189809.620478,
+  "cf595a66d6cd": 1796189940.4139965
  },
  "sent": [
   {
@@ -4022,18 +4024,18 @@
    "game": "The Legend of Zelda: Ocarina of Time",
    "event": "zelda ocarina of time gamecube visual design retrospective",
    "msg": 864
+  },
+  {
+   "id": "cf595a66d6cd",
+   "ts": 1796189940.8406625,
+   "source": "Gematsu",
+   "title": "Gal Gun Triple Collection announced for Switch",
+   "game": "Gal Gun Triple Collection",
+   "event": "gal gun triple collection announced for switch",
+   "msg": 865
   }
  ],
  "pending": {
-  "558d32223e51": {
-   "url": "https://www.gematsu.com/2026/11/mario-kart-world-version-1-9-0-update-now-available-adds-new-rallies-and-courses",
-   "source": "Gematsu",
-   "title": "Mario Kart World version 1.9.0 update now available, adds new rallies and courses",
-   "summary": "Nintendo has released the version 1.9.0 update for Mario Kart World, which adds Feather Rally …",
-   "content": "Nintendo has released the version 1.9.0 update for Mario Kart World, which adds Feather Rally … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/11/MKW-Update_11-24-26.jpg",
-   "ts": 1795575018.130712
-  },
   "19f2fe71deb7": {
    "url": "https://www.gematsu.com/2026/11/dinghai-the-ocean-pillar-launches-december-3",
    "source": "Gematsu",
@@ -6915,7 +6917,17 @@
    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/zelda-ocarina-of-time-1-2.jpg",
    "ts": 1796181895.0447152,
    "msg": 864
+  },
+  "cf595a66d6cd": {
+   "url": "https://www.gematsu.com/2026/12/gal-gun-triple-collection-announced-for-switch",
+   "source": "Gematsu",
+   "title": "Gal Gun Triple Collection announced for Switch",
+   "summary": "Inti Creates has announced Gal Gun Triple Collection for Switch. It will launch on April …",
+   "content": "Inti Creates has announced Gal Gun Triple Collection for Switch. It will launch on April … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Gal-Gun-Triple-Collection_12-01-26.jpg",
+   "ts": 1796189940.8406703,
+   "msg": 865
   }
  },
- "updated_at": "2026-12-02T03:28:51Z"
+ "updated_at": "2026-12-02T05:42:56Z"
 }
