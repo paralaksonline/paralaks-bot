@@ -764,7 +764,10 @@
   "892a023bec5d": 1796167265.7389379,
   "73f0d9bb907b": 1796167265.7389472,
   "abac454c5133": 1796167267.5165257,
-  "c17c77a51dc5": 1796167269.2644026
+  "c17c77a51dc5": 1796167269.2644026,
+  "bec038c72ee1": 1796173486.4716015,
+  "fd68610b97d8": 1796173664.3088684,
+  "82bdd1aa6a20": 1796173665.8393416
  },
  "sent": [
   {
@@ -3979,18 +3982,18 @@
    "game": "Call of Duty: Modern Warfare IV",
    "event": "call of duty dmz mode adds pve lobbies in season 1 reloaded",
    "msg": 860
+  },
+  {
+   "id": "fd68610b97d8",
+   "ts": 1796173664.639206,
+   "source": "IGN",
+   "title": "Every BioShock Game Is Coming to Xbox Game Pass This Month",
+   "game": "",
+   "event": "bioshock games coming to xbox game pass",
+   "msg": 861
   }
  ],
  "pending": {
-  "566c5890be61": {
-   "url": "https://www.videogameschronicle.com/guide/should-you-participate-in-the-safe-word-mission-in-gta-6/",
-   "source": "VGC",
-   "title": "Should You Participate in the Safe Word Mission in GTA 6?",
-   "summary": "What happens if you participate in Safe Word in GTA 6",
-   "content": "What happens if you participate in Safe Word in GTA 6… Source",
-   "image": "https://www.videogameschronicle.com/files/2026/11/gta-6-should-you-participate-safe-word-2.jpg",
-   "ts": 1795560266.3653004
-  },
   "a1633ea34175": {
    "url": "https://www.ign.com/articles/some-gta-6-fans-love-chapter-1-for-its-slower-pace-and-are-spending-dozens-of-hours-roleplaying-in-it",
    "source": "IGN",
@@ -6868,7 +6871,17 @@
    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/modern-warfare-4-dmz-comms-modules-header.jpg",
    "ts": 1796167269.805173,
    "msg": 860
+  },
+  "fd68610b97d8": {
+   "url": "https://www.ign.com/articles/every-bioshock-game-is-coming-to-xbox-game-pass-this-month",
+   "source": "IGN",
+   "title": "Every BioShock Game Is Coming to Xbox Game Pass This Month",
+   "summary": "All three BioShock games are coming to Xbox Game Pass later this month, and the timing may be more than coincidence.",
+   "content": "All three BioShock games are coming to Xbox Game Pass later this month, and the timing may be more than coincidence. Earlier today, Microsoft announced all of the games coming to Xbox Game Pass this month in a blog post. It's quite comprehensive, but for some reason, it left off three of the most notable titles: the remastered BioShock trilogy. Instead, players found out they were coming via the Game Pass page on the Xbox Store. Xbox fan account Klobrille noted that these would be added on December 10, but I was unable to find where that date came from. Nevertheless, the fact that this information was buried is a bit interesting, and if the December 10 date is true, it could hint at something even more significant. If these games become available on that day, it will overlap with The Game Awards. We've known since 2019 that a new BioShock game is in the works and that it has experienced a wide variety of internal setbacks , but the team behind the title has assured fans that it will see the light of day eventually . With nearly a decade of development time, assuming it was in progress well before we found out about it in 2019, it seems like an announcement can't be too far off. Maybe the arrival of the first three games on Game Pass will help catch people up to speed on the franchise following a big reveal at The Game Awards. We can only speculate, but the fact Microsoft isn't advertising these games yet does raise some eyebrows. Either way, it seems like we can expect some of the most respected FPS/immersive sims out there on Game Pass imminently. If you've never played them, they're masterful titles worthy of your time, especially as the holiday season leads to some folks having a bit more free time on their hands. IGN has given each game in the series a 9 or above, and they're some of the most critically acclaimed titles of all time even, beyond our own reviews.",
+   "image": "https://assets-prd.ignimgs.com/2025/05/15/bioshock-thumb-1747268034865.jpg",
+   "ts": 1796173664.6392138,
+   "msg": 861
   }
  },
- "updated_at": "2026-12-01T23:25:06Z"
+ "updated_at": "2026-12-02T01:11:40Z"
 }
