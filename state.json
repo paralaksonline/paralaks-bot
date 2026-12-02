@@ -825,7 +825,22 @@
   "50d035208e12": 1796230370.3586833,
   "9f7d545619de": 1796230371.954853,
   "091159975291": 1796230373.4840739,
-  "60a7b1775aab": 1796230373.4841433
+  "60a7b1775aab": 1796230373.4841433,
+  "a8095eed6201": 1796237135.508142,
+  "b22dbbf3ed56": 1796237135.508142,
+  "8ebe62b160e3": 1796237135.508142,
+  "359c7c9a94d5": 1796237135.508142,
+  "108c537df412": 1796237135.508142,
+  "5c20c582c246": 1796237135.508142,
+  "4b83bdd61eec": 1796237203.251988,
+  "2eeb17d15c58": 1796237205.2244055,
+  "ece697a38e9e": 1796237207.1667116,
+  "db21d5e3c4d6": 1796237208.9504008,
+  "808751681e05": 1796237210.664308,
+  "d3196faca3c2": 1796237210.664377,
+  "2d8cb64aac53": 1796237210.6643882,
+  "ccf3bc510cdd": 1796237210.664395,
+  "a5945e1ff27b": 1796237248.4334843
  },
  "sent": [
   {
@@ -4319,63 +4334,63 @@
    "game": "GTA 6",
    "event": "gta 6 fresh evidence puzzle solution guide",
    "msg": 891
+  },
+  {
+   "id": "4b83bdd61eec",
+   "ts": 1796237204.024281,
+   "source": "IGN",
+   "title": "Metro 2039 Shows Off 18 Minutes of Exclusive New Gameplay – IGN First",
+   "game": "Metro 2039",
+   "event": "metro 2039 18 minutes gameplay revealed",
+   "msg": 892
+  },
+  {
+   "id": "2eeb17d15c58",
+   "ts": 1796237205.9665833,
+   "source": "IGN",
+   "title": "State of Decay 3: New Publisher and Early Access Launch Date Announced",
+   "game": "State of Decay 3",
+   "event": "state of decay 3 publisher secret mode early access date",
+   "msg": 893
+  },
+  {
+   "id": "ece697a38e9e",
+   "ts": 1796237207.75028,
+   "source": "IGN",
+   "title": "State of Decay 3 Devs Discuss Xbox Divorce, Finding a New Publisher, and Surviving With Their Community",
+   "game": "State of Decay 3",
+   "event": "state of decay 3 devs discuss xbox divorce new publisher",
+   "msg": 894
+  },
+  {
+   "id": "db21d5e3c4d6",
+   "ts": 1796237209.4641914,
+   "source": "Polygon",
+   "title": "GTA 6 Is For Sims and Stardew Fans Too",
+   "game": "Grand Theft Auto VI",
+   "event": "gta 6 cozy life sim features",
+   "msg": 895
+  },
+  {
+   "id": "ccf3bc510cdd",
+   "ts": 1796237211.2370532,
+   "source": "Polygon",
+   "title": "Clothing store locations and options in GTA 6",
+   "game": "Grand Theft Auto VI",
+   "event": "gta 6 clothing store locations guide",
+   "msg": 896
+  },
+  {
+   "id": "a5945e1ff27b",
+   "ts": 1796237249.3508344,
+   "source": "Polygon",
+   "title": "Every Star Wars Game Currently in Development, and When They Will Be Released",
+   "game": "",
+   "event": "every star wars game currently in development",
+   "msg": 897
   }
  ],
  "pending": {
-  "be3b34439080": {
-   "url": "https://www.gematsu.com/2026/11/playstation-plus-monthly-games-lineup-for-december-2026-announced",
-   "source": "Gematsu",
-   "title": "PlayStation Plus Monthly Games lineup for December 2026 announced",
-   "summary": "Sony Interactive Entertainment has announced the December 2026 Monthly Games lineup for PlayStation Plus Essential …",
-   "content": "Sony Interactive Entertainment has announced the December 2026 Monthly Games lineup for PlayStation Plus Essential … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/11/PS-Plus_11-25-26.jpg",
-   "ts": 1795627193.6678023
-  },
-  "bf71d5f0a5e9": {
-   "url": "https://www.polygon.com/mario-kart-world-1-9-0-update-new-courses-new-features/",
-   "source": "Polygon",
-   "title": "Mario Kart World Officially Adds New Courses, Fan Requested Features",
-   "summary": "Mario Kart World just got a free update with new courses and more.",
-   "content": "To no one’s surprise, Mario Kart World remains the best-selling game on the Nintendo Switch 2, with an impressive 16.48 million copies sold. When you consider that there are only around 26.35 million Switch 2 owners total, that means almost 63 percent of Switch 2 players have a copy of Mario’s latest kart racer. It's a somewhat staggering figure, given that the game costs $79.99 .",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/03/mario-kart-world-bob-omb-blast-mode.jpg",
-   "ts": 1795627195.4661717
-  },
-  "97494126191d": {
-   "url": "https://www.eurogamer.net/gta-6-empathy-criminal-profile-why-rockstar-added-it-rob-nelson",
-   "source": "Eurogamer",
-   "title": "Why did Rockstar Games make empathy a key mechanic in GTA 6? \"Because it's fun\" says head of development Rob Nelson",
-   "summary": "There's been plenty of chatter about Grand Theft Auto 6 's 'honour system', so to speak, implemented here via what the game calls your Criminal Profile. Read more",
-   "content": "",
-   "image": "https://assetsio.gnwcdn.com/GTA-6-review-14.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "ts": 1795627197.2495902
-  },
-  "1320dfda07bf": {
-   "url": "https://www.polygon.com/gta-6-zelda-ocarina-of-time-3d-games-legacy/",
-   "source": "Polygon",
-   "title": "GTA 6 Owes Everything to The Legend of Zelda: Ocarina of Time",
-   "summary": "The one-two punch of The Legend of Zelda: Ocarina of Time and Grand Theft Auto 6 made November a special month.",
-   "content": "There’s a lot that a Metacritic score can’t tell you. Look up the original The Legend of Zelda: Ocarina of Time on the review aggregate site and you’ll find that it has a 99 . Impressive! What that number doesn’t capture, though, is how significant the reaction to Ocarina of Time felt in 1998. The critical awe was nothing short of unprecedented at that point in video game history — I remember some publications even going as far as to award it an 11/10. The atmosphere around what was being hailed as a revolutionary game made you feel like you were experiencing history. Looking back at that moment from 2026, it’s astounding that Ocarina of Time ’s legacy actually lived up to that hype long-term.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/jason_duval_11-1.jpg",
-   "ts": 1795627199.0125995
-  },
-  "bfb32062e95b": {
-   "url": "https://www.polygon.com/hollow-knight-silksong-sea-of-sorrow-team-cherry-time/",
-   "source": "Polygon",
-   "title": "Hollow Knight: Silksong Dev Officially Breaks Silence on Sea Of Sorrow DLC With New Showcase",
-   "summary": "Team Cherry will reveal new details on Hollow Knight Silksong's DLC, Sea of Sorrow, during a special showcase called Cherry Time on Friday, Nov. 27.",
-   "content": "Hollow Knight fans are in for a sweet Black Friday. Developer Team Cherry announced Wednesday that it's planning a \"special presentation with a bunch of exciting announcements\" for Friday titled Cherry Time, which promises a long-awaited update on Hollow Knight: Silksong - Sea of Sorrow , the upcoming expansion to Silksong .",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/09/hollow-knight-silksong-enter-putrified-ducts-0.jpg",
-   "ts": 1795627200.7537742
-  },
-  "2216e6e40ba7": {
-   "url": "https://www.gematsu.com/2026/11/rayman-legends-retold-story-trailer",
-   "source": "Gematsu",
-   "title": "Rayman Legends Retold ‘Story’ trailer",
-   "summary": "Publisher Ubisoft and developers Ubisoft Montpellier and Ubisoft Milan have released the story trailer for …",
-   "content": "Publisher Ubisoft and developers Ubisoft Montpellier and Ubisoft Milan have released the story trailer for … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/11/Rayman-Legends-Retold-Story-PV_11-25-26.jpg",
-   "ts": 1795627202.5382771
-  },
   "c96610ad17de": {
    "url": "https://www.videogameschronicle.com/news/yooka-laylee-and-the-impossible-lair-is-getting-a-switch-2-definitive-edition/",
    "source": "VGC",
@@ -7239,7 +7254,67 @@
    "image": "https://www.videogameschronicle.com/files/2026/12/gta-6-fresh-evidence-walkthrough-drequan-puzzle-x.jpg",
    "ts": 1796230373.806098,
    "msg": 891
+  },
+  "4b83bdd61eec": {
+   "url": "https://www.ign.com/articles/metro-2039-shows-off-18-minutes-of-exclusive-new-gameplay-ign-first",
+   "source": "IGN",
+   "title": "Metro 2039 Shows Off 18 Minutes of Exclusive New Gameplay – IGN First",
+   "summary": "Metro 2039 is the latest in the post-apocalyptic first-person shooter series from developer 4A Games. IGN is kicking off a month of exclusive IGN First coverage with this: an 18-minute gameplay video showcasing a work-in-progress beta build, with a friendly reminder that this doesn’t represent final quality. It’s captured on PC, and it's your first look at the user interface. And while it is 18 minutes, it is but a fraction of one level that can take 3-4 hours to complete, and it jumps to different locations to show the variety of gameplay. Finally, this footage removes most cutscenes and shortens a couple of others to avoid spoilers.",
+   "content": "Metro 2039 is the latest in the post-apocalyptic first-person shooter series from developer 4A Games. Today, IGN is kicking off a month of exclusive IGN First coverage with the video above: an 18-minute gameplay sequence showcasing a work-in-progress beta build, with a friendly reminder that this doesn’t represent final quality. It’s captured on PC, and it's your first look at the user interface. And while it is 18 minutes, it is but a fraction of one level that can take 3-4 hours to complete, and it jumps to different locations to show the variety of gameplay. Finally, this footage removes most cutscenes and shortens a couple of others to avoid spoilers. We'll have a lot more exclusive Metro 2039 coverage all December long, including an interview with Metro book series author Dmitry Glukhovsky, in-depth looks at the characters you'll interact with, more gameplay, an exclusive new preview, etc. In the meantime, you can check out our first hands-on preview from August, which, quite simply, left us extremely impressed. Metro 2039 will be released on February 4, 2027 for PC (via Steam and the Epic Games Store), PS5, and Xbox Series X|S.",
+   "image": "https://assets-prd.ignimgs.com/2026/12/01/ignfirst-metro2039-1-gameplay-blogroll-1796156455023.jpg",
+   "ts": 1796237204.0242856,
+   "msg": 892
+  },
+  "2eeb17d15c58": {
+   "url": "https://www.ign.com/articles/state-of-decay-3-new-publisher-and-early-access-launch-date-announced",
+   "source": "IGN",
+   "title": "State of Decay 3: New Publisher and Early Access Launch Date Announced",
+   "summary": "State of Decay 3, which was put into limbo earlier this year when developer Undead Labs was one of five studios that Microsoft parted ways with as part of its Xbox \"reset,\" has found a new publisher and locked-in an Early Access release date. While Undead Labs as a studio remains independent, State of Decay 3 will now be published by Secret Mode, the British publisher who released the very well-received Star Wars: Galactic Racer earlier this Fall. And it will launch into Steam Early Access and PC Gaming Preview on March 2, 2027.",
+   "content": "State of Decay 3, which was put into limbo earlier this year when developer Undead Labs was one of five studios that Microsoft parted ways with as part of its Xbox \" reset ,\" has found a new publisher and locked-in an Early Access release date. While Undead Labs as a studio remains independent , State of Decay 3 will now be published by Secret Mode, the British publisher who released the very well-received Star Wars: Galactic Racer earlier this fall. And it will launch into Steam Early Access and PC Gaming Preview on March 2, 2027. Undead Labs promises regular updates throughout Early Access on the road to the 1.0 launch, which has no public target date as of yet. And while Early Access will only be available on PC, the 1.0 launch will bring the 1-4 player co-op zombie survival sequel to PS5 and Xbox Series X|S as well. Check out the new trailer above and new screenshots in the gallery below. “State of Decay has always been about the people you choose to protect,” said Undead Labs studio head Philip Holt. “Every survivor has a name, a story and a reason to keep going, and for more than a decade our players have turned those stories into their own. That idea is how we make the game too. ‘Community is Survival’, in the Plague War, and in the studio. State of Decay 3 is the most ambitious game we have ever made, and Early Access means the community who know this series best get to help decide what it becomes.” On the publisher side, Secret Mode also gains publishing rights to State of Decay and State of Decay 2. We got our first hands-on time with State of Decay 3 back at Gamescom in August, and last month we visited Undead Labs in Seattle and talked to the team about its unexpected divorce from Xbox, surviving with its community, Xbox Game Pass, and more if you'd like to read that interview . And feel free to wishlist State of Decay 3 on Steam if you're interested.",
+   "image": "https://assets-prd.ignimgs.com/2026/11/18/sod3-2-1795038108424.jpg",
+   "ts": 1796237205.9665885,
+   "msg": 893
+  },
+  "ece697a38e9e": {
+   "url": "https://www.ign.com/articles/state-of-decay-3-devs-discuss-xbox-divorce-finding-a-new-publisher-and-surviving-with-their-community",
+   "source": "IGN",
+   "title": "State of Decay 3 Devs Discuss Xbox Divorce, Finding a New Publisher, and Surviving With Their Community",
+   "summary": "Last month I visited Undead Labs in Seattle to talk to studio leadership about a range of topics, from how they’re holding up in the wake of Microsoft spinning them out, what the period immediately after was like as they sought to find a new publisher for State of Decay 3, Xbox Game Pass, and more.",
+   "content": "Last month I visited Undead Labs in Seattle to talk to studio leadership about a range of topics, from how they’re holding up in the wake of Microsoft spinning them out , what the period immediately after was like as they sought to find a new publisher for State of Decay 3, whether or not the upcoming zombie-survival sequel is coming to Xbox Game Pass on day one as Microsoft itself has stated , and more. I also got to play the latest build of State of Decay 3, which I’ll tell you all about in the near future. But I was eager to speak with the team as they adjust to their newfound independence, as my love for this series goes all the way back to the Xbox Live Arcade original, which I reviewed for IGN. First I wanted to see how the team was doing, just as human beings, after going through such professional upheaval. “I think the team's doing fantastic,” studio head Philip Holt told me. “I mean, the game is always the thing that sort of solves all problems. So when you're sitting on top of a great game, I think that generates the momentum and the motivation for the team to carry forward. So I think the team's in a really good spot. I think we're super proud of what we've got. We can't wait to bring it to an audience.” I wondered if the uncertainty following Microsoft’s decision set the team’s progress back at all. “Maybe a little,” Holt said. “We elected to be really transparent with the team from the very beginning. And the news was public pretty soon after even I found out. And so we had really no choice other than to sort of address it head on. And I think because we were so open and answered questions and sort of explained every step of the journey with the team, I think that really helped people stay focused on the task at hand. And it was the one sort of place where the team had agency.” “We talked actually about being undeniable and just this idea that the team and the game can influence outcomes if the game just sparkles.” That makes sense, right? It’s the one thing the Undead Labs developers can control. “We talked actually about being undeniable and just this idea that the team and the game can influence outcomes if the game just sparkles,” Holt responded. “We're talking to investors, we were talking to publishers. The best way that the team can contribute is just to continue carrying on.” “Yeah,” added executive producer Patrick Hooley. “That transparency involved being transparent about a lot of ambiguity, and we were really proud about how the team really rose to the moment. Our summer was kind of colored with that ambiguity: ‘What does our future hold?’ And the team just kept their noses down and they kept working on the game, and the progress that we've seen from the beginning of the summer to our alpha and beta builds to now is undeniable.” I asked Holt about how he went about trying to secure a new publisher for State of Decay 3. “It was a bit of a blur over summer,” he explained. “Yeah, I think there was a combo of activity. So Xbox was interested in supporting us as best they could in the divestiture. So they brought people to the table. We brought people to the table. We set up a data room. Fortunately, we were in an active alpha, and so we could just give a link to people and they could just jump into the game. So that made demonstrating progress, I think, quite simple, [helping to answer] lots of questions about our forecast and our cost basis and all of those kinds of things. So we were presenting frequently, but yeah, it was a lot of phone calls. We talked to a lot of people over the summer, investors and publishers alike.” Star Wars: Galactic Racer publisher Secret Mode ended up becoming State of Decay 3’s new publisher, and I asked Holt what made them an appealing partner. “It's interesting how you have to establish trust rapidly, and they gave us a lot of opportunity to feel trustworthy, frankly. And when we first met them, we were really impressed with their expertise. We learned things in our conversa",
+   "image": "https://assets-prd.ignimgs.com/2026/11/18/sod3-1-1795038898468.jpg",
+   "ts": 1796237207.750287,
+   "msg": 894
+  },
+  "db21d5e3c4d6": {
+   "url": "https://www.polygon.com/gta-6-cozy-game/",
+   "source": "Polygon",
+   "title": "GTA 6 Is For Sims and Stardew Fans Too",
+   "summary": "With a bit of effort, GTA 6 turns into a cozy life sim experience",
+   "content": "Once upon a time in Grand Theft Auto 6 , my greatest concern was whether to paint Jason's bedroom blue, green, or peach. I'd feed my pet snake, play video games with my pal Cal, and commit a petty crime or two before I'd call it a day. Life was good — cozy, almost.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta6-cozy-games-week-1.jpg",
+   "ts": 1796237209.4641953,
+   "msg": 895
+  },
+  "ccf3bc510cdd": {
+   "url": "https://www.polygon.com/gta-6-clothing-store-locations-stock/",
+   "source": "Polygon",
+   "title": "Clothing store locations and options in GTA 6",
+   "summary": "GTA 6's clothing stores give you dozens of outfit options. Here's where to find GTA 6's clothing stores and what they have for sale",
+   "content": "Clothing stores in Grand Theft Auto 6 run the gamut from vintage graphic tees to garish tourist shirts and everything in between. You want formal wear? You got it. Thousands of dollars in spare cash burning a hole in your pocket? Good thing there's a luxury clothing store to throw it all at. Not that you'll see most of this early in the game. For the first two chapters, assuming you're following the main story path, you'll only have access to a few thrift stores. The selection is varied, but with no access to athletic wear, formal clothes, or even a lot of denim. That changes dramatically once you reach Vice City, though, which is full of chain stores and a handful of unique shops you won't find anywhere else.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta-6-clothing-stores.jpg",
+   "ts": 1796237211.2370596,
+   "msg": 896
+  },
+  "a5945e1ff27b": {
+   "url": "https://www.polygon.com/star-wars-games-all-updates-release-dates/",
+   "source": "Polygon",
+   "title": "Every Star Wars Game Currently in Development, and When They Will Be Released",
+   "summary": "The latest news and release dates for every known Star Wars game, like Galactic Racer, Zero Company, and more.",
+   "content": "Star Wars gamers had a great 2026 with two standout releases. Star Wars Zero Company brought XCOM-like tactics gameplay to a galaxy far, far away while introducing a new cast of loveable scoundrels caught up in the Clone Wars. A few weeks later, Galactic Racer established itself as one of the best Star Wars games around, due in no small part to the perfect Weird Little Guy Biddy Blas .",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/sharedimages/2025/12/star-wars-fate-of-the-old-republic-press-image-5.jpeg",
+   "ts": 1796237249.3508375,
+   "msg": 897
   }
  },
- "updated_at": "2026-12-02T16:56:49Z"
+ "updated_at": "2026-12-02T18:51:25Z"
 }
