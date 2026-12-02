@@ -773,7 +773,14 @@
   "74be3c879f99": 1796181892.9986699,
   "a1257666d2b6": 1796181894.5774927,
   "6bb13d915678": 1796189809.620478,
-  "cf595a66d6cd": 1796189940.4139965
+  "cf595a66d6cd": 1796189940.4139965,
+  "342cfd24de2d": 1796206414.912429,
+  "25801afb4e79": 1796206414.912429,
+  "bd3e12a735d6": 1796206636.605291,
+  "0d4d9a0bd6af": 1796206638.1643233,
+  "bfff4b46e8ca": 1796206638.1643934,
+  "dff0d2703d31": 1796206638.1643991,
+  "b9d3ddfdd7c0": 1796206639.717857
  },
  "sent": [
   {
@@ -4033,36 +4040,36 @@
    "game": "Gal Gun Triple Collection",
    "event": "gal gun triple collection announced for switch",
    "msg": 865
+  },
+  {
+   "id": "bd3e12a735d6",
+   "ts": 1796206636.9642048,
+   "source": "IGN",
+   "title": "GTA 6 Has Gorgeous Glasses You Can't Buy, So Everyone Is Robbing Innocent NPCs To Get Them",
+   "game": "GTA 6",
+   "event": "gta 6 players robbing npcs for glasses",
+   "msg": 866
+  },
+  {
+   "id": "dff0d2703d31",
+   "ts": 1796206638.5177085,
+   "source": "VGC",
+   "title": "Xbox is reportedly close to selling Arkane Lyon, saving the studio and its Blade game",
+   "game": "Blade",
+   "event": "xbox reportedly close to selling arkane lyon",
+   "msg": 867
+  },
+  {
+   "id": "b9d3ddfdd7c0",
+   "ts": 1796206640.0784595,
+   "source": "Polygon",
+   "title": "Fortnite Officially Raises Pirate Shop Token Odds for Final Treasure Hour",
+   "game": "Fortnite",
+   "event": "fortnite raises pirate shop token odds",
+   "msg": 868
   }
  ],
  "pending": {
-  "19f2fe71deb7": {
-   "url": "https://www.gematsu.com/2026/11/dinghai-the-ocean-pillar-launches-december-3",
-   "source": "Gematsu",
-   "title": "Dinghai: The Ocean Pillar launches December 3",
-   "summary": "Dinghai: The Ocean Pillar, a roguelike action RPG set in the mythic world of the …",
-   "content": "Dinghai: The Ocean Pillar, a roguelike action RPG set in the mythic world of the … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/11/Dinghai-Date_11-24-26.jpg",
-   "ts": 1795575019.8121114
-  },
-  "59883a57b623": {
-   "url": "https://www.gematsu.com/2026/11/exoprimal-to-end-service-on-september-29-2027",
-   "source": "Gematsu",
-   "title": "Exoprimal to end service on September 29, 2027",
-   "summary": "Dinosaur-themed team-based action game Exoprimal will end service on September 29, 2027, after which it …",
-   "content": "Dinosaur-themed team-based action game Exoprimal will end service on September 29, 2027, after which it … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/11/Exoprimal-EoS_11-24-26.jpg",
-   "ts": 1795578482.600987
-  },
-  "4f19ee4648c8": {
-   "url": "https://www.gematsu.com/2026/11/desktop-productivity-game-renal-spring-focus-as-a-kidney-announced-for-pc",
-   "source": "Gematsu",
-   "title": "Desktop productivity game renal spring: Focus as a Kidney announced for PC",
-   "summary": "BOKURA developer Tokoronyori has announced renal spring: Focus as a Kidney, a desktop productivity game …",
-   "content": "BOKURA developer Tokoronyori has announced renal spring: Focus as a Kidney, a desktop productivity game … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/11/renal-spring-Focus-as-a-Kidney_2026_11-24-26_009.png",
-   "ts": 1795578484.3522246
-  },
   "b396533c7816": {
    "url": "https://www.ign.com/articles/yes-there-was-one-thing-cut-from-gta-6-for-australia-nz",
    "source": "IGN",
@@ -6927,7 +6934,37 @@
    "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Gal-Gun-Triple-Collection_12-01-26.jpg",
    "ts": 1796189940.8406703,
    "msg": 865
+  },
+  "bd3e12a735d6": {
+   "url": "https://www.ign.com/articles/gta-6-players-attack-npcs-for-clear-glasses",
+   "source": "IGN",
+   "title": "GTA 6 Has Gorgeous Glasses You Can't Buy, So Everyone Is Robbing Innocent NPCs To Get Them",
+   "summary": "GTA 6 players can't buy clear glasses from stores, so they're sharing the best random NPCs you can rob to get theirs.",
+   "content": "GTA 6 is full of so many customisation options that it's easy to lose yourself in them . Before you know it, you haven't added to your savings for days, all because Jason and Lucia keep going on shopping sprees. However, try as you might, there's something you'll apparently never find in the stores across Vice City: glasses. As in, clear glasses that are not sunglasses. True enough, I can't say I've come across any in my time playing GTA 6, and other players are in the same boat. But as some players have discovered, that doesn't mean you can't find any glasses in GTA 6; you just have to get a little creative. And by creative, we obviously mean violent, because you're going to have to get comfortable with the idea of robbing random NPCs for their specs. For whatever reason, NPCs can spawn with the glasses that players are unable to buy. So, to get around this, players are punching or slapping NPCs in the street to try and knock the glasses off their faces. Then, they pick them up from the ground and take them back to their wardrobe, which makes them available permanently. The best part of all of this is that a community of fans has formed around finding the perfect glasses for Jason and Lucia, and are sharing tips on how to find them. Or, as one player said, they're putting a hit out on NPCs with desirable glasses. sighs dreamily https://t.co/MyX7DoStoS — yz ☃️ (@whyyyzed) November 30, 2026 This all kicked off with Twitter user @whyyyzed sharing a picture of their Jason, featuring some unique glasses. Others were wondering where they could find them, prompting @_NamessTairn to share that they came across them on a clerk in the Key Lento Kahuna souvernir store. \"That poor fella is about to get decked endlessly for this tweet,\" said @AbeStopPlayin. \"Bouta put this guy in a coffin for his fit,\" added @OKiZEMEdoki . This is far from the only pair of glasses on the wanted list. @1941crowley also shared a picture of their Jason, with another player quickly asking what NPC they're going to have to beat up this time. If you're curious, they say they came across on older person wearing them, so be on the lookout for the elderly. more jason with glasses #GTAVI https://t.co/jzlKmR1WRH — kaz (@1941crowley) November 30, 2026 For a less violent approach, @bisuh0 said that they found their own Jason a pair of glasses in someone's home. So, you just have to be prepared to walk straight into someone's private residence and have a look around. This does sometimes make NPCs violent, mind you, so you could still have a fight on your hands. hi i already replied to some ppl but: i looted them off a residential house in Key, it was inside one of those garages you break in. if not in those houses on the northern coast near donnie’s trailer, then probably those houses on the southern coast. it was a while ago srry https://t.co/E1SSTzCQDN — lari (@bisuh0) November 23, 2026 It isn't just Jason either. @ih0dy also came across a lovely pair of circle frame glasses for Lucia. Alas, they were on the face of an old lady, so they had to be taken out too. The best part of all of this is that they said this action is what caused their criminal profile to rise from Professional to Hardened. @huntiemustard Yeah I unfortunately had to beat up an old lady to get them https://t.co/SfLAogwFCy — hody | حسن 🇵🇸 (@ih0dy) December 1, 2026 The same goes for this pair from @Steven_VP1. They even remember the exact location they got theirs from, so we have a better idea of where to start looking for the unfortunuate victim. @sign_some @RockstarGames You have to steal them from a lady here, if she's not there, just switch between Jason and Lucia until she spawns 👍 https://t.co/yNhMtGsAye — スティーブン (@Steven_VP1) November 25, 2026 So, there you have it. If you want some decent glasses in GTA 6 right now, it sounds like your best place is to find where older NPCs congregate, and go hunting. Perhaps Rockstar will be merciful and add glasses to the stores in one of the updates, but ",
+   "image": "https://assets-prd.ignimgs.com/2026/12/01/vintage-vice-city-pack-exclusive-looks-05-1796127531523.jpg",
+   "ts": 1796206636.964216,
+   "msg": 866
+  },
+  "dff0d2703d31": {
+   "url": "https://www.videogameschronicle.com/news/xbox-is-reportedly-close-to-selling-arkane-lyon-saving-the-studio-and-its-blade-game/",
+   "source": "VGC",
+   "title": "Xbox is reportedly close to selling Arkane Lyon, saving the studio and its Blade game",
+   "summary": "The developer has been trying to find a buyer to avoid being shut down by Microsoft",
+   "content": "The developer has been trying to find a buyer to avoid being shut down by Microsoft… Source",
+   "image": "https://www.videogameschronicle.com/files/2026/11/Marvels-Blade.jpg",
+   "ts": 1796206638.5177143,
+   "msg": 867
+  },
+  "b9d3ddfdd7c0": {
+   "url": "https://www.polygon.com/fortnite-final-treasure-hour-pirate-shop-token-odds-dec-5/",
+   "source": "Polygon",
+   "title": "Fortnite Officially Raises Pirate Shop Token Odds for Final Treasure Hour",
+   "summary": "Epic Games is giving players one last chance to find the Pirate Shop token before Chapter 7 comes to an end.",
+   "content": "The Pirate Shop Access token took the Fortnite community by storm this season. This extremely rare item guarantees 28 days' worth of free Item Shop goodies, making it almost too good to be true. Players have opened thousands of chests in hopes of finding it, but with a 0.0007273% drop rate (1 per 137,500 chests), it's not an easy task.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/one-piece-luffy-and-zoro.jpg",
+   "ts": 1796206640.078463,
+   "msg": 868
   }
  },
- "updated_at": "2026-12-02T07:52:39Z"
+ "updated_at": "2026-12-02T10:21:15Z"
 }
