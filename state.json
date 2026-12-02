@@ -805,7 +805,27 @@
   "08c99115e4d6": 1796223033.670751,
   "9282c8817a2b": 1796223035.3659604,
   "b56a9e8d841a": 1796223037.0736794,
-  "e395ffac2b9e": 1796223038.756689
+  "e395ffac2b9e": 1796223038.756689,
+  "2fb8342c0b9b": 1796230265.7726088,
+  "ab574555a116": 1796230265.7726088,
+  "29b250c7cd77": 1796230265.7726088,
+  "00ba1bf25cdf": 1796230265.7726088,
+  "5b88563c18b6": 1796230265.7726088,
+  "cb97bb8f0a05": 1796230265.7726088,
+  "5ef436bcdaad": 1796230265.7726088,
+  "eeaeee19e1ed": 1796230265.7726088,
+  "0f4fc1236145": 1796230305.203801,
+  "734989ebe4fd": 1796230305.2038534,
+  "3c243215635d": 1796230306.8244283,
+  "58bf21a9226d": 1796230308.5190015,
+  "b698d8133135": 1796230310.0539732,
+  "a7ba6f88bd19": 1796230311.6391327,
+  "20981f7665e6": 1796230313.19101,
+  "3138fff21682": 1796230314.7651412,
+  "50d035208e12": 1796230370.3586833,
+  "9f7d545619de": 1796230371.954853,
+  "091159975291": 1796230373.4840739,
+  "60a7b1775aab": 1796230373.4841433
  },
  "sent": [
   {
@@ -4209,99 +4229,99 @@
    "game": "Pokemon Pokopia",
    "event": "pokemon pokopia expansion pass part 2 details",
    "msg": 881
+  },
+  {
+   "id": "734989ebe4fd",
+   "ts": 1796230305.6243095,
+   "source": "Polygon",
+   "title": "All north Vice City standout vehicles in GTA 6",
+   "game": "Grand Theft Auto 6",
+   "event": "gta 6 north vice city standout vehicles guide",
+   "msg": 882
+  },
+  {
+   "id": "3c243215635d",
+   "ts": 1796230307.3188822,
+   "source": "Gematsu",
+   "title": "AKIBA LOST now available for Xbox Series, Xbox One",
+   "game": "AKIBA LOST",
+   "event": "akiba lost released for xbox and pc",
+   "msg": 883
+  },
+  {
+   "id": "58bf21a9226d",
+   "ts": 1796230308.8538542,
+   "source": "VGC",
+   "title": "EA Sports FC is marking late footballer Diogo Jota’s return to Ultimate Team by giving every player his Hero card for free",
+   "game": "EA Sports FC",
+   "event": "ea sports fc gives free diogo jota hero card",
+   "msg": 884
+  },
+  {
+   "id": "b698d8133135",
+   "ts": 1796230310.439015,
+   "source": "Polygon",
+   "title": "What time does Petit Planet release in your time zone?",
+   "game": "Petit Planet",
+   "event": "petit planet release time zones announced",
+   "msg": 885
+  },
+  {
+   "id": "a7ba6f88bd19",
+   "ts": 1796230311.99089,
+   "source": "Eurogamer",
+   "title": "A year after its ban from Steam and Epic, controversial farmyard horror Horses is back with an Anniversary Edition",
+   "game": "Horses",
+   "event": "horses horror game returns with anniversary edition on gog",
+   "msg": 886
+  },
+  {
+   "id": "20981f7665e6",
+   "ts": 1796230313.5650191,
+   "source": "Polygon",
+   "title": "Pokémon TCG Pocket’s New Set Officially Reveals Return of Beloved Legendary",
+   "game": "Pokémon Trading Card Game Pocket",
+   "event": "pokemon tcg pocket legends of the silver ocean announced",
+   "msg": 887
+  },
+  {
+   "id": "3138fff21682",
+   "ts": 1796230315.2688088,
+   "source": "Polygon",
+   "title": "Forget Stardew Valley, This Magical Farming RPG Has 12 Romance Options and a Town Full of Secrets",
+   "game": "Fields of Mistria",
+   "event": "fields of mistria cozy farming rpg features",
+   "msg": 888
+  },
+  {
+   "id": "50d035208e12",
+   "ts": 1796230370.7547395,
+   "source": "Eurogamer",
+   "title": "As Valve cancels February Steam Next Fest, Itch.io rushes to plug the gap and announces a February games festival of its own",
+   "game": "",
+   "event": "itch io announces games festival after steam next fest cancellation",
+   "msg": 889
+  },
+  {
+   "id": "9f7d545619de",
+   "ts": 1796230372.2839494,
+   "source": "Gematsu",
+   "title": "Marvel’s Iron Man announced for PS5, Xbox Series, and PC",
+   "game": "Marvel’s Iron Man",
+   "event": "marvels iron man announced for ps5 xbox series and pc",
+   "msg": 890
+  },
+  {
+   "id": "60a7b1775aab",
+   "ts": 1796230373.8060942,
+   "source": "VGC",
+   "title": "GTA 6 Fresh Evidence Puzzle Solution: How to complete the puzzle in Fresh Evidence",
+   "game": "GTA 6",
+   "event": "gta 6 fresh evidence puzzle solution guide",
+   "msg": 891
   }
  ],
  "pending": {
-  "b0f13a4b9bd7": {
-   "url": "https://www.gematsu.com/2026/11/nobunagas-ambition-hishou-launches-march-12-2027-in-japan-asia",
-   "source": "Gematsu",
-   "title": "Nobunaga’s Ambition: Hishou launches March 12, 2027 in Japan, Asia",
-   "summary": "Historical simulation game Nobunaga’s Ambition: Hishou will launch for PlayStation 5, Switch 2, and PC …",
-   "content": "Historical simulation game Nobunaga’s Ambition: Hishou will launch for PlayStation 5, Switch 2, and PC … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/11/Nobunaga-Hishou-Date_11-25-26.jpg",
-   "ts": 1795611012.722855
-  },
-  "b502d1d06633": {
-   "url": "https://www.videogameschronicle.com/guide/gta-6-sell-audacity-coin-profit/",
-   "source": "VGC",
-   "title": "GTA 6: When to sell AudaCity’s Dacity Coin for maximum profit",
-   "summary": "How and when to sell Papa AudaCity's Dacity Coin in Grand Theft Auto 6",
-   "content": "How and when to sell Papa AudaCity's Dacity Coin in Grand Theft Auto 6… Source",
-   "image": "https://www.videogameschronicle.com/files/2026/11/GTA-6-When-to-sell-AudaCitys-Dacity-Coin-for-maximum-profit-2.jpg",
-   "ts": 1795611014.3102226
-  },
-  "133504296f85": {
-   "url": "https://www.eurogamer.net/gta-6-over-1500-buildings-you-can-enter",
-   "source": "Eurogamer",
-   "title": "Players discover over 1,500 individual buildings you can enter in GTA 6, nearly 28% of all buildings on the map",
-   "summary": "One GTA 6 player has put in the legwork and found that a shocking number of buildings across Leonida are freely accessible. Read more",
-   "content": "",
-   "image": "https://assetsio.gnwcdn.com/boobie-gta-6.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "ts": 1795611024.9982545
-  },
-  "5389e62879db": {
-   "url": "https://www.ign.com/articles/raul-bautista-actor-manny-perez-playing-gta-6",
-   "source": "IGN",
-   "title": "Raul Bautista Actor Manny Perez Bought a PS5 So He Could Play GTA 6",
-   "summary": "The actor behind one of the best GTA characters of all time has started working his way through GTA 6. Manny Perez, who plays Raul Bautista, bought a PS5 just so he could play.",
-   "content": "The actor behind one of the best GTA characters of all time has started working his way through GTA 6 . Manny Perez, who plays Raul Bautista, bought a PS5 just so he could play. “Guy, I’m playing and this s**t is crazy!” he said in a video posted to social media . “Look how real that looks. I’m learning, I’m loving this, it’s crazy.” According to Perez, the biggest issue as a non-gamer has been getting used to the DualSense controller, which he called “the stick,” but he’s “getting there.” The actor sent a follow-up tweet after a fan shared the video. “Will take a while but I will finish this game,” he said. “Thank you all for the support. I’m loving the comments and appreciations.” Warning! Spoilers for GTA 6 follow. Raul Batista is a big character in GTA 6 from Chapter 3 onwards, and one of the highlights of the game in terms of performance. Batista steals the show in some really cool scenes, which I won’t spoil, but I can see him becoming a fan favorite as people work their way through the story. Perez has also been touring Miami and recreating iconic scenes from GTA 6, including his in-car introduction from the Extended Look. Here’s a post showing some of the photos: It’s kind of killing me how Raul Bautista’s actor (Manny Perez) is already out here touring Miami and recreating scenes from the game LMAO I love this guy, GOAT @MannyPerez1 https://t.co/KyMhGco8su — GameRoll (@GameRoll_) November 23, 2026 Perez isn't the only GTA 6 actor who's started to talk about their work on the game and fan reaction to their character. For example, Lexie Shoaibi has spoken out about her \"bittersweet\" newfound fame after her character, Mandy, went viral online. And Issa Lopez, who plays a radio host on GTA 6’s fictional Cocoteo FM radio station, described the wild non-disclosure agreement she had to sign before working on the game , calling the project “crazy secretive.” Just getting started in GTA 6 or wondering what to do next? Check out the Official Grand Theft Auto 6 guide right here on IGN. If you're still getting your bearings, discover GTA's new systems with the Beginner's Guide - 67 Tips and Tricks, or get all the details on the first chapters with the Chapter 1 Guide and Tips, Chapter 2 Guide and Tips, and Chapter 3 Guide and Tips. If you're already driving all around Leonida and want to know everything there is to find and do, see the Leonida interactive map.",
-   "image": "https://assets-prd.ignimgs.com/2026/11/25/gta6-raul-1795606407135.jfif",
-   "ts": 1795615489.042545
-  },
-  "edec9b59fe82": {
-   "url": "https://www.ign.com/articles/take-two-appears-to-be-trying-to-scrub-gta-6-pc-ports-from-the-internet-as-vibecoders-race-toward-controversial-world-first",
-   "source": "IGN",
-   "title": "Take-Two Appears to Be Trying to Scrub GTA 6 PC Ports From the Internet, as Vibecoders Race Toward Controversial World First",
-   "summary": "Take-Two appears to be taking on the many GTA 6 PC ports currently in the works following Cyberleek’s alleged release of an unauthorized Xbox build of the game.",
-   "content": "Take-Two appears to be taking on the many GTA 6 PC ports currently in the works following Cyberleek’s alleged release of an unauthorized Xbox build of the game. This week, Cyberleek allegedly released the executable file for the incomplete GTA 6 Xbox build they reportedly leaked the week prior, sparking a race within the homebrew scene to port the build to PC. There’s even a website tracking the various attempts to recompile, emulate, or port the leaked Xbox Series build to PC. But it looks like Take-Two is taking action, reportedly convincing GitHub to delete an entire network of 3,007 repositories via a DMCA takedown notice. The takedown we know about relates to ItsNotRexed's GitHub repository and the over 2,900 forks attached to it, which Take-Two said facilitated copyright infringement of GTA 6. Take-Two alleged that the repository Project Leonida repository \"exceeds the license Rockstar Games grants to users, constituting copyright infringement.” Here, Take-Two claimed that the repository violated at least Section 2.3 of Rockstar Games’ terms of service: \"The limited license granted in this Agreement does not give you any right to, and you may not, sell, copy, loan, lease, distribute, disassemble, decompile, decrypt, hack, derive source code from, reverse engineer, modify, create derivative works, commercialize, or otherwise exploit the Services (including the Content), Virtual Items, or your Account unless subject to separate, express written terms provided by Rockstar permitting such conduct.” Additionally, there’s an interesting note in the takedown order that addresses the “bring your own files” defence we’ve seen so often from the homebrew community when it comes to unofficial ports of video games. As you’d expect, Take-Two isn’t in favor of it, insisting that in this case, the files the user must provide come from the unauthorized GTA 6 Xbox build Cyberleek leaked online. IGN has asked Take-Two for comment. According to now deleted social media posts, NotRexed, author of the Leonida project, shut it down entirely. There are also screenshots of its Discord showing users posting disclaimers distancing themselves from Project Leonida in case of a federal investigation. However, many similar projects remain active, risking similar action from Take-Two. Seemingly undeterred, these projects are ongoing, with some getting close to creating a PC port of GTA 6 that is somewhat playable. Some are even streaming their efforts, showing how they are vibecoding a port using agent prompts such as \"make no mistakes,\" \"keep finding more stuff and working and pushing,\" and \"work faster.\" This is of course a nightmare scenario for Take-Two and Sony and Microsoft, which are benefiting greatly from GTA 6 releasing on console only. The console version of GTA 6 targets 30fps across all platforms, although struggles at times to hit that on base PS5, and Xbox Series X and S. As a result, there is huge interest in a potential PC version offering 60fps gameplay. As you've probably seen from various viral clips on social media, people are using AI to create clones of popular games and release them on platforms they're not normally available on. We've seen everything from Minecraft playable inside X/Twitter to modders crashing Minecraft and Elden Ring together . Indeed, last month, Rockstar's own Grand Theft Auto 5 was made playable in a browser before it was pulled offline. Seemingly in response, Anthropic issued an update for Claude that made it harder for people to use the AI model to generate video game clones. In an interview with IGN sister site RPS , former Rockstar North technical director Obbe Vermeij said that Rockstar Games may be keen to port GTA 6 to PC as soon as possible , due to the explosion of AI-generated clones and ports. Some of this concern has to do with the security of the PS5, with Sony seemingly engaged in a game of Whac-a-Mole with hackers who are trying to jailbreak the latest firmware. If a PS5 jailbreak is made ava",
-   "image": "https://assets-prd.ignimgs.com/2026/11/25/gtavi-10-1795610461067.jpg",
-   "ts": 1795615490.8228815
-  },
-  "ebbb3e8a71d2": {
-   "url": "https://www.videogameschronicle.com/news/21-year-call-of-duty-veteran-says-he-can-no-longer-recommend-a-career-in-game-development/",
-   "source": "VGC",
-   "title": "21-year Call of Duty veteran says he ‘can no longer recommend a career in game development’",
-   "summary": "Gavin Goslin worked on 13 COD games but says the industry no longer offers job stability",
-   "content": "Gavin Goslin worked on 13 COD games but says the industry no longer offers job stability… Source",
-   "image": "https://www.videogameschronicle.com/files/2024/06/call-of-duty-black-ops-6-1.jpg",
-   "ts": 1795615492.5541523
-  },
-  "260c73494527": {
-   "url": "https://www.eurogamer.net/diablo-4-season-16-keeping-season-15-diablo-2-anniversary",
-   "source": "Eurogamer",
-   "title": "Blizzard is making a lot of the Diablo 4's event-specific Diablo 2 anniversary content permanent because everyone loved it in Season 15",
-   "summary": "Blizzard has officially unveiled Diablo 4 's next live-service season: Season of Tyrael's Gambit. This is the ARPG's 16th season, and it follows on from the popular and well-received Season of Hell's Legacy. Read more",
-   "content": "",
-   "image": "https://assetsio.gnwcdn.com/diablo-4-season-of-hells-legacy-keyart-1.jpeg?width=690&quality=85&format=jpg&auto=webp",
-   "ts": 1795615494.284441
-  },
-  "8155848f5f27": {
-   "url": "https://www.gematsu.com/2026/11/digimon-alysion-now-available",
-   "source": "Gematsu",
-   "title": "Digimon Alysion now available",
-   "summary": "Digimon Alysion, the free-to-play mobile game based on Digimon Card Game, is now available for …",
-   "content": "Digimon Alysion, the free-to-play mobile game based on Digimon Card Game, is now available for … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/11/Digimon-Alysion-Launch_11-25-26_001.jpg",
-   "ts": 1795615496.0163643
-  },
-  "2c05b3ba6009": {
-   "url": "https://www.eurogamer.net/im-having-a-much-better-time-in-gta-6-now-ive-disabled-its-pesky-criminal-profile-pings",
-   "source": "Eurogamer",
-   "title": "I'm having a much better time in GTA 6 now I've disabled its pesky Criminal Profile pings",
-   "summary": "Do you think you'd enjoy invasive UI elements in real life? You crouch to fuss your dog, and a little ping activates in your retina, informing you that you've just earned plus-three serotonin. Your boss chews you out for coming into work 15 minutes late thanks to a traffic accident holding you up on your way to work, a notification pings: \"-10 percent motivation (lasts 24 hours)\". Maybe you eat a bang-up meal, flirt with a hot stranger, beat your personal best on a run - ding, ding, ding. Well done, you win at being a human. Read more",
-   "content": "",
-   "image": "https://assetsio.gnwcdn.com/gta-lucia-psycho.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "ts": 1795619378.1175716
-  },
-  "3d92eafd15a7": {
-   "url": "https://www.videogameschronicle.com/guide/gta-6-find-steal-paul-walkers-car-fast-furious/",
-   "source": "VGC",
-   "title": "GTA 6: Find and steal Paul Walker’s car, a Fast & Furious reference",
-   "summary": "How to find a reference to Paul Walker's iconic Fast & Furious vehicle in Grand Theft Auto 6",
-   "content": "How to find a reference to Paul Walker's iconic Fast & Furious vehicle in Grand Theft Auto 6… Source",
-   "image": "https://www.videogameschronicle.com/files/2026/11/GTA-6-Find-and-steal-Paul-Walkers-car-a-Fast-Furious-reference-4.jpg",
-   "ts": 1795619379.643467
-  },
   "be3b34439080": {
    "url": "https://www.gematsu.com/2026/11/playstation-plus-monthly-games-lineup-for-december-2026-announced",
    "source": "Gematsu",
@@ -7119,7 +7139,107 @@
    "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Pokopia-DLC_12-02-26.jpg",
    "ts": 1796223037.5565717,
    "msg": 881
+  },
+  "734989ebe4fd": {
+   "url": "https://www.polygon.com/gta-6-standout-vehicles-vice-city-north-locations-list-grand-theft-auto/",
+   "source": "Polygon",
+   "title": "All north Vice City standout vehicles in GTA 6",
+   "summary": "Standout vehicles are one of one cars in GTA 6, and there are a lot of them. Here's where every standout vehicle is located in north Vice City.",
+   "content": "There are over 20 Grand Theft Auto 6 standout vehicles in north Vice City — that is, the part of the city above the highway running east to west, encompassing Crosstown, Rockridge, Balsero, La Perle, Bayside, Stockyard, and the Decor District — making it one of the most densely packed areas in all of Leonida.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta-6-standout-vehicles-north-vice-city-header.jpg",
+   "ts": 1796230305.6243165,
+   "msg": 882
+  },
+  "3c243215635d": {
+   "url": "https://www.gematsu.com/2026/12/akiba-lost-now-available-for-xbox-series-xbox-one",
+   "source": "Gematsu",
+   "title": "AKIBA LOST now available for Xbox Series, Xbox One",
+   "summary": "Long-form live-actin game AKIBA LOST is now available for Xbox Series, Xbox One, and PC …",
+   "content": "Long-form live-actin game AKIBA LOST is now available for Xbox Series, Xbox One, and PC … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/AKIBA-LOST-Xbox_12-02-26.jpg",
+   "ts": 1796230307.3188882,
+   "msg": 883
+  },
+  "58bf21a9226d": {
+   "url": "https://www.videogameschronicle.com/news/ea-sports-fc-is-marking-late-footballer-diogo-jotas-return-to-ultimate-team-by-giving-every-player-his-hero-card-for-free/",
+   "source": "VGC",
+   "title": "EA Sports FC is marking late footballer Diogo Jota’s return to Ultimate Team by giving every player his Hero card for free",
+   "summary": "The Liverpool and Portugal star is returning to the game to celebrate his birthday",
+   "content": "The Liverpool and Portugal star is returning to the game to celebrate his birthday… Source",
+   "image": "https://www.videogameschronicle.com/files/2026/12/diogo-jota-ea-fc.jpg",
+   "ts": 1796230308.8538592,
+   "msg": 884
+  },
+  "b698d8133135": {
+   "url": "https://www.polygon.com/petit-planet-release-time-est-pst/",
+   "source": "Polygon",
+   "title": "What time does Petit Planet release in your time zone?",
+   "summary": "Petit Planet's release times mean you can play a bit earlier than the Dec. 4 launch date depending on your time zone",
+   "content": "Petit Planet 's release time is rolling up fast, as Genshin Impact -maker Hoyoverse prepares to launch its first cozy life-sim. It's a very Animal Crossing-adjacent game with shades of other cozy hits , with a big focus on letting you figure out how you want to spend each day and make the game your own. Hoyoverse set Dec. 4 as Petit Planet 's release date, but the official release time means you can get started the night before, depending on your time zone.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/petit-planet-release-time.jpg",
+   "ts": 1796230310.4390192,
+   "msg": 885
+  },
+  "a7ba6f88bd19": {
+   "url": "https://www.eurogamer.net/horses-controversy-steam-epic-anniversary-edition",
+   "source": "Eurogamer",
+   "title": "A year after its ban from Steam and Epic, controversial farmyard horror Horses is back with an Anniversary Edition",
+   "summary": "Subversive horror game Horses, which found itself embroiled in controversy last year when both Steam and Epic refused to sell it on their stores, celebrates its first birthday this week. And to mark the occasion, developer and publisher Santa Ragione - which also released the acclaimed likes of Saturnalia and Mediterranea Inferno - has created a new Anniversary Edition featuring a wealth of behind-the-scenes material in partnership with GOG. Read more",
+   "content": "",
+   "image": "https://assetsio.gnwcdn.com/horses-review-header.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "ts": 1796230311.9908936,
+   "msg": 886
+  },
+  "20981f7665e6": {
+   "url": "https://www.polygon.com/pokemon-tcg-pocket-legend-of-the-silver-ocean-lugia-update/",
+   "source": "Polygon",
+   "title": "Pokémon TCG Pocket’s New Set Officially Reveals Return of Beloved Legendary",
+   "summary": "Pokémon TCG Pocket's new set, Legends of the Silver Ocean, has been officially revealed, and it’s out in two weeks.",
+   "content": "Just a day after Pokémon TCG Pocket ' s next set was accidentally leaked early through its official YouTube channel, the game’s next big update has been officially revealed. The Legend of the Silver Ocean set will launch on Dec. 15, at 8 p.m. EST, and centers on the Gen 2 Legendary bird Lugia.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/lugia-tcg-pocket-c-set-2-screengrab.jpg",
+   "ts": 1796230313.5650222,
+   "msg": 887
+  },
+  "3138fff21682": {
+   "url": "https://www.polygon.com/fields-of-mistria-romance-options-cozy-farming-rpg/",
+   "source": "Polygon",
+   "title": "Forget Stardew Valley, This Magical Farming RPG Has 12 Romance Options and a Town Full of Secrets",
+   "summary": "Fields of Mistria packs 12 romance options, a magic-fueled mystery, and one suspicious trapdoor into a cozy farming RPG",
+   "content": "I started Fields of Mistria convinced I'd romance Juniper. She’s perfect — by which I mean, she’s a bathhouse owner slash sorceress whose love language is being kinda mean to you while being the gatekeeper to stamina-refilling baths. I could so easily picture our lives together: Juniper brewing her concoctions, her dog snoozing on the tile, me arriving with random herbs for her to critique. But then I met Valen. This quiet, capable doctor with short lilac hair scolds you for overworking and cares for you with weary warmth. Her clinic has a tea set (charming!) and a trapdoor in the corner (less charming!). I refuse to open it. If Valen has Bluebeard-esque secrets to hide, I don’t care. The doctor and I are going to live happily in Mistria forever, no matter what’s in her basement.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/07/fields-of-mistria.png",
+   "ts": 1796230315.2688122,
+   "msg": 888
+  },
+  "50d035208e12": {
+   "url": "https://www.eurogamer.net/itch-festival-steam-next-fest-cancelled",
+   "source": "Eurogamer",
+   "title": "As Valve cancels February Steam Next Fest, Itch.io rushes to plug the gap and announces a February games festival of its own",
+   "summary": "Indie-focused PC gaming platform Itch.io has sniffed an opportunity. A day or so after Valve announced it was cancelling February's Steam Next Fest - while it works out how to deal with increasingly overwhelming amounts of game submissions - Itch.io has announced a gaming festival of its own. Read more",
+   "content": "",
+   "image": "https://assetsio.gnwcdn.com/itch-steam-fest.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "ts": 1796230370.7547438,
+   "msg": 889
+  },
+  "9f7d545619de": {
+   "url": "https://www.gematsu.com/2026/12/marvels-iron-man-announced-for-ps5-xbox-series-and-pc",
+   "source": "Gematsu",
+   "title": "Marvel’s Iron Man announced for PS5, Xbox Series, and PC",
+   "summary": "Publisher Electronic Arts and developer Motive have officially announced Marvel’s Iron Man for PlayStation 5, …",
+   "content": "Publisher Electronic Arts and developer Motive have officially announced Marvel’s Iron Man for PlayStation 5… Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Marvel-Iron-Man-Ann_12-02-26.jpg",
+   "ts": 1796230372.283954,
+   "msg": 890
+  },
+  "60a7b1775aab": {
+   "url": "https://www.videogameschronicle.com/guide/gta-6-fresh-evidence-puzzle-solution/",
+   "source": "VGC",
+   "title": "GTA 6 Fresh Evidence Puzzle Solution: How to complete the puzzle in Fresh Evidence",
+   "summary": "What is the Fresh Evidence Puzzle Solution? This guide explains it",
+   "content": "What is the Fresh Evidence Puzzle Solution? This guide explains it… Source",
+   "image": "https://www.videogameschronicle.com/files/2026/12/gta-6-fresh-evidence-walkthrough-drequan-puzzle-x.jpg",
+   "ts": 1796230373.806098,
+   "msg": 891
   }
  },
- "updated_at": "2026-12-02T14:54:33Z"
+ "updated_at": "2026-12-02T16:56:49Z"
 }
