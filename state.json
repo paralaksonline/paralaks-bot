@@ -840,7 +840,18 @@
   "d3196faca3c2": 1796237210.664377,
   "2d8cb64aac53": 1796237210.6643882,
   "ccf3bc510cdd": 1796237210.664395,
-  "a5945e1ff27b": 1796237248.4334843
+  "a5945e1ff27b": 1796237248.4334843,
+  "aeddc56e9382": 1796244565.4673285,
+  "b11fc619c990": 1796244565.4673285,
+  "55d148e9bd28": 1796244739.871791,
+  "da4dfdf8c2d2": 1796244741.5083919,
+  "a1e241937aa8": 1796244743.6934555,
+  "fdbe7f3b4012": 1796244745.3349497,
+  "29b9f6701086": 1796244747.0790968,
+  "df801e41470e": 1796244747.079172,
+  "526347b643e9": 1796244748.7048786,
+  "5d0e4f733fd4": 1796244750.349036,
+  "cb98f2285381": 1796244798.4766595
  },
  "sent": [
   {
@@ -4388,72 +4399,72 @@
    "game": "",
    "event": "every star wars game currently in development",
    "msg": 897
+  },
+  {
+   "id": "55d148e9bd28",
+   "ts": 1796244740.3082802,
+   "source": "IGN",
+   "title": "EA Sets Up Iron Man Game Reveal With Trailer Teaser, First Look Image",
+   "game": "Marvel's Iron Man",
+   "event": "ea iron man game trailer teaser",
+   "msg": 898
+  },
+  {
+   "id": "da4dfdf8c2d2",
+   "ts": 1796244742.4933183,
+   "source": "IGN",
+   "title": "WoW Forever December 1 Hotfix Is Showing the Cracks in Blizzard's Reboot",
+   "game": "World of Warcraft",
+   "event": "wow forever december hotfix community issues",
+   "msg": 899
+  },
+  {
+   "id": "a1e241937aa8",
+   "ts": 1796244744.1347883,
+   "source": "Polygon",
+   "title": "Forget Crimes, GTA 6 Players Are Spending Hours on Its Most Peaceful Activity",
+   "game": "Grand Theft Auto VI",
+   "event": "gta 6 players spending time birdwatching",
+   "msg": 900
+  },
+  {
+   "id": "fdbe7f3b4012",
+   "ts": 1796244745.878974,
+   "source": "IGN",
+   "title": "GTA 6 Is the Best-Selling Physical Game of 2026 in the United States, Despite Not Having a Disc",
+   "game": "Grand Theft Auto VI",
+   "event": "gta 6 best selling physical game us 2026",
+   "msg": 901
+  },
+  {
+   "id": "df801e41470e",
+   "ts": 1796244747.504773,
+   "source": "Gematsu",
+   "title": "Xbox announces developer updates for performance, shipping, and testing",
+   "game": "",
+   "event": "xbox announces developer updates performance testing",
+   "msg": 902
+  },
+  {
+   "id": "526347b643e9",
+   "ts": 1796244749.1487732,
+   "source": "Polygon",
+   "title": "Inside 2026’s Best Video Game Action",
+   "game": "",
+   "event": "inside 2026 best video game action",
+   "msg": 903
+  },
+  {
+   "id": "5d0e4f733fd4",
+   "ts": 1796244750.7920122,
+   "source": "IGN",
+   "title": "Fate/Extra Record: We Played the Remake’s Alice in Wonderland-Inspired Round 3",
+   "game": "Fate/Extra Record",
+   "event": "fate extra record preview remake round 3",
+   "msg": 904
   }
  ],
  "pending": {
-  "c96610ad17de": {
-   "url": "https://www.videogameschronicle.com/news/yooka-laylee-and-the-impossible-lair-is-getting-a-switch-2-definitive-edition/",
-   "source": "VGC",
-   "title": "Yooka-Laylee and the Impossible Lair is getting a Switch 2 Definitive Edition",
-   "summary": "Yooka-Laylee and the Impossible Lair will boast better visuals and 120FPS on Switch 2",
-   "content": "Yooka-Laylee and the Impossible Lair will boast better visuals and 120FPS on Switch 2… Source",
-   "image": "https://www.videogameschronicle.com/files/2026/11/Yooka-Laylee-and-the-Impossible-Lair.jpg",
-   "ts": 1795627250.672493
-  },
-  "d8ab2a89ade5": {
-   "url": "https://www.videogameschronicle.com/guide/gta-6-aunties-place-location-laperle/",
-   "source": "VGC",
-   "title": "GTA 6: Auntie’s Place location in LaPerle",
-   "summary": "How to find Auntie's Place in LaPerle and get the rewards from Vanessa's laptop in Grand Theft Auto 6",
-   "content": "How to find Auntie's Place in LaPerle and get the rewards from Vanessa's laptop in Grand Theft Auto 6… Source",
-   "image": "https://www.videogameschronicle.com/files/2026/11/GTA-6-Aunties-Place-location-in-LaPerle-2.jpg",
-   "ts": 1795627252.4294844
-  },
-  "918ac71840b3": {
-   "url": "https://www.videogameschronicle.com/guide/gta-6-hidden-charges-ask-for-help-or-go-solo/",
-   "source": "VGC",
-   "title": "GTA 6 Hidden Charges: Ask for Help or Go Solo?",
-   "summary": "Should you ask for help or go solo?",
-   "content": "Should you ask for help or go solo? Source",
-   "image": "https://www.videogameschronicle.com/files/2026/11/gta-6-hidden-charges-ask-for-help-3.jpg",
-   "ts": 1795630031.0362701
-  },
-  "150b05720600": {
-   "url": "https://www.polygon.com/gta-6-dolores-snake/",
-   "source": "Polygon",
-   "title": "GTA 6 Fans Are Hissing Mad About Dolores the Snake",
-   "summary": "A Reddit post highlighting the inaccuracies of the reptile habitat in GTA 6 has captured the attention of gamers and normies alike",
-   "content": "After more than a decade of waiting, Grand Theft Auto 6 is finally here. Perhaps most surprising of all, it's actually living up to the world's sky-high expectations, and players everywhere are sharing their delight and awe at the game's immaculate attention to detail on social media. But there's one group of players who aren't so thrilled about the level of realism in GTA 6 : snake owners.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/gta-6-dolores.jpg",
-   "ts": 1795630032.573891
-  },
-  "09a1fc9fb5c9": {
-   "url": "https://www.ign.com/articles/fan-made-gta-5-port-for-apple-shut-down",
-   "source": "IGN",
-   "title": "Fan-Made GTA 5 Port for iPhone Shuts Down After Take-Two Cease and Desist",
-   "summary": "A cease and desist from Rockstar parent company Take-Two has put an end to a fan-made port of GTA 5 for Apple devices a month after the creator went public with it.",
-   "content": "A cease and desist from Rockstar parent company Take-Two has put an end to a fan-made port of GTA 5 for Apple devices a month after the creator went public with it. Five Star Port launched in October this year as a full native port that ran locally on iPhone, iPad, and Mac. On newer hardware like the A20 Pro chip, the port boasted frame rates between 40 and 60fps at near-native resolution and max graphics settings. It also supported foldable phones, with the controllers and map appearing on the lower portion and the game on the upper portion of the screen. Kevin, the creator of the port, posted a farewell message to the unofficial port’s website . “GTA V has always been one of my favorite games,” he said. “I've made mods for it, worked with FiveM, managed and hosted FiveM servers, and played on plenty of others. It has given me a lot of great memories. Getting to bring it to people who don't have a PC or a console, so they could play it on a phone, has been really, really cool. I honestly never thought this game could run on a phone at all. “Take-Two Interactive, through their lawyers, has sent me a cease and desist asking me to stop all activity under the Five Star Port name and everything related to it. I am complying with it.” Five Star Port’s website, app, and online services were shut down immediately. The Telegram and Discord groups have been made read-only and will be deleted on November 27. “I'm not involved in and don't endorse any continuation, rebrand or copy of the port, and I can't help with files or links,” Kevin added. He also posted a warning that scammers have been passing around copies of the port, claiming to have a “new version” of it. These could spread computer viruses. “Thank you again to everyone who supported this project: everyone who playtested, everyone who sent suggestions and feedback, and everyone who helped make it a great port that is actually fully playable on an iPhone,” Kevin signed off. “That still feels wild to me.” Take-Two has a history of forcing fan projects offline, so perhaps it comes as no surprise to see Five Star Port fall by the wayside. The company is currently battling homebrew efforts to vibecode a PC port of GTA 6 , which some believe is mere days away from being playable. Just getting started in GTA 6 or wondering what to do next? Check out the Official Grand Theft Auto 6 guide right here on IGN. If you're still getting your bearings, discover GTA's new systems with the Beginner's Guide - 67 Tips and Tricks , or get all the details on the first chapters with the Chapter 1 Guide and Tips , Chapter 2 Guide and Tips , and Chapter 3 Guide and Tips . If you're already driving all around Leonida and want to know everything there is to find and do, see the Leonida interactive map .",
-   "image": "https://assets-prd.ignimgs.com/2026/08/30/gta-5-michael-gta-6-1788126987774.png",
-   "ts": 1795633005.3997784
-  },
-  "0deff58e7c89": {
-   "url": "https://www.ign.com/articles/the-legend-of-zelda-ocarina-of-time-physical-under-50-deal",
-   "source": "IGN",
-   "title": "You Can Already Get Physical Copies of Tloz Ocarina of Time Remake for Under £50 Thanks to an Argos Trick — Here’s How",
-   "summary": "The physical Zelda: Ocarina of Time remake is already £49.99 at Argos with a simple discount trick, and you might even get the special foil edition.",
-   "content": "Barely three weeks after The Legend of Zelda: Ocarina of Time arrived on Nintendo Switch 2 , in true Black Friday fashion, there's already a handy, simple way to grab the physical version of the remake of Link’s classic Hyrule adventure for under £50 — and it doesn't involve buying from a third-party seller or settling for a digital copy. Although Argos currently has the remake of Ocarina of Time listed for £54.99 , you can actually bring that down to just £49.99 by taking advantage of the retailer's £5 marketing promotion for when spending £40 or more, making the game 9% cheaper with a quick sign-up. For comparison, that makes Argos the cheapest for the cartridge version of the game compared to other standard retailers — like Amazon UK charging £54.99 , whilst ShopTo has also been offering it for £54.85 . How To Get Ocarina of Time for £49.99 at Argos To claim the discount, you'll first need to visit Argos' email marketing sign-up page , enter your name and email address, and agree to receive its promotional communications. After receiving your £5 voucher by email, simply add the boxed version of the Ocarina of Time remake to your Argos basket and apply the code at checkout, reducing the final cost to £49.99. The only catch is that this offer is exclusively for customers who haven't already signed up for Argos marketing; thankfully, this means you can get around the issue by merely signing up with an alternate email address. Also keep in mind that Argos usually charges £4.95 for delivery on orders below £100, but you can still keep the price below £50 by selecting free Click & Collect instead. Better yet, numerous customers on HotUKDeals have reported receiving the special first-print foil-cover edition from Argos, with confirmations appearing as recently as November 17; this might be dependant on available stock at each branch or distribution centre, however, so don’t take that as a guarantee.",
-   "image": "https://assets-prd.ignimgs.com/2026/11/22/the-legend-of-zelda-ocarina-of-time-physical-under-50-deal-cover-1795368537407.jpg",
-   "ts": 1795633006.9691656
-  },
-  "1a68f04d2392": {
-   "url": "https://www.ign.com/articles/grand-theft-auto-6-is-out-and-there-are-already-black-friday-gta-6-deals",
-   "source": "IGN",
-   "title": "Grand Theft Auto 6 Is Out, and There Are Already Black Friday GTA 6 Deals",
-   "summary": "GTA 6 is already down to £53.85 at ShopTo, with £16 off Xbox copies, cheaper PS5 options, and up to £22 off the Ultimate Edition ahead of Black Friday.",
-   "content": "Rockstar's GTA 6 has barely been out for a few days, but UK retailer ShopTo is already offering some surprisingly generous discounts on the new release across PS5 and Xbox Series X|S — letting you pay as little as £53.85 for the game. Here's how to save on what's arguably the biggest game of all time. Save On GTA 6 Already This Black Friday Despite Black Friday still being a week away, the store has slashed £16.14 off the standard Xbox version of Grand Theft Auto VI, bringing its usual £69.99 price down to £53.85 at ShopTo . That's 23% off for a direct digital code, with instant delivery, and no additional vouchers or memberships needed. Better still, there are a few other ways to save on Rockstar's latest blockbuster, depending on whether you're playing on Xbox or PS5, or fancy getting some bonus content with your purchase via the Ultimate Edition Best GTA 6 Black Friday Deals at ShopTo GTA 6 Standard Edition - Xbox (digital): £53.85 at ShopTo — was £69.99, save 23% GTA 6 Standard Edition - PS5 (£70 PSN Gift Card): £60.85 at ShopTo — was £70, save 13% GTA 6 Ultimate Edition - PS5 (£100 PSN Gift Card): £85.85 at ShopTo — was £100, save 14% GTA 6 Standard Edition - PS5 (physical boxed code + poster): £61.85 at ShopTo — was £69.99, save 12% GTA 6 Standard Edition - Xbox (physical boxed code + poster): £61.85 at ShopTo — was £69.99, save 12% GTA 6 Ultimate Edition - Xbox (digital): £67.85 at ShopTo — was £89.99, save 25% As for PS5 players, ShopTo's cheapest route is a little different, since getting digital game keys for PlayStation games outside of boxed codes and PlayStation itself is a lot trickier compared to Xbox titles. Instead of receiving GTA 6 itself, ShopTo can sell you a £70 PlayStation Store gift card for only £60.85 , which you can then redeem on your UK PSN account to buy the £69.99 Standard Edition — effectively earning you £9.15 in savings. On the other hand, for anyone who wants the closest thing to a physical version of GTA 6, both consoles have a £61.85 boxed option with an added A3 double-sided poster ; that also makes ShopTo the cheapest UK retailer to buy the boxed version of Grand Theft Auto VI from right now. Remember, though, these aren't actual disc versions of GTA 6; you'll find a download code inside the packaging instead. Also, for Xbox fans who were considering buying the Grand Theft Auto 6’s Ultimate Edition anyway, ShopTo also has said Ultimate Edition on Xbox for only £67.85 — an incredibly impressive £22.14 price drop and the lowest price we’ve seen for it yet. With the Ultimate Edition, compared to the Standard Edition of GTA VI, you’ll get extra vehicles, weapons, outfits, customisation features, and exclusive locations throughout Leonida. To get that aforementioned Ultimate Edition on PS5, however, you can also grab the £100 PlayStation Store Gift Card for only £85.85 to redeem the complete version of GTA 6 for £89.99. Sure, you’ll only save £41.14 instead of buying the game through the PS Store directly, but you’ll have an extra £10 credit to spend on other games and DLC on top. Otherwise, if you’re unsure about getting the Ultimate Edition on PlayStation 5 right away, you can always buy the £20 Ultimate Edition Upgrade directly from the PlayStation Store . The same goes for the bonus Grand Theft Auto VI Vintage Vice City Pack for £4.49 — featuring the stunning ’55 Vapid Stanier sedan and garage alongside Ocean Beach, alternative outfits and hairstyles for both Jason and Lucia, and an exclusive Tropical Weapon Pattern inspired by Tommy Vercetti's iconic palm-tree shirt. At the time of writing, there is no physical disc version of GTA 6, along with there being no indication by Rockstar Games as to whether it will be putting out a disc'd edition of the game; with that, these deals are some of the best value you can get on the Grand Theft Auto sequel in the meantime.",
-   "image": "https://assets-prd.ignimgs.com/2026/11/20/gta-6-ps5-xbox-early-black-friday-deals-shopto-1795209707407.jpg",
-   "ts": 1795633008.500316
-  },
   "ba4486d24f5e": {
    "url": "https://www.ign.com/articles/the-witcher-3-and-assassins-creed-reset-player-expectations-for-open-world-action-rpgs-so-the-fable-reboot-devs-had-to-look-beyond-the-original-trilogy-for-inspiration",
    "source": "IGN",
@@ -7314,7 +7325,77 @@
    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/sharedimages/2025/12/star-wars-fate-of-the-old-republic-press-image-5.jpeg",
    "ts": 1796237249.3508375,
    "msg": 897
+  },
+  "55d148e9bd28": {
+   "url": "https://www.ign.com/articles/ea-sets-up-iron-man-game-reveal-with-trailer-teaser-first-look-image",
+   "source": "IGN",
+   "title": "EA Sets Up Iron Man Game Reveal With Trailer Teaser, First Look Image",
+   "summary": "EA has released the first teaser video for Marvel’s Iron Man and confirmed plans to release its debut trailer this week.",
+   "content": "EA has released the first teaser video for Marvel’s Iron Man and confirmed plans to release its debut trailer this week. The teaser, below, shows Tony Stark suiting up as Iron Man in what amounts to a brief look at the in-game character model. The trailer is set for 8am PT / 11am PT / 4pm UK time tomorrow, December 3. Armor up. Power on. See you tomorrow. https://t.co/dvjyel3juQ — Marvel's Iron Man (@ironmangame) December 2, 2026 Gameplay had leaked online in August , but this will be our first official look at Iron Man since the game was announced four years ago, in 2022. In 2024, EA insisted the Iron Man game was still in the works after adding developer Motive to the list of owned studios working on the Battlefield franchise. The Iron Man game was announced in September 2022 as \"an all-new single-player, action-adventure\" and the first of three Marvel video games coming from EA. Then, in October 2023, Motive confirmed it was developing Iron Man using Unreal Engine 5. At the time, Iron Man was said to be Motive’s focus after its well-received Dead Space Remake came out earlier that year. \"We're still early in pre-production and taking our time to make sure we set the best possible foundation for development\" EA Motive said at the time. \"But already, we’re finding so many opportunities to explore story, design and gameplay with Iron Man, and it’s exciting to see the fantasy start coming alive.\" However, in February 2024, EA announced plans to lay off around 670 workers , cancel or close various games, and move away from future licensed intellectual property. EA would later cancel its planned Black Panther game and shut down developer Cliffhanger Games .",
+   "image": "https://assets-prd.ignimgs.com/2026/12/02/iron-man-1796229948938.jpg",
+   "ts": 1796244740.3082888,
+   "msg": 898
+  },
+  "da4dfdf8c2d2": {
+   "url": "https://www.ign.com/articles/wow-forever-december-1-hotfix-is-showing-the-cracks-in-blizzards-reboot",
+   "source": "IGN",
+   "title": "WoW Forever December 1 Hotfix Is Showing the Cracks in Blizzard's Reboot",
+   "summary": "Now that WoW Forever has been around for about a month, with raids poised to open in the next week, Blizzard continues to update the game, trying to dial everything in to the dev team's vision of what the game should be long-term. But, for the community, it seems like these updates are showing cracks in Forever's design.",
+   "content": "Now that WoW Forever has been around for about a month, with raids poised to open in the next week, Blizzard continues to update the game to match developers' long-term vision. But for the community, it seems like these updates are showing cracks in Forever's design. The latest hotfix came out last night, and the biggest change was to how the Stamina stat works. For the uninitiated, Stamina is a stat found on gear, and the more of it you have, the higher your health pool is. Yesterday's hotfix changed it so that for every one point of Stamina, you gain 15 health, compared to 10 health per point previously. In the developer's note for this change, community manager Kaivax says that the change should mean the health of the \"typical leveling character\" will be buffed by around 25%, varying by class and gear. Right off the bat, that seems like a pretty strong buff to make players a little tankier, but Blizzard also changed the amount of damage that enemies do at the same time. In high-level dungeons, damage done by enemies was increased by 10%. That's not terrible on its own — mostly tanks are taking hits from dungeon enemies — and those are the classes that are stacking Stamina. But out in the open world, enemies got an even bigger damage buff. Damage done by \"all outdoor world enemies\" was increased by 20%. For classes that naturally get a lot of stamina on their gear, this damage buff doesn't really affect them, but there are some classes — particularly casters — that were already getting demolished by enemies out in the open world, and this change is going to make it even worse. It's not surprising, then, that there's a ton of backlash for this latest update. On the ClassicWoW subreddit, there are multiple threads complaining not only about this latest hotfix, but Blizzard's strategy for updating the game since launch. One thread is titled \" WoW Forever was rushed out, and now the hotfixes feel rushed too, \" and another, posted an hour later simply, says, \" Blizzard couldn't make it one month without the community losing faith in their decision making. \" Over on the WoW forums, it seems like healers especially are feeling the pain. Player Thesco posted , saying, \"Mobs are doing 20% more damage now, and healing stayed the same. Healers leveling on their own, which is probably 70% of the process even if you’re doing every dungeon, already had a huge issue – to the point that everyone was complaining about a healing shortage. Now it just got that much more difficult. A huge problem, even worse. A lot more people are going to give up on healing, leveling as a healer, and learning to heal in the process. Is the point to tell the playerbase to give up on lower level dungeons in the leveling process completely? Have everyone roll a dps spec and hopfully learn to heal when they get every skill at once instead of organically like it always has been?\" This hotfix was just the latest blow to healers trying to level up. In previous updates, Blizzard completely changed the way dungeon experience is earned in dungeons in the hopes of punishing boosting groups. But a bystander to that change was the dungeons themselves, which now reward so little experience that a lot of players don't really see the point of running through them. I've been a healer main in retail for nearly 20 years, and this alone is why I'm wary of leveling a healer in Forever. It's not just healers complaining on the WoW forums, though. In another thread about the 20% world mob buff, a slew of players are sounding off about the change. One player, Hugjob posted, saying, \"This is just amateur hour at Blizz. They are just throwing crap against the wall. There is no vision, no plan. They don’t even understand the game. We’re paying to play Beta Part 2, the Betamaxing.\" Meanwhile, Ashefire sees the actual problems with the change, saying, \"Yeah, what people wont see and have to have explained to them is, 'Yeah, we got more HP so in a 1v1 with a mob situation its even, but VS,",
+   "image": "https://assets-prd.ignimgs.com/2026/11/05/rulesetsthumb-1793902309981.png",
+   "ts": 1796244742.4933324,
+   "msg": 899
+  },
+  "a1e241937aa8": {
+   "url": "https://www.polygon.com/gta-6-birdwatchers-birding/",
+   "source": "Polygon",
+   "title": "Forget Crimes, GTA 6 Players Are Spending Hours on Its Most Peaceful Activity",
+   "summary": "GTA 6 may be spectacular and violent, but the game's intricately detailed wildlife has attracted hobbyists who are anything but: birdwatchers.",
+   "content": "It is no overstatement to compare Grand Theft Auto 6 to a cathedral: it's a monument to human skill and ingenuity, the product of thousands of people working toward a common goal over many years. Everywhere you look in Leonida, you'll find evidence of someone who cared very, very much about getting some small detail just right. That level of craftsmanship is a major reason why this flashy, violent game has become so popular among fans of a famously gentle hobby: birdwatching. GTA 6 features 60 bird species alone, among more than 170 types of animals that appear in the game.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta-6-flamingos-grasslands.webp",
+   "ts": 1796244744.134793,
+   "msg": 900
+  },
+  "fdbe7f3b4012": {
+   "url": "https://www.ign.com/articles/gta-6-is-the-best-selling-physical-game-of-2026-in-the-united-states-despite-not-having-a-disc",
+   "source": "IGN",
+   "title": "GTA 6 Is the Best-Selling Physical Game of 2026 in the United States, Despite Not Having a Disc",
+   "summary": "GTA 6 is already the best-selling physical game of the year in the United States, even though it doesn't have a disc.",
+   "content": "GTA 6 is already the best-selling physical game of the year in the United States, even though it doesn't have a disc. GTA 6 is one of the biggest games of all time, as shown by its record-breaking launch that raked in nearly $4 billion in a single day . Although it has a ways to go before it has a chance of becoming the best-selling game in history, its release was an unprecedented pop culture event that was impossible to ignore. Still, despite all its hype and success, Rockstar made some controversial decisions with it latest title ahead of launch. Over the summer, the studio confirmed that it would not offer a disc for GTA 6, with physical copies merely including a code in a box. This understandably upset fans who wanted to own a copy of one of the most significant video game releases in history, rather than being granted use of a digital license. Still, despite all of the hooplah about this decision, it was a massive success; Circana's Matt Piscatella reported that after just one week, GTA 6 became the best-selling physical release in 2026 in the United States. It's the USA's biggest physical launch in units and dollars since The Legend of Zelda: Tears of the Kingdom in 2023. Although it's no surprise that GTA 6 is a massive success in general, this specific stat is a bit surprising. The Legend of Zelda: Ocarina of Time's physical release had a massive turnout, partially thanks to midnight launches. The game sold over a million physical copies in its first week, and 5.2 million units were sold in total within the first four days , suggesting roughly 20% of people who bought the game got a hard copy. This means GTA 6 sold more than 1 million physical copies, though the exact figure hasn't yet been revealed. Of course, GTA 6 reached audiences that aren't totally in the loop on gaming news. It's entirely possible that some people bought it without realizing it didn't include a disc. Some fans are still holding out hope that there will be a proper physical version of GTA 6 later down the line, which Take-Two itself hasn't ruled out . CEO Strauss Zelnick noted that they're \"open minded,\" but ultimately had nothing to announce regarding a disc for the game. IGN also asked Zelnick about why they went with a digital-only release for GTA 6 earlier this summer. Zelnick noted that he believes discs \"don't really make sense for the consumer\" in an all-digital world. “In order to play video games, you need to be connected today,” Zelnick said. “So everyone's connected. So it's just a matter of the most efficient way to get the title into people's hands.” He also suggested that the game's commercial performance wouldn't suffer due to the lack of a disc, and it seems he was proven right. GTA 6 became the biggest game launch in the history of PlayStation , pulling in 39 million players in its first week. Rockstar has set a radically high bar for the entertainment industry, and it remains to be seen if anyone will be able to clear it. Just getting started in GTA 6 or wondering what to do next? Check out the Official Grand Theft Auto 6 guide right here on IGN. If you're still getting your bearings, discover GTA's new systems with the Beginner's Guide - 67 Tips and Tricks , or get all the details on the first chapters with the Chapter 1 Guide and Tips , Chapter 2 Guide and Tips , and Chapter 3 Guide and Tips . If you're already driving all around Leonida and want to know everything there is to find and do, see the Leonida interactive map .",
+   "image": "https://assets-prd.ignimgs.com/2026/12/02/hyjuyq-xsaars-a-1796233801799.jpeg",
+   "ts": 1796244745.8789787,
+   "msg": 901
+  },
+  "df801e41470e": {
+   "url": "https://www.gematsu.com/2026/12/xbox-announces-developer-updates-for-performance-shipping-and-testing",
+   "source": "Gematsu",
+   "title": "Xbox announces developer updates for performance, shipping, and testing",
+   "summary": "Xbox has announced a series of developer updates focused on delivering tools for better performance, …",
+   "content": "Xbox has announced a series of developer updates focused on delivering tools for better performance… Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Xbox-Dev-Update_12-02-26.jpg",
+   "ts": 1796244747.5047777,
+   "msg": 902
+  },
+  "526347b643e9": {
+   "url": "https://www.polygon.com/2026-best-video-game-action/",
+   "source": "Polygon",
+   "title": "Inside 2026’s Best Video Game Action",
+   "summary": "The makers of Onimusha, Gears of War, Denshattack, Ace Combat, Mina the Hollower, Galactic Racer, and more tell all.",
+   "content": "We love watching people do impossible things in movies. And us action obsessives will happily spend 20 minutes watching stunt performers explain how they threw themselves through a window, or VFX artists break down exactly how they made a spaceship explode without actually exploding a spaceship. There is something irresistible about pulling back the curtain on the machinery that makes action feel real.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/action.jpg",
+   "ts": 1796244749.1487777,
+   "msg": 903
+  },
+  "5d0e4f733fd4": {
+   "url": "https://www.ign.com/articles/fateextra-record-we-played-the-remakes-alice-in-wonderland-inspired-round-3",
+   "source": "IGN",
+   "title": "Fate/Extra Record: We Played the Remake’s Alice in Wonderland-Inspired Round 3",
+   "summary": "Through roughly two hours of hands-on play, it was clear that the signature character charm and mystery-filled scenario of the Fate series have been faithfully translated into modern graphics and a modern combat system in Fate/Extra Record. It shows great promise as a remake that can be enjoyed even by Fate fans who haven't played the original or players unfamiliar with deck-building battles.",
+   "content": "Fate/Extra Record, the remake of the 2010 RPG Fate/Extra, will finally be released on January 28, 2027 — seven years after its announcement on the original game's 10th anniversary in 2020. IGN had the exclusive opportunity to play its Round 3 stage, experiencing a story of charismatic Masters and Servants rendered with modern graphics, as well as exhilarating battles reimagined as a deck-building command battle system. The story takes place in SE.RA.PH, a digital virtual world constructed on the moon. Here, players take on the role of an amnesiac Master, fighting alongside a partner Servant in the Moon Holy Grail War over the Holy Grail, an omnipotent wish-granting device. We begin Round 3 after the player has already won two matches in the tournament-style Holy Grail War. Players are given a seven-day grace period between matches, during which they must complete missions such as traversing the Arena, obtaining two keys required to enter the final battle, and uncovering the True Name of the opposing Servant. The Arena is a 3D dungeon featuring symbol encounters, where battles begin upon making contact with roaming enemies. Fate/Extra Record's basic loop involves solving puzzles in the Arena, defeating enemies to unlock checkpoints, periodically returning to base to rest and replenish items, and gathering information leading to the opposing Servant's True Name before time runs out. The next opponents are two identical-looking girls: Alice and, uh, Alice. The two propose playing make-believe with the protagonist and announce that they are waiting in the deepest part of the dungeon alongside a giant monster that appeared out of nowhere. Who are these two girls, who are said to have mercilessly torn off the limbs of their previous opponents? Is the monster waiting by their side their Servant for this battle? Amid this air of mystery, the protagonist and their Servant explore the Arena in search of the first key needed for the decisive battle against Alice and Alice. The Arena the protagonist faces in Round 3 is filled with custard pudding, candy and waffles, and patrolled by Trump Soldiers. Despite technically being cyberspace, the environment’s aesthetic is clearly inspired by Alice's Adventures in Wonderland and Through the Looking-Glass. The Trump Soldiers fire moon-shaped cannonballs with faces to block your progress, requiring players to find the Hero’s Shield hidden somewhere in the dungeon to deflect them. This adds a new combat mechanic to Round 3, shaking up the gameplay from simply fighting roaming enemies. Fate/Extra Record's basic loop involves solving puzzles in the Arena, defeating enemies to unlock checkpoints, periodically returning to base to rest and replenish items, and gathering information leading to the opposing Servant's True Name before time runs out. As mentioned earlier, combat plays out as a deck-building command card battle, where you spend Action Points to play command cards that you draw each turn. Since Round 3 occurs at a point where the protagonist has experienced a fair amount of combat and is beginning to be recognized as a formidable contender, the enemies in the Arena are starting to put up quite a fight. Players can choose their partner Servant from three characters: Saber, who aims for devastating one-hit kills; Archer, who overwhelms opponents with high-volume attacks; and Caster, who specializes in tricky, technical strikes. Saber, the partner I used, features a tactic centered on accumulating Rose cards in her hand to boost the power of specific Attack cards. These Rose cards can be obtained one at a time by using specific cards such as Rose Display, and carry over between turns to remain in your hand. Rose increases Saber's attack power; for example, the Attack card Rosa Ictus gains +4 damage for every Rose card in your hand. As turns progress, you can easily accumulate four or five Rose cards, causing the card's power to multiply in no time. You can also consume Rose cards to boost the p",
+   "image": "https://assets-prd.ignimgs.com/2026/12/02/ss-d560f539876bba23efce9bfbcb66a874186e436a-1920x1080-1796239572022.jpg",
+   "ts": 1796244750.7920191,
+   "msg": 904
   }
  },
- "updated_at": "2026-12-02T18:51:25Z"
+ "updated_at": "2026-12-02T20:57:13Z"
 }
