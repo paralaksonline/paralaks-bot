@@ -798,7 +798,14 @@
   "151bfad9a49a": 1796214668.4916568,
   "c50c188b69f4": 1796214671.283574,
   "f2ba7587d948": 1796214671.2836785,
-  "20fdd2343afe": 1796214672.9349854
+  "20fdd2343afe": 1796214672.9349854,
+  "97bbd286f5b6": 1796223006.9406025,
+  "f78decc9dd29": 1796223031.9489977,
+  "26a0d662184f": 1796223031.9495673,
+  "08c99115e4d6": 1796223033.670751,
+  "9282c8817a2b": 1796223035.3659604,
+  "b56a9e8d841a": 1796223037.0736794,
+  "e395ffac2b9e": 1796223038.756689
  },
  "sent": [
   {
@@ -4166,45 +4173,45 @@
    "game": "",
    "event": "xbox game pass adds bethesda dlc expansions",
    "msg": 877
+  },
+  {
+   "id": "26a0d662184f",
+   "ts": 1796223032.4706225,
+   "source": "Eurogamer",
+   "title": "The number of Steam games with gen-AI disclosures is on the rise, and it's making Steam's already challenging discoverability problem worse",
+   "game": "",
+   "event": "steam generative ai disclosures increasing trend",
+   "msg": 878
+  },
+  {
+   "id": "08c99115e4d6",
+   "ts": 1796223034.1658542,
+   "source": "Eurogamer",
+   "title": "Thief: The Dark Project Remastered review",
+   "game": "Thief: The Dark Project Remastered",
+   "event": "thief the dark project remastered review",
+   "msg": 879
+  },
+  {
+   "id": "9282c8817a2b",
+   "ts": 1796223035.8735633,
+   "source": "Polygon",
+   "title": "Rockstar Co-Founder Announces New Satirical Open-World Adventure Game",
+   "game": "",
+   "event": "dan houser absurd ventures announces satirical game",
+   "msg": 880
+  },
+  {
+   "id": "b56a9e8d841a",
+   "ts": 1796223037.5565686,
+   "source": "Gematsu",
+   "title": "Pokemon Pokopia DLC ‘Expansion Pass Part 2: Dazzling Decorations’ details new features, version 3.0.0 update",
+   "game": "Pokemon Pokopia",
+   "event": "pokemon pokopia expansion pass part 2 details",
+   "msg": 881
   }
  ],
  "pending": {
-  "dd2f4ba36ed9": {
-   "url": "https://www.videogameschronicle.com/guide/gta-6-criminal-profiles-explained/",
-   "source": "VGC",
-   "title": "GTA 6: All Criminal Profiles explained",
-   "summary": "All Criminal Profiles and how they change the game in Grand Theft Auto 6",
-   "content": "All Criminal Profiles and how they change the game in Grand Theft Auto 6… Source",
-   "image": "https://www.videogameschronicle.com/files/2026/11/GTA-6-All-Criminal-Profiles-explained-2.jpg",
-   "ts": 1795611006.2427604
-  },
-  "a499e3a5b052": {
-   "url": "https://www.videogameschronicle.com/news/ea-sports-fc-27-is-adding-an-ai-generated-john-motson-to-its-commentary-team-three-years-after-his-death/",
-   "source": "VGC",
-   "title": "EA Sports FC 27 is adding an AI-generated John Motson to its commentary team, three years after his death",
-   "summary": "The late commentator is being added to the game this week",
-   "content": "The late commentator is being added to the game this week… Source",
-   "image": "https://www.videogameschronicle.com/files/2026/11/ea-fc-motson.jpg",
-   "ts": 1795611007.851677
-  },
-  "4795e59371f5": {
-   "url": "https://www.gematsu.com/2026/11/melty-blood-twi-lumina-main-trailer-playable-character-satsuki-yumizuka-cross-play-and-more-revealed",
-   "source": "Gematsu",
-   "title": "Melty Blood: Twi-Lumina main trailer; playable character Satsuki Yumizuka, cross-play, and more revealed",
-   "summary": "Publisher Aniplex and developer French-Bread released the main trailer and latest information for fighting game …",
-   "content": "Publisher Aniplex and developer French-Bread released the main trailer and latest information for fighting game … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/11/Melty-Blood-Trailer_11-25-26.jpg",
-   "ts": 1795611009.486817
-  },
-  "48e9f2543a55": {
-   "url": "https://www.eurogamer.net/cd-projekt-red-signs-new-marketing-partnership-deal-with-sony-for-the-witcher-4-and-to-increase-the-presence-of-its-games-on-playstation",
-   "source": "Eurogamer",
-   "title": "CD Projekt Red signs new marketing partnership deal with Sony for The Witcher 4, and to increase \"the presence\" of its games on PlayStation",
-   "summary": "As part of The Witcher and Cyberpunk studio CD Projekt Red's recent Q3 earnings report, the developer offered some updates on upcoming game The Witcher 4 . Read more",
-   "content": "",
-   "image": "https://assetsio.gnwcdn.com/Ciri-in-The-Witcher-4.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "ts": 1795611011.134698
-  },
   "b0f13a4b9bd7": {
    "url": "https://www.gematsu.com/2026/11/nobunagas-ambition-hishou-launches-march-12-2027-in-japan-asia",
    "source": "Gematsu",
@@ -7072,7 +7079,47 @@
    "image": "https://www.videogameschronicle.com/files/2024/09/starfield-shattered-space-b-1.jpg",
    "ts": 1796214673.591225,
    "msg": 877
+  },
+  "26a0d662184f": {
+   "url": "https://www.eurogamer.net/steam-generative-ai-disclosures-game-releases-increase",
+   "source": "Eurogamer",
+   "title": "The number of Steam games with gen-AI disclosures is on the rise, and it's making Steam's already challenging discoverability problem worse",
+   "summary": "The number of games disclosing generative-AI use on Steam continues to rise. According to new analysis, of the 11,127 games released in November, 230 of which had gen-AI disclosures on their Steam store pages. Read more",
+   "content": "",
+   "image": "https://assetsio.gnwcdn.com/steam-as-a-memorial.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "ts": 1796223032.4706316,
+   "msg": 878
+  },
+  "08c99115e4d6": {
+   "url": "https://www.eurogamer.net/thief-the-dark-project-remastered-review",
+   "source": "Eurogamer",
+   "title": "Thief: The Dark Project Remastered review",
+   "summary": "Early on while revisiting The Sword, one of Thief: The Dark Project 's most celebrated missions, a thought occurred that I don't think I've ever had before when playing the stealth classic: 'Wow, that looks beautiful'. Developer Looking Glass' original Thief has many fine attributes - incredible atmosphere, world-class audio design, and stealth mechanics that, in many ways, are yet to be bettered - but looks were historically not one of them. Its blocky buildings, lumpen characters and featureless cave networks look like they were forged by a drunk Hammerite. Read more",
+   "content": "",
+   "image": "https://assetsio.gnwcdn.com/thief-the-dark-project-remastered-header.png?width=690&quality=85&format=jpg&auto=webp",
+   "ts": 1796223034.1658583,
+   "msg": 879
+  },
+  "9282c8817a2b": {
+   "url": "https://www.polygon.com/rockstar-games-dan-houser-new-open-world-game-absurdaverse/",
+   "source": "Polygon",
+   "title": "Rockstar Co-Founder Announces New Satirical Open-World Adventure Game",
+   "summary": "Dan Houser, co-founder of Rockstar Games, just announced a new AAA open-world satirical game packed with unhinged characters.",
+   "content": "Dan Houser co-founded Rockstar Games alongside his brother, Sam Houser. After more than two decades working as a lead writer and creative director on acclaimed franchises such as Red Dead Redemption, GTA, and Bully, he left the company in 2020 to focus on Absurd Ventures , a company devoted to story-driven entertainment.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/01/ABSURDAVERSE_Characters.jpg",
+   "ts": 1796223035.8735666,
+   "msg": 880
+  },
+  "b56a9e8d841a": {
+   "url": "https://www.gematsu.com/2026/12/pokemon-pokopia-dlc-expansion-pass-part-2-dazzling-decorations-details-new-features-version-3-0-0-update",
+   "source": "Gematsu",
+   "title": "Pokemon Pokopia DLC ‘Expansion Pass Part 2: Dazzling Decorations’ details new features, version 3.0.0 update",
+   "summary": "Publisher The Pokemon Company and developers Game Freak and Koei Tecmo have released a new …",
+   "content": "Publisher The Pokemon Company and developers Game Freak and Koei Tecmo have released a new … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Pokopia-DLC_12-02-26.jpg",
+   "ts": 1796223037.5565717,
+   "msg": 881
   }
  },
- "updated_at": "2026-12-02T12:35:09Z"
+ "updated_at": "2026-12-02T14:54:33Z"
 }
