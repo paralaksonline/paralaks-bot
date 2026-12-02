@@ -780,7 +780,25 @@
   "0d4d9a0bd6af": 1796206638.1643233,
   "bfff4b46e8ca": 1796206638.1643934,
   "dff0d2703d31": 1796206638.1643991,
-  "b9d3ddfdd7c0": 1796206639.717857
+  "b9d3ddfdd7c0": 1796206639.717857,
+  "d6c6c04281f2": 1796214448.6301072,
+  "81418d130c61": 1796214448.6301072,
+  "f781a10ed348": 1796214448.6301072,
+  "b72b88e530fe": 1796214448.6301072,
+  "8b4aa799c6c8": 1796214448.6301072,
+  "62342d2b06b2": 1796214448.6301072,
+  "b4e1b5d9c2a7": 1796214593.8112,
+  "a3610a12f09f": 1796214596.1840658,
+  "aec849008a95": 1796214597.7933402,
+  "558a00ee09d0": 1796214599.389658,
+  "d987a913b184": 1796214602.152188,
+  "1e874fd7ac65": 1796214616.870574,
+  "c89d316ecae1": 1796214616.8706582,
+  "bde789e15b59": 1796214616.8706675,
+  "151bfad9a49a": 1796214668.4916568,
+  "c50c188b69f4": 1796214671.283574,
+  "f2ba7587d948": 1796214671.2836785,
+  "20fdd2343afe": 1796214672.9349854
  },
  "sent": [
   {
@@ -4067,90 +4085,90 @@
    "game": "Fortnite",
    "event": "fortnite raises pirate shop token odds",
    "msg": 868
+  },
+  {
+   "id": "b4e1b5d9c2a7",
+   "ts": 1796214594.9839253,
+   "source": "Gematsu",
+   "title": "My Hero Ultra Rumble Mobile now available",
+   "game": "My Hero Ultra Rumble Mobile",
+   "event": "my hero ultra rumble mobile released",
+   "msg": 869
+  },
+  {
+   "id": "a3610a12f09f",
+   "ts": 1796214596.5932403,
+   "source": "Gematsu",
+   "title": "Mirth Island launches January 28, 2027",
+   "game": "Mirth Island",
+   "event": "mirth island release date announced",
+   "msg": 870
+  },
+  {
+   "id": "aec849008a95",
+   "ts": 1796214598.189482,
+   "source": "Gematsu",
+   "title": "Console Archives Heavy Barrel launches December 3",
+   "game": "Console Archives Heavy Barrel",
+   "event": "console archives heavy barrel launch date",
+   "msg": 871
+  },
+  {
+   "id": "558a00ee09d0",
+   "ts": 1796214600.952087,
+   "source": "Eurogamer",
+   "title": "Steam has just recorded its first-ever November revenue drop, and it looks like GTA 6 is to blame",
+   "game": "",
+   "event": "steam november revenue drop gta 6 blame",
+   "msg": 872
+  },
+  {
+   "id": "d987a913b184",
+   "ts": 1796214615.6704664,
+   "source": "Polygon",
+   "title": "Rayman Legends Retold Is Exactly What We Don’t Want From Remakes",
+   "game": "Rayman Legends Retold",
+   "event": "rayman legends retold review",
+   "msg": 873
+  },
+  {
+   "id": "bde789e15b59",
+   "ts": 1796214617.410928,
+   "source": "Gematsu",
+   "title": "Panzer Dragoon II Zwei: Remake launches January 21, 2027 for PS5, Xbox Series, Switch 2, and PC",
+   "game": "Panzer Dragoon II Zwei: Remake",
+   "event": "panzer dragoon ii zwei remake release date",
+   "msg": 874
+  },
+  {
+   "id": "151bfad9a49a",
+   "ts": 1796214670.0834527,
+   "source": "VGC",
+   "title": "The Sims 4 gets a free update adding clothes and items for disabled and neurodiverse characters",
+   "game": "The Sims 4",
+   "event": "the sims 4 free update adds disability items",
+   "msg": 875
+  },
+  {
+   "id": "f2ba7587d948",
+   "ts": 1796214671.734875,
+   "source": "Eurogamer",
+   "title": "GTA 6 seems to be hinting at holiday-themed content, as players spot Thanksgiving-themed radio ad",
+   "game": "Grand Theft Auto 6",
+   "event": "gta 6 holiday themed content radio ad spotted",
+   "msg": 876
+  },
+  {
+   "id": "20fdd2343afe",
+   "ts": 1796214673.5912175,
+   "source": "VGC",
+   "title": "The next batch of Xbox Game Pass titles includes a number of paid DLC expansions for Bethesda games",
+   "game": "",
+   "event": "xbox game pass adds bethesda dlc expansions",
+   "msg": 877
   }
  ],
  "pending": {
-  "b396533c7816": {
-   "url": "https://www.ign.com/articles/yes-there-was-one-thing-cut-from-gta-6-for-australia-nz",
-   "source": "IGN",
-   "title": "Yes, There Was One Thing Cut from GTA 6 for Australia, NZ",
-   "summary": "Rockstar chopped out a temporary stat buff from GTA 6, although players down under may not ever really notice it.",
-   "content": "The Australian version of Grand Theft Auto 6 does differ from the international version in one small way; players down under are not able to use cocaine from their personal inventory to briefly overpower their stamina bar. NZ reportedly has the same version. In GTA 6, baggies of cocaine can be collected (or skimmed from full bricks) and show up as a consumable on the item wheel in the same section as cigarettes, cigars, and joints. Using one triggers a buff that puts stamina in an overpowered state, albeit only for about 30 seconds. This function was never included in the Australian-specific version of the game, as it would have prevented GTA 6 from being classified in the country until it was removed. Australia’s classification laws allow illicit drug use in games, but using them can’t provide the player with gameplay benefits. Overpowering your stamina (and everything else) is still possible via the use of adrenaline in the Australian version of GTA 6, and it’s also still possible to drink and smoke whenever you want. The general use of cocaine in story moments also still remains in the Australian version of GTA 6, because these instances aren’t associated with any in-game buffs. While the caveat that forbids rewards for illicit drug use is bespoke to Australia – and doesn’t apply to NZ – NZ’s rating system (which does piggyback on some Australian and UK classification decisions for unrestricted content ) has its own idiosyncrasies. These recently caught out IllFonic’s recent Halloween multiplayer game , which was refused classification in Australia for illicit drug use linked to an incentive or reward (that is, that use of the drug provides a gameplay advantage to the player). Halloween since made its way to NZ, but not Australia. Since this is not Rockstar’s first rodeo, it knew exactly the tweak GTA 6 would require to skirt this continuing quirk in Australian video game ratings and avoid multiple submissions. GTA 6 arrived late last week, crushing records and becoming the biggest entertainment launch of all time, with retail sales soaring to $3.79 billion in its first 24 hours. In my review for IGN I called it “the single most impressive video game I have ever played,” a sentiment shared by developers similarly stunned by how radically advanced it is. Just getting started in GTA 6, or wondering what to do next? You can get stuck into the Official Grand Theft Auto 6 guide right here on IGN, consult our Beginner's Guide or Leonida interactive map , or get an idea of all the incredible flourishes to keep an eye out for by checking out our look at 99 incredible details you can find in GTA 6.",
-   "image": "https://assets-prd.ignimgs.com/2026/11/23/gta-6-secret-blogroll-1795445757736.jpg",
-   "ts": 1795595467.3242247
-  },
-  "c95bf39b646f": {
-   "url": "https://www.gematsu.com/2026/11/surviving-mars-relaunched-dlc-machine-utopia-announced",
-   "source": "Gematsu",
-   "title": "Surviving Mars: Relaunched DLC ‘Machine Utopia’ announced",
-   "summary": "Publisher Paradox Interactive and developer Haemimont Games have announced colony management game Surviving Mars: Relaunched …",
-   "content": "Publisher Paradox Interactive and developer Haemimont Games have announced colony management game Surviving Mars: Relaunched … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/11/Surviving-Mars-Relaunched_2026_11-25-26_012.jpg",
-   "ts": 1795600111.9335887
-  },
-  "2783dbe2f4b3": {
-   "url": "https://www.gematsu.com/2026/11/romancing-saga-3-destinies-united-details-more-traveling-companions-business-minigames-zwei-tournament-and-battle-elements",
-   "source": "Gematsu",
-   "title": "Romancing SaGa 3: Destinies United details more traveling companions, business minigames, Zwei Tournament, and battle elements",
-   "summary": "Square Enix has released new information and screenshots for Romancing SaGa 3: Destinies United introducing …",
-   "content": "Square Enix has released new information and screenshots for Romancing SaGa 3: Destinies United introducing … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/11/Rom-Saga-3-Destinies-United_2026_11-25-26_010.jpg",
-   "ts": 1795603400.5915751
-  },
-  "21b92a81ea4b": {
-   "url": "https://www.eurogamer.net/showa-american-story-delay-2027",
-   "source": "Eurogamer",
-   "title": "Promising action-RPG, Showa American Story, has been delayed into late 2027 in order to feel \"cohesive, responsive and complete\" at launch",
-   "summary": "Publisher 4Divinity and developer Nekcom Entertainment have announced that upcoming action-RPG Showa American Story will now launch on 28th October, 2027. This comes after various sites noticed a Steam page update that listed the game as launching in 2027, slipping from the previous, vague window that suggested the game would come out this year. The announcement was made on the developer's Twitter account. Read more",
-   "content": "",
-   "image": "https://assetsio.gnwcdn.com/Showa-American-Story-header.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "ts": 1795603402.2107313
-  },
-  "d85018864848": {
-   "url": "https://www.ign.com/articles/gta-6-analysis-shows-ps5-version-suffers-substantially-more-frequent-frame-rate-drops-than-xbox-series-x-version-sparking-debate-about-sonys-plays-best-on-ps5-marketing",
-   "source": "IGN",
-   "title": "GTA 6 Analysis Shows PS5 Version Suffers 'Substantially' More Frequent Frame Rate Drops Than Xbox Series X Version, Sparking Debate About Sony's 'Plays Best on PS5' Marketing",
-   "summary": "The tech experts at Digital Foundry have revealed their analysis of GTA 6, and found the game performs “meaningfully better” on Xbox Series X than the base PS5.",
-   "content": "The tech experts at Digital Foundry have revealed their analysis of GTA 6 , and found the game performs “meaningfully better” on Xbox Series X than the base PS5. Sony’s high-profile marketing deal for GTA 6 involved the key phrase, “Plays Best on PS5,” and while that marketing tagline encompasses more than just performance, many are now questioning its validity with GTA 6 out in the wild. Digital Foundry found that Xbox Series X provides a “virtually identical visual presentation” to the PS5 in terms of overall image clarity and presentation quality, but there is a significant split on performance. As Rockstar had announced before launch, GTA 6 “targets” 30 frames per second across all platforms, from the Xbox Series S up to the PS5 Pro, but there are moments where the frame rate drops. According to DF’s analysis , the frame rate suffers more on PS5 than Series X. Here's what DF said on the issue: PS5 suffers substantially more frequent frame-rate drops than Series X, which is compounded by the fact that the Xbox machine also benefits from 120Hz VRR support to smooth out minor dips. Ultimately, Series X is meaningfully better off. Of course, the PS5 Pro version offers the best experience in terms of performance, but it’s interesting to see the Xbox Series X outperform the PS5 here. Some are pointing to non-performance related features, such as the PS5’s haptic feedback, which is great for driving, as playing a role in the phrase “Plays Best on PS5,” and we should be used to marketing speak that is technically not wrong by now. But, as DF reveals, when it comes to performance, there can be no doubting the clear winner. Indeed, some are calling the “Plays Best on PS5,” phrase “grossly misleading,” claiming that Sony should have said “Plays Best on PS5 Pro” instead. “I’ve been f***ing fooled,” one person said in the comments of DF’s YouTube video . “They did kind of say in the fine print that ‘best’ referred to the features in the DualSense controller,” another person countered. “If you are advertising ‘Plays best on X’ to gamers, the immediate thought is going to be ‘Out the two places I can play the game, it is going to play the best on the X console,’” another suggested. “What does ‘Play’ mean to that audience? Performance, stability, possibly higher resolution, less texture pop-in.” In June, when Sony trumpeted the “Plays Best on PS5” marketing line , it highlighted how GTA 6 takes advantage of the PS5 DualSense controller's haptic feedback and integrated speaker. Sony also highlighted its Tempest 3D AudioTech, which allows you to \"surround yourself in the distinct soundscapes of Leonida\" through its \"highly accurate audio positioning.\" GTA 6 would also \"leverage the PS5's ultra-high speed SSD\" to experience GTA 6 \"with near-instant load times.\" Sony's blog post made no mention of performance. Meanwhile, there are questions around GTA 6’s use of FSR 4.1 on the Xbox Series S version of the game only . Rather than rendering the game at the console's native 1440p, Rockstar used AMD's FSR 4.1 to upscale from 720p to 1080p, which makes GTA 6 one of the first games to use the new upscaling tech on Xbox. It’s thought this tech is what made GTA 6 possible at 30fps on the underpowered Series S in the first place. Both the Xbox Series X and base PS5 versions of the game instead use Rockstar's in-house TAA (temporal anti-aliasing) solution, and the PS5 Pro uses Sony’s PSSR upscaler. But why not use FSR 4.1 on the Xbox Series X version of GTA 6 also? Similarly, if the PS5 version already supports PSSR, why not use Sony’s AI upscaling model QSSR (Quick Spectral Super Resolution)? Elsewhere, fans are just marveling at the performance of GTA 6 on Xbox Series S, which — as we’ve reported — shows what Microsoft’s cheaper console is capable of. Ultimately, DF is hoping Rockstar releases GTA 6 updates that improve performance across the board, potentially adding 120Hz VRR support on PlayStation hardware and “stabilising” base console frame rate",
-   "image": "https://assets-prd.ignimgs.com/2026/11/25/gtavi-34-1795601362117.jpg",
-   "ts": 1795606937.220682
-  },
-  "7203a3334f4d": {
-   "url": "https://www.videogameschronicle.com/guide/gta-6-how-to-flip-car-grand-theft-auto/",
-   "source": "VGC",
-   "title": "GTA 6: How to flip a car in Grand Theft Auto 6",
-   "summary": "How to flip a car in the open world and reset your car in races in Grand Theft Auto 6",
-   "content": "How to flip a car in the open world and reset your car in races in Grand Theft Auto 6… Source",
-   "image": "https://www.videogameschronicle.com/files/2026/11/GTA-6-How-to-flip-a-car-in-Grand-Theft-Auto-6-2.jpg",
-   "ts": 1795606938.8448627
-  },
-  "4c5d0b3054c5": {
-   "url": "https://www.videogameschronicle.com/news/dirt-dash-namcos-arcade-rival-to-sega-rally-is-getting-a-home-release-for-the-first-time-ever/",
-   "source": "VGC",
-   "title": "Dirt Dash, Namco’s arcade rival to Sega Rally, is getting a home release for the first time ever",
-   "summary": "It's the 13th of Namco's polygonal arcade games to get a modern release via Arcade Archives",
-   "content": "It's the 13th of Namco's polygonal arcade games to get a modern release via Arcade Archives… Source",
-   "image": "https://www.videogameschronicle.com/files/2026/11/dirt-dash.jpg",
-   "ts": 1795606940.4607098
-  },
-  "aa3a24fbbc29": {
-   "url": "https://www.polygon.com/rust-premium-character-customization-details/",
-   "source": "Polygon",
-   "title": "Rust Will Officially Introduce Premium Paid Service With a Most-Requested Feature",
-   "summary": "Facepunch has added Rust Premium and its perks to the staging branch build, including the highly anticipated model customization feature.",
-   "content": "In August, Facepunch removed the controversial Battle Pass system entry from this year's Rust roadmap. It was replaced with Rust Premium, a status that grants players who have at least $15 worth of items in their inventory access to premium servers , but not much else. This month's force wipe patch notes unveiled some additional details about the changes coming to Rust Premium \"soon.\" As it turns out, Rust Premium will become a paid monthly service with exclusive perks and rewards.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/rust-player-customization.jpg",
-   "ts": 1795606942.0731316
-  },
-  "79645bf4d7f1": {
-   "url": "https://www.gematsu.com/2026/11/console-archives-mezase-senkyu-oh-launches-november-26",
-   "source": "Gematsu",
-   "title": "Console Archives Mezase!! SENKYU-OH launches November 26",
-   "summary": "Console Archives Mezase!! SENKYU-OH will launch for PlayStation 5 and Switch 2 on November 26 …",
-   "content": "Console Archives Mezase!! SENKYU-OH will launch for PlayStation 5 and Switch 2 on November 26 … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/11/Console-Archives-Mezase-SENKYU-OH_11-25-26.jpg",
-   "ts": 1795611004.677172
-  },
   "dd2f4ba36ed9": {
    "url": "https://www.videogameschronicle.com/guide/gta-6-criminal-profiles-explained/",
    "source": "VGC",
@@ -6964,7 +6982,97 @@
    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/one-piece-luffy-and-zoro.jpg",
    "ts": 1796206640.078463,
    "msg": 868
+  },
+  "b4e1b5d9c2a7": {
+   "url": "https://www.gematsu.com/2026/12/my-hero-ultra-rumble-mobile-now-available",
+   "source": "Gematsu",
+   "title": "My Hero Ultra Rumble Mobile now available",
+   "summary": "My Hero Ultra Rumble Mobile, the mobile version of the free-to-play battle royale, is now …",
+   "content": "My Hero Ultra Rumble Mobile, the mobile version of the free-to-play battle royale, is now … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/MHA-Mobile_12-02-26.jpg",
+   "ts": 1796214594.9839404,
+   "msg": 869
+  },
+  "a3610a12f09f": {
+   "url": "https://www.gematsu.com/2026/12/mirth-island-launches-january-28-2027",
+   "source": "Gematsu",
+   "title": "Mirth Island launches January 28, 2027",
+   "summary": "Cozy rhythm adventure game Mirth Island will launch for PlayStation 5, Xbox Series, PlayStation 4, …",
+   "content": "Cozy rhythm adventure game Mirth Island will launch for PlayStation 5, Xbox Series, PlayStation 4… Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Mirth-Island-Date_12-02-26.jpg",
+   "ts": 1796214596.593245,
+   "msg": 870
+  },
+  "aec849008a95": {
+   "url": "https://www.gematsu.com/2026/12/console-archives-heavy-barrel-launches-december-3",
+   "source": "Gematsu",
+   "title": "Console Archives Heavy Barrel launches December 3",
+   "summary": "Console Archives Heavy Barrel will launch for PlayStation 5 and Switch 2 on December 3 …",
+   "content": "Console Archives Heavy Barrel will launch for PlayStation 5 and Switch 2 on December 3 … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Console-Archives-Heavy-Barrel_12-02-26.jpg",
+   "ts": 1796214598.1894853,
+   "msg": 871
+  },
+  "558a00ee09d0": {
+   "url": "https://www.eurogamer.net/steam-november-revenue-dip-gta-6",
+   "source": "Eurogamer",
+   "title": "Steam has just recorded its first-ever November revenue drop, and it looks like GTA 6 is to blame",
+   "summary": "Steam's revenue dropped in November 2026 compared to the same period the year before - the first time Valve has ever recorded a loss for the year-to-year window, Alinea Analytics has reported . The virtual storefront had an estimated income of $1.59bn last month, which is 2.7 percent less than the $1.63bn it took in November 2025. That's a dip of about $40m. Given that November is often a period of growth for Steam (it was up 14 percent in 2024, and seven percent in 2025, for example), it's quite a notable result for the company. Read more",
+   "content": "",
+   "image": "https://assetsio.gnwcdn.com/steam-chart-down.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "ts": 1796214600.952091,
+   "msg": 872
+  },
+  "d987a913b184": {
+   "url": "https://www.polygon.com/rayman-legends-retold-review/",
+   "source": "Polygon",
+   "title": "Rayman Legends Retold Is Exactly What We Don’t Want From Remakes",
+   "summary": "Rayman Legends Retold finds Ubisoft trying too hard to modernize an already modern game.",
+   "content": "Ever since the series debuted in 1995, Ubisoft has struggled to lock down what exactly makes Rayman stand out from its platforming peers. Mario has the iconic power-ups. Sonic has the speed. Rayman? Its defining feature is mostly that its hero lacks arms. The series’ true calling card is that it has delivered tightly designed adventures packed with style and attitude over three decades, but there are increasingly more high-quality platformers that check the same boxes these days. To fight for a spot on the genre’s Mount Rushmore, a reintroduction was in order.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/rayman-legends-retold-luchador-boss-battle.jpg",
+   "ts": 1796214615.6704705,
+   "msg": 873
+  },
+  "bde789e15b59": {
+   "url": "https://www.gematsu.com/2026/12/panzer-dragoon-ii-zwei-remake-launches-january-21-2027-for-ps5-xbox-series-switch-2-and-pc",
+   "source": "Gematsu",
+   "title": "Panzer Dragoon II Zwei: Remake launches January 21, 2027 for PS5, Xbox Series, Switch 2, and PC",
+   "summary": "Rail shooter remake Panzer Dragoon II Zwei: Remake will launch for PlayStation 5, Xbox Series, …",
+   "content": "Rail shooter remake Panzer Dragoon II Zwei: Remake will launch for PlayStation 5, Xbox Series… Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Panzer-Dragoon-Zwei_12-02-26.jpg",
+   "ts": 1796214617.4109328,
+   "msg": 874
+  },
+  "151bfad9a49a": {
+   "url": "https://www.videogameschronicle.com/news/the-sims-4-gets-a-free-update-adding-clothes-and-items-for-disabled-and-neurodiverse-characters/",
+   "source": "VGC",
+   "title": "The Sims 4 gets a free update adding clothes and items for disabled and neurodiverse characters",
+   "summary": "The free items include headphones, a medical ID wristband and an ostomy bag",
+   "content": "The free items include headphones, a medical ID wristband and an ostomy bag… Source",
+   "image": "https://www.videogameschronicle.com/files/2026/12/TS4_Dec-QOL_16x9_3840x2160.jpg",
+   "ts": 1796214670.0834572,
+   "msg": 875
+  },
+  "f2ba7587d948": {
+   "url": "https://www.eurogamer.net/grand-theft-auto-6-thanksgiving-holiday-radio-ads-secret-content",
+   "source": "Eurogamer",
+   "title": "GTA 6 seems to be hinting at holiday-themed content, as players spot Thanksgiving-themed radio ad",
+   "summary": "Something unusual is happening in Grand Theft Auto 6 . Either Rockstar has secretly added some new things to the game - perhaps in some of the recently released patches - or the developer has intentionally hidden time-specific events that are only now starting to unlock. Read more",
+   "content": "",
+   "image": "https://assetsio.gnwcdn.com/gta-6-headline-launch-gallery-23.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "ts": 1796214671.7348807,
+   "msg": 876
+  },
+  "20fdd2343afe": {
+   "url": "https://www.videogameschronicle.com/news/the-next-batch-of-xbox-game-pass-titles-include-a-number-of-paid-dlc-expansions-for-bethesda-games/",
+   "source": "VGC",
+   "title": "The next batch of Xbox Game Pass titles includes a number of paid DLC expansions for Bethesda games",
+   "summary": "Paid DLC for Starfield, Doom Eternal and others are now part of Game Pass",
+   "content": "Paid DLC for Starfield, Doom Eternal and others are now part of Game Pass… Source",
+   "image": "https://www.videogameschronicle.com/files/2024/09/starfield-shattered-space-b-1.jpg",
+   "ts": 1796214673.591225,
+   "msg": 877
   }
  },
- "updated_at": "2026-12-02T10:21:15Z"
+ "updated_at": "2026-12-02T12:35:09Z"
 }
