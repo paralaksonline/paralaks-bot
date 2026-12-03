@@ -1,5 +1,5 @@
 {
- "telegram_offset": 990434152,
+ "telegram_offset": 990434153,
  "seen": {
   "4d088d3cc7ff": 1795460673.37676,
   "52aa77fab725": 1795460673.37676,
@@ -957,7 +957,30 @@
   "9d41ef397b0c": 1796332954.45436,
   "dd96e92da675": 1796332956.0084903,
   "49740d2efccd": 1796332958.8674736,
-  "33316b46a5ce": 1796332958.8675523
+  "33316b46a5ce": 1796332958.8675523,
+  "9af31d539065": 1796339212.2589452,
+  "2a1956f0a22f": 1796339212.2589452,
+  "ed2e712e707c": 1796339212.2589452,
+  "22aa9e8359ac": 1796339212.2589452,
+  "7926c423fe73": 1796339212.2589452,
+  "511d78ade383": 1796339212.2589452,
+  "6cb6b5f31198": 1796339212.2589452,
+  "2e308febbb6b": 1796339212.2589452,
+  "e3abc42bd3c2": 1796339212.2589452,
+  "cecbabe57eb6": 1796339212.2589452,
+  "ed6bc7038c14": 1796339212.2589452,
+  "c400ac14a9ba": 1796339296.6694438,
+  "29c4cd8ca5fc": 1796339298.2110293,
+  "5150fa811730": 1796339299.7507062,
+  "3b4c97041c1b": 1796339301.309387,
+  "fae8f0dfa917": 1796339302.8905308,
+  "4f8573bede39": 1796339302.8905983,
+  "bb6baede8214": 1796339304.4338777,
+  "ea0f336f3831": 1796339305.980138,
+  "6d30ae6ffc97": 1796339394.3406138,
+  "5d86b83f6f4e": 1796339395.9128377,
+  "42505e68b5b9": 1796339395.913038,
+  "ce74cccbb816": 1796339397.4484591
  },
  "sent": [
   {
@@ -5054,90 +5077,99 @@
    "game": "MOUSE: P.I. for Hire",
    "event": "mouse pi for hire the invincible trio dlc announced",
    "msg": 971
+  },
+  {
+   "id": "c400ac14a9ba",
+   "ts": 1796339297.010905,
+   "source": "Gematsu",
+   "title": "Wardens of Avalon launches February 9, 2027",
+   "game": "Wardens of Avalon",
+   "event": "wardens of avalon launches february 2027",
+   "msg": 979
+  },
+  {
+   "id": "29c4cd8ca5fc",
+   "ts": 1796339298.5505884,
+   "source": "Gematsu",
+   "title": "Maximum Thunderness launches January 12, 2027",
+   "game": "Maximum Thunderness",
+   "event": "maximum thunderness launches january 2027",
+   "msg": 980
+  },
+  {
+   "id": "5150fa811730",
+   "ts": 1796339300.109272,
+   "source": "Gematsu",
+   "title": "First-person narrative horror thriller Breathless announced for PS5, Xbox Series, and PC",
+   "game": "Breathless",
+   "event": "breathless horror thriller announced for consoles and pc",
+   "msg": 981
+  },
+  {
+   "id": "3b4c97041c1b",
+   "ts": 1796339301.6903875,
+   "source": "Eurogamer",
+   "title": "One of the prettiest and deepest retro RPGs in recent years, Roadwarden, is getting a spiritual sequel",
+   "game": "Roadwarden",
+   "event": "roadwarden spiritual sequel roadless announced",
+   "msg": 982
+  },
+  {
+   "id": "4f8573bede39",
+   "ts": 1796339303.23377,
+   "source": "Polygon",
+   "title": "Dishonored's Best Replacement Officially Returns as a Slay the Spire Clone",
+   "game": "Thief: Reign of Ash",
+   "event": "thief reign of ash card based roguelike announced",
+   "msg": 983
+  },
+  {
+   "id": "bb6baede8214",
+   "ts": 1796339304.780021,
+   "source": "Gematsu",
+   "title": "Match-3 mining adventure game Basalt: The Cursed Vein to be published by Devolver Digital",
+   "game": "Basalt: The Cursed Vein",
+   "event": "basalt the cursed vein published by devolver digital",
+   "msg": 984
+  },
+  {
+   "id": "ea0f336f3831",
+   "ts": 1796339306.3916838,
+   "source": "Gematsu",
+   "title": "Studio Ghibli-inspired monster-hunting cozy Soulslike game Apomo District to be published by Devolver Digital",
+   "game": "Apomo District",
+   "event": "apomo district published by devolver digital",
+   "msg": 985
+  },
+  {
+   "id": "6d30ae6ffc97",
+   "ts": 1796339394.7127087,
+   "source": "Gematsu",
+   "title": "‘Weird’ physics-based pool game Snailshock: Grand Supreme Tournament to be published by Devolver Digital",
+   "game": "Snailshock: Grand Supreme Tournament",
+   "event": "snailshock grand supreme tournament published by devolver digital",
+   "msg": 986
+  },
+  {
+   "id": "42505e68b5b9",
+   "ts": 1796339396.2483413,
+   "source": "Gematsu",
+   "title": "Steampunk kunai action platformer INARI: The Seven Daughters to be published by Devolver Digital",
+   "game": "INARI: The Seven Daughters",
+   "event": "inari the seven daughters published by devolver digital",
+   "msg": 987
+  },
+  {
+   "id": "ce74cccbb816",
+   "ts": 1796339397.781821,
+   "source": "Gematsu",
+   "title": "Supernatural ice skating adventure game North Shore to be published by Devolver Digital",
+   "game": "North Shore",
+   "event": "north shore ice skating adventure published by devolver digital",
+   "msg": 988
   }
  ],
  "pending": {
-  "33c7b839cb1c": {
-   "url": "https://www.polygon.com/epic-games-store-free-games-11-26-2026-download/",
-   "source": "Polygon",
-   "title": "Epic Games Store Officially Makes a Top Co-op Game Free for a Limited Time",
-   "summary": "The Epic Games Store has a selection of free PC games that changes every week. The latest free offering will be available until Dec. 3.",
-   "content": "Thanksgiving is today in the US, and what better way to spend time with your family and friends than by playing video games? For a limited time, the Epic Games Store has a great co-op PC game for free as well as free content for an idle RPG.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/05/polygon-graphic-free-game-sale-banner-epic-games.jpg",
-   "ts": 1795713300.720143
-  },
-  "efa259c97c67": {
-   "url": "https://www.polygon.com/forza-horizon-6-fh6-treasure-hunt-location/",
-   "source": "Polygon",
-   "title": "Spring Tokyo City region treasure hunt location in Forza Horizon 6",
-   "summary": "The spring treasure hunt is located in the Tokyo City region of Forza Horizon 6. Here's its exact location and how to reach it.",
-   "content": "The spring Tokyo City region treasure hunt is one of the weekly activities in Forza Horizon 6 Series 7, \"City Life.\" Whenever a new hunt begins, a box appears somewhere on the map and, to locate it, the only hints you have are the region's name and a picture. Completing this challenge helps you get closer to claiming the weekly and the Series cars.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/image0.jpeg",
-   "ts": 1795713302.2326539
-  },
-  "b07d389dfe0a": {
-   "url": "https://www.videogameschronicle.com/news/gta-6-on-xbox-one-is-a-remarkable-feat-according-to-analysis/",
-   "source": "VGC",
-   "title": "GTA 6 on Xbox One is a ‘remarkable feat’, according to analysis",
-   "summary": "Analysis of GTA 6 on Xbox One shows that it can handle streaming the Series S port",
-   "content": "Analysis of GTA 6 on Xbox One shows that it can handle streaming the Series S port… Source",
-   "image": "https://www.videogameschronicle.com/files/2026/11/GTA-6-Xbox-One-vs-Series-S.jpg",
-   "ts": 1795713303.7599103
-  },
-  "46086f83d325": {
-   "url": "https://www.videogameschronicle.com/guide/gta-6-secret-radio-stations-unlock/",
-   "source": "VGC",
-   "title": "GTA 6: All Secret Radio Stations and how to unlock them",
-   "summary": "Unlock the secret radio and on-demand services in Grand Theft Auto 6",
-   "content": "Unlock the secret radio and on-demand services in Grand Theft Auto 6… Source",
-   "image": "https://www.videogameschronicle.com/files/2026/11/GTA-6-All-Secret-Radio-Stations-and-how-to-unlock-them-11.jpg",
-   "ts": 1795713305.2800293
-  },
-  "e4d380bf362b": {
-   "url": "https://www.eurogamer.net/gta-6-powerwashing-powerwash-simultor-futurlab",
-   "source": "Eurogamer",
-   "title": "\"Where's the ding?!!\" - I asked the PowerWash Simulator 2 team what they thought of Jason's nozzle work in GTA 6",
-   "summary": "Among the many, many side activities you can do in GTA 6 , there's powerwashing. Relatively early on, as part of Chapter 1's Down to Earth mission , Jason whips out his nozzle and blasts Brian's boat to a gleaming sheen. Disappointingly for powerwashing fans, though, it's a bit of a one-and-done gag, never to return. But powerwashing is powerwashing, and we immediately wondered what the experts made of it all. Had Rockstar, with its legendary attention to detail, accurately captured the intricacies of powerwashing in those leisurely moments of carefree squirting? Read more",
-   "content": "",
-   "image": "https://assetsio.gnwcdn.com/gta-powerwash-header.png?width=690&quality=85&format=jpg&auto=webp",
-   "ts": 1795713306.8138087
-  },
-  "b1b188e9d883": {
-   "url": "https://www.ign.com/articles/chainsaws-would-have-been-too-much-even-for-gta-6-as-rockstar-explains-why-some-extra-violent-weapons-are-missing",
-   "source": "IGN",
-   "title": "Chainsaws 'Would Have Been Too Much' Even for GTA 6, as Rockstar Explains Why Some Extra Violent Weapons Are Missing",
-   "summary": "Rockstar has explained why some extra violent weapons like chainsaws and katanas are missing from GTA 6.",
-   "content": "You can commit an extreme amount of violence in GTA 6 , with a wide variety of weaponry. Guns, baseball bats, even tanks can be your chosen tool of destruction. But that hasn’t stopped some from wondering where some series favourites have disappeared to. Among those are the likes of katanas and chainsaws, which were staples during Grand Theft Auto’s “3D universe” games, including Vice City and San Andreas. The chainsaw, in particular, holds a special connection to Vice City given its clear Scarface inspirations, and memorable scene involving the power tool from the 1983 movie. But despite some being spotted around the latest version of Leonida in GTA 6, neither Jason nor Lucia can wield them as weapons. Why? Well, Rockstar co-studio head Rob Nelson explained the decision in an interview with VGC . “As far as the chainsaw — I think it would have been too much for this game at this resolution and these characters,” Nelson says. \"It’s not a resource thing. Even at the most psycho, did Jason and Lucia really need that — what’s that going to look like?” When asked specifically about why chainsaws are lying about the world, but can’t be picked up, Nelson explained that, “you’re always trying to find what is the right sort of line and the right balance; it really just depends — you want to feel like you can interact with as much of the world as possible.” I have to somewhat agree that it just wouldn’t feel like it fit either Jason or Lucia’s characters to be roaming around looking for limbs to chop off with a mechanised serrated blade. Ultimately, their story is one about committing crime to escape to a better, more “normal” life, not one about two psychopaths with a lust for blood going on a rampage. That being said, when whatever the online component of GTA 6 launches, I could see objects like this becoming weapons, allowing for people to roleplay as whatever brand of criminal, psychopath, or tree sculptor they wish. There’s a world of possibilities out there. Just getting started in GTA 6 or wondering what to do next? Check out the Official Grand Theft Auto 6 guide right here on IGN. If you're still getting your bearings, discover GTA's new systems with the Beginner's Guide - 67 Tips and Tricks , or get all the details on the first chapters with the Chapter 1 Guide and Tips , Chapter 2 Guide and Tips , and Chapter 3 Guide and Tips . If you're already driving all around Leonida and want to know everything there is to find and do, see the Leonida interactive map .",
-   "image": "https://assets-prd.ignimgs.com/2026/11/26/gtavi-15-1795709349508.jpg",
-   "ts": 1795716492.179565
-  },
-  "65d0d42d3ca1": {
-   "url": "https://www.ign.com/articles/github-tweet-gta-6-anyps5-repo-microsoft",
-   "source": "IGN",
-   "title": "Microsoft-Owned GitHub Stuns Followers as It Celebrates AnyPS5 Repo in Now-Deleted Tweet",
-   "summary": "In a post that’s since been deleted, Microsoft-owned code and software collaboration site GitHub celebrated the AnyPS5 repo “passing 58k stars” from users on the platform as a result of the launch of GTA 6. GitHub even told followers \"Happy GTA VImas!\" in a tweet that will almost certainly have infurated Rockstar Games, parent company Take-Two, PlayStation, and Xbox.",
-   "content": "In a post that’s since been deleted, Microsoft-owned code and software collaboration site GitHub celebrated the AnyPS5 repo “passing 58k stars” from users on the platform as a result of the launch of GTA 6. GitHub even told followers \"Happy GTA VImas!\" in a tweet that will almost certainly have infurated Rockstar Games, parent company Take-Two, PlayStation, and Xbox. “GTA 6 is finally here, sparking one of the biggest weeks in gaming and open source on GitHub,” the post said, before jumping into celebrating the repo. “Does changing where games run cross a legal line?” the tweet asked. This is insane https://t.co/mwU6VIy1nI — MVG (@ModernVintageG) November 26, 2026 There was also an official video attached to the tweet, which highlighted a post from an AnyPS5 coder, via Kotaku . The post in the video said: “We have 3 days until GTA 6 everyone[…]get your agents or deevs[sic] and work.” While the post could easily be the work of a rogue social media person, the optics aren’t good at all. GTA 6 is only officially available on PS5 and Xbox Series X and S, so both Sony and Microsoft have benefited greatly from the game's record-breaking launch. To see a the Microsoft-owned GitHub post a message to its followers essentially encouraging potential piracy is remarkable. IGN has asked for comment, but GitHub obviously realized its mistake — it deleted the tweet, after all — but how it even got approved in the first place is a mystery until the company comments. Take-Two is currently working to take down various homebrew community efforts from GitHub, as the race to release an unofficial GTA 6 PC port heats up. This follows Cyberleek's alleged released of the executable file for the incomplete GTA 6 Xbox build they reportedly leaked the week prior. There’s even a website tracking the various attempts to recompile, emulate, or port the leaked Xbox Series build to PC. The big question for Take-Two is, can it do anything meaningful to stop a working, playable build of GTA 6 on PC from getting into people's hands? GitHub takedowns can only go so far, as the homebrew scenes uses AI to speed along development. Take-Two stands to make billions of dollars more from the official PC release of GTA 6, so any unofficial version is a significant business risk. In a recent interview with IGN sister site RPS , former Rockstar North technical director Obbe Vermeij said that Rockstar Games may be keen to port GTA 6 to PC as soon as possible , due to the explosion of AI-generated clones and ports. It's also worth noting that there is extra interest in a PC version of GTA 6 because the console versions target 30fps. The PC version, resumably, will run at 60fps or whatever frame rate your rig is capable of . Earlier this month, Strauss Zelnick, the boss of Take-Two, responded to the threat of AI-assisted reverse-engineering and decompilation of games in an interview with IGN. He said he was taking the issue seriously, and insisted that fans will prefer to play GTA 6 officially, with all its bells and whistles as Rockstar intended, over an unofficial PC version. Here’s the exchange: IGN: We've seen hackers using AI to clone games much faster than ever before, even try to jailbreak consoles. And there is some concern about this leading to potentially GTA 6 being made available on PC unofficially or places that you aren't releasing it. I was just wondering how much of a threat this is to your business? And, is there anything meaningful you can do about it? Strauss Zelnick: I don't think it’s a financial matter, in terms of a threat to our business. I do think it’s a creative matter. It's important to everyone, our developers and our consumers alike, to deliver the experience Rockstar envisions. And at the same time, of course, we protect our intellectual property vigilantly. So we are focused on these concerns. We're not in the least cavalier about them. Technology is advancing quickly. And at the same time, I do think that pretty much everyone wants the Rockst",
-   "image": "https://assets-prd.ignimgs.com/2026/11/26/gtavi-21-1795712312400.jpg",
-   "ts": 1795716493.7789922
-  },
-  "bb132cd26f7a": {
-   "url": "https://www.polygon.com/gta-6-best-side-characters/",
-   "source": "Polygon",
-   "title": "Sorry Jason And Lucia, These 5 GTA 6 Side Characters Steal Every Scene They're In",
-   "summary": "Jason and Lucia aren’t GTA 6's only great characters, as these 5 have really endeared themselves to Polygon’s writers",
-   "content": "Although Jason and Lucia are the stars of Grand Theft Auto 6 and amazing characters in their own right, there are lots of side characters who steal the show whenever they show up. From folks critical to the main story path to weirdos you meet if you take the time to stop and chat with someone on the side of the road, GTA 6 constantly introduces wild, memorable characters almost every hour.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/gta-6-brian-heder.jpg",
-   "ts": 1795716495.3484285
-  },
-  "5a5e8e08025f": {
-   "url": "https://www.videogameschronicle.com/news/ubisoft-defends-calling-skull-bones-a-quadruple-a-game-in-lawsuit/",
-   "source": "VGC",
-   "title": "Ubisoft defends calling Skull & Bones a ‘quadruple-A’ game in lawsuit",
-   "summary": "Ubisoft argues that the \"quadruple-A\" comments were just Yves Guillemot's opinion",
-   "content": "Ubisoft argues that the \"quadruple-A\" comments were just Yves Guillemot' Source",
-   "image": "https://www.videogameschronicle.com/files/2020/11/Skull-and-Bones-d.jpg",
-   "ts": 1795719897.2113168
-  },
   "30adb5fc353f": {
    "url": "https://www.eurogamer.net/nioh-ai-qa-game-human-hands",
    "source": "Eurogamer",
@@ -8030,16 +8062,106 @@
    "ts": 1796332954.8084054,
    "msg": 970
   },
-  "dd96e92da675": {
-   "url": "https://www.gematsu.com/2026/12/mouse-p-i-for-hire-dlc-the-invincible-trio-announced",
+  "c400ac14a9ba": {
+   "url": "https://www.gematsu.com/2026/12/wardens-of-avalon-launches-february-9-2027",
    "source": "Gematsu",
-   "title": "MOUSE: P.I. for Hire DLC ‘The Invincible Trio’ announced",
-   "summary": "PlaySide Publishing and developer Fumi Games have announced noir cartoon-inspired first-person shooter MOUSE: P.I. for …",
-   "content": "PlaySide Publishing and developer Fumi Games have announced noir cartoon-inspired first-person shooter MOUSE: P.I. for … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/MOUSE-PI-for-Hire_2026_12-03-26_007.jpg",
-   "ts": 1796332957.6673422,
-   "msg": 971
+   "title": "Wardens of Avalon launches February 9, 2027",
+   "summary": "Wardens of Avalon, a top-down action RPG playable entirely solo or by up to four …",
+   "content": "Wardens of Avalon, a top-down action RPG playable entirely solo or by up to four … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Wardens-Avalon-Date_12-03-26.jpg",
+   "ts": 1796339297.01091,
+   "msg": 979
+  },
+  "29c4cd8ca5fc": {
+   "url": "https://www.gematsu.com/2026/12/maximum-thunderness-launches-january-12-2027",
+   "source": "Gematsu",
+   "title": "Maximum Thunderness launches January 12, 2027",
+   "summary": "Side-scrolling roguelike cooperative action game Maximum Thunderness will launch for PC via Steam on January …",
+   "content": "Side-scrolling roguelike cooperative action game Maximum Thunderness will launch for PC via Steam on January … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Max-Thunder_12-03-26.jpg",
+   "ts": 1796339298.5505934,
+   "msg": 980
+  },
+  "5150fa811730": {
+   "url": "https://www.gematsu.com/2026/12/first-person-narrative-horror-thriller-breathless-announced-for-ps5-xbox-series-and-pc",
+   "source": "Gematsu",
+   "title": "First-person narrative horror thriller Breathless announced for PS5, Xbox Series, and PC",
+   "summary": "SHHHH Studio has announced Breathless, a first-person narrative horror thriller about “fighting for every breath …",
+   "content": "SHHHH Studio has announced Breathless, a first-person narrative horror thriller about “fighting for every breath … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Breathless_2026_12-03-26_006.jpg",
+   "ts": 1796339300.109276,
+   "msg": 981
+  },
+  "3b4c97041c1b": {
+   "url": "https://www.eurogamer.net/roadwarden-spiritual-sequel-roadless-fantasy-rpg",
+   "source": "Eurogamer",
+   "title": "One of the prettiest and deepest retro RPGs in recent years, Roadwarden, is getting a spiritual sequel",
+   "summary": "Roadwarden, one of the best role-playing games we've played in recent years, is getting a spiritual sequel. It's called Roadless and it was announced by developer Moral Anxiety today. Read more",
+   "content": "",
+   "image": "https://assetsio.gnwcdn.com/roadless-key-art.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "ts": 1796339301.6903915,
+   "msg": 982
+  },
+  "4f8573bede39": {
+   "url": "https://www.polygon.com/thief-reign-of-ash-preview/",
+   "source": "Polygon",
+   "title": "Dishonored's Best Replacement Officially Returns as a Slay the Spire Clone",
+   "summary": "Thief: Reign of Ash revives a classic stealth game series as a card-based tactical roguelike rather than an immersive sim",
+   "content": "Some of Thief’s original developers are bringing back the classic stealth series , but not in the way you might expect. Waves All Day’s Thief: Reign of Ash isn’t a first-person immersive sim stealth game, but a turn-based stealth tactics roguelike. It also has shades of Slay the Spire in its use of cards and Wildermyth in how it encourages players to shape the story through their actions.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/embargoed-for-dec-3-thief_roa_keyart_3840-x-2160-1.jpg",
+   "ts": 1796339303.2337735,
+   "msg": 983
+  },
+  "bb6baede8214": {
+   "url": "https://www.gematsu.com/2026/12/match-3-mining-adventure-game-basalt-the-cursed-vein-to-be-published-by-devolver-digital",
+   "source": "Gematsu",
+   "title": "Match-3 mining adventure game Basalt: The Cursed Vein to be published by Devolver Digital",
+   "summary": "Devolver Digital will publish Rubarb-developed match-3 mining adventure game Basalt: The Cursed Vein when it …",
+   "content": "Devolver Digital will publish Rubarb-developed match-3 mining adventure game Basalt: The Cursed Vein when it … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Basalt-The-Cursed-Vein_2026_12-03-26_009.jpg",
+   "ts": 1796339304.7800255,
+   "msg": 984
+  },
+  "ea0f336f3831": {
+   "url": "https://www.gematsu.com/2026/12/studio-ghibli-inspired-monster-hunting-cozy-soulslike-game-apomo-district-to-be-published-by-devolver-digital",
+   "source": "Gematsu",
+   "title": "Studio Ghibli-inspired monster-hunting cozy Soulslike game Apomo District to be published by Devolver Digital",
+   "summary": "Devolver Digital will publish Apomo-developed Studio Ghibli-inspired monster-hunting cozy Soulslike game Basalt: The Cursed Vein …",
+   "content": "Devolver Digital will publish Apomo-developed Studio Ghibli-inspired monster-hunting cozy Soulslike game Basalt: The Cursed Vein … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Apomo-District_2026_12-03-26_011-1.jpg",
+   "ts": 1796339306.3916876,
+   "msg": 985
+  },
+  "6d30ae6ffc97": {
+   "url": "https://www.gematsu.com/2026/12/weird-physics-based-pool-game-snailshock-grand-supreme-tournament-to-be-published-by-devolver-digital",
+   "source": "Gematsu",
+   "title": "‘Weird’ physics-based pool game Snailshock: Grand Supreme Tournament to be published by Devolver Digital",
+   "summary": "Devolver Digital will publish Oroshibu-developed “weird” physics-based pool game Snailshock: Grand Supreme Tournament when it …",
+   "content": "Devolver Digital will publish Oroshibu-developed “weird” physics-based pool game Snailshock: Grand Supreme Tournament when it … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Snailshock-Ann_12-03-26.jpg",
+   "ts": 1796339394.7127128,
+   "msg": 986
+  },
+  "42505e68b5b9": {
+   "url": "https://www.gematsu.com/2026/12/steampunk-kunai-action-platformer-inari-the-seven-daughters-to-be-published-by-devolver-digital",
+   "source": "Gematsu",
+   "title": "Steampunk kunai action platformer INARI: The Seven Daughters to be published by Devolver Digital",
+   "summary": "Devolver Digital will publish 1HP STUDIO-developed steampunk kunai action platformer INARI: The Seven Daughters when …",
+   "content": "Devolver Digital will publish 1HP STUDIO-developed steampunk kunai action platformer INARI: The Seven Daughters when … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/INARI-The-Seven-Daughters_2026_12-03-26_011.jpg",
+   "ts": 1796339396.248346,
+   "msg": 987
+  },
+  "ce74cccbb816": {
+   "url": "https://www.gematsu.com/2026/12/supernatural-ice-skating-adventure-game-north-shore-to-be-published-by-devolver-digital",
+   "source": "Gematsu",
+   "title": "Supernatural ice skating adventure game North Shore to be published by Devolver Digital",
+   "summary": "Devolver Digital will publish Ravine Studios-developed supernatural ice skating adventure game North Shore when it …",
+   "content": "Devolver Digital will publish Ravine Studios-developed supernatural ice skating adventure game North Shore when it … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/North-Shore_2026_12-03-26_009.jpg",
+   "ts": 1796339397.781825,
+   "msg": 988
   }
  },
- "updated_at": "2026-12-03T21:26:33Z"
+ "updated_at": "2026-12-03T23:13:54Z"
 }
