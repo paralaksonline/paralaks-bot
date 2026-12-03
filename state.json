@@ -1,5 +1,5 @@
 {
- "telegram_offset": 990434150,
+ "telegram_offset": 990434151,
  "seen": {
   "4d088d3cc7ff": 1795460673.37676,
   "52aa77fab725": 1795460673.37676,
@@ -901,7 +901,24 @@
   "e5847de112b7": 1796310973.9009633,
   "06061e20f536": 1796310975.6808355,
   "046184c94927": 1796310977.4524515,
-  "eea2027b10b0": 1796310979.1874983
+  "eea2027b10b0": 1796310979.1874983,
+  "c8661ebc2dd9": 1796318455.9781373,
+  "f216bc7a2383": 1796318455.9781373,
+  "2fa5aa958483": 1796318455.9781373,
+  "a8a66fe6229b": 1796318455.9781373,
+  "afc8a7d8b522": 1796318455.9781373,
+  "04351f5c7838": 1796318499.7668114,
+  "ba94f23eb48f": 1796318502.524229,
+  "8a8ace405ebc": 1796318504.2328427,
+  "84da0447e795": 1796318504.2329266,
+  "337534ad422a": 1796318504.2329397,
+  "dc2a6be2b7b2": 1796318504.232949,
+  "688fc09e20e8": 1796318504.2329557,
+  "824a1080c823": 1796318504.232962,
+  "d6085617d60a": 1796318543.2605681,
+  "32c5b1454a4b": 1796318544.9646223,
+  "a6c7e10ba929": 1796318546.5038257,
+  "bb287fbc0878": 1796318546.503918
  },
  "sent": [
   {
@@ -4809,54 +4826,54 @@
    "game": "",
    "event": "epic games store offers free cozy detective game",
    "msg": 937
+  },
+  {
+   "id": "04351f5c7838",
+   "ts": 1796318501.3241067,
+   "source": "VGC",
+   "title": "GTA 6: How to meet the Cool Jet Ski Dog, all rewards",
+   "game": "Grand Theft Auto VI",
+   "event": "gta 6 cool jet ski dog guide",
+   "msg": 938
+  },
+  {
+   "id": "ba94f23eb48f",
+   "ts": 1796318503.0327291,
+   "source": "Polygon",
+   "title": "Marvel’s Iron Man Game Looks Spectacular in First Official Trailer",
+   "game": "Marvel's Iron Man",
+   "event": "marvels iron man first official trailer released",
+   "msg": 939
+  },
+  {
+   "id": "d6085617d60a",
+   "ts": 1796318543.7645051,
+   "source": "Polygon",
+   "title": "Mewgenics Officially Adds 100+ Hours of Gameplay in Free Update",
+   "game": "Mewgenics",
+   "event": "mewgenics free update adds 100 hours gameplay",
+   "msg": 940
+  },
+  {
+   "id": "32c5b1454a4b",
+   "ts": 1796318545.3037374,
+   "source": "Gematsu",
+   "title": "Europa coming to PS5, Xbox Series",
+   "game": "Europa",
+   "event": "europa announced for ps5 xbox series",
+   "msg": 941
+  },
+  {
+   "id": "bb287fbc0878",
+   "ts": 1796318546.8498206,
+   "source": "Gematsu",
+   "title": "Activision acquires Methodical Games to develop next Halo game",
+   "game": "",
+   "event": "activision acquires methodical games for next halo",
+   "msg": 942
   }
  ],
  "pending": {
-  "21e46148c5e3": {
-   "url": "https://www.videogameschronicle.com/features/the-gta-6-spoiler-interview/",
-   "source": "VGC",
-   "title": "The GTA 6 Spoiler Interview Pt. 1: Rockstar on that Chapter 1 twist, cut content, and more",
-   "summary": "Rockstar's Rob Nelson sits down for his most open interview yet",
-   "content": "Rockstar's Rob Nelson sits down for his most open interview yet… Source",
-   "image": "https://www.videogameschronicle.com/files/2026/11/vgc-social-split-template.jpg",
-   "ts": 1795702050.866373
-  },
-  "b3cc3ea8bb5a": {
-   "url": "https://www.eurogamer.net/citizen-sleeper-signet-city-fungalpunk-1980s-rpg",
-   "source": "Eurogamer",
-   "title": "\"I'm betting on the sickos\" - Signet City plans to 'expand the scope of RPGs' by drawing on the success of Citizen Sleeper",
-   "summary": "When I last spoke to Citizen Sleeper creator Gareth Damian Martin, it was on the eve of Citizen Sleeper 2's release . Like its predecessor, the game was a critical hit, cemented Damian Martin's reputation as one of the most successful independent game developers around. But they weren't content. They wanted to do more, to push more, to stretch the idea of what a role-playing video game could be. Read more",
-   "content": "",
-   "image": "https://assetsio.gnwcdn.com/signet-city-no-logo.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "ts": 1795702052.4221342
-  },
-  "4f8dd1b6ed6b": {
-   "url": "https://www.gematsu.com/2026/11/origament-a-paper-adventure-now-available-for-ps5-switch",
-   "source": "Gematsu",
-   "title": "Origament: A Paper Adventure now available for PS5, Switch",
-   "summary": "Platformer adventure game Origament: A Paper Adventure is now available for PlayStation 5 and Switch …",
-   "content": "Platformer adventure game Origament: A Paper Adventure is now available for PlayStation 5 and Switch … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/11/Origament-Console_11-23-26.jpg",
-   "ts": 1795705650.6292875
-  },
-  "7740705183ed": {
-   "url": "https://www.eurogamer.net/gta-6-30-percent-buy-flowers-punch-cats",
-   "source": "Eurogamer",
-   "title": "After playing the game, 30% of polled GTA 6 players want to buy flowers for a loved one, 9% accidentally punched cats",
-   "summary": "A new survey of Grand Theft Auto 6 players has found some particularly interesting results. 30 percent came away from the game with the desire to buy someone special flowers. Nine percent punched cats. Read more",
-   "content": "",
-   "image": "https://assetsio.gnwcdn.com/cat-gta-6.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "ts": 1795705652.201875
-  },
-  "33125f4cecc6": {
-   "url": "https://www.gematsu.com/2026/11/card-based-hacking-adventure-game-hack-95-to-be-published-by-pqube",
-   "source": "Gematsu",
-   "title": "Card-based hacking adventure game Hack ’95 to be published by PQube",
-   "summary": "PQube will publish Village Studio-developed card-based hacking adventure game Hack ’95 when it launches for …",
-   "content": "PQube will publish Village Studio-developed card-based hacking adventure game Hack ’95 when it launches for … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/11/Hack-95_11-26-26.jpg",
-   "ts": 1795705653.7436655
-  },
   "f842ca61b818": {
    "url": "https://www.eurogamer.net/citizen-sleeper-creator-gen-ai-human-made-games-signet-city",
    "source": "Eurogamer",
@@ -7775,7 +7792,47 @@
    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/05/polygon-graphic-free-game-sale-banner-epic-games.jpg",
    "ts": 1796310979.7447488,
    "msg": 937
+  },
+  "04351f5c7838": {
+   "url": "https://www.videogameschronicle.com/guide/gta-6-cool-dog-jet-ski-rewards/",
+   "source": "VGC",
+   "title": "GTA 6: How to meet the Cool Jet Ski Dog, all rewards",
+   "summary": "How to meet the jet ski-riding Cool Dog in Grand Theft Auto 6",
+   "content": "How to meet the jet ski-riding Cool Dog in Grand Theft Auto 6… Source",
+   "image": "https://www.videogameschronicle.com/files/2026/12/GTA-6-How-to-meet-the-Cool-Jetski-Dog-all-rewards-3.jpg",
+   "ts": 1796318501.3241172,
+   "msg": 938
+  },
+  "ba94f23eb48f": {
+   "url": "https://www.polygon.com/marvel-iron-man-game-first-official-trailer-ea-motive/",
+   "source": "Polygon",
+   "title": "Marvel’s Iron Man Game Looks Spectacular in First Official Trailer",
+   "summary": "Marvel's Iron Man received its first official trailer today. The game looks incredible ahead of its 2027 release.",
+   "content": "Though you won't see him in this month's Avengers: Doomsday (as far as we know), Marvel 's Iron Man won't be out of the spotlight for long. On Thursday, Motive Studio, EA, and Marvel Games shared the first official trailer for Marvel's Iron Man , due out in 2027.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/marvel-s-iron-man-screenshot-invincible-protrait.jpg",
+   "ts": 1796318503.032733,
+   "msg": 939
+  },
+  "d6085617d60a": {
+   "url": "https://www.polygon.com/mewgenics-100-hours-free-update-quickplay-mode/",
+   "source": "Polygon",
+   "title": "Mewgenics Officially Adds 100+ Hours of Gameplay in Free Update",
+   "summary": "Mewgenics is getting a massive free update that apparently adds 100+ hours of gameplay.",
+   "content": "Completing the tactics roguelike Mewgenics takes between 85 and 285 hours, according to the site HowLongToBeat . That's a lot of cat-based violence , but the game is getting even bigger. Developer Edmund McMillen just posted a trailer for the game’s free “Butch Jobs” update, and it's packed with additions that seem to further flesh out the game.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/mewgenics-butch-update.jpg",
+   "ts": 1796318543.764508,
+   "msg": 940
+  },
+  "32c5b1454a4b": {
+   "url": "https://www.gematsu.com/2026/12/europa-coming-to-ps5-xbox-series",
+   "source": "Gematsu",
+   "title": "Europa coming to PS5, Xbox Series",
+   "summary": "Publishers Future Friends Games and Seashell Studio, and developer Helder Pinto will release adventure game …",
+   "content": "Publishers Future Friends Games and Seashell Studio, and developer Helder Pinto will release adventure game … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Europa_12-03-26.jpg",
+   "ts": 1796318545.3037403,
+   "msg": 941
   }
  },
- "updated_at": "2026-12-03T15:20:16Z"
+ "updated_at": "2026-12-03T17:26:26Z"
 }
