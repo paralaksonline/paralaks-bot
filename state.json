@@ -857,7 +857,15 @@
   "8481c12f02cc": 1796250716.777944,
   "6acf1e4b8bbf": 1796258190.1443827,
   "b7261c4f7840": 1796258190.1444354,
-  "3743d4368d64": 1796258191.8784664
+  "3743d4368d64": 1796258191.8784664,
+  "d6d49df58d65": 1796267470.290637,
+  "ba9b9d379e98": 1796267529.9569972,
+  "77884f130cbf": 1796267531.5144482,
+  "571bf84c3e44": 1796267533.121223,
+  "f87a6fbb8d03": 1796267534.6674502,
+  "361ad7de3ba7": 1796267536.1914861,
+  "f1960f423d09": 1796267538.4811459,
+  "7d77beb0e8aa": 1796267540.0724506
  },
  "sent": [
   {
@@ -4504,72 +4512,72 @@
    "game": "Grand Theft Auto VI",
    "event": "turtle beach gta 6 scavenger hunt 25k prize",
    "msg": 908
+  },
+  {
+   "id": "ba9b9d379e98",
+   "ts": 1796267530.314326,
+   "source": "IGN",
+   "title": "‘It Felt Like a Gut Punch’ — Former id Software Devs Say Devastating Xbox Layoffs Were Completely Unexpected Due to Team’s Small Size",
+   "game": "",
+   "event": "former id software devs comment on xbox layoffs",
+   "msg": 909
+  },
+  {
+   "id": "77884f130cbf",
+   "ts": 1796267531.921082,
+   "source": "IGN",
+   "title": "Rockstar Games Considered a Third Protagonist for GTA 6, and Fans Have Apparently Discovered References to It",
+   "game": "Grand Theft Auto VI",
+   "event": "rockstar considered third protagonist for gta 6",
+   "msg": 910
+  },
+  {
+   "id": "571bf84c3e44",
+   "ts": 1796267533.467331,
+   "source": "VGC",
+   "title": "GTA 6 Janjak’s Garage safe code: How to find and open the safe",
+   "game": "Grand Theft Auto VI",
+   "event": "gta 6 janjaks garage safe code guide",
+   "msg": 911
+  },
+  {
+   "id": "f87a6fbb8d03",
+   "ts": 1796267534.9913669,
+   "source": "VGC",
+   "title": "GTA 6 Nova Auto Junkyard safe code: How to find and open the safe",
+   "game": "Grand Theft Auto VI",
+   "event": "gta 6 nova auto junkyard safe code guide",
+   "msg": 912
+  },
+  {
+   "id": "361ad7de3ba7",
+   "ts": 1796267537.28104,
+   "source": "Polygon",
+   "title": "PowerWash Simulator 2 Deserves a Place in the Cozy Gaming Hall of Fame",
+   "game": "PowerWash Simulator 2",
+   "event": "powerwash simulator 2 cozy gaming feature review",
+   "msg": 913
+  },
+  {
+   "id": "f1960f423d09",
+   "ts": 1796267538.8723354,
+   "source": "Gematsu",
+   "title": "Funghi Days launches April 22, 2027 for Switch 2",
+   "game": "Funghi Days",
+   "event": "funghi days release date announced switch 2",
+   "msg": 914
+  },
+  {
+   "id": "7d77beb0e8aa",
+   "ts": 1796267540.4027789,
+   "source": "Gematsu",
+   "title": "Kuro Games announces multiplayer action game Burn Nor Blaze",
+   "game": "Burn Nor Blaze",
+   "event": "kuro games announces burn nor blaze",
+   "msg": 915
   }
  ],
  "pending": {
-  "9dc9578e04b2": {
-   "url": "https://www.polygon.com/gta-6-soft-lock-bug-chapter-3-game-breaking/",
-   "source": "Polygon",
-   "title": "GTA 6 Players Are Running Into a Game-Breaking Bug",
-   "summary": "GTA 6 players are running into a game-breaking bug that makes it impossible to progress the story.",
-   "content": "Grand Theft Auto 6 ’s Leonida is full of dangers: murderous wildlife, over-eager cops, unhinged backwoods drug dealers, terrible drivers, and much more. However, all these threats pale in comparison to a particularly deadly foe. GTA 6 has a game-breaking soft lock bug that makes it impossible to progress.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/gta-6-release-time-header.jpg",
-   "ts": 1795633204.0432937
-  },
-  "f4a11fe42ac8": {
-   "url": "https://www.ign.com/articles/one-of-gta-6s-best-features-was-actually-planned-for-gta-vice-city-reveals-ex-rockstar-dev",
-   "source": "IGN",
-   "title": "One of GTA 6's Best Features Was Actually Planned for GTA: Vice City, Reveals Ex-Rockstar Dev",
-   "summary": "GTA 6's headphones mechanic was originally planned to be included in the original GTA: Vice City, according to a former Rockstar Games employee.",
-   "content": "GTA 6's headphones mechanic was originally planned to be included in the original GTA: Vice City, according to a former Rockstar Games employee. Ex-Rockstar Games dev Obbe Vermeji revealed that the headphones feature was cut from GTA: Vice City due to a technical reason, and they had even created an icon for it. It's unclear what the technical reason was, but Vice City's version likely would've come in the form of a Walkman or cassette player, given it was set in the 80s. GTA 6's version, however, comes with a smartphone and a pair of AirPods. The feature is pretty incredible, because you can listen to music and podcasts wherever you go. You no longer have to sit in the car to finish a song; you can just get out, put your headphones in, and turn on the radio station you were just listening to. And when combined with combat encounters, it can have some thrilling results. Last night, In the Air Tonight came on as I approached a gang hideout, creating an incredibly cinematic moment for me. This is the best game ever made dude https://t.co/AFR2jmo0fF — Cade Onder (@Cade_Onder) November 25, 2026 It doesn't always have to lead to some epic moment, though. It's great for working out in-game, learning about the world and lore of GTA via podcasts and talk shows, and much more. A lot of effort has been packed into creating GTA 6's in-game media, and the headphones allow you to make full use of it. The only downside is that you can't make any kind of custom playlists. Presumably, this is because Rockstar wants players to organically discover music from the radio stations instead of curating the songs they already know and love. The option would be nice, but personally, there are so many great songs I may have never heard if GTA's radio stations didn't expose me to them. Maybe a future update or the inevitable online mode will include a playlist option, but it could be a while before we see such a thing. Just getting started in GTA 6 or wondering what to do next? Check out the Official Grand Theft Auto 6 guide right here on IGN. If you're still getting your bearings, discover GTA's new systems with the Beginner's Guide - 67 Tips and Tricks , or get all the details on the first chapters with the Chapter 1 Guide and Tips , Chapter 2 Guide and Tips , and Chapter 3 Guide and Tips . If you're already driving all around Leonida and want to know everything there is to find and do, see the Leonida interactive map .",
-   "image": "https://assets-prd.ignimgs.com/2026/11/25/gta-6-lucia-airpods-1795627820907.jpg",
-   "ts": 1795636051.5220442
-  },
-  "309f1af7545c": {
-   "url": "https://www.eurogamer.net/hideki-kamiya-konami-truly-insane-castlevania",
-   "source": "Eurogamer",
-   "title": "Original Devil May Cry and Bayonetta director Hideki Kamiya really wants Konami to let him make a \"truly insane\" Castlevania game",
-   "summary": "Action game maestro Hideki Kamiya really wants to make a new Castlevania game with publisher Konami. Read more",
-   "content": "",
-   "image": "https://assetsio.gnwcdn.com/0608_01.png?width=690&quality=85&format=jpg&auto=webp",
-   "ts": 1795636053.0628579
-  },
-  "9357c63fd7bb": {
-   "url": "https://www.gematsu.com/2026/11/incremental-mining-and-blacksmithing-game-mello-omega-announced-for-pc",
-   "source": "Gematsu",
-   "title": "Incremental mining and blacksmithing game Mello & Omega announced for PC",
-   "summary": "Banchou Tactics and Neko Odyssey developer Secret Character has announced Mello & Omega, an incremental …",
-   "content": "Banchou Tactics and Neko Odyssey developer Secret Character has announced Mello & Omega, an incremental … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/11/Mello-Omega-Ann_11-25-26.jpg",
-   "ts": 1795636054.62083
-  },
-  "72a06e4e18f9": {
-   "url": "https://www.polygon.com/gta-6-standout-vehicles-key-lento-locations-list-grand-theft-auto/",
-   "source": "Polygon",
-   "title": "All Key Lento standout vehicles in GTA 6",
-   "summary": "Standout vehicles are one of the many collectibles in GTA 6. Here's where to find every one in Key Lento.",
-   "content": "There are 12 standout vehicles in Key Lento in Grand Theft Auto 6 , ranging from an incredibly festive boat to a pizza delivery car, and finding them all is essential if you want to 100% complete the game. GTA 6 has 280 standout vehicles to find in total, and some of them are very tough to find, so we're here to help.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/gta-6-standout-vehicles-key-lento-header.jpg",
-   "ts": 1795636056.1520433
-  },
-  "38dcc8e44b5e": {
-   "url": "https://www.videogameschronicle.com/news/ubisoft-is-reportedly-requiring-developers-to-justify-not-using-generative-ai/",
-   "source": "VGC",
-   "title": "Ubisoft is reportedly requiring developers to justify not using generative AI",
-   "summary": "Ubisoft reportedly wants all projects to use generative AI",
-   "content": "Ubisoft reportedly wants all projects to use generative AI… Source",
-   "image": "https://www.videogameschronicle.com/files/2026/01/Untitled-1_Gl6tynN.jpg",
-   "ts": 1795636057.735705
-  },
-  "4e08b6a3ec37": {
-   "url": "https://www.polygon.com/fortnite-pirate-shop-access-token-cheaters-crack-down/",
-   "source": "Polygon",
-   "title": "Fortnite Cracks Down on Pirate Shop Token Cheaters and Teammates",
-   "summary": "Epic Games is bringing cheaters to justice, as more and more players turn to illegitimate methods to get Fortnite's Pirate Shop Access token.",
-   "content": "With just over a week before Fortnite Treasure Hunters comes to an end, desperation has set in, as players begin to lose hope of finding the Pirate Shop Access token. This is the most coveted item in Fortnite history because it grants up to 28 days of free Item Shop cosmetics.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/one-piece-luffy-and-zoro.jpg",
-   "ts": 1795639186.398183
-  },
   "ed24b65e2ed0": {
    "url": "https://www.videogameschronicle.com/news/no-one-gets-left-behind-cdpr-says-the-witcher-4-will-launch-on-xbox-day-one-despite-sony-agreement/",
    "source": "VGC",
@@ -7441,7 +7449,77 @@
    "image": "https://assets-prd.ignimgs.com/2026/11/17/gta-6-spekulationen-beziehungssystem-1794933650291.jpg",
    "ts": 1796258192.4169376,
    "msg": 908
+  },
+  "ba9b9d379e98": {
+   "url": "https://www.ign.com/articles/it-felt-like-a-gut-punch-former-id-software-devs-say-devastating-xbox-layoffs-were-completely-unexpected-due-to-teams-small-size",
+   "source": "IGN",
+   "title": "‘It Felt Like a Gut Punch’ — Former id Software Devs Say Devastating Xbox Layoffs Were Completely Unexpected Due to Team’s Small Size",
+   "summary": "Former staff at id Software who were laid off as part of Xbox’s massive internal restructuring efforts spoke out about the experience, recalling how unexpected it was due to the team’s already small size at the time.",
+   "content": "Former staff at id Software who were laid off this summer as part of Xbox’s massive internal restructuring efforts spoke out about the experience, recalling how unexpected it was due to the team’s already small size at the time. Id Software is the developer behind iconic gaming franchises like Doom, Quake, and Wolfenstein. They run a small but tight ship, which is now even smaller after Xbox axed 136 of its employees in July 2026. While it was well-known at the time that this was a major blow to the studio, former staff at the company are revealing just how gnarly things really were behind the scenes. Several developers who were laid off by Xbox described it as a completely unexpected turn of events, as told in a Youtube video uploaded by the team’s new company, Hidden Horses, on November 10. Jeffrey Listman, a former UI programmer at id Software, recalled a meeting with a large chunk of essential staff members, saying he believed everyone invited to the call would be “safe.” “I was wrong,” he said. “That was the bad meeting.” Other staff members described it like a “gut punch,” with one saying it was “emotionally, the worst day of my life.” In a November 30 interview with FRVR , id Studio co-founders Andrew Willis and Dustin Land admitted that they knew layoffs were coming — they just didn’t know how devastating they would be. “People were nervous after the previous year’s layoffs and just how poorly things had been going,” Land told the outlet. “We knew something was coming. But we thought it would’ve been ten people, max, which would’ve been bad, but it was just shocking. It really did take like two weeks for people to get over what exactly happened.” Willis described a sense of security prior to the layoffs, saying id “has this historical and cultural legacy in the video game world.” On top of that, the studio was deep in the trenches making a DLC expansion for the newest Doom game at the time, leading employees to assume that they'd be protected from redundancy. “We put out AAA level products but a team of just 100-plus and shy of 200 is not huge compared to the thousand-people armies that Call of Duty and other titles in the similar space,” he said. “We always punched above our weight, but at the end, I guess it wasn’t enough.” Following news of the layoffs, id Software claimed that it was back at its size from the days of Doom 2016. Land claims that executive producer Marty Stratton had intentionally kept the team lean to help fend off layoffs, since there would be no room to make cuts. “We had IdTech, so all the engineers are working on the next version of the engine and the tools already,” Land revealed. “So it’s not like people were just sitting around…. [Stratton] didn’t want for us to be a target for typical layoff rounds because look at our roster, there’s nowhere to cut. He was very proud of that for years. So, there again, it just comes back to, it didn’t make sense for people.” Some of these affected developers have now formed a new game studio called Hidden Horses, which is hard at work on a game called Danger Pay. It’s described as a “single-player FPS based on a deadly gameshow with high-octane action, slick optimization, and arena style combat,” and it’s got a Kickstarter page that will open up for fans to contribute to at an as-yet unrevealed date.",
+   "image": "https://assets-prd.ignimgs.com/2025/03/26/doomthedarkages-interview-blogroll-1742952635312.jpg",
+   "ts": 1796267530.3143308,
+   "msg": 909
+  },
+  "77884f130cbf": {
+   "url": "https://www.ign.com/articles/rockstar-games-considered-a-third-protagonist-for-gta-6-and-fans-have-apparently-discovered-references-to-it",
+   "source": "IGN",
+   "title": "Rockstar Games Considered a Third Protagonist for GTA 6, and Fans Have Apparently Discovered References to It",
+   "summary": "Rockstar Games has confirmed that it considered a third protagonist for GTA 6, and players may have even found some references to the unknown character.",
+   "content": "Rockstar Games has confirmed that it considered a third protagonist for GTA 6 , and players may have even found some references to this unknown character. Rockstar Games loves the idea of multiple protagonists. GTA 4 really began to show the studio's interest in this idea by having three protagonists across the base game and its two DLCs. All of their stories stood on their own, but intersected at key points to give them a connection. GTA 5 took this a bit further by having three characters that players could freely swapped between, all of whom were part of one big story. And of course, both Red Dead Redemption games change protagonists in the epilogue. Depending on who you ask, GTA 6 is the best version of this concept so far. The two protagonists are a couple, after all, meaning they're far more intertwined than the likes of Michael, Franklin, and Trevor. Although they have their own storylines, they are a consistent unit and the player can influence their relationship. As it turns out, though, Rockstar actually considered a third protagonist for GTA 6. When speaking with Slant Magazine , Rockstar North co-studio head Rob Nelson revealed that the studio had a third protagonist in mind. They also contemplated a story where you just play as one person, like the older GTA games, but eventually felt like a couple was a strong idea. “We started thinking of doing three protagonists again, who lived connected but separate lives,\" he said. \"That eventually became, ‘Okay, but what if we went back to only one protagonist?’ That became, ‘What if we had a couple?’ And that was the a-ha moment. We had an angle, we could make it believable, and then the question became, ‘Can we make a love story work in Grand Theft Auto?’\" So, it sounds like this wasn't Jason, Lucia, and a mysterious third person. It was an entirely different set of characters, and as Nelson notes, they would've had separate lives that were united by... something. A previous version of GTA 6 was also reportedly expected to have players trafficking drugs between Vice City and South America, so it's entirely possible that the three-protagonist story would've centered more around those ideas. Over on the GTA Forums, a user known as HeySlickThatsMe claimed that they discovered texture files for this supposed third protagonist. They noted that the character had two different faces, one younger and the other older, which may suggest the game would've taken place over an extended period of time or had flashbacks. They went on to note that he would've sported a blue Hawaiian shirt, as well. Not much else is known about this character, so we can't decipher much about them, but obviously the choice of clothing may lead some to speculate this is Tommy Vercetti. However, it's worth noting that the GTA PS2 games are set in a different universe (but Rockstar has tinkered with the continuity, so nothing is sacred or precious in that regard). We may never know who the third protagonist was, or what the other story was. But it's interesting to see how a game as expansive as this evolved over the course of its prolonged development. Although Jason and Lucia have been met with some mixed reception online, GTA 6 itself is shattering records and will go down as one of the biggest successes in entertainment history. Just getting started in GTA 6 or wondering what to do next? Check out the Official Grand Theft Auto 6 guide right here on IGN. If you're still getting your bearings, discover GTA's new systems with the Beginner's Guide - 67 Tips and Tricks , or get all the details on the first chapters with the Chapter 1 Guide and Tips , Chapter 2 Guide and Tips , and Chapter 3 Guide and Tips . If you're already driving all around Leonida and want to know everything there is to find and do, see the Leonida interactive map .",
+   "image": "https://assets-prd.ignimgs.com/2026/12/03/hybgs05wyaaefo7-1796257537251.jpeg",
+   "ts": 1796267531.921087,
+   "msg": 910
+  },
+  "571bf84c3e44": {
+   "url": "https://www.videogameschronicle.com/guide/gta-6-janjaks-garage-safe-code/",
+   "source": "VGC",
+   "title": "GTA 6 Janjak’s Garage safe code: How to find and open the safe",
+   "summary": "Open the Janjak's Garage safe with this guide",
+   "content": "Open the Janjak's Garage safe with this guide… Source",
+   "image": "https://www.videogameschronicle.com/files/2026/12/gta-6-janjaks-garage-safe-code-1.jpg",
+   "ts": 1796267533.4673345,
+   "msg": 911
+  },
+  "f87a6fbb8d03": {
+   "url": "https://www.videogameschronicle.com/guide/gta-6-nova-auto-junkyard-safe-code/",
+   "source": "VGC",
+   "title": "GTA 6 Nova Auto Junkyard safe code: How to find and open the safe",
+   "summary": "Open the Nova Auto Junkyard safe with this guide",
+   "content": "Open the Nova Auto Junkyard safe with this guide… Source",
+   "image": "https://www.videogameschronicle.com/files/2026/12/gta-6-nova-auto-junkyard-safe-code-1.jpg",
+   "ts": 1796267534.991371,
+   "msg": 912
+  },
+  "361ad7de3ba7": {
+   "url": "https://www.polygon.com/powerwash-simulator-2-cozy-games-no-farming-combat/",
+   "source": "Polygon",
+   "title": "PowerWash Simulator 2 Deserves a Place in the Cozy Gaming Hall of Fame",
+   "summary": "PowerWash Simulator 2 skips farming, combat, and big drama, and still ranks among the coziest games around",
+   "content": "A text message buzzes while you're halfway up the scaffolding. Your cats — Ulysses, Bubbles, and Squeak — nap on the seats below. You can hear them purring. You ignore the text and turn back to your work: Foam slides down the wall in a thick white sheet, the hose rinses it away in one satisfying pass, and the muck on the roof gives way to individual leaves while water beads and streams across every surface. You hear a faint ding . You’ve scrubbed another patch clean, and unearthed a new small clue about the cute but dusty town of Muckingham. There’s much to consider. But equally importantly, there’s more grime to attack. Back to work you go, as the hours pleasantly slip on by.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/10/powerwash-simulator-2-dirty-dj-booth.png",
+   "ts": 1796267537.2810438,
+   "msg": 913
+  },
+  "f1960f423d09": {
+   "url": "https://www.gematsu.com/2026/12/funghi-days-launches-april-22-2027-for-switch-2",
+   "source": "Gematsu",
+   "title": "Funghi Days launches April 22, 2027 for Switch 2",
+   "summary": "Funghi Days, the newly announced console game celebrating the 15th anniversary of the Nameko / …",
+   "content": "Funghi Days, the newly announced console game celebrating the 15th anniversary of the Nameko / Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Funghi-Days-Date_12-02-26.jpg",
+   "ts": 1796267538.872339,
+   "msg": 914
+  },
+  "7d77beb0e8aa": {
+   "url": "https://www.gematsu.com/2026/12/kuro-games-announces-multiplayer-action-game-burn-nor-blaze",
+   "source": "Gematsu",
+   "title": "Kuro Games announces multiplayer action game Burn Nor Blaze",
+   "summary": "Wuthering Waves developer Kuro Games has announced Burn Nor Blaze, its first internally developed multiplayer …",
+   "content": "Wuthering Waves developer Kuro Games has announced Burn Nor Blaze, its first internally developed multiplayer … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Burn-Nor-Blaze-Ann_12-02-26.jpg",
+   "ts": 1796267540.402783,
+   "msg": 915
   }
  },
- "updated_at": "2026-12-03T00:40:29Z"
+ "updated_at": "2026-12-03T03:16:16Z"
 }
