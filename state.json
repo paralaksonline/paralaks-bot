@@ -869,7 +869,21 @@
   "31f61c1a766c": 1796276049.1812189,
   "d2118b8f1b2a": 1796293963.120129,
   "2ed76e8281fa": 1796294097.5450597,
-  "d9e5d4b30cae": 1796294097.5450888
+  "d9e5d4b30cae": 1796294097.5450888,
+  "9063d821df2f": 1796302505.8683972,
+  "f902a8174b1e": 1796302505.8683972,
+  "71c8927c0b1a": 1796302548.8592708,
+  "b977f57d3763": 1796302550.5329626,
+  "affa7a2b349b": 1796302552.221456,
+  "ce184e5bb2ab": 1796302553.965323,
+  "699364265d07": 1796302555.781178,
+  "d2cf64f84cbe": 1796302557.4799054,
+  "7e30c3322f67": 1796302559.1614344,
+  "c013e0126b4a": 1796302559.1615422,
+  "4301fc570448": 1796302772.4792025,
+  "ffb09a3cce44": 1796302774.177317,
+  "15a9b5475e1c": 1796302775.860023,
+  "681347768ad4": 1796302775.860113
  },
  "sent": [
   {
@@ -4597,90 +4611,90 @@
    "game": "Game Informer",
    "event": "gamestop is selling game informer vault items",
    "msg": 917
+  },
+  {
+   "id": "71c8927c0b1a",
+   "ts": 1796302549.3328364,
+   "source": "IGN",
+   "title": "GTA 6 Players Want More Things to Spend Money on, but What They Really Want Is a Totally Different Game",
+   "game": "Grand Theft Auto VI",
+   "event": "gta 6 players discuss in game economy and money",
+   "msg": 918
+  },
+  {
+   "id": "b977f57d3763",
+   "ts": 1796302551.0213585,
+   "source": "Gematsu",
+   "title": "PlayStation Partner Awards 2026 Japan Asia winners announced",
+   "game": "",
+   "event": "playstation partner awards 2026 japan asia winners announced",
+   "msg": 919
+  },
+  {
+   "id": "affa7a2b349b",
+   "ts": 1796302552.765204,
+   "source": "IGN",
+   "title": "Yet Another PS5 System Software Update Goes Live as Sony's War on Jailbreaks Continues",
+   "game": "PlayStation 5",
+   "event": "ps5 system software update 14 40 released",
+   "msg": 920
+  },
+  {
+   "id": "ce184e5bb2ab",
+   "ts": 1796302554.5810573,
+   "source": "Gematsu",
+   "title": "Fate/EXTRA Record characters trailer – Leo Faction",
+   "game": "Fate/EXTRA Record",
+   "event": "fate extra record leo faction characters trailer released",
+   "msg": 921
+  },
+  {
+   "id": "699364265d07",
+   "ts": 1796302556.2797983,
+   "source": "IGN",
+   "title": "New Call of Duty: Modern Warfare 4 Map is Just a Single Hallway of Quick-Scope Death",
+   "game": "Call of Duty: Modern Warfare 4",
+   "event": "call of duty modern warfare 4 gets tiny maps",
+   "msg": 922
+  },
+  {
+   "id": "d2cf64f84cbe",
+   "ts": 1796302557.9613025,
+   "source": "VGC",
+   "title": "83% of Steam games released last month failed to hit 10 concurrent players, analysis finds",
+   "game": "",
+   "event": "most steam games fail to reach ten concurrent players",
+   "msg": 923
+  },
+  {
+   "id": "c013e0126b4a",
+   "ts": 1796302559.6508124,
+   "source": "Eurogamer",
+   "title": "Rockstar employees reportedly \"spooked\" by fears their GTA 6 bonuses could be impacted by voting to recognise union",
+   "game": "Grand Theft Auto VI",
+   "event": "rockstar employees spooked over gta 6 bonuses and union vote",
+   "msg": 924
+  },
+  {
+   "id": "4301fc570448",
+   "ts": 1796302772.9771798,
+   "source": "Eurogamer",
+   "title": "Xbox cracks down on Achievement stacking, implementing changes to prevent duplicated shovelware games being used to boost Gamerscore",
+   "game": "",
+   "event": "microsoft cracks down on achievement stacking on xbox",
+   "msg": 925
+  },
+  {
+   "id": "ffb09a3cce44",
+   "ts": 1796302774.6598907,
+   "source": "Eurogamer",
+   "title": "Love and destruction in Vice City: the captivating dynamic at the heart of GTA 6",
+   "game": "Grand Theft Auto 6",
+   "event": "gta 6 dynamic between destruction and creation in vice city",
+   "msg": 926
   }
  ],
  "pending": {
-  "59446fc27a7b": {
-   "url": "https://www.ign.com/articles/gta-6-animation-director-reveals-rockstar-made-3-animations-for-each-item-interaction",
-   "source": "IGN",
-   "title": "GTA 6 Animation Director Reveals Rockstar Made 3 Animations for Each Item Interaction",
-   "summary": "Mike Jones, the director of gameplay animation for GTA 6, revealed that the team at Rockstar created three separate animations for each item interaction in the game.",
-   "content": "Mike Jones, the director of gameplay animation for GTA 6, revealed that the team at Rockstar created three separate animations for each item interaction in the game. If you’ve been playing GTA 6 at all, you’ve probably picked up on the fact that characters can now hold an item in each hand. This has made for some especially funny clips on social media, where users have wasted no time making Jason recreate the ‘six-seven’ meme while holding various objects. This is a big change from previous Rockstar games; in titles like GTA 5 and Red Dead Redemption 2 , players could only carry one thing at a time, though you could dual wield certain guns in GTA: San Andreas. (You could also hold longarms at your side while shooting a pistol in RDR 2 and Max Payne 3 .) Now, you can hold a sandwich in one hand and a drink in the other — or a bag and a gun, if you’re sticking up a pawn shop, for instance. This isn’t just an aesthetic feature, either, as it serves the important function of letting players take care of two tasks at once, making robberies or transporting items a bit smoother. Players have praised GTA 6 for its jaw-dropping attention to detail, and this particular tidbit wasn’t lost on them. A thread on Bluesky discussing the feature caught the attention of Mike Jones, the director of gameplay on Rockstar’s latest title, who revealed the extent of the studio’s efforts in making sure every single item interaction had a single-handed, two-handed, and hands-free animations. “FYI, we made three versions for all item interactions; one if both hands are free, one if just your right hand is free and again for the left,” he wrote . “It was a massive pain, but once you knew every interaction could ‘cope,’ it made the game logic much easier. That was then sometimes replicated for crouch, too…” That being said, the devs at Rockstar aren’t superheroes, and they had to cut corners somewhere during development. Jones admitted this fact in response to another comment in this thread, where a user wrote, “Honestly, the level of polish is so absurd that when I see how cheated the ‘putting gas in the car’ sequence is, I'm like, relieved. ‘Oh, okay, they're human, they bleed.’ You all did SO well.” “Thanks, everyone would really appreciate your comments! And yes, shortcuts were definitely made, too,” Jones replied. GTA 6 is a game like no other. Its world is so massive and detailed that some players are avoiding progressing the story in favor of chilling out in Key Lento and diving for treasure, fishing with Cal, and playing billiards at the Rusty Anchor. And we can’t blame them; there’s tons of stuff to do, even in Chapter 1. Just getting started in GTA 6 or wondering what to do next? Check out the Official Grand Theft Auto 6 guide right here on IGN. If you're still getting your bearings, discover GTA's new systems with the Beginner's Guide - 67 Tips and Tricks , or get all the details on the first chapters with the Chapter 1 Guide and Tips , Chapter 2 Guide and Tips , and Chapter 3 Guide and Tips . If you're already driving all around Leonida and want to know everything there is to find and do, see the Leonida interactive map .",
-   "image": "https://assets-prd.ignimgs.com/2026/11/25/gta-6-item-animations-1795640541926.jpg",
-   "ts": 1795646025.4614472
-  },
-  "29aa884c0149": {
-   "url": "https://www.polygon.com/gta-6-peewees-billboard-location-challenge-waink/",
-   "source": "Polygon",
-   "title": "All Peewees Billboard locations in GTA 6",
-   "summary": "Peewees Billboards will lead you to a grand prize in GTA 6. Here's where you can find them all, how to solve the puzzle, and how to claim the reward.",
-   "content": "Peewees Billboards are one of the many scannable WAiNK collectibles in Grand Theft Auto 6 , but they're also part of the Mr. Enigma X Peewees scavenger hunt. Mr. Enigma, a play on Dr. Pepper, and the Peewees, a play on Popeyes, have teamed up to create a challenge where you must find four Peewees billboards, and you'll earn a valuable reward.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/peewees-billboard_gta6.jpg",
-   "ts": 1795646027.2173893
-  },
-  "9011affd8b5a": {
-   "url": "https://www.polygon.com/exoprimal-capcom-shutting-down-2027/",
-   "source": "Polygon",
-   "title": "Capcom Is Officially Killing Its 'Jurassic World Meets Overwatch' Shooter",
-   "summary": "Exoprimal, the not-Dino Crisis multiplayer shooter, is officially shutting down in 2027, four years after is PlayStation, Xbox, and PC launch.",
-   "content": "Four years after the game's launch , Capcom is officially shutting down Exoprimal , the company's 5v5 action game about a futuristic dinosaur crisis. Capcom announced Tuesday that service for Exoprimal will be discontinued in September 2027 — meaning that Exoprimal will no longer be playable — and that the game will no longer be sold starting in March 2027.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/ss_e86abd66a1098f48451d0659216b16c2a75f1b84-1920x1080.jpg",
-   "ts": 1795646028.991714
-  },
-  "99e215e677f9": {
-   "url": "https://www.ign.com/articles/spotify-reveals-massive-spike-in-streams-for-music-featured-in-gta-6",
-   "source": "IGN",
-   "title": "Spotify Reveals Massive Spike in Streams for Music Featured in GTA 6",
-   "summary": "Spotify has released new data that shows huge spikes in streams for music featured in GTA 6, including a Carly Rae Jepsen song from over a decade ago.",
-   "content": "Spotify has released new data that shows huge spikes in streams for music featured in GTA 6 , including a Carly Rae Jepsen song from over a decade ago. In an email sent to IGN, Spotify revealed that the GTA 6 hype is inspiring listeners to add tons of music from the game to their playlists. In addition to hype for the original music created specifically for the game, such as Justice's Flower in a Hurricane, Carly Rae Jepsen's 2015 song Run Away With Me saw a 940% increase in streams following the game's release. The song plays during a pivotal moment in GTA 6's first chapter and is arguably one of the best sections in the game. Additionally, fans are listening to the official GTA 6 playlist en masse and are actively searching for things related to the game. You can view the full breakdown courtesy of Spotify below. Following the release of GTA 6, streams of Carly Rae Jepsen's “Run Away With Me” spiked on Nov. 24, increasing by 940% in the U.S. and 1,255% in Canada compared to its average streams. On Nov. 23, “Flower In A Hurricane” by Justice, Tame Impala, SZA and King Gizzard & the Lizard Wizard hit number 1 on BOTH Spotify’s Daily Top Songs charts globally and in the U.S. Streams of The Official Grand Theft Auto Playlist surged week over week, rising 275% globally and 355% in the U.S. (on Nov. 19 as compared to Nov. 12). GTA had fans searching for more. Searches containing “GTA,” “GTA6/VI” or “Grand Theft Auto” surged about 510% globally and 600% in the U.S. compared with the week prior (Nov. 19 vs. Nov. 12). GTA 6 has been shattering all kinds of records and setting new trends. The game had the biggest launch in the history of PlayStation and sold nearly $4 billion worth of copies in its first 24 hours , making it the highest-grossing entertainment launch of all time by a significant margin. The game has also set viewership records on platforms like Twitch , led to a massive increase in internet traffic , and so much more. It's a massive cultural moment that's likely not going to end anytime soon. Not only will this game likely get bigger, but it also has more big events on the horizon. It's also expected to release on PC early next year, and an online mode is also heavily speculated to come in the future. Just getting started in GTA 6 or wondering what to do next? Check out the Official Grand Theft Auto 6 guide right here on IGN. If you're still getting your bearings, discover GTA's new systems with the Beginner's Guide - 67 Tips and Tricks , or get all the details on the first chapters with the Chapter 1 Guide and Tips , Chapter 2 Guide and Tips , and Chapter 3 Guide and Tips . If you're already driving all around Leonida and want to know everything there is to find and do, see the Leonida interactive map .",
-   "image": "https://assets-prd.ignimgs.com/2026/11/25/eb1fd55d-3234-4275-bf63-9d4b3c91e9d7-1795648223400.png",
-   "ts": 1795657480.9150677
-  },
-  "4271e6207dc9": {
-   "url": "https://www.gematsu.com/2026/11/xenoblade-chronicles-3-nintendo-switch-2-edition-overview-trailer",
-   "source": "Gematsu",
-   "title": "Xenoblade Chronicles 3 – Nintendo Switch 2 Edition ‘Overview’ trailer",
-   "summary": "Publisher Nintendo and developer Monolith Soft have released a three-minute overview trailer for Xenoblade Chronicles …",
-   "content": "Publisher Nintendo and developer Monolith Soft have released a three-minute overview trailer for Xenoblade Chronicles … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/11/Xenoblade-Chronicles-3-Nintendo-Switch-2-Edition_2026_11-25-26_002.jpg",
-   "ts": 1795657482.667035
-  },
-  "34e09dac08f8": {
-   "url": "https://store.steampowered.com/news/295555/",
-   "source": "Steam",
-   "title": "Team Fortress 2 Update Released",
-   "summary": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include: For mod developers: Updated Rubikon",
-   "content": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include: For mod developers: Updated Rubikon",
-   "image": null,
-   "ts": 1795660938.4010901
-  },
-  "7293b5883762": {
-   "url": "https://www.gematsu.com/2026/11/dragon-quest-monsters-the-withered-world-final-trailer",
-   "source": "Gematsu",
-   "title": "Dragon Quest Monsters: The Withered World ‘Final’ trailer",
-   "summary": "Square Enix has released the final trailer for monster raising RPG Dragon Quest Monsters: The …",
-   "content": "Square Enix has released the final trailer for monster raising RPG Dragon Quest Monsters: The … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/11/DQM4-Trailer_11-25-26.jpg",
-   "ts": 1795664575.4702394
-  },
-  "4017bdd97522": {
-   "url": "https://www.gematsu.com/2026/11/funghi-days-announced-for-console",
-   "source": "Gematsu",
-   "title": "Funghi Days announced for console",
-   "summary": "SUCCESS Corporation has announced Funghi Days, a new console game in celebration of the Nameko …",
-   "content": "SUCCESS Corporation has announced Funghi Days, a new console game in celebration of the Nameko … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/11/Funghi-Days-Ann_11-25-26.jpg",
-   "ts": 1795664577.1702466
-  },
-  "bf070608b97f": {
-   "url": "https://www.eurogamer.net/playstation-5-xbox-series-s-x-console-hardware-sales-gta-6",
-   "source": "Eurogamer",
-   "title": "GTA 6 reinvigorates PlayStation 5 and Xbox Series S/X console sales in the US, even at their inflated prices",
-   "summary": "Despite the far higher prices of PlayStation and Xbox consoles today compared to their launch, or even the same period last year, both brands of console saw a significant boost in US sales leading up to the launch of this generation's biggest game: Grand Theft Auto 6 . Read more",
-   "content": "",
-   "image": "https://assetsio.gnwcdn.com/gta-6-lucia-duffle-bag-low-angle-1.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "ts": 1795686119.7420537
-  },
   "6ab5dc6e0c29": {
    "url": "https://www.eurogamer.net/world-of-warcraft-forever-alterac-valley-battleground-patched",
    "source": "Eurogamer",
@@ -7543,7 +7557,97 @@
    "image": "https://www.videogameschronicle.com/files/2026/12/game-informer-vault.jpg",
    "ts": 1796294098.1208947,
    "msg": 917
+  },
+  "71c8927c0b1a": {
+   "url": "https://www.ign.com/articles/gta-6-players-want-more-things-to-spend-money-on-but-what-they-really-want-is-a-totally-different-game",
+   "source": "IGN",
+   "title": "GTA 6 Players Want More Things to Spend Money on, but What They Really Want Is a Totally Different Game",
+   "summary": "With Jason and Lucia leaving town, why would they be seeking to build a business empire?",
+   "content": "The stats around GTA 6's record-shattering arrival are nothing short of astonishing. We've seen the unprecedented acclaim, we’re across its eye-watering $3.8 billion day-one gross, and we know now that GTA 6 became the single largest game release in PlayStation history. In fact, it even broke a record for physical game sales in the U.S. despite not even having a disc. However, there’s a discussion that’s since been established among some GTA gamers that this instalment has dropped the ball when it comes to giving players enough expensive things to spend their in-game money on. That is, they wanted to be able to purchase cars outright, as well as boats, aircraft and hangars, and personal and business properties, and they’re disappointed GTA 6 doesn’t facilitate those things. The debate establishes that, since GTA 5 supported most of this, it ought to have remained the case in GTA 6. The wrinkle is that it’s an unstable argument for a couple of reasons. One, it certainly romanticises the nature of GTA 5’s single-player mode when it comes to its own in-game economy. Yes, you could purchase a handful of new vehicles per character and a few businesses, but there ultimately wasn’t anything to do with the money you earned from those businesses in the long run. I have hundreds of millions of dollars per character from playing the stock market in GTA 5. It just sits there. I haven’t thought about money in that game for the last decade. Two, the sprawling criminal empire and enormous array of possessions that people seem to be insisting GTA 5 provides (while GTA 6 does not) really feels more in line with GTA Online than specifically GTA 5’s single-player saga. In that instance, it’s an apples-to-oranges comparison. And three? It’s a fundamentally flawed position based on the story GTA 6 is literally telling. GTA 5’s Michael, Franklin, and Trevor are not escaping Los Santos (or the surrounding area). Jason and Lucia, however, are out of here. Their number one goal is putting Leonida in the rear view mirror. That much has been clear the moment Rockstar began discussing the story. Insisting that GTA 6 needed to have let players buy businesses, accumulate prime real estate, and establish an elaborate criminal empire as kingpins of Vice City is to simply fundamentally miss the point of Jason and Lucia’s story. Jason and Lucia are not powerful or influential — their enemies are. They’re not seeking to be powerful or influential, either — they’re leaving . In fact, they don’t just need to leave — they need to disappear, and that’s expensive. This is why they need to make meaningful money as fast as possible, something they do by working within the Leonida underworld for quick scores — not going to war for the whole state, town by town and block by block. Allow me to stress that there’s nothing inherently wrong with wanting an experience within this showstopping map that does, in fact, allow us to buy properties and businesses, bigger garages or warehouses, and all manner of money-making opportunities. I do see how it would be satisfying. For instance, right now I honestly would like nothing more than to be able to buy a house in Key Lento, run some maritime-related businesses, and watch cover bands at The Rusty Anchor every night. Seriously, if there was a secret ending for GTA 6 where you deleted Mattia’s number, never left Chapter 1 and just picked up where Brian left off, you can honestly sign me up right now. But approaching GTA 6 as though it needs to be rigidly informed by GTA Online is rather naive, and it fails to recognise the particular story Rockstar is telling. It makes zero sense for the pair to be buying hypercars off the internet while trying to scrape together enough money for new identities and a fresh start. It would be absurd to have the pair buy a mansion in a town they’re imminently about to leave. The story has to be able to inform the features, or there’s no point in having a story at all. It’d be incredibly dissonant to",
+   "image": "https://assets-prd.ignimgs.com/2026/11/27/vintage-vice-city-pack-vapid-stanier-02-1795782728767.jpg",
+   "ts": 1796302549.3328462,
+   "msg": 918
+  },
+  "b977f57d3763": {
+   "url": "https://www.gematsu.com/2026/12/playstation-partner-awards-2026-japan-asia-winners-announced",
+   "source": "Gematsu",
+   "title": "PlayStation Partner Awards 2026 Japan Asia winners announced",
+   "summary": "Sony Interactive Entertainment Japan Asia has announced the winners of PlayStation Partner Awards 2026 Japan …",
+   "content": "Sony Interactive Entertainment Japan Asia has announced the winners of PlayStation Partner Awards 2026 Japan … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/PS-Partner-Awards-2026_12-03-26.jpg",
+   "ts": 1796302551.0213628,
+   "msg": 919
+  },
+  "affa7a2b349b": {
+   "url": "https://www.ign.com/articles/yet-another-ps5-system-software-update-goes-live-as-sonys-war-on-jailbreaks-continues",
+   "source": "IGN",
+   "title": "Yet Another PS5 System Software Update Goes Live as Sony's War on Jailbreaks Continues",
+   "summary": "PS5 system software update 14.40 out now. Check out the official patch notes.",
+   "content": "Sony has issued yet another system software update for the PS5 aimed at shoring up security, as its war on the jailbreak scene continues. PS5 system software update 26.08-14.40.00, which weighs in at 1.267 GB, is available to download now and, according to the official patch notes , makes “some security fixes to the system software.” Sony also noted that the update improves system “performance and stability.” PS5 system software update 26.08-14.40.00 patch notes: We've made some security fixes to the system software. We've improved system software performance and stability. So, what’s going on here? The PlayStation homebrew scene has made headlines in the last few months for releasing PS5 jailbreaks for prior firmwares. For example, late September, a jailbreak that supported all PS5 consoles running firmware 7.00-13.60 sent shockwaves through the homebrew community because, at the time, it meant that all PS5s that hadn't been updated within the previous week were compatible with the jailbreak. This was of huge significance for Sony and the security of the PS5, as people with a jailbroken PS5 can modify their console, potentially opening the door to video game piracy. However, it was found that some PS5 games subsequently required the more recent 14.00 firmware in order to download updates, sparking a renewed effort to release a new jailbreak for the updated system software. So, there is a game of Whac-A-Mole at play where the homebrew scene works to release a new jailbreak for the latest PS5 firmware, then do it all over again when Sony releases a new firmware update designed to beef up security. This in turn has sparked concern that if a PS5 jailbreak was made widely available for the firmware that is required by GTA 6, then it may be possible for Rockstar’s game to be pirated on PS5. This latest firmware update comes just a couple of weeks after Sony released the 14.23 update , which itself was released just a day before GTA 6 came out. 14.23 released a day after a prominent PS5 hacker claimed to be the first person to have “dumped” a game binary at 14.22. While this wasn’t necessarily evidence of a full jailbreak for PS5 on that firmware, it did send the homebrew community into speculation overdrive on whether Sony would react quickly. The question for Sony is whether it can do enough to eventually win this game of Whac-A-Mole with the homebrew scene. This is something of an existential crisis for Sony, which publishers and developers rely upon for the security of their PlayStation releases. But with the emergence of powerful AI models, the stakes have risen significantly. In October, IGN reported on a hacker who had sparked an uproar within the PS5 homebrew scene for privately reporting an exploit to Sony and cashing in on a $50,000 reward, rather than keeping it confidential for the community. It wasn’t just the PS5 that got an update today; Sony also updated the PS4 with a security fix. PS4 system software update 14.04 We’ve made some security fixes to the system software.",
+   "image": "https://assets-prd.ignimgs.com/2025/02/26/ps5console-1740609475402.jpeg",
+   "ts": 1796302552.7652075,
+   "msg": 920
+  },
+  "ce184e5bb2ab": {
+   "url": "https://www.gematsu.com/2026/12/fate-extra-record-characters-trailer-leo-faction",
+   "source": "Gematsu",
+   "title": "Fate/EXTRA Record characters trailer – Leo Faction",
+   "summary": "Publisher Aniplex and developers Meteorise and TYPE-MOON have released a new trailer for Fate/EXTRA Record, …",
+   "content": "Publisher Aniplex and developers Meteorise and TYPE-MOON have released a new trailer for Fate/EXTRA Record… Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Fate-Extra-PV_12-03-26.jpg",
+   "ts": 1796302554.5810604,
+   "msg": 921
+  },
+  "699364265d07": {
+   "url": "https://www.ign.com/articles/new-call-of-duty-map-is-single-hallway",
+   "source": "IGN",
+   "title": "New Call of Duty: Modern Warfare 4 Map is Just a Single Hallway of Quick-Scope Death",
+   "summary": "Modern Warfare 4 gets two of the smallest maps in Call of Duty history this week, both of which make Nuketown look roomy.",
+   "content": "Modern Warfare 4 gets two of the smallest maps in Call of Duty history this week, both of which make Nuketown look roomy. First up is Hallway, available on December 4 in Multiplayer. It is exactly what it sounds like. The map sees teams fight for control over a single hotel hallway. It’s a straight line with a single tuck-in around the midpoint of the map — whoever controls that mid-point controls the match. Players who grab the midpoint can also use a button to call in a Wheelson. It’s a long press, but it makes up for the fact your airborne killstreaks likely wouldn’t do much here. The map is live now via the private match function, so players have been sharing clips ahead of it going live officially tomorrow. Here’s one such clip: so this is the new Hallway map.. what are we even doing at this point https://t.co/6yVksffdRO — SoaR Zelta (@SoaRZelta) December 2, 2026 “Dope. I f***ing love ridiculous maps like this! Stoked to check it out tonight!! MW4 needs more maps like shipment,” said one excited fan . “At this rate the next map is gonna be a walk-in closet with a 24/7 playlist,” said another . “They added the meme. At first it was the subway map but now they fully did the hallway,” posted another . Hallway isn't the only new tiny map being added to Modern Warfare 4 as part of the Season One Reloaded Update on December 4. Stairway, like Hallway, is exactly what it sounds like, but there's a bit more to it. There are seven floors and two lifts: on one side you can rappel from the bottom all the way to the top, on the other side from the fourth floor to the seventh. There are a bunch of riot shields on the ground floor, a clear nod to The Raid that will let teams of players slowly make their way up the steps from behind relative safety. Modern Warfare 4 has added the 2 SMALLEST MAPS in COD History, literally a Hallway and a Stairway... 😭😭 That's it, that's the maps. https://t.co/7ECqLXjEoD — DETONATED (@DETONATEDcom) December 2, 2026 According to a new report, Call of Duty saw an over 40% drop in players following GTA 6's release. Whether Hallway is enough to bring them back remains to be seen. The Season One Reloaded update also sees the return of Specialist mode, new DMZ Events and PvE deployment options, new playlists in Call of Duty: Warzone, and more.",
+   "image": "https://assets-prd.ignimgs.com/2026/12/03/hallway-1796296042017.jpg",
+   "ts": 1796302556.279802,
+   "msg": 922
+  },
+  "d2cf64f84cbe": {
+   "url": "https://www.videogameschronicle.com/news/83-of-steam-games-released-last-month-failed-to-hit-10-concurrent-players-analysis-finds/",
+   "source": "VGC",
+   "title": "83% of Steam games released last month failed to hit 10 concurrent players, analysis finds",
+   "summary": "Report suggests 'slop' games aren't taking away sales, but they are \"sucking up a lot of oxygen\"",
+   "content": "Report suggests 'slop' games aren't taking away sales, but they are \"sucking up a lot of oxygen\" Source",
+   "image": "https://www.videogameschronicle.com/files/2021/01/Steam-a.jpg",
+   "ts": 1796302557.961306,
+   "msg": 923
+  },
+  "c013e0126b4a": {
+   "url": "https://www.eurogamer.net/rockstar-union-vote-gta-6-bonuses-iwgb",
+   "source": "Eurogamer",
+   "title": "Rockstar employees reportedly \"spooked\" by fears their GTA 6 bonuses could be impacted by voting to recognise union",
+   "summary": "A new investigation into the failed vote for union recognition at Rockstar Games has discovered that staff were \"spooked\" from supporting the union by suggestions their Grand Theft Auto 6 -related bonuses would be in jeopardy if they did. Read more",
+   "content": "",
+   "image": "https://assetsio.gnwcdn.com/rockstar-union-gta-6.webp?width=690&quality=85&format=jpg&auto=webp",
+   "ts": 1796302559.6508155,
+   "msg": 924
+  },
+  "4301fc570448": {
+   "url": "https://www.eurogamer.net/xbox-achievement-stacking-gamerscore-changes-microsoft",
+   "source": "Eurogamer",
+   "title": "Xbox cracks down on Achievement stacking, implementing changes to prevent duplicated shovelware games being used to boost Gamerscore",
+   "summary": "\"Achievement stacking\" is a term that means unlocking the same Achievements in the same game, multiple times across different Xbox platforms. It's an easily exploitable way to inflate an Achievement tally or Gamerscore. But Microsoft is doing something about it. Read more",
+   "content": "",
+   "image": "https://assetsio.gnwcdn.com/XBOX-SITE_ChXumiv.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "ts": 1796302772.977184,
+   "msg": 925
+  },
+  "ffb09a3cce44": {
+   "url": "https://www.eurogamer.net/gta-6-love-and-destruction-captivating-dynamic-at-heart",
+   "source": "Eurogamer",
+   "title": "Love and destruction in Vice City: the captivating dynamic at the heart of GTA 6",
+   "summary": "GTA is legendary for enabling players to indulge in spectacular destruction. In Grand Theft Auto 6 , however, that famous sense of destruction has a counterpart - an equally mighty form of creation - and it's a match that only makes it better. While the familiar implements of destruction are easy to unleash, instantaneous, and flamboyant, the heavy artillery of creation is quite the opposite: annoyingly incremental, mundane, and sometimes tedious. But as we come to find out, it's also extremely powerful. Read more",
+   "content": "",
+   "image": "https://assetsio.gnwcdn.com/gta-hug-header.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "ts": 1796302774.6598945,
+   "msg": 926
   }
  },
- "updated_at": "2026-12-03T10:38:54Z"
+ "updated_at": "2026-12-03T13:03:31Z"
 }
