@@ -883,7 +883,25 @@
   "4301fc570448": 1796302772.4792025,
   "ffb09a3cce44": 1796302774.177317,
   "15a9b5475e1c": 1796302775.860023,
-  "681347768ad4": 1796302775.860113
+  "681347768ad4": 1796302775.860113,
+  "145ab86315a4": 1796310871.448052,
+  "690d66e1fcfc": 1796310871.448052,
+  "41db0aa6f5b3": 1796310871.448052,
+  "862f2cd8bede": 1796310871.448052,
+  "575c8bf523fa": 1796310871.448052,
+  "5c859bd2e00a": 1796310871.448052,
+  "d7a54a5445f3": 1796310946.490059,
+  "10d6440ba1f2": 1796310948.3260882,
+  "86691e30c5d3": 1796310950.1030874,
+  "debd4b672dc6": 1796310954.6316183,
+  "241df9a466bb": 1796310956.4667265,
+  "54c58f6cc068": 1796310958.24893,
+  "abb01d37f4b9": 1796310959.9944072,
+  "a67637fcaa0f": 1796310962.985518,
+  "e5847de112b7": 1796310973.9009633,
+  "06061e20f536": 1796310975.6808355,
+  "046184c94927": 1796310977.4524515,
+  "eea2027b10b0": 1796310979.1874983
  },
  "sent": [
   {
@@ -4692,108 +4710,108 @@
    "game": "Grand Theft Auto 6",
    "event": "gta 6 dynamic between destruction and creation in vice city",
    "msg": 926
+  },
+  {
+   "id": "d7a54a5445f3",
+   "ts": 1796310947.125963,
+   "source": "VGC",
+   "title": "GTA 6 tops Japan’s physical charts for the second week in a row, as Switch 2 replaces PS5 in the hardware chart",
+   "game": "Grand Theft Auto VI",
+   "event": "gta 6 tops japan physical charts second week",
+   "msg": 927
+  },
+  {
+   "id": "10d6440ba1f2",
+   "ts": 1796310948.902974,
+   "source": "Gematsu",
+   "title": "Sea of Solitude: The Director’s Cut coming to PS5, Xbox Series, and PC in spring 2027",
+   "game": "Sea of Solitude: The Director’s Cut",
+   "event": "sea of solitude directors cut coming 2027",
+   "msg": 928
+  },
+  {
+   "id": "86691e30c5d3",
+   "ts": 1796310953.4314988,
+   "source": "Gematsu",
+   "title": "Broken Sword: The Smoking Mirror – Reforged launches January 21, 2027",
+   "game": "Broken Sword: The Smoking Mirror – Reforged",
+   "event": "broken sword the smoking mirror reforged release date",
+   "msg": 929
+  },
+  {
+   "id": "debd4b672dc6",
+   "ts": 1796310955.2666388,
+   "source": "Gematsu",
+   "title": "STRANGER THAN HEAVEN ‘Act 3: Minami’ story trailer",
+   "game": "STRANGER THAN HEAVEN",
+   "event": "stranger than heaven act 3 minami story trailer",
+   "msg": 930
+  },
+  {
+   "id": "241df9a466bb",
+   "ts": 1796310957.0488179,
+   "source": "Eurogamer",
+   "title": "Amid on-going legal troubles, Build a Rocket Boy quietly removes controversial influencer-hunting mission from MindsEye",
+   "game": "MindsEye",
+   "event": "mindseye removes controversial influencer hunting mission",
+   "msg": 931
+  },
+  {
+   "id": "54c58f6cc068",
+   "ts": 1796310958.7942836,
+   "source": "VGC",
+   "title": "Resident Evil Requiem producer says story DLC is going smoothly as it picks up a PlayStation Partner Award",
+   "game": "Resident Evil Requiem",
+   "event": "resident evil requiem story dlc development smoothly",
+   "msg": 932
+  },
+  {
+   "id": "abb01d37f4b9",
+   "ts": 1796310961.78538,
+   "source": "Gematsu",
+   "title": "Arctic Eggs for PS5, Switch launches December 10",
+   "game": "Arctic Eggs",
+   "event": "arctic eggs ps5 and switch release date",
+   "msg": 933
+  },
+  {
+   "id": "e5847de112b7",
+   "ts": 1796310974.4807222,
+   "source": "Polygon",
+   "title": "The Witcher 4 Officially Set for Big Reveal at The Game Awards",
+   "game": "The Witcher 4",
+   "event": "the witcher 4 big reveal at the game awards",
+   "msg": 934
+  },
+  {
+   "id": "06061e20f536",
+   "ts": 1796310976.2523358,
+   "source": "Eurogamer",
+   "title": "One of GTA 6's best missions has two dramatically different outcomes, and nobody seems to know what causes them",
+   "game": "Grand Theft Auto VI",
+   "event": "gta 6 mission outcomes confuse players",
+   "msg": 935
+  },
+  {
+   "id": "046184c94927",
+   "ts": 1796310977.9873912,
+   "source": "VGC",
+   "title": "Disney Dreamlight Valley will soon let players turn their house into the one from Home Alone",
+   "game": "Disney Dreamlight Valley",
+   "event": "disney dreamlight valley home alone dlc",
+   "msg": 936
+  },
+  {
+   "id": "eea2027b10b0",
+   "ts": 1796310979.744745,
+   "source": "Polygon",
+   "title": "Epic Games Store Officially Makes Cozy Detective Game Free for a Limited Time",
+   "game": "",
+   "event": "epic games store offers free cozy detective game",
+   "msg": 937
   }
  ],
  "pending": {
-  "6ab5dc6e0c29": {
-   "url": "https://www.eurogamer.net/world-of-warcraft-forever-alterac-valley-battleground-patched",
-   "source": "Eurogamer",
-   "title": "Blizzard adjusts popular World of Warcraft: Forever Battleground to stop players power-grinding rewards",
-   "summary": "Many World of Warcraft: Forever players are currently in the midst of a substantial PvP reputation grind. However, this process has been disrupted due to a sudden change to one of the game's battleground PvP arenas. Read more",
-   "content": "",
-   "image": "https://assetsio.gnwcdn.com/world-of-warcraft-alterac-valley.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "ts": 1795693406.0519147
-  },
-  "1565fff72504": {
-   "url": "https://www.videogameschronicle.com/news/playstation-father-ken-kutaragi-claims-he-secretly-intended-to-convince-microsoft-to-make-xbox/",
-   "source": "VGC",
-   "title": "PlayStation father Ken Kutaragi claims he ‘secretly intended’ to convince Microsoft to make Xbox",
-   "summary": "Ken Kutaragi claims partial credit for Microsoft’s decision to launch Xbox",
-   "content": "Ken Kutaragi claims partial credit for Microsoft’s decision to launch Xbox… Source",
-   "image": "https://www.videogameschronicle.com/files/2024/09/Ken-Kutaragi.jpg",
-   "ts": 1795693407.624614
-  },
-  "768e5600b73c": {
-   "url": "https://www.eurogamer.net/ubisoft-reportedly-goes-all-in-on-company-wide-generative-ai-use-and-if-developers-dont-want-to-use-it-they-have-to-explain-why-in-detail",
-   "source": "Eurogamer",
-   "title": "Ubisoft reportedly goes all in on company-wide generative-AI use, and if developers don't want to use it, they have to explain why in detail",
-   "summary": "Ubisoft is clearly serious about implementing generative-AI deeply into the game development process. The French publisher now expects teams pitching new project ideas to be prepared to explain how gen-AI will help with developing the game.Teams who don't want to use gen-AI will need to clearly justify their reasoning to the higher-ups. Read more",
-   "content": "",
-   "image": "https://assetsio.gnwcdn.com/Screenshot-2025-01-27-152746.png?width=690&quality=85&format=jpg&auto=webp",
-   "ts": 1795697531.9658475
-  },
-  "6a761dfe8ca1": {
-   "url": "https://www.eurogamer.net/games-without-ai-steam-event",
-   "source": "Eurogamer",
-   "title": "Fed up of Steam's lack of action regarding AI slop? Maybe you should take a look at the 'Games Without AI' event, instead",
-   "summary": "Yesterday, a new Steam event went live that claims all games featured in it have avoided AI entirely during development. The event, called 'Games Without AI', has been set up by a third party rather than Valve - by Dev Land Marketing, All Ages Of Geek, and Dark Cocooning - to \"support real creators\" and runs from 25th November to 6th December. Read more",
-   "content": "",
-   "image": "https://assetsio.gnwcdn.com/games-without-AI.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "ts": 1795697533.4988086
-  },
-  "d77e2e77dc8d": {
-   "url": "https://www.ign.com/articles/warhammer-40000-space-marine-2-patch-160-goes-live-expands-vanguard-class-makes-big-balance-changes-and-much-more",
-   "source": "IGN",
-   "title": "Warhammer 40,000: Space Marine 2 Patch 16.0 Goes Live, Expands Vanguard Class, Makes Big Balance Changes, and Much More",
-   "summary": "Warhammer 40,000: Space Marine 2 still receives significant support two years after launch. We’re now up to patch 16, which makes significant balance changes to the game. Check out the patch notes.",
-   "content": "Warhammer 40,000: Space Marine 2 still receives significant support two years after launch. We’re now up to patch 16.0, which makes significant balance changes to the game. In terms of new features, we’ve got a major expansion of the Vanguard class’ combat abilities (the Grapnel Launcher can now be used at close range!), the new Revenge status effect (hitting enemies afflicted with Revenge also deals damage to nearby enemies), and Wargear 2.3 (Bulwark can now equip and customize Cloak!). As for cosmetics, the hotly anticipated Deathwatch Champion Pack is out now as part of the Season Pass. There’s also a Mortifactors Cosmetic Pack. I’ve put the balance changes as part of the patch notes below, if you want to skip to them to see what’s happened to your class. Also interesting is the note about tech improvements with patch 16. Publisher Focus Entertainment says loading times have improved, which players will welcome. There are also memory optimizations, “minor” performance improvements, and “general” connectivity improvements. Anyone who’s played or is still playing Space Marine 2 will hope these improvements are meaningful. Focus has said that next year, Space Marine 2 will receive three more updates until its third anniversary. Patch 17, 18 and 19 will offer free content as well as Season Pass 3 content with the cosmetic DLCs. There’s a lot of excitement around Patch 17, which adds a brand-new class, the Apothecary , complete with its signature Absolvor Bolt Pistol. Patch 17 also adds a new Operation and fresh Heroic weapons, and a rework of the Heavy class. A new Imperial Fist Champion Pack and a Cosmetic Pack for the Minotaurs chapter are also on the way. The Switch 2 version of Space Marine 2, however, is delayed out of 2026 into 2027. “Considering its current polishing needs, we are constrained to pushing the release to 2027,” Focus said. Warhammer 40,000: Space Marine 2 update 16 patch notes: NEW FEATURES New Feature: Vanguard Class Expansion The Vanguard class receives a major expansion to its combat capabilities. The Grapnel Launcher can now be used at close range, making the ability more versatile and responsive in the heat of battle. The class perk tree has also undergone significant changes, with numerous perks reworked and repositioned, alongside new key perks designed to improve crowd control and increase effectiveness against groups of enemies. These include a new perk that allows the Grapnel Launcher to apply Stun and Revenge status effects. New Feature: Revenge Status Effect Hitting enemies afflicted with Revenge status effect also deals damage to nearby enemies. 🟡Revenge base damage increased by 50%. 🟡Revenge damage radius increased from 10 to 12 meters. 🟡Revenge maximum number of targets increased from 4 to 5 enemies. 🟡Revenge effect duration increased from 8 to 10 seconds. New Feature: Wargear 2.3 The Bulwark class receives expanded customization options. Robes and tabards can now be customized through a dedicated Wargear slot instead of the Chest slot, offering more freedom to personalize its appearance. Additionally, Bulwark can now equip and customize Cloak. Chaos Siege Mode Map Expansion: Sector #3 The final part of the \"Hive\" map. Deep within the hive city of Avarax, the forces of Chaos are preparing a Daemon Host ritual. Loyalists are attempting to put an end to this heresy. New Heroic Items Added 6 Heroic Weapons to unlock with Accolades: Bolt Rifle Heavy Bolter Plasma Rifle Heavy Bolt Pistol Las Fusil Omnissian Axe Added 4 Heroic Armour Parts to unlock with Accolades: Iron Priest Helmet for Techmarine Class Mark VII Hybrid Helmet for all classes Mark VI Hybrid Helmet for all classes Mark VII Gravis Hybrid Helmet for Heavy Class New Season Pass Content ☠️ Deathwatch Champion Pack Vanguard Champion + Occulus Bolt Carbine weapon skin 💀 Mortifactors Cosmetic Pack Mark VII Helmet Breastplate L&R Pauldron ​ GAMEPLAY AND BALANCING TWEAKS Firearms in PvE Inferno Pistol Base damage is increased by 30%. Standar",
-   "image": "https://assets-prd.ignimgs.com/2026/11/26/sm3-1795689905963.png",
-   "ts": 1795701837.8049324
-  },
-  "9675ea516879": {
-   "url": "https://www.ign.com/articles/new-multiplayer-mod-for-the-last-of-us-part-2",
-   "source": "IGN",
-   "title": "Another Modder Uses AI to Make a Multiplayer Mode for The Last of Us Part 2 — Will Sony Shut This One Down, Too?",
-   "summary": "Another modder has used AI to make a multiplayer mode for The Last of Us Part 2, insisting there isn't much Sony can do about it \"even if they do shut me down.\"",
-   "content": "Another modder has used AI to make a multiplayer mode for The Last of Us Part 2 , insisting there isn't much Sony can do about it \"even if they do shut me down.\" The Last of Us had a brilliant multiplayer mode, with tense gunfights powered by weapon sway, smart cover, and nail-biting in-round crafting that forced you to dig around in your backpack as bullets whizzed over your bonce. That’s why so many people were excited when Naughty Dog announced a Factions multiplayer game in the works based on The Last of Us Part 2 . Naughty Dog, however, eventually realized that making a live-service game would change the studio forever, and cancelled the project to focus instead on its upcoming sci-fi game, Intergalactic: The Heretic Prophet . The Last of Us Part 2 made some brilliant tweaks to the combat, allowing for better mobility and deeper stealth. The feel of the weapons, the crunch of the impacts, the audiovisual spectacle of it all was just something else, but we can only experience it in single-player, officially. It’s no wonder people want to make Factions happen, even without Sony’s approval. And in September, a promising mod made some big strides towards getting multiplayer working in The Last of Us Part 2. As soon as it started to get traction, however, the mod was sent a cease and desist letter from Sony . “Hey everyone, as you all know, the TLOU 2 Multiplayer mod that has been in development since January was supposed to [be released] this month,” wrote creator 'Speclizer' at the time. “Unfortunately I recently received a letter on behalf of Sony Interactive Entertainment requesting for the mod not to be released. Extremely sad that this never got to see the light of day but I hope you’ll continue to follow me onto the next project, this time something of my own.” Now there’s a new mod hoping to avoid the eye of Sauron, and it’s already out. The mod is called Twelve Weeks and was built specifically for The Last of Us Part 2 Remastered on PC, using, its creator has admitted, generative AI. Modder 'Kellie' admitted to using Claude code for most of the game's development, and AI was even used to write the lore dumps you can find in the game. The art was, however, made using Blender . The Last of Us returns with a new online multiplayer mode called TWELVE WEEKS created for The Last of Us Part 2 Remastered on PC. This free mod is a work in progress allowing players to experience a new version of the beloved Factions multiplayer with tactical survival gameplay https://t.co/2P8Wv4abQb — 𝗩𝗢𝗬𝗔𝗚𝗘𝗥𝗦 𝗥𝗘𝗩𝗘𝗡𝗚𝗘 (@VoyagersRevenge) November 24, 2026 It features reworked levels — Supply Raid and Interrogation for now — with team-based 4v4 combat, new weapons, and character customization. Players can use gadgets like molotovs and smoke bombs, while fighting against other players as the WLF and Seraphites. The mod even adds brutal execution moves. You can grab Twelve Weeks on Nexus Mods . However, the mod probably won't last long. The modders have attempted to cover their backs with a repository disclaimer that said: \"Twelve Weeks is an unofficial fan project. It is not affiliated with, endorsed by or sponsored by Sony Interactive Entertainment or Naughty Dog. The Last of Us is a trademark of its owners. You need your own legitimately purchased copy of the game (Steam). This repository contains no game files and no assets taken from the game.\" Will Sony take action? In a reply to someone on YouTube , Kellie said the previous Factions mod got hit by Sony because it was paywalled. \"Mine is released already for free and in open source,\" they said. \"Since people have the source code to the full mod already, there ain't much they can do even if they do shut me down.\" While The Last of Us Online was canceled, there are hints that Naughty Dog may be ready to return to the series for The Last of Us 3 . And then there is HBO's The Last of Us TV series , which is currently shooting its third (and likely last) season.",
-   "image": "https://assets-prd.ignimgs.com/2026/06/22/the-last-of-us-part-2-multiplayer-1782160463542.png",
-   "ts": 1795701839.3468902
-  },
-  "ecf889bf3992": {
-   "url": "https://www.gematsu.com/2026/11/fate-extra-record-characters-trailer-gatou-faction",
-   "source": "Gematsu",
-   "title": "Fate/EXTRA Record characters trailer – Gatou Faction",
-   "summary": "Publisher Aniplex and developers Meteorise and TYPE-MOON have released a new trailer for Fate/EXTRA Record, …",
-   "content": "Publisher Aniplex and developers Meteorise and TYPE-MOON have released a new trailer for Fate/EXTRA Record… Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/11/Fate-Extra-Record-PV_11-26-26.jpg",
-   "ts": 1795701840.8905473
-  },
-  "7a9dee8803fe": {
-   "url": "https://www.ign.com/articles/ps5-workaround-weather-gta-6",
-   "source": "IGN",
-   "title": "GTA 6 Weather Still Not Varied Even After the Patch? PS5 Players Are Sharing a Method That May Help Rain and Thunderstorms Kick In",
-   "summary": "Rockstar recently dropped the first post-launch patch for GTA 6 which, among other things, included a fix for the game’s lack of weather variety. Some players were left still experiencing issues, but now there’s seemingly a workaround for PS5 players specifically.",
-   "content": "Rockstar recently dropped the first post-launch patch for GTA 6 which, among other things, included a fix for the game’s lack of weather variety. Some players were left still experiencing issues, but now there’s seemingly a workaround for PS5 players specifically. Lack of weather variety was something I noticed myself during the game’s review period, but Rockstar deployed a small fix during that time too. It was hard to tell whether it was working as intended because the weather also grows more stark as you move through the game. “The weather types change throughout each day, and the overall weather pattern changes per chapter, evolving from generally very good weather in the first chapter to much more changeable and stormy in the last chapter,” said Owen Shepherd, vice president of art: lighting and rendering at Rockstar, when I asked. “This is analogous to Florida’s weather patterns in winter through to summer autumn. During the first chapters there are pockets of rain but due to the localization of weather it is possible to miss these.\" However, it seems like the issue persisted into the live version of the game, blurring the line between thematically appropriate and accurate weather patterns and unintended bug. The latest patch fixed this for the most part, but some players found they were still experiencing minimal weather changes. If you’re having the same issue, there might be a fix (discovered by X / Twitter user @mauricioce85796 ). On PS5, you need to turn off your console and boot it into safe mode by holding the power button down until it beeps. From there, choose option six and select “clear system cache.” According to people who have tested it, this forces the patch to do its job. “I have 56 hours in this game so far and I haven’t experienced any dramatic weather,” said Rockstar fan account Gameroll . “I did this and upon loading I was IMMEDIATELY met with this storm. I’m delighted.” Of course, this could be a placebo, but players in the replies have been trying it and immediately seeing results. “Guys, I can confirm, it’s working,” said one happy X / Twitter user who showcased a rainy clip. “Can confirm, weather is more varied!” said another . Clearing your cache on PS5 won’t delete game saves or installed games. It just deletes temporary system files and lets the console recreate fresh ones without erasing your games, saved data, screenshots, or account settings. It helps resolve system feature glitches, slow performance, stuttering, app or game launch errors, and network or sync hiccups. People have been doing it for years, claiming to see performance benefits as a result. Just getting started in GTA 6 or wondering what to do next? Check out the Official Grand Theft Auto 6 guide right here on IGN. If you're still getting your bearings, discover GTA's new systems with the Beginner's Guide - 67 Tips and Tricks , or get all the details on the first chapters with the Chapter 1 Guide and Tips , Chapter 2 Guide and Tips , and Chapter 3 Guide and Tips . If you're already driving all around Leonida and want to know everything there is to find and do, see the Leonida interactive map .",
-   "image": "https://assets-prd.ignimgs.com/2026/11/26/gtavi-55-1795692345300.jpg",
-   "ts": 1795701842.449989
-  },
-  "dfce377d6b12": {
-   "url": "https://www.videogameschronicle.com/guide/gta-6-secret-mission-in-capri-how-to-find-and-complete-the-hidden-mission/",
-   "source": "VGC",
-   "title": "GTA 6 Secret Mission in Capri: How to Find and Complete the Hidden Mission",
-   "summary": "Here's how to trigger a secret mission in GTA 6",
-   "content": "Here's how to trigger a secret mission in GTA 6… Source",
-   "image": "https://www.videogameschronicle.com/files/2026/11/gta-6-secret-mission-capri-4.jpg",
-   "ts": 1795701844.0501497
-  },
-  "271f45594ba4": {
-   "url": "https://www.gematsu.com/2026/11/famitsu-sales-11-16-26-11-22-26",
-   "source": "Gematsu",
-   "title": "Famitsu Sales: 11/16/26 – 11/22/26",
-   "summary": "Famitsu has published its estimated physical game software data for Japan for the week of …",
-   "content": "Famitsu has published its estimated physical game software data for Japan for the week of … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/11/Famitsu-Sales_11-26-26_GTA6.jpg",
-   "ts": 1795701845.6340225
-  },
-  "bd3e7aceb858": {
-   "url": "https://www.eurogamer.net/umamusame-pretty-derby-ai-clone-taken-off-mobile-after-reports",
-   "source": "Eurogamer",
-   "title": "Fans report Umamusume: Pretty Derby AI clone brimming with ads, Cygames gets it taken offline",
-   "summary": "An AI clone of Umamusume: Pretty Derby has been stuck off the Google Play Store after it drew the ire of fans, and the community organised to report the offending title to Cygames. Read more",
-   "content": "",
-   "image": "https://assetsio.gnwcdn.com/screenshot-from-Umamusume-Pretty-Derby-showing-female-anime-characters-racing.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "ts": 1795701847.1711652
-  },
   "21e46148c5e3": {
    "url": "https://www.videogameschronicle.com/features/the-gta-6-spoiler-interview/",
    "source": "VGC",
@@ -7647,7 +7665,117 @@
    "image": "https://assetsio.gnwcdn.com/gta-hug-header.jpg?width=690&quality=85&format=jpg&auto=webp",
    "ts": 1796302774.6598945,
    "msg": 926
+  },
+  "d7a54a5445f3": {
+   "url": "https://www.videogameschronicle.com/news/gta-6-tops-japans-physical-charts-for-the-second-week-in-a-row-as-switch-2-replaces-ps5-in-the-hardware-chart/",
+   "source": "VGC",
+   "title": "GTA 6 tops Japan’s physical charts for the second week in a row, as Switch 2 replaces PS5 in the hardware chart",
+   "summary": "Rockstar's game has sold nearly physical 250,000 copies in Japan",
+   "content": "Rockstar's game has sold nearly physical 250,000… Source",
+   "image": "https://www.videogameschronicle.com/files/2026/11/gta-grand-theft-auto-6-pic09.jpg",
+   "ts": 1796310947.1259673,
+   "msg": 927
+  },
+  "10d6440ba1f2": {
+   "url": "https://www.gematsu.com/2026/12/sea-of-solitude-the-directors-cut-coming-to-ps5-xbox-series-and-pc-in-spring-2027",
+   "source": "Gematsu",
+   "title": "Sea of Solitude: The Director’s Cut coming to PS5, Xbox Series, and PC in spring 2027",
+   "summary": "Publisher PQube and developer Jo-Mei will release adventure game Sea of Solitude: The Director’s Cut …",
+   "content": "Publisher PQube and developer Jo-Mei will release adventure game Sea of Solitude: The Director’s Cut … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Sea-Solitude-DC-Ann_12-03-26.jpg",
+   "ts": 1796310948.902979,
+   "msg": 928
+  },
+  "86691e30c5d3": {
+   "url": "https://www.gematsu.com/2026/12/broken-sword-the-smoking-mirror-reforged-launches-january-21-2027",
+   "source": "Gematsu",
+   "title": "Broken Sword: The Smoking Mirror – Reforged launches January 21, 2027",
+   "summary": "Point-and-click adventure game remaster Broken Sword: The Smoking Mirror – Reforged will launch for PlayStation …",
+   "content": "Point-and-click adventure game remaster Broken Sword: The Smoking Mirror – Reforged will launch for PlayStation … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Broken-Sword-The-Smoking-Mirror-Reforged_2026_12-03-26_019.jpg",
+   "ts": 1796310953.431503,
+   "msg": 929
+  },
+  "debd4b672dc6": {
+   "url": "https://www.gematsu.com/2026/12/stranger-than-heaven-act-3-minami-story-trailer",
+   "source": "Gematsu",
+   "title": "STRANGER THAN HEAVEN ‘Act 3: Minami’ story trailer",
+   "summary": "Publisher SEGA and developer RGG Studio have released the second “Act 3: Minami” story trailer …",
+   "content": "Publisher SEGA and developer RGG Studio have released the second “Act 3: Minami” story trailer … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/STRANGER-HEAVEN_12-03-26.jpg",
+   "ts": 1796310955.266643,
+   "msg": 930
+  },
+  "241df9a466bb": {
+   "url": "https://www.eurogamer.net/build-a-rocket-boy-mindseye-blacklisted-mission-cyberboi-lawsuit",
+   "source": "Eurogamer",
+   "title": "Amid on-going legal troubles, Build a Rocket Boy quietly removes controversial influencer-hunting mission from MindsEye",
+   "summary": "A controversial mission in MindsEye called Blacklisted has suddenly been removed from the game. The mission, which tasks you with hunting down an influencer who is supposedly part of a sabotage plot, mimics a narrative the game's developer has repeatedly pushed in real-life to explain the game's failures. Read more",
+   "content": "",
+   "image": "https://assetsio.gnwcdn.com/MindsEye-header-showing-a-male-character-bathed-in-a-red-light.jfif?width=690&quality=85&format=jpg&auto=webp",
+   "ts": 1796310957.048822,
+   "msg": 931
+  },
+  "54c58f6cc068": {
+   "url": "https://www.videogameschronicle.com/news/resident-evil-requiem-producer-says-story-dlc-is-going-smoothly-as-it-picks-up-a-playstation-partner-award/",
+   "source": "VGC",
+   "title": "Resident Evil Requiem producer says story DLC is going smoothly as it picks up a PlayStation Partner Award",
+   "summary": "The game was one of three to receive the Grand Award from Sony for third-party PS5 sales",
+   "content": "The game was one of three to receive the Grand Award from Sony for third-party PS5 sales… Source",
+   "image": "https://www.videogameschronicle.com/files/2025/09/resident-evil-requiem-pic7.jpg",
+   "ts": 1796310958.7942874,
+   "msg": 932
+  },
+  "abb01d37f4b9": {
+   "url": "https://www.gematsu.com/2026/12/arctic-eggs-for-ps5-switch-launches-december-10",
+   "source": "Gematsu",
+   "title": "Arctic Eggs for PS5, Switch launches December 10",
+   "summary": "The PlayStation 5 and Switch versions of cooking simulation game Arctic Eggs will launch on …",
+   "content": "The PlayStation 5 and Switch versions of cooking simulation game Arctic Eggs will launch on … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Arctic-Eggs_12-03-26.jpg",
+   "ts": 1796310961.785384,
+   "msg": 933
+  },
+  "e5847de112b7": {
+   "url": "https://www.polygon.com/the-witcher-4-news-the-game-awards-2026/",
+   "source": "Polygon",
+   "title": "The Witcher 4 Officially Set for Big Reveal at The Game Awards",
+   "summary": "The Game Awards 2026 will feature a new look at The Witcher 4, CD Projekt Red and Geoff Keighley have revealed.",
+   "content": "Two years after the game was first revealed, CD Projekt Red is teasing a new look at The Witcher 4 during next week's The Game Awards . The Game Awards host and creator Geoff Keighley teased Thursday, \"Witcher fans, you might want to keep an eye on [The Game Awards]\" when it airs next week, and included a brief shot of a clockwork-like mechanism in motion.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/the-witcher-4-ciri.jpg",
+   "ts": 1796310974.4807255,
+   "msg": 934
+  },
+  "06061e20f536": {
+   "url": "https://www.eurogamer.net/grand-theft-auto-6-the-cartel-heist-nicole-player-debate",
+   "source": "Eurogamer",
+   "title": "One of GTA 6's best missions has two dramatically different outcomes, and nobody seems to know what causes them",
+   "summary": "One of Grand Theft Auto 6 's early big missions takes place at the end of Chapter 3. This is the game's first major heist, requiring a multi-step setup process before you could even attempt it, but one particular detail about the mission has left players confused. Read more",
+   "content": "",
+   "image": "https://assetsio.gnwcdn.com/gta-6-nicole-cartel-heist-outcome-1.png?width=690&quality=85&format=jpg&auto=webp",
+   "ts": 1796310976.2523394,
+   "msg": 935
+  },
+  "046184c94927": {
+   "url": "https://www.videogameschronicle.com/news/disney-dreamlight-valley-will-soon-let-players-turn-their-house-into-the-one-from-home-alone/",
+   "source": "VGC",
+   "title": "Disney Dreamlight Valley will soon let players turn their house into the one from Home Alone",
+   "summary": "The paid DLC will be joined by a free update adding Lilo and other content",
+   "content": "The paid DLC will be joined by a free update adding Lilo and other content… Source",
+   "image": "https://www.videogameschronicle.com/files/2026/12/dreamlight-valley-home-alone.jpg",
+   "ts": 1796310977.9873948,
+   "msg": 936
+  },
+  "eea2027b10b0": {
+   "url": "https://www.polygon.com/epic-games-store-free-games-12-3-2026-download/",
+   "source": "Polygon",
+   "title": "Epic Games Store Officially Makes Cozy Detective Game Free for a Limited Time",
+   "summary": "The Epic Games Store has a selection of free PC games that changes every week. The latest free offering will be available until Dec. 10.",
+   "content": "The Epic Games Store is giving away a much-loved cozy detective PC game for a limited time.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/05/polygon-graphic-free-game-sale-banner-epic-games.jpg",
+   "ts": 1796310979.7447488,
+   "msg": 937
   }
  },
- "updated_at": "2026-12-03T13:03:31Z"
+ "updated_at": "2026-12-03T15:20:16Z"
 }
