@@ -865,7 +865,8 @@
   "f87a6fbb8d03": 1796267534.6674502,
   "361ad7de3ba7": 1796267536.1914861,
   "f1960f423d09": 1796267538.4811459,
-  "7d77beb0e8aa": 1796267540.0724506
+  "7d77beb0e8aa": 1796267540.0724506,
+  "31f61c1a766c": 1796276049.1812189
  },
  "sent": [
   {
@@ -4575,18 +4576,18 @@
    "game": "Burn Nor Blaze",
    "event": "kuro games announces burn nor blaze",
    "msg": 915
+  },
+  {
+   "id": "31f61c1a766c",
+   "ts": 1796276049.7241492,
+   "source": "Gematsu",
+   "title": "Zaleste delayed to 2027 in Japan",
+   "game": "Zaleste",
+   "event": "zaleste delayed to 2027 in japan",
+   "msg": 916
   }
  ],
  "pending": {
-  "ed24b65e2ed0": {
-   "url": "https://www.videogameschronicle.com/news/no-one-gets-left-behind-cdpr-says-the-witcher-4-will-launch-on-xbox-day-one-despite-sony-agreement/",
-   "source": "VGC",
-   "title": "‘No one gets left behind’: CDPR says The Witcher 4 will launch on Xbox day one, despite Sony agreement",
-   "summary": "CDPR reassures Xbox fans after signing a marketing agreement with Sony",
-   "content": "CDPR reassures Xbox fans after signing a marketing agreement with Sony… Source",
-   "image": "https://www.videogameschronicle.com/files/2026/11/The-Witcher-4.jpg",
-   "ts": 1795639187.9417295
-  },
   "e614da20d17c": {
    "url": "https://www.ign.com/articles/gta-6-doesnt-let-you-replay-missions-and-rockstar-says-theres-a-good-reason-for-that",
    "source": "IGN",
@@ -7519,7 +7520,17 @@
    "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Burn-Nor-Blaze-Ann_12-02-26.jpg",
    "ts": 1796267540.402783,
    "msg": 915
+  },
+  "31f61c1a766c": {
+   "url": "https://www.gematsu.com/2026/12/zaleste-delayed-to-2027-in-japan",
+   "source": "Gematsu",
+   "title": "Zaleste delayed to 2027 in Japan",
+   "summary": "Publisher Compile Heart and developer M2 have delayed shoot ’em up Zaleste from its previously …",
+   "content": "Publisher Compile Heart and developer M2 have delayed shoot ’em up Zaleste from its previously … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Zaleste-Delay_12-02-26.jpg",
+   "ts": 1796276049.7241528,
+   "msg": 916
   }
  },
- "updated_at": "2026-12-03T03:16:16Z"
+ "updated_at": "2026-12-03T05:38:06Z"
 }
