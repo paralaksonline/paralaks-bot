@@ -1,5 +1,5 @@
 {
- "telegram_offset": 990434151,
+ "telegram_offset": 990434152,
  "seen": {
   "4d088d3cc7ff": 1795460673.37676,
   "52aa77fab725": 1795460673.37676,
@@ -918,7 +918,26 @@
   "d6085617d60a": 1796318543.2605681,
   "32c5b1454a4b": 1796318544.9646223,
   "a6c7e10ba929": 1796318546.5038257,
-  "bb287fbc0878": 1796318546.503918
+  "bb287fbc0878": 1796318546.503918,
+  "90a064ed4153": 1796325637.3030472,
+  "90e2e725e8fd": 1796325637.3030472,
+  "866502b570dc": 1796325637.3030472,
+  "c9c25751e642": 1796325637.3030472,
+  "b0bbb2d8c980": 1796325637.3030472,
+  "99604fabab9f": 1796325637.3030472,
+  "e16ae0246568": 1796325637.3030472,
+  "3c7a569b8386": 1796325913.3003979,
+  "ad4a2ccc3552": 1796325915.0252,
+  "6744c0261ed4": 1796325916.751912,
+  "0f943d1fc666": 1796325916.7519903,
+  "ebc5ff603b31": 1796325916.7520022,
+  "4601b7f22627": 1796325918.4497528,
+  "fd98ca8821da": 1796325918.4498348,
+  "5263a0d513ed": 1796325918.449843,
+  "3385280553b7": 1796325999.4060323,
+  "c0cc966f07d8": 1796326001.154995,
+  "69e42f1f6455": 1796326001.1550632,
+  "67e6018fe8f0": 1796326002.9205043
  },
  "sent": [
   {
@@ -4871,45 +4890,63 @@
    "game": "",
    "event": "activision acquires methodical games for next halo",
    "msg": 942
+  },
+  {
+   "id": "3c7a569b8386",
+   "ts": 1796325913.825074,
+   "source": "IGN",
+   "title": "Arc Raiders Shadow-Drops on Xbox Game Pass",
+   "game": "Arc Raiders",
+   "event": "arc raiders shadow drops on xbox game pass",
+   "msg": 956
+  },
+  {
+   "id": "ad4a2ccc3552",
+   "ts": 1796325915.5517967,
+   "source": "IGN",
+   "title": "Baldur's Gate 3 'The Most Perfect Video Game Representation' of D&D, Wizards of the Coast Boss Teases Announcements 'In the Not Too Distant Future'",
+   "game": "Baldur's Gate 3",
+   "event": "baldurs gate 3 is perfect dnd representation",
+   "msg": 957
+  },
+  {
+   "id": "ebc5ff603b31",
+   "ts": 1796325917.2496455,
+   "source": "Polygon",
+   "title": "Can you save Yago in GTA 6?",
+   "game": "Grand Theft Auto VI",
+   "event": "can you save yago in gta 6",
+   "msg": 958
+  },
+  {
+   "id": "3385280553b7",
+   "ts": 1796325999.9548743,
+   "source": "Polygon",
+   "title": "GTA 6's Cut Third Protagonist Is Real, and Fans Are Already Piecing Together the Clues",
+   "game": "Grand Theft Auto VI",
+   "event": "gta 6 cut third protagonist confirmed by rockstar",
+   "msg": 959
+  },
+  {
+   "id": "69e42f1f6455",
+   "ts": 1796326001.7203958,
+   "source": "Polygon",
+   "title": "All makeup magazine locations for Lucia in GTA 6",
+   "game": "Grand Theft Auto VI",
+   "event": "gta 6 lucia makeup magazine locations guide",
+   "msg": 960
+  },
+  {
+   "id": "67e6018fe8f0",
+   "ts": 1796326003.4327075,
+   "source": "Polygon",
+   "title": "The Game Awards 2026: All the Confirmed Game Announcements at This Year’s Show",
+   "game": "",
+   "event": "the game awards 2026 confirmed game announcements",
+   "msg": 961
   }
  ],
  "pending": {
-  "f842ca61b818": {
-   "url": "https://www.eurogamer.net/citizen-sleeper-creator-gen-ai-human-made-games-signet-city",
-   "source": "Eurogamer",
-   "title": "We are already in a world where people think about promoting games as human-made, Citizen Sleeper creator says",
-   "summary": "Citizen Sleeper creator Gareth Damian Martin - also known by their studio name Jump Over the Age - believes we're reaching a point of gen-AI saturation whereby game-makers are starting to counter-promote games as being human-made. Read more",
-   "content": "",
-   "image": "https://assetsio.gnwcdn.com/citizensleeper2_cropped.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "ts": 1795705655.2944474
-  },
-  "4f63fd399d43": {
-   "url": "https://www.gematsu.com/2026/11/retail-hell-coming-to-ps5-xbox-series-and-switch",
-   "source": "Gematsu",
-   "title": "Retail Hell coming to PS5, Xbox Series, and Switch",
-   "summary": "Publisher Feardemic and developer LEAP Game Studios will release simulation horror game Retail Hell for …",
-   "content": "Publisher Feardemic and developer LEAP Game Studios will release simulation horror game Retail Hell for … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/11/Retail-Hell_11-26-26.jpg",
-   "ts": 1795705656.8318822
-  },
-  "7409ffe443a2": {
-   "url": "https://www.videogameschronicle.com/news/despite-being-a-code-in-a-box-gta-6s-physical-release-broke-sales-records/",
-   "source": "VGC",
-   "title": "Despite being a code in a box, GTA 6’s physical release broke sales records",
-   "summary": "Across Europe, GTA 6 has enjoyed one of the most successful physical launches of all time",
-   "content": "Across Europe, GTA 6 has enjoyed one of the most successful physical launches of all time… Source",
-   "image": "https://www.videogameschronicle.com/files/2026/06/gta6box.jpg",
-   "ts": 1795705658.390994
-  },
-  "60730915b520": {
-   "url": "https://www.polygon.com/gta-6-ocarina-of-time-layoffs/",
-   "source": "Polygon",
-   "title": "The One Reason Nintendo and Rockstar Can Make Games Like Ocarina of Time and GTA 6",
-   "summary": "GTA 6 and the Zelda: Ocarina of Time remake are proof of the value of retaining talent long-term",
-   "content": "Though wildly different in tone and scope, both Rockstar Games’ Grand Theft Auto 6 and Nintendo’s remake of The Legend of Zelda: Ocarina of Time exemplify the craft of making video games at its finest. Each one is redolent with attention to detail. Whether it’s the achingly nostalgic aesthetic of Ocarina or Rockstar’s Borg-like hive-mind of interconnected gameplay systems, there is a staggering amount of talent and dedication on display in these games. There are the kinds of endeavors that take years to pull off — and a company dedicated to helping its employees learn and grow over time. These are not the sort of games that can be produced by a company that lays people off every six months.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/vintage_vice_city_pack_exclusive_looks_01-1.jpg",
-   "ts": 1795705660.0230072
-  },
   "6f2332e9a001": {
    "url": "https://www.ign.com/articles/gta-6s-cartel-heist-might-be-rockstars-best-ever-mission-chapter-3-explained",
    "source": "IGN",
@@ -7813,16 +7850,6 @@
    "ts": 1796318503.032733,
    "msg": 939
   },
-  "d6085617d60a": {
-   "url": "https://www.polygon.com/mewgenics-100-hours-free-update-quickplay-mode/",
-   "source": "Polygon",
-   "title": "Mewgenics Officially Adds 100+ Hours of Gameplay in Free Update",
-   "summary": "Mewgenics is getting a massive free update that apparently adds 100+ hours of gameplay.",
-   "content": "Completing the tactics roguelike Mewgenics takes between 85 and 285 hours, according to the site HowLongToBeat . That's a lot of cat-based violence , but the game is getting even bigger. Developer Edmund McMillen just posted a trailer for the game’s free “Butch Jobs” update, and it's packed with additions that seem to further flesh out the game.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/mewgenics-butch-update.jpg",
-   "ts": 1796318543.764508,
-   "msg": 940
-  },
   "32c5b1454a4b": {
    "url": "https://www.gematsu.com/2026/12/europa-coming-to-ps5-xbox-series",
    "source": "Gematsu",
@@ -7832,7 +7859,67 @@
    "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Europa_12-03-26.jpg",
    "ts": 1796318545.3037403,
    "msg": 941
+  },
+  "3c7a569b8386": {
+   "url": "https://www.ign.com/articles/arc-raiders-game-pass-subscription",
+   "source": "IGN",
+   "title": "Arc Raiders Shadow-Drops on Xbox Game Pass",
+   "summary": "Extraction shooter Arc Raiders has shadow-dropped on Xbox Game Pass.",
+   "content": "Xbox’s Game Pass strategy for December 2026 is an interesting one. First the company left off all three BioShock games coming to Game Pass this month from its official lineup announcement , and now one of the biggest games of 2025 has shadow-dropped on the subscription service. Arc Raiders was added to the Game Pass library today. The third-person extraction shooter is available on Xbox Series X and S and PC with Game Pass Ultimate, Game Pass Premium, and PC Game Pass. You can play it on both console and PC via Xbox Play Anywhere. Arc Raiders really popped off in 2025 due to its cool world, systemic AI, clip-worthy physics, and slick extraction gameplay. It’s the closest we’ll probably get to The Last of Us: Factions 2 in terms of gamefeel, and it’s worth playing just for the incredible audio work. Despite being nowhere near its peak (at one point, there were 465,097 concurrent players on Steam alone), there’s still a dedicated playerbase. The Arc Raiders 2.0 update for the game’s anniversary in October triggered a seven-month high for its concurrent player count on Steam as people showed up for its Spider-Man-style grappling hook, a new map, a free weekend, and more. Originally, the game was getting small updates each month, with new robot enemies and map conditions added regularly. Embark changed approach in May last year to focus on more significant Arc Raiders updates landing twice per year . The launch on Game Pass arrives alongside new seasonal and gameplay updates, giving Raiders even more to explore, per Embark: Flickering Flames: Now live through December 28, this free Player Project celebrates Speranza’s annual festival of light. Raiders can collect specific items Topside to earn gameplay rewards. Ceasefire: Arriving December 8, this new PvE-only Map Condition will rotate between maps and always be available somewhere in the Rust Belt, offering players a way to explore and take on ARC without the threat of PvP.",
+   "image": "https://assets-prd.ignimgs.com/2025/10/31/arcraiders-review-blogroll-1761948620613.jpg",
+   "ts": 1796325913.8250856,
+   "msg": 956
+  },
+  "ad4a2ccc3552": {
+   "url": "https://www.ign.com/articles/baldurs-gate-3-the-most-perfect-video-game-representation-of-dd-wizards-of-the-coast-boss-teases-announcements-in-the-not-too-distant-future",
+   "source": "IGN",
+   "title": "Baldur's Gate 3 'The Most Perfect Video Game Representation' of D&D, Wizards of the Coast Boss Teases Announcements 'In the Not Too Distant Future'",
+   "summary": "Baldur's Gate 3 may have come out all the way back in 2023, but Wizards of the Coast still looks at it as an excellent on-ramp to D&D, and even as a substitute when you can't get a table. And it sounds like the company is taking that success and trying to replicate it in future games.",
+   "content": "Baldur's Gate 3 may have come out all the way back in 2023, but Wizards of the Coast still looks at it as an excellent on-ramp to D&D, and even as a substitute when you can't get a table. And it sounds like the company is taking that success and trying to replicate it in future games. I got a chance to sit down with president of Wizards of the Coast and Hasbro Digital Games Dan Ayoub to talk about the company's acquisition of Hero Forge . Naturally, we got to talking about Baldur's Gate 3 and WotC's upcoming slate of new games. And it sounds like Wizards is especially happy about the role Baldur's Gate serves for getting people into D&D. Ayoub told me \"I grew up playing tabletop, but as I went through periods of my life where maybe I couldn't get a game together or a table together, and I think video games are another great way to experience D&D.\" And, of course, Baldur's Gate 3 plays into that, after all the game basically takes D&D 5th edition and turns it into a single-player game that you don't need a play group to enjoy. When I brought up Baldur's Gate 3 as a sort of single-player version of D&D, Ayoub agreed, telling me \"It's remarkable, right? I mean, I think that is... Excuse me. What I tell people is that is in recent memory, potentially ever, the most perfect video game representation [of D&D]. I told so many people who were curious about what D&D was, \"Just go play BG3.\" That will literally give you the digital video game experience of what it is to play at a table.\" So, it's not surprising that Wizards wants to use that momentum to get more people into Dungeons & Dragons. The next video game WotC is publishing is Exodus, which is its own little thing, but the company has already announced its next D&D game, Warlock , and it sounds like there may be more in the works. When I asked Ayoub about the future of D&D and even Magic: The Gathering in video games, he told me \"Short answer, yes, absolutely. [Warlock and Exodus ] are the two games we've talked about at this point, right? We've got a number of video game studios across North America working on some very cool stuff that we're going to start being ready to announce.\" But he followed that up by saying he's not sure when these future D&D games will actually come out, \"Again, not sure on timeline, but in the not too distant future, I think we talk about, you may have heard me talk about this in the past, of doorways into the franchise and just how people experience D&D.\" While Wizards of the Coast is undoubtedly working on more D&D video games, it's important to remember that it hasn't actually published many, instead licensing D&D out to other publishers, like it did with Larian for Baldur's Gate 3. Once Warlock comes out, it'll be the first WotC-published D&D game since Dark Alliance back in 2021. Back when IGN reviewed that game, we gave it a 4, with reviewer Travis Northup saying \"Dungeons & Dragons: Dark Alliance is a tedious co-op adventure with lots of goblins and even more bugs.\" But, now that Baldur's Gate 3 has come out and shown Wizards the potential CRPGs have to expand D&D to a huge audience, maybe it's learned its lesson. We'll see once Warlock hits shelves sometime next year.",
+   "image": "https://assets-prd.ignimgs.com/2025/04/11/bg3-patch-8-biggest-changes-br-1744386603699.png",
+   "ts": 1796325915.5518005,
+   "msg": 957
+  },
+  "ebc5ff603b31": {
+   "url": "https://www.polygon.com/gta-6-yago-can-you-save-grand-theft-auto/",
+   "source": "Polygon",
+   "title": "Can you save Yago in GTA 6?",
+   "summary": "Our guide explains whether it's possible to save Yago in GTA 6 or not.",
+   "content": "If you've gotten to the end of the street racing optional missions, and you're wondering if you can save Yago or not in Grand Theft Auto 6 , we don't blame you. From the moment Jason meets him, Yago is super keen for the pair to be friends, blowing up his phone with texts and pestering him to join in the races. However, in Yago's final mission, things take a turn.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta-6-yago-can-you-save-header-1.jpg",
+   "ts": 1796325917.2496488,
+   "msg": 958
+  },
+  "3385280553b7": {
+   "url": "https://www.polygon.com/gta-6-third-protagonist-rockstar-clues/",
+   "source": "Polygon",
+   "title": "GTA 6's Cut Third Protagonist Is Real, and Fans Are Already Piecing Together the Clues",
+   "summary": "GTA 6 was rumored to have had more than two protagonists in early development, and Rockstar confirmed that to be accurate in a recent interview",
+   "content": "Ever since Rockstar Games shared the first official information about Grand Theft Auto 6 back in 2023, fans have speculated that there was a secret third protagonist in addition to Jason and Lucia. Turns out, Rockstar was considering a third playable character early in development, but scrapped those plans to focus on the relationship between the core duo.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/05/cal_hampton_landscape.jpg",
+   "ts": 1796325999.9548795,
+   "msg": 959
+  },
+  "69e42f1f6455": {
+   "url": "https://www.polygon.com/gta-6-lucia-makeup-magazine-locations-all/",
+   "source": "Polygon",
+   "title": "All makeup magazine locations for Lucia in GTA 6",
+   "summary": "You can unlock additional makeup styles for Lucia if you scan the right magazines in GTA 6. Here's where to find them.",
+   "content": "There are a few makeup looks for Lucia hidden around Leonida in Grand Theft Auto 6 , only unlockable by scanning specific magazines . Whether you just want to take a look at them to decide if it's worth trekking across Leonida, or you want to unlock them all for completionist's sake, we have them all listed for you.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/obs64_2026-12-03_13-18-14.jpg",
+   "ts": 1796326001.720401,
+   "msg": 960
+  },
+  "67e6018fe8f0": {
+   "url": "https://www.polygon.com/game-awards-2026-confirmed-announcements-reveals-witcher-4/",
+   "source": "Polygon",
+   "title": "The Game Awards 2026: All the Confirmed Game Announcements at This Year’s Show",
+   "summary": "The Game Awards 2026 has already confirmed updates for The Witcher 4 and Disney games",
+   "content": "On Dec. 10, Geoff Keighley will host the 2026 Game Awards . And while there will be plenty of trophies handed out during the evening, including the sought-after GOTY prize, there is much more in store for audiences. As is tradition , the night will also include plenty of game announcements and reveals, some of which will be world premieres.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/21904001/TGA2020_RedRoom_SUNMOON_Statue_Center_01.jpg",
+   "ts": 1796326003.4327135,
+   "msg": 961
   }
  },
- "updated_at": "2026-12-03T17:26:26Z"
+ "updated_at": "2026-12-03T19:30:39Z"
 }
