@@ -854,7 +854,10 @@
   "cb98f2285381": 1796244798.4766595,
   "16cfaa136624": 1796250667.0107596,
   "0cfee563868c": 1796250715.0821545,
-  "8481c12f02cc": 1796250716.777944
+  "8481c12f02cc": 1796250716.777944,
+  "6acf1e4b8bbf": 1796258190.1443827,
+  "b7261c4f7840": 1796258190.1444354,
+  "3743d4368d64": 1796258191.8784664
  },
  "sent": [
   {
@@ -4483,27 +4486,27 @@
    "game": "Skyrim",
    "event": "skyrim mod makes killing npcs awkward",
    "msg": 906
+  },
+  {
+   "id": "b7261c4f7840",
+   "ts": 1796258190.6783524,
+   "source": "IGN",
+   "title": "103-Year-Old Woman Competes in Tekken 8 Tournament Against Fellow Senior Citizens",
+   "game": "Tekken 8",
+   "event": "103 year old woman competes tekken 8 tournament",
+   "msg": 907
+  },
+  {
+   "id": "3743d4368d64",
+   "ts": 1796258192.4169312,
+   "source": "IGN",
+   "title": "Turtle Beach Is Doing a Scavenger Hunt Inside GTA 6, And You Can Win $25,000 IRL",
+   "game": "Grand Theft Auto VI",
+   "event": "turtle beach gta 6 scavenger hunt 25k prize",
+   "msg": 908
   }
  ],
  "pending": {
-  "5ae7689400b1": {
-   "url": "https://www.ign.com/articles/this-gta-6-radio-station-represents-its-florida-inspired-setting-perfectly",
-   "source": "IGN",
-   "title": "This GTA 6 Radio Station Represents Its Florida-Inspired Setting Perfectly",
-   "summary": "Southern hip-hop deserves its respect in rap history and GTA 6 celebrates it with its own radio station full of bangers from Outkast, T.I., Trick Daddy, Gucci Mane, and so many more.",
-   "content": "Radio stations have always been a staple of Grand Theft Auto, filled with licensed (and some original) songs alongside crazy-ass talk shows. GTA 6 is unprecedented in this field, with its massive tracklist and over-the-top on-air personalities. But we all have the music genres we gravitate towards when picking out a station, and the one I'm rarely ever changing is Dirty South Classics – basically a playlist of the Southern hip-hop bangers I grew up listening to. It's also a thematic fit for GTA 6's setting of Leonida, an obvious parallel to the state of Florida. While you traditionally wouldn't consider South Florida or the city of Miami part of the American South, the rest of Florida is largely culturally aligned with the region's states like Georgia, Mississippi, and parts of Texas (namely Houston). These are key distinctions to make in the context of music, especially what we consider Southern hip-hop – colloquially known as 'dirty south' hip-hop, hence the station name. Deep bass, rattling hi-hats, catchy melodies with instrumentals that either align with aggressive trap beats or the more soulful funk; characteristics of the genre that you hear throughout Dirty South Classics. Because of its importance as a subgenre, and as a prominent cultural touchstone of the region that GTA 6 is trying to portray, it got its own dedicated station separate from VCRR, which is for more contemporary rap hits. So, admittedly, Dirty South Classics laser-targets uncs who scrapped in the schoolyard in the early/mid 2000s. Hell, the station is hosted by Trick Daddy and Trina, two major figures in the Southern rap game from Miami (with interstitials from Gucci Mane himself). Just in the first few hours of my playthrough of GTA 6, I kept thinking to myself, 'They put this song in the game?!' And they all took me back to a very specific time and place as I rapped along off the top of the brain like I was a youngin' all over again. I'm glad GTA 6 went with Outkast's \"Player's Ball\" instead of the Atlanta-based duo's more well-known hits. It has the quintessential sound of a classic Southern hip-hop track with a bold bassline and funky instrumentals rounded out with Andre 3000's falsetto hook. This particular style can be heard throughout their debut album \"Southernplayalisticadillacmuzik\" (1994) – although Outkast's sound changed in interesting ways afterward and exploded in popularity, it's still my favorite record of theirs. Knuck If You Buck's first four notes activate any 30-something-year-old who had to square up and run the fade at school in a moment's notice. On the other end of the genre spectrum, I can’t believe I'm hearing Dem Franchize Boyz' \"White Tee\" in a game in the year 2026. It was their first song to break containment in 2004 and it's an ode to, well, the universality of the plain white t-shirt – affordable, easy to match in any outfit, and helpful in keeping a low profile, as covered in the song's lyrics. This especially resonated in the era of tall tees in my neighborhood, but I still don't understand the hostility toward throwbacks. Maybe I shouldn't have been listening to them when I was a kid, but Three 6 Mafia's \"Side 2 Side\" was my favorite song from the Memphis-based trio. That dark, melancholic cello melody that runs throughout the track is undeniably catchy and Juicy J's flow on the last verse goes so hard. I'm a little surprised GTA 6 didn't go with the more popular remix featuring Bow Wow, but I am glad because the original version here is damn near perfect. Lastly, I have to shout out \"Knuck If You Buck\" by Crime Mob and Lil Scrappy , the universal fight or flight mode anthem. Its dark, aggressive sound and trunk-knocking bass makes you feel invincible, and those first four notes activate any 30-something-year-old who had to square up and run the fade at school in a moment's notice. I'm scratching the surface of the Dirty South Classics radio station, only four of the 39 songs which include hits from Big Tymers, T.I.",
-   "image": "https://assets-prd.ignimgs.com/2026/11/25/gta61-1795626092844.jpg",
-   "ts": 1795633013.220249
-  },
-  "dae73712ce8b": {
-   "url": "https://www.polygon.com/gta-6-leak-pc-port-settings-ps5-pro-ultra-medium-graphics-cards-price/",
-   "source": "Polygon",
-   "title": "New 'GTA 6' Leak Is Great News For PC Gamers, But There's A Catch",
-   "summary": "A new leak gives PC players a sense of what to expect from Grand Theft Auto 6 with souped-up settings that aren't possible on PS5 Pro or Xbox",
-   "content": "Much has been said about the differences between Grand Theft Auto 6 on PlayStation 5 and Xbox , but how will Rockstar Games' open-world game fare on PC? An official port has yet to be announced, but a recent leak of the Xbox build of the game has kicked off a race to recompile the game and make it unofficially available on more platforms. As that work continues, yet another leak offers PC players some perspective on what might be possible in GTA 6 when the game isn't held down by console constraints.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/jason2.JPG",
-   "ts": 1795633202.4534903
-  },
   "9dc9578e04b2": {
    "url": "https://www.polygon.com/gta-6-soft-lock-bug-chapter-3-game-breaking/",
    "source": "Polygon",
@@ -7418,7 +7421,27 @@
    "image": "http://assets2.ignimgs.com/2012/05/24/0104010506jpgjpg-8cdb40.jpg",
    "ts": 1796250717.2491677,
    "msg": 906
+  },
+  "b7261c4f7840": {
+   "url": "https://www.ign.com/articles/103-year-old-woman-competes-in-tekken-8-tournament-against-fellow-senior-citizens",
+   "source": "IGN",
+   "title": "103-Year-Old Woman Competes in Tekken 8 Tournament Against Fellow Senior Citizens",
+   "summary": "A 103-year-old woman is going viral after announcing her intentions to compete in a Tekken 8 tournament against fellow seniors.",
+   "content": "A 103-year-old woman is going viral after announcing her intentions to compete in a Tekken 8 tournament against fellow seniors. Toshiko Morishita is 103 years old. That means she was already in her 70s by the time the first Tekken game released in Japanese arcades in the mid-90s; now, more than 30 years later, she’s picking up an arcade stick and going to work practicing combos in the latest entry in Bandai Namco’s flagship fighting game franchise. Morishita made her debut in a YouTube video from Care Esports , an esports company that specializes in tournaments for senior citizens across a variety of video games to help keep them sharp and give them a fun activity. She’ll be taking part in a Tekken 8 tournament organized by this group as part of the 14th Care Esports Cup on December 6. She mains Jun Kazama, a character who was first introduced in Tekken 2 . She’s been playable in a handful of games in the franchise since then, with her most recent iteration being in Tekken 8. Jun isn’t exactly an easy character to learn, so it’s quite impressive that she’s Morishita’s fighter of choice — but it might have something to do with their shared love for nature, as Morishita is a big fan of flowers and even dabbled in flower arrangement as a hobby in the past. \"Well, at my age, I don’t expect to win, but even if I lose, it’s all in good fun,\" she said. “I’ll do my best.” Hiroshi Saito, facility director for Amigo Club Konan, described Morishita as “incredibly sharp,” saying she hasn’t shown any signs of cognitive decline and is fiercely independent. “She takes care of all her own needs and has a very clear sense of judgement, and she’s such a kind person who only asks for help when she truly can’t do something herself,” he said. “Regarding Tekken, I worried she might find a fighting game a bit too barbaric, but when she tried it, she said it was fun. “We really wanted to see a 103-year-old taking on such a new challenge. I think that’s something that can really encourage everyone, so I hope she enjoys herself this time.” Morishita isn’t the only elder who’s taking up fighting games; last year, French nursing home chain Domitys held a Street Fighter 6 tournament that paired its residents with younger players, with the winners getting an all-expenses paid trip to Evo France. And this November, a 52-year-old YouTuber revealed that he was using Tekken as a way to learn martial arts in order to keep up with his son. The elderly aren’t the only ones making a splash in the fighting game scene. A swath of young talent has also turned heads at tournaments over the last few years, with names like 14-year-old Craime making Top 8 at Evo 2026 , 17-year-old Blaz leading his team to victory at the Street Fighter League Americas Finals , and even a 13-year-old player wrecking shop in his Tekken bracket at Thaiger Uppercut just last month. Image Credits: Care Esports, YouTube",
+   "image": "https://assets-prd.ignimgs.com/2026/12/02/103-year-old-woman-competes-tekken-tournament-1796252716705.jpg",
+   "ts": 1796258190.6783614,
+   "msg": 907
+  },
+  "3743d4368d64": {
+   "url": "https://www.ign.com/articles/turtle-beach-is-doing-a-scavenger-hunt-inside-gta-6-and-you-can-win-25000-irl",
+   "source": "IGN",
+   "title": "Turtle Beach Is Doing a Scavenger Hunt Inside GTA 6, And You Can Win $25,000 IRL",
+   "summary": "Turtle Beach has announced a scavenger hunt within GTA 6, and the winner will get $25,000 in real, cold, hard cash.",
+   "content": "Turtle Beach has announced a scavenger hunt within GTA 6, and the winner will get $25,000 in real, cold, hard cash. For the last couple of months, we've seen countless brands riding the GTA 6 hype wave. Popeyes and Subway made a GTA sandwich, a burger chain partnered with Rockstar Games to turn itself into a fast food joint from the GTA universe, and much, much more. However, Turtle Beach isn't really asking you to buy anything; instead, they're giving one person a heap of money as part of a viral marketing campaign. The gaming hardware company has tasked fans with finding a palm tree in GTA 6 that closely resembles the one in their own logo. Vice City is of course filled with all kinds of palm trees, so it's sort of a needle-in-a-haystack situation. Players can snap a picture of various palm trees and upload it to Turtle Beach's website , where they will then give you a score based on how closely it matches up with the one in the company's logo. WIN $25,000 IN CASH 💰 No heist required. Just capture the palm trees you spot in-game for a chance to win. See you on the hunt. Details via link in bio or below. Open to individuals residing in a market where Turtle Beach products are sold, age of majority in their jurisdiction of residence. Void where prohibited. Entry Period ends 12/10/26. Subject to Rules; link in bio or here: https://t.co/jjx6Wyto2x — Turtle Beach (@TurtleBeach) December 1, 2026 The contest will run until December 10, and then a real arborist will review the top submissions to select a winner. It's a pretty crazy marketing stunt, but one that is bound to lead to a fun side quest for fans. Some GTA 6 players have been complaining there's not much to do after you finish the main story, so if you're spending a lot of time driving around, looking for cars to steal or corner stores to rob, this may be productive. Of course, you'll be competing against a lot of other people. Rockstar Games confirmed that GTA 6 sold 32.5 million copies in pre-sales alone , and PlayStation stated that 39 million people played the game on PS5 in the first week. As a result, there may be anywhere between 50 to 60 million people playing this game right now, if not more. In somewhat related news, a recent report also revealed new details about how much money Rockstar spent licensing the various songs featured in GTA 6 . As you might guess, it's a lot, but not every artist was pleased with the offers they received. Just getting started in GTA 6 or wondering what to do next? Check out the Official Grand Theft Auto 6 guide right here on IGN. If you're still getting your bearings, discover GTA's new systems with the Beginner's Guide - 67 Tips and Tricks , or get all the details on the first chapters with the Chapter 1 Guide and Tips , Chapter 2 Guide and Tips , and Chapter 3 Guide and Tips . If you're already driving all around Leonida and want to know everything there is to find and do, see the Leonida interactive map .",
+   "image": "https://assets-prd.ignimgs.com/2026/11/17/gta-6-spekulationen-beziehungssystem-1794933650291.jpg",
+   "ts": 1796258192.4169376,
+   "msg": 908
   }
  },
- "updated_at": "2026-12-02T22:35:53Z"
+ "updated_at": "2026-12-03T00:40:29Z"
 }
