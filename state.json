@@ -1007,7 +1007,10 @@
   "c36e98419c24": 1796380533.3863416,
   "57a932e86c53": 1796380534.9488807,
   "2d63883b8478": 1796380534.9489598,
-  "2ce2250d9dcb": 1796380534.9489665
+  "2ce2250d9dcb": 1796380534.9489665,
+  "897058ac14bb": 1796384143.8676612,
+  "6f364248a16e": 1796384145.5605261,
+  "f0fd2df5a11a": 1796384145.5605931
  },
  "sent": [
   {
@@ -5329,19 +5332,18 @@
    "game": "Alien Trilogy",
    "event": "alien trilogy remaster announced nightdive studios",
    "msg": 1003
+  },
+  {
+   "id": "897058ac14bb",
+   "ts": 1796384144.3603897,
+   "source": "IGN",
+   "title": "From Picking Up Lucia to Becoming Irredeemable, Here Are All the Ways People Are Already Speedrunning GTA 6",
+   "game": "Grand Theft Auto VI",
+   "event": "gta 6 speedrun categories practiced",
+   "msg": 1004
   }
  ],
  "pending": {
-  "ea5be13a4f83": {
-   "url": "https://www.eurogamer.net/faraway-eliss-annapurna-interactive-16-years-finally-here",
-   "source": "Eurogamer",
-   "title": "At last, I've finally played Faraway, an enigma I've been waiting 16 years to see",
-   "summary": "For 16 years I've been watching the skies. It was 16 years ago, back in the first giddy rush of smartphone gaming, that I saw a 30-second trailer for a game set in space. It was a game about a comet, hurtling through the unknown. It wasn't clear what you'd do in this game, whether you'd control the comet itself or the space it moved through. It wasn't clear if this was some kind of arcade game, or a new spin on the endless runner, or even just a kind of cosmic sandbox. All I had was the comet and a name: Faraway. Faraway! I was captivated. Read more",
-   "content": "",
-   "image": "https://assetsio.gnwcdn.com/20261026151726_1.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "ts": 1795783004.3077197,
-   "msg": 673
-  },
   "dcdd7b402a78": {
    "url": "https://www.ign.com/articles/despite-take-two-takedown-vibecoding-teen-behind-nuked-gta-6-pc-port-project-leonida-vows-to-continue",
    "source": "IGN",
@@ -8331,7 +8333,17 @@
    "image": "https://www.videogameschronicle.com/files/2026/12/Alien_Trilogy_16-9.jpg",
    "ts": 1796380533.74877,
    "msg": 1003
+  },
+  "897058ac14bb": {
+   "url": "https://www.ign.com/articles/gta-6-speedrunning-irredeemable-pick-up-lucia-1-million-dollars",
+   "source": "IGN",
+   "title": "From Picking Up Lucia to Becoming Irredeemable, Here Are All the Ways People Are Already Speedrunning GTA 6",
+   "summary": "The leaderboards for GTA 6 speedrunning open later this month. In the meantime, runners are practicing in their own creative categories.",
+   "content": "GTA 6 has been out for a couple of weeks now, so inevitably, players are already looking for ways to speedrun it. After all, GTA 5 has a very competitive speedrunning scene, with the Any% speedrun down to five hours and 36 minutes. Warning! GTA 6 spoilers follow. However, with many of us still struggling to get through GTA 6 at a normal pace, speedrunning for this game hasn't kicked off in earnest just yet. Some streamers are practicing techniques, trying to find skips, and knuckle down in earlier parts of the game ahead of their full speedruns. For now, we're still waiting to see where the records land. In fact, Speedrun.com hasn't even opened its GTA 6 leaderboards yet. The embargo lifts on December 14, giving runners time to both beat the game normally and research their speedruns. In the meantime, some players are still eager to speedrun something to do with GTA 6, which is where smaller, often more lighthearted categories spring up. The first category like this is Lucia%. The rules here are simple: blast your way through GTA 6, up until the point you pick up Lucia from prison. That means doing the first few tasks as Jason as quickly as possible, and all without getting distracted by unnecessary side content. Speedrunner EZScape has shared his own run , where he breaks down each step. Here, he manages to pull everything off in 49 minutes, 27 seconds. This is accomplished with a few tricks, particularly one that lets you skip phone calls which take up a lot of time. However, you also need to know every early game mission like the back of your hand, so you're doing everything as quickly as possible. If we break it down to milliseconds, this has been ever so slightly beaten by another runner , but we can expect it to come down much further than that as more skips and more optimal paths are discovered. The other category I'm seeing float around is much less sane than this. Others are speedrunning how fast they can get their criminal profile to go from Professional to Irredeemable. Yes, that basically means just going on a giant killing spree until you're told you've committed so much evil that you cannot come back from it. From what I can see, PR0B4BL3C4US3S has the record over on YouTube, managing to become Irredeemable in just three minutes and 15 seconds. They accomplish this by driving a huge vehicle across the beach, running over as many NPCs as possible. Another method is to just go on a huge shooting spree, although you'll need to avoid dying before your criminal profile dips far enough. You can see this in YouTuber Trojan's attempt here, which took three minutes and 22 seconds. Going from Professional to Irredeemable in just 3.5 minutes in GTA 6 😭 https://t.co/PMBeAmA2Bd — Urban GTA 6 (@Urban_GTA_6) November 27, 2026 Others are sticking to speedrunning individual missions, so they can practice for the big categories when they go live. One of the longest earlier categories we're seeing at this stage involves going from $0 to $1 million as fast as you can. YouTuber Zemie has shared an attempt of this, pulling off the feat later into the game, when you can rob from more businesses. It takes three hours and 14 minutes, so you better get comfortable if you're willing to try this category out. How to Rob Large Banks Back to Back in GTA 6 https://t.co/Z36bdC4b87 — Zemie (@Zemie) December 2, 2026 Right now, none of these are on any formal leaderboards. We know that Lucia% will be added as a side category when the Speedrun.com leaderboards open, but it remains to be seen if Irredeemable and $1 million take off. When the leaderboards are live, the following main categories will be included: Any%: Get an ending as fast as possible. Separate categories for mission checkpoint skips or no mission checkpoint skips. Chapters: The speedrun of individual chapters, rather than the full game. Right now, there are only plans in place for Chapters 1 and 2, with moderators still deciding how to handle later chapters. The GTA 5 leaderboards h",
+   "image": "https://assets-prd.ignimgs.com/2026/11/25/gtavi-10-1795610461067.jpg",
+   "ts": 1796384144.360401,
+   "msg": 1004
   }
  },
- "updated_at": "2026-12-04T10:39:29Z"
+ "updated_at": "2026-12-04T11:39:40Z"
 }
