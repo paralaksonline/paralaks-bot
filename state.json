@@ -1084,7 +1084,9 @@
   "a401c828e46a": 1796423660.15064,
   "d4d725dd83a6": 1796423661.6813767,
   "83490d57e215": 1796423661.6814444,
-  "c4d9ccce804a": 1796423661.6814547
+  "c4d9ccce804a": 1796423661.6814547,
+  "d0c54e4f3248": 1796427123.3592937,
+  "0af266ac6814": 1796427127.4975402
  },
  "sent": [
   {
@@ -5766,6 +5768,15 @@
    "game": "",
    "event": "cozy driving games genre analysis",
    "msg": 1049
+  },
+  {
+   "id": "0af266ac6814",
+   "ts": 1796427128.0427594,
+   "source": "IGN",
+   "title": "Marvel's Iron Man Was Reportedly Removed From The Game Awards Following Gameplay Leak",
+   "game": "Marvel's Iron Man",
+   "event": "marvels iron man removed from game awards",
+   "msg": 1050
   }
  ],
  "pending": {
@@ -8758,7 +8769,17 @@
    "image": "https://assets-prd.ignimgs.com/2026/12/04/carly-rae-jepsen-playing-gta-6-1796418380444.png",
    "ts": 1796423660.4812598,
    "msg": 1048
+  },
+  "0af266ac6814": {
+   "url": "https://www.ign.com/articles/marvels-iron-man-was-reportedly-removed-from-the-game-awards-following-gameplay-leak",
+   "source": "IGN",
+   "title": "Marvel's Iron Man Was Reportedly Removed From The Game Awards Following Gameplay Leak",
+   "summary": "A report from Bloomberg suggests the debut trailer for EA’s Iron Man was originally intended to air at The Game Awards next week but was removed from the event’s programming after a gameplay leak surfaced in August.",
+   "content": "A report from Bloomberg suggests the debut trailer for EA’s Iron Man was originally intended to air at The Game Awards next week but was removed from the event’s programming after a gameplay leak surfaced in August. Yesterday, the trio of Marvel Games, EA, and Motive Studios finally revealed the first trailer for their highly anticipated Iron Man game. Needless to say, fans were hype — but the announcement came at a strange time, given that The Game Awards are right around the corner. Geoff Keighley’s annual The Game Awards presentation is the number one place for game publishers and studios to show off their upcoming projects. World premieres of forthcoming games are the big draw of the event, and a grand reveal for Marvel’s Iron Man on the main stage seemed like a no-brainer. However, Bloomberg sources close to the situation say a gameplay leak that surfaced online earlier this year is to blame for this decision. EA later confirmed that the leak was legit ; the footage showed an armored Tony Stark taking down enemies and flying through the sky, similar to what we saw in the game’s first official trailer. Speaking with reporter Jason Schreier, anonymous sources familiar with EA’s marketing methods say the publisher had initially planned to show yesterday’s trailer at The Game Awards. Schreier says these sources asked not to be identified, explaining that they weren’t permitted to speak to the press. These sources also claimed that the leak was the reason why Iron Man’s grand reveal was moved a week ahead, though it’s still unclear as to whether or not that decision was spearheaded by Keighley and The Game Awards team, or if the trifecta of EA, Marvel, and Motive decided to pull out of the event. Regardless, the excitement for Iron Man still stands. It releases in 2027, though no exact date has yet been shared. The game will come with an actual disc in its physical edition and won’t feature microtransactions, something players have been celebrating online. The trailer showed off a few character cameos in Ultron, The Wasp, and Madame Masque, among a few others who are more ambiguous. Iron Man will also feature an original story that takes players on Tony Stark’s journey from his origins as a celebrity tech billionaire to the superhero we know and love today. Players can use several methods to take down enemies, whether on the ground with melee attacks or from the air using ranged weapons. Armor customization is also a feature that was showcased, allowing players to deck out their suit’s shoulder and forearms — and that’s just from what we’ve seen so far. More information is expected to be revealed at the Iron Man Direct on January 20. IGN has reached out to EA for comment.",
+   "image": "https://assets-prd.ignimgs.com/2026/12/02/iron-man-1796229948938.jpg",
+   "ts": 1796427128.042767,
+   "msg": 1050
   }
  },
- "updated_at": "2026-12-04T22:38:17Z"
+ "updated_at": "2026-12-04T23:36:04Z"
 }
