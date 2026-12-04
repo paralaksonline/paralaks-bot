@@ -1,5 +1,5 @@
 {
- "telegram_offset": 990434154,
+ "telegram_offset": 990434156,
  "seen": {
   "4d088d3cc7ff": 1795460673.37676,
   "52aa77fab725": 1795460673.37676,
@@ -1076,7 +1076,15 @@
   "b2101e46bc33": 1796417446.5948465,
   "05d68cb3b757": 1796420312.51749,
   "cc233ffb0d26": 1796420312.51749,
-  "a0455ea7390e": 1796420320.5629063
+  "a0455ea7390e": 1796420320.5629063,
+  "7ceb33553099": 1796423645.9949934,
+  "1eb95551435f": 1796423657.1037729,
+  "2d67d40e84fb": 1796423658.6234412,
+  "394f9f320f30": 1796423660.1505687,
+  "a401c828e46a": 1796423660.15064,
+  "d4d725dd83a6": 1796423661.6813767,
+  "83490d57e215": 1796423661.6814444,
+  "c4d9ccce804a": 1796423661.6814547
  },
  "sent": [
   {
@@ -5722,39 +5730,45 @@
    "game": "Grand Theft Auto VI",
    "event": "gta 6 audacity stock mission guide",
    "msg": 1039
+  },
+  {
+   "id": "1eb95551435f",
+   "ts": 1796423657.4233227,
+   "source": "IGN",
+   "title": "Fortnite Confirms Extended Treasure Hours After Fans Campaign for the Pirate Token at Season's End",
+   "game": "Fortnite",
+   "event": "fortnite extended treasure hours announced",
+   "msg": 1046
+  },
+  {
+   "id": "2d67d40e84fb",
+   "ts": 1796423658.9504466,
+   "source": "IGN",
+   "title": "Arkham Horror: The Card Game Is Coming to PC and Mac in 2027",
+   "game": "Arkham Horror: The Card Game",
+   "event": "arkham horror the card game announced for pc",
+   "msg": 1047
+  },
+  {
+   "id": "a401c828e46a",
+   "ts": 1796423660.4812558,
+   "source": "IGN",
+   "title": "Carly Rae Jepsen Plays GTA 6 in New Video Featuring One of the Game's Best Missions",
+   "game": "Grand Theft Auto VI",
+   "event": "carly rae jepsen plays gta 6 mission",
+   "msg": 1048
+  },
+  {
+   "id": "c4d9ccce804a",
+   "ts": 1796423662.0175705,
+   "source": "Polygon",
+   "title": "The Rise of Cozy Driving",
+   "game": "",
+   "event": "cozy driving games genre analysis",
+   "msg": 1049
   }
  ],
  "pending": {
-  "15b73d291c7d": {
-   "url": "https://www.ign.com/articles/gta-6s-criminal-profile-isnt-a-morality-spectrum-its-an-rpg-class-system",
-   "source": "IGN",
-   "title": "GTA 6’s Criminal Profile Isn’t a Morality Spectrum – It’s an RPG Class System",
-   "summary": "Doing violent crimes changes your criminal profile in GTA 6, but this isn't a punishment for being \"evil\" - it's a new take on the RPG class system.",
-   "content": "This is an opinion piece from writer Samuel Horti. IGN's opinion columns represent the personal viewpoints of the writer, drawing on their own experiences and research to explore the exciting world of video games. GTA 6 is a tender love story about a couple clinging to each other through chaos, about the impossible lengths people go for their families, about second chances and forgiveness, about the small moments of romance – watching TV entwined on the sofa, holding hands on the beach, an unexpected compliment – in which relationships bloom. It is also a game where you can grab a bystander with a digger's claw and squeeze until their head pops. Modern GTA games have sometimes struggled to square attempts at serious protagonists, or at least protagonists with any depth or humanity, with their inevitable open-world crime sprees. It's hard to take a potentially poignant cut-scene seriously when you've just mowed down 25 pedestrians with a machine gun, and pelted another dozen with RPGs. GTA 6's main characters, Lucia and Jason, are the deepest, most human protagonists in the series so far. They are relatable and grounded, kind and loyal, silly in spurts. The early goings task Jason with fixing up his leaking, ramshackle house in service of Lucia, so she has something resembling a home to return to from prison – later, they hear a friend is grieving and immediately rush to his side for his favorite activity, a fishing trip. You'd think, to make that work, Rockstar would need you to be a nice, moral person in the open world. After all, this GTA is clearly more concerned with consequences than ever before: its criminal profile system ranks you from \"professional\" to \"psycho\" depending on your aggression, and appears to want to constrain your most perverse instincts. Too much random killing makes you \"irredeemable\", with permanent narrative and gameplay consequences. But I've been playing a pair of criminals who, while not savage psychopaths, are violent at the first opportunity. And I've discovered that GTA 6 not only allows this, but wallows in it – and yet somehow steel feels narratively coherent. See, I don't think criminal profile is a morality system, as others have suggested. I think it's actually a role-playing class system. Its different levels are archetypes, suggestions for you to follow, or to pick and choose your behaviour from – the fact that you can reach psychopathic levels of violence is implicit permission to act out and still rationalize your actions within the game's framework. The criminal profile's different levels are role-playing game archetypes to pick and choose your behaviour from. About 35 hours in, my Jason and Lucia are both \"violent\", although Jason has see-sawed in and out of \"psycho\". I've got there without rampaging through the streets, and I've even opted for stealth whenever possible (albeit, silent headshots instead of non-lethal chokes). They are, however, utterly ruthless. Any spark of trouble is snuffed out by a bullet from one of their pistols. Insults are punishable by death. A man who follows Lucia into an alleyway, leering and asking where the nearest ATM is, gets a bullet between the eyes before he finishes his question. A woman who pulls out a baseball bat after a car crash is promptly deleted. Criminals breaking into a secure van find themselves robbed and murdered. It's headshots whenever possible, and enemies who are incapacitated by bullets to their limbs are executed when they're on the floor, John Wick style (Rockstar built animations specifically for this). I've never once felt judged or penalised for my actions. It actually feels like Rockstar gives you both the opportunity and the provocation to be a monster: random NPCs are more aggressive, and some will even start shooting if you crash into them. I've watched somebody break into my car's trunk, I've been hauled off my bike by a pair of criminals, and seen another duo fleeing a robbery, carrying a tempting bag of cash. In all t",
-   "image": "https://assets-prd.ignimgs.com/2026/11/26/gta-6-robbery-1795698467947.jpg",
-   "ts": 1795878618.092508,
-   "msg": 717
-  },
-  "c577953f1653": {
-   "url": "https://www.polygon.com/marvel-snap-black-friday-deal-problem/",
-   "source": "Polygon",
-   "title": "Marvel Snap's Black Friday Deal Went Terribly Wrong",
-   "summary": "Marvel Snap's anticipated Black Friday discounts didn't happen for most players",
-   "content": "Marvel Snap players had been saving up for Black Friday deals on Collector's Packs that could net them new cards. When the daily reset that was supposed to kick off the discount finally rolled around, though, something went wrong.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/25437723/marvel_snap_spotlight_cache_may_2024_key_art.jpeg",
-   "ts": 1795878619.6272233,
-   "msg": 718
-  },
-  "e6f50809d4a0": {
-   "url": "https://www.polygon.com/yooka-laylee-and-the-impossible-lair-no-xbox-port/",
-   "source": "Polygon",
-   "title": "Xbox players Angry They Aren't Getting The Next Official Yooka-Laylee Release",
-   "summary": "Yooka-Laylee and the Impossible Lair: Definitive Edition is not coming to Xbox consoles",
-   "content": "Yooka-Laylee and the Impossible Lair : Definitive Edition is skipping Microsoft's gaming platforms, and Xbox players aren't happy because Playtonic has typically released games in this Banjo-Kazooie spiritual successor series on Xbox consoles.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/impossible-lair.png",
-   "ts": 1795881165.2554166,
-   "msg": 719
-  },
   "228be7318e53": {
    "url": "https://www.videogameschronicle.com/guide/gta-6-peewees-billboard-locations-rewards/",
    "source": "VGC",
@@ -8714,7 +8728,37 @@
    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta6_guide_papaaudacity_lead.jpg",
    "ts": 1796420321.0737336,
    "msg": 1039
+  },
+  "1eb95551435f": {
+   "url": "https://www.ign.com/articles/fortnite-confirms-extended-treasure-hours-after-fans-campaign-for-the-pirate-token-at-seasons-end",
+   "source": "IGN",
+   "title": "Fortnite Confirms Extended Treasure Hours After Fans Campaign for the Pirate Token at Season's End",
+   "summary": "Epic Games has officially confirmed Extended Treasure Hours after Fortnite players begged for higher drop rates for the elusive Pirate Token.",
+   "content": "Epic Games has officially confirmed Extended Treasure Hours after Fortnite players begged for higher drop rates for the elusive Pirate Token. After fans got #ExtendTheTreasureHour trending on social media, the developer behind the massively popular multiplayer experience delivered the update the community hoped to see. In its own post , Epic said more Treasure Hours will take place tonight from 6:00pm – 9:00pm ET, bringing boosted rates for both the Pirate Token and the Gold Outfits. The post itself didn't quite specifically mention the hashtag or the thousands of fans and content creators who backed it, instead saying the hours were here to celebrate 100 million Fortnite players. Given the announcement arrived without any heads-up and just hours before the window opens, though, it seems Epic knew exactly what fans wanted and how to make them happy. You can see the stats for boosted rates below. 100! Thanks for the feedback. — Chris Yu 🥨 (Tofu Chris) (@EpicTofuChris) December 4, 2026 Fortnite Treasure Hours Drop Rates December 4 - 3x Pirate Shop Access - 30x Gold Outfits (15x w/ 2x Golden Week Boost) If you're unfamiliar with all of the pirate lingo that's been thrown around by Epic the last few weeks, you should know that Fortnite's new Chapter 7 Mini-Season, Treasure Hunters, has taken the world by storm. Featuring a pile of golden pirate-themed cosmetics and a whole One Piece makeover, millions have flocked to the battle royale shooter in hopes of uncovering the Pirate Token. The collectible, which has a 1:137,000 chance of dropping from any in-game chest, allows players to claim almost any item from the shop for free for a whopping 14 days. It's low odds for unprecedented reward, as the developers did their best to compete with the gaming juggernaut that was and is GTA 6 , but it's almost time for Treasure Hunters – and the Pirate Token – to come to an end. Fortnite will end its latest Chapter and launch into Fortnite Infinite tomorrow, bringing the Mini-Season to an end with it. A one-last-hurrah final Treasure Hours has been scheduled to bring the highest drop rates yet before tomorrow's finale event. Some in-game goodies have helped calm those who have yet to collect the coin even after hundreds of hours, but it's clearly not been enough. #ExtendTheTreasureHour was born as the week and the chances of grabbing a token have drawn to a close. The goal, of course, was to bring boosted rates to Fortnite for at least a little bit longer than the two-hour finale window set for tomorrow, with major content creators in the community – as well as other gaming groups like the Overwatch community – joining in. One of the more popular posts came from family-friendly streamer and GTA 6 NPC murderer Nick Eh 30, who said he would finally \"say a swear word\" if hours weren't extended. (Thank heavens that didn't happen.) Fortnite Chapter 7 will end and Fortnite Infinite will begin when the Out of Time event starts tomorrow, December 5, at 11:00am PT / 2:00pm ET. For a breakdown of the news, rumors, and reveals surrounding the event, click here . #ExtendTheTreasureHour https://t.co/cZeHwzXQDu — gab (@fvzgabriel) December 4, 2026 I finally found the Pirate Token and I want EVERYONE else to find it too! #ExtendTheTreasureHour @Fortnite https://t.co/AQ6KDUA7Tt — Typical Gamer (@TypicalGamer) December 4, 2026 The Cavalry’s Here… #ExtendTheTreasureHour @Fortnite 🪎 https://t.co/tN4l5jqpbw — Overwatch Cavalry (@OWCavalry) December 4, 2026 if fortnite doesnt #ExtendTheTreasureHour ill say a swear word https://t.co/V8N9Jhltxw — Nick Eh 30 (@NickEh30) December 4, 2026",
+   "image": "https://assets-prd.ignimgs.com/2026/12/04/fortnite-extended-treasure-hours-1796413748466.png",
+   "ts": 1796423657.423328,
+   "msg": 1046
+  },
+  "2d67d40e84fb": {
+   "url": "https://www.ign.com/articles/arkham-horror-the-card-game-is-coming-to-pc-and-mac-in-2027",
+   "source": "IGN",
+   "title": "Arkham Horror: The Card Game Is Coming to PC and Mac in 2027",
+   "summary": "",
+   "content": "Announced today during Fantasy Flight Games’ “In-Flight Report” at PAX Unplugged, the popular cooperative Arkham Horror: The Card Game is making the jump from the tabletop and bringing all the cults, demons, and eldritch horrors fans love to PC and Mac next year. Originally released a decade ago, Arkham Horror: The Card Game is set in the 1920’s in a little town in Massachusetts named Arkham where things are never quite as they seem, and dangers lurk in the dark. Part deck builder, part trading card game, part evolving campaign, this new digital adaptation is being developed by Tree Fort Games. Launching with the starter campaign and content found in the Revised Core Set (2021), “Night of the Zealot” and “Dunwich Legacy” expansions and their five stand-alone investigators (Roland Banks, Daisy Walker, “Skids” O’Toole, Agnes Baker, and Wendy Adams), the team is working and focused on making those specific experiences, in their words, “perfect”. For fans of the game, you will also be pleased to know that this digital version will also include the remixed “Return to…” versions of both the Zealot and Dunwich campaigns to really put your team’s skills to the test. These two sets alone equate to hundreds of cards that players will be able to use to construct and build out their investigators' personal decks, and being a deck-builder, Tree Fort Games is taking great care to make sure that it will be able to appeal to both new players and those who have many games of the physical card game under their belt. Chris Fortier, Founder of Tree Fort Games, shares, “We are absolutely implementing full deck building. To support new players, we will ensure a variety of pre-made decks are available but the deck building in this game is one of the core attractions for us and we would never dream of taking a shortcut here. And that includes all of the variety of potential upgrades between scenarios as well.” “Bringing that vaulted content to a whole new set of fans in a super accessible digital format is something that we’re especially excited about. For those longtime fans out there, you - like me - may have been disappointed or upset when Fantasy Flight Games “vaulted” a number of their legacy sets and expansions for the LCG were retired, making these out-of-print products incredibly difficult and expensive to find, but will find new life here with in the digital version. “Bringing that vaulted content to a whole new set of fans in a super accessible digital format is something that we’re especially excited about.\" And while they haven’t laid out a release schedule for any additional content just yet, Chris promises that they are going to keep their releases “simple and incredibly easy to understand”, avoiding the confusion that could arise from the various types of expansions that the physical card game receives. Especially in previous years. “I’ve been a dedicated Arkham Horror player for almost as long as I’ve been building video games,” said Chris Fortier, Founder of Tree Fort Games. “Partnering with Fantasy Flight Games to create an enhanced, digital edition for fellow fans is a literal dream come true. We’re building the game to be an authentic experience that brings core set nostalgia to long-time Arkham Horror fans like me, while also welcoming a whole new group of gamers into this beloved experience.” When asked about what his favorite campaign has been or favorite deck to run, Chris shared, \"My most successful run on tabletop was an Agnes deck with my co-op buddy running Jenny Barnes. This was pre-Taboo so Double or Nothing shenanigans, Lightning Gun, the works. My favorite campaign is Path to Carcosa and we got absolutely destroyed in the final scenario.\" Chris continued, \"My favorite roleplay moment was accepting the 'bad ending' in Circle Undone where the Silver Twilight Lodge wins and you don’t do the final scenario. It made perfect sense in context for our characters!\" The folks over at Fantasy Flight Games is just as excited for t",
+   "image": "https://assets-prd.ignimgs.com/2026/12/04/arkham-horror-tcg-de-screenshot-pc-mac-01-1920x1080-1796408776166.png",
+   "ts": 1796423658.9504528,
+   "msg": 1047
+  },
+  "a401c828e46a": {
+   "url": "https://www.ign.com/articles/carly-rae-jepsen-plays-gta-6-in-new-video-featuring-one-of-the-games-best-missions",
+   "source": "IGN",
+   "title": "Carly Rae Jepsen Plays GTA 6 in New Video Featuring One of the Game's Best Missions",
+   "summary": "Pop star Carly Rae Jepsen might be one of the biggest fans of GTA 6, and to prove it, she shared a video of her playing through one of Chapter 1's best missions.",
+   "content": "Pop star Carly Rae Jepsen might be one of the biggest fans of GTA 6 , and to prove it, she shared a video of herself playing through one of Chapter 1's best missions. Warning! Light spoilers for GTA 6 follow. Jepsen has made headlines the last few weeks, but it's not because she's releasing new music (though she did do that in September). \"Run Away With Me,\" the intro track from her 2015 record Emotion, has exploded since it was featured in Rockstar Games' new Grand Theft Auto game, and its placement toward the end of Chapter 1 has only helped it reach new heights. Making good on her promise to become a \"late-in-life gamer\" after purchasing a PlayStation 5 earlier this week, Jepsen returned to social media to prove that she wasn't messing around. Not only did she share footage of herself playing GTA 6, but the mission she chosen was 'Day Release,' the same one that just so happens to feature her song. You can listen to \"Run Away With Me\" in the game via radio stations in vehicles or headphones, but it's the Chapter 1 moment where the song really shines. Set up almost as a highlight reel as Jason and Lucia truly take Vice City for the first time, the mission sees the duo racing on jet skis and in sports cars, with everything backed by the beat of a remix of Jepsen's music. @carlyraejepsen 🗣️TAKE ME🗣️TO THE 🗣️FEELING… So great to have you in Vice City 🩷 — Rockstar Games (@RockstarGames) December 4, 2026 Plenty of musicians have been featured in GTA games over the decades, and GTA 6 is no different. Jepsen has taken to the series more than most, though, with this new footage only serving as further proof of that fact. Okay, is her gameplay flawless? No, but for someone who said they're only just now getting into gaming, it didn't take her long to get a handle on the controls. Crashes (and maybe one killed NPC) or not, it's a great watch. \"Jason said it's just a scratch, so that's what I call a supportive boyfriend,\" she said. \"Am I getting good? I'm kind of getting good!\" she added. @carlyraejepsen @arthurdesviado \"Am i getting good?\" https://t.co/lIuy0qdhw5 — ⋆୨୧˚ (@eternalchappell) December 4, 2026 Jepsen is an award-winning singer-songwriter with a laundry list of hits – including \"Call Me Maybe,\" \"Good Time,\" and \"Run Away With Me\" – under her belt, and now she's also one of the millions who helped GTA 6 become the biggest entertainment launch of all time . Like many others , IGN gave it a 10/10 review . We’ve got the Official GTA 6 guide here on IGN, complete with comprehensive walkthroughs for every chapter and mission. No matter where you are in the story, you’ll want to check our guides to Chapter 1 Missables , Chapter 2 Missables , Chapter 3 Missables , and Chapter 4 Missables before moving on. Our guides and interactive map can also help you track down Standout Vehicles and Unique Weapon Variants , plus collectibles like Discovered Styles and much more. Image courtesy of Carly Rae Jepsen.",
+   "image": "https://assets-prd.ignimgs.com/2026/12/04/carly-rae-jepsen-playing-gta-6-1796418380444.png",
+   "ts": 1796423660.4812598,
+   "msg": 1048
   }
  },
- "updated_at": "2026-12-04T21:42:36Z"
+ "updated_at": "2026-12-04T22:38:17Z"
 }
