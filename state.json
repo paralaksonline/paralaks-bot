@@ -1012,7 +1012,16 @@
   "6f364248a16e": 1796384145.5605261,
   "f0fd2df5a11a": 1796384145.5605931,
   "260cfbe3e2b4": 1796388207.3519356,
-  "b47ab405fee7": 1796388212.597464
+  "b47ab405fee7": 1796388212.597464,
+  "c0e7a3be8f55": 1796392646.267767,
+  "ddb4c3154873": 1796392646.267767,
+  "e921d25ddea5": 1796392646.267767,
+  "1a5d6cedf8cf": 1796392654.8206544,
+  "4476b2796e1b": 1796392656.545237,
+  "4bf8633ac7e1": 1796392658.226407,
+  "a5d61c6543ea": 1796392659.901017,
+  "b8e396ef4dc4": 1796392659.9010947,
+  "0cf851011ad7": 1796392661.615301
  },
  "sent": [
   {
@@ -5352,59 +5361,54 @@
    "game": "",
    "event": "uk government demands stronger loot box protections",
    "msg": 1005
+  },
+  {
+   "id": "1a5d6cedf8cf",
+   "ts": 1796392655.3451068,
+   "source": "IGN",
+   "title": "The Home Alone House Is Coming to Disney Dreamlight Valley",
+   "game": "Disney Dreamlight Valley",
+   "event": "home alone house coming to disney dreamlight valley",
+   "msg": 1006
+  },
+  {
+   "id": "4476b2796e1b",
+   "ts": 1796392657.0263,
+   "source": "IGN",
+   "title": "Some GTA 6 Players Are Confused About How to Get the Various Chapter 3 Final Mission Endings — Here's How It Actually Works",
+   "game": "Grand Theft Auto VI",
+   "event": "gta 6 chapter 3 endings guide",
+   "msg": 1007
+  },
+  {
+   "id": "4bf8633ac7e1",
+   "ts": 1796392658.7009137,
+   "source": "Eurogamer",
+   "title": "No Man's Sky boss assures eager fans planet sim Light No Fire is still on the way, but the studio isn't showing \"anything new just yet\"",
+   "game": "Light No Fire",
+   "event": "light no fire development update",
+   "msg": 1008
+  },
+  {
+   "id": "b8e396ef4dc4",
+   "ts": 1796392660.4152005,
+   "source": "Eurogamer",
+   "title": "Guilty Gear Strive takes a leaf out of Street Fighter 6's book, reintroduces its own version of Capcom's controversial 'Modern Controls'",
+   "game": "Guilty Gear -Strive-",
+   "event": "guilty gear strive nexus controls announced",
+   "msg": 1009
+  },
+  {
+   "id": "0cf851011ad7",
+   "ts": 1796392662.1122417,
+   "source": "Gematsu",
+   "title": "Genshin Impact Version version 7.3 update ‘The World She Loves’ launches December 16",
+   "game": "Genshin Impact",
+   "event": "genshin impact version 7 3 update release date",
+   "msg": 1010
   }
  ],
  "pending": {
-  "886e18ef139e": {
-   "url": "https://www.ign.com/articles/baldurs-gate-3-gortash-romance-mod",
-   "source": "IGN",
-   "title": "Someone Is Making One of Baldur's Gate 3's Most Popular Villains Romanceable",
-   "summary": "One of Baldur's Gate 3's main villains, Gortash, could be romanceable soon thanks to this new fan-made mod.",
-   "content": "Baldur's Gate 3 has no shortage of romances and romantic encounters, but not everyone in Faerûn is up for a smooch. When developer Larian was still rolling out updates, fans would often ask for more romances to be added, whether it be for Jaheira or Rolan, but it was never meant to be. One of the most popular requests was actually for one of Baldur's Gate 3's main villains, Gortash. Larian was very much aware of this, and actually addressed these fans in the patch notes in 2024. \"Listen, he’s a complicated guy who’s busy contemplating the minutia of death cult office politics,\" Larian said at the time. \"Babygurl doesn’t have time to kiss.\" But now, a fan is stepping up, adding the Gortash romance that so many were asking for. TikTok user Equipouet has shared some clips from the mod, which is still a work in progress. It shows the player character being invited to spend time with Gortash, played by Lucius Malfoy actor Jason Isaacs, after his coronation in Act 3, all with new dialogue and animations. We're told that we'll be able to make our own choices when we meet Gortash, specifically whether we want to \"charm him, keep him guessing, or walk away.\" So, if you really hate Gortash, you could also use the mod to let him down. Much more is teased for the mod, like a ball held by Gortash, letters to exchange with him, and \"choices with consequences.\" There will also be changes to how the story plays out if your character is The Dark Urge, since it's in your backstory that you already have a history with Gortash. The mod is still being worked on, but the author says they will submit it for console release approval once it's done. That process can be lengthy, however, and there's no guarantee that it will pass the approval stage, especially if it's too bulky for console. In the meantime, Gortash kissers will keep having to use their imagination. Like us would-be Jaheira kissers. There are also plenty of other mods to try out, including a bunch that have Larian's seal of approval and can be installed within the game's own mod manager. Image credit: Larian.",
-   "image": "https://assets-prd.ignimgs.com/2026/11/27/gortash-baldurs-gate-3-1795776334118.jpg",
-   "ts": 1795787730.9049344,
-   "msg": 675
-  },
-  "c7e1a25fe1a2": {
-   "url": "https://www.ign.com/articles/former-gran-turismo-world-series-competitor-helped-tune-gta-6-car-physics",
-   "source": "IGN",
-   "title": "Former Gran Turismo World Series Competitor Helped Tune GTA 6 Car Physics",
-   "summary": "A former Gran Turismo World Series competitor helped Rockstar tune GTA 6's car physics.",
-   "content": "A lot of people have complained about the Ganado, Jason’s starting car in GTA 6 , for being tricky to drive. The small pickup is a little unwieldy and prone to swinging out at the back end because it’s based on the Ford Ranchero, a rear-wheel drive whip manufactured between 1957–1979 in North America. While there are no licensed vehicles in GTA 6, cars are recognisable based on real-world counterparts, with small visual changes to make them legally distinct. But the accuracy doesn’t stop at the car model — it also extends to how they drive. That variety in handling is in part because Rockstar hired Lewis Bentley, a former Gran Turismo World Series competitor, to work on the vehicle physics team. Bentley announced the news in a now-deleted YouTube video. “We put the auto in the Grand Theft Auto,” he said from the driver’s seat of his Lotus Elise. Bentley is best known for qualifying for the final in the GT Sport World Tour event at the Nürburgring 24 Hours, in 2018. “Everyone on the physics team’s amazing,” he said in the same video. He claimed to have worked on GTA 6 for around three years in total, and is listed in the game’s credits as a developer in the physics department. Bentley isn’t the only gearhead who worked on the game, however. Rockstar North has its own in-house racing team , and they’re pretty good on the track — they won a team-based 24h Nürburgring event back in 2022. You can see this attention to detail in the game, both in vehicle handling models on cars and on the tracks. For the first time in the series, GTA 6 features a closed asphalt circuit called Gellhorn International Raceway, which stitches together a bunch of iconic corners and racing lines from some of the most famous real-world tracks in existence, turning them into the ultimate speedway. We’ve got the Official Grand Theft Auto 6 guide here on IGN, complete with comprehensive walkthroughs up to Chapter 5 , guides for the Optional Missions and Illegal Operations you’ll find in Leonida, and much more. Just getting started in Chapter 1 ? Check out our Beginner's Guide - 67 Tips and Tricks , and make a note of the Best Free Weapons to Find Early . If you're already driving all around Leonida and want to know everything there is to find and do, see the Leonida interactive map .",
-   "image": "https://assets-prd.ignimgs.com/2026/11/27/vintage-vice-city-pack-vapid-stanier-02-1795782728767.jpg",
-   "ts": 1795787732.5685053,
-   "msg": 676
-  },
-  "af9db3412a8b": {
-   "url": "https://www.ign.com/articles/it-turns-out-jason-might-have-a-history-with-mandy-in-gta-6-after-all",
-   "source": "IGN",
-   "title": "It Turns Out Jason Might Have a History With Mandy in GTA 6 After All",
-   "summary": "Mandy is obsessed with Jason in GTA 6, but there's dialogue that suggests they hooked up at least once.",
-   "content": "As soon as GTA 6 was in our hands, an early game character quickly became a fan favourite: Mandy. Warning! Spoilers for GTA 6 follow. It's not hard to see why. Mandy certainly knows how to make an entrance, as she tries in vain to entice Jason away from Lucia . But alas, it is not meant to be. Fans then did a little digging and found out that Mandy is almost definitely hiding a dark secret ; she's probably killed people. That makes her advances towards Jason — like insisting they were supposed to be married — look dangerously delusional. Jason might have dodged a literal bullet. However, there is some easy-to-miss dialogue in GTA 6 that suggests Mandy wasn't basing her infatuation with Jason on nothing. You can come across this dialogue as soon as you take control of Lucia and find a meditation spot . The meditation sequence will play some audio from the character's past, usually centred around their insecurities. AAAAAAAAAH https://t.co/4xxj8rHZAR — 𐔌 . ⋮ ιvσɾყ ֹ ₊ ꒱ (@ivysmores) November 25, 2026 In one of Lucia's medititation sequences, she recounts a conversation with Jason that she must have had off-screen after they got back in touch. \"Yeah, okay, we hooked up once, but, you know, barely. And it was a long time ago,\" we can hear Jason say in Lucia's thoughts. \"You don't need to worry about her, Lu. Have you seen you? I know how good I got it. I'm not gonna screw that up again.\" Of course, Jason doesn't mention Mandy by name here, but the wording makes it pretty clear it's her. Jason mentions not letting Lucia go again, so it would be after their initial breakup. That means the conversation likely happened after she was released from prison, meaning Lucia was living in the same neighbourhood as Mandy — and was aware of how obsessed she was with Jason. In fact, another easy-to-miss scene does show that Lucia knows about Mandy. At the end of Chapter 1, during the sequence when you're running away from Jason's house as Lucia, you can find Mandy giving a statement to the cops (and, of course, exaggerating how close she was with Jason). This game really has everything lol — Never break kayfabe (@Quadripolar_B) November 25, 2026 If you come out of hiding, Lucia can finally confront Mandy, saying, \"Stay the f**k away from Jason, you crazy b*tch.\" Better yet, the encounter gives us another clue that Mandy is a killer, as she tells the police she \"wanted to light [Jason's] house on fire so many times.\" With all of this in mind, it's no wonder that Jason was eager to stay away from Mandy early on in GTA 6 — it doesn't seem that she understood he wasn't looking for anything long term with her. Luckily for him, it sounds like Lucia is ready to run to his defence. Mandy went viral pretty much as soon as GTA 6 came out, with countless social media posts discussing the character's motivations. Mandy actress Lexie Shoaibi has spoken out about her \"bittersweet\" newfound fame , pointing out that people keep trying to impersonate her on social media. Shoaibi has also revealed she spent around 10 days on set playing Mandy, but she also did a few other NPC voices while working with Rockstar. We’ve got the Official Grand Theft Auto 6 guide here on IGN, complete with comprehensive walkthroughs up to Chapter 5 , guides for the Optional Missions and Illegal Operations you’ll find in Leonida, and much more. Just getting started in Chapter 1 ? Check out our Beginner's Guide - 67 Tips and Tricks , and make a note of the Best Free Weapons to Find Early . If you're already driving all around Leonida and want to know everything there is to find and do, see the Leonida interactive map .",
-   "image": "https://assets-prd.ignimgs.com/2026/11/27/mandymain-1795783965057.jpg",
-   "ts": 1795787734.3165092,
-   "msg": 677
-  },
-  "aa3f8a13d53e": {
-   "url": "https://www.videogameschronicle.com/news/the-simpsons-hit-run-remake-may-have-been-cancelled-as-developer-drops-hints-they-were-working-on-it/",
-   "source": "VGC",
-   "title": "The Simpsons Hit & Run remake may have been cancelled as developer seemingly hints they were working on it",
-   "summary": "Speculation surrounding a remake has been rife since Matt Groening suggested it was coming",
-   "content": "Speculation surrounding a remake has been rife since Matt Groening suggested it was coming… Source",
-   "image": "https://www.videogameschronicle.com/files/2023/01/The-Simpsons-Hit-and-Run.jpg",
-   "ts": 1795787735.9825203,
-   "msg": 678
-  },
-  "162325a40f4c": {
-   "url": "https://www.gematsu.com/2026/11/the-streamers-alt-account-labyrinth-launches-january-29-2027-for-pc-later-for-switch",
-   "source": "Gematsu",
-   "title": "The Streamer’s Alt Account Labyrinth launches January 29, 2027 for PC, later for Switch",
-   "summary": "Dungeon RPG and visual novel The Streamer’s Alt Account Labyrinth will launch for PC via …",
-   "content": "Dungeon RPG and visual novel The Streamer’s Alt Account Labyrinth will launch for PC via … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/11/Streamer-Alt-Account_11-27-26.jpg",
-   "ts": 1795790702.5421734,
-   "msg": 679
-  },
   "c73756746d47": {
    "url": "https://www.ign.com/articles/bioware-fans-hit-out-at-ea-for-selling-new-dragon-age-merch-after-killing-the-studio",
    "source": "IGN",
@@ -8354,7 +8358,57 @@
    "image": "https://assetsio.gnwcdn.com/overwatch-2-loot-box-uk-government.jpg?width=690&quality=85&format=jpg&auto=webp",
    "ts": 1796388213.2740238,
    "msg": 1005
+  },
+  "1a5d6cedf8cf": {
+   "url": "https://www.ign.com/articles/disney-dreamlight-valleys-lilo-stitch-update-home-alone",
+   "source": "IGN",
+   "title": "The Home Alone House Is Coming to Disney Dreamlight Valley",
+   "summary": "The house from Home Alone will be available in the Disney Dreamlight Valley store very soon.",
+   "content": "Disney Dreamlight Valley has revealed new details about its next update, which is themed around Lilo & Stitch. The Ohana Holidays update will be free to all players and is set to go live on December 9. However, it isn't just Lilo & Stitch content coming to the game over the holidays. It's also been confirmed that Home Alone is coming to Disney Dreamlight Valley for the first time, with the iconic McCallister family home from the film available in-game. The Home Alone house will be part of a separate paid add-on, so it won't be included in the free update. The 'Home Alone House Style' will transform your player house into the one from the beloved Christmas film, and will be available through the in-game store once the Ohana Holidays update goes live. If you're confused as to why Home Alone is showing up in the game at all, it's because Disney owns 21st Century Fox, the studio that released the films back in the day. Following the acquisition, Home Alone became part of Disney's catalogue, which is why the films are on its streaming service, Disney+, and it's why we can expect to see more films referenced in Disney games. On top of all of this, there will be a new battle pass — although it sounds like the Home Alone cosmetic will be exclusive to the in-game store. Two events will run throughout the month: the Winter Floating Festival from December 9-31, and the Gift of Giving from December 16-31. Lastly, we're promised quality-of-life updates as part of the Ohana Holidays update. From December 9, quest tracking will be improved, and the quest menu is being revamped. Fast travel is also being expanded, allowing players to teleport from \"a variety of new places.\" Disney Dreamlight Valley launched in 2023 to mostly positive reviews. Over the years, it's been supported by regular update, usually adding new Disney-themed content and events to the game. As for Home Alone, last month it was reported that Macaulay Culkin had signed on to return as Kevin McCallister in a new Home Alone sequel for Disney . The project is said to be in early development at Disney, and it's already got other interesting names attached, too. Included in the lineup of talent in the mix are The Studio and This Is the End collaborators Evan Goldberg and Seth Rogen. The comedy duo have signed on via their Point Grey banner to produce the Home Alone follow-up and will also help Culkin hammer out the details of the movie's plot. One early idea Culkin had involved bringing Kevin back on the big screen as an older, wiser version of the character who also happens to be a dad now.",
+   "image": "https://assets-prd.ignimgs.com/2026/12/04/home-alone-1796382585906.png",
+   "ts": 1796392655.3451128,
+   "msg": 1006
+  },
+  "4476b2796e1b": {
+   "url": "https://www.ign.com/articles/some-gta-6-players-are-confused-about-how-to-get-the-various-chapter-3-final-mission-endings-heres-how-it-actually-works",
+   "source": "IGN",
+   "title": "Some GTA 6 Players Are Confused About How to Get the Various Chapter 3 Final Mission Endings — Here's How It Actually Works",
+   "summary": "Some GTA 6 players are confused about how to get the various Chapter 3 final mission endings — here's how it actually works.",
+   "content": "Warning: spoilers for chapter three of GTA 6 follow. There are tonnes of little ways in which some of GTA 6’s missions can change depending on your actions. From the way you approach its opening prologue in the lead-up to Lucia’s arrest to whether you decide to save a best man from a shark attack as Jason, missions can end in a variety of different outcomes. But none in Grand Theft Auto 6 quite branch like chapter three’s big bank job finale. The second half of The Cartel Heist can branch so severely that some players have expressed confusion as to what exactly factors into the way it can turn out, creating debate amongst the community. And, admittedly, there is a lot that goes into it, some of which isn't so obvious to see when playing through without a walkthrough. Well, the good news is, we have the definitive answers. Perform the “perfect” heist, and you’ll simply drive away from the Sinfrontera National Bank with the maximum amount of cash, a lack of police attention, and your safecracking expert Nicole still alive. This is reasonably difficult to achieve, though, and, frankly, unlikely your first time through the game, seeing as you’ll need to be as efficient as possible. The main thing that factors into the clean escape outcome is time. The moment this mission kicks off, you’ll be very aware of your lack of it, as a timer pops up in the bottom right corner to remind you. To make that window as long as possible, you’ll have needed to prep properly, making sure to have done all of the smaller pre-heist missions with Raul’s crew correctly. For example, planting all three explosive charges on the downtown Vice City towers. You can check out how to do this, plus a full step-by-step guide on how to pull off the perfect heist in our official GTA 6 strategy guide . Once inside the mission itself, there are a few steps you’ll have to do as quickly as possible, but none are more important than cracking the vault itself. Practice is key here, as Lucia has to navigate the intricate insides of the mechanism without triggering the failsafe alarm. Once inside, you’ll need to get all the stacks of marked bills in your bag before the alarm eventually goes off. By this point, though, your fate may well have been long sealed, with only a handful of seconds left in order to stash the cash in. More than likely, you’ll end up playing through the messier version on your first playthrough, but don’t let that dishearten you. If anything, being bad at the heist means you’re in for more fun of a time. Yes, there’s a satisfaction that comes with being an elusive master criminal, but the much more explosive, Heat-like shootout and car chase that comes from messing up is arguably GTA 6’s finest blockbuster sequence, and perhaps Rockstar’s greatest ever mission when done this way. We’ve got the Official Grand Theft Auto 6 guide here on IGN, complete with comprehensive walkthroughs up to Chapter 5 , guides for the Optional Missions and Illegal Operations you’ll find in Leonida, and much more. Just getting started in Chapter 1 ? Check out our Beginner's Guide - 67 Tips and Tricks , and make a note of the Best Free Weapons to Find Early . If you're already driving all around Leonida and want to know everything there is to find and do, see the Leonida interactive map .",
+   "image": "https://assets-prd.ignimgs.com/2026/12/04/gta-6-chap-3-blog-1796386525818.jpg",
+   "ts": 1796392657.0263076,
+   "msg": 1007
+  },
+  "4bf8633ac7e1": {
+   "url": "https://www.eurogamer.net/no-mans-sky-light-no-fire-hello-games-sean-murray-its-coming",
+   "source": "Eurogamer",
+   "title": "No Man's Sky boss assures eager fans planet sim Light No Fire is still on the way, but the studio isn't showing \"anything new just yet\"",
+   "summary": "It's been close to three years since No Man's Sky follow-up Light No Fire made its intriguing Game Awards debut, and we've seen nothing more of the promising planet simulator since then. In a new interview, Hello Games boss Sean Murray has suggested that isn't likely to change in the immediate term, although he assured eager fans \"it's coming\". Read more",
+   "content": "",
+   "image": "https://assetsio.gnwcdn.com/light-no-fire-header.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "ts": 1796392658.7009177,
+   "msg": 1008
+  },
+  "b8e396ef4dc4": {
+   "url": "https://www.eurogamer.net/guilty-gear-strive-modern-controls-nexus-simplified",
+   "source": "Eurogamer",
+   "title": "Guilty Gear Strive takes a leaf out of Street Fighter 6's book, reintroduces its own version of Capcom's controversial 'Modern Controls'",
+   "summary": "Arc System Works has announced 'Nexus Controls' for Guilty Gear Strive , the brilliant fighting game that launched in 2021 and has been consistently and thoughtfully updated ever since. These new controls are similar to Street Fighter 6's controversial 'Modern Controls' : the new method sits alongside a 'Classic' input layout, but everything is simplified and much easier to pull off in the new-fangled setup. Read more",
+   "content": "",
+   "image": "https://assetsio.gnwcdn.com/GGS-header.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "ts": 1796392660.415204,
+   "msg": 1009
+  },
+  "0cf851011ad7": {
+   "url": "https://www.gematsu.com/2026/12/genshin-impact-version-version-7-3-update-the-world-she-loves-launches-december-16",
+   "source": "Gematsu",
+   "title": "Genshin Impact Version version 7.3 update ‘The World She Loves’ launches December 16",
+   "summary": "The version 7.3 update for Genshin Impact, dubbed “The World She Loves,” will launch on …",
+   "content": "The version 7.3 update for Genshin Impact, dubbed “The World She Loves,” will launch on … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Genshin-Impact_2026_12-04-26_012.jpg",
+   "ts": 1796392662.112246,
+   "msg": 1010
   }
  },
- "updated_at": "2026-12-04T12:47:29Z"
+ "updated_at": "2026-12-04T14:01:38Z"
 }
