@@ -1068,7 +1068,12 @@
   "1d1ab668cd6a": 1796414434.0816615,
   "9cd41e0015fa": 1796414435.828724,
   "79944ebe0eea": 1796414435.8287952,
-  "53401c412e77": 1796414435.828807
+  "53401c412e77": 1796414435.828807,
+  "74736edd5302": 1796417412.7744625,
+  "c69015997309": 1796417412.7744625,
+  "f574860cb367": 1796417443.3530486,
+  "3fc28949225e": 1796417444.9938314,
+  "b2101e46bc33": 1796417446.5948465
  },
  "sent": [
   {
@@ -5687,29 +5692,27 @@
    "game": "Grand Theft Auto VI",
    "event": "gta 6 players discover zombie minigame map",
    "msg": 1036
+  },
+  {
+   "id": "f574860cb367",
+   "ts": 1796417443.7937067,
+   "source": "Polygon",
+   "title": "GTA 6's Locked Casinos Are Frustrating Fans, but There's a Simple Explanation",
+   "game": "Grand Theft Auto VI",
+   "event": "gta 6 locked casinos explained",
+   "msg": 1037
+  },
+  {
+   "id": "3fc28949225e",
+   "ts": 1796417445.3947253,
+   "source": "Eurogamer",
+   "title": "Crusader Kings 3 game director admits he used AI to help write new scenes that \"did not meet our quality standards\"",
+   "game": "Crusader Kings III",
+   "event": "crusader kings 3 ai text controversy",
+   "msg": 1038
   }
  ],
  "pending": {
-  "a0ecd02f3eea": {
-   "url": "https://www.eurogamer.net/gta-6-jason-mandy-history-lucia-meditation-dialogue",
-   "source": "Eurogamer",
-   "title": "It looks like GTA 6's Jason and Mandy might have had a history after all",
-   "summary": "Warning: spoilers for GTA 6 follow. Read more",
-   "content": "",
-   "image": "https://assetsio.gnwcdn.com/gta-6-pipework-meeting-mandy.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "ts": 1795872154.5732272,
-   "msg": 714
-  },
-  "277e78e19888": {
-   "url": "https://www.gematsu.com/2026/11/the-eminence-in-shadow-phantom-echoes-launches-may-13-2027",
-   "source": "Gematsu",
-   "title": "The Eminence in Shadow: Phantom Echoes launches May 13, 2027",
-   "summary": "Roguelite action game The Eminence in Shadow: Phantom Echoes will launch for PlayStation 5, Switch …",
-   "content": "Roguelite action game The Eminence in Shadow: Phantom Echoes will launch for PlayStation 5, Switch … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/11/The-Eminence-in-Shadow-Date_11-28-26.jpg",
-   "ts": 1795875872.869878,
-   "msg": 715
-  },
   "79c2ef16f558": {
    "url": "https://www.ign.com/articles/radical-entertainment-layoffs-simpsons-hit-run-remake-cancellation",
    "source": "IGN",
@@ -8689,7 +8692,27 @@
    "image": "https://assetsio.gnwcdn.com/GTA-6-Lucia_bnyTxLW.jpg?width=690&quality=85&format=jpg&auto=webp",
    "ts": 1796414434.6286492,
    "msg": 1036
+  },
+  "f574860cb367": {
+   "url": "https://www.polygon.com/gta-6-locked-casino-reason/",
+   "source": "Polygon",
+   "title": "GTA 6's Locked Casinos Are Frustrating Fans, but There's a Simple Explanation",
+   "summary": "There are many ways to be irresponsible in GTA 6, but gambling isn't one of them. For now, anyway.",
+   "content": "There are many ways to be irresponsible in Grand Theft Auto 6 , but gambling isn't one of them. Even though there are two large casinos in Leonida, Merlin's Palace and the swankier Vice City Casino, neither Jason nor Lucia is able to get inside either building. While these gambling dens look enticing from the outside, the team at Rockstar Games has a pretty compelling reason for keeping players out — for the time being, anyway.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/5c93d77d-78b4-4b61-8eca-2f6083e8f1cf.png",
+   "ts": 1796417443.7937112,
+   "msg": 1037
+  },
+  "3fc28949225e": {
+   "url": "https://www.eurogamer.net/crusader-kings-3-director-ai-new-scenes",
+   "source": "Eurogamer",
+   "title": "Crusader Kings 3 game director admits he used AI to help write new scenes that \"did not meet our quality standards\"",
+   "summary": "Crusader Kings 3 's Silk and Silver update recently went live with some events that were written using AI, which sparked backlash from the acclaimed strategy game's playerbase. Game director Alexander Oltner has now said the scenes in question were handled by him, they're being removed, and the studio is making sure future updates are reviewed by several developers. Read more",
+   "content": "",
+   "image": "https://assetsio.gnwcdn.com/Crusader-Kings-3.png?width=690&quality=85&format=jpg&auto=webp",
+   "ts": 1796417445.3947296,
+   "msg": 1038
   }
  },
- "updated_at": "2026-12-04T20:04:31Z"
+ "updated_at": "2026-12-04T20:54:41Z"
 }
