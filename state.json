@@ -1010,7 +1010,9 @@
   "2ce2250d9dcb": 1796380534.9489665,
   "897058ac14bb": 1796384143.8676612,
   "6f364248a16e": 1796384145.5605261,
-  "f0fd2df5a11a": 1796384145.5605931
+  "f0fd2df5a11a": 1796384145.5605931,
+  "260cfbe3e2b4": 1796388207.3519356,
+  "b47ab405fee7": 1796388212.597464
  },
  "sent": [
   {
@@ -5341,19 +5343,18 @@
    "game": "Grand Theft Auto VI",
    "event": "gta 6 speedrun categories practiced",
    "msg": 1004
+  },
+  {
+   "id": "b47ab405fee7",
+   "ts": 1796388213.2740183,
+   "source": "Eurogamer",
+   "title": "UK government: games industry \"must strengthen protections around loot boxes\" because it's not been protecting children",
+   "game": "",
+   "event": "uk government demands stronger loot box protections",
+   "msg": 1005
   }
  ],
  "pending": {
-  "dcdd7b402a78": {
-   "url": "https://www.ign.com/articles/despite-take-two-takedown-vibecoding-teen-behind-nuked-gta-6-pc-port-project-leonida-vows-to-continue",
-   "source": "IGN",
-   "title": "Despite Take-Two Takedown, Vibecoding Teen Behind Nuked GTA 6 PC Port Project 'Leonida' Vows to Continue",
-   "summary": "The 15-year-old vibecoder behind a GTA 6 PC port project Take-Two recently shut down has vowed to continue their work despite the potential for further action from the company.",
-   "content": "The 15-year-old vibecoder behind a GTA 6 PC port project Take-Two recently shut down has vowed to continue their work despite the potential for further action from the company. ‘NotRexed’ is behind ‘Project Leonida,’ which was at one point leading the race to create a PC port of GTA 6 following the recent leak of an Xbox build. Cyberleek, the infamous leaker behind many early GTA 6 gameplay clips, reportedly released the Xbox build of GTA 6 last week, and vibecoders have been attempting to port the game to PC since. Fueled by AI, progress has been swift, with clips showing GTA 6 running on PC at a higher frame rate than on console, and one video even showing basic multiplayer. Obviously, Rockstar Games, which will no doubt release GTA 6 on PC officially at some point, and parent company Take-Two will be watching the homebrew scene’s every move like a hawk. In the case of Project Leonida, Take-Two has already taken action. NotRexed was organizing and sharing work on a Discord group, and hosting their findings on a GitHub repository, when cease and desists from Take-Two hauled everything offline. NotRexed then took to social media to announce they'd decided to call it a day. “I quit guys. I’m sorry,” NotRexed said. “I really want to make cool stuff but every single time s**t happens that I can’t control so I’m stepping away. Thank you everybody, especially in the Discord that allowed me to have this opportunity.” NotRexed went on to insist that they were finding it tough to run Project Leonida while also going to school. “Rockstar taking my server down was only part of the reason. Like I’ve said before, I’m a 15-year-old kid,” they said. “Managing school and sports is hard enough without having middle aged men yell and complain to you on Discord. Goodbye.” However, NotRexed has now returned, and promised to continue the project. “Ignore my other posts,” NotRexed said after changing their mind. “Something’s coming soon. Leonida is NOT dead. I have been doing a lot of work behind the scenes. I’ll have some stuff to show all of you soon.” IGN spoke to NotRexed to find out why they’re doing this, whether they understand the risks, what they’ll do if they get in legal trouble, and what their parents think of it all. “It’s just a hobby of mine,” NotRexed said in a private message. “I started doing similar things with porting games to the web back in the start of 2026, and I’ve always just thought of it to be cool.” Before generative AI, NotRexed had no interest in porting games to other platforms, they said. But after finding out it was possible in 2025, they’re now taking on one of the most powerful publishers in video games. Interestingly, there’s no real motive behind it. “I’ve always been interested in tech and mess around with it a lot,” they said. According to them, even their parents are aware of what they do and are largely supportive of it. “Yes, they know about all my projects and work I do, and they’re pretty encouraging about it,” they claimed. It made me wonder if they were fully aware of the legal risks involved in such an undertaking. “Yea, they have warned me about what could happen,” NotRexed insisted when I asked if their parents knew about the potential legal issues. “I’m still continuing my work as of now tho because even tho T2 took down my repo and Discord they have never sent an email or message directly to me. If I do get into legal trouble I’m probably gonna stop working on it but possibly have a friend continue it.” How feasible is this? IGN asked Matt Freedman, a veteran game developer with expertise in both traditional development and the controversial emerging technology of AI. “A recompilation is different from a port,” Freedman said. “But yes, an AI driven recompilation of GTA 6 is very doable and wouldn't have the same 'game feel' problems that an AI-driven port would have.” He went on to explain the differences between decompilations, recompilations, and ports. A decomp is where someone manually revers",
-   "image": "https://assets-prd.ignimgs.com/2026/11/27/gtavi-35-1795780213314.jpg",
-   "ts": 1795787729.233681,
-   "msg": 674
-  },
   "886e18ef139e": {
    "url": "https://www.ign.com/articles/baldurs-gate-3-gortash-romance-mod",
    "source": "IGN",
@@ -8343,7 +8344,17 @@
    "image": "https://assets-prd.ignimgs.com/2026/11/25/gtavi-10-1795610461067.jpg",
    "ts": 1796384144.360401,
    "msg": 1004
+  },
+  "b47ab405fee7": {
+   "url": "https://www.eurogamer.net/uk-government-loot-boxes-report",
+   "source": "Eurogamer",
+   "title": "UK government: games industry \"must strengthen protections around loot boxes\" because it's not been protecting children",
+   "summary": "The campaign against loot boxes is gathering momentum, it seems. The UK government has just announced the results of independent research into loot boxes - paid-for packs or containers containing randomised items - in games, concluding that the industry \"must strengthen protections\" because the current measures \"have not been fully effective in protecting children\". Read more",
+   "content": "",
+   "image": "https://assetsio.gnwcdn.com/overwatch-2-loot-box-uk-government.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "ts": 1796388213.2740238,
+   "msg": 1005
   }
  },
- "updated_at": "2026-12-04T11:39:40Z"
+ "updated_at": "2026-12-04T12:47:29Z"
 }
