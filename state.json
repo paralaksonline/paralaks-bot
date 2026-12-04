@@ -1002,7 +1002,12 @@
   "94c926781339": 1796376642.5533516,
   "ddddef1a6789": 1796376677.8589187,
   "ecf26dc7b132": 1796376677.858952,
-  "101d2ed4866b": 1796376677.8589602
+  "101d2ed4866b": 1796376677.8589602,
+  "099fb436d07d": 1796380526.857739,
+  "c36e98419c24": 1796380533.3863416,
+  "57a932e86c53": 1796380534.9488807,
+  "2d63883b8478": 1796380534.9489598,
+  "2ce2250d9dcb": 1796380534.9489665
  },
  "sent": [
   {
@@ -5315,19 +5320,18 @@
    "game": "Doom Breaker",
    "event": "doom breaker roguelike action game announced",
    "msg": 1002
+  },
+  {
+   "id": "c36e98419c24",
+   "ts": 1796380533.7487662,
+   "source": "VGC",
+   "title": "Classic PS1 shooter Alien Trilogy is getting a remaster by Nightdive Studios",
+   "game": "Alien Trilogy",
+   "event": "alien trilogy remaster announced nightdive studios",
+   "msg": 1003
   }
  ],
  "pending": {
-  "87d4ad0d7b0d": {
-   "url": "https://www.eurogamer.net/world-of-warcraft-forever-summon-kicking-warlock-addon",
-   "source": "Eurogamer",
-   "title": "Are you a warlock tired of being summon-kicked in World of Warcraft: Forever? There's now a mod to fight back with",
-   "summary": "Being recruited to a World of Warcraft party as a warlock, only to be swiftly kicked again after using your powers to magically summon the party members together in the same place, may soon become a thing of the past. All thanks to a mod made by one especially peeved warlock. Read more",
-   "content": "",
-   "image": "https://assetsio.gnwcdn.com/WoW_Forever_Cinematic_Still_7.jpeg?width=690&quality=85&format=jpg&auto=webp",
-   "ts": 1795783002.553628,
-   "msg": 672
-  },
   "ea5be13a4f83": {
    "url": "https://www.eurogamer.net/faraway-eliss-annapurna-interactive-16-years-finally-here",
    "source": "Eurogamer",
@@ -8317,7 +8321,17 @@
    "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Doom-Breaker-Announce_12-04-26.jpg",
    "ts": 1796366766.128044,
    "msg": 1002
+  },
+  "c36e98419c24": {
+   "url": "https://www.videogameschronicle.com/news/classic-ps1-shooter-alien-trilogy-is-getting-a-remaster-by-nightdive-studios/",
+   "source": "VGC",
+   "title": "Classic PS1 shooter Alien Trilogy is getting a remaster by Nightdive Studios",
+   "summary": "It's the game's first official re-release in 30 years",
+   "content": "It's the game's first official re-release in 30 years… Source",
+   "image": "https://www.videogameschronicle.com/files/2026/12/Alien_Trilogy_16-9.jpg",
+   "ts": 1796380533.74877,
+   "msg": 1003
   }
  },
- "updated_at": "2026-12-04T09:35:12Z"
+ "updated_at": "2026-12-04T10:39:29Z"
 }
