@@ -1,5 +1,5 @@
 {
- "telegram_offset": 990434153,
+ "telegram_offset": 990434154,
  "seen": {
   "4d088d3cc7ff": 1795460673.37676,
   "52aa77fab725": 1795460673.37676,
@@ -1073,7 +1073,10 @@
   "c69015997309": 1796417412.7744625,
   "f574860cb367": 1796417443.3530486,
   "3fc28949225e": 1796417444.9938314,
-  "b2101e46bc33": 1796417446.5948465
+  "b2101e46bc33": 1796417446.5948465,
+  "05d68cb3b757": 1796420312.51749,
+  "cc233ffb0d26": 1796420312.51749,
+  "a0455ea7390e": 1796420320.5629063
  },
  "sent": [
   {
@@ -5710,19 +5713,18 @@
    "game": "Crusader Kings III",
    "event": "crusader kings 3 ai text controversy",
    "msg": 1038
+  },
+  {
+   "id": "a0455ea7390e",
+   "ts": 1796420321.0737264,
+   "source": "Polygon",
+   "title": "Audacity stock mission location and best time to sell in GTA 6",
+   "game": "Grand Theft Auto VI",
+   "event": "gta 6 audacity stock mission guide",
+   "msg": 1039
   }
  ],
  "pending": {
-  "79c2ef16f558": {
-   "url": "https://www.ign.com/articles/radical-entertainment-layoffs-simpsons-hit-run-remake-cancellation",
-   "source": "IGN",
-   "title": "Concern for Rumored The Simpsons: Hit & Run Remake Amid Radical Game Cancelation",
-   "summary": "There is fresh concern that the rumored The Simpsons: Hit & Run remake has been canceled after comments from its developer suggested a significant project had fallen by the wayside.",
-   "content": "There is fresh concern that the rumored The Simpsons: Hit & Run remake has been canceled after comments from its developer suggested a significant project had fallen by the wayside. The GTA-style The Simpsons game from 2003 — considered a classic by many — was rumored to make a comeback soon, but those hopes might have just been dashed. The game’s original development team, Radical Entertainment, reformed earlier this year as New Radical Games , but now it has had a mystery project canceled. Vancouver-based Radical was acquired by Activision in 2008, and was shuttered little more than five years later after living out its final years as a Destiny support studio. While the studio also brought us other beloved open-world games like Prototype and Scarface: The World Is Yours, many believed the studio’s resurrection meant only one thing: The Simpsons: Hit & Run was coming back. These rumors were fuelled by comments from The Simpsons creator Matt Groening earlier this year. \"I think the original game is coming back in some form,” he said during a Disney talk panel. Unfortunately, the unannounced project, whatever it was, has been cancelled. “It seems that not even a fantastic project with an absolutely incredible team is immune from the current state of the industry right now, as what we were working on at New Radical Games (although mind-blowingly awesome) was part of a whole gaggle of cancellations. A gaggle, I say!” said Darren Evenson, a developer from the original team, who also joined the studio for its rebirth. “Oh, you silly suits with spreadsheets… will you EVER learn? If you don’t make the game, you can’t make the money… and if you don’t make the money, then you don’t get the power… and… well, there’s more to that quote, but I digress.” It isn’t confirmed what game the team was working on, but considering Groening’s comments, it’s no surprise people are assuming it's The Simpsons: Hit & Run Remake everyone was excited for. IGN reached out to Evenson for more information, but non-disclosure agreements forbid him from revealing any details about the game. “The industry has really been rough the past handful of years... nothing like it was a couple decades back, which I lovingly refer to as the ‘Golden Era,' haha,” he said. “Unfortunately, I can't talk about what the project was, or provide any actual details about anything. But one day I hope this game can be made, because it was gonna be great!” Before Radical Entertainment, in its original form, was moved on to work on Destiny, the studio was working on The Simpsons: Hit & Run 2 and Scarface 2, but both projects were cancelled by Activision. It isn’t clear which publisher funded and pulled the plug on the latest game from the studio.",
-   "image": "https://assets-prd.ignimgs.com/2026/03/13/simpsons-hit-and-run-remake-1677768262562-1773425381087.png",
-   "ts": 1795875874.4876852,
-   "msg": 716
-  },
   "15b73d291c7d": {
    "url": "https://www.ign.com/articles/gta-6s-criminal-profile-isnt-a-morality-spectrum-its-an-rpg-class-system",
    "source": "IGN",
@@ -8633,16 +8635,6 @@
    "ts": 1796406733.3593714,
    "msg": 1030
   },
-  "5dffc30115fe": {
-   "url": "https://www.polygon.com/gta-6-new-album-vice-city-dreaming/",
-   "source": "Polygon",
-   "title": "GTA 6 Officially Gets a Brand New Release in March 2027",
-   "summary": "Grand Theft Auto 6 is getting a new album based on tracks from CircoLoco Records.",
-   "content": "It’s an understatement to say Grand Theft Auto 6 is an expansive game. It features TV channels, podcasts, and an in-game radio with more than 800 songs, which reportedly cost Rockstar as much as $16 million in licensing fees . Fans will soon be able to listen to their favorite tracks outside the game as music production company CircoLoco Records is compiling all its GTA 6 music into Vice City Dreamin’ , which is out in March 2027.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/grand-theft-auto-6-jason-duval-palm-tree.jpg",
-   "ts": 1796406734.9581373,
-   "msg": 1031
-  },
   "ba88c78a666e": {
    "url": "https://www.ign.com/articles/wow-forever-gets-pirate-raid-teaser-check-out-a-first-look",
    "source": "IGN",
@@ -8712,7 +8704,17 @@
    "image": "https://assetsio.gnwcdn.com/Crusader-Kings-3.png?width=690&quality=85&format=jpg&auto=webp",
    "ts": 1796417445.3947296,
    "msg": 1038
+  },
+  "a0455ea7390e": {
+   "url": "https://www.polygon.com/gta-6-audacity-papa-stock-location-how-to-start/",
+   "source": "Polygon",
+   "title": "Audacity stock mission location and best time to sell in GTA 6",
+   "summary": "Here's how to start the Papa Audacity quest line in GTA 6 and when you should sell your DacityCoins.",
+   "content": "The Papa Audacity mission in Grand Theft Auto 6 takes you through the unusual plans of a mysterious stuntman to make his digital currency appreciate in value and create the AudaCity, a digital utopia. Lucia and Jason will help this eccentric figure attract investors and anyone who has the money to help his project grow. As a reward, they also receive some DacityCoin .",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta6_guide_papaaudacity_lead.jpg",
+   "ts": 1796420321.0737336,
+   "msg": 1039
   }
  },
- "updated_at": "2026-12-04T20:54:41Z"
+ "updated_at": "2026-12-04T21:42:36Z"
 }
