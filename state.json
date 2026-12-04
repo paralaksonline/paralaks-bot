@@ -1048,7 +1048,12 @@
   "cbfef78b8630": 1796403270.8029652,
   "106d3609f147": 1796403272.3614495,
   "5a53ddd86b37": 1796403273.931665,
-  "e1a386f5696d": 1796403273.9317758
+  "e1a386f5696d": 1796403273.9317758,
+  "b9a6ad816552": 1796406696.783023,
+  "967a90dc08df": 1796406696.783023,
+  "e14a2cc48ecb": 1796406696.783023,
+  "cb4f059153dd": 1796406732.9637103,
+  "5dffc30115fe": 1796406734.5594819
  },
  "sent": [
   {
@@ -5604,29 +5609,27 @@
    "game": "Fortnite",
    "event": "fortnite captain x identity revealed",
    "msg": 1029
+  },
+  {
+   "id": "cb4f059153dd",
+   "ts": 1796406733.3593664,
+   "source": "Eurogamer",
+   "title": "Invention that makes Lego PlayStation sets play actual PlayStation games reaches goal on Kickstarter",
+   "game": "",
+   "event": "brickstation lego playstation kickstarter funded",
+   "msg": 1030
+  },
+  {
+   "id": "5dffc30115fe",
+   "ts": 1796406734.9581325,
+   "source": "Polygon",
+   "title": "GTA 6 Officially Gets a Brand New Release in March 2027",
+   "game": "Grand Theft Auto VI",
+   "event": "gta 6 circoloco records album release march 2027",
+   "msg": 1031
   }
  ],
  "pending": {
-  "330e786c048a": {
-   "url": "https://www.eurogamer.net/warframe-tau-dev-stream-december-9th",
-   "source": "Eurogamer",
-   "title": "Digital Extremes says Warframe's imminent Tau update is practically big enough to be a sequel as it reveals new details, including dog walking",
-   "summary": "Warframe 's latest devstream has just gone live, revealing more about the new Tau solar system players will be able to explore as part of December's \"massive\" new update, which arrives on 9th December. Additions include a two-hour long quest, new explorable areas, and even chill nighttime dog walking. Read more",
-   "content": "",
-   "image": "https://assetsio.gnwcdn.com/WF_TauUpdate_MajorKeyart_1080p.png?width=690&quality=85&format=jpg&auto=webp",
-   "ts": 1795811554.682744,
-   "msg": 707
-  },
-  "4efffa2eb800": {
-   "url": "https://www.eurogamer.net/iron-man-game-awards-ea-motive",
-   "source": "Eurogamer",
-   "title": "Marvel's Iron Man might be planning to rear its head at The Game Awards, if EA Motive's updated website is any indication",
-   "summary": "EA Motive's Iron Man game has been quietly cooking away for a few years now, but don't worry. The wait to finally, officially see the superhero romp in action might be over soon, at least if the developer's updated website - two weeks before The Game Awards, no less - is any indication. Read more",
-   "content": "",
-   "image": "https://assetsio.gnwcdn.com/ea-motive-new-title-teaser-16x9.jpg.adapt.1456w.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "ts": 1795811556.3246279,
-   "msg": 708
-  },
   "bf7dc627c538": {
    "url": "https://www.polygon.com/free-games-right-now-steam-epic-ps-plus-nov-27-dec-3/",
    "source": "Polygon",
@@ -8606,7 +8609,27 @@
    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/captain-x-fortnite-teaser.jpg",
    "ts": 1796403274.4771721,
    "msg": 1029
+  },
+  "cb4f059153dd": {
+   "url": "https://www.eurogamer.net/play-games-on-lego-playstation-brickstation-kickstarter",
+   "source": "Eurogamer",
+   "title": "Invention that makes Lego PlayStation sets play actual PlayStation games reaches goal on Kickstarter",
+   "summary": "The biggest drawback of the Lego PlayStation kit released earlier this year is that for all it looks like the real thing, it doesn't play games. But a new invention called BrickStation allows you to change that. Read more",
+   "content": "",
+   "image": "https://assetsio.gnwcdn.com/brickstation-lego-playstation-2.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "ts": 1796406733.3593714,
+   "msg": 1030
+  },
+  "5dffc30115fe": {
+   "url": "https://www.polygon.com/gta-6-new-album-vice-city-dreaming/",
+   "source": "Polygon",
+   "title": "GTA 6 Officially Gets a Brand New Release in March 2027",
+   "summary": "Grand Theft Auto 6 is getting a new album based on tracks from CircoLoco Records.",
+   "content": "It’s an understatement to say Grand Theft Auto 6 is an expansive game. It features TV channels, podcasts, and an in-game radio with more than 800 songs, which reportedly cost Rockstar as much as $16 million in licensing fees . Fans will soon be able to listen to their favorite tracks outside the game as music production company CircoLoco Records is compiling all its GTA 6 music into Vice City Dreamin’ , which is out in March 2027.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/grand-theft-auto-6-jason-duval-palm-tree.jpg",
+   "ts": 1796406734.9581373,
+   "msg": 1031
   }
  },
- "updated_at": "2026-12-04T16:58:30Z"
+ "updated_at": "2026-12-04T17:56:10Z"
 }
