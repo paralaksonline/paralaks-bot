@@ -1053,7 +1053,17 @@
   "967a90dc08df": 1796406696.783023,
   "e14a2cc48ecb": 1796406696.783023,
   "cb4f059153dd": 1796406732.9637103,
-  "5dffc30115fe": 1796406734.5594819
+  "5dffc30115fe": 1796406734.5594819,
+  "49de1789df20": 1796410401.4259574,
+  "6668035ba3d2": 1796410428.8816907,
+  "ba88c78a666e": 1796410428.8817232,
+  "c835e25598e0": 1796410430.5925624,
+  "ccb529bce6fa": 1796410432.392328,
+  "4b551b17345c": 1796410434.1682448,
+  "f01ce42230c2": 1796410434.1683102,
+  "85a9326fc282": 1796410434.1683185,
+  "55cebaad4c43": 1796410435.8850572,
+  "f78856e43214": 1796410464.6925206
  },
  "sent": [
   {
@@ -5627,49 +5637,45 @@
    "game": "Grand Theft Auto VI",
    "event": "gta 6 circoloco records album release march 2027",
    "msg": 1031
+  },
+  {
+   "id": "ba88c78a666e",
+   "ts": 1796410429.39243,
+   "source": "IGN",
+   "title": "WoW Forever Gets Pirate Raid Teaser — Check Out a First Look",
+   "game": "World of Warcraft",
+   "event": "wow forever pirate raid teased",
+   "msg": 1032
+  },
+  {
+   "id": "c835e25598e0",
+   "ts": 1796410431.1922162,
+   "source": "IGN",
+   "title": "GTA 6 PC Release Date: Everything We Know So Far",
+   "game": "Grand Theft Auto VI",
+   "event": "gta 6 pc release date details",
+   "msg": 1033
+  },
+  {
+   "id": "ccb529bce6fa",
+   "ts": 1796410432.9681284,
+   "source": "Polygon",
+   "title": "PS5 Shortages Are So Bad, Sony Is Putting Up Pre-Orders for Used Consoles",
+   "game": "",
+   "event": "sony accepts refurbished ps5 slim preorders due to shortages",
+   "msg": 1034
+  },
+  {
+   "id": "85a9326fc282",
+   "ts": 1796410434.6849403,
+   "source": "Polygon",
+   "title": "Star Wars Galactic Racer Update Officially Brings Iconic Legends to The Game",
+   "game": "Star Wars: Galactic Racer",
+   "event": "star wars galactic racer speed legends update released",
+   "msg": 1035
   }
  ],
  "pending": {
-  "bf7dc627c538": {
-   "url": "https://www.polygon.com/free-games-right-now-steam-epic-ps-plus-nov-27-dec-3/",
-   "source": "Polygon",
-   "title": "Every Free Game This Week on Steam, Epic, and Xbox (Nov. 27-Dec. 3)",
-   "summary": "Check out the free games you can try out this week across all digital platforms.",
-   "content": "Every week, there are limited-time offers that allow players to enjoy games for free, whether as temporary or permanent additions to their digital libraries. Here's everything that frugal and curious gaming fans can enjoy between Nov. 27 and Dec. 3, so they can make the most of their week without spending a dime.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/tony-hawk-pro-skater-3-4.jpg",
-   "ts": 1795836835.1710293,
-   "msg": 709
-  },
-  "a9ef590bcd7d": {
-   "url": "https://www.eurogamer.net/what-weve-been-playing-woman-on-a-bus",
-   "source": "Eurogamer",
-   "title": "What we've been playing - \"It is 2014 and a woman on a bus calls me disgusting and a charlatan\"",
-   "summary": "It's nearly December. In fact, it will be next week. How do you feel about that? I'm undecided and I also have cold feet. But enough of that, welcome back to our regular feature where we say a bit about the games we've been playing this week! This week, Bertie has been enjoying Leonida but also rural England in the 17th century; Connor has been being a total scumbag and has also found himself coincidentally imprisoned; Matt keeps having revelations and can't stop discovering new things; and Dom's getting dirty looks. Again. Read more",
-   "content": "",
-   "image": "https://assetsio.gnwcdn.com/the-binding-of-isaac-repentance-nintendo-switch-2-screenshot-art-1.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "ts": 1795855395.575707,
-   "msg": 710
-  },
-  "a45eb2763ada": {
-   "url": "https://www.eurogamer.net/all-will-rise-speculative-agency-preview",
-   "source": "Eurogamer",
-   "title": "A game of cards that could change the world - All Will Rise appeals because it's unafraid to have a perspective",
-   "summary": "I'm a big fan of the moment when, years into a gaming subgenre's existence, people start rethinking what those games are capable of. All the expected ideas, they've been done, so the latecomers are by necessity inventors if they want to stand out. All Will Rise is one of them. In essence, it's a deck-building card game that was volcanoed into existence by the popularity of Slay the Spire several years ago, or perhaps Magic: The Gathering before, or perhaps Pokémon. Although to compare it to any of those would be misleading, because it's got more in common with courtroom drama series Phoenix Wright. Read more",
-   "content": "",
-   "image": "https://assetsio.gnwcdn.com/all-will-rise-artwork-(2).jpg?width=690&quality=85&format=jpg&auto=webp",
-   "ts": 1795861827.1353774,
-   "msg": 711
-  },
-  "9cbd02bd4578": {
-   "url": "https://www.eurogamer.net/archeage-chronicles-xl-games-restructuring-layoffs-closure",
-   "source": "Eurogamer",
-   "title": "ArcheAge Chronicles developer XL Games faces major layoffs and possible closure after disappointing sales",
-   "summary": "XL Games, the South Korean studio behind ArcheAge Chronicles, is planning a major restructuring and has not ruled out closing altogether after the game failed to meet sales expectations. Read more",
-   "content": "",
-   "image": "https://assetsio.gnwcdn.com/ss_92e884b876577a333b3fb6d34775f2e793d58917.1920x1080.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "ts": 1795865164.5829537,
-   "msg": 712
-  },
   "a74cdbd6d088": {
    "url": "https://www.polygon.com/007-first-lights-tutorial-interview-io-interactive/",
    "source": "Polygon",
@@ -8629,7 +8635,47 @@
    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/grand-theft-auto-6-jason-duval-palm-tree.jpg",
    "ts": 1796406734.9581373,
    "msg": 1031
+  },
+  "ba88c78a666e": {
+   "url": "https://www.ign.com/articles/wow-forever-gets-pirate-raid-teaser-check-out-a-first-look",
+   "source": "IGN",
+   "title": "WoW Forever Gets Pirate Raid Teaser — Check Out a First Look",
+   "summary": "WoW Forever's raids don't open until December 9, but Blizzard has already teased the first post-launch raid that'll be added to the game, and it seems to be all about pirates. Check out a first look.",
+   "content": "WoW Forever's raids don't open until December 9, but Blizzard has already teased the first post-launch raid that'll be added to the game, and it seems to be all about pirates. Last night, Blizzard hosted a podcast on YouTube all about raiding in WoW Forever, and while the bulk of the episode revolved around tooling mechanics to fit the 2004 philosophy behind the MMO, at the end senior game designers Jay Hartman and Rowan Ryder teased an upcoming 10-player raid for WoW Forever. Hartman and Ryder kicked off the teaser by saying, \"It's a 10-person raid, and that's all I can say,\" giving no further information about the setting or the story. As soon as we cut to early development footage from the raid, soaring in over Booty Bay, it became clear – this is a pirate raid. But it doesn't look like the entirety of the raid is based in the neutral pirate city, either. The environment looks like it takes place mostly somewhere in Stranglethorn, which makes sense because that's the region in which Booty Bay is located. We're also shown some pirate city with a frankly gorgeous courtyard that I've never seen in the game before. If I were to guess, and take this with a grain of salt, players are going to get on some kind of pirate ship to raid a pirate city off the coast of Stranglethorn. Assuming this pirate raid is the next raid to get added to WoW Forever, it'd be the fourth raid that players will encounter. While none of the raids open until next week, Forever launched with three: The Barrow Deeps (10 players), Hyjal Summit (20 players), and Onyxia's Lair (40 players). It's likely that raiders in WoW Forever will have to live with these first three raids for a while before the pirate raid gets added, though. Blizzard has teased a brand new 10 player Booty Bay RAID for WoW Forever: - 10 Player - Features an Ogre boss with a giant gun - Dark Iron Dwarf presence (?) - Lots of pirates, birds and some kind of giant Water Elemental spirit boss thing - A pirate flying a giant bird Maybe one of the new raids for Spring 2027? — NoHitJerome (@nohitjerome) December 3, 2026 When I talked to WoW Forever principal game designer Kris Zierhut, he stuck to the idea of slower content updates than retail is known for. Zierhut told me: \"we're fairly convinced the correct rate is something closer to once every four months or 17 weeks or three times a year, whatever you want to call it. That is a cadence we have in mind for releasing new content.\" So, if this new pirate raid is going to be in WoW Forever's first major patch, that would suggest that players will be able to see it sometime in March or April 2027. Blizzard has been extremely successful with WoW Forever so far, and it's been the biggest launch in the MMO's history. And while there are surely players that are frustrated with some of Blizzard's decisions, it sounds like the development team has some really interesting ideas on where the game could go in the future.",
+   "image": "https://assets-prd.ignimgs.com/2026/12/04/wow-forever-1796403363748.png",
+   "ts": 1796410429.3924346,
+   "msg": 1032
+  },
+  "c835e25598e0": {
+   "url": "https://www.ign.com/articles/gta-6-pc-release-date",
+   "source": "IGN",
+   "title": "GTA 6 PC Release Date: Everything We Know So Far",
+   "summary": "GTA 6 is out on PS5 and Xbox, but PC players are still waiting: What Rockstar has said, what history suggests and when a PC version could arrive",
+   "content": "While millions of players are currently wreaking havoc in Leonida, there's one contingent of gamers still waiting patiently (or, increasingly, impatiently) for their chance to experience Grand Theft Auto 6. GTA 6 launched on November 19, 2026, for PS5 and Xbox Series X and S, but PC players have once again found themselves at the back of the queue when it comes to a major Rockstar Games release. The good news is that there's plenty of reason to be optimistic about a PC version of GTA 6. The bad news is that you might want to hold off on remortgaging your house for a new graphics card just yet. Is GTA 6 Coming to PC? As of December 2, 2026, Rockstar Games has yet to officially announce a PC version of GTA 6. The developer's official launch announcement and parent company Take-Two's latest financial results list only PS5 and Xbox Series X and S as platforms. That doesn't mean a PC version isn't happening, however. Speaking ahead of GTA 6's release in November in an interview with Variety , Take-Two CEO Strauss Zelnick was asked about additional platforms and deferred to Rockstar, rather than ruling them out. It's also notable that Rockstar parent company Take-Two has been brutal when it comes to handing out DMCA (Digital Millennium Copyright Act) notices with GitHub on unofficial GTA 6 PC port projects. Zelnick has also previously acknowledged the growing importance of the PC gaming market to Take-Two, telling shareholders earlier this year that PC is an increasingly significant platform for the company and in May told Bloomberg that Rockstar \"always starts on console because I think with regard to a release like that you're judged by serving the core. Like really serving the core consumer. If your core consumer isn't there, if they're not served first and best, you kind of don't hit your other consumers.” When Will GTA 6 Come Out on PC? In October, GamesBeat reported the game would arrive in Q1 of 2027 , citing four anonymous sources. Meanwhile in an interview with IGN sister site RPS , Rockstar North's former technical director Obbe Vermeij said Rockstar could be keen to port GTA 6 to PC quickly to avoid losing ground to AI clones. Dan Clancy, CEO of Twitch, also let slip in an interview with Bloomberg that his talks with Rockstar suggest the GTA Online component of GTA 6 would launch next year , and it would make sense for a PC release to tie into that. While there's no official GTA 6 PC release date, Rockstar's previous releases offer some clues as to how long we might be waiting. GTA 5 was originally released for PS3 and Xbox 360 in September 2013 but didn't make its way to PC until April 14, 2015, around 19 months later. Red Dead Redemption 2, meanwhile, launched on consoles in October 2018 before arriving on PC in November 2019, just over a year later. If Rockstar follows a similar timeline for GTA 6, we could be looking at a release in late 2027 or the first half of 2028. Of course, trying to predict Rockstar's release schedule is a hobby that has historically aged people considerably, so take those dates with a generous helping of salt. Why Isn't GTA 6 on PC Yet? Developing a game for the comparatively predictable hardware of a console is a rather different proposition to getting it running across the myriad configurations of gaming PCs. There's also a compelling financial argument for staggered releases. How many of us have bought GTA 5 more than once? Releasing GTA 6 on PC at a later date gives Rockstar another opportunity to sell the game, including to people who've already spent hundreds of hours with Jason and Lucia on console. Whether that's a factor in Rockstar's decision-making here is unconfirmed. Will GTA 6 Be Better on PC? Historically, Rockstar has used its PC releases to introduce a number of technical improvements. Red Dead Redemption 2's PC version , for example, featured improved lighting, higher-resolution textures, greater draw distances, and support for higher frame rate. There's also the tantalizing ",
+   "image": "https://assets-prd.ignimgs.com/2026/12/01/vintage-vice-city-pack-exclusive-looks-05-1796127531523.jpg",
+   "ts": 1796410431.1922228,
+   "msg": 1033
+  },
+  "ccb529bce6fa": {
+   "url": "https://www.polygon.com/sony-ps5-refurbished-console-preorders-shortage-gta-6/",
+   "source": "Polygon",
+   "title": "PS5 Shortages Are So Bad, Sony Is Putting Up Pre-Orders for Used Consoles",
+   "summary": "Sony is accepting preorders for refurbished PS5 Slim consoles as GTA 6 demand and holiday shopping contribute to ongoing shortages.",
+   "content": "The PS5 shortage has apparently reached the point where buying a brand-new console is too much to ask. Sony is now accepting preorders for refurbished PlayStation 5 Slim systems, giving shoppers another way to get their hands on the six-year-old hardware as demand surges ahead of the holidays.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/25071775/2.jpg",
+   "ts": 1796410432.9681318,
+   "msg": 1034
+  },
+  "85a9326fc282": {
+   "url": "https://www.polygon.com/free-star-wars-galactic-racer-update/",
+   "source": "Polygon",
+   "title": "Star Wars Galactic Racer Update Officially Brings Iconic Legends to The Game",
+   "summary": "If you needed an excuse to jump back into Star Wars: Galactic Racer, Fuse Games is happy to oblige with the new update, Speed Legends.",
+   "content": "Though Star Wars hasn’t had a particularly strong year on TV or in movies, gamers who love a galaxy far, far away have been eating well. That’s especially true for racing fans: Fuse Games’ roguelite arcade racer, Star Wars: Galactic Racer , shows just how fun it is to hop into a battered landspeeder and race against the biggest names in Star Wars racing history.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/star-wars_-galactic-racer-launch-screenshot-2.png",
+   "ts": 1796410434.6849446,
+   "msg": 1035
   }
  },
- "updated_at": "2026-12-04T17:56:10Z"
+ "updated_at": "2026-12-04T18:58:20Z"
 }
