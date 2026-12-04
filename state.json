@@ -990,7 +990,12 @@
   "2ff6195f5dd6": 1796347260.8618393,
   "d65453a1ded5": 1796347262.493352,
   "2311c2354265": 1796347264.0472262,
-  "2bcef1241579": 1796347386.137003
+  "2bcef1241579": 1796347386.137003,
+  "bee9b4781045": 1796353895.4680474,
+  "f30e071c22b5": 1796353897.0402944,
+  "04c9ba686ad2": 1796353898.6205332,
+  "25939a6e594c": 1796353898.6206071,
+  "fb65689ac97d": 1796353900.1821318
  },
  "sent": [
   {
@@ -5258,39 +5263,36 @@
    "game": "Palworld",
    "event": "palworld update 1.1 release date",
    "msg": 997
+  },
+  {
+   "id": "bee9b4781045",
+   "ts": 1796353895.8401523,
+   "source": "IGN",
+   "title": "Sony Opens Refurbished PS5 Slim Model Bundles for Pre-Order as Console Demand Soars",
+   "game": "",
+   "event": "sony opens refurbished ps5 slim preorders",
+   "msg": 998
+  },
+  {
+   "id": "f30e071c22b5",
+   "ts": 1796353897.420411,
+   "source": "IGN",
+   "title": "Fourteen Years of Flames: New Far-East WWII-Era FPS Revealed",
+   "game": "Fourteen Years of Flames",
+   "event": "fourteen years of flames announced",
+   "msg": 999
+  },
+  {
+   "id": "25939a6e594c",
+   "ts": 1796353898.981985,
+   "source": "Polygon",
+   "title": "Pokémon Emerald and Crystal Collection Officially Releasing for Series' 30th Anniversary",
+   "game": "Pokémon Emerald",
+   "event": "pokemon emerald and crystal collection announced",
+   "msg": 1000
   }
  ],
  "pending": {
-  "bc322ad47a5a": {
-   "url": "https://www.ign.com/articles/after-playing-infinity-nikki-30-for-four-hours-its-new-cities-and-outfits-are-just-some-of-the-additions-worth-returning-for",
-   "source": "IGN",
-   "title": "After Playing Infinity Nikki 3.0 for Four Hours, its New Cities and Outfits Are Just Some of the Additions Worth Returning For",
-   "summary": "The new 3.0 update has tons of new stuff to explore including new locations, outfits and gameplay systems, although don't expect any kind of proper challenge.",
-   "content": "When Infinity Nikki first launched in 2024, it introduced players around the world to the dress-up world of mobile game star Nikki in her first 3D console/PC adventure, an open world filled with wholesome fun, fashion and friendship. 2025’s V2.0 update introduced a new area to the world of Miraland, as well as new ways to traverse it. But now with the new V3.0 update titled Of Yesterday and Tomorrow, Nikki’s wonderful world has been expanded significantly – with its richest locations yet, and even a cute convertible to traverse it with. To give you an idea of how huge this update is, I played for over four hours at developer Infold’s Shanghai office, focusing mainly on story content and with only the slightest bit of open-world exploration and lifestyle simulation gameplay, and didn't even see all of one of its two new cities. The golden path apparently offers some nine hours of story content, with two dense and exciting new areas to get lost in. Between the V3.0 launch and Nikki’s birthday celebration campaign, players can get 160 free draws and 19 new sets of clothing. I spent most of my time in Cicia, a city of art, based loosely on Paris among other places, and lined with cobblestone streets and beatific brickwork architecture. Cicia was previously featured as a location in the mobile game Shining Nikki, and makes its 3D debut here. It’s a world where art nouveau, belle epoque and art deco collide, and home to the Cicia Art Academy where Miraland’s most promising students are taught lessons of art creation and appraisal by the finest tutors. When Nikki receives an invitation to study there, she and her catlike companion Momo embark on a new adventure of aesthetic discovery. But is everything at the academy truly as it seems? Some of the outfits in the update grant Nikki new skills. Unlock and craft the preppy four-star Leaping Breeze outfit to gain a higher double-jump and airborne dash abilities, while the much darker and sexier Night’s Hidden Side outfit allows Nikki to “bind” with objects around the environment (think Mario’s possession skill in Mario Odyssey) and use them to warp to hard-to-reach places. These new skills allow for a new level of verticality in Cicia’s map and dungeons, helping you explore the castle spires or negotiate intricate dungeon maps. You can also find a musket for long-range attacks (which is a new Whimtech item), and dress for the occasion in Cicia’s three-star, nine-piece outfit Song of Endless Youth. V3.0 also introduces a new outfit category, Star Crown Resonance. The Star Crown Resonance outfit named Where Stars Shine Again comes with a musket and staff, and is designed for tougher combat situations. With either weapon equipped, Nikki’s unused dashes are stored, and you can release them all at once or use them one at a time, creating a sort of combo system that deals more damage. While previous Infinity Nikki maps tended towards countryside locations, Cicia is a bustling city. Arriving by airship to take in the stunning views, Nikki and Momo step into a throng of students, teachers and residents, each with voiced dialogue to idly eavesdrop on as they prepare for a huge school festival, building an air of excitement as Nikki starts academy life. In this maelstrom of culture, recruiters for the drama club and literature club compete for Nikki’s attention. And then she meets Béatrice Laviolette. A young ducal heiress, at first Béatrice is quite brusque, standoffish and snobby. It started to feel like meeting Glinda in the heightened magical environs of Shiz University, and when it was announced in a cutscene that the students would compete for the right to wear a legendary Miracle Outfit, I assumed Nikki and Béatrice were heading into a bitter rivalry. But Nikki has always been a relentlessly positive character, with a deep and forgiving heart and a desire to encourage those around her. Without wanting to spoil anything, let’s just say that she, Béatrice and earnest classmate Déphine Garnier",
-   "image": "https://assets-prd.ignimgs.com/2026/11/26/infinity-nikki-3-0-1795691870186.jpg",
-   "ts": 1795739831.4507904,
-   "msg": 667
-  },
-  "006357569dca": {
-   "url": "https://www.gematsu.com/2026/11/wpca-world-phasebound-control-authority-world-trailer-closed-alpha-test-set-for-december-16-to-22",
-   "source": "Gematsu",
-   "title": "WPCA: World Phasebound Control Authority ‘World’ trailer, closed alpha test set for December 16 to 22",
-   "summary": "Publisher KRAFTON and developer 5minlab have released a new trailer for cooperative supernatural anomaly containment …",
-   "content": "Publisher KRAFTON and developer 5minlab have released a new trailer for cooperative supernatural anomaly containment … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/11/WPCA-Closed-Alpha_11-26-26.jpg",
-   "ts": 1795747926.6827726,
-   "msg": 668
-  },
-  "10bb0f9a1d19": {
-   "url": "https://www.eurogamer.net/marvelous-developer-volentary-redundancy-amidst-console-business-restructuring",
-   "source": "Eurogamer",
-   "title": "Marvelous, developer of the Story of Seasons series, opens up voluntary redundancy scheme as it seeks to reduce headcount by 65 employees",
-   "summary": "Marvelous, the studio known for its work on the Story of Seasons series as well as the upcoming Eternal Anima, has announced the introduction of a voluntary redundancy scheme. Through this program, it's aiming to lower its headcount by 65 employees. Read more",
-   "content": "",
-   "image": "https://assetsio.gnwcdn.com/eternal-anima-key-art.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "ts": 1795775894.3526294,
-   "msg": 669
-  },
   "aadc52925da3": {
    "url": "https://www.ign.com/articles/rockstar-north-boss-knew-some-gta-6-players-would-reject-new-systems-like-criminal-profiles-but-insists-you-can-still-do-whatever-you-wanted-to-do-before",
    "source": "IGN",
@@ -8260,7 +8262,37 @@
    "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Palworld-Update_12-03-26.jpg",
    "ts": 1796347386.5321527,
    "msg": 997
+  },
+  "bee9b4781045": {
+   "url": "https://www.ign.com/articles/sony-opens-refurbished-ps5-slim-model-bundles-for-pre-order-as-console-demand-soars",
+   "source": "IGN",
+   "title": "Sony Opens Refurbished PS5 Slim Model Bundles for Pre-Order as Console Demand Soars",
+   "summary": "Demand for PlayStation 5 consoles is so high that Sony has opened up pre-orders for refurbished PS5 Slim models.",
+   "content": "Demand for PlayStation 5 consoles is so high that Sony has opened up pre-orders for refurbished PS5 Slim models. It’s been difficult for Sony to keep the PlayStation 5 in stock lately, what with the GTA 6 hype and the holiday season inspiring gamers’ letters to Santa. But now, things are getting so dire that PlayStation is turning to used consoles to help fill consumer demand. A quick look at the PlayStation store shows that almost every version of the PS5 is listed as ‘currently unavailable.’ However, two refurbished Slim models are available to pre-order as part of a bundle with a DualSense controller. Both digital and disc versions are up for grabs, running at $499 for digital with a magenta controller and $549 for disc edition with a black controller. The consoles’ release dates are listed for December 18, 2026, so there’s still time to snag one before Christmas. It might be your only chance to get it at a reasonable price, too, given that retailers around the globe and even Sony themselves have struggled to keep up with consumer demand. As previously mentioned, GTA 6 has had a massive impact on the company, which says the game “plays best” on its hardware. In fact, it was the single biggest launch in PlayStation’s history , with more than 39 million unique players and a total of 683 million hours played. Even more impressive is the sheer amount of people who purchased a console just to play the game. As told by PlayStation’s November 23 blog post, GTA 6’s November 19 launch saw the “largest number of newly-connected PS5 consoles on a single day” since it first released in 2020. It was also the first game ever played on 70% of these new consoles. PS5 sales were already up 22% before GTA 6’s launch, either in anticipation of the game or thanks to Marvel’s Wolverine. PlayStation even knocked $40 off refurbished console bundles ahead of its release, so it’s no surprise that there was a flurry of interest that’s now caused a shortage as the holiday season ramps up. GTA 6 continues to be a juggernaut in the gaming space, netting Rockstar an estimated $3.79 billion on day one, alone. It’s already up for eight awards at The Game Awards next week, and Rockstar have even hinted at future expansions using pre-existing areas on its map. Rising tides raise all ships, as they say, as PlayStation has obviously benefited from the biggest media launch of all time... and that's despite all the backlash around their decision to stop making physical discs starting in 2028. Just getting started in GTA 6 or wondering what to do next? Check out the Official Grand Theft Auto 6 guide right here on IGN. If you're still getting your bearings, discover GTA's new systems with the Beginner's Guide - 67 Tips and Tricks , or get all the details on the first chapters with the Chapter 1 Guide and Tips , Chapter 2 Guide and Tips , and Chapter 3 Guide and Tips . If you're already driving all around Leonida and want to know everything there is to find and do, see the Leonida interactive map .",
+   "image": "https://assets-prd.ignimgs.com/2024/09/23/ps5-pro-1-blogroll-1727135689150.jpg",
+   "ts": 1796353895.84016,
+   "msg": 998
+  },
+  "f30e071c22b5": {
+   "url": "https://www.ign.com/articles/fourteen-years-of-flames-new-far-east-wwii-era-fps-revealed",
+   "source": "IGN",
+   "title": "Fourteen Years of Flames: New Far-East WWII-Era FPS Revealed",
+   "summary": "Developer Flames Studio has announced Fourteen Years of Flames, a new cinematic, linear, narrative-driven single-player first-person shooter set during Japan's invasion of China during the 1930s and '40s. Players will experience 16 battles through the eyes of seven different protagonists. It's in development for PC and consoles and it will be published by 2P Games.",
+   "content": "Developer Flames Studio has announced Fourteen Years of Flames, a new cinematic, linear, narrative-driven single-player first-person shooter set during Japan's invasion of China during the 1930s and '40s. Players will experience 16 battles through the eyes of seven different protagonists. It's in development for PC and consoles and it will be published by 2P Games. The team says that Fourteen Years of Flames is \"set against the backdrop of pivotal events including the Battle of Pingxingguan, the raid on Yangmingbao Airfield, the Defence of Nanjing and the Hundred Regiments Offensive.\" It certainly sounds like it's taking a page from the Call of Duty playbook with \"bayonet fighting, cavalry charges and a sequence in which a character clings to an aircraft with their bare hands.\" The team also notes that \"as battlefield conditions change, players must adapt their approach, sometimes moving covertly and sometimes confronting the enemy head-on to complete their objectives.\" Fourteen Years of Flames is being built with Unreal Engine 5. You can wishlist it on Steam if you're interested.",
+   "image": "https://assets-prd.ignimgs.com/2026/12/02/11-1796242029016.png",
+   "ts": 1796353897.4204178,
+   "msg": 999
+  },
+  "25939a6e594c": {
+   "url": "https://www.polygon.com/pokemon-emerald-crystal-collection-30th-anniversary/",
+   "source": "Polygon",
+   "title": "Pokémon Emerald and Crystal Collection Officially Releasing for Series' 30th Anniversary",
+   "summary": "Gotta cash 'em all!",
+   "content": "Pokémon is a classic case of \"if it ain't broke, don't fix it.\" Since its 1996 debut, the Game Freak franchise has released countless entries, most of which follow the familiar formula of collecting gym badges and battling for the top spot in the Pokémon League. What's kept fans coming back is how the developers fashion that formula around different settings. Players love exploring new regions and meeting the exotic pocket monsters within. Taking these journeys is the gaming equivalent of comfort food, and that acclaim isn't lost on publishers.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/suicune-pokemon-sleep-2023.jpg",
+   "ts": 1796353898.9819906,
+   "msg": 1000
   }
  },
- "updated_at": "2026-12-04T01:27:02Z"
+ "updated_at": "2026-12-04T03:15:34Z"
 }
