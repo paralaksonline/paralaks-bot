@@ -1102,7 +1102,9 @@
   "988900029b9b": 1796469692.685886,
   "fa7738a04faf": 1796473201.3553941,
   "6c06fb275c6b": 1796473206.360724,
-  "56a17de4eab9": 1796477508.4720597
+  "56a17de4eab9": 1796477508.4720597,
+  "55bd542658b5": 1796483448.840182,
+  "265027443826": 1796483488.482412
  },
  "sent": [
   {
@@ -5829,19 +5831,18 @@
    "game": "",
    "event": "origame digital developer interview studio profile",
    "msg": 1054
+  },
+  {
+   "id": "265027443826",
+   "ts": 1796483489.0177667,
+   "source": "Polygon",
+   "title": "Iron Man Shows What Can Get A Game Reveal Kicked Out Of The Game Awards",
+   "game": "Marvel's Iron Man",
+   "event": "ea marvel iron man game awards leak",
+   "msg": 1055
   }
  ],
  "pending": {
-  "d8a0269ace33": {
-   "url": "https://www.polygon.com/gta-6-rockstar-questioning-launch/",
-   "source": "Polygon",
-   "title": "GTA 6's Long Development Cycle Even Made Rockstar Question If It Would Ever Launch",
-   "summary": "Rockstar's Rob Nelson admitted that some within studio felt like GTA 6's launch day would never come",
-   "content": "While Grand Theft Auto 6 is real, out now, and breaking all sorts of records with how well it's selling , it felt like the game might never be released at some points during its lengthy 13-year development. In a recent interview, Rockstar co-studio head Rob Nelson revealed that even those within Rockstar sometimes felt that way about GTA 6 .",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/cal_hampton_03.jpg",
-   "ts": 1795886870.3278255,
-   "msg": 724
-  },
   "b9efd4fd3847": {
    "url": "https://www.polygon.com/persona-6-next-generation-of-devs/",
    "source": "Polygon",
@@ -8831,7 +8832,17 @@
    "image": "https://assetsio.gnwcdn.com/penguin-colony-1.jpg?width=690&quality=85&format=jpg&auto=webp",
    "ts": 1796473206.7913702,
    "msg": 1054
+  },
+  "265027443826": {
+   "url": "https://www.polygon.com/iron-man-not-in-game-awards/",
+   "source": "Polygon",
+   "title": "Iron Man Shows What Can Get A Game Reveal Kicked Out Of The Game Awards",
+   "summary": "Leaks can spoil a trailer's chances of being shown during The Game Awards, according to a new report about Marvel's Iron Man from EA",
+   "content": "While The Game Awards typically features dozens of new game announcements, some don't make the final cut. While we haven't had many public examples of why certain reveals are removed or kicked out of The Game Awards, EA Motive's new Iron Man game changed that.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/iron-man-game.png",
+   "ts": 1796483489.0177712,
+   "msg": 1055
   }
  },
- "updated_at": "2026-12-05T14:31:28Z"
+ "updated_at": "2026-12-05T15:15:24Z"
 }
