@@ -1086,7 +1086,11 @@
   "83490d57e215": 1796423661.6814444,
   "c4d9ccce804a": 1796423661.6814547,
   "d0c54e4f3248": 1796427123.3592937,
-  "0af266ac6814": 1796427127.4975402
+  "0af266ac6814": 1796427127.4975402,
+  "7954e842decb": 1796436331.4437037,
+  "fe9cff341772": 1796436331.4437037,
+  "059e4daca3d4": 1796436335.8604455,
+  "5cf9237f1084": 1796436337.3921764
  },
  "sent": [
   {
@@ -5777,29 +5781,27 @@
    "game": "Marvel's Iron Man",
    "event": "marvels iron man removed from game awards",
    "msg": 1050
+  },
+  {
+   "id": "059e4daca3d4",
+   "ts": 1796436336.1920667,
+   "source": "IGN",
+   "title": "Brian's Voice Actor Recorded 15,000 Lines of Dialogue for GTA 6",
+   "game": "Grand Theft Auto VI",
+   "event": "gta 6 brian voice actor 15000 lines",
+   "msg": 1051
+  },
+  {
+   "id": "5cf9237f1084",
+   "ts": 1796436337.7361808,
+   "source": "IGN",
+   "title": "Level 5 Boss Promises to Relax Professor Layton and the New World of Steam Streaming Restrictions Over Time Amid Backlash",
+   "game": "Professor Layton and the New World of Steam",
+   "event": "professor layton streaming restrictions relax level 5",
+   "msg": 1052
   }
  ],
  "pending": {
-  "228be7318e53": {
-   "url": "https://www.videogameschronicle.com/guide/gta-6-peewees-billboard-locations-rewards/",
-   "source": "VGC",
-   "title": "GTA 6: All Peewees Billboard locations, rewards",
-   "summary": "How to find every Peewees Billboard location and get all possible rewards in Grand Theft Auto 6",
-   "content": "How to find every Peewees Billboard location and get all possible rewards in Grand Theft Auto 6… Source",
-   "image": "https://www.videogameschronicle.com/files/2026/11/GTA-6-All-Peewees-Billboard-locations-rewards-9.jpg",
-   "ts": 1795881166.86972,
-   "msg": 720
-  },
-  "d9454c368b7d": {
-   "url": "https://www.ign.com/articles/the-past-present-and-future-of-persona-with-p-studio-head-kazuhisa-wada-ign30-interview",
-   "source": "IGN",
-   "title": "The Past, Present, and Future of Persona with P-Studio Head Kazuhisa Wada | IGN30 Interview",
-   "summary": "From Persona 3 saving Atlus to empowering younger developers, Wada-san tells us his story of coming up through the ranks and leading the Persona series.",
-   "content": "From Persona 2: Eternal Punishment to the upcoming Persona 6, creative producer and chief director of P-Studio with Atlus Kazuhisa Wada has had a hand in shaping the spinoff-turned-mainline series. And with the career spanning over 30 years, we're excited to see how he and his team continue to shape the beloved RPG series. As part of our IGN30 series where we have open conversations with storied developers about their careers from the early days to where they are today, I talked with Wada-san and he shared anecdotes of coming up through Atlus' ranks and what he envisions for the future of the franchise. The advent of 3D graphics and making in-game events got him a jumpstart with games such as Maken X and the beloved Shin Megami Tensei 3: Nocturne – however, he explained that Atlus' fate hung in the balance of Persona 3's success back in the mid-2000s. The series' rise in popularity led to spinoffs as well, which sparked by spending lunch breaks playing fighting games with Shigenori Soejima, eventually leading to Persona 4 Arena. But now with a new numbered entry on the horizon and leading the development team, Wada-san says that giving younger developers a say in the direction and identity of Persona is important for carrying its legacy for generations to come. Here's our conversation about all that and more. This interview was conducted with Sega interpreter Gavin Green and was edited for clarity and readability. You can watch the video version of this interview above. IGN: I want to go back to your origins – tell me about the early years of being a game developer and working with Atlus. Kazuhisa Wada: One of the reasons I wanted to join the games industry was that I grew up with games, I was there to watch the evolution. When I was in elementary school, there were things like Game & Watch, and as I grew older, eventually the Famicom, the NES, and then the Super NES and Super Famicom came out. And when I hit university, the PlayStation and the Saga Saturn came out. For me, that was a really big inspiration and throughout the entire time I stayed a gamer, it was kind of what made me want to join the game industry eventually. And one of the things that really hit the hardest for me was Shin Megami Tensei. It was because I encountered Shin Megami Tensei that I wanted to join Atlus. I was like, 'wow, this could be so cool.' Shin Megami Tensei really, really wowed me when I first saw it and said it had such a cool visual. And when I finally played the game, I was thinking it was really different in so many ways from so many games that I played before. The choices that you made really took you down all these very interesting paths and you got to explore this really fascinating story. So, it really inspired me and made me want to join Atlus. Eventually, I was able to join Atlus and the very first game I was involved in was a game for the Dreamcast called Maken X. One of the things that actually got me into Atlus was the fact that it was the period where 3D graphics were just starting to come into vogue. I had never actually studied 3D graphics or graphic design, but it was this kind of new thing that had so much possibility. And I had essentially made my own 3D movie and I brought it to Atlus and said, 'Hey, here, this is what I can do. You want to hire me?' And they're like, 'Okay!\" And Maken X was actually the very first game that [Katsura] Hashino-san was the director on. Back then, I was part of the event team making cutscenes and the various things that were going to be in the [in-game] events, but we were not very big back then and the event team was very, very small. It was not like you could just only make events and that was all you needed to focus on. The era that we lived in was that, if you were a part of the event team, you didn't just make the events, you made every asset that went into the events. So it was a very, very stringent, tough situation. Yes, it was hard and they made me do all sorts of different things, but",
-   "image": "https://assets-prd.ignimgs.com/2026/11/28/ign-icons-kazuhisa-wada-persona-4-revival-blogroll-1795878922147.jpg",
-   "ts": 1795884215.0481265,
-   "msg": 721
-  },
   "62b70e869f58": {
    "url": "https://www.polygon.com/gta-6-launch-week-expectations/",
    "source": "Polygon",
@@ -8779,7 +8781,27 @@
    "image": "https://assets-prd.ignimgs.com/2026/12/02/iron-man-1796229948938.jpg",
    "ts": 1796427128.042767,
    "msg": 1050
+  },
+  "059e4daca3d4": {
+   "url": "https://www.ign.com/articles/brians-voice-actor-recorded-15000-lines-of-dialogue-for-gta-6",
+   "source": "IGN",
+   "title": "Brian's Voice Actor Recorded 15,000 Lines of Dialogue for GTA 6",
+   "summary": "Emmy-award winning actor Stephen Root, now best known as the voice of Brian Heder in GTA 6, says he recorded a jaw-dropping 15,000 lines of ADR for Rockstar’s record-breaking game.",
+   "content": "Emmy-award winning actor Stephen Root, now best known as the voice of Brian Heder in GTA 6, says he recorded a jaw-dropping 15,000 lines of ADR for Rockstar’s record-breaking game. GTA 6 is a massive game. In fact, many players are still working their way through Chapter 3, a section that’s chock full of side quests to complete and different areas to explore. There’s no shortage of things to do in Leonida and all manner of ways players can choose to approach missions, many of which we’ve been seeing in viral clips on social media . Outside of the main story, players also have the relative freedom to choose how they want to interact with the game’s colorful cast of characters, and that includes Brian Heder, a drug-runner and landlord who both employs main character Jason Duval and rents a house to him in Key Lento. He’s a central figure in GTA 6 who impacts the game’s overall plot. But on an average day when you’re not progressing the main story, players can choose to call him on the phone, share a drink with him at the bar, or leave him hanging and walk away. Given the wealth of interactions players can have with the character, Root says that he recorded 15,000 lines of ADR — that is, Additional Dialogue Replacement — to fit all these different scenarios. He dove into the process in an interview on The Today Show , where he joked that he was “typecast” for the role. “Knowing how this game works, there are a thousand different ways a storyline can play out. How do you account for that?” one of the hosts asked off-camera. “15,000 lines of ADR,” he answered. “It’s lots and lots of different scenarios. You can walk up to me and have a drink with me at the bar, or you can walk up to me and say, ‘Nah, I don’t wanna see you today, I’ll see you tomorrow.’ And you have to have different iterations for all of that stuff.” While Root admitted that he hasn’t played GTA 6 yet, he said that he plans on experiencing it with his son once he’s back home from his current media blitz, and even joked that he could technically call himself on the phone in the game. “I would talk to myself. You can actually call yourself on the phone. It’s very weird,” he said. Root is one of a wide swath of skilled actors who lent their talents to GTA 6, which has been nominated for eight different awards at the upcoming Game Awards next week. The actress for Lucia Caminos, Mandi L. Perez, has been nominated for Best Performance, a category that’s stacked with other talent like Resident Evil Requiem 's Angela Sant’Albano and Wolverine 's Liam McIntyre. We’ve got the Official GTA 6 guide here on IGN, complete with comprehensive walkthroughs for every chapter and mission. No matter where you are in the story, you’ll want to check our guides to Chapter 1 Missables , Chapter 2 Missables , Chapter 3 Missables , and Chapter 4 Missables before moving on. Our guides and interactive map can also help you track down Standout Vehicles and Unique Weapon Variants , plus collectibles like Discovered Styles and much more. Image Credits: YouTube. The Today Show / Rockstar Games",
+   "image": "https://assets-prd.ignimgs.com/2026/12/05/stephen-root-brian-gta-6-voice-actor-1796429022223.jpg",
+   "ts": 1796436336.1920772,
+   "msg": 1051
+  },
+  "5cf9237f1084": {
+   "url": "https://www.ign.com/articles/level-5-boss-promises-to-relax-professor-layton-and-the-new-world-of-steam-streaming-restrictions-over-time-amid-backlash",
+   "source": "IGN",
+   "title": "Level 5 Boss Promises to Relax Professor Layton and the New World of Steam Streaming Restrictions Over Time Amid Backlash",
+   "summary": "Level 5 has come under fire for imposing strict spoiler guidelines on Professor Layton and The New World of Steam. Now, the boss of the company has responded.",
+   "content": "Level 5 has come under fire for trying to impose strict spoiler guidelines on Professor Layton and The New World of Steam . Now, the boss of the company has responded. The Japanese developer drew complaints over restrictive guidelines regarding online coverage of the game. First and foremost, Level 5 states that “Posting puzzles, hints, or solutions from the game is prohibited, regardless of where they are posted (including walkthrough websites, blogs, and social media).” The reason given for this is that sharing puzzle solutions for Professor Layton’s eighth outing would “spoil the experience for other players.” So if you get stuck on a puzzle, it's back to the old days of having to figure it out yourself. Not only that, but Level 5 forbids people from sharing any post-Chapter 1 content from the game. “To allow as many players as possible to enjoy the game to the fullest, videos and images may only be shared up to the end of Chapter 1,” Level 5 insisted. Anything beyond that is strictly forbidden. “All content in Chapter 2 and all subsequent chapters falls outside the Allowed Gameplay Segments for Videos and Images. Accordingly, you may not post videos, images, or other content featuring gameplay from these chapters.” So basically, no-one is allowed to post any walkthroughs, images or videos of the game beyond its opening chapter. “We apologize for any inconvenience these restrictions may cause,” stated Level 5. “That said, we'd love to see you share videos and images featuring content from the permitted portion of the game.” Although game publishers sometimes issue guidelines on sharing certain late game sections to prevent story spoilers, these are usually temporary embargoes. Posting on X, Level 5 CEO Akihiro Hino clarified that these Professor Layton guidelines will only apply around the game’s release date. “Don’t worry, the streaming restrictions will be relaxed over time,” he reassured. He emphasized that the guidelines aim to prevent people from coming across puzzle solutions online, which would “spoil half the game’s fun.” He hopes that people will discuss the puzzles with people around them and come up with ideas to solve them, instead of relying on the internet for the answers. Some believe the guidelines will harm the game’s sales and prevent people from discovering it via Let's Plays and livestreams. “I’m all for avoiding spoilers but this is overly restrictive and will be impossible to enforce. Guides and walkthroughs serve a very important role and are used by millions of gamers. I’m afraid this kind approach won’t win over new customers and may in fact lose you customers,” content creator Retro Raconteur responded. There is now concern that Level 5 may use DMCA takedowns to remove content it believes breaks its coverage rules from across various platforms and social media. Level 5 admitted to using gen AI in its trailer showcase back in September, and this controversy is fresh in the minds of fans. Even though the company issued a follow-up statement saying “AI has not been used directly in the contents of the games themselves,” these guidelines for sharing Professor Layton and The New World of Steam have also prompted criticism of the company’s AI use to resurface.",
+   "image": "https://assets-prd.ignimgs.com/2026/12/05/professorlaytonandthenewworldofsteam-gben-02-1796429714612.jpg",
+   "ts": 1796436337.7361848,
+   "msg": 1052
   }
  },
- "updated_at": "2026-12-05T00:38:41Z"
+ "updated_at": "2026-12-05T02:09:33Z"
 }
