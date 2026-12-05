@@ -1097,7 +1097,9 @@
   "c2d7cb1bd1f0": 1796462575.4005735,
   "de24034d5a94": 1796462589.0159674,
   "c1d65793785b": 1796466230.5904195,
-  "03b3d4a393c1": 1796466230.5904195
+  "03b3d4a393c1": 1796466230.5904195,
+  "00afa3440ee8": 1796469691.1151602,
+  "988900029b9b": 1796469692.685886
  },
  "sent": [
   {
@@ -5806,19 +5808,18 @@
    "game": "Professor Layton and the New World of Steam",
    "event": "professor layton streaming restrictions relax level 5",
    "msg": 1052
+  },
+  {
+   "id": "00afa3440ee8",
+   "ts": 1796469691.485779,
+   "source": "Polygon",
+   "title": "Forget Silksong DLC, 2026's Best Metroidvania Is a Must-Play on Steam",
+   "game": "Monomoon",
+   "event": "monomoon metroidvania highlighted on steam",
+   "msg": 1053
   }
  ],
  "pending": {
-  "62b70e869f58": {
-   "url": "https://www.polygon.com/gta-6-launch-week-expectations/",
-   "source": "Polygon",
-   "title": "So, Did GTA 6 Live up to the Hype?",
-   "summary": "Grand Theft Auto 6 was hyped up for 13 years, and Rockstar just might have actually delivered on the impossible expectations.",
-   "content": "Thirteen years — that’s how long players waited to get their hands on Grand Theft Auto 6 . The road to Rockstar’s mega-hit was an unusually long one for a bankable franchise video game, but the wait was arguably an even better marketing tactic than that flashy Netflix reveal. Hype came to define GTA 6 : It birthed memes, fueled impatient YouTube chat spam, and spawned a cottage industry of so-called leakers who only made the game feel larger-than-life in the absence of official details. For many, the anticipation of GTA 6 became a game in and of itself.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/boobie_ike_01.jpg",
-   "ts": 1795884216.7256107,
-   "msg": 722
-  },
   "343899e2a04d": {
    "url": "https://www.videogameschronicle.com/guide/all-paranormal-and-creepy-missions-in-gta-6/",
    "source": "VGC",
@@ -8808,7 +8809,17 @@
    "image": "https://assets-prd.ignimgs.com/2026/12/05/professorlaytonandthenewworldofsteam-gben-02-1796429714612.jpg",
    "ts": 1796436337.7361848,
    "msg": 1052
+  },
+  "00afa3440ee8": {
+   "url": "https://www.polygon.com/monomoon-pc-recommendation/",
+   "source": "Polygon",
+   "title": "Forget Silksong DLC, 2026's Best Metroidvania Is a Must-Play on Steam",
+   "summary": "The puzzling Monomoon combines Animal Well and Tunic into the year's best Metroidvania.",
+   "content": "Monomoon is a classic example of a video game that’s nearly impossible to talk about without giving away what makes it special. Like Animal Well and Tunic , two influential games that have their paw prints all over Monomoon , the magic of developer Gentle Giant’s big-brained puzzle platformer is in discovering secrets that are hidden in plain sight from the moment you begin your adventure.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/monomoon-temple-gates.jpg",
+   "ts": 1796469691.4857838,
+   "msg": 1053
   }
  },
- "updated_at": "2026-12-05T10:27:45Z"
+ "updated_at": "2026-12-05T11:25:27Z"
 }
