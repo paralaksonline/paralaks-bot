@@ -1099,7 +1099,9 @@
   "c1d65793785b": 1796466230.5904195,
   "03b3d4a393c1": 1796466230.5904195,
   "00afa3440ee8": 1796469691.1151602,
-  "988900029b9b": 1796469692.685886
+  "988900029b9b": 1796469692.685886,
+  "fa7738a04faf": 1796473201.3553941,
+  "6c06fb275c6b": 1796473206.360724
  },
  "sent": [
   {
@@ -5817,19 +5819,18 @@
    "game": "Monomoon",
    "event": "monomoon metroidvania highlighted on steam",
    "msg": 1053
+  },
+  {
+   "id": "6c06fb275c6b",
+   "ts": 1796473206.7913666,
+   "source": "Eurogamer",
+   "title": "From Umurangi Generation to Penguin Colony: the small indigenous developer tackling the world's biggest issues",
+   "game": "",
+   "event": "origame digital developer interview studio profile",
+   "msg": 1054
   }
  ],
  "pending": {
-  "343899e2a04d": {
-   "url": "https://www.videogameschronicle.com/guide/all-paranormal-and-creepy-missions-in-gta-6/",
-   "source": "VGC",
-   "title": "All Paranormal and Creepy missions in GTA 6",
-   "summary": "All of GTA 6's weird and creepy missions",
-   "content": "All of GTA 6's weird and creepy missions… Source",
-   "image": "https://www.videogameschronicle.com/files/2026/11/GTA-6-Marbelle-Hotel-Silent-Hill-4.jpg",
-   "ts": 1795884218.4267879,
-   "msg": 723
-  },
   "d8a0269ace33": {
    "url": "https://www.polygon.com/gta-6-rockstar-questioning-launch/",
    "source": "Polygon",
@@ -8819,7 +8820,17 @@
    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/monomoon-temple-gates.jpg",
    "ts": 1796469691.4857838,
    "msg": 1053
+  },
+  "6c06fb275c6b": {
+   "url": "https://www.eurogamer.net/umurangi-generation-penguin-colony-origame-digital-interview",
+   "source": "Eurogamer",
+   "title": "From Umurangi Generation to Penguin Colony: the small indigenous developer tackling the world's biggest issues",
+   "summary": "\"Next time with our games, when the title or logo shows, we're just gonna have someone say the word,\" laughs Naphtali Faulkner, founder of Origame Digital, the studio behind Umurangi Generation and most recently, the critically acclaimed Penguin Colony. \"It's got a little bit of a common notation to origami – that was kind of one of the reasons we chose that,\" Faulkner says, \"but the idea with the studio name was original games from the original people.\" Read more",
+   "content": "",
+   "image": "https://assetsio.gnwcdn.com/penguin-colony-1.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "ts": 1796473206.7913702,
+   "msg": 1054
   }
  },
- "updated_at": "2026-12-05T11:25:27Z"
+ "updated_at": "2026-12-05T12:24:02Z"
 }
