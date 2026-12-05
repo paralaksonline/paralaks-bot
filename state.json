@@ -1124,7 +1124,8 @@
   "5cfe2dedbea9": 1796498792.3933356,
   "750a9e22dc62": 1796501893.3526294,
   "d4ffd71dba20": 1796504985.496753,
-  "3a80945131c8": 1796504985.4967823
+  "3a80945131c8": 1796504985.4967823,
+  "070043df30d0": 1796510262.5165453
  },
  "sent": [
   {
@@ -5950,19 +5951,18 @@
    "game": "The Regreening",
    "event": "the regreening released for pc steam",
    "msg": 1065
+  },
+  {
+   "id": "070043df30d0",
+   "ts": 1796510262.8646584,
+   "source": "Polygon",
+   "title": "Fortnite Officially Beats All-Time Player Peak with Drake Live Event",
+   "game": "Fortnite",
+   "event": "fortnite beats all time player peak drake event",
+   "msg": 1066
   }
  ],
  "pending": {
-  "30e38caea937": {
-   "url": "https://www.polygon.com/gta-6-carly-rae-jepsen-song-popularity/",
-   "source": "Polygon",
-   "title": "GTA 6 Caused An Underrated Carly Rae Jepsen Song To Blow Up On The Charts",
-   "summary": "Run Away With Me is getting a new wave of fans after being featured in GTA 6",
-   "content": "Many of the musical artists on the Grand Theft Auto 6 soundtrack are seeing a boost on the charts after being featured in the game. In particular, a Carly Rae Jepsen song that never really caught on in 2015 blew up on the UK charts after playing during a key moment in GTA 6 .",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/lucia_caminos_09.jpg",
-   "ts": 1795965087.9310744,
-   "msg": 735
-  },
   "c912cb91e476": {
    "url": "https://www.polygon.com/patch-notes-gta-6-convert/",
    "source": "Polygon",
@@ -8952,7 +8952,17 @@
    "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Regreening-Launch_12-05-26.jpg",
    "ts": 1796495212.5511963,
    "msg": 1065
+  },
+  "070043df30d0": {
+   "url": "https://www.polygon.com/fortnite-all-time-player-peak-chapter-7-finale-drake-event/",
+   "source": "Polygon",
+   "title": "Fortnite Officially Beats All-Time Player Peak with Drake Live Event",
+   "summary": "Nearly 20 million players tuned into Fortnite today for the final Treasure Hour and Drake event, shattering Epic's previous active player count.",
+   "content": "The odds of finding the Pirate Shop Access token in Fortnite were higher than ever during the final Treasure Hours of the game's current season. It was no surprise, then, to see millions of players rush to the battle royale to try their luck one last time. In fact, 18 million players flocked to Fortnite on Saturday, Dec. 5, breaking the game's previous record of 14.3 million players.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/fortnite-mega-chest-drake.jpg",
+   "ts": 1796510262.8646624,
+   "msg": 1066
   }
  },
- "updated_at": "2026-12-05T21:57:33Z"
+ "updated_at": "2026-12-05T22:41:38Z"
 }
