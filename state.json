@@ -1104,7 +1104,11 @@
   "6c06fb275c6b": 1796473206.360724,
   "56a17de4eab9": 1796477508.4720597,
   "55bd542658b5": 1796483448.840182,
-  "265027443826": 1796483488.482412
+  "265027443826": 1796483488.482412,
+  "334f94346d83": 1796486451.406211,
+  "838004a4783d": 1796486460.9970741,
+  "434fe2318c9a": 1796486462.5676913,
+  "8878759e7c4c": 1796486464.1102383
  },
  "sent": [
   {
@@ -5840,39 +5844,36 @@
    "game": "Marvel's Iron Man",
    "event": "ea marvel iron man game awards leak",
    "msg": 1055
+  },
+  {
+   "id": "838004a4783d",
+   "ts": 1796486461.367563,
+   "source": "Gematsu",
+   "title": "Silver Palace version 1.0 ‘Burned to Cinders’ launch trailer, details",
+   "game": "Silver Palace",
+   "event": "silver palace version 1.0 launch trailer",
+   "msg": 1056
+  },
+  {
+   "id": "434fe2318c9a",
+   "ts": 1796486462.9101117,
+   "source": "IGN",
+   "title": "Another 99 Incredible Details in GTA 6",
+   "game": "Grand Theft Auto VI",
+   "event": "gta 6 incredible details breakdown",
+   "msg": 1057
+  },
+  {
+   "id": "8878759e7c4c",
+   "ts": 1796486464.5601132,
+   "source": "Polygon",
+   "title": "Rockstar Just Preserved GTA 6's Development In An Unprecedented Way",
+   "game": "Grand Theft Auto VI",
+   "event": "rockstar preserves gta 6 development materials",
+   "msg": 1058
   }
  ],
  "pending": {
-  "b9efd4fd3847": {
-   "url": "https://www.polygon.com/persona-6-next-generation-of-devs/",
-   "source": "Polygon",
-   "title": "Persona Studio Director Wants Younger Developers To Help Shape Persona 6",
-   "summary": "Kazuhisa Wada hopes future generations of developers can give Persona 6 and other titles 'their own spin and their own flavor'",
-   "content": "P-Studio chief director Kazuhisa Wada shared his hopes for the future of the Persona series, including Persona 6 , in a new interview with IGN. After reflecting on his own journey as a developer, Wada voiced his openness to letting Atlus and P-Studio's next generation of developers influence the direction of Persona 6 and the future of the popular RPG franchise.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/06/screenshot-2026-06-07-at-1-58-16-pm.png",
-   "ts": 1795886872.0375967,
-   "msg": 725
-  },
-  "d9e9e28f72e5": {
-   "url": "https://www.polygon.com/fire-emblem-fortunes-weave-dietrich-vampire/",
-   "source": "Polygon",
-   "title": "Fire Emblem: Fortune’s Weave’s Fan-Favorite Hero Is Definitely a Secret Vampire",
-   "summary": "Dietrich’s got long hair, is universally considered to be sexy, and talks about blood a lot. What more evidence do you need?",
-   "content": "Ever since the release of Fire Emblem: Fortune’s Weave back in September, fans of the series have been arguing about which of the Four Flame Lords they like best. For my money, it’s Dietrich. That’s mostly because his route features the best supporting cast (i.e. Fabio and Esmeralda) and includes the most lore that connects to Three Houses . I also prefer Dietrich because I’m 100% convinced that he is a vampire, even if Fortune’s Weave never comes out and says so explicitly. In honor of Polygon’s annual Fangsgiving extravaganza, here are five reasons why Dietrich is totally a vampire.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/fire-emblem-fortune-s-weave-outfits.jpg",
-   "ts": 1795889536.1138237,
-   "msg": 726
-  },
-  "9a13978a62b5": {
-   "url": "https://www.eurogamer.net/no-mans-sky-qssr-ps5-upscaling-hello-games",
-   "source": "Eurogamer",
-   "title": "No Man's Sky's QSSR upgrade on PS5 is \"night and day\", says Hello Games developer",
-   "summary": "Hello Games has confirmed that its procedurally generated space sim, No Man's Sky , is getting a major visual upgrade on PS5 as it swaps its existing upscaling for Sony's new Quick Spectral Super Resolution (QSSR) tech. Read more",
-   "content": "",
-   "image": "https://assetsio.gnwcdn.com/Screenshot-2026-11-28-at-17.55.34.png?width=690&quality=85&format=jpg&auto=webp",
-   "ts": 1795889537.6490996,
-   "msg": 727
-  },
   "dce47ed0cb21": {
    "url": "https://www.polygon.com/well-dweller-silksong-replacement/",
    "source": "Polygon",
@@ -8842,7 +8843,37 @@
    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/iron-man-game.png",
    "ts": 1796483489.0177712,
    "msg": 1055
+  },
+  "838004a4783d": {
+   "url": "https://www.gematsu.com/2026/12/silver-palace-version-1-0-burned-to-cinders-launch-trailer-details",
+   "source": "Gematsu",
+   "title": "Silver Palace version 1.0 ‘Burned to Cinders’ launch trailer, details",
+   "summary": "Publisher Elementa and developer Silver Studio shared the official launch trailer and new information for …",
+   "content": "Publisher Elementa and developer Silver Studio shared the official launch trailer and new information for … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Silver-Palace_2026_12-05-26_004.jpg",
+   "ts": 1796486461.3675675,
+   "msg": 1056
+  },
+  "434fe2318c9a": {
+   "url": "https://www.ign.com/articles/another-99-incredible-details-in-gta-6",
+   "source": "IGN",
+   "title": "Another 99 Incredible Details in GTA 6",
+   "summary": "The moment we finalised our first dive into GTA 6’s astonishing attention to detail, GTA 6 immediately provided another avalanche of examples!",
+   "content": "Grand Theft Auto 6 is the best-reviewed video game of the century, and the most successful entertainment product launch of all time. There are a long list of reasons for this, but one of them is its unmatched attention to the smallest of details. The result is yet another long list of blink-and-you’ll-miss-it details, secret systems, and hidden surprises to follow up the previous huge list we made : here are another 99 incredible details in GTA 6. 1. We know that successfully escaping the VCPD in the Prologue triggers an additional cutscene and a bonus segment of gameplay, but did you know that failing in that bonus section – when Lucia must return to the cafe – triggers a different ending for the prologue, where Lucia is bundled into the back of an ambulance rather than than a police car. 2. Relatedly, if you go back to the roof that Lucia runs over in the prologue, her gun can still be found where she tossed it. 3. This is a chapter one/two spoiler but, similarly, if you return to Jason’s house after the devestating end of chapter one, the Rainy Day 5K is still there under the floorboards, and Dolores the snake can be found safe under the stairs. 4. The Thrillbilly Mud Club has its own pirate radio station you can only tune into when nearby. Most of the songs are borrowed from the existing stations, but there are two songs you’ll only hear at the Mud Club: In The End by Linkin Park and Freak on a Leash by Korn. 5. Tyres moving through puddles create their own wakes, and footsteps generate a series of real-time concentric rings. 6. The water from functional sprinklers will trickle off parked cars if you interrupt the streams with them. What’s more, the effect will look different depending on the type of sprinkler. Yes, there are different types of sprinklers in GTA 6. 7. Shadows cast on top of water are clearly visible from below the surface, when looking back up. 8. The effect of blood being released into water is uncannily realistic. 9. Water splashes off swimmers rinsing in freshwater equally realistically. 10. If you shoot a water cooler jug, it will drain to the point you shot it – and the floor around it will be soaked. 11. Shoot an IBC water tank and the water appears to jet out faster near its base, where the pressure is higher, than it does up top. 12. Bullet holes below the waterline will sink a boat, even a large one – it just takes a little longer. 13. Flying through clouds will leave trails of moisture snaking over the cockpit glass, which is something you’ll only ever see if you bring up your phone at that specific moment. 14. Phone screens will realistically accumulate little droplets of water on the screen during rain. 15. The effect of a dye pack explosion can be removed by taking a shower. 16. On that note, however, if Lucia freshens up after applying make-up, it will also be removed. 17. Mirrors in bathrooms fog up after a shower. 18. Yes, you can use waterslides. 19. Holding jump and moving the stick in different directions as you leap into the water will initiate different flips and bombs. 20. Look down at the water in the ports and you’ll see a sheen of oil sitting on the surface. 21. Look into beer bottles, and you’ll see bubbles! 22. If you shake up a can before opening it, it’ll spray out when Jason or Lucia attempt to open it, resulting in a whole different animation where they try to avoid splashing themselves. 23. Splash gasoline over cars and you’ll make a mess of the paint job. 24. Some cars have automatic retractable side mirrors. 25. Steering wheels and seats will automatically adjust for Lucia, since she’s considerably shorter than Jason. 26. Snorkels are not just a cosmetic vehicle option, and they absolutely make it possible to ford deep water that would otherwise disable an unmodified vehicle. 27. Earn golds in all Thrillbilly events and you’ll unlock the coal roll emission type, where you can make your trucks belch sooty back smoke. 28. That’s not the only thing that can smoke while drivin",
+   "image": "https://assets-prd.ignimgs.com/2026/12/04/gta6-another99details-blogroll3-1796352206911.jpg",
+   "ts": 1796486462.9101186,
+   "msg": 1057
+  },
+  "8878759e7c4c": {
+   "url": "https://www.polygon.com/gta-6-national-library-of-france-archive/",
+   "source": "Polygon",
+   "title": "Rockstar Just Preserved GTA 6's Development In An Unprecedented Way",
+   "summary": "The entrusted Bibliothèque nationale de France with never-before-seen materials from GTA 6's development",
+   "content": "It's undeniable that Grand Theft Auto 6 will be one of the most important games of the decade, so efforts to preserve it are certainly appreciated. According to a new report, Rockstar has ensured that the game and its development process will be preserved at the national library of France.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/grand-theft-auto-6-jason-and-lucia-kiss.jpg",
+   "ts": 1796486464.5601177,
+   "msg": 1058
   }
  },
- "updated_at": "2026-12-05T15:15:24Z"
+ "updated_at": "2026-12-05T16:05:00Z"
 }
