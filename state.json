@@ -1113,7 +1113,12 @@
   "b977c0e63bc4": 1796492374.378255,
   "e9a01c605cb8": 1796492375.9420316,
   "fd6a0815ce7b": 1796492377.5849965,
-  "4a6563c48add": 1796492379.3446014
+  "4a6563c48add": 1796492379.3446014,
+  "5474a4bf9e5a": 1796495200.6809728,
+  "9dd42fb52467": 1796495206.8363695,
+  "232edf7ee946": 1796495208.5689542,
+  "4636ad6c92b5": 1796495210.2755146,
+  "b30141e1032b": 1796495212.0174825
  },
  "sent": [
   {
@@ -5903,49 +5908,45 @@
    "game": "Merky Bay",
    "event": "merky bay announced for pc",
    "msg": 1061
+  },
+  {
+   "id": "9dd42fb52467",
+   "ts": 1796495207.3688247,
+   "source": "IGN",
+   "title": "Fortnite Infinite Kicks Off New Era With Major Gameplay Changes in Launch Trailer",
+   "game": "Fortnite",
+   "event": "fortnite infinite new era major changes",
+   "msg": 1062
+  },
+  {
+   "id": "232edf7ee946",
+   "ts": 1796495209.0753984,
+   "source": "Gematsu",
+   "title": "Kitaria Fables 2 launches April 22, 2027",
+   "game": "Kitaria Fables 2",
+   "event": "kitaria fables 2 release date announced",
+   "msg": 1063
+  },
+  {
+   "id": "4636ad6c92b5",
+   "ts": 1796495210.8173633,
+   "source": "Gematsu",
+   "title": "Everbloom adds PS5, Xbox Series versions",
+   "game": "Everbloom",
+   "event": "everbloom ps5 xbox series versions announced",
+   "msg": 1064
+  },
+  {
+   "id": "b30141e1032b",
+   "ts": 1796495212.551193,
+   "source": "Gematsu",
+   "title": "The Regreening now available",
+   "game": "The Regreening",
+   "event": "the regreening released for pc steam",
+   "msg": 1065
   }
  ],
  "pending": {
-  "264d0ff70c43": {
-   "url": "https://www.polygon.com/werecleaner-steam-free-stealth-game/",
-   "source": "Polygon",
-   "title": "Steam's 20th Best-Rated Game Ever Is a Free Stealth Sim You've Never Played",
-   "summary": "The WereCleaner is the 20th highest rated game on Steam, but chances are you haven't played it. Oh, and it's also free.",
-   "content": "There are more than 12,000 free games on Steam . Some of them are incredibly popular — Apex Legends , Dota 2 , and Marvel Rivals , to name a few — and for good reason. However, Steam is also often flooded with thousands of free games that aren't worth the time of day. Then there's a third category, which is where The WereCleaner fits: phenomenal free games that, for one reason or another, didn't get the attention they deserved on launch.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/the-werecleaner-rec.jpg",
-   "ts": 1795909009.625103,
-   "msg": 731
-  },
-  "ad2e6165f8d5": {
-   "url": "https://www.polygon.com/driving-rogue-steam-racing-game/",
-   "source": "Polygon",
-   "title": "Balatro Meets Burnout in Steam's Latest 'Overwhelmingly Positive' Sleeper Hit",
-   "summary": "Driving Rogue is a stunning new Steam roguelike driving game that's become one of the best-rated new Steam games.",
-   "content": "A lot of us have been busy playing Grand Theft Auto 6 for a week and counting now, which has been quite the ride. But honestly, sometimes it all gets to be a bit much. However exciting that other game’s robberies, carjackings, scuba diving, and shopping excursions might be, sometimes a person just wants a few minutes of pure adrenaline.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/driving-rogue-1.jpg",
-   "ts": 1795916859.029443,
-   "msg": 732
-  },
-  "60b76622194b": {
-   "url": "https://www.eurogamer.net/cyberboi-build-a-rocket-boy-mindseye-lawsuit-home",
-   "source": "Eurogamer",
-   "title": "YouTuber sued by MindsEye developer Build a Rocket Boy says he'll likely lose his home even if he wins",
-   "summary": "A YouTuber being sued by MindsEye developer Build a Rocket Boy (BARB) says he is likely to lose his home, even if he wins the case. Read more",
-   "content": "",
-   "image": "https://assetsio.gnwcdn.com/MindsEye-cover-art-showing-two-male-characters-with-their-backs-to-each-other-holding-guns-as-drones-fly-around-them.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "ts": 1795954720.5939796,
-   "msg": 733
-  },
-  "90d53573a338": {
-   "url": "https://www.eurogamer.net/gta-6-fidelity-design-beauty",
-   "source": "Eurogamer",
-   "title": "Grand Theft Auto 6 is what happens when fidelity becomes game design",
-   "summary": "I'll be honest: I am a bit of a fidelity hater. Or at least I've come to hate how much people have seemed to care about it. Too often, I thought, the word \"beautiful\" had been conflated with \"high fidelity\" in how we spoke about video games. Games were – still are – called beautiful because they have elaborate particle physics and rounded edges, denser-than-average tree foliage or especially crystalline water. But I always thought that kind of missed the point. Beauty isn't just about appearance but about meaning , about something going on beneath the surface, however pretty that surface is, which makes that surface matter. It's context that gives things their beauty. Read more",
-   "content": "",
-   "image": "https://assetsio.gnwcdn.com/GTA-6-review-8.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "ts": 1795958887.0054128,
-   "msg": 734
-  },
   "30e38caea937": {
    "url": "https://www.polygon.com/gta-6-carly-rae-jepsen-song-popularity/",
    "source": "Polygon",
@@ -8905,7 +8906,47 @@
    "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Merky-Bay-Ann_12-05-26.jpg",
    "ts": 1796492378.144494,
    "msg": 1061
+  },
+  "9dd42fb52467": {
+   "url": "https://www.ign.com/articles/fortnite-infinite-kicks-off-new-era-with-major-gameplay-changes-in-launch-trailer",
+   "source": "IGN",
+   "title": "Fortnite Infinite Kicks Off New Era With Major Gameplay Changes in Launch Trailer",
+   "summary": "Epic Games has revealed Fortnite Infinite, a new era for its massively popular multiplayer game that will bring some of the biggest gameplay changes it's seen in years later today.",
+   "content": "Epic Games has revealed Fortnite Infinite , a new era for its massively popular multiplayer game that will bring some of the biggest gameplay changes it's seen in years later today. The launch trailer for the surprise reinvention dropped ahead of the big Out of Time finale event this morning, revealing a mix of cinematic and gameplay footage. It's a first look as Epic aims to keep the experience fresh, with the biggest change being the option for players to hop directly into another battle royale match with their loadout after winning a game. \"Victory is only the beginning. Explore a new world, become an Infinite, and bring the thunder with Stormbreaker,\" a summary featured in the description of the YouTube upload said. \"Win a Battle Royale match and start a Run: drop into the middle of a live match with your winning loadout and unlock the most powerful gear in the game for anyone to find on an all-new map. The new era begins later today - Fortnite Infinite.\" Keeping the winning run going may be the main course, but Fortnite Infinite does more than just redefine the meaning of Victory Royale. As the trailer took players on a sneak peek tour through its vibrant new map, it also showed off a small collection of new weapons. They're just some of the tools everyone will get to try out in third-person and, thanks to a new limited-time battle royale mode, in first-person, too. Players will also be able to sprint while shooting. Other highlights from the footage revealed another look at Stormbreaker and Thor for the Fortnite Infinite Avengers: Doomsday collaboration revealed earlier this week. Following a shot of Cyclops using his concussive blasts, we also see robot arm equipment that gives players the freedom to scale walls and leap to great heights. This all seems to be just a taste of what's in store for later today. In addition to what is positioned as a proper introduction to Fortnite Infinite, today's Out of Time event promises to answer some of the community's burning questions. The identity of Captain X, what's inside the Mega Chest, and the future of the Seven are just some of what we're expecting to learn. Fortnite is available on mobile devices, PC via the Epic Games Store, Amazon Luna, Nintendo Switch, Switch 2, PlayStation 4, PlayStation 5, Xbox One, and Xbox Series X/S. For more, you can read up on the pirate token that players spent the last few weeks trying to get, and how Epic gave fans an even better shot at getting it yesterday.",
+   "image": "https://assets-prd.ignimgs.com/2026/12/05/fortnite-infinite-launch-trailer-1796488219074.png",
+   "ts": 1796495207.3688343,
+   "msg": 1062
+  },
+  "232edf7ee946": {
+   "url": "https://www.gematsu.com/2026/12/kitaria-fables-2-launches-april-22-2027",
+   "source": "Gematsu",
+   "title": "Kitaria Fables 2 launches April 22, 2027",
+   "summary": "Action RPG sequel Kitaria Fables 2 will launch for PlayStation 5, Xbox Series, Switch 2, …",
+   "content": "Action RPG sequel Kitaria Fables 2 will launch for PlayStation 5, Xbox Series, Switch 2… Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Kitaria-2-Date_12-05-26.jpg",
+   "ts": 1796495209.0754023,
+   "msg": 1063
+  },
+  "4636ad6c92b5": {
+   "url": "https://www.gematsu.com/2026/12/everbloom-adds-ps5-xbox-series-versions",
+   "source": "Gematsu",
+   "title": "Everbloom adds PS5, Xbox Series versions",
+   "summary": "Cozy social farming simulation game Everbloom will launch for PlayStation 5 and Xbox Series alongside …",
+   "content": "Cozy social farming simulation game Everbloom will launch for PlayStation 5 and Xbox Series alongside … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Everbloom_12-05-26.jpg",
+   "ts": 1796495210.8173673,
+   "msg": 1064
+  },
+  "b30141e1032b": {
+   "url": "https://www.gematsu.com/2026/12/the-regreening-now-available",
+   "source": "Gematsu",
+   "title": "The Regreening now available",
+   "summary": "Cozy restoration adventure game The Regreening is now available for PC via Steam, two days ahead …",
+   "content": "Cozy restoration adventure game The Regreening is now available for PC via Steam, two days ahead … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Regreening-Launch_12-05-26.jpg",
+   "ts": 1796495212.5511963,
+   "msg": 1065
   }
  },
- "updated_at": "2026-12-05T17:43:34Z"
+ "updated_at": "2026-12-05T18:30:49Z"
 }
