@@ -1125,7 +1125,12 @@
   "750a9e22dc62": 1796501893.3526294,
   "d4ffd71dba20": 1796504985.496753,
   "3a80945131c8": 1796504985.4967823,
-  "070043df30d0": 1796510262.5165453
+  "070043df30d0": 1796510262.5165453,
+  "bd513d3567f7": 1796513004.0921707,
+  "52b829604b14": 1796513004.0922043,
+  "26072ad8eba3": 1796513004.0922105,
+  "84299603369b": 1796513004.092216,
+  "f9ab2c872e24": 1796513005.787046
  },
  "sent": [
   {
@@ -5960,19 +5965,18 @@
    "game": "Fortnite",
    "event": "fortnite beats all time player peak drake event",
    "msg": 1066
+  },
+  {
+   "id": "84299603369b",
+   "ts": 1796513004.5869308,
+   "source": "Polygon",
+   "title": "GTA 6’s Soundtrack Falls Short in One Major Way",
+   "game": "Grand Theft Auto VI",
+   "event": "gta 6 soundtrack lacks modern heavy bands",
+   "msg": 1067
   }
  ],
  "pending": {
-  "c912cb91e476": {
-   "url": "https://www.polygon.com/patch-notes-gta-6-convert/",
-   "source": "Polygon",
-   "title": "I’ve Never Liked GTA Games. GTA 6 Changed My Mind",
-   "summary": "Rockstar Games' series left me cold until Grand Theft Auto 6 melted my defences and showed me what the games really are",
-   "content": "Patch Notes is a weekly newsletter bringing you the best of Polygon, sent on Fridays and published on the site on Sundays. You can subscribe here .",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/ultimate_edition_stock_305_04.jpg",
-   "ts": 1795965089.5979693,
-   "msg": 736
-  },
   "20a508e056c9": {
    "url": "https://www.polygon.com/runescape-hack-exposes/",
    "source": "Polygon",
@@ -8962,7 +8966,17 @@
    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/fortnite-mega-chest-drake.jpg",
    "ts": 1796510262.8646624,
    "msg": 1066
+  },
+  "84299603369b": {
+   "url": "https://www.polygon.com/gta-6-soundtrack-falls-short-one-major-way/",
+   "source": "Polygon",
+   "title": "GTA 6’s Soundtrack Falls Short in One Major Way",
+   "summary": "GTA 6 has hundreds of licensed songs, but there is a distinct lack of modern heavy bands and artists.",
+   "content": "Grand Theft Auto 6 is what I consider to be the best game of all time. It is a monumental achievement with so much attention to detail that I could spend — and probably will spend — months of my life exploring every corner of Leonida. I want to discover every secret held within Vice City and its surrounding areas, just like I did with San Andreas in GTA 5 . Being able to listen to the in-game radio through headphones is fantastic , and makes that sort of exploration even more enjoyable.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta-6-soundtrack-falls-short-header.jpg",
+   "ts": 1796513004.586941,
+   "msg": 1067
   }
  },
- "updated_at": "2026-12-05T22:41:38Z"
+ "updated_at": "2026-12-05T23:27:20Z"
 }
