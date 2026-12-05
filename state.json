@@ -1108,7 +1108,12 @@
   "334f94346d83": 1796486451.406211,
   "838004a4783d": 1796486460.9970741,
   "434fe2318c9a": 1796486462.5676913,
-  "8878759e7c4c": 1796486464.1102383
+  "8878759e7c4c": 1796486464.1102383,
+  "bd599cd2516f": 1796492374.378227,
+  "b977c0e63bc4": 1796492374.378255,
+  "e9a01c605cb8": 1796492375.9420316,
+  "fd6a0815ce7b": 1796492377.5849965,
+  "4a6563c48add": 1796492379.3446014
  },
  "sent": [
   {
@@ -5871,39 +5876,36 @@
    "game": "Grand Theft Auto VI",
    "event": "rockstar preserves gta 6 development materials",
    "msg": 1058
+  },
+  {
+   "id": "b977c0e63bc4",
+   "ts": 1796492374.7419403,
+   "source": "Gematsu",
+   "title": "Yokai inn restoration game Mononoke Inn announced for PC",
+   "game": "Mononoke Inn",
+   "event": "mononoke inn announced for pc",
+   "msg": 1059
+  },
+  {
+   "id": "e9a01c605cb8",
+   "ts": 1796492376.3848782,
+   "source": "Gematsu",
+   "title": "Incremental city builder Forager: Kingdoms announced for PC",
+   "game": "Forager: Kingdoms",
+   "event": "forager kingdoms announced for pc",
+   "msg": 1060
+  },
+  {
+   "id": "fd6a0815ce7b",
+   "ts": 1796492378.1444905,
+   "source": "Gematsu",
+   "title": "Cozy mermaid adventure game Merky Bay announced for PC",
+   "game": "Merky Bay",
+   "event": "merky bay announced for pc",
+   "msg": 1061
   }
  ],
  "pending": {
-  "dce47ed0cb21": {
-   "url": "https://www.polygon.com/well-dweller-silksong-replacement/",
-   "source": "Polygon",
-   "title": "2026's Best Silksong Replacement Is Officially A Hit On Steam",
-   "summary": "Well Dweller has become one of the best Metroidvanias of 2026, and is a must-play for fans of the genre.",
-   "content": "After a long, long wait, Hollow Knight: Silksong finally launched a year ago, and we're already getting DLC soon with December's Sea of Sorrows expansion . But you shouldn't let your anticipation overlook one of the best Metroidvanias of 2026: Well Dweller , from developer Kyle Thompson. Following its September release, Well Dweller is currently sitting at 98% \"overwhelmingly positive\" reviews on Steam based on more than 2,000 reviews.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/10/silksong-1.jpg",
-   "ts": 1795895440.4306064,
-   "msg": 728
-  },
-  "2aaa52b8d52f": {
-   "url": "https://www.polygon.com/fortnite-pirate-shop-token-odd-boost-out-of-time-event/",
-   "source": "Polygon",
-   "title": "Fortnite Pirate Shop Token Gets Highest Odds Yet Ahead of End of Chapter Live Event",
-   "summary": "As Chapter 7 reaches the end, Epic Games will give Fortnite players a final chance to nab the Pirate Shop Access token with its best drop rate yet.",
-   "content": "Fortnite 's mini-season comes to an end next Saturday with the Out of Time live event. This will be one for the ( Fortnite ) history books. The Mega Chest that's been taking up a big chunk of the map for weeks now will finally open. Even more exciting than that will be the revelation of the mystery artist behind the Captain X mask. This will all take place during a one-time musical event, the perfect way to transition to Chapter 8.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/fortnite-out-of-time-loading-screen.jpg",
-   "ts": 1795898096.106043,
-   "msg": 729
-  },
-  "163b091b3fbb": {
-   "url": "https://www.polygon.com/fortnite-out-of-time-event-teaser-captain-x-reveal/",
-   "source": "Polygon",
-   "title": "Fortnite Officially Teases Its Biggest Live Event Yet with Surprise Guest",
-   "summary": "Epic Games will reveal the identity of Captain X before he performs a one-of-a-kind live show during Fortnite's Out of Time event.",
-   "content": "The end of a chapter is arguably the biggest day of the year for Fortnite players. It not only means the current season and Battle Pass will be renewed, but it also resets Battle Royale as Fortnite enters a new stage of its story. The island is replaced, and players get to see the map that they'll play on for the entirety of the year.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/fortnite-override-1.jpg",
-   "ts": 1795906717.2840571,
-   "msg": 730
-  },
   "264d0ff70c43": {
    "url": "https://www.polygon.com/werecleaner-steam-free-stealth-game/",
    "source": "Polygon",
@@ -8873,7 +8875,37 @@
    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/grand-theft-auto-6-jason-and-lucia-kiss.jpg",
    "ts": 1796486464.5601177,
    "msg": 1058
+  },
+  "b977c0e63bc4": {
+   "url": "https://www.gematsu.com/2026/12/yokai-inn-restoration-game-mononoke-inn-announced-for-pc",
+   "source": "Gematsu",
+   "title": "Yokai inn restoration game Mononoke Inn announced for PC",
+   "summary": "Publisher No More Robots and Little Rocket Lab developer Teenage Astronauts have announced Mononoke Inn, …",
+   "content": "Publisher No More Robots and Little Rocket Lab developer Teenage Astronauts have announced Mononoke Inn… Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Mononoke-Inn_2026_12-05-26_006.jpg",
+   "ts": 1796492374.741944,
+   "msg": 1059
+  },
+  "e9a01c605cb8": {
+   "url": "https://www.gematsu.com/2026/12/incremental-city-builder-forager-kingdoms-announced-for-pc",
+   "source": "Gematsu",
+   "title": "Incremental city builder Forager: Kingdoms announced for PC",
+   "summary": "Publisher HopFrog and developer Pataleo Games have announced Forager: Kingdoms, an incremental city builder set …",
+   "content": "Publisher HopFrog and developer Pataleo Games have announced Forager: Kingdoms, an incremental city builder set … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Forager-Kingdoms-Ann_12-05-26.jpg",
+   "ts": 1796492376.3848827,
+   "msg": 1060
+  },
+  "fd6a0815ce7b": {
+   "url": "https://www.gematsu.com/2026/12/cozy-mermaid-adventure-game-merky-bay-announced-for-pc",
+   "source": "Gematsu",
+   "title": "Cozy mermaid adventure game Merky Bay announced for PC",
+   "summary": "Wytchwood developer Alientrap has announced Merky Bay, a cozy mermaid adventure game coming to PC …",
+   "content": "Wytchwood developer Alientrap has announced Merky Bay, a cozy mermaid adventure game coming to PC … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Merky-Bay-Ann_12-05-26.jpg",
+   "ts": 1796492378.144494,
+   "msg": 1061
   }
  },
- "updated_at": "2026-12-05T16:57:52Z"
+ "updated_at": "2026-12-05T17:43:34Z"
 }
