@@ -1152,7 +1152,10 @@
   "4559b62d9bf2": 1796562232.2537622,
   "5e3a6a994b6a": 1796565941.5994914,
   "d6e4cf52a8d0": 1796565955.821594,
-  "59aebe5b033c": 1796565957.5316572
+  "59aebe5b033c": 1796565957.5316572,
+  "ad723ab8099d": 1796568865.2340643,
+  "e832da779592": 1796568965.298483,
+  "ba45e105ede5": 1796568966.8765118
  },
  "sent": [
   {
@@ -6086,19 +6089,18 @@
    "game": "Grand Theft Auto VI",
    "event": "rockstar shares details on gta 6 themes",
    "msg": 1083
+  },
+  {
+   "id": "e832da779592",
+   "ts": 1796568965.67638,
+   "source": "Gematsu",
+   "title": "Fareidolia AGF 2026 developer commentary demo gameplay",
+   "game": "Fareidolia",
+   "event": "fareidolia agf 2026 demo gameplay video",
+   "msg": 1084
   }
  ],
  "pending": {
-  "0a51fc1c1d80": {
-   "url": "https://www.ign.com/articles/todd-howard-promises-the-elder-scrolls-6-sentinel-progress-is-moving-at-a-really-good-clip-says-bethesda-is-where-it-planned-to-be",
-   "source": "IGN",
-   "title": "Todd Howard Promises The Elder Scrolls 6: Sentinel Progress Is Moving 'at a Really Good Clip,' Says Bethesda Is Where It 'Planned to Be'",
-   "summary": "Bethesda boss Todd Howard has delivered a status update for The Elder Scrolls 6: Sentinel, promising the team is \"where we planned to be\" at this stage in development.",
-   "content": "Bethesda boss Todd Howard has delivered a status update for The Elder Scrolls 6: Sentinel , promising the team is \"where we planned to be\" at this stage in development. The Elder Scrolls 6 was announced in 2018, and all these years later, we still haven't seen much from it. Howard shared a sneak peek behind the scenes as part of a new interview with The Washington Post , and while he still wasn't willing to share a release date, he assured patient (and impatient) fans that Bethesda feels good about the progress it's made so far. \"Every day, we're working on it,\" he said. \"That's our main focus. The majority of the studio is on it. … We are creating a lot of it at a really good clip, playing the game every day.\" Fans have gotten two The Elder Scrolls 6 teasers in the last eight years: one for its announcement, and one just a few weeks ago . Although neither provided much in terms of plot or gameplay details, the most recent update did see Bethesda confirm its 'Sentinel' subtitle while giving players at least something to spin theories from. While some concerned themselves with what the latest teaser means for the new fantasy RPG's place in the timeline , others were just happy to learn that the game would be set in Hammerfell. Getting to discover a completely new region in Tamriel spells an adventure filled with new battles to fight and caves to explore, and Howard said it's something that's been in the cards for ages. \"We've known for a very, very, very long time that it's Hammerfell, and what the game was, and the themes and story,\" he explained. \"We always start with the world. What are you going to be exploring, and what is the tone?\" It's been 15 years since The Elder Scrolls 5: Skyrim launched for PlayStation 3 and Xbox 360-era devices. A decade and a half without a brand-new installment has left fans hoping Bethesda won't leave them waiting for a release date for too much longer. Unfortunately, Howard declined to share any specific launch plans during his Washington Post interview, suggesting there's still quite a bit of waiting to do. \"The only thing I can say is we are where we planned to be,\" he said. \"We're very happy with how it's looking.\" Some, including Bloomberg reporter Jason Schreier , aren't expecting The Elder Scrolls 6: Sentinel to launch for at least another two years . On the bright side, at least Bethesda has some new merch , right? While we continue the long wait for a drop of gameplay, you can see everything we know about how the new game's lore connects to the rest of the franchise . You can also catch up on what Skyrim's game director is hoping to see in Sentinel .",
-   "image": "https://assets-prd.ignimgs.com/2026/11/03/celebrating-40-years-of-bethesda-game-studios-7-46-screenshot-1793718533009.png",
-   "ts": 1795983758.4214096,
-   "msg": 746
-  },
   "17d4caff94d4": {
    "url": "https://www.ign.com/articles/destiny-2-humble-bundle-black-friday-deal",
    "source": "IGN",
@@ -9088,7 +9090,17 @@
    "image": "https://cdn.mos.cms.futurecdn.net/LknmDHFCtA4v9eTgEcjHcG-1920-80.jpg",
    "ts": 1796565958.0397696,
    "msg": 1083
+  },
+  "e832da779592": {
+   "url": "https://www.gematsu.com/2026/12/fareidolia-agf-2026-developer-commentary-demo-gameplay",
+   "source": "Gematsu",
+   "title": "Fareidolia AGF 2026 developer commentary demo gameplay",
+   "summary": "Publisher Nexon and developer IO DIVISION have released a 20-minute demo gameplay video of Fareidolia, …",
+   "content": "Publisher Nexon and developer IO DIVISION have released a 20-minute demo gameplay video of Fareidolia… Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Fareidolia-Gameplay_12-06-26.jpg",
+   "ts": 1796568965.676385,
+   "msg": 1084
   }
  },
- "updated_at": "2026-12-06T14:09:54Z"
+ "updated_at": "2026-12-06T15:00:12Z"
 }
