@@ -1,5 +1,5 @@
 {
- "telegram_offset": 990434156,
+ "telegram_offset": 990434157,
  "seen": {
   "4d088d3cc7ff": 1795460673.37676,
   "52aa77fab725": 1795460673.37676,
@@ -1147,7 +1147,9 @@
   "1b146eba435f": 1796555970.5633423,
   "afcc90a3b14e": 1796558906.6546264,
   "3c0b9b2bbff4": 1796558916.5051644,
-  "4566ea2c4e37": 1796558918.282509
+  "4566ea2c4e37": 1796558918.282509,
+  "4f4c4e89e674": 1796562230.7251968,
+  "4559b62d9bf2": 1796562232.2537622
  },
  "sent": [
   {
@@ -6045,29 +6047,27 @@
    "game": "The Elder Scrolls VI",
    "event": "bethesda lets terminally ill fan play elder scrolls 6",
    "msg": 1073
+  },
+  {
+   "id": "4f4c4e89e674",
+   "ts": 1796562231.0536103,
+   "source": "Eurogamer",
+   "title": "Rockstar's past is key to understanding GTA 6's present: its message on America is more clear than ever",
+   "game": "Grand Theft Auto VI",
+   "event": "rockstar gta 6 america culture analysis",
+   "msg": 1074
+  },
+  {
+   "id": "4559b62d9bf2",
+   "ts": 1796562232.5896044,
+   "source": "GamesRadar",
+   "title": "Resident Evil: Code Veronica remake officially teased for next week's The Game Awards 2026 show",
+   "game": "Resident Evil: Code Veronica",
+   "event": "resident evil code veronica remake tga tease",
+   "msg": 1075
   }
  ],
  "pending": {
-  "e2d2d56789f0": {
-   "url": "https://www.polygon.com/final-fantasy-15-10th-anniversary/",
-   "source": "Polygon",
-   "title": "10 Years Ago, Final Fantasy Proved All the Haters Wrong in One Unexpected Way",
-   "summary": "The Final Fantasy 15 multimedia project may not have lived up to its biggest ambitions, but the core four castmembers are still worth celebrating",
-   "content": "For better and worse, the team behind the Final Fantasy series has never been afraid to take risks. Back in 2016, Square Enix had wide-ranging plans for a Final Fantasy 15 multimedia universe , which included a feature film, an animated series, several rounds of DLC, multiple mobile games, a dedicated multiplayer expansion, and even a PSVR fishing spinoff. Each of those endeavors was met with varying degrees of skepticism from longtime fans. But ahead of launch, there was one thing about FF15 pretty much everyone could agree to dislike. There were no girls allowed on this adventure: the playable characters are a tight-knit group of four men. Despite all the early grumbling, this bold storytelling choice actually turned out to be the best thing about the game.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/3479352/final-fantasy-15-demo-screenshot-13_1280.0.jpg",
-   "ts": 1795973901.9712338,
-   "msg": 743
-  },
-  "5b9f16e58597": {
-   "url": "https://www.polygon.com/fortnite-chapter-7-mini-season-c7ms-map-fragment-locations/",
-   "source": "Polygon",
-   "title": "All map fragment locations in the Fortnite Chapter 7 mini season",
-   "summary": "Here's where to find all the currently available map fragments in Fortnite's Chapter 7 mini season.",
-   "content": "Fortnite 's Chapter 7 mini season , \"Treasure Hunters,\" has added a new collectible to find throughout the season: map fragments . These map fragments will be added periodically during the season, and you'll get a special reward for finding them all.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/jlee_261101_1001_fn_mapfragment0.jpg",
-   "ts": 1795976594.408815,
-   "msg": 744
-  },
   "bf6faf4502b3": {
    "url": "https://www.gematsu.com/2026/11/this-weeks-japanese-game-releases-dragon-quest-monsters-the-withered-world-monster-hunter-wilds-for-switch-2-more",
    "source": "Gematsu",
@@ -9047,7 +9047,17 @@
    "image": "https://cdn.mos.cms.futurecdn.net/HnjzxkWV9n6AANqfi3PUn3-1920-80.jpg",
    "ts": 1796558918.8778338,
    "msg": 1073
+  },
+  "4f4c4e89e674": {
+   "url": "https://www.eurogamer.net/rockstars-past-gta-6-present-message-on-america",
+   "source": "Eurogamer",
+   "title": "Rockstar's past is key to understanding GTA 6's present: its message on America is more clear than ever",
+   "summary": "For the last 10 years, it's been my job to watch what Rockstar has been saying about America. As someone who researches historical video games and their marketing, I'm professionally fascinated with its brand, the way the studio speaks (and until recently, very much doesn't speak) about its games, and how it's been engaging with American culture, past and present, in the process. Read more",
+   "content": "",
+   "image": "https://assetsio.gnwcdn.com/rockstar-history-1.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "ts": 1796562231.0536153,
+   "msg": 1074
   }
  },
- "updated_at": "2026-12-06T12:12:35Z"
+ "updated_at": "2026-12-06T13:07:48Z"
 }
