@@ -1149,7 +1149,10 @@
   "3c0b9b2bbff4": 1796558916.5051644,
   "4566ea2c4e37": 1796558918.282509,
   "4f4c4e89e674": 1796562230.7251968,
-  "4559b62d9bf2": 1796562232.2537622
+  "4559b62d9bf2": 1796562232.2537622,
+  "5e3a6a994b6a": 1796565941.5994914,
+  "d6e4cf52a8d0": 1796565955.821594,
+  "59aebe5b033c": 1796565957.5316572
  },
  "sent": [
   {
@@ -6065,19 +6068,27 @@
    "game": "Resident Evil: Code Veronica",
    "event": "resident evil code veronica remake tga tease",
    "msg": 1075
+  },
+  {
+   "id": "d6e4cf52a8d0",
+   "ts": 1796565956.3314953,
+   "source": "PC Gamer",
+   "title": "Tabletop Simulator creator declares the game uses 'zero AI assets', after its massive 2.0 update arouses suspicion from the community",
+   "game": "Tabletop Simulator",
+   "event": "tabletop simulator developer denies ai usage",
+   "msg": 1082
+  },
+  {
+   "id": "59aebe5b033c",
+   "ts": 1796565958.039765,
+   "source": "GamesRadar",
+   "title": "GTA 6 is still a \"power fantasy,\" but Rockstar also asked \"what if there's something else?\"",
+   "game": "Grand Theft Auto VI",
+   "event": "rockstar shares details on gta 6 themes",
+   "msg": 1083
   }
  ],
  "pending": {
-  "bf6faf4502b3": {
-   "url": "https://www.gematsu.com/2026/11/this-weeks-japanese-game-releases-dragon-quest-monsters-the-withered-world-monster-hunter-wilds-for-switch-2-more",
-   "source": "Gematsu",
-   "title": "This Week’s Japanese Game Releases: Dragon Quest Monsters: The Withered World, Monster Hunter Wilds for Switch 2, more",
-   "summary": "Dragon Quest Monsters: The Withered World for PlayStation 5, Xbox Series, Switch 2, Switch, and …",
-   "content": "Dragon Quest Monsters: The Withered World for PlayStation 5, Xbox Series, Switch 2, Switch, and … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/11/Weekly-Japanese-Game-Releases_11-29-26.jpg",
-   "ts": 1795980584.7262626,
-   "msg": 745
-  },
   "0a51fc1c1d80": {
    "url": "https://www.ign.com/articles/todd-howard-promises-the-elder-scrolls-6-sentinel-progress-is-moving-at-a-really-good-clip-says-bethesda-is-where-it-planned-to-be",
    "source": "IGN",
@@ -9057,7 +9068,27 @@
    "image": "https://assetsio.gnwcdn.com/rockstar-history-1.jpg?width=690&quality=85&format=jpg&auto=webp",
    "ts": 1796562231.0536153,
    "msg": 1074
+  },
+  "d6e4cf52a8d0": {
+   "url": "https://www.pcgamer.com/gaming-industry/game-development/tabletop-simulator-creator-declares-the-game-uses-zero-ai-assets-after-its-massive-2-0-update-arouses-suspicion-from-the-community/",
+   "source": "PC Gamer",
+   "title": "Tabletop Simulator creator declares the game uses 'zero AI assets', after its massive 2.0 update arouses suspicion from the community",
+   "summary": "\"Everything you see, touch and play was made by talented human hands.\"",
+   "content": "<p>Rick has been fascinated by PC gaming since he was seven years old, when he used to sneak into his dad's home office for covert sessions of Doom. He grew up on a diet of similarly unsuitable games, with favourites including Quake, Thief, Half-Life and Deus Ex. Between 2013 and 2022, Rick was games editor of Custom PC magazine and associated website <a href=\"http://bit-tech.net/\" target=\"_blank\">bit-tech.net</a>. But he's always kept one foot in freelance games journalism, writing for publications like Edge, Eurogamer, the Guardian and, naturally, PC Gamer. While he'll play anything that can be controlled with a keyboard and mouse, he has a particular passion for first-person shooters and immersive sims.</p> Back in January, Berserk Games announced a massive update for its digital boardgame platform Tabletop Simulator, one that overhauls the game with a massive array of new features. Dubbed Tabletop Simulator 2.0, the update completely replaces the interface with more modern, customisable menus, adds a new object editor, introduces support for 16 players, improves support for VR, refreshes the physics engine, and does significantly more. Last week, that update was finally released into public beta. But the response from the community has not been as wildly enthusiastic as you might expect. The Steam discussions for the 2.0 update's announcement post are riddled with accusations that the update has been created using AI. \"I have a lot of concerns with the new UI and potential undisclosed AI usage,\" writes one user. \"Don't force your AI slop down everyone's throats,\" writes another. Yesterday, Tabletop Simulator's creator took to Reddit to address the community's suspicions, refuting categorically the notion that Tabletop Simulator features AI assets. \"Tabletop simulator has zero AI assets in the game or outside it,\" wrote Jason Henry, who goes by the online handle Knils. \"That's why you won't see an AI disclosure on our Steam store page. Everything you see, touch and play with was made by talented human hands.\" As explained in Berserk Games' Steam post, Tabletop Simulator's 2.0 update does facilitate \"AI-powered modding,\" which may be where some of these accusations have stemmed from. Through CLI (command-line interface) and MCP (model context protocol) integration, the 2.0 update lets users \"connect your own AI assistant to the game, allowing it to help you find and use tools you might have previously overlooked, automate tedious tasks and assist you in building the perfect mods and creations.\" (Image credit: Berserk Games) To be clear, this is not the same thing as Tabletop Simulator integrating or being made with AI itself. That said, it's interesting to note that Knils refers specifically to \"AI assets\" rather than AI more broadly, thus leaving open the possibility that AI coding tools were used in the production of Tabletop Simulator's 2.0 update. Numerous comments in the Steam discussions refer to the update as \"vibecoded slop\" or \"LLM slop\", suggesting that the UI looks like something an LLM would come up with. Again, though, this could be a misguided extrapolation based on the 2.0 update's support for third-party AI assistance. It's another example of how, whether justified or not, the mere existence of AI has sowed suspicion into so many of our interactions with everyday software. I've reached out to Berserk Games regarding the studio's stance on AI coding tools and will update this story if I receive a response. There's no final release date for Tabletop Simulator's 2.0 update yet, but if you want to take a look at it for yourself, you can do so by enabling the public beta branch via the 'Game Version & Betas' tab in the game's Properties menu on Steam. 2026 games : All the upcoming games Best PC games : Our all-time favorites Free PC games : Freebie fest Best FPS games : Finest gunplay Best RPGs : Grand adventures Best co-op games : Better together",
+   "image": "https://cdn.mos.cms.futurecdn.net/7BKKib2p2SM8ETKW58K4RX-1920-80.jpg",
+   "ts": 1796565956.3315005,
+   "msg": 1082
+  },
+  "59aebe5b033c": {
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-is-still-meant-to-be-a-power-fantasy-but-rockstar-also-wanted-to-give-players-an-objective-that-is-larger-than-yourself/",
+   "source": "GamesRadar",
+   "title": "GTA 6 is still a \"power fantasy,\" but Rockstar also asked \"what if there's something else?\"",
+   "summary": "Lucia and Jason have something else on their mind",
+   "content": "<p>Kaan freelances for various websites including Rock Paper Shotgun, Eurogamer, and this one, Gamesradar. He particularly enjoys writing about spooky indies, throwback RPGs, and anything that's vaguely silly. Also has an English Literature and Film Studies degree that he'll soon forget.</p> Rockstar Games still views GTA 6 as a \"power fantasy,\" much like the other crime-ridden romps in the series, but the developer also wanted players to step outside of themselves and think about more than just acquiring progressively fancier sports cars or more capable guns. \"What is a GTA, how can we make it different?\" Rockstar North studio head and development co-lead Rob Nelson says in an interview with The Washington Post . \"I think if we can give players an objective that is larger than yourself, then you have this friction within yourself as a player. The notion that GTA is an acquisitive power fantasy, it absolutely still is that, but what if there's something else? How much do you want to sacrifice for your characters, and what they want?\" The game itself is very deliberate about this push and pull. In any other Grand Theft Auto game, players are almost encouraged to drop any surplus cash on guns and cars and properties. Here, Jason and Lucia have a bigger priority - giving their son a better life. Do you, as a player, give into the joys of excess or fulfill the main duo's real desires by putting money into a savings account? \"Grand Theft Auto 6 is still very much GTA, but we also really focused on creating persistent, palpable stakes to ground the narrative, to create buy-in and connect you to the characters,\" writer Elizabeth Gauvery-Kern adds. \"The story takes some pretty heavy turns, but Jason and Lucia's goal remains consistent. So sharing their sense of determination … through all the highs and lows, that's what I hope people feel more than anything. You really want them to make it.\" GTA 6 development archives will be preserved at the National Library of France alongside historic artifacts from the most famous artists of all time",
+   "image": "https://cdn.mos.cms.futurecdn.net/LknmDHFCtA4v9eTgEcjHcG-1920-80.jpg",
+   "ts": 1796565958.0397696,
+   "msg": 1083
   }
  },
- "updated_at": "2026-12-06T13:07:48Z"
+ "updated_at": "2026-12-06T14:09:54Z"
 }
