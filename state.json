@@ -1130,7 +1130,12 @@
   "52b829604b14": 1796513004.0922043,
   "26072ad8eba3": 1796513004.0922105,
   "84299603369b": 1796513004.092216,
-  "f9ab2c872e24": 1796513005.787046
+  "f9ab2c872e24": 1796513005.787046,
+  "f9a27d56c3ea": 1796523823.3678555,
+  "50f879b13514": 1796523823.3678555,
+  "7ce7e0c72453": 1796523823.3678555,
+  "1f0d54502c0a": 1796523878.8661942,
+  "33c62a704c28": 1796523880.413935
  },
  "sent": [
   {
@@ -5974,19 +5979,18 @@
    "game": "Grand Theft Auto VI",
    "event": "gta 6 soundtrack lacks modern heavy bands",
    "msg": 1067
+  },
+  {
+   "id": "1f0d54502c0a",
+   "ts": 1796523879.2138011,
+   "source": "Polygon",
+   "title": "All battle pass skins in Fortnite Infinite Season 1",
+   "game": "Fortnite",
+   "event": "fortnite infinite season 1 battle pass skins list",
+   "msg": 1068
   }
  ],
  "pending": {
-  "20a508e056c9": {
-   "url": "https://www.polygon.com/runescape-hack-exposes/",
-   "source": "Polygon",
-   "title": "RuneScape Hack Potentially Exposes Millions Of Player Account Emails",
-   "summary": "Jagex is telling RuneScape players to double down on account security after a recent hack",
-   "content": "RuneScape has been hacked, so Jagex is asking players to change their passwords and look out for phishing emails. It's also teasing some sort of \"Make Good\" for the players impacted by it.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/runescape-animated-show.jpg",
-   "ts": 1795968063.7352939,
-   "msg": 737
-  },
   "69ad128dfe03": {
    "url": "https://www.eurogamer.net/star-wars-orca-leaked-footage-ea-cancelled-ragtag",
    "source": "Eurogamer",
@@ -8976,7 +8980,17 @@
    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta-6-soundtrack-falls-short-header.jpg",
    "ts": 1796513004.586941,
    "msg": 1067
+  },
+  "1f0d54502c0a": {
+   "url": "https://www.polygon.com/fortnite-infinite-season-1-battle-pass-skins-list-outfits/",
+   "source": "Polygon",
+   "title": "All battle pass skins in Fortnite Infinite Season 1",
+   "summary": "Here's a list and gallery of all the Fortnite Infinite Season 1 battle pass skins and styles, as well as how you unlock them.",
+   "content": "Fortnite has gone through one of its biggest updates yet, with the launch of Fortnite Infinite Season 1 . There's no more chapters, and we're just in the world of infinite possibilities. This season's battle pass features Thor, Shakira, and several unique Fortnite designs, including a pretty grizzled-looking Peely. Notably, some of the battle pass outfits have a more \"realistic\" look to them.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/hyzwtqpakaapxw_.jpg",
+   "ts": 1796523879.213807,
+   "msg": 1068
   }
  },
- "updated_at": "2026-12-06T01:15:35Z"
+ "updated_at": "2026-12-06T02:28:35Z"
 }
