@@ -1140,7 +1140,9 @@
   "65edefc65727": 1796535164.6207771,
   "792ca2f20bd6": 1796543326.486969,
   "a44e6971f4cc": 1796549414.8999257,
-  "78c4bb804a0c": 1796549414.8999257
+  "78c4bb804a0c": 1796549414.8999257,
+  "34a22b454aee": 1796552837.754044,
+  "d89a874a4d54": 1796553120.8609052
  },
  "sent": [
   {
@@ -6011,19 +6013,18 @@
    "game": "Mortal Kombat",
    "event": "ed boon shuts down mortal kombat reboot rumors",
    "msg": 1070
+  },
+  {
+   "id": "d89a874a4d54",
+   "ts": 1796553121.363441,
+   "source": "Insider Gaming",
+   "title": "New Artifacts Coming in Genshin Impact 7.3—Who Are They Good For?",
+   "game": "Genshin Impact",
+   "event": "genshin impact 7.3 new artifacts detailed",
+   "msg": 1071
   }
  ],
  "pending": {
-  "b3711b6c35cf": {
-   "url": "https://www.eurogamer.net/assassins-creed-black-flag-resynced-treasure-hunt-500000",
-   "source": "Eurogamer",
-   "title": "Ubisoft has buried $500,000 of treasure in the Caribbean for a real-life Assassin's Creed Black Flag Resynced hunt",
-   "summary": "Ubisoft has buried a real treasure chest worth $500,000 somewhere in the Caribbean, and Assassin's Creed fans are being challenged to find it. Read more",
-   "content": "",
-   "image": "https://assetsio.gnwcdn.com/black-flag-resynced-screen-crop-sowrd-1.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "ts": 1795968068.837498,
-   "msg": 740
-  },
   "c3cb26893658": {
    "url": "https://www.polygon.com/goty-game-awards-predictions-stageselect-kalshi-polymarket/",
    "source": "Polygon",
@@ -9013,7 +9014,17 @@
    "image": "https://assets-prd.ignimgs.com/2026/12/06/mortal-kombat-reboot-1796536993563.png",
    "ts": 1796543326.987524,
    "msg": 1070
+  },
+  "d89a874a4d54": {
+   "url": "https://insider-gaming.com/genshin-impact-7-3-artifacts/",
+   "source": "Insider Gaming",
+   "title": "New Artifacts Coming in Genshin Impact 7.3—Who Are They Good For?",
+   "summary": "Epochal Advent and Empyrean Sojourn are the two new Artifacts coming in Genshin Impact 7.3. Find out what characters should use them. The post New Artifacts Coming in Genshin Impact 7.3—Who Are They Good For? appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1796553121.3634477,
+   "msg": 1071
   }
  },
- "updated_at": "2026-12-06T09:34:10Z"
+ "updated_at": "2026-12-06T10:35:57Z"
 }
