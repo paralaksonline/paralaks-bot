@@ -1162,7 +1162,10 @@
   "58fb8553fc6c": 1796571475.5061982,
   "bcd8adff106c": 1796574424.7774458,
   "54113899b3f8": 1796574424.7774837,
-  "85fd0745d593": 1796574426.4228053
+  "85fd0745d593": 1796574426.4228053,
+  "39c2e4d7b746": 1796577425.0591185,
+  "097e54ffcad9": 1796577425.0591476,
+  "702867f21cf5": 1796577426.7080529
  },
  "sent": [
   {
@@ -6150,29 +6153,27 @@
    "game": "Subnautica 2",
    "event": "subnautica 2 tar trek update early access",
    "msg": 1089
+  },
+  {
+   "id": "097e54ffcad9",
+   "ts": 1796577425.5079367,
+   "source": "PC Gamer",
+   "title": "Andrew Hulshult, composer for Amid Evil, Dusk, and Doom, has almost 5,000 hours in Hunt: Showdown: 'I feel like I've corrupted most of the New Blood developers'",
+   "game": "Hunt: Showdown",
+   "event": "composer andrew hulshult hunt showdown hours",
+   "msg": 1090
+  },
+  {
+   "id": "702867f21cf5",
+   "ts": 1796577427.1661525,
+   "source": "Polygon",
+   "title": "GTA 6 Proves More Games Need to Embrace Failure",
+   "game": "Grand Theft Auto VI",
+   "event": "gta 6 mission failure mechanic analysis",
+   "msg": 1091
   }
  ],
  "pending": {
-  "f8c10b4bb980": {
-   "url": "https://www.polygon.com/mortal-kombat-fight4-raiden-charity-auction/",
-   "source": "Polygon",
-   "title": "Mortal Kombat Creators Join Forces to Save a Real 6-Year-Old Boy Named Raiden",
-   "summary": "The Raiden Science Foundation's Mortal Kombat-themed auction and fundraiser aims to raise at least $500,000 by the end of the year",
-   "content": "Ed Boon and John Tobias, co-creators of the Mortal Kombat franchise, are putting their support behind the Fight4Raiden charity auction . The Raiden Science Foundation is holding the auction to raise money for gene therapy research.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/raiden-with-mk.png",
-   "ts": 1796026270.2709339,
-   "msg": 752
-  },
-  "0ad6e44070e5": {
-   "url": "https://www.ign.com/articles/bethesda-says-nobodys-forcing-anybody-to-build-anything-they-dont-want-to-amid-focus-on-major-franchises-like-fallout",
-   "source": "IGN",
-   "title": "Bethesda Says 'Nobody's Forcing Anybody to Build Anything They Don't Want to' Amid Focus on Major Franchises Like Fallout",
-   "summary": "Bethesda Softworks has declared \"nobody's forcing anybody to build anything they don't want to build\" after the studio promised to deliver a range of new Fallout games earlier this year.",
-   "content": "Bethesda Softworks has declared \"nobody's forcing anybody to build anything they don't want to build\" after the studio promised to deliver a range of new Fallout games earlier this year. Company president Jill Braff touched on its fresh strategy to focus on major franchises during a conversation with The Washington Post . Her comments on the matter follow confirmation that Fallout 5, a new Fallout game from Obsidian Entertainment, and Fallout 3 and New Vegas remasters were all in development back in July. While news of new Fallout games was sure to please the post-apocalyptic series' army of fans, some saw the new roadmap as a sign that Bethesda was steering away from more unique experiences. Worse yet, after Bloomberg reported that Obsidian had canceled Avowed 2 to accommodate the new strategy, the fear was that developers were being guided away from the games they were truly interested in. Today, while also confirming that Microsoft's ZeniMax Media is now working under the name 'Bethesda Softworks,' Braff assured players that \"nobody's forcing anybody to build anything they don't want to build.\" \"It's not about volume,\" she elaborated. \"It's about quality and a steady pace so that we do have steady revenue, steady player involvement.\" Bethesda's core Game Studios team isn't the only wing leaning harder into its biggest franchises. Following a separate Bloomberg report, which said the studio had shifted its focus to series like The Elder Scrolls, Doom, Quake, and Wolfenstein, the company's MachineGames confirmed that Wolfenstein 3 was officially in development . An Elder Scrolls 6: Sentinel update – the first notable news for the new installment in years – arrived around that same time. At the time of this piece's publication, we've only gotten a taste of what this new approach entails, but it's clear major changes are happening behind the scenes at Microsoft. As sweeping layoffs have continued to rock thousands throughout 2026, developers from across Xbox Game Studios were reportedly being guided to speed up development on other key properties like Halo . IGN reported that Bethesda had begun to implement the new strategy in July , telling staff that it would be focusing on its \"strongest franchises\" for the foreseeable future. While Bethesda opens the Fallout game floodgates, work on the third season of its TV show remains underway. For a better look at everything going on inside the company, click here . You can also click here to see everything studio boss Todd Howard has said about Fallout 5 .",
-   "image": "https://assets-prd.ignimgs.com/2024/04/15/fallout-new-vegas-season-2-thumb-1713210577643.jpg",
-   "ts": 1796031934.7828891,
-   "msg": 753
-  },
   "cfb155403107": {
    "url": "https://www.eurogamer.net/red-dead-redemption-2-steam-peak-concurrent-record-grand-theft-auto-6",
    "source": "Eurogamer",
@@ -9152,7 +9153,27 @@
    "image": "https://cdn.mos.cms.futurecdn.net/3VRxMpgKg3h2hq9jCBv9SA-1920-80.jpg",
    "ts": 1796574426.8334556,
    "msg": 1089
+  },
+  "097e54ffcad9": {
+   "url": "https://www.pcgamer.com/gaming-industry/andrew-hulshult-composer-for-amid-evil-dusk-and-doom-has-almost-5-000-hours-in-hunt-showdown-i-feel-like-ive-corrupted-most-of-the-new-blood-developers/",
+   "source": "PC Gamer",
+   "title": "Andrew Hulshult, composer for Amid Evil, Dusk, and Doom, has almost 5,000 hours in Hunt: Showdown: 'I feel like I've corrupted most of the New Blood developers'",
+   "summary": "\"It just had this weird thing of: you get an experience every time you play a game, a story every time you play a game.\"",
+   "content": "<p>Rick has been fascinated by PC gaming since he was seven years old, when he used to sneak into his dad's home office for covert sessions of Doom. He grew up on a diet of similarly unsuitable games, with favourites including Quake, Thief, Half-Life and Deus Ex. Between 2013 and 2022, Rick was games editor of Custom PC magazine and associated website <a href=\"http://bit-tech.net/\" target=\"_blank\">bit-tech.net</a>. But he's always kept one foot in freelance games journalism, writing for publications like Edge, Eurogamer, the Guardian and, naturally, PC Gamer. While he'll play anything that can be controlled with a keyboard and mouse, he has a particular passion for first-person shooters and immersive sims.</p> Disk Cleanup (Image credit: Future) Welcome to Disk Cleanup , our regular weekend feature delving into the PCs of PC gaming luminaries. Come back every weekend to read a new interview, digging into the important questions, like \"How tidy is your desktop?\" and \"What game will you never uninstall?\" It's surprisingly rare for the first PC game a person encounters to be the one that defines the rest of their life, but for Andrew Hulshult, that was very much the case. While visiting his uncle's house in Ohio, his cousins invited him to check out a little game called Doom . \"They booted up Doom and I couldn't process what was happening on the screen,\" he says. Doom would prove to have a lasting influence on Hulshult. As a composer, Hulshult was heavily involved with the retro-FPS revival, creating soundtracks for Dusk , Amid Evil , Prodeus and the 2013 remake of Rise of The Triad . More recently, Hulshult has collaborated with id Software itself, scoring the first part of Doom Eternal 's The Ancient Gods expansion, and the recently released Revelations DLC for Doom: The Dark Ages . In addition, his independently created remake of Doom's soundtrack IDKFA , was integrated into Bethesda's remaster of Doom + Doom 2. Alongside his ongoing videogame work, Hulshult is preparing to release a new album—Datafall—co-written with fellow musicians Ryan Ragus and Ryan Scherschell. Datafall has been in production for four years, starting after Hulshult finished work on Doom Eternal's DLC. \"Me and Ragus met up for drinks one night and he was like 'Let's do it,'\" Hulshult says. \"It has nothing to do with games. It has nothing to do with films. It's about getting out my frustration just from working in the entertainment industry and also just seeing the world around me.\" Hulshult took a break from writing albums and scoring gaming's hottest slaughter-fests to give me a guided tour of his Steam library. We talked about racing games, extraction shooters, Cyberpunk 2077 , and naturally, a whole lotta Doom. What game are you currently playing? (Image credit: id Software) This is gonna sounds like a plug, but I fucking promise you it's not. I have been playing [Doom: The Dark Ages] Revelations because of Slaughter mode. Eternal, I spent a lot of time with. Doom 2016, I spent a lot of time with. This one, I spent quite a bit of time with. But I've been so busy that I haven't been able to spend as much time with it as I did the other ones, which I guess is a blessing in disguise. At the same time, I want my time with Doom. And what I find mesmerising about Slaughter mode and the DLC—the DLC is fucking crazy—but Slaughter Mode is so fast to boot up and get in and just mindlessly start hitting an arena, and it's just a puzzle game. It's just, \"Here's a puzzle, solve it.\" Which for somebody like me with ADHD, I'm like, fuck yeah, keep throwing more of this. That's why I can jam with Ultrakill and stuff. It's just incredibly engaging for a short period of time, and then it gives you that dopamine hit, and you're onto the next thing immediately. And then you have the gambling aspect of 'Do you want to risk all of this right now?' And like, have you been looking at my Counter-Strike case acquisition credits over the last eight years? You know what I'm looki",
+   "image": "https://cdn.mos.cms.futurecdn.net/hRZehp8K6m4h2nmsX6ZyME-1920-80.png",
+   "ts": 1796577425.5079424,
+   "msg": 1090
+  },
+  "702867f21cf5": {
+   "url": "https://www.polygon.com/gta-6-mission-failure-shark-breakfast-run/",
+   "source": "Polygon",
+   "title": "GTA 6 Proves More Games Need to Embrace Failure",
+   "summary": "GTA 6 lets you fail several key missions and live with the consequences, if you choose",
+   "content": "I didn’t mean for it to happen. But I was locked in on the steady stream of pings coming from my metal detector. Beneath the silt-covered shipwreck, more glittering treasures beckoned, even though the terrified shouts above me strongly suggested time was running out. Oh well. If I failed the mission and didn’t rescue the boozy bachelor party boys from that shark in time, I’d know precisely where to find this last cache of booty when I inevitably had to redo the sequence from an earlier checkpoint.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/ultimate_edition_vice_city_style_04.jpg",
+   "ts": 1796577427.1661558,
+   "msg": 1091
   }
  },
- "updated_at": "2026-12-06T16:31:03Z"
+ "updated_at": "2026-12-06T17:21:03Z"
 }
