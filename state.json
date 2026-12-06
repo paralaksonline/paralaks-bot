@@ -1159,7 +1159,10 @@
   "941843dc285c": 1796571470.3476336,
   "e4ecdabe2a3c": 1796571472.0610287,
   "0df2ed3cff75": 1796571473.7504032,
-  "58fb8553fc6c": 1796571475.5061982
+  "58fb8553fc6c": 1796571475.5061982,
+  "bcd8adff106c": 1796574424.7774458,
+  "54113899b3f8": 1796574424.7774837,
+  "85fd0745d593": 1796574426.4228053
  },
  "sent": [
   {
@@ -6129,29 +6132,27 @@
    "game": "Thief: The Dark Project Remastered",
    "event": "nightdive studios thief remaster system shock 2 experience",
    "msg": 1087
+  },
+  {
+   "id": "54113899b3f8",
+   "ts": 1796574425.2226844,
+   "source": "Polygon",
+   "title": "Crusader Kings 3 Is At The Center Of One Of Gaming's Most Embarrassing AI Controversies Yet",
+   "game": "Crusader Kings III",
+   "event": "crusader kings 3 generative ai controversy",
+   "msg": 1088
+  },
+  {
+   "id": "85fd0745d593",
+   "ts": 1796574426.8334475,
+   "source": "PC Gamer",
+   "title": "Tar Trek is Subnautica 2's scariest chapter so far, but also its smartest",
+   "game": "Subnautica 2",
+   "event": "subnautica 2 tar trek update early access",
+   "msg": 1089
   }
  ],
  "pending": {
-  "c0616234380b": {
-   "url": "https://www.gematsu.com/2026/11/seasons-of-books-and-keys-launches-january-28-2027",
-   "source": "Gematsu",
-   "title": "Seasons of Books and Keys launches January 28, 2027",
-   "summary": "Seasons of Books and Keys, a “drama-like adventure” adaptation of the Honobu Yonezawa mystery novel …",
-   "content": "Seasons of Books and Keys, a “drama-like adventure” adaptation of the Honobu Yonezawa mystery novel … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/11/Seasons-Books-Keys-Date_11-29-26.jpg",
-   "ts": 1796003585.4064765,
-   "msg": 750
-  },
-  "72e38afd9014": {
-   "url": "https://www.gematsu.com/2026/11/ratatan-sales-top-200000",
-   "source": "Gematsu",
-   "title": "Ratatan sales top 200,000",
-   "summary": "Total sales for rhythmic roguelike action game Ratatan have surpassed 200,000 copies worldwide, publisher Game …",
-   "content": "Total sales for rhythmic roguelike action game Ratatan have surpassed 200,000 copies worldwide, publisher Game … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/11/Ratatan-Sales_11-29-26_Top.jpg",
-   "ts": 1796010993.413652,
-   "msg": 751
-  },
   "f8c10b4bb980": {
    "url": "https://www.polygon.com/mortal-kombat-fight4-raiden-charity-auction/",
    "source": "Polygon",
@@ -9131,7 +9132,27 @@
    "image": "https://cdn.mos.cms.futurecdn.net/GyqhHc3rSUKcQ5ZKZkVHiJ-1920-80.jpg",
    "ts": 1796571474.306103,
    "msg": 1087
+  },
+  "54113899b3f8": {
+   "url": "https://www.polygon.com/crusader-kings-3-ai-controversy/",
+   "source": "Polygon",
+   "title": "Crusader Kings 3 Is At The Center Of One Of Gaming's Most Embarrassing AI Controversies Yet",
+   "summary": "Crusader Kings 3's game director used generative AI to write events for the Silk & Silver DLC, and then didn't get his work double-checked",
+   "content": "Paradox Interactive released the $30 Silk & Silver DLC for Crusader Kings 3 in November and quickly found itself embroiled in a generative AI controversy. It turned out that the director of the grand strategy game used generative AI to write those parts of Silk & Silver and then approved it himself despite the AI writing's obvious flaws.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/crusader-kings-3-silk-and-silver.jpg",
+   "ts": 1796574425.2226906,
+   "msg": 1088
+  },
+  "85fd0745d593": {
+   "url": "https://www.pcgamer.com/games/rpg/tar-trek-is-subnautica-2s-scariest-chapter-so-far-but-also-its-smartest/",
+   "source": "PC Gamer",
+   "title": "Tar Trek is Subnautica 2's scariest chapter so far, but also its smartest",
+   "summary": "If early access means well-designed updates like this, I'm all for it.",
+   "content": "null Play This Right Now Welcome to Play This Right Now, the site version of our weekly newsletter in which we celebrate a new game, update, or DLC that we think is well worth checking out. You can subscribe to the newsletter at the link if you want to get our thoughts about a new videogame happening direct to your inbox every Thursday. I can't see shit. Hovering in my Tadpole above a crashed colony ship in a vast tar pool, some little blighter pops out of its muddy surface and spits tar all over my screen. Turns out, tar is heavy. My submersible slowly sinks towards the surface, where a gang of said serpents wait hungrily. The tar clears at the last minute and I pull up, but just in time to spot a bigger problem. A Collector Leviathan emerges from the dark. Turns out I accidentally stumbled into its nest. As this alien kraken rumbles towards me, its crest glowing menacingly, I tuck tail and speed away through the ravines, narrowly threading the needle between its tentacles thrashing above and the black river filled with hungry, spitting creatures below. This is the Tar Delta, Subnautica 2 's new deep biome of giant squids, gooey black tributaries, and Great Jaw farms. It's also the smartest region added to the game so far, seeing you build a mech, before braving its warren of tar-filled, leviathan-haunted ravines to recover materials to repair a reactor. It's the perfect example of Subnautica 2's best-in-class environmental puzzle solving and storytelling, presenting you with an enticing challenge to complete, which necessitates you acquiring new upgrades to delve into its deep zones and tangle with their deadly denizens. The new FROG Chassis can climb rockfaces Unknown Worlds The tar rivers contain all sorts of creatures Unknown Worlds The Collector Leviathans patrol the new biomes close to their nest Unknown Worlds The real standout of the Tar Trek update is the FROG Chassis for your Tadpole sub. This transforms your little submersible into a veritable underwater mech, which can boost, climb, and even give a little discouraging boop on the snoot to any predatory fish that tries to take a bite out of you—though no killing of course . It's perfectly designed for the Tar Delta's ravines as you hop, climb, and bounce across their cliff faces. Similar to repairing the alien power plant in Subnautica 2's first chapter, your goal is to fix an experimental reactor, which requires you to collect a variety of special materials. And guess what? They happen to be down there in that maze of tar rivers, close to the giant squid nest. \"Well, that's not too bad, I can just drive my Tadpole down there, right? Right?\" It's such a great example of Subnautica 2's smart, considered design Alas, these materials are big and can only be conveyed by the FROG Chassis, which has to bring them to a resource grinder to extract the bits you need. Holding onto the material also impairs the FROG's ability to climb. And there lies the smart conundrum at the heart of this update. You have to descend with the FROG into the tar ravines, grab the materials, and haphazardly pathfind your route back (with minimal climbing) to your resource grinder. All the while dogged by tar creatures and Collector Leviathans, and let me tell you, it's scary coming face-to-face with a giant squid and only being able to run away from it, hiding in whatever nook or recess you can find. Though it launched to absolutely massive numbers, Subnautica 2's early access roadmap of gradual additions hasn't gone down well with some players. Me, though? I personally love this chaptered structure . Sure, it's nice to have all your toys at once, but getting to gradually explore each set of biomes and upgrades, plus uncover the story of each region and its colonists, fits the idea of gradually moving towards the tree (our final goal) at the centre of the map so well. It lets you take your time getting to grips with the new content and, as with Tar Trek, appreciate the scenario and specific cha",
+   "image": "https://cdn.mos.cms.futurecdn.net/3VRxMpgKg3h2hq9jCBv9SA-1920-80.jpg",
+   "ts": 1796574426.8334556,
+   "msg": 1089
   }
  },
- "updated_at": "2026-12-06T15:41:50Z"
+ "updated_at": "2026-12-06T16:31:03Z"
 }
