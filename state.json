@@ -1174,7 +1174,13 @@
   "c5c7f5e01109": 1796583381.6256373,
   "a119311caacd": 1796586257.6560786,
   "77a26dd69ffa": 1796586369.6154883,
-  "563a33ca8705": 1796586371.1392062
+  "563a33ca8705": 1796586371.1392062,
+  "88d84fbae9d6": 1796589187.1979535,
+  "d07d8783dea5": 1796589298.9697564,
+  "bad40d29b434": 1796589300.6746726,
+  "30147f271d89": 1796589300.6747456,
+  "3ea20c8cb32d": 1796589300.674757,
+  "994b02707861": 1796589302.3855712
  },
  "sent": [
   {
@@ -6216,39 +6222,36 @@
    "game": "Mouse Work",
    "event": "mouse work uses switch 2 mouse controls",
    "msg": 1095
+  },
+  {
+   "id": "d07d8783dea5",
+   "ts": 1796589299.4745665,
+   "source": "PC Gamer",
+   "title": "GTA 6 gave Steam a weaker November than the previous year for the first time ever and 83% of new Steam games failed to crack 10 concurrent players, but it's still on track for a record-breaking 2026",
+   "game": "Grand Theft Auto VI",
+   "event": "steam november market report gta 6 effect",
+   "msg": 1096
+  },
+  {
+   "id": "3ea20c8cb32d",
+   "ts": 1796589301.1854675,
+   "source": "VGC",
+   "title": "Should You Shoot Gustavo in GTA 6? Kill or Spare Choice Explained",
+   "game": "Grand Theft Auto VI",
+   "event": "gta 6 gustavo choice guide",
+   "msg": 1097
+  },
+  {
+   "id": "994b02707861",
+   "ts": 1796589303.0630908,
+   "source": "GamesRadar",
+   "title": "Mortal Kombat co-creator Ed Boon says the next game in the fighting series won't be another reboot",
+   "game": "Mortal Kombat 1",
+   "event": "next mortal kombat game won't be reboot",
+   "msg": 1098
   }
  ],
  "pending": {
-  "89646248a8e6": {
-   "url": "https://www.videogameschronicle.com/guide/gta-6-manhunt-mission-how-to-find-hyde-island-and-kill-the-hunter/",
-   "source": "VGC",
-   "title": "GTA 6 Manhunt mission: How to find Hyde Island and kill the Hunter",
-   "summary": "How to find Hyde Island, kill the Hunter and get the Island Poacher FF-50",
-   "content": "How to find Hyde Island, kill the Hunter and get the Island Poacher FF-50… Source",
-   "image": "https://www.videogameschronicle.com/files/2026/11/gta-6-manhunt-mission-guide-16.jpg",
-   "ts": 1796043544.7373958,
-   "msg": 758
-  },
-  "b76b839aca55": {
-   "url": "https://www.eurogamer.net/bethesda-elder-scrolls-6-sentinel-region-map",
-   "source": "Eurogamer",
-   "title": "Todd Howard confirms The Elder Scrolls 6: Sentinel definitely takes place in Hammerfell, insists Bethesda's progress is \"where we planned to be\"",
-   "summary": "Bethesda boss Todd Howard has confirmed The Elder Scrolls 6: Sentinel definitely takes place in the region of Hammerfell - a setting heavily suggested but never, seemingly, outright confirmed until now. Read more",
-   "content": "",
-   "image": "https://assetsio.gnwcdn.com/es-6-header.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "ts": 1796043546.3804677,
-   "msg": 759
-  },
-  "c6351f114fc4": {
-   "url": "https://www.gematsu.com/2026/11/little-re-collector-launches-december-24-for-pc-later-for-switch",
-   "source": "Gematsu",
-   "title": "Little Re-collector launches December 24 for PC, later for Switch",
-   "summary": "Side-scrolling treasure hunting action game Little Re-collector will launch for PC via Steam on December 24 …",
-   "content": "Side-scrolling treasure hunting action game Little Re-collector will launch for PC via Steam on December 24 … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/11/Little-Re-collector-Date_11-30-26.jpg",
-   "ts": 1796048751.2737052,
-   "msg": 760
-  },
   "62be7327eb4e": {
    "url": "https://www.gematsu.com/2026/11/wpca-world-phasebound-control-authority-red-mask-standard-spectrum-gameplay",
    "source": "Gematsu",
@@ -9218,7 +9221,37 @@
    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/02/switch-2-joycon-mouse.png",
    "ts": 1796586369.9390836,
    "msg": 1095
+  },
+  "d07d8783dea5": {
+   "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-gave-steam-a-weaker-november-than-the-previous-year-for-the-first-time-ever-and-83-percent-of-new-steam-games-failed-to-crack-10-concurrent-players-but-its-still-on-track-for-a-record-breaking-2026/",
+   "source": "PC Gamer",
+   "title": "GTA 6 gave Steam a weaker November than the previous year for the first time ever and 83% of new Steam games failed to crack 10 concurrent players, but it's still on track for a record-breaking 2026",
+   "summary": "It's a weird time for enjoying games on the personal computer.",
+   "content": "<p><br></p> The latest Alinea Insight newsletter on December 1 (spotted via VGC ) dug into some of the stats surrounding the current flood of games on Steam⁠—and the absence of one very important game in particular. Alinea's data largely supports my personal experience of Steam remaining perfectly usable, and games still break out like they always have based on word of mouth or third party coverage⁠—see the excellent Queen's Domain , which launched at the end of October. But there's been a yearslong growing tension between player loyalty to Steam and dissatisfaction among developers. As a player, I'm still Steam for life, but the platform's 30% cut of sales and uneven content moderation⁠—laissez faire, except when it's weirdly, glaringly not⁠ —were frustrating developers before the slop game tide added yet another stressor. Valve has generally shied away from overt moderation and curation of Steam as much as possible, and I think it has a lot of runway with ubiquity and player goodwill before developer-side issues become acute. The money's still good, for one, with Steam having already nearly matched its 2025 total revenue at the end of November ($19.86 vs. $19.93 billion, according to Alinea). But Valve clearly has to act if staple events like Next Fest are being so heavily impacted . Steam needs devs to buy into it to keep the machine running. That may not be a problem within the next year, but it will be eventually. On the GTA side, the fact that Rockstar's console-only release had an observable revenue impact on Steam is kind of staggering: This is the first time in Steam's recorded history that its revenue in November (classically a major month for releases) has declined from one year to the next. I'm reminded of how GTA 6's launch had a similar observable impact on all internet traffic , at least according to Comcast. Equally impressive is that this seems to just be a speedbump on Steam's way to a record-breaking year for revenue. Grand Theft Auto 6 GTA 6 guide : One-stop info shop GTA 6 cars : The fastest and flashest GTA 6 unique weapons : The best to grab early Criminal profiles : GTA 6's honor system How to steal cars : All the ways to boost a ride",
+   "image": "https://cdn.mos.cms.futurecdn.net/LYQ9euGgaqKzBnya6b3R4b-1920-80.jpg",
+   "ts": 1796589299.4745712,
+   "msg": 1096
+  },
+  "3ea20c8cb32d": {
+   "url": "https://www.videogameschronicle.com/guide/should-you-shoot-gustavo-in-gta-6/",
+   "source": "VGC",
+   "title": "Should You Shoot Gustavo in GTA 6? Kill or Spare Choice Explained",
+   "summary": "Here's what happens if you shoot Gustavo or don't in GTA 6",
+   "content": "Here's what happens if you shoot Gustavo or don't in GTA 6… Source",
+   "image": "https://www.videogameschronicle.com/files/2026/12/Should-You-Shoot-Gustavo-in-GTA-6-2.jpg",
+   "ts": 1796589301.1854715,
+   "msg": 1097
+  },
+  "994b02707861": {
+   "url": "https://www.gamesradar.com/games/mortal-kombat/mortal-kombat-co-creator-ed-boon-shoots-down-rumors-says-the-next-game-in-the-fighting-series-wont-be-another-reboot/",
+   "source": "GamesRadar",
+   "title": "Mortal Kombat co-creator Ed Boon says the next game in the fighting series won't be another reboot",
+   "summary": "As Mortal Kombat 1 nears 9.5 million in sales",
+   "content": "<p>Kaan freelances for various websites including Rock Paper Shotgun, Eurogamer, and this one, Gamesradar. He particularly enjoys writing about spooky indies, throwback RPGs, and anything that's vaguely silly. Also has an English Literature and Film Studies degree that he'll soon forget.</p> Mortal Kombat ko-kreator Ed Boon seemingly confirms that another Mortal Kombat game is planned, but despite recent rumors swirling around the internet, the next gory fighting romp won't reboot the series yet again. Following Paramount Skydance's controversial acquisition of Warner Bros Discovery - a deal worth around $110 billion - there's been some concern about what might happen to the entertainment company's video game division, which consists of TT Games (Lego), Rocksteady (Batman Arkham), Avalanche Software (Hogwarts Legacy) and Netherrealm (Injustice, Mortal Kombat), among many other development studios. Some recent whispers have raised speculation about the state of Netherrealm in particular, with one rumor suggesting that Injustice 3 is in some form of production, while Mortal Kombat cooks up the series' third reboot - or fourth, depending on who you ask - straight after 2023's Mortal Kombat 1 took us to a completely separate timeline. Ed Boon didn't have much to say about the Injustice 3 rumors, but the fighting game maestro did come out to deny talk of another Mortal Kombat timeline reset. \"Next MK not another reboot,\" he said in a brief tweet this weekend. If Netherrealm Studios is busy making another superpowered DC fighter, I would doubt the next Mortal Kombat is very far along in production at all, though it seems Boon has given the sequel enough thought to definitively say that it won't split the timeline again or take us to another multiverse, at least. With so much corporate upheaval happening behind the scenes at Warner Bros, we won't know for sure until Mortal Kombat 2 (Mortal Kombat 12?) is actually in our hands. Elsewhere, Boon confirmed that Mortal Kombat 1 is actually one of the best-selling fighting games around. The last game in the series is apparently nearing 9.5 million in sales, but \"the online lobbies are a story for another time.\" Mortal Kombat devs are \"definitely pursuing\" another entry in the gory fighting game series, even as Injustice 3 rumors heat up",
+   "image": "https://cdn.mos.cms.futurecdn.net/22hXNmctiQbSnUM3Dz2ez9-1920-80.jpg",
+   "ts": 1796589303.0630937,
+   "msg": 1098
   }
  },
- "updated_at": "2026-12-06T19:50:05Z"
+ "updated_at": "2026-12-06T20:38:59Z"
 }
