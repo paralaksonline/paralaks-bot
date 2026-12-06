@@ -1183,7 +1183,10 @@
   "994b02707861": 1796589302.3855712,
   "148eb2f8240a": 1796592408.6635172,
   "54a093fe672d": 1796595400.7404652,
-  "794d58951709": 1796595400.7404652
+  "794d58951709": 1796595400.7404652,
+  "124eeadda7c6": 1796598530.9279857,
+  "dc17fc3eb1e6": 1796598530.9280155,
+  "72f83a863d2e": 1796598533.7830827
  },
  "sent": [
   {
@@ -6252,29 +6255,27 @@
    "game": "Mortal Kombat 1",
    "event": "next mortal kombat game won't be reboot",
    "msg": 1098
+  },
+  {
+   "id": "dc17fc3eb1e6",
+   "ts": 1796598532.582966,
+   "source": "Insider Gaming",
+   "title": "All Petit Planet Food Recipes and How to Make Them—Cooking Skill, Explained",
+   "game": "Petit Planet",
+   "event": "petit planet food recipes and cooking guide",
+   "msg": 1099
+  },
+  {
+   "id": "72f83a863d2e",
+   "ts": 1796598534.2145534,
+   "source": "Polygon",
+   "title": "EA's Football Future Looks a Lot like GTA Sports",
+   "game": "EA Sports FC 27",
+   "event": "ea sports fc 27 the grounds multiplayer",
+   "msg": 1100
   }
  ],
  "pending": {
-  "62be7327eb4e": {
-   "url": "https://www.gematsu.com/2026/11/wpca-world-phasebound-control-authority-red-mask-standard-spectrum-gameplay",
-   "source": "Gematsu",
-   "title": "WPCA: World Phasebound Control Authority ‘Red Mask Standard Spectrum’ gameplay",
-   "summary": "Publisher KRAFTON and developer 5minlab have released a seven-minute gameplay video for cooperative supernatural anomaly …",
-   "content": "Publisher KRAFTON and developer 5minlab have released a seven-minute gameplay video for cooperative supernatural anomaly … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/11/WPCA-Gameplay_11-30-26.jpg",
-   "ts": 1796048752.907085,
-   "msg": 761
-  },
-  "1519b789ab92": {
-   "url": "https://www.ign.com/articles/gta-6-lets-you-completely-mess-up-one-of-the-most-hype-parts-of-the-game",
-   "source": "IGN",
-   "title": "GTA 6 Lets You Completely Mess Up One of the Most Hype Parts of the Game",
-   "summary": "A mission in Chapter 2 of GTA 6 can end very differently if you don't know what you're doing, ruining one of the game's key moments.",
-   "content": "GTA 6 starts slow, but as soon as you finish Chapter 1 , those lazy days of lifting weights and obeying traffic laws quickly come to an end. Warning! Spoilers for GTA 6 follow. In Chapter 2 , we switch over to Lucia as Jason recovers from his wounds. But still, the game hasn't truly begun. It's only when Jason is back on his feet that everything comes together and he finally agrees to let Lucia into his world of criminality. This happens during the mission Breakfast Run , and many players are pointing to this as one of the most hype moments of GTA 6, at least so far. Here, we see Jason and Lucia complete their first joint hold-up, robbing a restaurant before speeding away from the cops. We then get a compilation of the pair going on a crime spree, robbing a bunch of businesses before making their way back to their motel room. The best part of this compilation is that it's playable. While the music blasts in the background, we control the pair as they make their money, learning how to pull off these heists for the first time. However, this raises an obvious question: what happens if you fail? Well, unlike other missions, this won't give you a game over. Instead, you have to live with your mistake and narrowly escape the cops with nothing to show for yourself. The best part of all this is that Rockstar accounted for this, giving you a unique cutscene that most of us will never see. Instead of returning to the motel triumphant and confident in their new criminal enterprise, they walk in silently, and very much embarrassed. In the cutscene, it looks like Jason is about to give us some constructive criticism, but Lucia cuts him off. So, Jason goes to the toilet, and the scene ends. In GTA 6's Breakfast Run mission if you fail all of the robberies then you will get an alternative cutscene with Jason and Lucia disappointed with how it went instead of the money celebration scene. https://t.co/zpNapZl7oC — ThisGenGaming (@ThisGenGamingYT) November 26, 2026 We've verified this actually works. We did absolutely nothing on the first few robberies, letting the timer run down, not taking anything or threatening anyone. It cuts the mission in half, you hear sirens and then have to escape the cops, rather than Lucia and Jason automatically doing it. Now, if you got this outcome, you have probably just missed one of the coolest scenes in the game. The story sets up how Jason and Lucia were initially driven apart because he wanted to keep her out of this side of his life. Lucia is eager to prove herself, so hearing her say \"this is a long time coming\" before successfully pulling off her first hold-up is pure catharsis. If you did fail this mission, though, fret not, as it won't have a long-lasting impact on the pair's relationship. Just do what you can to improve it outside of this mission by spending time together, responding to each other's texts, and maybe even giving hold-ups another go. We’ve got the Official Grand Theft Auto 6 guide here on IGN, complete with comprehensive walkthroughs up to Chapter 5 , guides for the Optional Missions and Illegal Operations you’ll find in Leonida, and much more. Just getting started in Chapter 1 ? Check out our Beginner's Guide - 67 Tips and Tricks , and make a note of the Best Free Weapons to Find Early . If you're already driving all around Leonida and want to know everything there is to find and do, see the Leonida interactive map .",
-   "image": "https://assets-prd.ignimgs.com/2026/11/27/gta-6-jason-and-lucia-1795799950723.jpg",
-   "ts": 1796048754.5396316,
-   "msg": 762
-  },
   "39cab4576ad6": {
    "url": "https://www.ign.com/articles/gta-6-soundtrack-billboard-number-1",
    "source": "IGN",
@@ -9254,7 +9255,27 @@
    "image": "https://cdn.mos.cms.futurecdn.net/22hXNmctiQbSnUM3Dz2ez9-1920-80.jpg",
    "ts": 1796589303.0630937,
    "msg": 1098
+  },
+  "dc17fc3eb1e6": {
+   "url": "https://insider-gaming.com/all-petit-planet-food-recipes-explained-how-to-make/",
+   "source": "Insider Gaming",
+   "title": "All Petit Planet Food Recipes and How to Make Them—Cooking Skill, Explained",
+   "summary": "This ultimate guide to all the Petit Planet recipes has you covered! Find out everything you need to know about Petit Planet food! The post All Petit Planet Food Recipes and How to Make Them—Cooking Skill, Explained appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1796598532.5829709,
+   "msg": 1099
+  },
+  "72f83a863d2e": {
+   "url": "https://www.polygon.com/can-fc-27-grounds-be-gta-online-for-football-fans/",
+   "source": "Polygon",
+   "title": "EA's Football Future Looks a Lot like GTA Sports",
+   "summary": "FC 27's launch of The Grounds multiplayer looks a lot bigger as an open-world concept than many suspect.",
+   "content": "Grand Theft Auto Online has become a universal hangout for millions of gamers, while World of Warcraft has spent the last few years reimagining what players can do together rather than simply giving them more battles to wage. So perhaps it was inevitable that the biggest sports games in the world would start thinking less like sports simulators and more like virtual sandboxes.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/fc-27-bucketball.jpg",
+   "ts": 1796598534.2145574,
+   "msg": 1100
   }
  },
- "updated_at": "2026-12-06T22:20:35Z"
+ "updated_at": "2026-12-06T23:12:50Z"
 }
