@@ -1171,7 +1171,10 @@
   "a7ff7d04da7a": 1796583380.0231166,
   "a82b757c0948": 1796583380.0231519,
   "f131993e9551": 1796583380.0231645,
-  "c5c7f5e01109": 1796583381.6256373
+  "c5c7f5e01109": 1796583381.6256373,
+  "a119311caacd": 1796586257.6560786,
+  "77a26dd69ffa": 1796586369.6154883,
+  "563a33ca8705": 1796586371.1392062
  },
  "sent": [
   {
@@ -6204,19 +6207,18 @@
    "game": "Grand Theft Auto 6",
    "event": "gta 6 zombie minigame discovery by modder",
    "msg": 1094
+  },
+  {
+   "id": "77a26dd69ffa",
+   "ts": 1796586369.9390776,
+   "source": "Polygon",
+   "title": "New Switch 2 Game Finally Puts the Console’s Most Overlooked Feature to Use",
+   "game": "Mouse Work",
+   "event": "mouse work uses switch 2 mouse controls",
+   "msg": 1095
   }
  ],
  "pending": {
-  "4add0997d8bd": {
-   "url": "https://www.videogameschronicle.com/news/metro-closes-gamecentral-after-16-years-of-coverage/",
-   "source": "VGC",
-   "title": "Metro closes GameCentral after 16 years of coverage",
-   "summary": "Metro's games closure is the latest example of the games media being downsized",
-   "content": "Metro's games closure is the latest example of the games media being downsized… Source",
-   "image": "https://www.videogameschronicle.com/files/2026/11/metro-gamecentra.jpg",
-   "ts": 1796039523.484369,
-   "msg": 757
-  },
   "89646248a8e6": {
    "url": "https://www.videogameschronicle.com/guide/gta-6-manhunt-mission-how-to-find-hyde-island-and-kill-the-hunter/",
    "source": "VGC",
@@ -9206,7 +9208,17 @@
    "image": "https://cdn.mos.cms.futurecdn.net/dwxifSrgRWzUwvmTbTdSRV-1920-80.jpg",
    "ts": 1796583381.9726248,
    "msg": 1094
+  },
+  "77a26dd69ffa": {
+   "url": "https://www.polygon.com/mouse-work-impressions-switch-2/",
+   "source": "Polygon",
+   "title": "New Switch 2 Game Finally Puts the Console’s Most Overlooked Feature to Use",
+   "summary": "Mouse Work puts the Switch 2's mouse controls to the work in a fun, if mixed, multiplayer package.",
+   "content": "When Nintendo first announced that the Switch 2’s Joy-cons could be used like computer mice , two thoughts crossed my mind. One was that it would surely be another in a long line of Nintendo gimmicks used sparingly in a handful of first-party games. The other was that some indie developer was going to have a field day with the feature.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/02/switch-2-joycon-mouse.png",
+   "ts": 1796586369.9390836,
+   "msg": 1095
   }
  },
- "updated_at": "2026-12-06T19:00:17Z"
+ "updated_at": "2026-12-06T19:50:05Z"
 }
