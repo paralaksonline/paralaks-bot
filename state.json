@@ -1165,7 +1165,9 @@
   "85fd0745d593": 1796574426.4228053,
   "39c2e4d7b746": 1796577425.0591185,
   "097e54ffcad9": 1796577425.0591476,
-  "702867f21cf5": 1796577426.7080529
+  "702867f21cf5": 1796577426.7080529,
+  "e14c0e6e642e": 1796580026.8459942,
+  "c9ab8d8380fd": 1796580158.7243168
  },
  "sent": [
   {
@@ -6171,19 +6173,18 @@
    "game": "Grand Theft Auto VI",
    "event": "gta 6 mission failure mechanic analysis",
    "msg": 1091
+  },
+  {
+   "id": "c9ab8d8380fd",
+   "ts": 1796580159.3270879,
+   "source": "Polygon",
+   "title": "Power Rangers' 2019 Fighting Game Is Going Offline This Month",
+   "game": "Power Rangers: Battle for the Grid",
+   "event": "battle for the grid servers shutting down",
+   "msg": 1092
   }
  ],
  "pending": {
-  "cfb155403107": {
-   "url": "https://www.eurogamer.net/red-dead-redemption-2-steam-peak-concurrent-record-grand-theft-auto-6",
-   "source": "Eurogamer",
-   "title": "PC players missing out on GTA 6 flock to Red Dead Redemption 2 on Steam, pushing it to its highest concurrent player-count ever",
-   "summary": "The focus might be on Grand Theft Auto 6 at the moment, but Red Dead Redemption 2 just broke its all-time peak concurrent player record on Steam. Read more",
-   "content": "",
-   "image": "https://assetsio.gnwcdn.com/rdr2476298253_epic_games_wishlist_rdr2_2560x1440_v01_2560x1440_2a9ebe1f7ee202102555be202d5632ec.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "ts": 1796031936.4153144,
-   "msg": 754
-  },
   "8f2e64130dfd": {
    "url": "https://www.polygon.com/fortnite-event-captain-x-teaser-toronto-drake/",
    "source": "Polygon",
@@ -9173,7 +9174,17 @@
    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/ultimate_edition_vice_city_style_04.jpg",
    "ts": 1796577427.1661558,
    "msg": 1091
+  },
+  "c9ab8d8380fd": {
+   "url": "https://www.polygon.com/power-rangers-battle-for-the-grid-delisted/",
+   "source": "Polygon",
+   "title": "Power Rangers' 2019 Fighting Game Is Going Offline This Month",
+   "summary": "Power Rangers: Battle for the Grid got delisted, and its servers are going offline soon",
+   "content": "On Dec. 4, Power Rangers: Battle for the Grid was suddenly delisted from the digital storefronts it was available on. This comes ahead of the Marvel vs. Capcom-like Power Rangers fighting game's online servers going offline later this month.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/power-rangers-battle-for-the-grid.webp",
+   "ts": 1796580159.3270974,
+   "msg": 1092
   }
  },
- "updated_at": "2026-12-06T17:21:03Z"
+ "updated_at": "2026-12-06T18:06:35Z"
 }
