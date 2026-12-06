@@ -1144,7 +1144,10 @@
   "34a22b454aee": 1796552837.754044,
   "d89a874a4d54": 1796553120.8609052,
   "984b76030d52": 1796555970.5633423,
-  "1b146eba435f": 1796555970.5633423
+  "1b146eba435f": 1796555970.5633423,
+  "afcc90a3b14e": 1796558906.6546264,
+  "3c0b9b2bbff4": 1796558916.5051644,
+  "4566ea2c4e37": 1796558918.282509
  },
  "sent": [
   {
@@ -6024,29 +6027,27 @@
    "game": "Genshin Impact",
    "event": "genshin impact 7.3 new artifacts detailed",
    "msg": 1071
+  },
+  {
+   "id": "3c0b9b2bbff4",
+   "ts": 1796558917.082368,
+   "source": "PC Gamer",
+   "title": "Widow's Bay actor Stephen Root says he recorded 15,000 lines of incidental dialogue for Grand Theft Auto 6's Brian: 'It's lots and lots of different scenarios'",
+   "game": "Grand Theft Auto VI",
+   "event": "stephen root recorded dialogue for gta 6",
+   "msg": 1072
+  },
+  {
+   "id": "4566ea2c4e37",
+   "ts": 1796558918.8778293,
+   "source": "GamesRadar",
+   "title": "Bethesda flew a terminally ill fan out to play The Elder Scrolls 6: Sentinel for the first time",
+   "game": "The Elder Scrolls VI",
+   "event": "bethesda lets terminally ill fan play elder scrolls 6",
+   "msg": 1073
   }
  ],
  "pending": {
-  "c3cb26893658": {
-   "url": "https://www.polygon.com/goty-game-awards-predictions-stageselect-kalshi-polymarket/",
-   "source": "Polygon",
-   "title": "Meet the Game Awards Prediction Site That's More Accurate Than Kalshi and Polymarket",
-   "summary": "StageSelect has proven itself much better than the prediction markets at call TGA GOTY nominations",
-   "content": "StageSelect is a video game award predictions site in the style of the movie-focused Gold Derby or Award Expert. The site was launched earlier this year as a personal project by Bluesky user CyanLimes, and at the moment it's pretty simple, with a small but growing community of somewhere between 200 and 300 accounts, CyanLimes told me over direct message.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/zelda-ocarina-4.jpg",
-   "ts": 1795968070.464344,
-   "msg": 741
-  },
-  "aab65cd16c30": {
-   "url": "https://www.eurogamer.net/supermassive-games-unannounced-psychological-horror-job-listing",
-   "source": "Eurogamer",
-   "title": "Supermassive hasn't given up on horror, as job listing reveals unannounced \"psychological horror adventure\"",
-   "summary": "A new job listing suggests Supermassive Games has another psychological horror adventure in the works. Read more",
-   "content": "",
-   "image": "https://assetsio.gnwcdn.com/directive-8020-header.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "ts": 1795971094.661051,
-   "msg": 742
-  },
   "e2d2d56789f0": {
    "url": "https://www.polygon.com/final-fantasy-15-10th-anniversary/",
    "source": "Polygon",
@@ -9026,7 +9027,27 @@
    "image": null,
    "ts": 1796553121.3634477,
    "msg": 1071
+  },
+  "3c0b9b2bbff4": {
+   "url": "https://www.pcgamer.com/games/grand-theft-auto/widows-bay-actor-stephen-root-says-he-recorded-15-000-lines-of-incidental-dialogue-for-grand-theft-auto-6s-brian-its-lots-and-lots-of-different-scenarios/",
+   "source": "PC Gamer",
+   "title": "Widow's Bay actor Stephen Root says he recorded 15,000 lines of incidental dialogue for Grand Theft Auto 6's Brian: 'It's lots and lots of different scenarios'",
+   "summary": "\"You can actually call yourself on the phone. It’s very weird.\"",
+   "content": "<p>Rick has been fascinated by PC gaming since he was seven years old, when he used to sneak into his dad's home office for covert sessions of Doom. He grew up on a diet of similarly unsuitable games, with favourites including Quake, Thief, Half-Life and Deus Ex. Between 2013 and 2022, Rick was games editor of Custom PC magazine and associated website <a href=\"http://bit-tech.net/\" target=\"_blank\">bit-tech.net</a>. But he's always kept one foot in freelance games journalism, writing for publications like Edge, Eurogamer, the Guardian and, naturally, PC Gamer. While he'll play anything that can be controlled with a keyboard and mouse, he has a particular passion for first-person shooters and immersive sims.</p> IGN I've just finished Chapter 1 of Grand Theft Auto 6 , and one of my favourite things about it was the regular appearance of Stephen Root, the Emmy award-winning actor seen in shows like Barry and Widow's Bay. In GTA 6, Root plays Brian Heder, Jason's boss and landlord who keeps him supplied with drug runs and other petty crime jobs during the game's opening act. Brian features heavily in the main storyline, but players can also have a lot of incidental interactions with him in bars and on the phone as well as during missions. To make all this possible, Root says that he recorded thousands of lines of ADR—Additional Dialogue Replacement—for these alternative and optional scenarios. In an interview on The Today Show (via IGN ) Root was asked by one of the hosts \"Knowing how this game works, there are a thousand different ways a storyline can play out. How do you account for that?\" To this, Root quickly responded \"15,000 lines of ADR.\" Going into slightly more detail, Root said, \"it's lots and lots of different scenarios. You can walk up to me and have a drink with me at the bar, or you can walk up to me and say, 'Nah, I don't wanna see you today, I'll see you tomorrow'. And you have to have different iterations for all that stuff.\" Given Root specifically mentions ADR, this number presumably doesn't include his main voice lines for the actual story. Root also mentions that he hasn't played GTA 6 himself yet, though he plans to jump in with his son once his current media tour is over. He also cracks a joke about speaking to himself over the phone in-game. \"I would talk to myself. You can actually call yourself on the phone. It’s very weird.\" Recording thousands of lines of ADR is just one of many ways GTA 6 adds a stupendous amount of detail into its world. Rockstar's animation director recently revealed the studio spent months working on animations for different ways to hold objects in the game, while players can enter more than one thousand of the buildings scattered across the massive world of Leonida. 2026 games : All the upcoming games Best PC games : Our all-time favorites Free PC games : Freebie fest Best FPS games : Finest gunplay Best RPGs : Grand adventures Best co-op games : Better together",
+   "image": "https://cdn.mos.cms.futurecdn.net/KAVCkMQ6m9p7Ayo6NQ3BdD-1920-80.jpg",
+   "ts": 1796558917.0823734,
+   "msg": 1072
+  },
+  "4566ea2c4e37": {
+   "url": "https://www.gamesradar.com/games/the-elder-scrolls/bethesda-flew-a-terminally-ill-fan-out-to-play-the-elder-scrolls-6-sentinel-unbelievable-people-that-deeply-care-about-the-game-theyre-making/",
+   "source": "GamesRadar",
+   "title": "Bethesda flew a terminally ill fan out to play The Elder Scrolls 6: Sentinel for the first time",
+   "summary": "\"It was an amazing experience\"",
+   "content": "<p>Kaan freelances for various websites including Rock Paper Shotgun, Eurogamer, and this one, Gamesradar. He particularly enjoys writing about spooky indies, throwback RPGs, and anything that's vaguely silly. Also has an English Literature and Film Studies degree that he'll soon forget.</p> Bethesda Game Studios seemingly reached out to a fan suffering from a rare strain of cancer and made their \"dream come true\" by letting them play The Elder Scrolls 6: Sentinel early. Last month, Redditor Kingvince1512 shared that they were \"scared\" they wouldn't live long enough to eventually play the next mainline Elder Scrolls game - more than a decade after Skyrim's first release. \"I have cancer. Ewing sarcoma. I don't know how much longer I have to live, but through all the pain and suffering I have been through over the years, since I was 15 because of this, the Elder Scrolls had become my coping mechanism,\" they wrote in their first post. It didn't take long for Bethesda to take notice and organize a trip for the Elder Scrolls fan. \"To anyone keeping up with this, I'm officially going to Maryland, playing a very early version of the game and touring the studio,\" they said in an update. \"Thank you to everyone and thank you to Bethesda for being so unbelievably amazing for doing this.\" It worked out guys, I went to Bethesda from r/skyrim This past weekend, Kingvince1512 then posted a picture (above) with head honcho and game director Todd Howard, seemingly inside Bethesda Game Studios' main office. \"I got to not only meet Todd Howard, but playtest an early version of Elder Scrolls 6. It was amazing and I had such a good time. I know a lot of the complaints have been that 'Maybe they don't care about the game,' but this team of people really take pride in and love the stuff they're making,\" their most recent post on the series subreddit reads. \"The fact they flew me out and let me play test an early build of the game is a dream come true. I teared up when I had to leave for one of the first times over a vacation like this. It was an amazing experience, and thank you to Bethesda again,\" they continued. \"Bethesda was completely gracious and let me tour their studio and much much more. One of the greatest experiences of my life. I won't ever forget it. Unbelievable people that deeply care about the game they're making.\" Sentinel doesn't sound like it's very close to launching at all, so it's heart warming to see the studio let a long-time series fan behind the curtain of game development this early. The Elder Scrolls 6: Sentinel is progressing \"at a really good clip,\" Todd Howard says: \"We've known for a very, very, very long time that it's Hammerfell\"",
+   "image": "https://cdn.mos.cms.futurecdn.net/HnjzxkWV9n6AANqfi3PUn3-1920-80.jpg",
+   "ts": 1796558918.8778338,
+   "msg": 1073
   }
  },
- "updated_at": "2026-12-06T11:23:25Z"
+ "updated_at": "2026-12-06T12:12:35Z"
 }
