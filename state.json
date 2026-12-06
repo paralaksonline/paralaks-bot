@@ -1155,7 +1155,11 @@
   "59aebe5b033c": 1796565957.5316572,
   "ad723ab8099d": 1796568865.2340643,
   "e832da779592": 1796568965.298483,
-  "ba45e105ede5": 1796568966.8765118
+  "ba45e105ede5": 1796568966.8765118,
+  "941843dc285c": 1796571470.3476336,
+  "e4ecdabe2a3c": 1796571472.0610287,
+  "0df2ed3cff75": 1796571473.7504032,
+  "58fb8553fc6c": 1796571475.5061982
  },
  "sent": [
   {
@@ -6098,39 +6102,36 @@
    "game": "Fareidolia",
    "event": "fareidolia agf 2026 demo gameplay video",
    "msg": 1084
+  },
+  {
+   "id": "941843dc285c",
+   "ts": 1796571470.8609114,
+   "source": "PC Gamer",
+   "title": "Not all puzzle games have to be mind-bending migraines, some can just be straightforward fun like Woodo",
+   "game": "Woodo",
+   "event": "woodo puzzle game hands on impressions",
+   "msg": 1085
+  },
+  {
+   "id": "e4ecdabe2a3c",
+   "ts": 1796571472.5502918,
+   "source": "Polygon",
+   "title": "Say Goodbye to the JRPG That Changed Everything Before It Leaves Xbox Game Pass",
+   "game": "Final Fantasy",
+   "event": "final fantasy pixel remaster leaves xbox game pass",
+   "msg": 1086
+  },
+  {
+   "id": "0df2ed3cff75",
+   "ts": 1796571474.3060951,
+   "source": "PC Gamer",
+   "title": "Thief: The Dark Project Remastered benefited hugely from Nightdive's previous work on System Shock 2: 'Using the same team definitely made things quicker this time around'",
+   "game": "Thief: The Dark Project Remastered",
+   "event": "nightdive studios thief remaster system shock 2 experience",
+   "msg": 1087
   }
  ],
  "pending": {
-  "17d4caff94d4": {
-   "url": "https://www.ign.com/articles/destiny-2-humble-bundle-black-friday-deal",
-   "source": "IGN",
-   "title": "Get 9 Destiny 2 Expansions and DLC Packs for Just $17 in Humble’s Latest Black Friday Bundle",
-   "summary": "Get nine Destiny 2 expansions and DLC packs, including Renegades and The Final Shape, for just $17 in Humble’s Black Friday and Cyber Monday sale.",
-   "content": "If you’re looking to catch up on Destiny 2 but are put off by the prices of all the expansion content over the years, Humble has a great gaming bundle just in time for the last day of the Black Friday weekend. Normally $145 worth of DLC, Humble's Destiny 2 Expansions Bundle 2026 is going for just $17 . That's $130 off of eight years of Destiny 2 content – nine expansions for less than the standard price of the Renegades DLC alone. These are Steam Keys, and you'll need to redeem them before June 1, 2027. That’s an even better deal than Humble’s last Destiny 2 bundle IGN covered in April , where you needed to spend at least $20 to get the following nine pieces of DLC. This time around, there's just one tier to pay for the whole package: Destiny 2: Renegades Destiny 2: The Edge of Fate Destiny 2: The Final Shape Destiny 2: Lightfall Destiny 2: The Witch Queen Destiny 2: Bungie 30th Anniversary Pack Destiny 2: Beyond Light Destiny 2: Shadowkeep Pack Destiny 2: Forsaken Pack It’s an interesting time to jump into the franchise. While developer Bungie originally ended support for the game , its studio head and head of product declared months later that it wasn’t done with the Destiny franchise after all . Whether that means the series will return with a Destiny 3 or just more content for Destiny 2 is unclear. Lastly, a portion of your purchase goes towards the Bungie Foundation's Little Lights program , which is described thusly: \"The Little Lights Program reduces distress and suffering in children by providing patients with fully customized, age-appropriate entertainment that allows for distraction, therapeutic play, and a sense of normalcy that is vital to creating a positive experience in an otherwise scary and stressful situation.\" Disclosure: Humble Bundle is owned by Ziff Davis, the parent company of IGN. Humble Bundle and IGN operate completely independently, and no special consideration is given to Humble Bundle announcements or promotions for coverage",
-   "image": "https://assets-prd.ignimgs.com/2026/11/29/destiny-2-black-friday-holiday-encore-bundle-1795977060829.jpeg",
-   "ts": 1795986666.6496692,
-   "msg": 747
-  },
-  "05c166aef39a": {
-   "url": "https://www.ign.com/articles/red-dead-redemption-2-reaches-new-steam-player-peak-as-rockstar-fans-await-gta-6-pc-port",
-   "source": "IGN",
-   "title": "Red Dead Redemption 2 Reaches New Steam Player Peak as Rockstar Fans Await GTA 6 PC Port",
-   "summary": "Red Dead Redemption 2 has reached a new player peak on Steam as fans await the announcement of a GTA 6 PC port from Rockstar Games.",
-   "content": "Red Dead Redemption 2 has reached a new player peak on Steam as fans await the announcement of a GTA 6 PC port from Rockstar Games. It's been seven years since the developer brought its critically acclaimed cowboy simulator to PC, but that hasn't stopped it from reaching new heights on Steam. As the long-awaited new Grand Theft Auto game finally made its console debut, Red Dead Redemption 2 has now rocketed to a peak of 105,000 concurrent players (via SteamDB ). That's about 6,000 more players than the previous peak it reached in February 2025 and 50,000 more than the numbers it reached after its 2019 launch. A well-timed Black Friday sale, which sees its price lowered until December 7, has certainly contributed to the boost, but it's clear GTA 6 has impacted the gaming space in more ways than one. Rockstar fans are taking the time to return to Arthur Morgan's western tale just to relive some of the studio's strongest story moments while also comparing it to the highs and lows of Jason and Lucia's adventure. Seeing how a developer's new game stacks up to the rest of its catalog is a natural response, but there's also a good chance part of the sequel's spike in interest on PC comes from those just hoping to feel something as we pass another week without any news of a GTA 6 port. Rockstar has notoriously skipped out on simultaneous PC releases for its biggest games at launch, with GTA 6 doing nothing to break that trend. As the 13-year wait came to an end for PlayStation 5 and Xbox Series X/S players November 19, users elsewhere have only had rumors to cling to as they look for Rockstar to share an official update. GTA and Red Dead Redemption games have eventually come to PC, though some have taken longer to make the jump than others . With no official word from Rockstar, though, Red Dead Redemption 2 is the closest thing everyone has to official support for the time being. Of course, that doesn't mean some aren't doing their best to come up with unofficial ports. Vibecoders across the internet have raced to use AI to release their own GTA 6 PC ports for the masses. It's something Rockstar’s parent company, Take-Two Interactive, has scrambled to put a lid on , but even as attempts have been shut down , some have insisted they'll persevere . Former Rockstar technical director Obbe Vermeij told Rock Paper Shotgun early this month that the studio is likely aiming to produce a PC port sooner rather than later as AI-generated game clones continue to flood the market. GamesBeat reported in October that the developers were hoping to launch a PC version in Q1 2027 . All of that said, Red Dead Redemption 2 is far from the worst way PC players can spend their time waiting. Like GTA 6 , IGN awarded it a 10/10 review . At the time of its original release in 2018, we said it was \"a game of rare quality; a meticulously polished open-world ode to the outlaw era.\"",
-   "image": "https://assets-prd.ignimgs.com/2021/07/05/rdr21280-1540446855527-1625498596567.jpg",
-   "ts": 1795986668.2056684,
-   "msg": 748
-  },
-  "9cdc835261c2": {
-   "url": "https://www.ign.com/articles/fanatical-black-friday-sale-pc-game-deals-2026",
-   "source": "IGN",
-   "title": "Fanatical's Black Friday Sale Has Thousands of PC Game Deals",
-   "summary": "",
-   "content": "Steam games are almost always on sale, but some of the best deals of the year come during Black Friday . That's true again this year with Fanatical's Black Friday sale, which offers discounts on thousands of games. And you'll get a chance to win free games or coupons after buying. Check out some of our favorite deals below. Save on 2026's Biggest Games with Fanatical's Black Friday Sale Fanatical's sale includes some of the biggest releases of 2026, like Star Wars: Galactic Racer and Ace Combat 8. Galactic Racer is one of the best racing games of the year and takes a surprising amount of inspiration from the Burnout series. And the long-awaited Ace Combat 8 delivered, scoring a 9/10 in our review . One of my favorite deals is Doom: The Dark Ages Premium Edition for $30. That nabs you the base game and its Revelations expansion. We gave the expansion a 9/10 in our review , writing, \"Doom: The Dark Ages’ action was already among the best in the genre, and the Revelations DLC elevates it even further by fusing it with just the right amount of Doom Eternal.\" Death Stranding 2: On The Beach is on sale for a bit over $41. My favorite game of 2025, it finally made the jump to PC this March. Death Stranding 2 expands upon the original Death Stranding in a brilliant way, offering immense player freedom that's hard to beat. Don't miss out on these savings, as you have just a few more days before these deals are gone. Every order gets to spin to win Steam games, coupons, and other prizes, too, so this is one of the best times of the year to buy Steam games at Fanatical!",
-   "image": "https://assets-prd.ignimgs.com/2026/11/29/fanatical-logo-1795981947834.png",
-   "ts": 1795995315.8950262,
-   "msg": 749
-  },
   "c0616234380b": {
    "url": "https://www.gematsu.com/2026/11/seasons-of-books-and-keys-launches-january-28-2027",
    "source": "Gematsu",
@@ -9100,7 +9101,37 @@
    "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Fareidolia-Gameplay_12-06-26.jpg",
    "ts": 1796568965.676385,
    "msg": 1084
+  },
+  "941843dc285c": {
+   "url": "https://www.pcgamer.com/games/puzzle/not-all-puzzle-games-have-to-be-mind-bending-migraines-some-can-just-be-straightforward-fun-like-woodo/",
+   "source": "PC Gamer",
+   "title": "Not all puzzle games have to be mind-bending migraines, some can just be straightforward fun like Woodo",
+   "summary": "Those geese are going to be the death of me.",
+   "content": "<p>Elie is a news writer with an unhealthy love of horror games—even though their greatest fear is being chased. When they're not screaming or hiding, there's a good chance you'll find them testing their metal in metroidvanias or just admiring their Pokemon TCG collection. Elie has previously worked at TechRadar Gaming as a staff writer and studied at JOMEC in International Journalism and Documentaries – spending their free time filming short docs about Smash Bros. or any indie game that crossed their path.</p> As a kid, I could never understand the appeal of mindfulness. Sitting in one place meditating or colouring something in for hours on end—I think I'll pass. But as I've gotten older, I've begun to appreciate the power of a colouring book. Perhaps it's an ache for simpler times, but finding meditative ways to relax sounds pretty good to me now. In comes Woodo , which is essentially the mindfulness colouring book of puzzle games. It follows some simple stories like that of a little fox who moves to the countryside to take a break from all the buzz of the city and the relentless grip of the internet. As the story progresses you fill in the gaps by piecing together each diorama. Daedalic Entertainment Daedalic Entertainment Daedalic Entertainment All you have to do is drag objects to the spot where they should fit, bringing colour and life to the story as you go. It's not a particularly hard puzzle game, but it's still very rewarding. There are farm animals like geese and bulls that are hellbent on causing mischief, like chasing you around and trying to steal your backpack. Once you complete their model, you can actually see them act out their schemes. There's also enough going on in each scene that, on occasion, I'd really have to search for where the last piece goes. I spent an embarrassing amount of time trying to find where to place a little fly. After practically turning the puzzle on its head, I ended up finding its spot on top of one of the window shutters. Woodo is simple, sweet, and calming. It's a nice break from my piles of mind-boggling word puzzles or detective games like my beloved Return of the Obra Dinn , because sometimes all you need in your life is a colour puzzle about a little fox and some mischievous geese. Steam sale dates : When's the next event? Epic Store free games : What's free right now? Free PC games : The best freebies you can grab 2026 games : This year's upcoming releases Free Steam games : No purchase necessary",
+   "image": "https://cdn.mos.cms.futurecdn.net/ecXkvunAJfmm43CS2cangi-1920-80.jpg",
+   "ts": 1796571470.8609228,
+   "msg": 1085
+  },
+  "e4ecdabe2a3c": {
+   "url": "https://www.polygon.com/final-fantasy-1-leaving-xbox-game-pass-december-2026/",
+   "source": "Polygon",
+   "title": "Say Goodbye to the JRPG That Changed Everything Before It Leaves Xbox Game Pass",
+   "summary": "Square Enix’s Pixel Remaster version of the original Final Fantasy will leave Microsoft’s subscription service at the end of December.",
+   "content": "The early Final Fantasy games have an exasperating habit of hopping on and off subscription services. One month they’re here, the next month they’re gone. The great-grandaddy of modern role-playing games, the original Final Fantasy , will be leaving Xbox Game Pass on Dec. 31. It’s the 2022 Pixel Remaster version, the most pleasant way to experience this enormously influential game.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/screenshot-2026-12-02-at-2-30-19-pm.jpg",
+   "ts": 1796571472.5502963,
+   "msg": 1086
+  },
+  "0df2ed3cff75": {
+   "url": "https://www.pcgamer.com/games/sim/thief-the-dark-project-remastered-benefited-hugely-from-nightdives-previous-work-on-system-shock-2-using-the-same-team-definitely-made-things-quicker-this-time-around/",
+   "source": "PC Gamer",
+   "title": "Thief: The Dark Project Remastered benefited hugely from Nightdive's previous work on System Shock 2: 'Using the same team definitely made things quicker this time around'",
+   "summary": "\"We learned a lot about the fundamentals of the engine from System Shock 2.\"",
+   "content": "<p>Rick has been fascinated by PC gaming since he was seven years old, when he used to sneak into his dad's home office for covert sessions of Doom. He grew up on a diet of similarly unsuitable games, with favourites including Quake, Thief, Half-Life and Deus Ex. Between 2013 and 2022, Rick was games editor of Custom PC magazine and associated website <a href=\"http://bit-tech.net/\" target=\"_blank\">bit-tech.net</a>. But he's always kept one foot in freelance games journalism, writing for publications like Edge, Eurogamer, the Guardian and, naturally, PC Gamer. While he'll play anything that can be controlled with a keyboard and mouse, he has a particular passion for first-person shooters and immersive sims.</p> Thief: The Dark Project Remastered is probably the best overhaul Nightdive Studios has produced. But the excellent redux of Looking Glass' classic stealth game didn't arrive from nowhere. Alongside the general experience Nightdive has built up over the last fourteen years, Thief's remaster was more specifically aided by Nightdive's work on last year's redux of System Shock 2 . In a chat over email with PC Gamer's Ted Litchfield, Thief's Remastered's co-producers Daniel Grayshon and Grover Wimberly IV explained how working on Looking Glass' sci-fi horror game helped prepare them for the Thief project. \"A high priority for us was to keep as much of the System Shock 2: 25 th Anniversary Remaster team intact for Thief: The Dark Project Remastered,\" Wimberly explained. Wimberly emphasised how retaining the team's institutional knowledge contributed to the success of the latter project. \"Adapting and fixing the Dark Engine during the development of SS2 25 th made development of Thief TDP Remastered a lot easier for us. Keeping those learnings from title to title with games using the same engine and using the same team definitely made things quicker and more efficient this time around.\" Grayshon echoes Wimberly's point regarding understanding System Shock 2's tech. \"We learnt a lot about the fundamentals of the engine from System Shock 2, and we've been able to establish a rock-solid base in our Kex Engine.\" This doesn't mean remastering Thief was easy, however. Grayshon cites an example where the project posed an unexpected challenge: \"As we dug through the code we had, we found that the original Thief script files were missing from the assets. Shock 2's mission structure isn't at all life Thief, so we had to start almost from scratch, working out, reverse engineering what we could, and getting some valuable help from some community members along the way,\" he explains. \"Without that input, we would have struggled even more than we did!\" It might seem obvious that keeping your development team together results in better games, but as has been demonstrated repeatedly by the enormous number of layoffs over the last few years, it's a lesson the games industry seems determined not to learn. This is equally true for big teams as well as smaller ones like Nightdive. At Rockstar Games, for example, 21% of its employees have been at the studio for more than ten years, which undoubtedly had factored into the quality of Grand Theft Auto 6 . It will be interesting to see if and how Nightdive carries this momentum forward, not least because there's one last Dark Engine game yet to be remastered by Nightdive or anyone else— Thief 2: The Metal Age . Back in September, Ted argued that any Thief 2 remaster ought to resurrect the planned, but never realised Thief 2: Gold levels, which would certainly be fascinating. But based on the overall quality of Thief Remastered and its expansion The Tarnished Mirror, built by The Black Parade creators Feuillade Industries, I would happily guzzle down any extra Thief that might be produced by this excellent team. 2026 games : All the upcoming games Best PC games : Our all-time favorites Free PC games : Freebie fest Best FPS games : Finest gunplay Best RPGs : Grand adventures Best co-op games : Better toge",
+   "image": "https://cdn.mos.cms.futurecdn.net/GyqhHc3rSUKcQ5ZKZkVHiJ-1920-80.jpg",
+   "ts": 1796571474.306103,
+   "msg": 1087
   }
  },
- "updated_at": "2026-12-06T15:00:12Z"
+ "updated_at": "2026-12-06T15:41:50Z"
 }
