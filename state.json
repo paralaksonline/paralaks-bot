@@ -1167,7 +1167,11 @@
   "097e54ffcad9": 1796577425.0591476,
   "702867f21cf5": 1796577426.7080529,
   "e14c0e6e642e": 1796580026.8459942,
-  "c9ab8d8380fd": 1796580158.7243168
+  "c9ab8d8380fd": 1796580158.7243168,
+  "a7ff7d04da7a": 1796583380.0231166,
+  "a82b757c0948": 1796583380.0231519,
+  "f131993e9551": 1796583380.0231645,
+  "c5c7f5e01109": 1796583381.6256373
  },
  "sent": [
   {
@@ -6182,29 +6186,27 @@
    "game": "Power Rangers: Battle for the Grid",
    "event": "battle for the grid servers shutting down",
    "msg": 1092
+  },
+  {
+   "id": "f131993e9551",
+   "ts": 1796583380.425512,
+   "source": "Gematsu",
+   "title": "This Week’s Japanese Game Releases: Attack on Titan 3, Professor Layton and the New World of Steam, more",
+   "game": "",
+   "event": "japanese game releases this week",
+   "msg": 1093
+  },
+  {
+   "id": "c5c7f5e01109",
+   "ts": 1796583381.9726202,
+   "source": "PC Gamer",
+   "title": "Modder breaks into GTA 6's zombie minigame as Jason & Lucia to discover shockingly detailed city",
+   "game": "Grand Theft Auto 6",
+   "event": "gta 6 zombie minigame discovery by modder",
+   "msg": 1094
   }
  ],
  "pending": {
-  "8f2e64130dfd": {
-   "url": "https://www.polygon.com/fortnite-event-captain-x-teaser-toronto-drake/",
-   "source": "Polygon",
-   "title": "Fortnite Event Teaser Might Officially Give Away Captain X's True Identity",
-   "summary": "Epic Games put a billboard in Toronto to promote the upcoming Fortnite live event, but it may have just unveiled Captain X's true self.",
-   "content": "The build-up to Dec. 5 has been unlike anything the Fortnite community has seen. Fans all over the world have been eagerly awaiting this day, not only because it marks the start of a new chapter in Fortnite or because Pirate Shop Access token odds will be at an all-time high, but also because the identity of Captain X, the mysterious antagonist in Fortnite Treasure Hunters, will finally be revealed with a spectacular end-of-season live event.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/captain-x-fortnite-teaser.jpg",
-   "ts": 1796039520.2203956,
-   "msg": 755
-  },
-  "7a4f0a5e34f8": {
-   "url": "https://www.ign.com/articles/gta-6-update-01003000-out-now-patch-notes",
-   "source": "IGN",
-   "title": "GTA 6 Update 01.003.000 Rolling Out Now — No Patch Notes Yet",
-   "summary": "GTA 6’s second post-launch update, 01.003.000, is rolling out now, although Rockstar has yet to release patch notes.",
-   "content": "GTA 6’s second post-launch update is rolling out now, although Rockstar has yet to release patch notes. Update 01.003.000, which weighs in at 1.178GB, is being made available to download. It follows hot on the heels of GTA 6’s first post-launch update , 01.002.002, which made a short number of fixes, including to weather not changing for extended periods. We expect Rockstar to post the patch notes for this latest patch later today, and we’ll update the article here when the studio does so. Some players have said that the GTA 6 visuals were “downgraded” with the release of the latest patch, although there’s no firm evidence for it. There are lots of other claims catching on across social media, including consoles reportedly struggling to cope with the game, varied weather effects continuing to fail to kick in , and the odd bug here and there. It will be interesting to see if the patch addresses any of these apparent issues, if at all. And there remains the ongoing issue with security, where Rockstar Games and parent company Take-Two face an uphill battle against vibecoded PC ports , some of which are reportedly nearing release. There are also concerns around the security of the PS5 itself, in terms of a jailbreak potentially being made available for the firmware GTA 6 requires to run. Either way, we’ll have the patch notes ready for you as soon as they’re available. While you wait to find out, check out Rockstar’s explanation for why darts didn’t make it into GTA 6 , why Jason has such a lowkey personality , and much more. We’ve got the Official Grand Theft Auto 6 guide here on IGN, complete with comprehensive walkthroughs up to Chapter 5 , guides for the Optional Missions and Illegal Operations you’ll find in Leonida, and much more. Just getting started in Chapter 1 ? Check out our Beginner's Guide - 67 Tips and Tricks , and make a note of the Best Free Weapons to Find Early . If you're already driving all around Leonida and want to know everything there is to find and do, see the Leonida interactive map .",
-   "image": "https://assets-prd.ignimgs.com/2026/11/30/gtavi-41-1796034610933.jpg",
-   "ts": 1796039521.8451798,
-   "msg": 756
-  },
   "4add0997d8bd": {
    "url": "https://www.videogameschronicle.com/news/metro-closes-gamecentral-after-16-years-of-coverage/",
    "source": "VGC",
@@ -9184,7 +9186,27 @@
    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/power-rangers-battle-for-the-grid.webp",
    "ts": 1796580159.3270974,
    "msg": 1092
+  },
+  "f131993e9551": {
+   "url": "https://www.gematsu.com/2026/12/this-weeks-japanese-game-releases-attack-on-titan-3-professor-layton-and-the-new-world-of-steam-more",
+   "source": "Gematsu",
+   "title": "This Week’s Japanese Game Releases: Attack on Titan 3, Professor Layton and the New World of Steam, more",
+   "summary": "Attack on Titan 3 for PlayStation 5, Xbox Series, Switch 2, and PC, and Professor …",
+   "content": "Attack on Titan 3 for PlayStation 5, Xbox Series, Switch 2, and PC, and Professor … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Weekly-Japanese-Game-Releases_12-06-26.jpg",
+   "ts": 1796583380.425523,
+   "msg": 1093
+  },
+  "c5c7f5e01109": {
+   "url": "https://www.pcgamer.com/games/grand-theft-auto/modder-breaks-into-gta-6s-zombie-minigame-as-jason-and-lucia-to-discover-shockingly-detailed-city/",
+   "source": "PC Gamer",
+   "title": "Modder breaks into GTA 6's zombie minigame as Jason & Lucia to discover shockingly detailed city",
+   "summary": "Neat.",
+   "content": "<p><br></p> As reported by Eurogamer , experienced PlayStation-focused modder Speclizer has managed to load into the map from GTA 6's game-within-a-game, Street Trash 3, with full control of Jason and Lucia. This has allowed Speclizer to analyze the in-universe Liberty City pastiche, Freedom City, in greater detail than is usually possible with Street Trash 3's isometric camera. Speclizer has uploaded two videos of the map from GTA 6's normal camera perspective. One shows survival gameplay against zombies in the map at nighttime, essentially converting Street Trash 3's gameplay to GTA 6's normal third person shooting. The other video shows Jason exploring the map during the day with no zombies loaded, allowing a relaxed inspection of the map's details. And it really is something, a level of urban environmental detail that most games can only aspire to. Like many commenters, I'm impressed at how New York it all is, really selling the gag of Freedom City as a videogame parody of Liberty City, as LC is to NYC. I've seen some speculation that this is indicative of future Liberty City DLC, harkening back to the cancelled story addition that was planned for GTA 5, but I just don't buy that. GTA 6 is so lavish as to have multiple game-within-a-game gags, including its showstopper artsy indie sendup, Tenebrae Lux. This Freedom City exercise was undoubtedly good practice for Rockstar's artists to create a Liberty City-style environment at current gen levels of graphical detail, but I think it's a big stretch to read future plans from it. The game-within-a-game is one of my favorite gags a videogame can contain, and GTA 6's offerings have to be the finest execution I've ever seen. We've come a long way from System Shock 2's GamePig , which featured a variety of delightful flip phone-level games like Definitely Not Minesweeper and Pong With The Serial Numbers Filed Off. For more of our GTA 6 coverage, including guides, you can check out our Grand Theft Auto 6 hub page . Grand Theft Auto 6 GTA 6 guide : One-stop info shop GTA 6 PC release : When's it happening? GTA 6 online : Is it happening? GTA 6 characters : Characters and cast GTA 6 achievements : How to check off the list",
+   "image": "https://cdn.mos.cms.futurecdn.net/dwxifSrgRWzUwvmTbTdSRV-1920-80.jpg",
+   "ts": 1796583381.9726248,
+   "msg": 1094
   }
  },
- "updated_at": "2026-12-06T18:06:35Z"
+ "updated_at": "2026-12-06T19:00:17Z"
 }
