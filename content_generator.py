@@ -188,8 +188,14 @@ Sana numaralı İngilizce haber başlıkları ve özetleri gelecek. Her biri iç
   ÖNCE gelen bir haberle AYNI GELİŞMEYİ mi anlatıyor? (farklı site, farklı kelimeler olabilir; ör. iki sitenin
   aynı mahkeme kararı, aynı fragman, aynı çıkış tarihi duyurusu haberi -> true). Aynı oyunun FARKLI bir
   gelişmesi (ör. biri yama, diğeri satış rakamı) -> false.
+- "onem": Türk oyuncu kitlesi için haberin önemi, 1-3 arası tam sayı:
+  3 = büyük haber: yeni oyun duyurusu, büyük oyunun çıkış tarihi/ertelemesi, büyük fragman/oynanış gösterimi,
+      çok konuşulacak sektör gelişmesi (satın alma, kapanış, toplu işten çıkarma, büyük skandal), büyük ücretsiz oyun.
+  2 = normal haber: güncelleme/DLC/sezon içeriği, satış rakamı, röportaj bilgisi, orta ölçekli oyun haberleri.
+  1 = küçük haber: ufak indirim, küçük yama, az bilinen oyunun rutin haberi, söylenti niteliğinde kısa not.
+  Puanları cömert dağıtma; 3 gerçekten öne çıkan haberler içindir.
 
-Çıktı: {"sonuclar": [{"i": 0, "oyun_haberi": true, "oyun": "", "olay": "", "baslik_tr": "", "ozet_tr": "", "tekrar": false}, ...]}
+Çıktı: {"sonuclar": [{"i": 0, "oyun_haberi": true, "oyun": "", "olay": "", "baslik_tr": "", "ozet_tr": "", "tekrar": false, "onem": 2}, ...]}
 Her girdi için tam olarak bir sonuç döndür."""
 
 

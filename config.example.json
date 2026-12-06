@@ -10,11 +10,12 @@
 
   "LISTEN_SECONDS": 0,
   "max_age_hours": 6,
-  "max_items_per_run": 12,
+  "max_items_per_run": 16,
   "ai_batch_size": 8,
   "ai_pause_seconds": 5,
   "dedupe_hours": 12,
   "dedupe_same_game": false,
+  "min_importance": 1,
   "state_retention_days": 14,
   "allowed_user_ids": [],
   "extra_blocklist": [],
@@ -25,6 +26,9 @@
     {"name": "Eurogamer", "url": "https://www.eurogamer.net/feed",                 "trusted": false},
     {"name": "Polygon",   "url": "https://www.polygon.com/feed/",                  "trusted": false},
     {"name": "IGN",       "url": "https://feeds.feedburner.com/ign/games-all",     "trusted": false},
-    {"name": "Steam",     "url": "https://store.steampowered.com/feeds/news.xml",  "trusted": true}
+    {"name": "Steam",     "url": "https://store.steampowered.com/feeds/news.xml",  "trusted": true},
+    {"name": "PC Gamer",  "url": "https://www.pcgamer.com/rss/",                   "trusted": false},
+    {"name": "Insider Gaming", "url": "https://insider-gaming.com/feed/",          "trusted": false},
+    {"name": "GamesRadar", "url": "https://www.gamesradar.com/feeds/articletype/news/", "trusted": false}
   ]
 }

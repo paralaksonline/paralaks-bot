@@ -236,11 +236,22 @@ def card_buttons(news_id: str):
                                (BTN_SKIP[0], BTN_SKIP[1].format(id=news_id))]])
 
 
+IMPORTANCE_BADGES = {3: "🔥 BÜYÜK HABER", 2: "⭐ Normal", 1: "· Küçük haber"}
+
+
+def importance(tri: dict) -> int:
+    try:
+        return min(3, max(1, int(tri.get("onem", 2))))
+    except (TypeError, ValueError):
+        return 2
+
+
 def send_card(tg: Telegram, item: rf.NewsItem, tri: dict) -> int:
     title = tri.get("baslik_tr") or item.title
     game = f"\n🎮 {esc(tri['oyun'])}" if tri.get("oyun") else ""
+    badge = IMPORTANCE_BADGES[importance(tri)]
     caption = (
-        f"<b>{esc(title)}</b>\n\n{esc(tri.get('ozet_tr') or item.summary[:250])}{game}\n\n"
+        f"{badge}\n<b>{esc(title)}</b>\n\n{esc(tri.get('ozet_tr') or item.summary[:250])}{game}\n\n"
         f"📰 <b>Kaynak:</b> {esc(item.source)} · <a href=\"{esc(item.url)}\">habere git</a>"
     )[:920] + "\n<i>↩️ Sonra hazırlatmak için bu karta «hazırla» yazarak yanıt ver.</i>"
     markup = card_buttons(item.id)
@@ -543,6 +554,9 @@ def run_rss(tg: Telegram, ai, cfg, state) -> None:
                 continue
             if tri.get("tekrar"):
                 log(f"[KOPYA] ✗ {it.source}: {it.title[:70]} — AI: aynı gelişme daha önce gönderildi")
+                continue
+            if importance(tri) < int(cfg.get("min_importance", 1)):
+                log(f"[ÖNEM] ✗ {it.source}: {it.title[:70]} — önem {importance(tri)} < min_importance")
                 continue
             dup = rf.find_duplicate(tri.get("oyun", ""), tri.get("olay", ""), it.title, state["sent"],
                                     cfg["dedupe_hours"], cfg.get("dedupe_same_game", False))
