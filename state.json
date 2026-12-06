@@ -1135,7 +1135,9 @@
   "50f879b13514": 1796523823.3678555,
   "7ce7e0c72453": 1796523823.3678555,
   "1f0d54502c0a": 1796523878.8661942,
-  "33c62a704c28": 1796523880.413935
+  "33c62a704c28": 1796523880.413935,
+  "37d98dda733a": 1796535163.06539,
+  "65edefc65727": 1796535164.6207771
  },
  "sent": [
   {
@@ -5988,19 +5990,18 @@
    "game": "Fortnite",
    "event": "fortnite infinite season 1 battle pass skins list",
    "msg": 1068
+  },
+  {
+   "id": "37d98dda733a",
+   "ts": 1796535163.420612,
+   "source": "Polygon",
+   "title": "Overwatch's Daddy Detective Hudson Might Be Its Most Stylish Hero Yet",
+   "game": "Overwatch 2",
+   "event": "overwatch detective hudson hero preview",
+   "msg": 1069
   }
  ],
  "pending": {
-  "69ad128dfe03": {
-   "url": "https://www.eurogamer.net/star-wars-orca-leaked-footage-ea-cancelled-ragtag",
-   "source": "Eurogamer",
-   "title": "Leaked footage reportedly shows Orca, EA's cancelled open-world Star Wars game",
-   "summary": "Footage that appears to show Orca, a cancelled open-world Star Wars game from EA, has surfaced online. Read more",
-   "content": "",
-   "image": "https://assetsio.gnwcdn.com/Screenshot-2026-11-29-at-15.22.30.png?width=690&quality=85&format=jpg&auto=webp",
-   "ts": 1795968065.4297132,
-   "msg": 738
-  },
   "b0c5911c6fa6": {
    "url": "https://www.gematsu.com/2026/11/fatal-fury-city-of-the-wolves-dlc-character-reina-launches-december-17-season-4-announced",
    "source": "Gematsu",
@@ -8990,7 +8991,17 @@
    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/hyzwtqpakaapxw_.jpg",
    "ts": 1796523879.213807,
    "msg": 1068
+  },
+  "37d98dda733a": {
+   "url": "https://www.polygon.com/overwatch-hudson-preview/",
+   "source": "Polygon",
+   "title": "Overwatch's Daddy Detective Hudson Might Be Its Most Stylish Hero Yet",
+   "summary": "Overwatch's Hudson is dripping with style, and his kit is a direct result of the noir-infused detective persona Blizzard envisioned for him",
+   "content": "Hudson the Omnic detective is Overwatch 's newest hero, set to round off the game's big relaunch year when he debuts in Season 6 on Dec. 8, and he's intensely daddy-coded. The latter part was, so I'm told, entirely a coincidence.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/overwatch-hudson-1.jpg",
+   "ts": 1796535163.4206226,
+   "msg": 1069
   }
  },
- "updated_at": "2026-12-06T04:33:47Z"
+ "updated_at": "2026-12-06T05:36:39Z"
 }
