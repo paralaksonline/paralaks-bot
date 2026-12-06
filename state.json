@@ -1137,7 +1137,8 @@
   "1f0d54502c0a": 1796523878.8661942,
   "33c62a704c28": 1796523880.413935,
   "37d98dda733a": 1796535163.06539,
-  "65edefc65727": 1796535164.6207771
+  "65edefc65727": 1796535164.6207771,
+  "792ca2f20bd6": 1796543326.486969
  },
  "sent": [
   {
@@ -5999,19 +6000,18 @@
    "game": "Overwatch 2",
    "event": "overwatch detective hudson hero preview",
    "msg": 1069
+  },
+  {
+   "id": "792ca2f20bd6",
+   "ts": 1796543326.9875176,
+   "source": "IGN",
+   "title": "Ed Boon Shuts Down Mortal Kombat Reboot Rumors",
+   "game": "Mortal Kombat",
+   "event": "ed boon shuts down mortal kombat reboot rumors",
+   "msg": 1070
   }
  ],
  "pending": {
-  "b0c5911c6fa6": {
-   "url": "https://www.gematsu.com/2026/11/fatal-fury-city-of-the-wolves-dlc-character-reina-launches-december-17-season-4-announced",
-   "source": "Gematsu",
-   "title": "Fatal Fury: City of the Wolves DLC character Reina launches December 17; Season 4 announced",
-   "summary": "Fatal Fury: City of the Wolves Season 3 downloadable content character Reina from the Tekken …",
-   "content": "Fatal Fury: City of the Wolves Season 3 downloadable content character Reina from the Tekken … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/11/Reina-DLC-Fatal-Fury_11-29-26.jpg",
-   "ts": 1795968067.1457381,
-   "msg": 739
-  },
   "b3711b6c35cf": {
    "url": "https://www.eurogamer.net/assassins-creed-black-flag-resynced-treasure-hunt-500000",
    "source": "Eurogamer",
@@ -9001,7 +9001,17 @@
    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/overwatch-hudson-1.jpg",
    "ts": 1796535163.4206226,
    "msg": 1069
+  },
+  "792ca2f20bd6": {
+   "url": "https://www.ign.com/articles/ed-boon-shuts-down-mortal-kombat-reboot-rumors",
+   "source": "IGN",
+   "title": "Ed Boon Shuts Down Mortal Kombat Reboot Rumors",
+   "summary": "Mortal Kombat co-creator Ed Boon has shut down rumors that the next installment in the brutal fighting game franchise will be yet another reboot.",
+   "content": "Mortal Kombat co-creator Ed Boon has shut down rumors that the next installment in the brutal fighting game franchise will be yet another reboot. Fans of the famously gory game series sounded the alarm after rumors that developer NetherRealm Studios was considering a fresh start emerged late in the week. What followed was a flurry of posts from players who thought the long wait for a new Mortal Kombat game might end with yet another reset. Depending on your perspective, Mortal Kombat has seen a few reboots in the decades since its debut, with the most recent being 2023's Mortal Kombat 1 , but there won't be an additional refresh anytime soon. Boon stepped in to put online chatter to rest with a post on X/TWitter today, giving fans the reassurance they needed to know that, whenever the next game does arrive, it will be some sort of continuation. Next MK not another reboot. — Ed Boon (@noobde) December 5, 2026 \"Next MK not another reboot,\" he said. Whether NetherRealm ever considered making the next Mortal Kombat a reboot or not, what matters is that the fighting game figurehead put expectations firmly in check. Getting a seemingly definite update on a new installment in the series for what could be years before its official unveiling is uncommon, and fans aren't exactly sure how to feel. For some, the idea that they won't have to pick up the pieces of a new soft reboot, timeline restart, or whatever you want to call it, is a relief. A more vocal group that wasn't quite as fond of Mortal Kombat 1's approach to the franchise's roster of classic characters (or its post-launch support ) says a new direction would have actually been nice, even if it's treated as a back-to-back reboot. The last Mortal Kombat game generally received solid reviews upon its launch, including from IGN, which awarded it an 8/10 . Despite seemingly slow-paced sales compared to popular entries like Mortal Kombat 11 and some currently viewing the 2023 entry as the black sheep of the franchise, Mortal Kombat 1 has continued to move copies to this day. Boon said as much in a separate post , confirming that its sales had reached \"about 9.5 million now\" after an update from this past April revealed that they had passed 8 million. Despite the online talk, there are still plenty of people playing the game. Whether they'd want to see its specific narrative continue, retread past storylines, or head somewhere new, though, is another story. Early last month, Boon checked in with the FGC to see what they might want the next Mortal Kombat game to be called . Although far from confirmation that NetherRealm will even use any of the titles he listed, it may have given a bit of insight into where he and the rest of the team's minds are at. All of this said, there's no telling when the next installment will even be announced. Recent rumors surrounding the fighting game developer have said that it is instead planning to return to the DC universe for its next game with Injustice 3 – even if Boon has suggested otherwise .",
+   "image": "https://assets-prd.ignimgs.com/2026/12/06/mortal-kombat-reboot-1796536993563.png",
+   "ts": 1796543326.987524,
+   "msg": 1070
   }
  },
- "updated_at": "2026-12-06T06:34:07Z"
+ "updated_at": "2026-12-06T07:52:43Z"
 }
