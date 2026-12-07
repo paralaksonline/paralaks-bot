@@ -1240,7 +1240,17 @@
   "5be27a193900": 1796647643.243675,
   "c1ae65ffefdb": 1796647644.85475,
   "548a0b441f39": 1796647646.4923973,
-  "6bf69fc5864b": 1796647658.737365
+  "6bf69fc5864b": 1796647658.737365,
+  "ad2fd679a632": 1796652622.6330419,
+  "3ab349f49f79": 1796652743.3647757,
+  "c1c0b25b0f6f": 1796652745.0177217,
+  "fc1835c25d3b": 1796652745.0178254,
+  "177786570cb8": 1796652746.5509493,
+  "83a2405f69ed": 1796652748.1177356,
+  "47d9f029e3fc": 1796652748.1177993,
+  "939c472e9561": 1796652748.1178155,
+  "ee0c3f0e1360": 1796652750.3576899,
+  "da63ea61bddd": 1796652874.9250205
  },
  "sent": [
   {
@@ -6516,59 +6526,54 @@
    "game": "Doom",
    "event": "doom trilogy lore was too complex for developers",
    "msg": 1121
+  },
+  {
+   "id": "3ab349f49f79",
+   "ts": 1796652743.8175783,
+   "source": "Gematsu",
+   "title": "Inazuma Eleven: Victory Road ‘Content-Packed Demo’ launches December 14",
+   "game": "Inazuma Eleven: Victory Road",
+   "event": "inazuma eleven victory road demo release date",
+   "msg": 1122
+  },
+  {
+   "id": "fc1835c25d3b",
+   "ts": 1796652745.3508396,
+   "source": "Gematsu",
+   "title": "Duskfade free DLC ‘Coliseum’ now available for PC, coming soon for consoles",
+   "game": "Duskfade",
+   "event": "duskfade free dlc coliseum now available",
+   "msg": 1123
+  },
+  {
+   "id": "177786570cb8",
+   "ts": 1796652746.917644,
+   "source": "GamesRadar",
+   "title": "Persona 1 and 2 remakes would be difficult but still possible, Atlus lead says",
+   "game": "Persona",
+   "event": "persona 1 and 2 remakes difficult but possible",
+   "msg": 1124
+  },
+  {
+   "id": "939c472e9561",
+   "ts": 1796652749.1575596,
+   "source": "Insider Gaming",
+   "title": "PUBG Mobile Global Championship & PGC 2026 Grand Finals Team Lists Set",
+   "game": "PUBG",
+   "event": "pubg mobile global championship and pgc grand finals",
+   "msg": 1125
+  },
+  {
+   "id": "da63ea61bddd",
+   "ts": 1796652876.2104144,
+   "source": "Insider Gaming",
+   "title": "Insider Gaming Makes Strategic Investment in DayOne",
+   "game": "",
+   "event": "insider gaming makes strategic investment in dayone",
+   "msg": 1126
   }
  ],
  "pending": {
-  "9d2d5f017bfd": {
-   "url": "https://www.ign.com/articles/warhammer-40000-dawn-of-war-4-review",
-   "source": "IGN",
-   "title": "Warhammer 40,000: Dawn of War 4 Review So Far",
-   "summary": "Dawn of War IV returns the franchise to its gritty real-time strategy roots and makes an incredibly strong impression out of the gate.",
-   "content": "Warhammer has always felt tailor-made for strategy video games. An endless, universal war with an array of wildly different factions? Sign me up. There's perhaps been no finer example of that fit than the original Dawn of War – a game that, in many ways, set the standard for Warhammer's forays into video games. The series struggled to find a way forward with experimental second and third entries, but Dawn of War IV feels like a true return to its roots. It revives the crunchy real-time strategy that feels oh so satisfying when your squads swarm the enemy's base and claim a hard-fought victory. After 30 hours with Dawn of War IV, mostly in campaign and skirmish, I'm not afraid to say this is one of the strongest RTSes we've seen in years, though I still need to dig into its multiplayer a bit more on before I make my final verdict. It's fair to say that this genre has had a rough go of things since its \"golden age\" in the 1990s and 2000s. That's part of what's so refreshing about Dawn of War IV. It feels like a throwback to those RTS games of yesteryear – an uncompromised vision with a sweeping campaign, a good assortment of multiplayer options, and an impressive look to boot. A squad-based strategy game through and through, there are none of the RPG mechanics of the second game or MOBA leanings of the third. It deliberately builds on the formula established by the very first game and, in that regard specifically, I'd compare it to the leap from the first StarCraft to StarCraft 2. A big part of that is because developer KING Art Games, the studio behind surprisingly good Iron Harvest, smartly leaned into two pieces of Dawn of War's identity: a dynamic campaign and the asymmetrical design of its factions. I've always preferred asymmetry in RTS games, pushing each faction to have entirely distinct mechanics, units, economies, and more. While it can mean balancing difficulties, over the decades I've found that approach far more interesting overall – especially in the interplay of how different factions counter each other. That's something Dawn of War IV really embraces, and there are times where its four wildly different factions makes it feel like you're playing four entirely different games. The general crux of a match will always have you battling for control of command points that give you two resources, Requisition and Power, and most squads can still be upgraded with various skills and equipment – but each faction has a unique mechanic or idea that smartly feeds into that foundation. There are times where [Dawn of War IV's] four wildly different factions makes it feel like you're playing four entirely different games. The Orks flourish under players that are aggressive, relying on weak units that are cheap to produce. Through combat and building banners they can also raise a \"Waaaagh\" meter to unlock powers and new units – meaning the more chaos you sow on the battlefield, the more your army grows. It can be shockingly fun to funnel your army into a meat grinder, as you build an overwhelming force in the background. Meanwhile, the Adeptus Mechanicus are a network-based faction, where your buildings and pillars all connect digitally. By and large, the Adeptus require a lot more planning and fine-tuned construction, but if you can pull off setting everything up it's incredibly satisfying to reap the rewards. The faction also comes with a lot of stealth units that allow for sneak attacks and flanking. Necrons are perhaps the most unique and most challenging to play of the four factions, working a lot like StarCraft's Zerg as you spread your \"Dominion\" that infects the ground everyone walks on. All Necron units automatically recover health, and that effect – as well as their attack – is boosted on your Dominion. While there's a lot to grapple with at any single time, I found the Necrons to be the most satisfying faction in terms of the moment-to-moment, as you need to build up clear supply lines and routes for your units – making",
-   "image": "https://assets-prd.ignimgs.com/2026/11/30/warhammer40k-dawnofwar4-review-blogroll-1796016790912.jpg",
-   "ts": 1796060370.3511043,
-   "msg": 784
-  },
-  "26a4b5ed6312": {
-   "url": "https://www.ign.com/articles/a-baldurs-gate-3-fan-is-adding-a-bunch-of-new-romance-content",
-   "source": "IGN",
-   "title": "A Baldur's Gate 3 Fan Is Adding a Bunch of New Romance Content",
-   "summary": "A Baldur's Gate 3 player had added the ability to cuddle up to your romance partner, and there's more content to come.",
-   "content": "One of the most beloved features in Baldur's Gate 3 is the ability to romance most of your companions. Structured similarly to BioWare games' romances , this lets you get closer to a campmate (or campmates , plural) of your choice, affecting the ending you end up with. However, outside of being able to smooch on command, there isn't much you can do in these romances, outside of a couple of scripted cutscenes. So, it's no wonder that a fan is working on a way to expand the romance offerings, and has already released an early version of their work through a new mod. Romantic Pursuits by Nexus Mods user TheGreatArchitect has already amassed hundreds of downloads in just a few days. It works by giving you more interactions with your romance partner, and there are plans to expand it even further. \"After years of wishing the romance system was slightly more immersive, I have gone about creating the content myself,\" the mod author says. \"You can now interact with partners and pursue sharing a bed with them during long rests should they agree. Future plans include more animation pairs, future custom bed location selection, and lore-friendly intimate events.\" So, right now, you are able to cuddle up to your character of choice during a long rest. Should they want to share a bedroll with you, that is. This makes it all much more immersive, since the game will act like the two of you share a bed through some dialogue, only to have you sleep separately. TheGreatArchitect also plans to add unique activities during short rests. This will include a player character and their partner helping one another with their wounds. Right now, a short rest doesn't have any animations attached to it and just recovers some HP and recharges certain abilities, so this would be completely unique to the mod. The mod is only available on PC via Nexus Mods, rather than the in-game mod manager, but if you've got the hang of modding yourself, you can try out the new content now. Those who have gotten it to work are loving it, and are pleased to be able to spend some quality time with their love interests. This is far from the only Baldur's Gate 3 mod that adds more to the game's romance mechanics. Last week, we covered a project that aims to make one of the game's main villains, Gortash, fully romanceable . It isn't ready yet, but footage from the work-in-progress build looks promising.",
-   "image": "https://assets-prd.ignimgs.com/2024/02/16/bg3-main-1708083789900.jpg",
-   "ts": 1796060372.152629,
-   "msg": 785
-  },
-  "c069ac34b7ee": {
-   "url": "https://www.eurogamer.net/citizen-sleeper-animated-show-comic-ttrpg",
-   "source": "Eurogamer",
-   "title": "Citizen Sleeper creator exploring comics and maybe an animated show, and offers update on tabletop role-playing game",
-   "summary": "Beloved indie sci-fi series Citizen Sleeper may become a comic and even, potentially, an animated series, creator Gareth Damian Martin has said. Speaking during an interview with Eurogamer for new game Signet City, they shared some significant updates about the in-development Citizen Sleeper tabletop role-playing game, too. Read more",
-   "content": "",
-   "image": "https://assetsio.gnwcdn.com/citizen-sleeper-starward-vector.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "ts": 1796060373.9410176,
-   "msg": 786
-  },
-  "7c2a205ab41b": {
-   "url": "https://www.polygon.com/star-wars-starfighter-official-trailer/",
-   "source": "Polygon",
-   "title": "First Official Star Wars Starfighter Trailer Finally Shows Where Star Wars Goes Next",
-   "summary": "Lucasfilm and Disney have finally unveiled the official 'Starfighter' trailer, offering a glimpse of what’s next for Star Wars.",
-   "content": "When Lucasfilm announced Star Wars: Starfighter in April 2025 at Star Wars Celebration Japan in Tokyo, there were few details beyond the Star Wars spinoff's May 2027 release date. Details emerged slowly, with Deadpool & Wolverine ’s Shawn Levy directing a star-studded cast including Ryan Gosling, Mia Goth, and Matt Smith. Gosling’s character was introduced sporting a wicked Jolly Roger jacket at the August 2026 D23 event in Anaheim, California.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/12/shawn-levy-starfighter.jpg",
-   "ts": 1796060375.7180455,
-   "msg": 787
-  },
-  "eaded063cfe7": {
-   "url": "https://www.polygon.com/game-awards-2026-goty-players-voice-nominees-round-1-announced/",
-   "source": "Polygon",
-   "title": "The Game Awards Announces Official Fan-Voted 2026 GOTY Nominees",
-   "summary": "The Game Awards has revealed all 30 nominees for the first round of fan-voted Players’ Voice GOTY",
-   "content": "The critics have spoken, and the nominees for the 2026 Game Awards are set , with Grand Theft Auto 6 garnering the most nominations. The event isn't over yet, however, as there is one category that fans alone will decide — Players' Voice. The 100% fan-voted award is a chance for people to make up for the many perceived snubs in the other categories this year . Now we know what games will be in competition for the Players' Voice award.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/19487157/bg_primary_hero_desktop.jpg",
-   "ts": 1796060377.4846022,
-   "msg": 788
-  },
   "b7425aa682b5": {
    "url": "https://www.eurogamer.net/arc-raiders-pve-returns-permanent-map",
    "source": "Eurogamer",
@@ -9518,7 +9523,57 @@
    "image": "https://www.videogameschronicle.com/files/2024/12/doom-the-dark-ages-pic1.jpg",
    "ts": 1796647646.9109955,
    "msg": 1121
+  },
+  "3ab349f49f79": {
+   "url": "https://www.gematsu.com/2026/12/inazuma-eleven-victory-road-content-packed-demo-launches-december-14",
+   "source": "Gematsu",
+   "title": "Inazuma Eleven: Victory Road ‘Content-Packed Demo’ launches December 14",
+   "summary": "LEVEL-5 will release a “content-packed demo” for soccer RPG Inazuma Eleven: Victory Road on December …",
+   "content": "LEVEL-5 will release a “content-packed demo” for soccer RPG Inazuma Eleven: Victory Road on December … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Inazuma-Eleven-Demo_12-07-26.jpg",
+   "ts": 1796652743.8175838,
+   "msg": 1122
+  },
+  "fc1835c25d3b": {
+   "url": "https://www.gematsu.com/2026/12/duskfade-free-dlc-coliseum-now-available-for-pc-coming-soon-for-consoles",
+   "source": "Gematsu",
+   "title": "Duskfade free DLC ‘Coliseum’ now available for PC, coming soon for consoles",
+   "summary": "Publisher Fireshine Games and developer Weird Beluga Studio have released the free downloadable content “Coliseum” …",
+   "content": "Publisher Fireshine Games and developer Weird Beluga Studio have released the free downloadable content “Coliseum” … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Duskfade-DLC_12-07-26.jpg",
+   "ts": 1796652745.3508446,
+   "msg": 1123
+  },
+  "177786570cb8": {
+   "url": "https://www.gamesradar.com/games/persona/persona-1-and-2-remakes-would-be-difficult-but-still-possible-atlus-lead-says/",
+   "source": "GamesRadar",
+   "title": "Persona 1 and 2 remakes would be difficult but still possible, Atlus lead says",
+   "summary": "Only a handful of devs who worked on those original three games are still at Atlus",
+   "content": "null Persona series producer Kazuhisa Wada has been asked about remaking Persona 1 and 2 once again, and says that Atlus is looking into it. Speaking to This is Game (via Persona Central ), Wada explains that the original Persona games are still important to those at Atlus, but with that in mind, it makes the prospect of remaking them even more difficult. He explains that a lot of the staff who worked on the original of Persona 3 and subsequent entries are still at the company, while there are only a handful of staff remaining who worked on the PlayStation entries, which naturally makes remaking the three games a bit tougher. And while the last time he was asked, Wada said that the remakes will \"probably eventually\" happen , this time around he says that it's being looked into – saying Atlus is reviewing it internally. He notes that a remake of Persona, Persona 2 Innocent Sin, and Persona 2 Eternal Punishment would have to be a remake that fans of the originals would accept. He also explains that Persona changed substantially with Persona 3 onwards, but reckons that the team could pull it off. Granted, there's nowhere else Atlus really can go as far as remakes are concerned. Persona 3 and 4 will both have been remade in about two months' time, and as much as it loves to milk Persona 5, I can't say I see a remake of that one happening any time soon. At this point I'd take re-releases of the originals, or at the very least a consistent way to play the Persona 2 duology given that only Eternal Punishment released in English on PS1, and only Innocent Sin released in English on PSP. Persona 6 boss says the 10-year wait for the JRPG is a good thing – but that doesn't mean Atlus wants to see another gap like it.",
+   "image": "https://cdn.mos.cms.futurecdn.net/rLCBbeHCqe38QvWukoWwca-1920-80.jpg",
+   "ts": 1796652746.9176474,
+   "msg": 1124
+  },
+  "939c472e9561": {
+   "url": "https://insider-gaming.com/pubg-mobile-global-championship-2026-grand-finals-team-lists-set/",
+   "source": "Insider Gaming",
+   "title": "PUBG Mobile Global Championship & PGC 2026 Grand Finals Team Lists Set",
+   "summary": "The team lists are set for the PUBG Global Championship and PUBG Mobile Global Championship from December 11-13. The post PUBG Mobile Global Championship & PGC 2026 Grand Finals Team Lists Set appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1796652749.1575642,
+   "msg": 1125
+  },
+  "da63ea61bddd": {
+   "url": "https://insider-gaming.com/insider-gaming-dayone/",
+   "source": "Insider Gaming",
+   "title": "Insider Gaming Makes Strategic Investment in DayOne",
+   "summary": "Insider Gaming has made a strategic investment in DayOne to secure its future and kick-start a long-term collaboration between the two businesses. The post Insider Gaming Makes Strategic Investment in DayOne appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1796652876.2104201,
+   "msg": 1126
   }
  },
- "updated_at": "2026-12-07T12:51:33Z"
+ "updated_at": "2026-12-07T14:18:32Z"
 }
