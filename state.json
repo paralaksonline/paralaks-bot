@@ -1217,7 +1217,19 @@
   "01558a3f1449": 1796641223.4729807,
   "7cf00475128c": 1796641223.4730546,
   "4b95dbcb56df": 1796641225.2615733,
-  "368acd1ccc2d": 1796641226.9370902
+  "368acd1ccc2d": 1796641226.9370902,
+  "5f624030eabf": 1796644121.7111006,
+  "4afb5e3178e6": 1796644121.7111006,
+  "93522ceaf141": 1796644121.7111006,
+  "b5667163aa2d": 1796644121.7111006,
+  "52689dcfa9fe": 1796644121.7111006,
+  "33c75f154819": 1796644231.6367993,
+  "7be2a8645fed": 1796644233.612915,
+  "26aad57ac5d8": 1796644235.366651,
+  "30bbaf228ea8": 1796644235.366727,
+  "f8379d7aed8f": 1796644237.06131,
+  "cc3ecdbfad2e": 1796644238.7513309,
+  "f7e9c24174d7": 1796644238.7514021
  },
  "sent": [
   {
@@ -6394,59 +6406,54 @@
    "game": "Marvel Rivals",
    "event": "marvel rivals season 11 5 release date and hero",
    "msg": 1110
+  },
+  {
+   "id": "33c75f154819",
+   "ts": 1796644232.4128077,
+   "source": "Insider Gaming",
+   "title": "Barca, Galatasaray, and Shopify Rebellion Black Among VCT Kickoff Qualifiers as Nongshim Miss Out",
+   "game": "Valorant",
+   "event": "vct kickoff qualifiers completed",
+   "msg": 1111
+  },
+  {
+   "id": "7be2a8645fed",
+   "ts": 1796644234.1665442,
+   "source": "VGC",
+   "title": "Power Rangers: Battle for the Grid is being delisted at short notice, will go offline later this month",
+   "game": "Power Rangers: Battle for the Grid",
+   "event": "power rangers battle for the grid delisting announcement",
+   "msg": 1112
+  },
+  {
+   "id": "30bbaf228ea8",
+   "ts": 1796644235.8612125,
+   "source": "Eurogamer",
+   "title": "No, the next Mortal Kombat game isn't another reboot, confirms NetherRealm boss Ed Boon",
+   "game": "Mortal Kombat",
+   "event": "next mortal kombat game won't be reboot",
+   "msg": 1113
+  },
+  {
+   "id": "f8379d7aed8f",
+   "ts": 1796644237.551244,
+   "source": "Eurogamer",
+   "title": "Bethesda flies terminally ill Elder Scrolls fan to play in-development version of The Elder Scrolls 6: Sentinel",
+   "game": "The Elder Scrolls VI",
+   "event": "bethesda lets terminally ill fan play elder scrolls 6",
+   "msg": 1114
+  },
+  {
+   "id": "f7e9c24174d7",
+   "ts": 1796644239.2402506,
+   "source": "Eurogamer",
+   "title": "PlayStation 5 console stock is seemingly so low that Sony is currently taking pre-orders on refurbished consoles",
+   "game": "",
+   "event": "ps5 console stock shortage refurbished preorders",
+   "msg": 1115
   }
  ],
  "pending": {
-  "fb7a9e9582e3": {
-   "url": "https://www.eurogamer.net/stranger-than-heaven-unusual-controls-rgg-studio-explantion",
-   "source": "Eurogamer",
-   "title": "Stranger Than Heaven boss says the game's controversial fighting controls are \"common sense\", despite how unusual they are",
-   "summary": "Stranger Than Heaven, the next game from Yakuza and Like a Dragon developer RGG Studio, has a particularly unusual control set-up for its brawling - here, individual limbs are mapped to a controller's shoulder buttons - and executive director Masayoshi Yokoyama has explained why. Read more",
-   "content": "",
-   "image": "https://assetsio.gnwcdn.com/Stranger-Than-Heaven-Preview-3.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "ts": 1796053104.6501899,
-   "msg": 773
-  },
-  "b98fd9eacd45": {
-   "url": "https://www.ign.com/articles/dragon-quest-monsters-the-withered-world-review",
-   "source": "IGN",
-   "title": "Dragon Quest Monsters: The Withered World Review",
-   "summary": "Dragon Quest Monsters: The Withered World's story leaves much to be desired, but its deep and customizable monster-wrangling system and rewarding fights means it's ultimately a compelling monster tamer.",
-   "content": "In the early days of the monster-taming craze of the '90s, I watched what felt like every company around try its hand at the formula to get their slice of the pie. Square Enix, or just Enix at the time, merged the world of its already popular Dragon Quest/Warrior RPG series with monster taming through its Dragon Quest Monsters spin-offs. Now, more than 25 years after that original Game Boy Color game, the series continues with Dragon Quest Monsters: The Withered World, and it has sunk its slimy, smiley claws deep into me. Even with its odd rough bits here and there, it delivers a level of customization and tweaking for your squad of monsters rarely seen, making it stand out among its peers. In The Withered World, you play as either Bianca or Nera, young girls who arrive in a strange world after a mysterious bridge of light appears in their rooms, with both seeking a magical cure that will help their ailing fathers. For longtime fans of the RPG series, these two should be familiar, as both of them (and Nera’s sister Debora, who tags along) are heroines in Dragon Quest V. Here, though, they are rambunctious youngsters just trying to save their dads and, in the process, the foreign world they find themselves in. At the start, you are able to pick who you begin playing as, with both having slight differences. Bianca favors Dragon, Beast, and Undead monsters and occasionally helps heal or buff the strength of your party, while Nera prefers Slimes, Nature, and Material monsters and helps revive or restore MP to the party. You eventually can switch between the two, but even by the end of the game, I could barely tell what benefits their favored monsters really gave you. The story of The Withered World was the weakest and most underwhelming aspect, however. After a quick quiz to determine your starting monster, you're employed by the king to handle the menacing dark crystals that have tainted the world's monsters and inhabitants. Turns out the best person for the job happens to be children who recently gained the power to tame—or wrangle, in this case—wild monsters. Who needs armed soldiers when you have a couple of girls with smiley blue monsters? Over the course of the next 25-ish hours, you discover more about the two guardians of this world, the Archangels—err, I mean “ArchEAGLES”—Lucifus and Michelos, one of whom has been corrupted (I’ll let you guess who.) The story flow is largely repetitive – you go through a new land, with a dungeon at the end you need to fight through, a boss to defeat, and then the next tier of Monster Arena to complete before being granted access to the next area. Rinse and repeat without much deviation in formula. The end result isn’t particularly notable either, with some questions—such as the nature of the corrupting force—left unanswered. Occasionally, a special Joint Battle will occur, a new type of battle in The Withered World that brings multiple teams of monsters together to take on a giant monster. These spiced things up but were woefully uncommon and underutilized. The story of The Withered World was the weakest and most underwhelming aspect. The oddly biblical aspects are starkly contrasted by the tone of the people you meet and enemies you face. You have grannies who run a fan club using terms like “stan” and phrases like “I can’t even,” or an influencer type who needs your help clearing meteocite at the “best selfie backdrop” in the fruit-and-vegetable-themed Lushland, with its boss who calls you “mid.” The Monsters spin-offs have always taken a few more liberties than the mainline games – heck, Dragon Quest Monsters: Joker on Nintendo DS had you get around to the various islands riding a jet ski, but I think contemporary phrases and dialogue clash in a way that's rather cringeworthy. All of this, though, plays second slime to the real stars of Dragon Quest Monsters: The Withered World – its monsters and raising them. For those who may not be familiar with the Dragon Quest Monster series, your",
-   "image": "https://assets-prd.ignimgs.com/2026/11/27/dragon-quest-monsters-the-withered-world-blogroll-1795755438093.jpg",
-   "ts": 1796053106.3377798,
-   "msg": 774
-  },
-  "07d38ec2c3a3": {
-   "url": "https://www.polygon.com/fortnite-infinite-season-1-announcement-reveal/",
-   "source": "Polygon",
-   "title": "Fortnite Infinite Officially Announced with Massive Changes Teased",
-   "summary": "Epic Games has officially announced Fortnite Infinite, a new beginning for the Battle Royale.",
-   "content": "Fortnite Chapter 7 comes to an end with the Out of Time live event on Saturday . The Mega Chest will open, and Captain X's identity will be revealed, thus concluding the Fortnite Treasure Hunters storyline. Epic Games has been teasing Out of Time as the biggest event in history, and now it's clear. This isn't just a new chapter that's coming; it's a whole different game: Fortnite Infinite .",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/fortnite-infinite.jpg",
-   "ts": 1796053108.0947504,
-   "msg": 775
-  },
-  "88643315c6cc": {
-   "url": "https://www.polygon.com/pokemon-winds-waves-starters-new-look-evergreen-music-video/",
-   "source": "Polygon",
-   "title": "Pokémon Winds and Waves Officially Reveals New Look at Gen 10 Starters",
-   "summary": "The new Pokémon music video \"Evergreen\" shared a new look at Winds and Wave starters, who will debut in generation 10 next year.",
-   "content": "The Pokémon Company released a new music video called \"Evergreen\" by the band Official Hige Dandism on Monday, the culmination of a countdown that began in October. The music video is heartwarming and the song a bop, but, more importantly, it ends with a new look at the starters for next year's Pokémon Winds and Waves . Their cuteness knows no bounds.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/pokemon-winds-and-waves.png",
-   "ts": 1796053299.5831645,
-   "msg": 776
-  },
-  "92ef032b12c1": {
-   "url": "https://www.videogameschronicle.com/guide/gta-6-randys-wish-list-car-locations/",
-   "source": "VGC",
-   "title": "GTA 6: All Randy’s Wish List car locations",
-   "summary": "Where to find every car on Randy's Wish List in Grand Theft Auto 6",
-   "content": "Where to find every car on Randy's Wish List in Grand Theft Auto 6… Source",
-   "image": "https://www.videogameschronicle.com/files/2026/11/Grand-Theft-Auto-VI_20261130123325.jpg",
-   "ts": 1796056586.0182424,
-   "msg": 777
-  },
   "54ebcd503732": {
    "url": "https://www.gematsu.com/2026/11/devolver-direct-volvys-game-factory-set-for-december-3",
    "source": "Gematsu",
@@ -9396,7 +9403,57 @@
    "image": null,
    "ts": 1796641227.5046108,
    "msg": 1110
+  },
+  "33c75f154819": {
+   "url": "https://insider-gaming.com/barca-galatasaray-and-shopify-rebellion-black-among-vct-kickoff-qualifiers-as-nongshim-miss-out/",
+   "source": "Insider Gaming",
+   "title": "Barca, Galatasaray, and Shopify Rebellion Black Among VCT Kickoff Qualifiers as Nongshim Miss Out",
+   "summary": "Seven rosters have made it through the VCT 2027 Kickoff qualifiers across Valorant's international regions. The post Barca, Galatasaray, and Shopify Rebellion Black Among VCT Kickoff Qualifiers as Nongshim Miss Out appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1796644232.412812,
+   "msg": 1111
+  },
+  "7be2a8645fed": {
+   "url": "https://www.videogameschronicle.com/news/power-rangers-battle-for-the-grid-is-being-delisted-at-short-notice-will-go-offline-later-this-month/",
+   "source": "VGC",
+   "title": "Power Rangers: Battle for the Grid is being delisted at short notice, will go offline later this month",
+   "summary": "The game was supposed to be delisted at the weekend, but is still up for now",
+   "content": "The game was supposed to be delisted at the weekend, but is still up for now… Source",
+   "image": "https://www.videogameschronicle.com/files/2026/12/power-ranges-battle-for-the-grid.jpg",
+   "ts": 1796644234.1665485,
+   "msg": 1112
+  },
+  "30bbaf228ea8": {
+   "url": "https://www.eurogamer.net/next-mortal-kombat-game-netherrealm-ed-boon-not-a-reboot",
+   "source": "Eurogamer",
+   "title": "No, the next Mortal Kombat game isn't another reboot, confirms NetherRealm boss Ed Boon",
+   "summary": "It's been a few years since we've had a new Mortal Kombat game from developer NetherRealm, leading fans of the fighting series to speculate about what's next - another reboot? Apparently not. Read more",
+   "content": "",
+   "image": "https://assetsio.gnwcdn.com/mortal-kombat-1-trailer-crop.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "ts": 1796644235.8612158,
+   "msg": 1113
+  },
+  "f8379d7aed8f": {
+   "url": "https://www.eurogamer.net/bethesda-terminally-ill-fan-tes-6-elder-scrolls-sentinel",
+   "source": "Eurogamer",
+   "title": "Bethesda flies terminally ill Elder Scrolls fan to play in-development version of The Elder Scrolls 6: Sentinel",
+   "summary": "Bethesda appears to have flown a terminally ill fan of The Elder Scrolls series to its studio to play an in-development version of TES 6 Sentinel, making them possibly the first person outside of the company to have done so. This is following a heavily upvoted Reddit post which revealed the fan may not see the game's full release. Read more",
+   "content": "",
+   "image": "https://assetsio.gnwcdn.com/es-6-header.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "ts": 1796644237.5512476,
+   "msg": 1114
+  },
+  "f7e9c24174d7": {
+   "url": "https://www.eurogamer.net/playstation-5-refurbished-pre-orders-sony-direct-store",
+   "source": "Eurogamer",
+   "title": "PlayStation 5 console stock is seemingly so low that Sony is currently taking pre-orders on refurbished consoles",
+   "summary": "In what's no doubt a sign of the time, Sony has seemingly run out of PlayStation 5 consoles to sell - new ones that is. The company's own, official Direct hardware store has all new consoles listed simply as 'currently unavailable'. Read more",
+   "content": "",
+   "image": "https://assetsio.gnwcdn.com/refurb-ps5.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "ts": 1796644239.2402549,
+   "msg": 1115
   }
  },
- "updated_at": "2026-12-07T11:04:23Z"
+ "updated_at": "2026-12-07T11:54:48Z"
 }
