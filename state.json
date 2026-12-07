@@ -1197,7 +1197,13 @@
   "cd5a202ac227": 1796608681.8048174,
   "9995d25105ed": 1796612165.4070792,
   "bf26124ca54f": 1796612165.4071107,
-  "e54373b8d5e4": 1796612165.4071174
+  "e54373b8d5e4": 1796612165.4071174,
+  "134aa765d319": 1796615806.1982746,
+  "5b06f4daacad": 1796615806.1982746,
+  "c04109daa1f0": 1796615806.1982746,
+  "54e618af59de": 1796615806.1982746,
+  "1e386c32a5ee": 1796615806.1982746,
+  "641a57a52abe": 1796615902.4185636
  },
  "sent": [
   {
@@ -6302,19 +6308,18 @@
    "game": "Arkham Horror",
    "event": "arkham horror digital edition announced",
    "msg": 1102
+  },
+  {
+   "id": "641a57a52abe",
+   "ts": 1796615902.8982232,
+   "source": "Gematsu",
+   "title": "Grasshopper Manufacture trademarks Remote Control Dandy in Japan",
+   "game": "Remote Control Dandy",
+   "event": "grasshopper manufacture trademarks remote control dandy",
+   "msg": 1103
   }
  ],
  "pending": {
-  "30f84ef22731": {
-   "url": "https://www.ign.com/articles/vikings-vs-falcons-nfl-game-gta-6-graphic",
-   "source": "IGN",
-   "title": "Unofficial Lucia Pops Up in Vikings vs Falcons NFL Game, as GTA 6 Mania Permeates Popular Culture",
-   "summary": "Yesterday, the Minnesota Vikings took on the Atlanta Falcons in an NFL game that saw the Vikings secure a 28-14 win. But GTA 6 players noticed something strange as the winning team tried to hype up the audience: a surprise appearance from a very unofficial Lucia.",
-   "content": "Yesterday, the Minnesota Vikings took on the Atlanta Falcons in an NFL game that saw the Vikings secure a 28-14 win. But GTA 6 players noticed something strange as the winning team tried to hype up the audience. As reported by NFL podcaster and writer Jason Harmon on X / Twitter, the Vikings’ graphics team displayed a decibel counter some way into the game, prompting fans to make as much noise as possible. The motivation? Keeping GTA 6’s Lucia happy. @JasonHarmonNFL @bizz_785 I actually couldn’t believe what I was seeing https://t.co/ehMzRwM1Ap — WyDawg🧻 (@DaddyWyDawg) November 29, 2026 With a copy of the mission card in GTA 6, the graphic asked fans to “make a ton of noise,” with a picture of Lucia as her in-game icon next to it. Below that was a love heart with a note: \"Lucia will appreciate this.\" Warning! Spoilers for GTA 6 follow. Early on in GTA 6, players are tasked with getting the house ready for Lucia as she leaves prison. You get a range of optional objectives, such as buying flowers and fixing up the house, and the game tells you Lucia will appreciate your efforts, with the same heart icon displayed in-game. In the bottom of the card in the NFL game, the message said: “Scream as loud as you can & make a ton of noise. The Falcons will not appreciate this.” While it’s obviously just a bit of fun, fans realized on closer inspection that the graphic was likely made with AI. “That ain’t our baddie,” said one X / Twitter poster who zoomed in on the Lucia icon. “That’s Sucia.” “Vikings need to work on their Lucia a bit,” said one fan . “Imagine being hammered at the game today after a week of playing this game nonstop and seeing this lmao,” said another fan . @JasonHarmonNFL That ain’t our baddie That’s Sucia https://t.co/5gFHdNLUjF — Kaydom & Kaydas (@Metanoiz) November 29, 2026 Just getting started in GTA 6 or wondering what to do next? Check out the Official Grand Theft Auto 6 guide right here on IGN. If you're still getting your bearings, discover GTA's new systems with the Beginner's Guide - 67 Tips and Tricks , or get all the details on the first chapters with the Chapter 1 Guide and Tips , Chapter 2 Guide and Tips , and Chapter 3 Guide and Tips . If you're already driving all around Leonida and want to know everything there is to find and do, see the Leonida interactive map .",
-   "image": "https://assets-prd.ignimgs.com/2026/11/26/gtavi-38-1795726955205.jpg",
-   "ts": 1796048759.5669312,
-   "msg": 765
-  },
   "ae3897f57f82": {
    "url": "https://www.ign.com/articles/bioware-blog-shut-down-fans-save",
    "source": "IGN",
@@ -9304,7 +9309,17 @@
    "image": "https://cdn.mos.cms.futurecdn.net/4KwAaLtU2NfV6UySFU8eLf-1920-80.jpg",
    "ts": 1796608682.139555,
    "msg": 1102
+  },
+  "641a57a52abe": {
+   "url": "https://www.gematsu.com/2026/12/grasshopper-manufacture-trademarks-remote-control-dandy-in-japan",
+   "source": "Gematsu",
+   "title": "Grasshopper Manufacture trademarks Remote Control Dandy in Japan",
+   "summary": "Grasshopper Manufacture filed a trademark for “Remote Control Dandy” on November 26 in Japan, which …",
+   "content": "Grasshopper Manufacture filed a trademark for “Remote Control Dandy” on November 26 in Japan, which … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/RCD-Trademark_12-06-26.jpg",
+   "ts": 1796615902.8982286,
+   "msg": 1103
   }
  },
- "updated_at": "2026-12-07T03:00:00Z"
+ "updated_at": "2026-12-07T04:02:18Z"
 }
