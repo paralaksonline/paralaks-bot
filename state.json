@@ -1,5 +1,5 @@
 {
- "telegram_offset": 990434160,
+ "telegram_offset": 990434161,
  "seen": {
   "4d088d3cc7ff": 1795460673.37676,
   "52aa77fab725": 1795460673.37676,
@@ -1283,7 +1283,27 @@
   "cca6b1aa4abf": 1796664957.3308234,
   "74640a4929cb": 1796664958.8609617,
   "6b1a845057e7": 1796664960.5180357,
-  "ae2d2665c0ae": 1796664962.3101451
+  "ae2d2665c0ae": 1796664962.3101451,
+  "63eaf635b0c6": 1796668424.9239132,
+  "62541303263b": 1796668424.9239132,
+  "1609b90b4c4e": 1796668424.9239132,
+  "3b29f2feec09": 1796668424.9239132,
+  "8e974f6daf51": 1796668482.141656,
+  "b85bbad9bf39": 1796668483.8638859,
+  "acb3e9853b5e": 1796668485.5511177,
+  "239df89b32b6": 1796668487.2924812,
+  "b9f9df2d0a2d": 1796668488.9736292,
+  "9d97d2669364": 1796668488.9736972,
+  "814d45d943e0": 1796668490.6755266,
+  "ec290638b445": 1796668492.3922968,
+  "0b506b905688": 1796668582.3381922,
+  "a7d5595bb157": 1796668584.0559187,
+  "37650e9678d9": 1796668584.0559883,
+  "b357b5371c5b": 1796668585.735994,
+  "87a516538dfd": 1796668587.45011,
+  "c28c5032b676": 1796668589.1449125,
+  "d7b7d618a9db": 1796668589.1449735,
+  "0a0e3476e77f": 1796668589.1449826
  },
  "sent": [
   {
@@ -6721,129 +6741,117 @@
    "game": "",
    "event": "the game awards players voice final nominees announced",
    "msg": 1145
+  },
+  {
+   "id": "8e974f6daf51",
+   "ts": 1796668482.663755,
+   "source": "Gematsu",
+   "title": "Nitro Kid coming to PS5, Xbox Series, and Switch on January 19, 2027",
+   "game": "Nitro Kid",
+   "event": "nitro kid coming to consoles on january 19 2027",
+   "msg": 1146
+  },
+  {
+   "id": "b85bbad9bf39",
+   "ts": 1796668484.3510003,
+   "source": "GamesRadar",
+   "title": "Square Enix's latest Dragon Quest spin-off hits the series' second-highest Steam player peak",
+   "game": "Dragon Quest Monsters: The Withered World",
+   "event": "dragon quest spin off hits second highest steam peak",
+   "msg": 1147
+  },
+  {
+   "id": "acb3e9853b5e",
+   "ts": 1796668486.0923605,
+   "source": "GamesRadar",
+   "title": "Marvel's Iron Man Steam AI disclosure suggests EA doesn't know if or where it used AI",
+   "game": "Marvel's Iron Man",
+   "event": "marvels iron man steam ai disclosure sparks debate",
+   "msg": 1148
+  },
+  {
+   "id": "239df89b32b6",
+   "ts": 1796668487.7735462,
+   "source": "Gematsu",
+   "title": "Valor Mortis ‘New Game+’ update launches December 10",
+   "game": "Valor Mortis",
+   "event": "valor mortis new game plus update launches december 10",
+   "msg": 1149
+  },
+  {
+   "id": "9d97d2669364",
+   "ts": 1796668489.4754014,
+   "source": "Polygon",
+   "title": "Nintendo’s Most Neglected Game of 2026 Just Became a Must-Play",
+   "game": "Pictonico!",
+   "event": "nintendos pictonico gets fresh update",
+   "msg": 1150
+  },
+  {
+   "id": "814d45d943e0",
+   "ts": 1796668491.1921785,
+   "source": "Eurogamer",
+   "title": "No BlizzCon in 2027, Blizzard reveals, presumably because it announced Diablo 5 and StarCraft and everything else this year",
+   "game": "",
+   "event": "blizzard reveals there will be no blizzcon in 2027",
+   "msg": 1151
+  },
+  {
+   "id": "ec290638b445",
+   "ts": 1796668492.8789432,
+   "source": "GamesRadar",
+   "title": "Mass Effect 3 veterans: \"We underestimated how attached people would become to the characters\"",
+   "game": "Mass Effect 3",
+   "event": "mass effect veterans underestimated character attachment",
+   "msg": 1152
+  },
+  {
+   "id": "0b506b905688",
+   "ts": 1796668582.8557851,
+   "source": "GamesRadar",
+   "title": "BlizzCon 2028 dates confirmed as Blizzard sets stage for more Diablo 5 and World of Warcraft news",
+   "game": "",
+   "event": "blizzcon 2028 dates confirmed by blizzard",
+   "msg": 1153
+  },
+  {
+   "id": "37650e9678d9",
+   "ts": 1796668584.535887,
+   "source": "Polygon",
+   "title": "Where to get tree sap in Petit Planet",
+   "game": "Petit Planet",
+   "event": "petit planet tree sap gathering guide",
+   "msg": 1154
+  },
+  {
+   "id": "b357b5371c5b",
+   "ts": 1796668586.2499754,
+   "source": "Gematsu",
+   "title": "Starfinder: Afterlight launches in Early Access on January 21, 2027",
+   "game": "Starfinder: Afterlight",
+   "event": "starfinder afterlight early access release date January 2027",
+   "msg": 1155
+  },
+  {
+   "id": "87a516538dfd",
+   "ts": 1796668587.9447825,
+   "source": "Polygon",
+   "title": "All meditation spot locations in GTA 6",
+   "game": "Grand Theft Auto 6",
+   "event": "gta 6 all meditation spot locations guide",
+   "msg": 1156
+  },
+  {
+   "id": "0a0e3476e77f",
+   "ts": 1796668589.7217464,
+   "source": "Polygon",
+   "title": "Wizard of the Coast Officially Have the Wrong Idea About Baldur's Gate 3, and Here's Why",
+   "game": "Baldur's Gate 3",
+   "event": "wizard of the coast opinion on baldur's gate 3",
+   "msg": 1157
   }
  ],
  "pending": {
-  "9098354dea47": {
-   "url": "https://www.eurogamer.net/world-of-warcraft-boss-blizzard-legacy-games-starcraft-diablo",
-   "source": "Eurogamer",
-   "title": "World of Warcraft boss is now in charge of Blizzard's legacy games, including Starcraft and Diablo: \"I'm assembling a team\"",
-   "summary": "Some behind-the-scenes reshuffling will affect World of Warcraft's internal leadership. Long-time game director Ion Hazzikostas is WoW's new executive producer, taking over for Holly Longdale, who's now in charge of \"assembling a team\" dedicated to Blizzard's legacy games. Read more",
-   "content": "",
-   "image": "https://assetsio.gnwcdn.com/starcraft-2030-blizzard-dan-hay.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "ts": 1796081738.9964812,
-   "msg": 801
-  },
-  "9d07eb37fae2": {
-   "url": "https://www.polygon.com/pokemon-go-armored-mewtwo-clone-special-raid-day-december-2026/",
-   "source": "Polygon",
-   "title": "Pokémon Go Officially Returns 4 Pokémon Missing Since 2019",
-   "summary": "Clone Pokémon and Armored Mewtwo make their long-awaited return to Pokémon Go in December 2026 during a special raid day event.",
-   "content": "For the past seven years, a handful of Pokémon have remained elusive to many Pokémon Go players: Armored Mewtwo and a quartet of Clone Pokémon. That group of rare pocket monsters is finally returning to the mobile gotta-catch-'em-all game, developer Scopely Explore announced Monday, during a special raid day in December.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/13050321/pikachu_review_lead.jpg",
-   "ts": 1796081740.7654982,
-   "msg": 802
-  },
-  "010aaf5f46ff": {
-   "url": "https://www.ign.com/articles/select-star-wars-eclipse-developers-laid-off-following-planned-quantic-dream-redundancies",
-   "source": "IGN",
-   "title": "Select Star Wars Eclipse Developers Laid Off Following Planned Quantic Dream Redundancies",
-   "summary": "The team behind Star Wars Eclipse has lost some staff following planned job redundancies at Quantic Dream.",
-   "content": "The team behind Star Wars Eclipse has lost some staff following planned job redundancies at Quantic Dream. Last week, the lead VFX supervisor on Star Wars Eclipse, Florent Ducasse, shared on LinkedIn that his role was cut, with his last day being December 1. He has been with the studio since the beginning of 2022, meaning he's worked on the project since its earliest days. However, Ducasse isn't the only person on the Star Wars Eclipse team to have lost their job; speaking with Bespin Bulletin , French game union STJV noted that others will follow in the weeks to come, with some expected to stay on until January. These layoffs were part of planned job cuts and aren't necessarily \"new,\" but they do create some concern over how Star Wars Eclipse is progressing. The project was first announced in late 2021 as an ambitious new action/adventure game in the sci-fi series featuring Quantic Dream's signature branching narrative approach to storytelling. It will also be set during the franchise's High Republic era, which has only been briefly covered in The Acolyte, Star Wars Jedi: Survivor, and some novels. We haven't seen anything new on this game in five years, and although Quantic Dream has reassured fans for years that it's still happening and they have what they need to pull it off , we still know next to nothing about it. When all is said and done, roughly 100 employees will be let go from Quantic Dream. Not all of those people are working on Star Wars Eclipse, but that's still a pretty significant chunk, overall. The studio's official website says they have over 500 employees, which means this could be as much as a quarter of their staff being cut in total. Quantic Dream is best known for narrative-driven games like Heavy Rain and Detroit: Become Human, both of which were well-liked and commercially successful. However, the studio has made some poor investments since then with the now-canceled Spellcasters Chronicles . The studio has also published ill-fated games developed by other teams, such as Dustborn, which peaked on Steam with 83 players at launch. Needless to say, things have been rocky; Star Wars Eclipse could be the hit the team needs, but it's a matter of overcoming the odds and getting it out the door while also meeting fans' expectations.",
-   "image": "https://assets-prd.ignimgs.com/2026/11/30/star-wars-eclipse-droid-1796073768449.jpg",
-   "ts": 1796085337.993876,
-   "msg": 803
-  },
-  "40aa034ca694": {
-   "url": "https://www.ign.com/articles/dogs-mourn-their-dead-owners-if-players-kill-them-in-gta-6-and-fans-are-divided",
-   "source": "IGN",
-   "title": "Dogs Mourn Their Dead Owners if Players Kill Them in GTA 6, and Fans Are Divided",
-   "summary": "GTA 6 players are at odds after discovering a tear-jerking detail in the game that happens when you kill a dog’s owner.",
-   "content": "GTA 6 players are at odds after discovering a tear-jerking detail in the game that happens when you kill a dog’s owner. Rockstar has really accounted for everything, including how dogs react when you murder their owners. As verified by staff at IGN, if you kill a person walking their dog, the dog will walk over to their body and begin whining, tucking its tail and lowering its ears while sniffing the corpse before laying down beside it as if it's waiting for their owner to wake up. It’s a heartbreaking response, but it isn’t the only way dogs react to their owners getting killed or knocked out; if you get too close to your NPC victim after taking them out, their furry friend will attack you instead of grieving. This is one of many other discoveries that players are still coming across in Rockstar’s latest GTA game, which is packed to the brim full of small details. This particular one, however, is leaving players divided, with some joking that it has them “second guessing their moral decisions in a game called Grand Theft Auto.” “I'm telling myself he's just knocked out for my sanity,” one viewer commented under a clip of a player capturing the moment a dog began mourning their dead owner. “This is actually the saddest organic interaction I've seen so far, holy s**t,” another wrote . Another user shared their experience killing a dog owner that they claimed was abusive toward their pet: “I kept playing fetch with this dog so it wouldn’t alert the owner… and then I killed the owner and the dog was SO SAD. What’s crazy is that the owner was abusive, but the dog still loved her.” 🚨 Player mata um NPC que passeava com seu cachorro em GTA VI e fica impressionado com a reação do cão https://t.co/SEgqjutpuT — Zeca (@tmr6dlr) November 28, 2026 DOGS MOURN THEIR OWNER IN GTA 6😭??? https://t.co/2j7mGYEOft — 𝗱𝗮𝗻𝗻𝘆🫧💚 (@beyoncegarden) November 28, 2026 As previously mentioned, GTA 6 is chock-full of little things like this that make its world feel truly alive. For instance, its animators created three separate animations for every item interaction in the game, depending on whether or not a player isn’t holding anything, has their left hand full, or their right hand full. No expense was spared for this game, and it shows in moments like these… even if they’re a bit sad. Speaking of animals in GTA 6, you can read our full list of all the animal species in the game here, and cast your vote on whether you’re team jetski dog or police cat . Thus far, you can’t take a canine partner in crime with you on missions, but given Rockstar’s latest reveal about its future “sideways expansions” for the game, it’s possible that this could change later down the line. Just getting started in GTA 6 or wondering what to do next? Check out the Official Grand Theft Auto 6 guide right here on IGN. If you're still getting your bearings, discover GTA's new systems with the Beginner's Guide - 67 Tips and Tricks , or get all the details on the first chapters with the Chapter 1 Guide and Tips , Chapter 2 Guide and Tips , and Chapter 3 Guide and Tips . If you're already driving all around Leonida and want to know everything there is to find and do, see the Leonida interactive map .",
-   "image": "https://assets-prd.ignimgs.com/2026/11/30/gta-6-fan-survey-shows-players-would-give-up-pets-1796074878354.jpg",
-   "ts": 1796085339.6238537,
-   "msg": 804
-  },
-  "9e498a7c3a37": {
-   "url": "https://www.ign.com/articles/rockstar-plans-to-use-gta-6s-foundation-to-make-games-much-faster-compares-future-to-gtas-fast-ps2-dev-cycle",
-   "source": "IGN",
-   "title": "Rockstar Plans to Use GTA 6's Foundation to Make Games Much Faster, Compares Future to GTA's Fast PS2 Dev Cycle",
-   "summary": "Rockstar Games will use the foundation it created for GTA 6 to make games faster, even comparing its future aspirations to the fast development cycles of GTA's PS2 era.",
-   "content": "Rockstar Games will use the foundation it created for GTA 6 to make games faster, even comparing its future aspirations to the fast development cycles of GTA's PS2 era. When speaking on the Pablo Torre Finds Out podcast , Bloomberg journalist Jason Schreier was asked how long he thinks it will take before Rockstar makes another big game. He noted that he asked Rockstar this very question when he visited their studio earlier this fall, and they were surprisingly upfront. Schreier stated that Rockstar won't take another eight years making its next game, but instead will use everything it has built for GTA 6 for \"sideways expansion.\" Some might hear the word \"expansion\" and think this is in direct reference to episodic DLC content, like GTA 4 or Red Dead Redemption's Undead Nightmare. While that's totally possible and not out of the question, it seems more like the tools, ideas, and systems that gave birth to GTA 6's nuanced NPCs and world could be used to make new games. Whether that be the next Red Dead, GTA 6 expansions, GTA 7, or a brand-new IP remains to be seen, but what's even more interesting is that Rockstar compared its aspirations for the future to a different time in its history. The studio operated excessively fast during the PS2 era, releasing GTA 3, Vice City, and San Andreas in the span of four years. The studio could do this because it was able to iterate upon each game without starting from scratch. When you look at GTA 5 and Red Dead Redemption 2, they're vastly different games, and it's clear Rockstar spent a lot of time innovating and paving the way for something new. Given GTA 6 feels like a game that is 10 - 20 years ahead of every other title in the industry, it makes sense for Rockstar to iterate upon what it has already created. Not only will it make future games presumably cheaper, but it also has a lot of teams that it can spread out for smaller-scale games before returning to an all-encompassing project that requires another gargantuan leap forward. So, what's next? It's anyone's guess. Could we get GTA 6: Liberty City, which effectively serves as a spin-off of the game while telling a new story in a different location but with the same core mechanics? It certainly sounds like that's at least a possibility with Rockstar's vision of the future. Rockstar's original vision of GTA 6 also reportedly intended to allow players to fly between Florida and South America for drug-running missions, but that was scaled back. Maybe that could return in a big expansion, potentially with new characters. There will also almost certainly be an online version of GTA 6, but Rockstar hasn't said much about what that will look like. Some feared that the original version of GTA Online showed that the studio was moving beyond its story-driven roots, but GTA 6 launching without an online mode seems to spit in the face of that notion. Whether GTA 6 Online consumes everyone at Rockstar remains to be seen, but lessons appear to have been learned on how to multitask and how to not get stuck in one project at Rockstar. Just getting started in GTA 6 or wondering what to do next? Check out the Official Grand Theft Auto 6 guide right here on IGN. If you're still getting your bearings, discover GTA's new systems with the Beginner's Guide - 67 Tips and Tricks , or get all the details on the first chapters with the Chapter 1 Guide and Tips , Chapter 2 Guide and Tips , and Chapter 3 Guide and Tips . If you're already driving all around Leonida and want to know everything there is to find and do, see the Leonida interactive map .",
-   "image": "https://assets-prd.ignimgs.com/2026/11/30/gta-6-jason-fire-1796076907877.jpg",
-   "ts": 1796085341.263784,
-   "msg": 805
-  },
-  "ab552df737a9": {
-   "url": "https://www.gematsu.com/2026/11/something-is-wrong-with-the-library-launches-december-8",
-   "source": "Gematsu",
-   "title": "Something is Wrong with the Library launches December 8",
-   "summary": "Something is Wrong with the Library, a haunted book sorting simulator, will launch for PC …",
-   "content": "Something is Wrong with the Library, a haunted book sorting simulator, will launch for PC … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/11/Something-Wrong-Library_11-30-26.jpg",
-   "ts": 1796093102.4189777,
-   "msg": 806
-  },
-  "e1b2a7e8c506": {
-   "url": "https://www.ign.com/articles/la-noire-2-theories-heat-up-after-fans-dig-into-gta-6-credits",
-   "source": "IGN",
-   "title": "LA Noire 2 Theories Heat Up After Fans Dig Into GTA 6 Credits",
-   "summary": "Theories about a potential sequel to LA Noire are continuing to heat up after fans identified an interesting distinction within GTA 6's credits.",
-   "content": "Theories about a potential sequel to LA Noire are continuing to heat up after fans identified an interesting distinction within GTA 6's credits. Earlier this year, fans began to wonder what Rockstar's next game could be, and perhaps the most surprising conclusion some of them came to was that it might be a successor to LA Noire . This was partially thanks to a rumor from 2023 which retroactively gained some credibility thanks to accurate GTA 6 information. The 2011 detective game was primarily developed by an Australian studio known as Team Bondi, with the assistance of Rockstar Games, who also published the game. Sadly, Team Bondi collapsed shortly after LA Noire's release. Although there were attempts to make a really exciting spiritual successor set in Shanghai , it died early in its development. Some of the team, including creative director Brendan McNamara, went on to found a studio known as Video Games Deluxe, which was eventually acquired by Rockstar Games in early 2025. Many assumed this was a team that was being ushered in as a support studio to help with the heavy load of GTA 6. While that may be true, Reddit users noticed that the team is exclusively credited under the \"special thanks\" section of the game's credits and none of their job titles are mentioned. Other Rockstar studios aren't particularly singled out, beyond distinguishing for studio heads. This may suggest Rockstar Australia didn't have as much involvement with GTA 6, because they were working on something else. Some believe this is because they could be working on a different game. Is it an LA Noire sequel or successor, maybe set in San Francisco or New York? Who knows! Either way, it has always been a bit odd to imagine McNamara serving as a support studio head. He's a storyteller with an itch to write, and it doesn't seem like something one could accomplish by helping polish someone else's massive game. Rockstar has also said that it plans to make games faster after creating so many tools, systems, and pipelines for GTA 6. Of course, that could be for GTA 6 expansions or the online mode, but it could also be for something else. Perhaps Rockstar Australia has spent the last year and a half preparing Rockstar's next game, so the team could smoothly transition to it after GTA 6. We'll just have to wait and see. Just getting started in GTA 6 or wondering what to do next? Check out the Official Grand Theft Auto 6 guide right here on IGN. If you're still getting your bearings, discover GTA's new systems with the Beginner's Guide - 67 Tips and Tricks , or get all the details on the first chapters with the Chapter 1 Guide and Tips , Chapter 2 Guide and Tips , and Chapter 3 Guide and Tips . If you're already driving all around Leonida and want to know everything there is to find and do, see the Leonida interactive map .",
-   "image": "https://assets-prd.ignimgs.com/2026/07/07/la-noire-cover-art-1783462785433.jpg",
-   "ts": 1796093103.94338,
-   "msg": 807
-  },
-  "4c1eebbd2685": {
-   "url": "https://www.ign.com/articles/gta-6s-fashion-is-so-good-that-players-made-a-dress-up-game-using-lucias-clothing",
-   "source": "IGN",
-   "title": "GTA 6's Fashion Is So Good That Players Made a Dress Up Game Using Lucia's Clothing",
-   "summary": "GTA 6 fans are so enamored by the game’s fashion that they created an entire website cataloguing players' outfits, with one even making a dress up game based on Lucia’s clothes and hairstyles.",
-   "content": "GTA 6 fans are so enamored by the game’s fashion that they created an entire website cataloguing players' outfits, with one even making a dress up game based on Lucia’s clothes and hairstyles. GTA 6 has been humorously described as a crime-themed version of the Sims, and its wide variety of clothing, hairstyles, and accessories is partly to blame for this. Creating new coords and making matching outfits for Jason and Lucia is honestly a game all on its own; one player joked that GTA 6 is “just Lucia dress up simulator, with a hint of crime.” Players wasted no time showing off their looks on social media when Rockstar’s latest title dropped earlier this month, but one fan is taking GTA 6’s dress-up element to the next level by making an entire dress up game specifically using Lucia’s outfits, hairstyles, and more. The website is simply called Lucia’s Wardrobe , and while it was obviously vibe-coded using AI, it’s a fun little time-waster if you’re sitting around waiting for an email response. It features a good chunk of Lucia’s outfits, hairstyles, accessories, makeup, outerwear, and shoes, which you can mix and match to your heart’s content. It even has a little playlist of girlypop songs you can jam out to while you choose your favorite miniskirt and bandeau top combo. The website was a viral hit, and one user who posted about the game on Twitter/X claimed that the site reached its user limit because so many people were trying to play it at once. Luckily, this isn’t the only way to find new outfits for your GTA 6 missions; another website lets fans upload coords from their playthroughs for everyone to see, as well as share which in-game stores sell each clothing item they used. It’s called GTA 6 Fits , and it has similarly enjoyed a bit of viral fame as players scramble to create the most fire fits they can find. Even the staff here at IGN got in on the fashion frenzy; you can check out our reporters’ outfits , as well as those from the IGN community. An opinion piece from IGN writer Jess Kinghorn explains why GTA 6’s dress-up element is so important, given that police actively search for you based on a description of what you were wearing at the time of your virtual crime. It gives you a good excuse to ditch your last look and shop for a new one, and given the oodles of shops to choose from, there’s almost no way you need to repeat an outfit on your next burglary spree. Just getting started in GTA 6 or wondering what to do next? Check out the Official Grand Theft Auto 6 guide right here on IGN. If you're still getting your bearings, discover GTA's new systems with the Beginner's Guide - 67 Tips and Tricks , or get all the details on the first chapters with the Chapter 1 Guide and Tips , Chapter 2 Guide and Tips , and Chapter 3 Guide and Tips . If you're already driving all around Leonida and want to know everything there is to find and do, see the Leonida interactive map .",
-   "image": "https://assets-prd.ignimgs.com/2026/11/18/gta-6s-ultimate-edition-locks-off-exclusive-mission-and-shop-mk6v-1794994870424.jpg",
-   "ts": 1796093105.479795,
-   "msg": 808
-  },
-  "bdbcc2073057": {
-   "url": "https://www.ign.com/articles/the-legend-of-zelda-ocarina-of-time-remake-players-are-experiencing-the-sheik-reveal-for-the-first-time-and-their-reactions-are-priceless",
-   "source": "IGN",
-   "title": "The Legend of Zelda: Ocarina of Time Remake Players Are Experiencing the Sheik Reveal for the First Time, and Their Reactions Are Priceless",
-   "summary": "The Legend of Zelda: Ocarina of Time remake players who somehow went almost 30 years without having the big Sheik reveal spoiled are now seeing it for the first time, and their reactions are priceless.",
-   "content": "The Legend of Zelda: Ocarina of Time remake players who somehow went almost 30 years without having the big Sheik reveal spoiled are now seeing it for the first time, and their reactions are priceless. Warning! This article contains spoilers for The Legend of Zelda: Ocarina of Time and its Nintendo Switch 2 remake. Sheik is actually Princess Zelda in disguise. I know. Shocker. It's something most Nintendo fans first figured out when they played the original Nintendo 64 game back in 1998, or maybe even when they picked up a copy of Super Smash Bros. Melee in 2001. What was once one of the all-time great video game twists has largely become common knowledge. But after 28 years, knowledge of Sheik's true identity has been lost to time. For all of its biggest changes, the Nintendo Switch 2 remake for The Legend of Zelda: Ocarina of Time does largely stick to the plot of the original. It means the millions of players who have picked up a copy since its early November launch have relived the iconic reveal with those shiny new graphics. However, there are a few players – maybe even more than you might have guessed – who had no idea what's coming. Kotaku pointed out many of the highlights. Sheik being Zelda this ENTIRE TIME was not on my bingo card 😭😭 she was with me all alongggg https://t.co/sqF85L1VzY — EZ😁 (@therealeasyz) November 28, 2026 \"Sheik being Zelda this ENTIRE TIME was not on my bingo card,\" streamer and X/Twitter user @therealeasyz said with sobbing emojis. \"She was with me all alongggg.\" Like The Empire Strikes Back and Fight Club, it's hard not to smile when seeing someone put two and two together for the first time. Replies to the video are especially wholesome, with some asking if the streamer has ever played a Super Smash Bros. game or if they plan to play the rest of the Zelda series. \"She's so beautiful,\" one reply said . \"She's literally so badass,\" @therealeasyz said . \"I need more!!\" V-tuber Kanna Yanagi had a similar experience. The best part about their reaction, though, is that you can hear the excitement after they \"called it\" before the big reveal. \"I told you Sheik was a girl! Oh, my god, it's going to be Zelda, isn't it? Vindication!\" A genuine and honest reaction to Sheik's reveal in Ocarina of Time. (You got about 10 seconds to dodge this spoiler if you don't know.) I am genuinely impressed that she avoided getting spoiled for this for so long. 🎉 #KannaCases https://t.co/LKpaNT9lcG — Tanuki 🐾🦆 (@Anon_Tanuki) November 22, 2026 The original The Legend of Zelda: Ocarina of Time remained the highest-rated video game of all time until it was technically dethroned by GTA 6 almost two weeks ago. It and the memories it gave to its fans have lived on for decades, and now, thanks to the remake, new memories are being made, too. IGN gave The Legend of Zelda: Ocarina of Time for Switch 2 a 9/10 review . Despite changing so much about the original experience, it's clear many of Nintendo's oldest ideas still hold up in 2026. \"Two eras intertwine in the The Legend of Zelda: Ocarina of Time's remake: Nintendo skillfully melds the world and dungeon design of classic Zeldas with the movement and presentation of its more recent games, creating both a beautiful retelling of a legend and a rich adventure that stands on its own,\" we said in our review. For more, you can see how the new coat of paint has some players second-guessing some of their oldest memories . Don't forget to also check out our coverage on the unofficial PC ports running rampant online and what Nintendo can do about it . You can also read up on the biggest changes from the original 1998 game. Be sure to check out our expanding Ocarina of Time remake walkthrough for comprehensive guides on each main quest area and dungeon, plus where to get Early Heart Pieces, Early Gold Skulltulas , and Early Item Bag Expansions . If you're looking for more, don't miss our complete guides to All Pieces of Heart , All Gold Skulltulas , and All Empty Bottles . Finally, you",
-   "image": "https://assets-prd.ignimgs.com/2026/12/01/the-legend-of-zelda-ocarina-of-time-sheik-1796084002312.png",
-   "ts": 1796093107.0176945,
-   "msg": 809
-  },
-  "8deade7a9711": {
-   "url": "https://www.ign.com/articles/rockstar-games-confirms-gta-6-was-designed-with-future-updates-in-mind",
-   "source": "IGN",
-   "title": "Rockstar Games Confirms GTA 6 Was Designed With Future Updates in Mind",
-   "summary": "GTA 6 has been designed with longevity in mind, according to Rockstar Games.",
-   "content": "GTA 6 has been designed with longevity in mind, according to Rockstar Games. When speaking with Kotaku , Rockstar's VP of design, Stephen Donkin, revealed that the team built GTA 6's map in such a way that it can be expanded later if they want to. Despite that, it doesn't sound like everything was designed with a hyper-specific long-term vision, but more so to give them options later down the line. “The map has been built for the long term and with many factors in mind,” said Donkin. “So there are a few areas on the map that give us options in the future should we have a gameplay or narrative need for them.” GTA 5's map wasn't really built for this, though Rockstar found ways to expand it. The casino was arguably the most prominent example, as the building was closed for years and then turned into a thriving paradise for high rollers and gamblers. They also added an island off the coast of San Andreas, which players could visit for dance parties and heists. It doesn't seem like GTA Online was ever meant to last as long as it did, so Rockstar made do with what it had. However, that doesn't sound like as much of an issue going forward with GTA 6. As of right now, we're not quite sure what exactly Rockstar is planning for the game. Will there be story DLCs? That's still up in the air. We can likely presume there will be an online mode, though, which is where the bulk of these future expansions may lie. It's also not entirely clear which areas Donkin is referring to, as Leonida is already remarkably dense. Either way, it's great to hear the studio is implementing some forward thinking after a decade of focusing on singular projects and trying to sustain others. Rockstar has also said that it plans to develop games much faster going forward , partially thanks to all of the work that it did on GTA 6. The studio seems to be largely uninterested in spending nearly a decade on one game again, so you can expect more content, though maybe without it feeling like a significant leap forward like Rockstar's last two titles. Just getting started in GTA 6 or wondering what to do next? Check out the Official Grand Theft Auto 6 guide right here on IGN. If you're still getting your bearings, discover GTA's new systems with the Beginner's Guide - 67 Tips and Tricks , or get all the details on the first chapters with the Chapter 1 Guide and Tips , Chapter 2 Guide and Tips , and Chapter 3 Guide and Tips . If you're already driving all around Leonida and want to know everything there is to find and do, see the Leonida interactive map .",
-   "image": "https://assets-prd.ignimgs.com/2026/12/01/gta-6-jason-m4-1796084582769.jpg",
-   "ts": 1796093108.6038482,
-   "msg": 810
-  },
-  "d2ab0d25c4a5": {
-   "url": "https://www.gematsu.com/2026/11/japanese-variety-show-style-physics-puzzle-game-pururun-pose-show-announced-for-pc",
-   "source": "Gematsu",
-   "title": "Japanese variety-show-style physics puzzle game Pururun Pose Show announced for PC",
-   "summary": "Japanese independent developer Lusory Games has announced Pururun Pose Show, a variety-show-style physics puzzle game …",
-   "content": "Japanese independent developer Lusory Games has announced Pururun Pose Show, a variety-show-style physics puzzle game … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/11/Pururun-Pose-Show-Ann_11-30-26.jpg",
-   "ts": 1796093137.1516502,
-   "msg": 811
-  },
-  "d2f81d068478": {
-   "url": "https://www.eurogamer.net/steam-next-fest-february-2027-cancelled",
-   "source": "Eurogamer",
-   "title": "Valve cancels February 2027 Steam Next Fest because it can't handle the number of game and demo submissions, but stops short of mentioning AI slop",
-   "summary": "Valve has announced that Steam Next Fest's upcoming February 2027 edition has been cancelled. Next Fests are events where game developers release demos to promote their upcoming games and solicit player feedback. Read more",
-   "content": "",
-   "image": "https://assetsio.gnwcdn.com/steam-next-fest-october-2023-logo.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "ts": 1796117605.3596995,
-   "msg": 812
-  },
   "bc6ff9912709": {
    "url": "https://www.gematsu.com/2026/12/professor-layton-to-tsukiyomi-no-kaguyahime-announced",
    "source": "Gematsu",
@@ -9723,7 +9731,117 @@
    "image": null,
    "ts": 1796664961.1100256,
    "msg": 1145
+  },
+  "8e974f6daf51": {
+   "url": "https://www.gematsu.com/2026/12/nitro-kid-coming-to-ps5-xbox-series-and-switch-on-january-19-2027",
+   "source": "Gematsu",
+   "title": "Nitro Kid coming to PS5, Xbox Series, and Switch on January 19, 2027",
+   "summary": "Publisher tinyBuild and developer Wildboy Studios will release roguelike deckbuilder Nitro Kid for PlayStation 5, …",
+   "content": "Publisher tinyBuild and developer Wildboy Studios will release roguelike deckbuilder Nitro Kid for PlayStation 5… Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/11/Nitro-Kid-Ann_12-07-26.jpg",
+   "ts": 1796668482.6637623,
+   "msg": 1146
+  },
+  "b85bbad9bf39": {
+   "url": "https://www.gamesradar.com/games/jrpg/square-enixs-latest-dragon-quest-spin-off-hits-the-series-second-highest-steam-player-peak-but-struggles-with-mixed-reviews-over-greedy-dlc-and-short-content/",
+   "source": "GamesRadar",
+   "title": "Square Enix's latest Dragon Quest spin-off hits the series' second-highest Steam player peak",
+   "summary": "Dragon Quest Monsters: The Withered World is proving popular, but it's not universally loved",
+   "content": "<p>I'm GamesRadar+'s Deputy News Editor, working alongside the rest of the news team to deliver cool gaming stories that we love. After spending more hours than I can count filling The University of Sheffield's student newspaper with Pokemon and indie game content, and picking up a degree in Journalism Studies, I started my career at GAMINGbible where I worked as a journalist for over a year and a half. I then became TechRadar Gaming's news writer, where I sourced stories and wrote about all sorts of intriguing topics. In my spare time, you're sure to find me on my Nintendo Switch or PS5 playing through story-driven RPGs like Xenoblade Chronicles and Persona 5 Royal, nuzlocking old Pokemon games, or going for a Victory Royale in Fortnite.</p> Square Enix's latest Dragon Quest spin-off, Dragon Quest Monsters: The Withered World, has gotten off to a strong start on Steam, though high player numbers are being dampened by reviews complaining about pricey DLC and a lack of content. The latest entry in Square Enix's creature-collecting spin-off series launched last week across PC and consoles, and as is usually the case with new games, it reached its concurrent player peak over the weekend. Yesterday, per SteamDB , it hit 32,799 concurrent players on the platform – not the highest ever numbers for a Square Enix game, but still a solid figure that gives it the Dragon Quest series' second-highest peak on the platform. For reference, it's second to Dragon Quest 3 HD-2D Remake, which hit 45,357 concurrent players at launch . Those strong figures aren't exactly matched by the game's currently middling reviews, though. At the time of writing, 70% of the creature-collector's 458 reviews on Steam are positive, barely scraping a \"Mostly Positive\" rating. Many of the negative reviews complain about its DLC – for reference, there are already four DLC packs, which can also be bought together in a slightly cheaper $35 bundle. However, even discounted, that's a significant cost when the game itself is $60, and people aren't happy when certain quality-of-life features and extras are locked behind these packs. For example, the DLC gives you the Metallic Ring item, which can be used to \"turn all the enemies in the area into metal monsters or hunter mechs.\" This is an enormous boon for fast EXP grinding. Meanwhile, the Mega Mole Hole DLC adds special dungeons which make it easier to befriend specific monsters you've already obtained before, but might have trouble getting duplicates of. \"You select the ranks and families of the monsters that appear in the dungeon to increase your chances of meeting the exact ones you want,\" it's explained. As such, people aren't thrilled. \"Placing QOL behind a dlc half the price of the base game is scummy. Good game in spite of that,\" one negative review reads . \"All pay 2 win, even in casual play you will get hit by greedy transactions,\" says another . DLC complaints probably aren't helped by the fact that others are also complaining about the limited amount of content in the base game. \"Game is a bit over priced for the amount of content. No post game, it's still fun to complete the dex but I would not recommend it for 60 dollars..and i certainly would not recommend it for 95,\" one review states . In our Dragon Quest Monsters: The Withered World review , we gave the game three stars out of five, praising its charming monsters, but criticizing its grinding and \"borderline hands-off approach to battles.\" Square Enix should \"retire the Dragon Quest series\" following Dragon Ball creator Akira Toriyama's death, Chrono Trigger composer says as new mobile RPG sparks backlash.",
+   "image": "https://cdn.mos.cms.futurecdn.net/dyaLSj5oafdU6coh3c9izb-1920-80.jpg",
+   "ts": 1796668484.3510044,
+   "msg": 1147
+  },
+  "acb3e9853b5e": {
+   "url": "https://www.gamesradar.com/games/action/marvels-iron-man-steam-ai-disclosure-suggests-ea-doesnt-know-if-or-where-it-used-ai-generative-ai-may-have-been-used/",
+   "source": "GamesRadar",
+   "title": "Marvel's Iron Man Steam AI disclosure suggests EA doesn't know if or where it used AI",
+   "summary": "Thank you, EA",
+   "content": "null Marvel's Iron Man , freshly re-revealed by EA studio Motive after a four-year wait, has an AI-generated content disclosure on Steam. True to EA's playbook, it suggests AI was used in the game's development but doesn't say how. The full disclosure reads: \"Generative AI may have been used in creating pre-rendered or live-generated content for this game. All such content is the result of a human-led artistic and creative process.\" The \"live-generated\" distinction raises an eyebrow. I read through a lot of Steam pages, and therefore a lot of AI disclosures, and I can tell you that heaps of games disclosing AI use are quick to say nothing is ever generated on the fly. This is, of course, just EA's boilerplate comment on AI use. You'll find the exact same disclosure on the Steam pages for some other EA games, including EA Sports FC 27 and EA Sports Madden NFL 27. However, this disclosure isn't attached to every recent EA game. Star Wars Zero Company, from developer Bit Reactor, doesn't use or disclose any generative AI. Interestingly, EA Sports College Football 27 has a more specific AI disclosure. It spells out areas where AI was evidently used to generate content, reading: \"Dynasty and RTG Modes - Storyline content in hub screen, Design Implementation and tuning\" \"Commentary scripting support\" \"Trophy Room Support\" \"Creating more realistic play calls made by CPU teams\" Similarly, the Road Rash: 30th Anniversary Edition disclosure reads: \"AI was used to upscale the resolution and framerate of the master full-motion video source material, enhancing the full-motion cinematics for an optional enhanced viewing experience.\" All of this indicates that Marvel's Iron Man does rely on generative AI in some way, even if it's not yet clear how because EA doesn't want to talk about it. Earlier this year, EA CEO Andrew Wilson said \"almost all – like 85% – of our quality assurance [work] is done with some kind of machine learning or AI-driven algorithm,\" yet \"we hire more QA people than we ever have.\" The latest Marvel's Iron Man trailer makes a show of what can almost be called a Tony Stark sim, with suit customization playing a major part between fights with recognizable villains. The game is due in 2027. EA's new buyers reportedly hope AI can be used to cut operating costs and boost profits, just in case that $20 billion in debt wasn't already concerning enough",
+   "image": "https://cdn.mos.cms.futurecdn.net/gAif4SBQJ5Fc9xiTxeNHbC-1920-80.jpg",
+   "ts": 1796668486.0923638,
+   "msg": 1148
+  },
+  "239df89b32b6": {
+   "url": "https://www.gematsu.com/2026/12/valor-mortis-new-game-update-launches-december-10",
+   "source": "Gematsu",
+   "title": "Valor Mortis ‘New Game+’ update launches December 10",
+   "summary": "Publisher Lyrical Games and developer One More Level will release the “New Game+” update for …",
+   "content": "Publisher Lyrical Games and developer One More Level will release the “New Game+” update for … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Valor-Mortis-Update_12-07-26.jpg",
+   "ts": 1796668487.7735493,
+   "msg": 1149
+  },
+  "9d97d2669364": {
+   "url": "https://www.polygon.com/pictonico-volume-3-impressions/",
+   "source": "Polygon",
+   "title": "Nintendo’s Most Neglected Game of 2026 Just Became a Must-Play",
+   "summary": "Nintendo's Pictonico! just got a fresh update, giving the neglected mobile game the boost it needed.",
+   "content": "Nintendo has had a banger of 2026 thanks to a steady stream of top-notch Switch 2 releases, but one of its best games isn’t on a console at all. Mobile game Pictonico! will end the year firmly in hidden gem territory after a quiet launch back in May. (So hidden, in fact, that it didn’t even manage to nab a Best Mobile Game nomination at this year’s Game Awards.) Despite a lack of buzz around it, the wacky minigame collection is an overlooked delight that deserves a second look — and its surprising new DLC only reinforces that.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/pictonico-cat-guitarist.jpg",
+   "ts": 1796668489.475405,
+   "msg": 1150
+  },
+  "ec290638b445": {
+   "url": "https://www.gamesradar.com/games/mass-effect/quote-of-the-day-from-mass-effect-3-veterans-we-underestimated-how-attached-people-would-become-to-the-characters/",
+   "source": "GamesRadar",
+   "title": "Mass Effect 3 veterans: \"We underestimated how attached people would become to the characters\"",
+   "summary": "Casey Hudson says the Citadel DLC came as a surprise",
+   "content": "null This is Quote of the Day, a daily column exclusive to GamesRadar+ members, highlighting the biggest talking points from major industry trends and our extensive magazine archive. It seems unlikely in 2026, in the wake of the Baldur's Gate 3 epilogue and with The Witcher 3: Songs of the Past somewhere over the horizon, but there was a time when one of the most acclaimed RPG series out there didn't realize just how much its audience enjoyed the characters it had created. Speaking in issue 99 of OXM, BioWare devs who had seen Mass Effect 3 over the line were reflecting on the trilogy as a whole. Asked what they'd learned from the final game's somewhat contentious ending, director Casey Hudson said that there were some distinct positives the team had drawn: \"One thing that really stood out for us is that we underestimated how attached people would become to the characters.\" Possibly that sounds naive, all these years later and after the likes of Baldur's Gate 3 would show just how strong that attachment can be. But Hudson points to Mass Effect 3's Citadel DLC - \"hours of pure character interaction\" - and says that \"we'd never have imagined that at the end of the trilogy, all people would want to do was spend more time with the characters, sort of bathing in the afterglow, getting closure and just having some time to live in this universe that they fought to save.\" Adding to that, senior level designer Dusty Everman said things like Citadel showed \"how invested a player is in the story, and how much they care about the outcomes,\" while Hudson says that those ideas would \"be built into our future games.\" That's obviously a little bitter-sweet at this point. Hudson has long-since departed BioWare (twice, since he originally left in 2014, returned in 2017, and left again in 2020), the studio has closed and Mass Effect 5 has been canceled , and it's the new generation of RPG developers that have most effectively taken up that mantle. Songs of the Past is something of a victory lap for CD Projekt Red, but I think that familiarity and fondness have been baked into that world, and the amount of post-launch support granted to Baldur's Gate 3 implies that Larian also picked up on something about just how beloved their characters could be. The unfortunate thing about the past is just how obvious some genuinely novel ideas can feel when you look back on them in hindsight, so I don't want to put Hudson's comments down too much. But it does still interest me that the studio that had already given life to Baldur's Gate, Jade Empire, KOTOR, and the Dragon Age and Mass Effect series was, in 2013, still adopting ideas that we think are basic tenets of the genre today.",
+   "image": "https://cdn.mos.cms.futurecdn.net/GQ4a8ibizVV3wdfLgTiQbZ-1920-80.jpg",
+   "ts": 1796668492.878946,
+   "msg": 1152
+  },
+  "0b506b905688": {
+   "url": "https://www.gamesradar.com/games/blizzcon-2028-dates-confirmed-as-blizzard-sets-the-stage-for-more-diablo-5-and-world-of-warcraft-news/",
+   "source": "GamesRadar",
+   "title": "BlizzCon 2028 dates confirmed as Blizzard sets stage for more Diablo 5 and World of Warcraft news",
+   "summary": "Keeping up with the a two-year schedule, it seems",
+   "content": "<p><br></p> Now that BlizzCon 2026 is a good few months behind us, Blizzard is finally ready to unveil when its next big showcase will be – and it's bound to feature Diablo 5 (and, of course, World of Warcraft) news, considering the dates. BlizzCon is indeed returning to the Anaheim Convention Center in California, though it won't take place next year. It's two years off this time around, perhaps following a new schedule that Blizzard set in 2026 with its canceled 2024 and 2025 events. The next BlizzCon will take place on November 18-19, 2028, to be precise, meaning it'll commence right at the tail end of the year – and, more than likely, feature some big news. After all, Diablo 5 is coming sometime in 2029 – just a year following BlizzCon (or months , potentially, depending on the exact date). It's likely we'll get a specific launch day out of Blizzard then, if not earlier, with a deeper dive into everything the action RPG has to offer. The potential of Diablo 5 news is made even more exciting thanks to Blizzard's new \"dedicated team\" overseeing legacy franchises like Diablo, too. While we don't know much about it yet, World of Warcraft vice president Holly Longdale is leading the team and has already mentioned the developers underneath her will show \"love\" to Diablo (and StarCraft, which may also point to a reveal of its own third-person shooter at the 2028 BlizzCon). We've got World of Warcraft: Forever , which arrived quite recently, too – shortly after its debut at the latest BlizzCon, actually. The next showcase might give a glimpse of its future content. There's no shortage of potential news, honestly. Heck, Blizzard has other AAA names under its belt, like Overwatch , as well. It's tough to pinpoint anything until the studio confirms it, though – and it does admit that it will provide a bit more information closer to BlizzCon 2028, as per a press release we've received on the event. Sadly, however, that's about all for now… fingers crossed for more soon. Path of Exile co-creator worries Blizzard will go \"too broad\" with Diablo 5: \"It's OK to not appeal to every Diablo player\"",
+   "image": "https://cdn.mos.cms.futurecdn.net/k5hcMveRsjDzb7WJrG377c-1920-80.jpg",
+   "ts": 1796668582.85579,
+   "msg": 1153
+  },
+  "37650e9678d9": {
+   "url": "https://www.polygon.com/petit-planet-tree-sap-locations-how-to-get/",
+   "source": "Polygon",
+   "title": "Where to get tree sap in Petit Planet",
+   "summary": "Here's the best way to gather tree sap in Petit Planet",
+   "content": "To find tree sap in Petit Planet , you'll either have to get lucky or go on a Starsea Voyage and explore other planets. Tree sap is used in many crafting recipes and house upgrades, but unfortunately, it's also one of the rarest resources on your tiny planet.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/petit-planet-tree-sap-1.jpg",
+   "ts": 1796668584.53589,
+   "msg": 1154
+  },
+  "b357b5371c5b": {
+   "url": "https://www.gematsu.com/2026/12/starfinder-afterlight-launches-in-early-access-on-january-21-2027",
+   "source": "Gematsu",
+   "title": "Starfinder: Afterlight launches in Early Access on January 21, 2027",
+   "summary": "Starfinder: Afterlight, the story-rich turn-based RPG set in the universe of the tabletop RPG Starfinder, …",
+   "content": "Starfinder: Afterlight, the story-rich turn-based RPG set in the universe of the tabletop RPG Starfinder… Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Starfinder-EA-Date_12-07-26.jpg",
+   "ts": 1796668586.2499788,
+   "msg": 1155
+  },
+  "87a516538dfd": {
+   "url": "https://www.polygon.com/gta-6-all-meditation-spot-location/",
+   "source": "Polygon",
+   "title": "All meditation spot locations in GTA 6",
+   "summary": "Here's you learn where you can find all meditation spots in GTA 6, how to meditate, and the prerequisites to complete the meditation log",
+   "content": "Meditation spots in Grand Theft Auto 6 are the perfect places to decompress after a heist or running away from the police. Taking the time to find inner peace is just one of the many side activities you can enjoy while you're not completing missions, but to visit the spots, you must first locate them.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta6_guide_meditationspot_lead.jpg",
+   "ts": 1796668587.944786,
+   "msg": 1156
+  },
+  "0a0e3476e77f": {
+   "url": "https://www.polygon.com/baldurs-gate-3-perfect-dnd-replacement-wizards-of-the-coast/",
+   "source": "Polygon",
+   "title": "Wizard of the Coast Officially Have the Wrong Idea About Baldur's Gate 3, and Here's Why",
+   "summary": "'Baldur's Gate 3' is a fantastic game, but the perfect Dungeons & Dragons experience it is not.",
+   "content": "In a recent interview with IGN , Wizards of the Coast president Dan Ayoud expressed a rather controversial opinion.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/screenshot-of-shadowheart-from-baldur-s-gate-3.jpg",
+   "ts": 1796668589.7217503,
+   "msg": 1157
   }
  },
- "updated_at": "2026-12-07T17:39:56Z"
+ "updated_at": "2026-12-07T18:40:25Z"
 }
