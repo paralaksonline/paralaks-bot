@@ -1259,7 +1259,18 @@
   "9338ef447794": 1796657193.976786,
   "019fba21d46b": 1796657195.5257337,
   "455739a147f1": 1796657197.0554245,
-  "cb0b77fea20d": 1796657197.0554972
+  "cb0b77fea20d": 1796657197.0554972,
+  "152791a234f7": 1796661150.9570172,
+  "5e73c4fb67ae": 1796661150.9570172,
+  "e80fd9878230": 1796661150.9570172,
+  "e94127bdc649": 1796661150.9570172,
+  "0b18ab03514c": 1796661209.4104383,
+  "80d147aabad4": 1796661209.4104693,
+  "7065aaf0e333": 1796661211.5240092,
+  "96dcfd4e6554": 1796661213.2436206,
+  "b45527278f08": 1796661213.2436914,
+  "133eb9f02291": 1796661214.9807432,
+  "af2c5a98ab0c": 1796661214.9808393
  },
  "sent": [
   {
@@ -6625,29 +6636,36 @@
    "game": "Persona",
    "event": "persona 1 and 2 remakes considered by atlus",
    "msg": 1131
+  },
+  {
+   "id": "80d147aabad4",
+   "ts": 1796661210.3239205,
+   "source": "Insider Gaming",
+   "title": "PGL Singapore Major 2026 Playoffs Pick’Ems Predictions",
+   "game": "Counter-Strike 2",
+   "event": "pgl singapore major 2026 playoffs pickems predictions",
+   "msg": 1138
+  },
+  {
+   "id": "7065aaf0e333",
+   "ts": 1796661212.0435038,
+   "source": "Gematsu",
+   "title": "STRANGER THAN HEAVEN ‘Act 4: Atami / Act 5: Shinjuku’ story trailer",
+   "game": "Stranger Than Heaven",
+   "event": "stranger than heaven act 4 atami act 5 shinjuku trailer",
+   "msg": 1139
+  },
+  {
+   "id": "b45527278f08",
+   "ts": 1796661213.7806146,
+   "source": "PC Gamer",
+   "title": "Hell Let Loose: Vietnam gets a 2.0 update with new guns, a new map and new weather to make its large-scale warfare harder than ever before",
+   "game": "Hell Let Loose: Vietnam",
+   "event": "hell let loose vietnam update 2.0 new map weapons",
+   "msg": 1140
   }
  ],
  "pending": {
-  "1d48a2b449e9": {
-   "url": "https://www.eurogamer.net/gears-of-war-eday-second-season-horde-characters",
-   "source": "Eurogamer",
-   "title": "Gears of War: E-Day's second season goes big on nostalgia as the series turns 20, with fan-favourite characters, old maps, and more",
-   "summary": "Gears of War: E-Day 's second season is further doubling down on nostalgia with a nice, meaty update. To celebrate the series' 20th anniversary, developer The Coalition is bringing back fan favourite characters from the original Xbox 360 trilogy, while adding new maps, modes and a fifth Horde Siege class. Read more",
-   "content": "",
-   "image": "https://assetsio.gnwcdn.com/Gears-of-War-E-Day-(3).jpg?width=690&quality=85&format=jpg&auto=webp",
-   "ts": 1796070612.3011513,
-   "msg": 794
-  },
-  "61c83da1b08d": {
-   "url": "https://www.polygon.com/gta-6-dlc-sideways-expansion-rockstar-games/",
-   "source": "Polygon",
-   "title": "GTA 6 Will Be Getting ‘Sideways Expansion’ DLC Sooner Than You Think",
-   "summary": "Bloomberg's Jason Schreier has revealed that Rockstar isn't moving on to a new game just yet",
-   "content": "It's only been a little more than a week since the launch of Grand Theft Auto 6 , but that hasn't stopped members of the gaming media from asking the team at Rockstar Games what they've got planned next. During a recent episode of the podcast Pablo Torre Finds Out , Bloomberg reporter Jason Schreier told Torre that senior Rockstar staff told him they have no plans to move on to an entirely new game at this stage.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/grand-theft-auto-6-jason-with-helmet.jpg",
-   "ts": 1796070613.9427545,
-   "msg": 795
-  },
   "484d3e85b748": {
    "url": "https://www.ign.com/articles/bethesda-reveals-retro-new-logo-and-animation-for-40th-anniversary",
    "source": "IGN",
@@ -9617,7 +9635,37 @@
    "image": "https://cdn.mos.cms.futurecdn.net/kWw9FEwneArzWxypW9xKMh-1920-80.jpg",
    "ts": 1796657195.8552964,
    "msg": 1130
+  },
+  "80d147aabad4": {
+   "url": "https://insider-gaming.com/pgl-singapore-major-2026-playoffs-pickems-predictions/",
+   "source": "Insider Gaming",
+   "title": "PGL Singapore Major 2026 Playoffs Pick’Ems Predictions",
+   "summary": "Insider Gaming has a look at all four quarter-finals for the PGL Singapore Major 2026 to see who's in form to lift the title. The post PGL Singapore Major 2026 Playoffs Pick’Ems Predictions appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1796661210.323927,
+   "msg": 1138
+  },
+  "7065aaf0e333": {
+   "url": "https://www.gematsu.com/2026/12/stranger-than-heaven-act-4-atami-act-5-shinjuku-story-trailer",
+   "source": "Gematsu",
+   "title": "STRANGER THAN HEAVEN ‘Act 4: Atami / Act 5: Shinjuku’ story trailer",
+   "summary": "Publisher SEGA and developer RGG Studio have released the “Act 4: Atami / Act 5: …",
+   "content": "Publisher SEGA and developer RGG Studio have released the “Act 4: Atami / Act 5… Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/STRANGER-THAN-HEAVEN_12-07-26.jpg",
+   "ts": 1796661212.043509,
+   "msg": 1139
+  },
+  "b45527278f08": {
+   "url": "https://www.pcgamer.com/games/fps/hell-let-loose-vietnam-gets-a-2-0-update-with-new-guns-a-new-map-and-new-weather-to-make-its-large-scale-warfare-harder-than-ever-before/",
+   "source": "PC Gamer",
+   "title": "Hell Let Loose: Vietnam gets a 2.0 update with new guns, a new map and new weather to make its large-scale warfare harder than ever before",
+   "summary": "Contrary to widespread claims, life is not necessarily better when wetter.",
+   "content": "<p><br></p> Somebody call John Rambo, because the Vietnam War has been patched. Significantly patched, too: this is no piddling point-increment, but a whole 2.0 update for Hell Let Loose: Vietnam . No, John, it still doesn't mean you get to win this time. Expression Games promises \"a barrage of performance, graphical, weapon and feature updates\" as a result of the 2.0 update, and says many of the tweaks come as a direct result of listening to requests made by the community. A couple in particular—the only changes that get their own distinct shoutout—really have the feel of 'a drum the subreddit has been banging for a bit': medics can now revive people while dragging the wounded, and everyone can now bandage while walking or in vehicles. Gonna be honest, I feel like I would actually struggle to bandage a bullet wound while walking even if I weren't in the middle of literally the Vietnam War, but I guess that's why I've never been drafted. It's not all about medical self-treatment though. Hell Let Loose: Vietnam's 2.0 update also brings a new map: Khe Sanh. It's based on the real-life Siege of Khe Sanh , \"the American airfield base… which withstood 77 days of attack by [North Vietnamese Army] forces in 1968\". It sounds chaotic, disorienting, and wet. You aren't just fighting enemy troops, you're also dealing with the weather, as monsoons lash you and your comrades even as the bullets whizz overhead. With Hell Let Loose's big-huge combat engagements already taxing your ability to keep track of, you know, the war, I suspect the addition of bewildering weather will really test your ability not to get utterly lost and die. On top of it all, the 2.0 patch also adds in new weapons and rebalances the US and Vietnamese forces with the addition of \"new Commanders Orders and changes to tunnels\". The Joint Chiefs wished it were so easy. 2026 games : All the upcoming games Best PC games : Our all-time favorites Free PC games : Freebie fest Best FPS games : Finest gunplay Best RPGs : Grand adventures Best co-op games : Better together",
+   "image": "https://cdn.mos.cms.futurecdn.net/omHM7Ht69puvQyB7gQSY27-1920-80.jpg",
+   "ts": 1796661213.780619,
+   "msg": 1140
   }
  },
- "updated_at": "2026-12-07T15:31:05Z"
+ "updated_at": "2026-12-07T16:37:30Z"
 }
