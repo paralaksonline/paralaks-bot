@@ -1270,7 +1270,20 @@
   "96dcfd4e6554": 1796661213.2436206,
   "b45527278f08": 1796661213.2436914,
   "133eb9f02291": 1796661214.9807432,
-  "af2c5a98ab0c": 1796661214.9808393
+  "af2c5a98ab0c": 1796661214.9808393,
+  "3d8b0d1e3108": 1796664921.7850683,
+  "d9e98441c66e": 1796664921.7850683,
+  "1858800d3a16": 1796664921.7850683,
+  "6dd96cac230f": 1796664921.7850683,
+  "bdd671ebfd0d": 1796664921.7850683,
+  "253e405c4e81": 1796664921.7850683,
+  "4f3666ca4b61": 1796664954.0260675,
+  "a2e7198a9eb9": 1796664955.6434216,
+  "4cde04fafa68": 1796664957.3307405,
+  "cca6b1aa4abf": 1796664957.3308234,
+  "74640a4929cb": 1796664958.8609617,
+  "6b1a845057e7": 1796664960.5180357,
+  "ae2d2665c0ae": 1796664962.3101451
  },
  "sent": [
   {
@@ -6663,59 +6676,54 @@
    "game": "Hell Let Loose: Vietnam",
    "event": "hell let loose vietnam update 2.0 new map weapons",
    "msg": 1140
+  },
+  {
+   "id": "4f3666ca4b61",
+   "ts": 1796664954.4432852,
+   "source": "PC Gamer",
+   "title": "Guns Of Eschaton review: A game world whose systems keep stacking, and whose intrigue keeps growing",
+   "game": "Guns Of Eschaton",
+   "event": "guns of eschaton review released",
+   "msg": 1141
+  },
+  {
+   "id": "a2e7198a9eb9",
+   "ts": 1796664956.1305866,
+   "source": "Insider Gaming",
+   "title": "Fable’s Story Will Take 15-20 Hours to Complete",
+   "game": "Fable",
+   "event": "fable main story length 15-20 hours",
+   "msg": 1142
+  },
+  {
+   "id": "cca6b1aa4abf",
+   "ts": 1796664957.6608033,
+   "source": "GamesRadar",
+   "title": "Free of D&D rules, Divinity promises more Zelda: Breath of the Wild-esque \"elemental interactions\"",
+   "game": "Divinity",
+   "event": "divinity next larian game elemental interactions details",
+   "msg": 1143
+  },
+  {
+   "id": "74640a4929cb",
+   "ts": 1796664959.317907,
+   "source": "Insider Gaming",
+   "title": "Grabbz Departs Fnatic And Is Without an LEC Team",
+   "game": "League of Legends",
+   "event": "fnatic parts ways with grabbz",
+   "msg": 1144
+  },
+  {
+   "id": "6b1a845057e7",
+   "ts": 1796664961.1100206,
+   "source": "Insider Gaming",
+   "title": "Final 5 Players’ Voice Nominees for The Game Awards Announced",
+   "game": "",
+   "event": "the game awards players voice final nominees announced",
+   "msg": 1145
   }
  ],
  "pending": {
-  "484d3e85b748": {
-   "url": "https://www.ign.com/articles/bethesda-reveals-retro-new-logo-and-animation-for-40th-anniversary",
-   "source": "IGN",
-   "title": "Bethesda Reveals Retro New Logo and Animation for 40th Anniversary",
-   "summary": "Bethesda Softworks has revealed its retro new logo and animation as the latest in a series of changes surrounding its 40th anniversary.",
-   "content": "Bethesda Softworks has revealed its retro new logo and animation as the latest in a series of changes surrounding its 40th anniversary. The Fallout and Elder Scrolls company took to social media to show off a first look at its fresh makeover. Forty years after the company was established in 1986, it will be keeping the cog-inspired box logo it's known for, just with a Blade Runner-esque coat of paint. The real news here is that the Bethesda logo and animation you see before you today are more than an afterthought. This is the same introduction that players will likely see for years to come, with the studio saying that \"the new logo animation will roll out in future Bethesda game releases.\" Which game will be the first to feature it has yet to be revealed. oh yeah... we’re keeping the new logo. the new logo animation will roll out in future Bethesda game releases https://t.co/ECnrGFyVcf — Bethesda (@bethesda) November 30, 2026 Bethesda is clearly ready to turn the page after its 40th birthday was marred by mass layoffs across Microsoft . As we previously reported , the company started implementing a new strategy that saw it \"change course\" to focus on its \"strongest franchises\" back in July. Fallout: New Vegas and Avowed developer Obsidian Entertainment was shuffled into Bethesda earlier this year, too. As behind-the-scenes changes brought a wave of new Fallout game announcements and the first Elder Scrolls 6: Sentinel updates in ages , the studio has made some changes on the outside, too. Just yesterday, company president Jill Braff told The Washington Post that ZeniMax Media had been officially renamed to Bethesda Softworks. A new logo cements that change, with the same interview revealing more details about how all of the shifting is part of the company's attempts to steer toward a brighter future. For example, amid reports that Obsidian had canceled an unannounced Avowed 2 in order to focus on its Fallout project, Braff said that \" nobody's forcing anybody to build anything they don't want to build. \" Fallout and Elder Scrolls orchestrator Todd Howard also promised that the team was creating Sentinel \"at a really good clip.\" Although The Elder Scrolls 6: Sentinel , perhaps the biggest project in the Bethesda pipeline, is likely still years away , there will be other opportunities to see that new logo. Wolfenstein 3 , which was confirmed to be in development at MachineGames just weeks ago, is only one of the games we know to be in the works.",
-   "image": "https://assets-prd.ignimgs.com/2024/04/29/fo3-1280-1714420134314.png",
-   "ts": 1796073857.1958566,
-   "msg": 796
-  },
-  "a46556544a17": {
-   "url": "https://www.ign.com/articles/wife-sends-players-to-kill-husbands-character-in-wow-because-he-was-staying-up-too-late",
-   "source": "IGN",
-   "title": "Wife Sends Players to Kill Husband's Character in WoW Because He Was Staying Up Too Late",
-   "summary": "WoW Forever continues to hum along, and while there are surely some players who are starting to fall away from the game, it still has its hooks in plenty of people. One husband in China, for instance, is so hooked on the MMO that his wife had to send random players to kill his character.",
-   "content": "WoW Forever continues to hum along, and while there are surely some players who are starting to fall away from the game, it still has its hooks in plenty of people. One husband in China, for instance, is so hooked on the MMO that his wife had to send random players to kill his character. The wife, surnamed Chen, posted a video of her husband, surnamed Li, playing World of Warcraft, asking players to kill her husband's character around 1am so he would come to bed. This was after he spent several nights up until 4am playing the game and disrupting her sleep schedule, according to South China Morning Post . It seems to have worked. The video captured his character's name 'tiantiankaixin,' and so players started hunting him down and attacking him. Even Blizzard joined in on the fun, posting a video on Douyin referencing Chen's bounty . According to SCMP's report, on the first night, players killed Li's character so often that by the second night, he went to bed at a reasonable hour. From what I can see from the video, it looks like Li is playing Forever, so all the corpse runs that he had to do that first night would probably convince me to go to bed at a reasonable hour, too. A Chinese woman asked gamers to kill her husband in games so he would go to bed early. A resident of China's Guangdong province, Chen, posted a video on Douyin on November 14th of her husband, Li, playing World of Warcraft. In the video, she asked other players to kill him at around 1:00 a.m. so he would go to bed. According to Chen, for the past three nights, her husband had been playing until 4:00 a.m., preventing her from sleeping. She also revealed his in-game nickname, tiantiankaixin, and his character and location. — ZeRaM.ink base.eth (@i_zeram) November 28, 2026 Apparently, by the fourth night, Li swapped to a character that had an 'invisible mode' – likely a rogue or a druid – in order to avoid the bedtime hit squad, but to no avail; players were still finding his toon and attacking. But, according to SCMP, Li has stopped staying up to play WoW... for now, at least. It seems like World of Warcraft Forever has really brought the aging MMO back into the spotlight. Here at IGN, we have a review in progress, and while we haven't given the game a final score, reviewer Len Hafer seems to love it so far. \"World of Warcraft: Forever has been out for less than a week and it's already taken over my life in a way that would maybe be clinically actionable if this were not my job. It's tricky to separate how much of that can be chalked up to new quality-of-life features and how much is simply that the basics of the 2004 MMO still hold up. Assuredly, it's some amount of both,\" they wrote in their review. Li isn't the only one hooked on WoW Forever, and the rebooted MMO is still going strong, weeks after release. Blizzard is still aggressively balancing the game, too, and has drastically changed the way dungeons and gold rewards work . And as 2026 draws to a close, we're getting closer to raids opening up in early December, and we'll get to see how future content updates look early next year .",
-   "image": "https://assets-prd.ignimgs.com/2026/11/05/rulesetsthumb-1793902309981.png",
-   "ts": 1796073858.8024037,
-   "msg": 797
-  },
-  "d924eaefd340": {
-   "url": "https://www.ign.com/articles/mindseye-developer-is-suing-a-youtuber-in-200-million-lawsuit-alleging-he-sabotaged-the-game",
-   "source": "IGN",
-   "title": "MindsEye Developer Is Suing a YouTuber in $200 Million Lawsuit Alleging He Sabotaged the Game",
-   "summary": "The developer behind MindsEye is suing a YouTuber in a $200 million lawsuit, alleging that he is responsible for the game's failure.",
-   "content": "The developer behind MindsEye is suing a YouTuber in a $200 million lawsuit, alleging that he is responsible for the game's failure. For those who don't remember, MindsEye was a 2025 action/adventure game from Build a Rocket Boy, a relatively new studio created by ex-Rockstar Games producer Leslie Benzies. The studio was formed after a contentious battle between Benzies and Rockstar, where he alleged that he was pushed out of the company following GTA 5's release and was owed many millions of dollars. All of that ended up being settled out of court, but Benzies still had a desire to make ambitious games. Unfortunately, MindsEye was not the GTA killer or competitor that some had imagined it could be. In fact, it crashed and burned in spectacular fashion. The game holds a remarkably low score of 39 on Metacritic, and IGN gave it a 4 out of 10 for being a buggy, unoptimized mess with mediocre combat and level design. Sales numbers were never released, but it never charted on any best-seller lists following its launch, so it likely didn't make a meaningful commercial splash, either. For the last year and a half, leadership at Build a Rocket Boy has alleged that MindsEye's failure was the result of saboteurs and even dedicated a post-launch update to trying to further this narrative , allowing fans to take down the people responsible for sabotaging the game's development. The team behind MindsEye has generally been extremely vague about who sabotaged the project or what they did to ruin its potential, but now we know who they are pointing the finger at: a YouTuber known as Cyber Boi. The YouTuber claimed in a video that Build a Rocket Boy began all of this by putting him and his private information in the aforementioned post-launch update before instructing players to kill his character. It's pretty dramatic in itself, but that's just the tip of the iceberg. Back in August, Build a Rocket Boy reportedly sent investigators to Cyber Boi's home with orders from the High Court to copy his electronic devices for potential evidence in this case. You need a lot of evidence to obtain an order like this, but Cyberboi believes it all to be insufficient. Here's the breakdown of Build a Rocket Boy's supposed evidence, as relayed by Cyberboi: Cyberboi discussed frame rates for MindsEye, which is confidential information. Cyber Boi rightfully points out that everyone can see a game's frame rate and it's not a secret. Cyber Boi discussed details for Build a Rocket Boy's other in-development title, Everywhere, noting that the game would feature portals that take you to other worlds with different activities and gameplay. Cyber Boi noted that all of this was publicly available info released by BARB itself. Cyber Boi met with a private investigator where he admitted he was paid to trash the game. Cyber Boi says this never happened. Another private investigator investigated Cyber Boi, but apparently has no proof of anything. Cyber Boi showed an internal company document in a video. Cyber Boi stated that he blurred the document on-screen, but used it as nothing other than proof that he was speaking with sources at the company about its working conditions. Cyber Boi discussed confidential information in an interview with a gaming outlet. Cyber Boi countered by saying the interviewer was actually the person they were quoting in their evidence. Cyber Boi admitted in a Discord conversation that he paid employees for information. Cyber Boi alleged that BARB's co-CEO Mark Gerhard actually admitted to fabricating the screenshot for this evidence using ChatGPT. Cyber Boi discussed an early version of Everywhere's menus and animations. Cyber Boi stated that there was a lot of online reporting about the game via an open beta as early as 2021, meaning the information was widely available. Cyber Boi says the entire situation has flipped his life upside down, with the majority of his time and income being invested in battling the lawsuit. He noted that he may lose",
-   "image": "https://assets-prd.ignimgs.com/2025/09/03/mindseye-blog-1756902226991.jpg",
-   "ts": 1796073860.4554799,
-   "msg": 798
-  },
-  "464424b101b6": {
-   "url": "https://www.ign.com/articles/hideo-kojima-diapers-horror-game-od",
-   "source": "IGN",
-   "title": "Hideo Kojima Considered Including Diapers With a Special Edition of His Horror Game OD",
-   "summary": "The legendary game developer has revealed he considered including diapers with a special edition of his upcoming horror game, OD",
-   "content": "We've seen some pretty bizarre video game collector's editions over the years, but Hideo Kojima might have them all beat. The legendary game developer has revealed that he considered including diapers with a special edition of his upcoming horror game, OD, in anticipation of players being so terrified that they lose control of their bowels. Speaking during a live recording of his KOJI10 podcast , held at the Kojima Productions 10th anniversary exhibition in Tokyo, Kojima responded to a fan who said they were looking forward to a horror game so scary they'd wet themselves. \"This is, you see, not just number one, but number two, as well, will come out,\" Kojima explained. \"That's a metaphor. So I was even thinking of including diapers with a special edition, but earlier I had a talk with Mr. Oshii [anime director Mamoru Oshii], and apparently he's easily scared, and he said he can't handle this kind of thing. I'm easily scared, too.\" Thankfully, for those of us who enjoy our horror games without the accompanying laundry, Kojima also reiterated that OD will feature a system that allows more easily frightened players to enjoy the game. He went on to explain that he doesn't necessarily want players to come away from OD feeling traumatized, but instead hopes the experience will offer a sort of emotional release. \"I want to make horror that feels the same as when you eat something delicious,\" he said. The developer also discussed the challenges of creating horror when audiences already know who's behind it, something he was able to circumvent with P.T., the playable teaser for the ultimately canceled Silent Hills. \"With P.T., I took my name off it, but that trick can't be used anymore,\" he explained. \"With OD, people know we're making it, so the bar is a little high.\" Kojima pointed to Ridley Scott's Alien as an example of how effective the fear of the unknown can be, and how familiarity with the Xenomorph informed James Cameron's more action-oriented sequel. He revealed that the same thinking influenced the development of Death Stranding 2, given that players were already familiar with the unsettling inhabitants of its world. As for OD, Kojima would ideally like to keep players in the dark right up until release. \"Nobody will really know what it's about until it's released. I don't want to reveal anything.\" Despite all the talk of involuntary bowel movements, however, Kojima admitted later in the podcast that he's still anxious about whether OD will actually be scary. \"I'm saying all this, but maybe it isn't scary at all, you know? I think that every day.\" There's no confirmation that the diapers will ever make it into an OD special edition, but given that Kojima Productions is currently selling a face towel with Kojima's own eyes printed on it, we're not entirely ruling it out.",
-   "image": "https://assets-prd.ignimgs.com/2026/10/05/hideo-kojima-cameo-1791239209795.png",
-   "ts": 1796073862.0589893,
-   "msg": 799
-  },
-  "7cd05509544b": {
-   "url": "https://www.eurogamer.net/world-of-warcraft-talebound-mmo-roguelite",
-   "source": "Eurogamer",
-   "title": "World of Warcraft: Talebound is the MMO's take on a roguelike \"action RPG mode,\" coming tomorrow",
-   "summary": "World of Warcraft: Talebound is a new standalone game mode coming to the evergreen MMO that's inspired by roguelikes and all things witchy. There's three unique classes, four different stories, a bunch of exclusive rewards, and the best part? It's launching as part of tomorrow's patch 12.1.7, Echoes of the Worldcore. Read more",
-   "content": "",
-   "image": "https://assetsio.gnwcdn.com/warcraft-talebound.png?width=690&quality=85&format=jpg&auto=webp",
-   "ts": 1796073863.6952507,
-   "msg": 800
-  },
   "9098354dea47": {
    "url": "https://www.eurogamer.net/world-of-warcraft-boss-blizzard-legacy-games-starcraft-diablo",
    "source": "Eurogamer",
@@ -9665,7 +9673,57 @@
    "image": "https://cdn.mos.cms.futurecdn.net/omHM7Ht69puvQyB7gQSY27-1920-80.jpg",
    "ts": 1796661213.780619,
    "msg": 1140
+  },
+  "4f3666ca4b61": {
+   "url": "https://www.pcgamer.com/games/fps/guns-of-eschaton-review/",
+   "source": "PC Gamer",
+   "title": "Guns Of Eschaton review: A game world whose systems keep stacking, and whose intrigue keeps growing",
+   "summary": "Impossible at first glance, but reveals hidden depths along the way.",
+   "content": "<p>Phil 'the face' Iwaniuk used to work in magazines. Now he wanders the earth, stopping passers-by to tell them about PC games he remembers from 1998 until their polite smiles turn cold. He also makes ads. Veteran hardware smasher and game botherer of PC Format, Official PlayStation Magazine, PCGamesN, Guardian, Eurogamer, IGN, VG247, and What Gramophone? He won an award once, but he doesn't like to go on about it.</p> <p><br></p> <p>You can get rid of 'the face' bit if you like.</p> <p><br></p> <p><em>No -Ed.</em></p> Need to Know What is it? A soulslike FPS set in Viktor Antonov’s vision of the Wild West. Release date December 8, 2026 Expect to pay $50/£40 Developer Eschatology Entertainment Publisher 4Divinity Reviewed on Ryzen 7 9800X3D, Radeon RX 9070XT, 16GB RAM Steam Deck TBA Link Official site What a terrible idea. Punishing Soulslike combat mechanics in a first-person shooter, where the threat of being one-shotted by an unseen enemy is constant. A critical hit system that has you shooting enemies’ body parts in prescribed sequences, while holding up a book that informs you what those sequences are. Gunplay that forces you to manually cock the hammer before every shot, where reloading itself is a depletable resource, and seems to take years to perform. Guns of Eschaton must be one of the least bankroll-able concepts in recent history, so it’s all the more gratifying that it turns out to be such a blast. It has no right trying to throw in so many concepts that seem utterly incompatible, to punish you so ruthlessly while you try to learn them, and then to leave you feeling like, yes, of course a Soulslike FPS with manual shooting in the supernatural Wild West is a totally cohesive experience. Your first eight hours with it will be almost entirely spent reading the words ‘No Rest. No Peace’ and respawning at a campfire (and if they’re not please don’t tell me otherwise because mine absolutely were). But once its myriad strange systems start to click, the next hours are a real joy. (Image credit: 4Divinity) Perhaps that shouldn’t be a total surprise, given the late great Viktor Antonov’s involvement in the project. Before he passed in 2025, the visual designer who helped build Half-Life 2 and Dishonored’s unforgettable worlds served as visual director on this game, and you really do get a sense of that everywhere in Eschaton. It’s in the specificity of its melancholy frontier landscape, neither supernatural nor sci-fi but somehow both, and yet still tethered to late 1800s period-authentic detail, despite the undead miners and giant floating eyes who occupy it. There’s a painterly look and feel to this world that nods to City 17 and Dunwall, even if what you’re doing here couldn’t be farther removed from the exploits of Messrs Freeman or Atano. And what you’re doing is simply different than what other shooters or other soulslikes have asked of you before. As an amnesiac Gunslinger in this Old West hinterland, you’re armed initially with just a six-shooter with which to defend yourself against a world of foes who can take you down in just a couple of hits. Kill enemies to gain memories, this game’s XP. Bank them at a campfire to upgrade your attributes, or get killed and lose them all. To make it to that next campfire, you need to shelve any ideas of playing this like an FPS and sync up with its slow, deliberate rhythm. Firing a gun in this game feels like playing a racer with manual gears on and all the assists off—clumsy at first, but with real weight and payoff once you find your groove. That six shooter sounds like it could drop an elephant when it goes off, and as you progress and find new weapons and mod kits that modify them, they start to feel positively overpowered in a world where you spent so long feeling hopelessly underpowered. (Image credit: 4Divinity) It does very little to smooth the initial learning curve. There just seem to be so many ways to trip over its mechanics. Oh whoops, you forgot to left-click to ",
+   "image": "https://cdn.mos.cms.futurecdn.net/ZPxPSasy5cx6q5LNLuXFYa-1920-80.jpg",
+   "ts": 1796664954.4432993,
+   "msg": 1141
+  },
+  "a2e7198a9eb9": {
+   "url": "https://insider-gaming.com/fable-to-have-a-playtime-of-15-20-hours/",
+   "source": "Insider Gaming",
+   "title": "Fable’s Story Will Take 15-20 Hours to Complete",
+   "summary": "Fable will release in February. Here's what you can expect when it comes to the timing of the main and side stories, and more. The post Fable’s Story Will Take 15-20 Hours to Complete appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1796664956.1305923,
+   "msg": 1142
+  },
+  "cca6b1aa4abf": {
+   "url": "https://www.gamesradar.com/games/action-rpg/free-of-baldurs-gate-3s-d-and-d-rules-divinity-promises-more-elemental-interactions-in-a-zelda-breath-of-the-wild-esque-sandbox/",
+   "source": "GamesRadar",
+   "title": "Free of D&D rules, Divinity promises more Zelda: Breath of the Wild-esque \"elemental interactions\"",
+   "summary": "Larian is focused on the environment for this RPG",
+   "content": "<p>Anthony is an Irish entertainment and games journalist, now based in Glasgow. He previously served as Senior Anime Writer at Dexerto and News Editor at The Digital Fix, on top of providing work for Variety, IGN, Den of Geek, PC Gamer, and many more. Besides Studio Ghibli, horror movies, and The Muppets, he enjoys action-RPGs, heavy metal, and pro-wrestling. He interviewed Animal once, not that he won’t stop going on about it or anything.</p> Coming off Baldur's Gate 3 , Larian Studios has learned a lot about implementing combat and exploration in an action-RPG. The upcoming Divinity will be a contrast to previous games, however, thanks to some added emphasis on how the elements work in-universe. As part of a showcase in this year's PC Gaming Show , Larian's head of design, Nick Pechenin, explains the team's aspirations for exploration and combat. \"During Baldur's Gate 3 development, a lot of focus went on the class fantasy and on the Dungeons and Dragons rules, but systemics, world interactions, and elements had really taken a backseat,\" he starts. \"The big thing that's coming back is the elemental interactions with the world,\" he says, of Divinity. \"We finally can tell where the water is. Puddles and lakes and streams, if you see any, the engine knows it's made of water, and you can properly electrify it.\" This makes the gameplay sound more akin to The Legend of Zelda: Breath of the Wild than the rigid stats-based approach of Baldur's Gate 3 and its action-RPG brethren. Lightning from thunderstorms is actively attracted to metal, you can traverse Hyrule using a paraglider thanks to the wind, and so on and so forth. Divinity is building upon similar foundations. \"Imagine what else you can do, given that you have a bunch of elements, and we are actually going to look at every piece of scenery and mark, what is it made of, and what do you expect to happen when you start throwing fireballs at it and stuff,\" Pechenin adds. Given the size of Rivellon we've already seen in prior Divinity games, the possibilities are plentiful. I'm curious how this might go down with the audience, since there'll likely be a healthy contingent of genre purists who prefer mechanics to be an extension of pen-and-paper tabletop gameplay. Regardless, I'm intrigued. And I bet there'll be plenty to do with fire when Divinity comes around. Baldur's Gate 3 boss says \"we'll do our utter best\" to make Larian's next RPG Divinity \"something special\"",
+   "image": "https://cdn.mos.cms.futurecdn.net/MWa3HiyvJY9rZsEweWDzk7-1920-80.jpg",
+   "ts": 1796664957.6608086,
+   "msg": 1143
+  },
+  "74640a4929cb": {
+   "url": "https://insider-gaming.com/grabbz-departs-fnatic-without-lec-team/",
+   "source": "Insider Gaming",
+   "title": "Grabbz Departs Fnatic And Is Without an LEC Team",
+   "summary": "Fnatic has officially parted ways with League of Legends coach Grabbz who is now without an LEC team for 2027 The post Grabbz Departs Fnatic And Is Without an LEC Team appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1796664959.3179128,
+   "msg": 1144
+  },
+  "6b1a845057e7": {
+   "url": "https://insider-gaming.com/final-5-players-voice-nominees-for-the-game-awards-announced/",
+   "source": "Insider Gaming",
+   "title": "Final 5 Players’ Voice Nominees for The Game Awards Announced",
+   "summary": "The Game Awards has announced the final 5 for the Players' Voice award. Round 3 of voting is open now until December 9. The post Final 5 Players’ Voice Nominees for The Game Awards Announced appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1796664961.1100256,
+   "msg": 1145
   }
  },
- "updated_at": "2026-12-07T16:37:30Z"
+ "updated_at": "2026-12-07T17:39:56Z"
 }
