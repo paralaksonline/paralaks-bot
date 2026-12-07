@@ -1190,7 +1190,11 @@
   "251323ae8bee": 1796600928.368422,
   "283b1cb4a0f0": 1796600928.368448,
   "5b5602cbf357": 1796603559.060233,
-  "3b08a1bd26f1": 1796603559.060233
+  "3b08a1bd26f1": 1796603559.060233,
+  "569ebb966814": 1796608673.0129986,
+  "8769c60b9de3": 1796608680.2482738,
+  "fbfd7c1bcd95": 1796608681.804743,
+  "cd5a202ac227": 1796608681.8048174
  },
  "sent": [
   {
@@ -6277,29 +6281,27 @@
    "game": "EA Sports FC 27",
    "event": "ea sports fc 27 the grounds multiplayer",
    "msg": 1100
+  },
+  {
+   "id": "8769c60b9de3",
+   "ts": 1796608680.604618,
+   "source": "Gematsu",
+   "title": "Fire Emblem: Fortune’s Weave DLC ‘Expansion Pass Wave 2: Godly Aid’ launches December 16",
+   "game": "Fire Emblem: Fortune's Weave",
+   "event": "fire emblem fortunes weave dlc wave 2 release date",
+   "msg": 1101
+  },
+  {
+   "id": "cd5a202ac227",
+   "ts": 1796608682.1395478,
+   "source": "PC Gamer",
+   "title": "Co-op card game Arkham Horror is getting a digital edition that 'fully implements the award-winning tabletop game, card for card and ruling for ruling'",
+   "game": "Arkham Horror",
+   "event": "arkham horror digital edition announced",
+   "msg": 1102
   }
  ],
  "pending": {
-  "39cab4576ad6": {
-   "url": "https://www.ign.com/articles/gta-6-soundtrack-billboard-number-1",
-   "source": "IGN",
-   "title": "GTA 6 Soundtrack the First Video Game Album Ever to Hit Official Billboard Number 1",
-   "summary": "GTA 6: The Album is officially the first game soundtrack to land at No. 1 on the Billboard 200 albums chart. In fact, it’s the first game soundtrack to even crack the top 20.",
-   "content": "GTA 6 : The Album is officially the first game soundtrack to land at No. 1 on the Billboard 200 albums chart. In fact, it’s the first game soundtrack to even crack the top 20. Unlike most video game soundtracks, GTA 6’s features original songs from famous artists. Headed up by French electronic duo Justice, the game is stuffed full of original songs from an all-star lineup. Dua Lipa, Future, Lana Del Rey, Travis Scott, Morgan Wallen, and SZA all feature on the tracklist. According to Billboard , streams, purchases, and plays of the album were equivalent to 165,000 album sales for the week ending November 26. Of those, 85,000 were actual album sales, while 80.79 million on-demand streams equaled 78,000 album sales. The remaining 2,000 sales were downloads. It’s the biggest week, by units, for a multi-artist soundtrack since A Star Was Born, the Lady Gaga-fronted musical, which recorded 231,000 equivalent album sales in a week in 2018. GTA 6: The Album is the fourth game soundtrack to crack the top 50 of the Billboard 200. The previous highest was cheating a bit and still didn’t get close. BTS World held the previous record, coming in at No. 26 in 2019. Clair Obscur: Expedition 33 peaked at No. 29 in February this year. Back in 2012, Halo 4 managed to come in at No. 50 on the Billboard 200. We’ve got the Official Grand Theft Auto 6 guide here on IGN, complete with comprehensive walkthroughs up to Chapter 5 , guides for the Optional Missions and Illegal Operations you’ll find in Leonida, and much more. Just getting started in Chapter 1 ? Check out our Beginner's Guide - 67 Tips and Tricks , and make a note of the Best Free Weapons to Find Early . If you're already driving all around Leonida and want to know everything there is to find and do, see the Leonida interactive map .",
-   "image": "https://assets-prd.ignimgs.com/2026/11/30/gtavi-48-1796038589795.jpg",
-   "ts": 1796048756.2624772,
-   "msg": 763
-  },
-  "56c229745aac": {
-   "url": "https://www.ign.com/articles/rockstar-gta-6-first-person-glitch-patch-update",
-   "source": "IGN",
-   "title": "Rockstar Just Killed the GTA 6 First-Person Glitch, Sparking Community Debate",
-   "summary": "The latest GTA 6 patch made a big change to the game: it killed the first-person glitch people had been using ever since the game came out.",
-   "content": "The latest GTA 6 patch made a big change to the game: it killed the first-person glitch people had been using ever since the game came out. Rockstar’s crime epic did not launch with an official first-person mode, but players soon discovered a way to switch from the default third-person perspective via a few fiddly button presses. And, of course, players immediately used this forced first-person perspective to try to see Jason and Lucia naked in the shower . Under normal circumstances, can Jason and Lucia get naked in GTA 6? We've got the answer . Today’s patch, update 01.003.000, makes a long list of fixes to the game. As well as a further fix for the weather, the patch takes aim at the first-person glitch. Here's the relevant section from the official patch notes , via Rockstar: Fixed an issue that resulted in the player being stuck in a first-person view after using the in-game phone In GTA 6, the perspective switches to first-person when you pull up your phone while driving. This puts the camera behind the wheel, which in turn makes it harder to drive while checking your texts. The first-person glitch involved pressing either Circle or B to put the phone away, while spamming the ‘Camera’ button. This would lock you into first-person mode — even dying wouldn’t reset it. It was a little buggy, with some jank to be found with aiming a weapon, or certain animations not quite agreeing with this glitched version of first-person. But it was good enough to give players a glimpse at what the future may look like for GTA 6 (GTA 5 didn’t receive an official first-person perspective until it was released on PS4 and Xbox One in 2014, a year after its first launch). Early reaction to the removal of the first-person GTA 6 glitch is mixed . Some are calling Rockstar the “fun police,” pointing out that as a single-player only game, GTA 6 offers no competitive advantage when playing in first-person. Others, though, are saying it shouldn’t come as a surprise to see Rockstar fix what was essentially a buggy experience made available via an unintended glitch. “No fun allowed,” one person said. “Honestly why do they care so much? It's a single player-game smh,” another added. “Because it wasn't finished (buggy animations) and didn't meet their criteria, most likely,” another replied. “They are saving it for PC release. I am calling it here,” another predicted. “Fun while it lasted. What a shame,” another said. One player said the removal of the first-person glitch had ruined the game for them. “I’ve literally done 90% of my playthrough in fp and I cannot stand third-person driving,” they said. “The immersion is just so much better across the board. Can’t believe they’re actually removing it, this will half kill the game for me. Hell even a bonnet cam was in literally every GTA up until this one. Luckily I’ve read the patch notes before updating so I guess I’ll just be playing offline for a while seeing as I’ve not experienced any of the other apparent glitches they patched. What a joke.” Whatever your thoughts, officially at least, the first-person glitch is gone. Will Rockstar also take action against money glitches and other unintended gameplay in future patches? We’ll have to wait and see. We’ve got the Official Grand Theft Auto 6 guide here on IGN, complete with comprehensive walkthroughs up to Chapter 5 , guides for the Optional Missions and Illegal Operations you’ll find in Leonida, and much more. Just getting started in Chapter 1 ? Check out our Beginner's Guide - 67 Tips and Tricks , and make a note of the Best Free Weapons to Find Early . If you're already driving all around Leonida and want to know everything there is to find and do, see the Leonida interactive map .",
-   "image": "https://assets-prd.ignimgs.com/2026/11/30/gtavi-21-1796040880071.jpg",
-   "ts": 1796048757.9378374,
-   "msg": 764
-  },
   "30f84ef22731": {
    "url": "https://www.ign.com/articles/vikings-vs-falcons-nfl-game-gta-6-graphic",
    "source": "IGN",
@@ -9279,7 +9281,27 @@
    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/fc-27-bucketball.jpg",
    "ts": 1796598534.2145574,
    "msg": 1100
+  },
+  "8769c60b9de3": {
+   "url": "https://www.gematsu.com/2026/12/fire-emblem-fortunes-weave-dlc-expansion-pass-wave-2-godly-aid-launches-december-16",
+   "source": "Gematsu",
+   "title": "Fire Emblem: Fortune’s Weave DLC ‘Expansion Pass Wave 2: Godly Aid’ launches December 16",
+   "summary": "Fire Emblem: Fortune’s Weave downloadable content “Expansion Pass Wave 2: Godly Aid” will launch on …",
+   "content": "Fire Emblem: Fortune’s Weave downloadable content “Expansion Pass Wave 2: Godly Aid” will launch on … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Fire-Emblem-FW-DLC_12-06-26.jpg",
+   "ts": 1796608680.6046274,
+   "msg": 1101
+  },
+  "cd5a202ac227": {
+   "url": "https://www.pcgamer.com/games/card-games/co-op-card-game-arkham-horror-is-getting-a-digital-edition-that-fully-implements-the-award-winning-tabletop-game-card-for-card-and-ruling-for-ruling/",
+   "source": "PC Gamer",
+   "title": "Co-op card game Arkham Horror is getting a digital edition that 'fully implements the award-winning tabletop game, card for card and ruling for ruling'",
+   "summary": "Yep, you can play it solo too.",
+   "content": "<p>Jody's first computer was a Commodore 64, so he remembers having to use a code wheel to play Pool of Radiance. A former music journalist who interviewed everyone from Giorgio Moroder to Trent Reznor, Jody also co-hosted Australia's first radio show about videogames, <a href=\"https://zedgamesau.net/tag/jody-macgregor\" target=\"_blank\">Zed Games</a>. He's written for <a href=\"https://www.rockpapershotgun.com/authors/jody-macgregor\" target=\"_blank\">Rock Paper Shotgun</a>, The Big Issue, <a href=\"https://www.gamesradar.com/author/jody-macgregor/\" target=\"_blank\">GamesRadar</a>, <a href=\"http://www.zam.com/author/jody-macgregor\" target=\"_blank\">Zam</a>, <a href=\"https://web.archive.org/web/20170606042647/http://www.glixel.com/contributor/jody-macgregor\" target=\"_blank\">Glixel</a>, <a href=\"https://fiveoutoftenmagazine.com/downloads/issue-16-identity/\" target=\"_blank\">Five Out of Ten Magazine</a>, and <a href=\"https://web.archive.org/web/20171009125722/https://www.playboy.com/authors/jody-macgregor\" target=\"_blank\">Playboy.com</a>, whose cheques with the bunny logo made for fun conversations at the bank. Jody's first article for PC Gamer was about the <a href=\"https://www.pcgamer.com/the-audio-of-alien-isolation/\">audio of Alien Isolation</a>, published in 2015, and since then he's written about <a href=\"https://www.pcgamer.com/why-silent-hill-belongs-on-pc/\">why Silent Hill belongs on PC</a>, <a href=\"https://www.pcgamer.com/10-years-on-recettear-an-item-shops-tale-is-still-the-best-fantasy-shopkeeper-tycoon-game/\">why Recettear: An Item Shop's Tale is the best fantasy shopkeeper tycoon game</a>, and <a href=\"https://www.pcgamer.com/there-is-so-so-much-weird-shit-in-lost-ark/\">how weird Lost Ark can get</a>. Jody edited PC Gamer Indie from 2017 to 2018, and he eventually lived up to his promise to play every Warhammer videogame.</p> Arkham Horror: The Card Game is a well-loved and highly recommended beast—it even made our list of the best co-op board games —but it can be a hard game to get to the table. There's a lot of setup, and even though it's not the kind of collectible board game with booster packs, each player does have to construct a deck representing their doomed Lovecraftian investigator from the available cards in the base set and whatever expansions you own. Which is why I've only played it once or twice, and why the board game internet is full of posts where players commiserate with each other about having trouble getting their friends into it. Here to potentially save the day is the newly announced digital edition, which promises to be a faithful adaptation that, according to its press release, \"fully implements the award-winning tabletop game, card for card and ruling for ruling, while optimizing interactions and rules for online play.\" Sounds nice. Each of the one-to-four players will choose from 15 investigators to build a deck around, then pit them against a sequence of scenarios representing whatever eldritch and arcane and quite possibly squamous monstrosity they're unearthing, at risk to their health and sanity points. At launch the digital edition will include all of the tabletop version's Revised Core Set and Dunwich Legacy expansion, with years worth of future expansions to potentially come as DLC. (I hear the Carcosa one is particularly good thanks to its twisty story.) Hopefully players will be able to join a game even if they don't all own the same DLC, though. \"I've been a dedicated Arkham Horror player for almost as long as I've been building video games,\" said Chris Fortier, founder of developer Tree Fort Games. \"Partnering with Fantasy Flight Games to create an enhanced, digital edition for fellow fans is a literal dream come true. We're building the game to be an authentic experience that brings core set–nostalgia to long-time Arkham Horror fans like me, while also welcoming a whole new group of gamers into this beloved experience.\" Arkham Horror: The Card Game – Digital Edition is scheduled for a ",
+   "image": "https://cdn.mos.cms.futurecdn.net/4KwAaLtU2NfV6UySFU8eLf-1920-80.jpg",
+   "ts": 1796608682.139555,
+   "msg": 1102
   }
  },
- "updated_at": "2026-12-07T00:36:34Z"
+ "updated_at": "2026-12-07T02:01:57Z"
 }
