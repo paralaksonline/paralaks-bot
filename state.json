@@ -1206,7 +1206,10 @@
   "641a57a52abe": 1796615902.4185636,
   "f32a4899ab36": 1796620221.3564794,
   "fe403aab5972": 1796620226.124982,
-  "7776f402eaae": 1796624689.5631776
+  "7776f402eaae": 1796624689.5631776,
+  "2f441a719e1c": 1796636593.4359388,
+  "af682dcba312": 1796636593.4359388,
+  "efc341e23c5c": 1796636599.251586
  },
  "sent": [
   {
@@ -6338,19 +6341,18 @@
    "game": "Halo",
    "event": "marcus lehto open to helping next halo game",
    "msg": 1105
+  },
+  {
+   "id": "efc341e23c5c",
+   "ts": 1796636599.7666583,
+   "source": "Eurogamer",
+   "title": "GTA 6 already has snow, modders discover, sparking even more speculation there's a festive holiday event waiting to happen",
+   "game": "Grand Theft Auto VI",
+   "event": "gta 6 engine snow code discovered",
+   "msg": 1106
   }
  ],
  "pending": {
-  "1ace5fcf98df": {
-   "url": "https://www.eurogamer.net/grand-theft-auto-6-xbox-first-mythic-achivement-unlocked",
-   "source": "Eurogamer",
-   "title": "GTA 6 players on Xbox Series X/S are already 100 percenting Rockstar's massive game and unlocking its 55 achievements, just nine days after release",
-   "summary": "Grand Theft Auto 6 officially released for PlayStation 5 and Xbox Series X/S on 19th November. Just nine days later, one dedicated Xbox player has managed to unlock all 55 in-game achievements, also becoming the first person to earn GTA 6's Mythic Achievement. Read more",
-   "content": "",
-   "image": "https://assetsio.gnwcdn.com/GTA6_5nov-(21).jpg?width=690&quality=85&format=jpg&auto=webp",
-   "ts": 1796048921.7765934,
-   "msg": 768
-  },
   "f97240435fb4": {
    "url": "https://www.eurogamer.net/milki-delivery-now-playing",
    "source": "Eurogamer",
@@ -9340,7 +9342,17 @@
    "image": "https://assets-prd.ignimgs.com/2026/09/29/assets-2026-06-1780857686-3b-hce-energy-sword-no-logo-3840x2180-1790710842204.png",
    "ts": 1796624690.0883467,
    "msg": 1105
+  },
+  "efc341e23c5c": {
+   "url": "https://www.eurogamer.net/grand-theft-auto-6-snow-weather-tech-modder",
+   "source": "Eurogamer",
+   "title": "GTA 6 already has snow, modders discover, sparking even more speculation there's a festive holiday event waiting to happen",
+   "summary": "Of all the different weather scenarios possible in Grand Theft Auto 6 , snow is not among them. That is, in part, because it doesn't snow in Florida, the real-world American state the game's Leonida is based on. But that doesn't mean GTA 6's engine isn't capable of creating snow, as some modders have found. Read more",
+   "content": "",
+   "image": "https://assetsio.gnwcdn.com/gta-6-headline-launch-gallery-10.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "ts": 1796636599.7666638,
+   "msg": 1106
   }
  },
- "updated_at": "2026-12-07T08:15:59Z"
+ "updated_at": "2026-12-07T09:47:16Z"
 }
