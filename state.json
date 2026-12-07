@@ -1290,7 +1290,11 @@
   "e6ffb9cd6209": 1796683964.3098586,
   "2bd0ed02e45c": 1796683964.309873,
   "cb0b6770fc82": 1796683966.0445988,
-  "6390e45d547c": 1796683966.0446696
+  "6390e45d547c": 1796683966.0446696,
+  "b234b9eed4a9": 1796687294.8820693,
+  "0255c0896d1d": 1796687551.8832278,
+  "6388695f36d9": 1796687553.4827495,
+  "0b3b2b798318": 1796687553.4828162
  },
  "sent": [
   {
@@ -6845,29 +6849,27 @@
    "game": "War Thunder",
    "event": "war thunder official forums closing end of year",
    "msg": 1173
+  },
+  {
+   "id": "0255c0896d1d",
+   "ts": 1796687552.2826345,
+   "source": "IGN",
+   "title": "GTA 6 Fans Discover Eerie Cryptic Message Hidden Inside of a New Song",
+   "game": "Grand Theft Auto VI",
+   "event": "gta 6 fans discover cryptic message in new song",
+   "msg": 1174
+  },
+  {
+   "id": "0b3b2b798318",
+   "ts": 1796687554.8519175,
+   "source": "Polygon",
+   "title": "Ubisoft Gets Called Out Inside New Rayman Game With Hidden Anti-AI Screed",
+   "game": "Rayman Legends Retold",
+   "event": "rayman game hides anti ai message against ubisoft",
+   "msg": 1175
   }
  ],
  "pending": {
-  "cebe911e4b23": {
-   "url": "https://www.gematsu.com/2026/12/moonhack-launches-in-summer-2027",
-   "source": "Gematsu",
-   "title": "MoonHack launches in summer 2027",
-   "summary": "MoonHack, an “emotional cyber-noir adventure game,” will launch for PC via Steam in summer 2027, …",
-   "content": "MoonHack, an “emotional cyber-noir adventure game,” will launch for PC via Steam in summer 2027… Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/11/MoonHack-Release-Window_12-01-26.jpg",
-   "ts": 1796132655.0929441,
-   "msg": 823
-  },
-  "fb0d1a2725eb": {
-   "url": "https://www.gematsu.com/2026/12/little-cheese-works-launches-in-2027",
-   "source": "Gematsu",
-   "title": "Little Cheese Works launches in 2027",
-   "summary": "Cooperative action game Little Cheese Works will launch for PC via Steam in 2027, publisher …",
-   "content": "Cooperative action game Little Cheese Works will launch for PC via Steam in 2027, publisher … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/11/Little-Cheese-Works_12-01-26.jpg",
-   "ts": 1796132656.7273371,
-   "msg": 824
-  },
   "8ce84ec7df2f": {
    "url": "https://www.gematsu.com/2026/12/bloodbreaker-labyrinth-of-the-witch-launches-in-july-2027-for-ps5-xbox-series-switch-2-switch-and-pc",
    "source": "Gematsu",
@@ -9847,7 +9849,27 @@
    "image": "https://cdn.mos.cms.futurecdn.net/w3d8GJS8Wirn6dLZaPz3GS-1920-80.jpg",
    "ts": 1796683964.8444586,
    "msg": 1173
+  },
+  "0255c0896d1d": {
+   "url": "https://www.ign.com/articles/gta-6-hidden-message-easter-egg-radio-circoloco-records-rhythm-of-the-night",
+   "source": "IGN",
+   "title": "GTA 6 Fans Discover Eerie Cryptic Message Hidden Inside of a New Song",
+   "summary": "GTA 6 fans have discovered a new song that includes a creepy hidden message, which may lead to a larger mystery in Leonida.",
+   "content": "GTA 6 fans have discovered a new song that includes a creepy hidden message, which may lead to a larger mystery in Leonida. On the Circoloco Records Radio station, you can hear a song called \"Rhythm of the Night\" by Michael Bibi. It's a pretty groovy track on its own, but toward the end of the song, you can hear a distorted voice speaking. One fan isolated the vocals and discovered that it appears to be a message for the player. It instructs them to \"drive beyond the marshes\" at the edge of the map, past broken signs where the radio fades to black. Apparently, you'll eventually see a road that leads to a town that shouldn't exist and get a glimpse at a burning lighthouse out at sea. A voice will also come on the radio and will lead to some mysterious location. It's all extremely cryptic and eerie. There's no freaking way GTA 6 hid this in the radio! 😳 This is easily the CREEPIEST hidden message I've heard so far. How did nobody notice this? 😭 #GTA6 https://t.co/HAbO8ufmJn — Vice & Cinema (@ViceAndCinema) December 7, 2026 Could all of this just be a weird coincidence and it leads to nothing? Sure, but it seems highly unlikely. The song was produced through Circoloco Records, which is Rockstar's very own personal record label. The song is also brand new, so it's entirely feasible that Rockstar worked with Michael Bibi to construct some kind of clue for an Easter egg it planted in GTA 6. The game is filled with weird, unnerving mysteries that range from hunts for missing people to supernatural occurrences. One of the game's side quests even leads players toward a locked bunker in the marshlands. Unlocking it appears to provide its own resolution, but is it possible that these two things are connected? I have no idea. I suppose the biggest clue that you're on the right track would be having your radio cut out. I have yet to experience that anywhere on the map throughout my 100+ hours of playing, so it seems like a unique clue. I scouted around in Grassrivers, where GTA 6's marshes are, and didn't find anything relating to the ominous broadcast. Hopefully someone will be able to put the pieces together, because it sounds like there could be an entire town or piece of the map that is otherwise undiscovered. We’ve got the Official GTA 6 guide here on IGN, complete with comprehensive walkthroughs for every chapter and mission. No matter where you are in the story, you’ll want to check our guides to Chapter 1 Missables , Chapter 2 Missables , Chapter 3 Missables , and Chapter 4 Missables before moving on. Our guides and interactive map can also help you track down Standout Vehicles and Unique Weapon Variants , plus collectibles like Discovered Styles and much more.",
+   "image": "https://assets-prd.ignimgs.com/2026/11/17/gta-6-spekulationen-beziehungssystem-1794933650291.jpg",
+   "ts": 1796687552.282639,
+   "msg": 1174
+  },
+  "0b3b2b798318": {
+   "url": "https://www.polygon.com/rayman-legends-retold-easter-egg-anti-ai-ubisoft/",
+   "source": "Polygon",
+   "title": "Ubisoft Gets Called Out Inside New Rayman Game With Hidden Anti-AI Screed",
+   "summary": "Rayman Legends Retold includes a hidden message from a game dev that lashes out at publisher Ubisoft over AI and remote work.",
+   "content": "Players have discovered an Easter egg (of sorts) in Ubisoft's latest Rayman game, Rayman Legends Retold , that is sure to be patched out now that it's public. When players input a certain cheat code, the game plays an anti-AI and pro-labor screed that appears to be written by a game developer and aimed at publisher Ubisoft, which recently instituted new generative AI guidelines, according to one report .",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/05/rayman-legends-retold-fire-level.png",
+   "ts": 1796687554.8519213,
+   "msg": 1175
   }
  },
- "updated_at": "2026-12-07T22:56:41Z"
+ "updated_at": "2026-12-07T23:56:30Z"
 }
