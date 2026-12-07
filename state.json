@@ -1278,7 +1278,19 @@
   "695c48fdbd46": 1796677181.8509517,
   "3c4eeea20d11": 1796680513.6886692,
   "473325a7d564": 1796680665.8138762,
-  "d54512ce4494": 1796680667.36834
+  "d54512ce4494": 1796680667.36834,
+  "7bf23d60b555": 1796683913.4972298,
+  "315088fdc06c": 1796683913.4972298,
+  "3163ea9a5609": 1796683913.4972298,
+  "e1a78b25f341": 1796683913.4972298,
+  "8262b678263b": 1796683913.4972298,
+  "5ee60512fbda": 1796683962.5349815,
+  "fb4ee2a72c93": 1796683962.535014,
+  "c22ab043d807": 1796683964.309726,
+  "e6ffb9cd6209": 1796683964.3098586,
+  "2bd0ed02e45c": 1796683964.309873,
+  "cb0b6770fc82": 1796683966.0445988,
+  "6390e45d547c": 1796683966.0446696
  },
  "sent": [
   {
@@ -6815,29 +6827,27 @@
    "game": "Portal 2",
    "event": "valve disables portal 2 coop matchmaking",
    "msg": 1171
+  },
+  {
+   "id": "fb4ee2a72c93",
+   "ts": 1796683963.1095898,
+   "source": "GamesRadar",
+   "title": "Bungie chief says \"when Destiny 2 went end of service\" it was a\" life mission to try to restore it\"",
+   "game": "Destiny 2",
+   "event": "bungie discusses destiny 2 restoration efforts",
+   "msg": 1172
+  },
+  {
+   "id": "2bd0ed02e45c",
+   "ts": 1796683964.8444452,
+   "source": "PC Gamer",
+   "title": "The War Thunder forum, home to so many fun, informative leaks of classified military intelligence, is closing at the end of the year",
+   "game": "War Thunder",
+   "event": "war thunder official forums closing end of year",
+   "msg": 1173
   }
  ],
  "pending": {
-  "47068338e835": {
-   "url": "https://www.gematsu.com/2026/12/railborn-launches-in-early-access-in-spring-2027",
-   "source": "Gematsu",
-   "title": "Railborn launches in Early Access in spring 2027",
-   "summary": "Railborn, a survival game where you build a train from scratch to stay alive, will …",
-   "content": "Railborn, a survival game where you build a train from scratch to stay alive, will … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/11/Railborn-EA_12-01-26.jpg",
-   "ts": 1796132651.7658188,
-   "msg": 821
-  },
-  "3758018482ce": {
-   "url": "https://www.gematsu.com/2026/12/jubutsu-chan-cursed-desktop-pets-announced-for-pc",
-   "source": "Gematsu",
-   "title": "Jubutsu Chan: Cursed Desktop Pets announced for PC",
-   "summary": "C#4R4CT3R, the studio behind the upcoming Rain98, has announced Jubutsu Chan: Cursed Desktop Pets, an …",
-   "content": "4R4CT3R, the studio behind the upcoming Rain98, has announced Jubutsu Chan: Cursed Desktop Pets, an … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/11/Jubutsu-chan-Ann_12-01-26.jpg",
-   "ts": 1796132653.4572082,
-   "msg": 822
-  },
   "cebe911e4b23": {
    "url": "https://www.gematsu.com/2026/12/moonhack-launches-in-summer-2027",
    "source": "Gematsu",
@@ -9817,7 +9827,27 @@
    "image": "https://cdn.mos.cms.futurecdn.net/rtEXSTFGZzEkLC9GYTpUUW-1920-80.jpg",
    "ts": 1796680666.1682348,
    "msg": 1171
+  },
+  "fb4ee2a72c93": {
+   "url": "https://www.gamesradar.com/games/destiny/bungie-chief-says-when-destiny-2-went-end-of-service-i-will-say-it-was-a-life-mission-to-try-to-restore-it/",
+   "source": "GamesRadar",
+   "title": "Bungie chief says \"when Destiny 2 went end of service\" it was a\" life mission to try to restore it\"",
+   "summary": "Josh Deane speaks \"frustration\" over Marathon and that Bungie had \"gotten to the point where we were\"",
+   "content": "null Bungie product head and Marathon GM Josh Deane says his \"life mission\" is to restore Destiny following an abrupt and disappointing end to Destiny 2's active development. Deane spoke to Jake Lucky in a chat with Gaming World Interviews, focusing on upcoming changes to Marathon, including the big December 8 Symbiosis update, but also discussing Bungie's wider vision as a studio. Destiny, he reiterates, is still a major part of that. Marathon is now adding in the sort of PvE buildcrafting associated with Destiny 2, but Deane says the games will and must remain distinct in their feel, design goals, and power fantasies. To the Destiny fans who are frustrated seeing Marathon pushed while Destiny withers, Deane offers an olive branch. \"I don't think it was just about viewing it from the community,\" Deane says of players who felt upset that Marathon was replacing Destiny. \"It was also what I felt. And I think that is in very much a shared space of not just empathy, but frustration that we'd gotten to the point where we were. I think the community reaction – they're justified in looking at how us, as a studio, were managing both of these games and worlds and communities. \"When Destiny 2 went end of service, I will say it was a life mission to try to restore it,\" he continues. \"And regardless of the path that it has to take to do that, it has to be an essential part of our future.\" Deane says he, too, \"struggled\" with the untimely end of Destiny 2, and now \"the majority of my efforts are, right this instant, even this week\" is about \"standing up Destiny going into the future.\" He describes its immediate future as a \"road to recovery,\" which Bungie outlined briefly earlier this year with roadmaps-within-roadmaps charting such hopeful outcomes as \"a new forever Destiny\" and \"Destiny 'Legacy.'\" But Destiny 2 remains inert. Echoing previous promises, Deane commits to more regular communication from Bungie and rapid responses to proposed issues. He says \"what we want to achieve with Destiny,\" and what does happen with Marathon, should be evaluated as evidence of that strategy going forward. Symbiosis looks like a huge change for Marathon, but it's still positioned as the setup to a larger Marathon Evolved update coming in March. Bungie tipping its hat to Halo: Combat Evolved is no coincidence, Deane suggests. Building \"a world that you can't wait to get back to\" is the tree from which all these games branch, he says – the reason \"Destiny is so special, why we think Marathon has the potential to be like that, as well as even Halo in the past.\" Bungie addresses \"the haters\" as it tries to save Marathon, admits \"the public is correctly so dubious\" about approaching the game",
+   "image": "https://cdn.mos.cms.futurecdn.net/gXQniMea8bmZwYiRZPV9mG-1920-80.jpg",
+   "ts": 1796683963.109595,
+   "msg": 1172
+  },
+  "2bd0ed02e45c": {
+   "url": "https://www.pcgamer.com/games/sim/the-war-thunder-forum-home-to-so-many-fun-informative-leaks-of-classified-military-intelligence-is-closing-at-the-end-of-the-year/",
+   "source": "PC Gamer",
+   "title": "The War Thunder forum, home to so many fun, informative leaks of classified military intelligence, is closing at the end of the year",
+   "summary": "It won't be the same without you.",
+   "content": "null Gaijin Entertainment has announced that the official War Thunder forums will be switched to read-only mode on December 28, and \"removed entirely\" on February 8, 2027. \"We appreciate that this will be disappointing news for many of you,\" Gaijin wrote in the forum closure announcement . \"The forum is home to years of contributions from some incredibly knowledgeable and dedicated members of our community, and we recognize just how much time and effort has gone into making it what it is.\" That sounds like a pretty valuable tool alright, and so you might wonder why Gaijin is ditching it. \"The official War Thunder forums are being replaced by other, faster methods of communication,\" Gaijin said, which of course means Discord. And while PC Gamer's Lauren Morten pointed out a few years ago, extremely correctly , that Discord servers are a poor substitute for a proper forum , Gaijin said it will be \"an easy transition,\" and it's setting up Discord forums \"that have a similar structure to the official forum.\" So it'll be like the War Thunder forums to some degree, except... not. My obvious unhappiness with the closure might seem a little strong, given that I don't play War Thunder myself. That arises from two sources. First, I'm bitterly against any forum closure: It's been 10 years since BioWare closed its own official forums , and I'm still pissed off about it. Forums are an indispensable tool, treasuries of knowledge and experience that simply cannot be replaced, and while we mourn their loss piecemeal now, we will one day regret on a broad, massive scale our eagerness to yield to the false god of convenience . Beyond that, the War Thunder forums are unique. Most forums will help you troubleshoot a technical problem or get past a tough boss fight; the War Thunder forums will, on a good day, serve you classified intel on fifth-gen multirole fighters. That sounds like the kind of story your grampy would tell you to make ARPANET sound cool, but it is in fact true, and it became so commonplace that by 2023 it hardly raised an eyebrow among anyone who wasn't a War Thunder forums moderator. It was actually kind of endearing, because people weren't dropping this info for money or ideology, but out of a much purer motivation: To win an argument on the internet. I loved 'em for it, and I'm really going to miss it. Maybe that 'damn the torpedoes' attitude will carry over to the War Thunder Discord, but I doubt it. Some behavior is very specifically forum behavior, and it just doesn't work anywhere else. (Image credit: Gunjob) I'm not the only one disappointed. Responses to the announcement are almost universally negative, for reasons ranging from Discord's overall lack of suitability for the task to the fact that it's not legally available in several countries where War Thunder is popular, including China, Russia, and Turkiye. There's also upset that Gaijin is wiping the forums rather than preserving them, which as one user said means \"years of information, knowledge, and discussion\" will be permanently lost. GxneralEagle-live did think of one upside to the change: (Image credit: GxneralEagle-live) At least one forum user asked if the change was at all prompted by leaks of classified and restricted military intel on the War Thunder forums. I had the same thought, so I dropped the studio an email to ask. I'll let you know if they say yes. In the meantime... A brief and incomplete history of War Thunder forum leaks of classified and restricted military intel over the years: July 2021: Challenger 2 MBT - Poster says the British tank's modelling left it too vulnerable to enemy fire October 2021: Leclerc MBT - Posters argue over the turret rotation speed of French tank variants June 2022: DTC10-125 anti-tank round - Poster claimed War Thunder's simulation of the Chinese munition was inaccurate January 2023: F-16 Fighting Falcon - Poster says \"During early AMRAAM testing you can see how F-16A would equip the AIM-120 and use TWS on the non-MFD s",
+   "image": "https://cdn.mos.cms.futurecdn.net/w3d8GJS8Wirn6dLZaPz3GS-1920-80.jpg",
+   "ts": 1796683964.8444586,
+   "msg": 1173
   }
  },
- "updated_at": "2026-12-07T22:01:41Z"
+ "updated_at": "2026-12-07T22:56:41Z"
 }
