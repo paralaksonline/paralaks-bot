@@ -1229,7 +1229,18 @@
   "30bbaf228ea8": 1796644235.366727,
   "f8379d7aed8f": 1796644237.06131,
   "cc3ecdbfad2e": 1796644238.7513309,
-  "f7e9c24174d7": 1796644238.7514021
+  "f7e9c24174d7": 1796644238.7514021,
+  "31394bbda4e9": 1796647629.5281901,
+  "3da0c4661854": 1796647629.5281901,
+  "0167edc18f7b": 1796647638.4108624,
+  "f3c1acee349b": 1796647638.410893,
+  "3dabb7268f35": 1796647640.0043736,
+  "7eb730d7dd29": 1796647640.0044494,
+  "9eb4db5f0cac": 1796647641.6276476,
+  "5be27a193900": 1796647643.243675,
+  "c1ae65ffefdb": 1796647644.85475,
+  "548a0b441f39": 1796647646.4923973,
+  "6bf69fc5864b": 1796647658.737365
  },
  "sent": [
   {
@@ -6451,69 +6462,63 @@
    "game": "",
    "event": "ps5 console stock shortage refurbished preorders",
    "msg": 1115
+  },
+  {
+   "id": "f3c1acee349b",
+   "ts": 1796647638.804254,
+   "source": "GamesRadar",
+   "title": "Baldur's Gate 3 boss says \"we'll do our utter best\" to make Larian's next RPG Divinity \"something special\"",
+   "game": "Divinity",
+   "event": "larian working on next divinity rpg",
+   "msg": 1116
+  },
+  {
+   "id": "7eb730d7dd29",
+   "ts": 1796647640.4275343,
+   "source": "GamesRadar",
+   "title": "Fortnite lead says AI use is being \"discussed,\" but CEO Tim Sweeney says \"Epic is all in on AI\"",
+   "game": "Fortnite",
+   "event": "epic games discusses ai use in fortnite",
+   "msg": 1117
+  },
+  {
+   "id": "9eb4db5f0cac",
+   "ts": 1796647642.0435627,
+   "source": "GamesRadar",
+   "title": "Saving Mass Effect and Dragon Age is \"very hard,\" BioWare co-founder says",
+   "game": "",
+   "event": "bioware cofounder on saving mass effect dragon age",
+   "msg": 1118
+  },
+  {
+   "id": "5be27a193900",
+   "ts": 1796647643.6546388,
+   "source": "PC Gamer",
+   "title": "WoW: Forever has removed, bugged talents that can be accessed via chat commands, because they're just tucked away 10,000 pixels off-screen",
+   "game": "World of Warcraft",
+   "event": "world of warcraft chat commands unlock removed talents",
+   "msg": 1119
+  },
+  {
+   "id": "c1ae65ffefdb",
+   "ts": 1796647645.2922394,
+   "source": "IGN",
+   "title": "What to Expect from The Game Awards 2026",
+   "game": "",
+   "event": "what to expect from the game awards 2026",
+   "msg": 1120
+  },
+  {
+   "id": "548a0b441f39",
+   "ts": 1796647646.9109921,
+   "source": "VGC",
+   "title": "The modern Doom trilogy’s lore is so complex that many of its developers didn’t even know it, former producer says",
+   "game": "Doom",
+   "event": "doom trilogy lore was too complex for developers",
+   "msg": 1121
   }
  ],
  "pending": {
-  "54ebcd503732": {
-   "url": "https://www.gematsu.com/2026/11/devolver-direct-volvys-game-factory-set-for-december-3",
-   "source": "Gematsu",
-   "title": "Devolver Direct: Volvy’s Game Factory set for December 3",
-   "summary": "Devolver Digital will host Devolver Direct: Volvy’s Game Factory on December 3 at 2:00 p.m. …",
-   "content": "Devolver Digital will host Devolver Direct: Volvy’s Game Factory on December 3 at 2:00 p.m. Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/11/Devolver-Direct-Ann_11-30-26.jpg",
-   "ts": 1796056587.756577,
-   "msg": 778
-  },
-  "76ec93761567": {
-   "url": "https://www.polygon.com/gta-6-standout-vehicles-port-gellhorn-locations-list-grand-theft-auto/",
-   "source": "Polygon",
-   "title": "All Port Gellhorn standout vehicles in GTA 6",
-   "summary": "This is a guide listing where to find all of the standout vehicles in Port Gellhorn in GTA 6.",
-   "content": "There are 31 Port Gellhorn standout vehicles in Grand Theft Auto 6 , ranging from a colorful mobility scooter and multiple unique bicycles to some of the fastest cars in the game, thanks to the nearby racetrack. While this guide focuses on Port Gellhorn, it also includes the surrounding areas of Draper Island, Wild Hog Point, Gellhorn Raceway, and it encroaches very slightly into Frogswater.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/gta-6-standout-vehicles-port-gellhorn-header.jpg",
-   "ts": 1796056589.5113323,
-   "msg": 779
-  },
-  "7046c0412d70": {
-   "url": "https://www.polygon.com/zenimax-bethesda-softworks-name-change-fallout-elder-scrolls/",
-   "source": "Polygon",
-   "title": "It’s the End of an Era for Fallout and Elder Scrolls Publisher Zenimax",
-   "summary": "Fallout and Elder Scrolls publisher ZeniMax officially changes name to Bethesda Softworks under Xbox ownership",
-   "content": "2026 marks the 40th anniversary of Bethesda Softworks , the company behind series such as Fallout and The Elder Scrolls . For most of its existence , Bethesda has been a subsidiary of ZeniMax Media, which was purchased by Xbox in 2021 , creating a nesting doll of corporate names. The one gamers know best, however, is still Bethesda Softworks. To celebrate its 40th anniversary, the company is making one major change to simplify things.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/12/fallouts2tbimage3_3000.jpg",
-   "ts": 1796056591.2528014,
-   "msg": 780
-  },
-  "3aae63ab2c1b": {
-   "url": "https://www.gematsu.com/2026/11/attack-on-titan-3-demo-launches-december-1",
-   "source": "Gematsu",
-   "title": "Attack on Titan 3 demo launches December 1",
-   "summary": "A demo for publisher Koei Tecmo and developer Omega Force’s Attack on Titan 3 will …",
-   "content": "A demo for publisher Koei Tecmo and developer Omega Force’s Attack on Titan 3 will … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/11/Attack-Titan-3-Demo_11-30-26.jpg",
-   "ts": 1796056593.0307481,
-   "msg": 781
-  },
-  "1f825c94c1c5": {
-   "url": "https://www.ign.com/articles/gta-6-ending-explained",
-   "source": "IGN",
-   "title": "GTA 6 Ending Explained",
-   "summary": "There are many, many different ways Jason and Lucia's Story can end in Grand Theft Auto 6. Here is GTA 6's ending explained.",
-   "content": "Warning: This article contains full story spoilers for GTA 6. So, you’ve reached the end of GTA 6’s story and just want to clarify a few things. Or perhaps you just want to read about the different ways Jason and Lucia’s tale can end. Well, you’re in the right place. Grand Theft Auto 6 has at least 14 variations when it comes to its final moments, and we’re going to run through what happens in each, as well as most of chapter five for some much-needed context. I won’t be telling you exactly how to get each ending; that’s what our wonderful step-by-step guide is for, but I will be digging into the repercussions for the couple on the run. So, let's get to it, starting with how chapter four wraps up. End of Chapter 4 Following the big job at VCIA, it’s time for Jason and Lucia to finally deal with the hard drive that got them into this whole mess back in chapter one’s finale. By now, we know that it contains some damning footage of Senator Camilla Fuentes which could be used for blackmail purposes. And so, Raul’s plan is to auction it off and hand it over to the highest bidder, securing them yet another huge payday. Sadly, he never gets to see that plan through. Jason and Lucia receive a mysterious note telling them to meet Raul on his boat, only to arrive and find the place has been ransacked. After exploring the scene, the couple finds their former heist leader beaten, tortured, and left barely alive. Jason opts to end his suffering, but not before Raul insists it wasn’t him who gave them away, but Valentina, who informed Mendez of their plan. Speaking of the devil, a huge number of law enforcement officers then arrive on the scene as Jason and Lucia fight their way out, finally escaping after hiding under some garbage on a boat. After living a life of luxury for much of chapter four, they are now back at zero. Mendez has frozen their bank accounts, and the whole of Leonida’s police force is on the lookout for them. After assessing what to do, you’re presented with one of GTA 6’s bigger choices that may affect your ending — if your relationship level is lower than Crazy in Love, that is. Here, you can choose whether the couple stay together or break up. While this does hold repercussions, it does not impact the next stage of the story, which has you searching for Andrea, Raul’s most trusted accomplice. Following a nervous drive to the Aqua Stadium, Jason and Lucia find Andrea sat on its dilapidated steps. She hands over the drive and tells them to never contact her again, washing her hands of the whole ordeal. Moments later, Mattia gets in touch for the first time since landing them in all of this trouble chapters ago. Unsure whether to trust him, the couple head to the storage facility where they’ve been holding onto the mysterious statue that came packed with the drive. There, they receive another message from Mattia, asking them to meet him at a rooftop bar with his things so this can all be sorted out. Instead, they are met by Giorgio, the head of the criminal organisation Mattia is related to. He accuses Lucia of stealing the statue, dangling her over the rooftop edge, before Jason comes to her rescue. They are both then kidnapped and taken to be interrogated in a freezer room full of hanging animal carcasses. It’s all very classic mob stuff. There, it is revealed that Mattia stole the priceless statue and drive, with the aim of selling them to start a new life with Kat and leave a life of crime behind them — mirroring Jason and Lucia’s own story of desired escape. The problem is, once Mattia realised that the police were aware of the package at the Grassrivers visitor’s centre, he instead sent Jason and Lucia to get ambushed, thus placing them in this whole predicament. Giorgio sees an opportunity to use this whole mess to his advantage, though, and hires the couple to work for him. He promises that his connections to people high up in government and law enforcement mean that they’ll have no need for the new identities th",
-   "image": "https://assets-prd.ignimgs.com/2026/11/30/gta-6-ending-1796052319983.jpg",
-   "ts": 1796060366.8279178,
-   "msg": 782
-  },
-  "bdd1ddc88207": {
-   "url": "https://www.ign.com/articles/why-gta-6s-breakfast-run-is-the-gaming-moment-of-the-year",
-   "source": "IGN",
-   "title": "Why GTA 6's Breakfast Run Is the Gaming Moment of the Year",
-   "summary": "The shiver-inducing Breakfast Run not only instantly cements itself as the gaming moment of the year, but it’s also instantly in the conversation as one of gaming’s greatest-ever playable needle drops",
-   "content": "Warning! This article and video contains a spoiler concerning a key music track used in GTA 6, Chapter 2. Jason and Lucia have resolved to rob a waffle house. It’s a non-descript diner in a podunk town miles from the glitz and glamour of Vice City. “You ready?” asks Jason, head turned to his literal partner in crime. You could confuse his stone-faced delivery as detached indifference, but it’s more nuanced than that. That is, you can take the soldier out of the army, but you can’t take the soldier out of the man. He’s compartmentalising. Stress and doubt are out. The job is the focus, and it’s simply a task to complete efficiently. “Baby, this has been a long time comin’,” replies a grinning Lucia, clearly buzzing with excitement. In the moment, her comment arrives as a wave of relief following her time alone during Jason’s lengthy recovery. Outside of the context of the story, however, her words take on a second meaning. After all, it’s been 13 years since GTA 5. It’s been a long time for all of us, and it’s impossible not to get swept up in the gravity of Lucia’s response when combined with the music building behind them. That music? Dire Straits’ iconic Money for Nothing. The swelling synth. The dramatic drum cadenza. Crescendoing just as the pair complete their conversation in the car, the guitar kicks in just as Jason and Lucia literally kick their way into the waffle house. One of the most sonically unmistakable riffs in rock quickly settles into its groove as Jason and Lucia settle into their own. “Everybody! Hands where we can see them!” shouts Lucia. “Hands! Or you’ll be spittin’ teeth in those waffles, b—h!” Breakfast Run unfolds from that point on as a playable montage, a brief but expertly crafted mission set entirely to Money for Nothing. It’s Rockstar reaching over from the back seat, pushing a cassette into the tape deck and saying, “Let me handle the radio for a second; this is important.” At any rate, the results speak for themselves. The shiver-inducing Breakfast Run not only instantly cements itself as the gaming moment of the year, it’s instantly in the conversation as one of gaming’s greatest-ever playable needle drops – up there with Far Away from Rockstar’s own Red Dead Redemption, and Sympathy for the Devil from Call of Duty: Black Ops. Check out the video above for an in-depth chat from Luke and Tristan about what makes Breakfast Run so special, and where Money for Nothing ranks amongst gaming’s greatest ever music moments. GTA 6 landed on November 19, annihilating records on its way to becoming the biggest entertainment launch of all time, with retail sales hitting $3.79 billion in its first 24 hours. In IGN’s review it was dubbed “the single most impressive video game I have ever played,” a sentiment shared by developers similarly stunned by how radically advanced it is. Just getting started in GTA 6, or wondering what to do next? You can get stuck into the Official Grand Theft Auto 6 guide right here on IGN, consult our Beginner's Guide or Leonida interactive map , or get an idea of all the incredible flourishes to keep an eye out for by checking out our look at 99 incredible details you can find in GTA 6.",
-   "image": "https://assets-prd.ignimgs.com/2026/11/30/breakfastrun-blogroll-1796023262958.jpg",
-   "ts": 1796060368.5990736,
-   "msg": 783
-  },
   "9d2d5f017bfd": {
    "url": "https://www.ign.com/articles/warhammer-40000-dawn-of-war-4-review",
    "source": "IGN",
@@ -9453,7 +9458,67 @@
    "image": "https://assetsio.gnwcdn.com/refurb-ps5.jpg?width=690&quality=85&format=jpg&auto=webp",
    "ts": 1796644239.2402549,
    "msg": 1115
+  },
+  "f3c1acee349b": {
+   "url": "https://www.gamesradar.com/games/action-rpg/baldurs-gate-3-boss-says-well-do-our-utter-best-to-make-larians-next-rpg-divinity-something-special/",
+   "source": "GamesRadar",
+   "title": "Baldur's Gate 3 boss says \"we'll do our utter best\" to make Larian's next RPG Divinity \"something special\"",
+   "summary": "The developers at Larian are \"so f**king good at what they do,\" Swen Vincke says",
+   "content": "<p>Anthony is an Irish entertainment and games journalist, now based in Glasgow. He previously served as Senior Anime Writer at Dexerto and News Editor at The Digital Fix, on top of providing work for Variety, IGN, Den of Geek, PC Gamer, and many more. Besides Studio Ghibli, horror movies, and The Muppets, he enjoys action-RPGs, heavy metal, and pro-wrestling. He interviewed Animal once, not that he won’t stop going on about it or anything.</p> We're coming up on exactly one year since Divinity was officially revealed by Larian Studios as the company's next game. Though it may be a while before we see the gloomy action-RPG proper, anticipation is strong, and the studio head's making it clear all systems are go internally. The game topped PC Gamer's list of the most wanted upcoming games. This prompted Swen Vincke, founder and CEO of Larian, to respond. \"I like seeing the team talk about what we're making - they're so fucking good at what they do,\" he writes on Twitter . \"It's a real pleasure to work with all of them.\" He then thanks the outlet and all the readers who got involved for the honor, and makes a proclamation. \"We'll do our utter best to make it something special,\" he states. I like seeing the team talk about what we're making - they're so fucking good at what they do. It's a real pleasure to work with all of them. And thank you @pcgamer and everyone who voted - we'll do our utter best to make it something special. December 3, 2026 After Baldur's Gate 3 , I don't think Larian has many doubters, but expectations are definitely on the higher side. That game legitimately shook the industry, becoming a runaway hit among players and sweeping the awards circuit. Another installment would've been the easy call, but instead of continuing to play in the Forgotten Realms, the devs are using that momentum to bring back the series that made the studio. The Divinity games already maintained a high standard - if you haven't played either of the Original Sin entries that precede Baldur's Gate 3, I recommend doing so - but with all the lessons learned from the third Baldur's Gate? This upcoming return could be quite special indeed. Going by the fiery announcement at last year's The Game Awards, we can count on Divinity leaving an impression. Divinity builds on Baldur's Gate 3's customizability with an expanded character creator: \"If you want to customize your lizard's genitals, be my guest\"",
+   "image": "https://cdn.mos.cms.futurecdn.net/FPheaHQoGz5GtQDyxh2Lvc-1920-80.jpg",
+   "ts": 1796647638.8042593,
+   "msg": 1116
+  },
+  "7eb730d7dd29": {
+   "url": "https://www.gamesradar.com/games/fortnite/fortnite-lead-says-ai-use-is-being-discussed-internally-following-backlash-to-new-season-but-ceo-tim-sweeney-isnt-having-it-epic-is-all-in-on-ai/",
+   "source": "GamesRadar",
+   "title": "Fortnite lead says AI use is being \"discussed,\" but CEO Tim Sweeney says \"Epic is all in on AI\"",
+   "summary": "Players are concerned that a number of assets in Fortnite Infinite may have been AI-generated",
+   "content": "<p>I'm GamesRadar+'s Deputy News Editor, working alongside the rest of the news team to deliver cool gaming stories that we love. After spending more hours than I can count filling The University of Sheffield's student newspaper with Pokemon and indie game content, and picking up a degree in Journalism Studies, I started my career at GAMINGbible where I worked as a journalist for over a year and a half. I then became TechRadar Gaming's news writer, where I sourced stories and wrote about all sorts of intriguing topics. In my spare time, you're sure to find me on my Nintendo Switch or PS5 playing through story-driven RPGs like Xenoblade Chronicles and Persona 5 Royal, nuzlocking old Pokemon games, or going for a Victory Royale in Fortnite.</p> The latest season of Fortnite is here, but what'd normally be an exciting time for the fanbase has been dampened amid concerns that AI has been used to generate certain assets and more in the battle royale. This has led to widespread backlash that's now been acknowledged by one of the game's leads and by Epic Games CEO Tim Sweeney. Fortnite Infinite: Season 1 was released over the weekend , and it didn't take long for players to uncover several assets that folks suspect were generated using AI. The text on certain signs, for example, uses an inconsistent font that appears typical of what we've come to expect of AI, while an in-game standee of the Tomatohead skin contains several errors that some believe could be the result of its artwork being AI-generated rather than hand-drawn. As you can see below, his fingers are different colors on each hand (neither actually matching the character's original colors), while the fingers on his left hand also appear to be merged together at the end. One of his belt buckles is also the wrong color. NEW FORTNITE AI ASSET🔴This one is disgusting... the AI got colors of tomato head completely wrong 😭 painting one finger blue and the other purple. Not even consistent what AI they using? https://t.co/5yzRgUOi6X December 6, 2026 Elsewhere, Fortnite leaks and news account Shiina has shared images of three unreleased Sprites (collectible creatures found in the battle royale) that will presumably become available to find in-game over the course of the season. These designs also raise AI red flags due to a few inconsistencies (for example, the antenna shape on the Moonwing Moth Sprite and the wobbly linework in the core of the Black Hole Sprite). Fortnite has added images for unreleased Sprites in the new update- Black Hole- Moss Puddle- Moonwing Moth https://t.co/kAcVXyJfzO December 6, 2026 On top of that, one 3D designer alleges that some terrain and map elements appear to have been created using 3D model generators such as Meshy and Tripo 3D, while others are concerned that certain icons in the game's Ranked mode appear to have been AI-generated. It doesn't help matters that a number of noticeable bugs and issues have been encountered, leading some to wonder if AI-assisted coding could be responsible, but this isn't clear. AI USE IN FORTNITE: FULL BREAKDOWN 🔴AI-generated sprites and artworkAI use in Ranked iconsInconsistent text on map assetsAI-assisted skin designsAI-generated terrain and map elementsAI in game developmentHOW MUCH OF FORTNITE USES AI??? 😭 https://t.co/Cdqguj4dKb December 7, 2026 FORTNITE AI GETS WORSE 🔴More and more extremely weird issues with the game popping up this season... Car driving through terrain, equipping skins completely broken, animation etc https://t.co/cGlOKlJZR9 December 6, 2026 As you can imagine, though, folks aren't happy. \"I really want to ignore all the bad but this is awful. I enjoy the gameplay of the season a lot, so seeing all this AI shit add up just saddens me more and more,\" one player responds on Twitter. \"The AI is making me wanna ditch Fortnite,\" says another , as another writes : \"Y'all are sucking the soul out of this game with all of the AI you're putting in. Replace everything with human-made art.\" Epic's res",
+   "image": "https://cdn.mos.cms.futurecdn.net/xyxkPV3QDDgLFMKK6RBVtc-1920-80.jpg",
+   "ts": 1796647640.4275472,
+   "msg": 1117
+  },
+  "9eb4db5f0cac": {
+   "url": "https://www.gamesradar.com/games/mass-effect/saving-mass-effect-and-dragon-age-is-very-hard-bioware-co-founder-says-support-is-like-thick-fog-it-looks-solid-but-as-you-approach-it-melts-away/",
+   "source": "GamesRadar",
+   "title": "Saving Mass Effect and Dragon Age is \"very hard,\" BioWare co-founder says",
+   "summary": "Former devs have speculated on whether EA would even sell the IP in the first place",
+   "content": "null BioWare co-founder Trent Oster has given an update on his attempts to save Mass Effect and Dragon Age from the jaws of EA. In an update on Twitter, Oster responds to people asking about the status of the Save Mass Effect and Save Dragon Age movements, saying, \"The going is hard. Very hard.\" He explains that being able to nail down support has been an issue, noting, \"Government support is like thick fog. It looks solid, but as you approach it melts away. Investment is similar, looking good, but fading as details solidify.\" People have been asking how things are going in the #SaveMassEffect and #SaveDragonAge front. The going is hard. Very hard. Government support is like thick fog. It looks solid, but as you approach it melts away. Investment is similar, looking good, but fading as details solidify December 5, 2026 BioWare 's closure came shortly after the publisher was acquired by Saudi Arabia's Private Investment Fund, Jared Kushner's Affinity Partners, and Silver Lake, with the purchase partly funded by EA taking on a debt of $20 billion. Naturally, with this in mind, layoffs were expected at the publisher, concerns which sadly came to fruition back in October when EA decided to shut down beloved RPG studio and canceled Mass Effect 5 . Following the cancellation, a social media movement to save Mass Effect begun, which had Oster talk about getting \"some of the original band back together,\" while offering up estimates for how much a potential revival would cost in the long run . Former BioWare staff have speculated on the likelihood of EA selling the IP like Dragon Age co-director Mark Darrah and Mass Effect 5 developer Romain Toutain. Unfortunately, the past tells the story well. EA has a pile of franchises that never get used at all anymore – a pile so high that it'd make Sony blush. And unlike PlayStation, which has licensed out the likes of Everybody's Golf and Patapon, EA has proven it's more than happy to let the likes of Command and Conquer and Sim City stay in the dungeon (alongside Dungeon Keeper), only to be let out for the occasional underwhelming mobile tie in. Mass Effect Universe would \"clean up\" Mass Effect 3's endings \"in a way that wouldn't piss everyone off,\" writer says.",
+   "image": "https://cdn.mos.cms.futurecdn.net/f2EsdTaGybpyymFty88FJH-1920-80.jpg",
+   "ts": 1796647642.0435658,
+   "msg": 1118
+  },
+  "5be27a193900": {
+   "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-has-removed-bugged-talents-that-can-be-accessed-via-chat-commands-because-theyre-just-tucked-away-10-000-pixels-off-screen/",
+   "source": "PC Gamer",
+   "title": "WoW: Forever has removed, bugged talents that can be accessed via chat commands, because they're just tucked away 10,000 pixels off-screen",
+   "summary": "\"This is obviously not intended.\"",
+   "content": "<p><br></p> Sometimes I feel a little guilty airing some developer's dirty laundry—I am soothed by the fact that, well, I didn't find this one. This is all Dave the Dev on YouTube's doing. But World of Warcraft: Forever does presently have a bug that seems like a quick 'that'll do' band-aid fix that's been left to ferment. As Dave the Dev explains (thanks, WoWHead ), it turns out that Forever currently has several talents—that is, abilities unlocked through the game's talent tree—which are unlockable through API commands, which are what usually make things like addons or specific macros available: \"Some of the spells that were supposedly removed are actually still here and they're still hooked up—there's not a lot of 'em, but there's a couple that're kind of crazy,\" Dave explains. The examples he uses are Improved Serpent Sting, which was removed from Forever entirely, and Lightning reflexes. This is possible because apparently Improved Serpent Sting is still there in the UI, it's just 10,000 pixels off screen: \"You can put points in it, it goes to the server, it confirms it, and it shows up and it's affected in-game.\" He then proceeds to prove it by using that API macro to purchase five ranks in Improved Serpent Sting and, surely enough, the talent points are spent, he's able to confirm it, and the tooltip for Serpent Sting has the increased 10% damage. A removed talent, all registered on the server. Now, I don't have a window to peek into Blizzard development, but if I had to take an educated guess, this really does seem like a quick fix that slipped through the gaps somewhere. That or there's some spaghetti code architectural reason why removing Improved Serpent Sting would cause the whole of the hunter class to collapse like a Jenga tower. It is also, unfortunately, very funny. Like discovering a loose piece of cereal you brushed under the sofa and forgot about for a month. \"This is obviously not intended,\" says Dave the Dev, \"I just wanted to put this out there so it gets a lot of visibility.\" Well, hey—your wish is my command. Best MMOs : Most massive Best strategy games : Number crunching Best open world games : Unlimited exploration Best survival games : Live craft love Best horror games : Fight or flight",
+   "image": "https://cdn.mos.cms.futurecdn.net/M468cwcQutVSyhiQd5AcBA-1920-80.png",
+   "ts": 1796647643.6546419,
+   "msg": 1119
+  },
+  "c1ae65ffefdb": {
+   "url": "https://www.ign.com/articles/what-to-expect-from-the-game-awards-2026",
+   "source": "IGN",
+   "title": "What to Expect from The Game Awards 2026",
+   "summary": "What new game reveals, announcements, and trailers might we see on December 10? Here's what to expect at The Game Awards 2026.",
+   "content": "Another mid-December evening, another edition of The Game Awards. December 10 sees 2026’s best game crowned for all of the world to see, but, as we all know, the show isn’t just a celebration of what’s been achieved in game development this year, but of what we’ll be enjoying in the future. Brand-new game reveals, fresh trailers for announced projects, and, if we’re lucky, slices of exciting gameplay will all be on our screens. After all, last year saw the grand unveilings of Star Wars: Fate of the Old Republic, Star Wars: Galactic Racer, and Control: Resonant, to name but a few. So we’re tracking what games have been confirmed to be making an appearance so far, what could logically appear, as well as those we dare to dream of showing up, despite zero solid indication they even exist. Who knows, we may even have a mystery emerge in the next few days that we need to solve, like 2025’s desert monolith, which ended up being a teaser for Larian’s Divinity. Maybe a tree will appear on the Moon or something. We’ll be updating this daily until the big show itself, but for now, let’s take a look at every game confirmed to be making an appearance. What We Know Will Be There CD Projekt Red is confirmed to be bringing something with it to The Game Awards. Of course, it could be related to The Witcher 3 expansion, Songs of the Past, but my bet is on a new look at The Witcher 4. First revealed at the 2024 TGAs, the start of a new saga sees Geralt’s apprentice, Ciri, taking the lead as the playable protagonist. Could we get a look at some gameplay in action, or perhaps a hint at where the story will take us? Maybe even a subtitle? As one of my most anticipated games, I’ll take anything really. Resident Evil Veronica is slated for another showing, providing a new look at the latest remake in Capcom’s horror series. The original saw players control Claire Redfield in search of her brother, Chris, as she gets herself into all sorts of zombie trouble on the mysterious Rockfort Island — as is the RE way. It will be intriguing to see how much this reimagining shakes up the story, and we may well get an idea on December 10. Could we also get a release date? Also, while we’re talking about Resident Evil, how about an update on Requiem’s story DLC? The unfortunate demise of BioWare and, as a result, cancellation of the new Mass Effect — itself a Game Awards 2020 reveal — sadly mean the beloved sci-fi RPG series has firmly been put on ice. But Exodus , a Mass Effect-influenced sci-fi RPG created by ex-BioWare developers, could well fill a hole in our hearts. Coming in April of 2027, I’d love to see some more gameplay here. The Cube is an MMO RPG shooter set in the world of Atomic Heart. With a massive, rotating – yes, you guessed it – cube hanging above its map that contains “an unknown equation capable of altering the laws of reality,” this one is certainly intriguing. We’ll be getting a peek at it here. Fresh from its summer reveal, it seems like we’re also going to see a certain purple dragon in action at The Game Awards, too. Spyro: A Realm Reborn is set to be the first new game in the series in almost 20 years, and a good look at gameplay could be set for the show. Then there’s Guilty Gear Strive , which will be revealing a brand new playable guest character from the roster. Who could it be? On December 10 we’ll find out. And while it may not be a brand-new game reveal, part of the fun of The Game Awards is the incredible musical sections placed throughout the show. This time, we’re set to hear music from Grand Theft Auto 6 . Who do you think we’ll see? Original score composers Justice? Perhaps teaming up with Michael McDonald? Maybe Carly Rae Jepsen? Do we dare dream of a Dire Straits reunion for one night only? Unlikely, but who knows. What Might Be There Now to have a little more fun and move on to the games whose appearances may well still be kept under wraps. It’s not traditional of Rockstar, but perhaps the studio will be in a generous, ce",
+   "image": "https://assets-prd.ignimgs.com/2026/12/07/tga-2026-expect-blog-1796644538623.jpg",
+   "ts": 1796647645.2922475,
+   "msg": 1120
+  },
+  "548a0b441f39": {
+   "url": "https://www.videogameschronicle.com/news/the-modern-doom-trilogys-lore-is-so-complex-that-many-of-its-developers-didt-even-know-it-former-producer-says/",
+   "source": "VGC",
+   "title": "The modern Doom trilogy’s lore is so complex that many of its developers didn’t even know it, former producer says",
+   "summary": "It wasn't a requirement for every department to know the story inside out",
+   "content": "It wasn't a requirement for every department to know the story inside out… Source",
+   "image": "https://www.videogameschronicle.com/files/2024/12/doom-the-dark-ages-pic1.jpg",
+   "ts": 1796647646.9109955,
+   "msg": 1121
   }
  },
- "updated_at": "2026-12-07T11:54:48Z"
+ "updated_at": "2026-12-07T12:51:33Z"
 }
