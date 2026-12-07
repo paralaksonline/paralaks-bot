@@ -1,45 +1,6 @@
 {
  "telegram_offset": 990434161,
  "seen": {
-  "4d088d3cc7ff": 1795460673.37676,
-  "52aa77fab725": 1795460673.37676,
-  "7974f398e6a1": 1795460673.37676,
-  "b2e848bad0d4": 1795460673.37676,
-  "35974ca9e004": 1795460673.37676,
-  "2d0ce37c0cf2": 1795460673.37676,
-  "cdc45a322fa7": 1795460673.37676,
-  "ad95ad790da7": 1795460673.37676,
-  "5e895d747ebe": 1795460673.37676,
-  "3ee139d9489b": 1795460673.37676,
-  "abac58b3e699": 1795460673.37676,
-  "a50455cde9bf": 1795460673.37676,
-  "3f7f0872db40": 1795460673.37676,
-  "ca5dffe25d79": 1795460673.37676,
-  "32235f172d72": 1795460673.37676,
-  "4c8663b8d3c6": 1795460673.37676,
-  "22fd472f8259": 1795460673.37676,
-  "a3d1fe683c64": 1795460673.37676,
-  "40c4cd20ddc0": 1795460673.37676,
-  "7438185cbe36": 1795460673.37676,
-  "3e6c017d8f44": 1795460673.37676,
-  "6d43bb11caf3": 1795460673.37676,
-  "8a96974d0bf8": 1795460673.37676,
-  "19cd5c5c491a": 1795460871.606767,
-  "53c746a4dd30": 1795460871.606767,
-  "f6640901796a": 1795460871.606767,
-  "9782ff81291f": 1795460873.1735308,
-  "ef5b2b4ce728": 1795463635.3341322,
-  "53a56afa788d": 1795463635.3341322,
-  "589d79e40a45": 1795463680.9126856,
-  "d19339025ff8": 1795463682.5206304,
-  "bb20beff33b9": 1795463684.1155314,
-  "c40f8eb35d99": 1795463685.7245204,
-  "ca90f357cb34": 1795463687.3620682,
-  "525ba0d2fc75": 1795463688.9427898,
-  "d7da5d5de544": 1795463690.5747044,
-  "b282138ac307": 1795463690.574802,
-  "bb76b270d17c": 1795463711.1880052,
-  "43e4866e781e": 1795463712.8468874,
   "0f9ebb52c00f": 1795467649.9296944,
   "4c24b4fe69a6": 1795467649.9296944,
   "434163b1d29b": 1795467649.9296944,
@@ -1303,99 +1264,24 @@
   "87a516538dfd": 1796668587.45011,
   "c28c5032b676": 1796668589.1449125,
   "d7b7d618a9db": 1796668589.1449735,
-  "0a0e3476e77f": 1796668589.1449826
+  "0a0e3476e77f": 1796668589.1449826,
+  "5b2451808d17": 1796673864.3237023,
+  "c312cbc25fba": 1796673864.3237023,
+  "e47069be22e8": 1796673864.3237023,
+  "d1de0d06ad44": 1796673904.9343019,
+  "76a92287a016": 1796673904.9343328,
+  "eb6a20dbc328": 1796673906.4951868,
+  "fae5af9072d8": 1796673908.207297,
+  "4a6307ceac32": 1796673909.7468123,
+  "921b375316b9": 1796673911.2844846,
+  "80bda3b294a0": 1796673911.2845597,
+  "9abe07416f29": 1796673911.2845674,
+  "8cc06b924c63": 1796673955.3552766,
+  "0e028125df41": 1796673956.8727214,
+  "aeb3f3f23342": 1796673958.4117525,
+  "9916ded298ee": 1796673959.938872
  },
  "sent": [
-  {
-   "id": "f6640901796a",
-   "ts": 1795460871.9728065,
-   "source": "Polygon",
-   "title": "GTA 6’s Most Incredible Easter Egg Is 5 Years in the Making",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 easter egg prepared five years ago",
-   "msg": 470
-  },
-  {
-   "id": "589d79e40a45",
-   "ts": 1795463681.3205106,
-   "source": "IGN",
-   "title": "Judge Lets Hacker Behind Massive GTA 6 Leak of 2022 Go Free With a Warning: 'Don't Let This Happen Again'",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 hacker released with judge warning",
-   "msg": 476
-  },
-  {
-   "id": "d19339025ff8",
-   "ts": 1795463682.9154277,
-   "source": "IGN",
-   "title": "GTA 6’s Best-Kept Secret Is the Key to Its Whole Design",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 prologue secret guides game design",
-   "msg": 477
-  },
-  {
-   "id": "bb20beff33b9",
-   "ts": 1795463684.5243886,
-   "source": "IGN",
-   "title": "GTA 6 Leaker Cyberleek Reportedly Releases .exe File for Xbox Build, Sparking Concern an Unofficial PC Port Could Be Around the Corner",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 leaked xbox build exe file released",
-   "msg": 478
-  },
-  {
-   "id": "c40f8eb35d99",
-   "ts": 1795463686.1619573,
-   "source": "Eurogamer",
-   "title": "Dawn of War 4's newest trailer teases the appearance of a fan-favourite character in the game's post-launch DLC",
-   "game": "Dawn of War 4",
-   "event": "dawn of war 4 trailer teases dlc character",
-   "msg": 479
-  },
-  {
-   "id": "ca90f357cb34",
-   "ts": 1795463687.7426128,
-   "source": "IGN",
-   "title": "Metal Gear Solid Master Collection Vol. 2 Gets Its First Major Discount for Black Friday, Dropping to $30",
-   "game": "Metal Gear Solid Master Collection Vol. 2",
-   "event": "metal gear solid master collection vol 2 discount",
-   "msg": 480
-  },
-  {
-   "id": "525ba0d2fc75",
-   "ts": 1795463689.374571,
-   "source": "IGN",
-   "title": "Family-Friendly Fortnite Streamer Goes Viral After Picking Up GTA 6 And Performing the Ultimate Heelturn, Including a Bloody Zoo Rampage",
-   "game": "Grand Theft Auto VI",
-   "event": "fortnite streamer nick eh 30 gta 6 viral",
-   "msg": 481
-  },
-  {
-   "id": "b282138ac307",
-   "ts": 1795463690.9637737,
-   "source": "Eurogamer",
-   "title": "Activision calls Banjo-Kazooie one of its \"iconic gaming franchises,\" raising hopes for long-awaited new game",
-   "game": "Banjo-Kazooie",
-   "event": "activision job listing hints banjo kazooie revival",
-   "msg": 482
-  },
-  {
-   "id": "bb76b270d17c",
-   "ts": 1795463711.646777,
-   "source": "Polygon",
-   "title": "GTA 6 Hacker Officially Walks Free After Judge's Final Warning",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 hacker arion kurtaj released",
-   "msg": 483
-  },
-  {
-   "id": "43e4866e781e",
-   "ts": 1795463713.2485096,
-   "source": "VGC",
-   "title": "Who Plays Mandy in GTA 6?",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 mandy voice actor identity",
-   "msg": 484
-  },
   {
    "id": "71adb839b0f9",
    "ts": 1795510517.3246317,
@@ -6849,79 +6735,81 @@
    "game": "Baldur's Gate 3",
    "event": "wizard of the coast opinion on baldur's gate 3",
    "msg": 1157
+  },
+  {
+   "id": "76a92287a016",
+   "ts": 1796673905.2950938,
+   "source": "IGN",
+   "title": "Valorant Short Film Revealed With Teaser Featuring Animation Work From Studio Behind Arcane",
+   "game": "Valorant",
+   "event": "valorant short film teaser fortiche",
+   "msg": 1163
+  },
+  {
+   "id": "eb6a20dbc328",
+   "ts": 1796673907.0071735,
+   "source": "Polygon",
+   "title": "Nintendo Officially Reveals Major Switch 2 Holiday Sale",
+   "game": "",
+   "event": "nintendo switch 2 holiday sale announced",
+   "msg": 1164
+  },
+  {
+   "id": "fae5af9072d8",
+   "ts": 1796673908.5466888,
+   "source": "GamesRadar",
+   "title": "GTA 6 boss denies Rockstar had \"unlimited money\" to burn, agrees with Christopher Nolan on budgets",
+   "game": "Grand Theft Auto VI",
+   "event": "gta 6 budget rockstar boss comments",
+   "msg": 1165
+  },
+  {
+   "id": "4a6307ceac32",
+   "ts": 1796673910.084383,
+   "source": "PC Gamer",
+   "title": "'You want to show off maps that even NewDark struggles with': Thief: The Tarnished Mirror almost went old-school, but the devs wanted to show what the remaster could do",
+   "game": "Thief: The Tarnished Mirror",
+   "event": "thief the tarnished mirror dev interview remaster",
+   "msg": 1166
+  },
+  {
+   "id": "9abe07416f29",
+   "ts": 1796673911.6269011,
+   "source": "Eurogamer",
+   "title": "Halo co-creator and 'Father of Master Chief' Marcus Lehto is interested in talking to Activision's new studio",
+   "game": "Halo",
+   "event": "halo co creator marcus lehto open to new studio",
+   "msg": 1167
+  },
+  {
+   "id": "8cc06b924c63",
+   "ts": 1796673955.672628,
+   "source": "GamesRadar",
+   "title": "Assassin's Creed Black Flag Resynced is getting \"one last\" update, and it's full of bug fixes",
+   "game": "Assassin's Creed Black Flag Resynced",
+   "event": "assassin's creed black flag resynced gets final update",
+   "msg": 1168
+  },
+  {
+   "id": "0e028125df41",
+   "ts": 1796673957.2116456,
+   "source": "Polygon",
+   "title": "Overwatch Season 6 Skins, Mythics, and Battle Pass Officially Revealed",
+   "game": "Overwatch 2",
+   "event": "overwatch season 6 battle pass and skins revealed",
+   "msg": 1169
+  },
+  {
+   "id": "aeb3f3f23342",
+   "ts": 1796673958.7387204,
+   "source": "Polygon",
+   "title": "Overwatch Teases Official Fallout Crossover",
+   "game": "Overwatch 2",
+   "event": "overwatch fallout crossover announced for season 6",
+   "msg": 1170
   }
  ],
  "pending": {
-  "bc6ff9912709": {
-   "url": "https://www.gematsu.com/2026/12/professor-layton-to-tsukiyomi-no-kaguyahime-announced",
-   "source": "Gematsu",
-   "title": "Professor Layton to Tsukiyomi no Kaguyahime announced",
-   "summary": "LEVEL-5 has announced Professor Layton to Tsukiyomi no Kaguyahime, the next entry in the Professor …",
-   "content": "LEVEL-5 has announced Professor Layton to Tsukiyomi no Kaguyahime, the next entry in the Professor … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Professor-Layton-Tsukiyomi-no-Kaguyahime-Ann_12-01-26_002.jpg",
-   "ts": 1796125854.6729739,
-   "msg": 813
-  },
-  "c88e1175bd75": {
-   "url": "https://www.gematsu.com/2026/12/alchemy-driven-roguelite-action-game-lumora-mistbreakers-announced-for-ps5-pc",
-   "source": "Gematsu",
-   "title": "Alchemy-driven roguelite action game Lumora: Mistbreakers announced for PS5, PC",
-   "summary": "Asterigos: Curse of the Stars developer Acme Gamestudio has announced alchemy-driven roguelite action game Lumora: …",
-   "content": "Asterigos: Curse of the Stars developer Acme Gamestudio has announced alchemy-driven roguelite action game Lumora… Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Lumora-Ann_12-01-26.jpg",
-   "ts": 1796125856.3318691,
-   "msg": 814
-  },
-  "3e657c6b7b63": {
-   "url": "https://www.ign.com/articles/hela-of-mice-magic-review",
-   "source": "IGN",
-   "title": "Hela: of Mice & Magic Review",
-   "summary": "A co-op puzzle platformer that believes in the joy that comes from making the world a better place.",
-   "content": "My wife is a practicing witch. People look at me kinda weird when I say that, but don’t get it twisted: we don’t live in a creepy house in the woods. She doesn’t worship a snake god. Banish from your mind the stereotypes and judgments. What I’ve learned from her is that magic is like karma; you get back what you put into the world. Do I believe in it? I don’t know. But I know our lives have been better since she started trying to use it to help the people around her. In Hela: of Mice & Magic, magic is an act of service. A Song that is starting to fade, and little things restore it: performing Rituals, befriending animals, doing favors for others. Spending time in Hela's gorgeous world is compelling. Discovering its secrets is exciting. Solving its puzzles is compelling. But all of that is in service of making life better for the people, animals, and magical beings who live there. That's what kept me coming back. In Hela, sorcery is a Song played by The Witch for as long as she can remember. Her charge is to maintain the Harmony that powers the Instrument that produces it, but age and sickness have caught up with her, and she hasn't gone out into the world in a long time. With the last of her magic, she crafts two magical, frog-shaped backpacks and gives them to a pair of mice living in her house so they can serve as her familiars. Their job is to be her eyes and ears in the world, to venture where she cannot, and bring things back into balance. It's a charming setup for a story. Hela's plot is fairly simple; the focus is on the world and the characters. But it gets you going. Things are harder as a mouse. The Witch's house is small, there to get you comfortable, but even simply walking from the chair where she rests to the counter where she crafts her potions is a trek: across the floor, past the massive cauldron, up the small steps designed just for me, beyond scattered mushrooms and jars, and finally to the place where a statue of a frog dispenses ingredients. So the first time I step outside her home, I'm overwhelmed. The world is massive, and I am so small. How can I possibly restore a Song built from the energy of all this? Where would I even start? Thankfully, the Witch has given me everything I need. I can use the tongue from my frog-shaped backpack to swing from high places or scurry up trees, provided I have enough stamina – if I run out, I slide gently down the bark. My frog backpack wheezes as I try to catch my breath. And then we try again, resting on branches along the way, segmenting the climb. Things you take for granted are a much bigger challenge when you're a mouse; the fun comes from that reframed perspective. “How do I get there? How do I move that?” As I travel, I collect mushrooms, flowers, the feathers of birds, rose petals that dance in the wind. I run after them, hoping to get close enough for my frog's tongue to snatch them out of the air before the breeze carries them away. Hela is often quietly beautiful. Hela is often quietly beautiful. A potion, though, requires more than flowers and feathers. Real magic takes Glimmer. It is the power behind any spell, the energy that fuels the cauldron and turns our ordinary ingredients into something extraordinary. I find it in the world, there for the taking, resting atop bridges, floating over babbling streams, hiding in tree branches, concealed by leaves. You learn to see it by being in tune with the world, and charting the unknown. It's a way to get you off the beaten path, to explore a shiny thing you see out of the corner of your eye. The Instrument may be silent, but the world still overflows with magic. But gathering enough for what I need this way is slow going. The real power comes from completing Rituals, small puzzles that require you to solve problems in the world. The more complex the Ritual, the more Glimmer is trapped inside. All are functionally simple: hit these targets in the time limit, have a mouse stand in each target at the same time, and ",
-   "image": "https://assets-prd.ignimgs.com/2026/12/01/hela-of-mice-and-magic-blogroll-01-1796104414453.jpg",
-   "ts": 1796125857.9678748,
-   "msg": 815
-  },
-  "097edc0f5f22": {
-   "url": "https://www.gematsu.com/2026/12/arisen-force-vonimir-launches-january-18-2027-for-ps5-switch-and-pc-later-for-xbox-series",
-   "source": "Gematsu",
-   "title": "Arisen Force: Vonimir launches January 18, 2027 for PS5, Switch, and PC, later for Xbox Series",
-   "summary": "Fantasy action RPG Arisen Force: Vonimir will launch for PlayStation 5, Switch, and PC via …",
-   "content": "Fantasy action RPG Arisen Force: Vonimir will launch for PlayStation 5, Switch, and PC via … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Arisen-Force-Vonimiri-Date_12-01-26.jpg",
-   "ts": 1796125859.6097572,
-   "msg": 816
-  },
-  "7ab2c9f5d02b": {
-   "url": "https://www.polygon.com/escape-from-tarkov-promo-codes-list-active-expired/",
-   "source": "Polygon",
-   "title": "All active Escape From Tarkov codes and rewards",
-   "summary": "A guide listing all currently active promo codes for Escape From Tarkov and how to redeem them.",
-   "content": "Escape From Tarkov promo codes are used in the classic extraction shooter for all sorts of rewards. From in-game gear and weapons to currency, cosmetics, and more, redeeming as many of these Tarkov codes as you can will set you up for your next raid. Especially since these goodies don't actually require a successful extraction to obtain them.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/escape-from-tarkov-codes-header.jpg",
-   "ts": 1796125861.2458823,
-   "msg": 817
-  },
-  "d9ba60e890ab": {
-   "url": "https://www.polygon.com/dressmaker-impressions/",
-   "source": "Polygon",
-   "title": "Forget Elden Ring, This Difficult Fashion Game Will Crush You",
-   "summary": "Breakout Steam hit Dressmaker proves that left-field game concepts can lead to surprising design innovations.",
-   "content": "For the past month, much of my gaming time has been occupied by The Legend of Zelda: Ocarina of Time and Grand Theft Auto 6 . But a very different game has remained in the back of my mind while my hands were busy: Dressmaker .",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/dressmaker-purple-dress.jpg",
-   "ts": 1796125862.9059844,
-   "msg": 818
-  },
-  "a74629c09b3c": {
-   "url": "https://www.videogameschronicle.com/news/sega-has-earned-the-top-rating-in-japans-pride-index-for-the-eighth-year-in-a-row-for-its-lgbtq-workplace-initiatives/",
-   "source": "VGC",
-   "title": "Sega has earned the top rating in Japan’s Pride Index for the eighth year in a row for its LGBTQ+ workplace initiatives",
-   "summary": "The Pride Index evaluates how well Japanese workplaces support their LGBTQ+ staff",
-   "content": "The Pride Index evaluates how well Japanese workplaces support their LGBTQ+ staff… Source",
-   "image": "https://www.videogameschronicle.com/files/2026/12/sega-pride.jpg",
-   "ts": 1796126088.118002,
-   "msg": 819
-  },
   "557e3e2d972f": {
    "url": "https://www.gematsu.com/2026/12/witch-the-showdown-adds-switch-2-version",
    "source": "Gematsu",
@@ -9841,7 +9729,87 @@
    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/screenshot-of-shadowheart-from-baldur-s-gate-3.jpg",
    "ts": 1796668589.7217503,
    "msg": 1157
+  },
+  "76a92287a016": {
+   "url": "https://www.ign.com/articles/valorant-short-film-revealed-with-teaser-featuring-animation-work-from-studio-behind-arcane",
+   "source": "IGN",
+   "title": "Valorant Short Film Revealed With Teaser Featuring Animation Work From Studio Behind Arcane",
+   "summary": "Riot Games has revealed it's teamed up with Arcane animation studio Fortiche to develop a Valorant short film, and the first teaser is out now.",
+   "content": "Riot Games has revealed another team-up with Arcane animation studio Fortiche to develop a Valorant short film, and the first teaser is out now. A 16-second clip for the project was released online today, revealing a first look at what seems to be the game's Agent, Fade, taking off her helmet on the back of a motorcycle. There's not too much to see here in terms of story content, but after Fortiche managed to show the possibilities of the League of Legends universe with Arcane, fans already have high expectations for what it can do with Valorant. Riot has yet to reveal even a summary of what the currently nameless short film will cover, but we do know at least a little bit about what we can expect. The studio has told fans to look forward to a 24-minute featurette that's due out in January 2027. No specific date was given, but we do know that its trailer is set to drop in just three days. Considering The Game Awards will air that same day, we're guessing Riot will have more to share there. Face your fears. Defy your darkness. VALORANT’s 24-minute short film developed with animation studio Fortiche arrives in January 2027. Trailer drops in 3 days. https://t.co/y1puWggWOH — VALORANT (@VALORANT) December 7, 2026 Valorant is Riot's 2020 tactical hero shooter, and for the last six years, it's been the go-to competitive shooter for millions. IGN gave it a 9/10 review , calling it a \"clever tactical hero shooter that's plenty deep, and a lot of fun to master.\" Arcane, meanwhile, is an animated Netflix show that ended its two-season run with rave reviews. For those who haven't played League of Legends, it opened the door for audiences to explore Runeterra through the eyes of Champions like Jinx, Vi, Viktor, Jayce, and more. How that translated into any additional interest in the game or not isn't totally clear, but we here at IGN loved the show. We gave Arcane Season 1 a 10/10 review when it released in 2021. Season 2 Acts 1 and 2, meanwhile, returned a 9/10 , and we gave Act 3 a softer 7/10 . Although League of Legends and Valorant aren't officially connected, Riot re-teaming with Fortiche to tell an all-new story promises that something special is in store. We'll have to wait to see how the Valorant short film will pan out. In the meantime, you can read about the bride who challenged her groom to beat her at the game before marrying her . You can also check out showrunner Christian Linke's thoughts on the ending of Arcane Season 2 .",
+   "image": "https://assets-prd.ignimgs.com/2026/12/07/valorant-arcane-short-film-1796668045200.png",
+   "ts": 1796673905.295098,
+   "msg": 1163
+  },
+  "eb6a20dbc328": {
+   "url": "https://www.polygon.com/nintendo-switch-2-sports-resort-bundle/",
+   "source": "Polygon",
+   "title": "Nintendo Officially Reveals Major Switch 2 Holiday Sale",
+   "summary": "Nintendo just revealed a discount on the Switch 2 Sports Resort bundle as well as a rare sale on its first-party games.",
+   "content": "Nintendo isn’t exactly known for offering deals on its first-party output, but it seems the company is getting in the holiday spirit. On Dec. 7, it announced that the Nintendo Switch 2 + Nintendo Switch Sports Resort Bundle will be $30 off for a limited time .",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/02/switch-2-third-party-partner-games-february-direct.jpg",
+   "ts": 1796673907.0071774,
+   "msg": 1164
+  },
+  "fae5af9072d8": {
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-boss-denies-rockstar-had-unlimited-money-to-burn-agrees-with-the-odyssey-director-christopher-nolan-on-budgets-very-few-people-have-access-to/",
+   "source": "GamesRadar",
+   "title": "GTA 6 boss denies Rockstar had \"unlimited money\" to burn, agrees with Christopher Nolan on budgets",
+   "summary": "Grand Theft Auto 6's development budget is expected to be above $1 billion",
+   "content": "null GTA 6 sits alongside Christopher Nolan's The Odyssey as a work of art that extremely few people could've feasibly made, reckons Rockstar North co-studio head Rob Nelson. Speaking with GamesRadar+ in a new GTA 6 interview , Nelson examines the fortunate position Rockstar found itself in with the new Grand Theft Auto. He thanks parent Take-Two for the \"trust\" put in the studio, especially as GTA 6 demanded delay after delay amid leak after leak. Nelson pushes back on the idea that Rockstar had a blank check. \"There are these comments saying 'oh, they have unlimited money' but there is no such thing as that,\" he says. Rockstar and Take-Two haven't confirmed the total development budget (let alone marketing costs) for GTA 6, but the 4,700-odd people and eight years behind it put the napkin math north of a $1 billion production. GTA 6 sold 32.5 million copies before it was even released and had earned $3.79 billion on launch day, so you could say the gamble paid off. In this sense, Nelson suggests GTA 6 sits alongside the likes of The Odyssey. He tips his hat to Nolan, who discussed the privilege of being able to assemble the time, money, and people necessary to produce media like this. (Image credit: Rockstar Games) \"Nolan said that he loves small films, appreciates and respects them, but feels a sort of responsibility because he's able to marshall resources that very few people are able to do right now. That definitely resonated with me and with others on our team,\" Nelson agrees. \"We know how fortunate we are to be in this position. We have a senior team that's been together for decades now – pursuing the same sorts of goals. And our team has grown, it's very large. But we feel the pressure of development just like any other team would. We're working through the same problems as other teams, just at different scales. We're very lucky to be doing what we're doing.\" One of the reasons GTA 6 is as good and successful as it is lies in that senior team. Rockstar's confirmed that about 1,000 of its staff have been with the company for over 10 years, and many veterans have at least another decade under their belt. Time and money are their own equation, but you can't even start to make a game like GTA 6 without the right people – a lesson that the broader games industry, hemorrhaging institutional knowledge via widespread layoffs , hasn't fully absorbed. Last month, Nolan said he's \"mulling\" over his next movie following The Odyssey's enormous success. The film swiftly passed $1.6 billion at the box office , tracking as Universal's highest-grossing movie ever. The 25 Best Games of 2026",
+   "image": "https://cdn.mos.cms.futurecdn.net/WXcVqu7yt4KSLhe4AgGHGA-1920-80.jpg",
+   "ts": 1796673908.5466921,
+   "msg": 1165
+  },
+  "4a6307ceac32": {
+   "url": "https://www.pcgamer.com/games/sim/you-want-to-show-off-maps-that-even-newdark-struggles-with-thief-the-tarnished-mirror-almost-went-old-school-but-the-devs-wanted-to-show-what-the-remaster-could-do/",
+   "source": "PC Gamer",
+   "title": "'You want to show off maps that even NewDark struggles with': Thief: The Tarnished Mirror almost went old-school, but the devs wanted to show what the remaster could do",
+   "summary": "\"We want to recapture the unique sense of awe and discovery that the original games gave.\"",
+   "content": "<p><br></p> When you're appraising a game that's old and crusty (or finely aged, depending on your point of view) it can be hard to pick out what's there solely because of technological limitations and what's there because of yesteryear's old-but-gold design principles. With the newest Thief campaign, The Tarnished Mirror, its co-directors wanted to strike a balance that felt authentic: recognizably Thief, but with some new tricks up its sleeve made possible by the new remaster. As one co-director, DirkBogan, told PC Gamer associate editor Ted Litchfield: \"We did consider doing an ‘old-school’ style expansion, with simpler geometry and flatter layouts. I can see the merits of being ‘authentic’ to match the original levels… but it wouldn’t have sold the advantages of Nightdive’s remaster. You want to show off maps that even [fanmade engine upgrade] NewDark struggles with, cruising at triple-digit framerates!\" Dirk noted that the team was called on for \"a Black Parade-style experience,\" the 2023 unofficial expansion worked on by Dirk and fellow co-director Romain Barrilliot⁠—that project turned the heads of taffers the world over. Dirk, Barrilliot, and their collaborators wanted to deliver on the \"unique sense of awe and discovery\" offered by the original Thief rather than merely replicating every aspect of '90s stealth gaming. Though unlike the tough-as-nails Black Parade, it also meant making levels that could be approached by veterans and newbies in equal measure. \"[With the Black Parade], it was mostly expected of players to know the game’s quirks and to be somewhat familiar with 20 years of fan missions,\" said Barrilliot. \"For The Tarnished Mirror, we designed missions with the reality that both veterans and first-time players will play this, so we struck a balance between accessibility and our trademark style of very complex and dense levels. \"We didn’t compromise on what made The Black Parade’s levels so loved by people, but I think that the missions in The Tarnished Mirror are generally less hostile. Like the original campaigns, they feature automaps, for starters, which show you where you are. This is something we did not do in The Black Parade, for instance.\" A tightrope walk like that is liable to trip up anyone, though it seems like the team's effort is paying off: in his review , Ted called the new campaign \"the best official addition to the Thief series in 24 years.\" 2026 games : All the upcoming games Best PC games : Our all-time favorites Free PC games : Freebie fest Best FPS games : Finest gunplay Best RPGs : Grand adventures Best co-op games : Better together",
+   "image": "https://cdn.mos.cms.futurecdn.net/eZ69WpBNhLFmTUtDaEafA3-1920-80.jpg",
+   "ts": 1796673910.0843859,
+   "msg": 1166
+  },
+  "9abe07416f29": {
+   "url": "https://www.eurogamer.net/halo-creator-master-chief-activision-new-studio",
+   "source": "Eurogamer",
+   "title": "Halo co-creator and 'Father of Master Chief' Marcus Lehto is interested in talking to Activision's new studio",
+   "summary": "Original Halo co-creator and art director Marcus Lehto - often cited as the father of Master Chief thanks to his work designing and re-designing the sci-fi mascot - is down to chat with the series' new stewards. Read more",
+   "content": "",
+   "image": "https://assetsio.gnwcdn.com/digitalfoundry-2021-halo-combat-evolved-season-7-master-chief-collection-1622735120728.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "ts": 1796673911.6269038,
+   "msg": 1167
+  },
+  "8cc06b924c63": {
+   "url": "https://www.gamesradar.com/games/assassin-s-creed/assassins-creed-black-flag-resynced-is-getting-one-last-update-and-its-full-of-bug-fixes/",
+   "source": "GamesRadar",
+   "title": "Assassin's Creed Black Flag Resynced is getting \"one last\" update, and it's full of bug fixes",
+   "summary": "The update weighs in at 15.6 GB on Xbox",
+   "content": "null The incredibly powerful combination of the Zelda: Ocarina of Time remake and GTA 6 releasing within a couple of weeks from each other has had the unexpected effect of making every other game that launched in 2026 feel absolutely ancient – not from a technical standpoint, only by way of my recently warped perception of time and space – and this year's Assassin's Creed Black Flag Resynced is no exception. Ubisoft's excellent remake came out only a few months ago, and yet it's getting its final update this week, the studio says. Ubisoft took to Reddit to share the announcement of the new update as well as the patch notes, writing, \"Tomorrow, December 8 th we will be releasing one last bug fix update for Assassin’s Creed Black Flag Resynced, available @ 14:00 UTC / 9:00 AM ET / 6:00 AM PT on all platforms.\" Title update 1.0.9 weighs in at 15.6 GB on Xbox Series X/S, 3.91 GB on PS5, 4.49 GB on PC via Ubisoft Connect, and 1.3 GB on Steam. For that you get a huge list of general bug fixes as well as changes to New Game Plus, gameplay, UI, options and settings, visuals, localization, accessibility, the in-game store, the photo mode, and quests. Assassin’s Creed Black Flag Resynced Title Update 1.0.9 - Release Notes from r/assassinscreed You can read through the full list of changes in the above embedded patch notes, and frankly it's hard to even narrow down the highlights because the changes are all pretty miniscule compared to the ones that were deployed closer to the game's launch. For example, Ubisoft says it \"Fixed excessive keys issue in Warehouse activity where Edward could keep looting duplicate warehouse keys.\" Excessive keys? Literally unplayable. Anyway, it sounds like that puts the kibosh on Assassin's Creed Black Flag Resynced. Ubisoft said in October that it was done getting any \"major\" updates , and now it sounds like that's it for small updates as well, which makes sense considering it's a remake and not an entirely brand-new entry in the series. Ubisoft says it's done with Assassin's Creed remakes for now after Black Flag Resynced, and Assassin's Creed Hexe is \"making steady progress\" toward 2027 update",
+   "image": "https://cdn.mos.cms.futurecdn.net/vRavbZZwn4ZDyQAShun7NS-1920-80.jpg",
+   "ts": 1796673955.6726327,
+   "msg": 1168
+  },
+  "0e028125df41": {
+   "url": "https://www.polygon.com/overwatch-season-6-skins-battle-pass-mythics/",
+   "source": "Polygon",
+   "title": "Overwatch Season 6 Skins, Mythics, and Battle Pass Officially Revealed",
+   "summary": "Overwatch season 6 skins include a variety of holiday themed outfits, along with a new Mythic for Ashe and Zarya's Mythic weapon",
+   "content": "Overwatch season 6 goes live Tuesday, Dec. 8, and Blizzard has a lot planned for the final season of the year. New damage hero Hudson, the detective Omnic , joins the roster, and Blizzard's experimenting with a mini-season for competitive 6v6 role queue . A few familiar events make their return as well, and it wouldn't be an Overwatch season without a bunch of new skins. Season 6's skin selection mixes winter-themed jollity with stylish elegance, and as usual, the season goes live with two new Mythic skins — a character skin and a weapon skin.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/ow_s6_mythic_ashe_1.jpg",
+   "ts": 1796673957.2116477,
+   "msg": 1169
+  },
+  "aeb3f3f23342": {
+   "url": "https://www.polygon.com/overwatch-fallout-crossover-teaser/",
+   "source": "Polygon",
+   "title": "Overwatch Teases Official Fallout Crossover",
+   "summary": "Blizzard Entertainment and Bethesda Softworks are teaming up to bring Fallout to Overwatch with a new crossover coming in season 6.",
+   "content": "Blizzard Entertainment's hero shooter Overwatch has had its fair share of collaborations with other properties over the past decade, including One-Punch Man, Transformers, and Hello Kitty and Friends. Overwatch has even collabed with other video game franchises, such as Street Fighter, Persona, and Nier. Now, it appears that we're getting another major crossover with Fallout , based on a teaser released by Blizzard on Monday.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/23627198/fallout_3.jpg",
+   "ts": 1796673958.7387235,
+   "msg": 1170
   }
  },
- "updated_at": "2026-12-07T18:40:25Z"
+ "updated_at": "2026-12-07T20:09:54Z"
 }
