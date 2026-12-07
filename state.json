@@ -1,8 +1,6 @@
 {
  "telegram_offset": 990434161,
  "seen": {
-  "24fb2b3e13b3": 1795468313.666963,
-  "6e90d13511c5": 1795468313.6669884,
   "d1292959fb6f": 1795510442.8654873,
   "71adb839b0f9": 1795510516.6722913,
   "f40abc5666b4": 1795510518.5247452,
@@ -1277,7 +1275,10 @@
   "aeb3f3f23342": 1796673958.4117525,
   "9916ded298ee": 1796673959.938872,
   "90abe109c55f": 1796677181.8509204,
-  "695c48fdbd46": 1796677181.8509517
+  "695c48fdbd46": 1796677181.8509517,
+  "3c4eeea20d11": 1796680513.6886692,
+  "473325a7d564": 1796680665.8138762,
+  "d54512ce4494": 1796680667.36834
  },
  "sent": [
   {
@@ -6805,19 +6806,18 @@
    "game": "Overwatch 2",
    "event": "overwatch fallout crossover announced for season 6",
    "msg": 1170
+  },
+  {
+   "id": "473325a7d564",
+   "ts": 1796680666.1682298,
+   "source": "GamesRadar",
+   "title": "Valve disables Portal 2 co-op matchmaking amid Source engine hacking scare",
+   "game": "Portal 2",
+   "event": "valve disables portal 2 coop matchmaking",
+   "msg": 1171
   }
  ],
  "pending": {
-  "557e3e2d972f": {
-   "url": "https://www.gematsu.com/2026/12/witch-the-showdown-adds-switch-2-version",
-   "source": "Gematsu",
-   "title": "Witch the Showdown adds Switch 2 version",
-   "summary": "Fast-paced, high-difficulty parry-action deckbuilder Witch the Showdown will launch for Switch alongside its PlayStation 5, …",
-   "content": "Fast-paced, high-difficulty parry-action deckbuilder Witch the Showdown will launch for Switch alongside its PlayStation 5… Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/11/Witch-Showdown_12-01-26.jpg",
-   "ts": 1796126089.7728179,
-   "msg": 820
-  },
   "47068338e835": {
    "url": "https://www.gematsu.com/2026/12/railborn-launches-in-early-access-in-spring-2027",
    "source": "Gematsu",
@@ -9807,7 +9807,17 @@
    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/23627198/fallout_3.jpg",
    "ts": 1796673958.7387235,
    "msg": 1170
+  },
+  "473325a7d564": {
+   "url": "https://www.gamesradar.com/games/platformer/valve-disables-portal-2-co-op-matchmaking-amid-source-engine-hacking-scare/",
+   "source": "GamesRadar",
+   "title": "Valve disables Portal 2 co-op matchmaking amid Source engine hacking scare",
+   "summary": "Better safe than sorry",
+   "content": "null The source code for several Valve games leaked in recent months, but most relevant to this story is the entire Portal 2 source code. Today, Valve deployed a Portal 2 update for the Steam version with \"security fixes and improvements.\" More specifically, it disabled 'Find a Partner Online' functionality, which is the game's online matchmaking system that pairs you up with random players. Valve has yet to confirm that the update is related to the ongoing security concerns it's seemingly navigating, but the timing is certainly suggestive. Community moderators on Discord have been cautioning players against using Portal's online matchmaking system due to fears that hackers have identified a remote code execution (RCE) exploit in the recent Source 1 engine leaks to potentially install malware onto your PC. Again, it isn't yet confirmed whether this is actually happening, but it seems to have become enough of a threat to warrant action on Valve's part with this new Portal 2 update on Steam . Right now, there's no reason to think the Nintendo Switch version of the game is vulnerable to the same potential exploit, and so far guidance has been to avoid Portal 2 online matchmaking specifically on PC, but there's also no way to guarantee there isn't a Source engine backdoor for malware on other platforms as well. Likewise, the old PlayStation and Xbox versions of the game don't support the same online matchmaking because they haven't been officially ported to PS5 and Xbox Series X, so this seems like a Steam-specific issue right now. Portal could've had \"a bunch of gore and dead bodies\" if one dev had his way, says Valve veteran, but Gabe Newell considered it \"the stupidest question ever\"",
+   "image": "https://cdn.mos.cms.futurecdn.net/rtEXSTFGZzEkLC9GYTpUUW-1920-80.jpg",
+   "ts": 1796680666.1682348,
+   "msg": 1171
   }
  },
- "updated_at": "2026-12-07T21:03:36Z"
+ "updated_at": "2026-12-07T22:01:41Z"
 }
