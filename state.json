@@ -1,5 +1,5 @@
 {
- "telegram_offset": 990434157,
+ "telegram_offset": 990434160,
  "seen": {
   "4d088d3cc7ff": 1795460673.37676,
   "52aa77fab725": 1795460673.37676,
@@ -1250,7 +1250,16 @@
   "47d9f029e3fc": 1796652748.1177993,
   "939c472e9561": 1796652748.1178155,
   "ee0c3f0e1360": 1796652750.3576899,
-  "da63ea61bddd": 1796652874.9250205
+  "da63ea61bddd": 1796652874.9250205,
+  "c25ccfdfa7db": 1796657154.7093933,
+  "7889f583b9ae": 1796657154.7093933,
+  "67fed9fde227": 1796657154.7093933,
+  "23ceafc4f367": 1796657190.7323184,
+  "b9c3db31c262": 1796657192.331776,
+  "9338ef447794": 1796657193.976786,
+  "019fba21d46b": 1796657195.5257337,
+  "455739a147f1": 1796657197.0554245,
+  "cb0b77fea20d": 1796657197.0554972
  },
  "sent": [
   {
@@ -6571,59 +6580,54 @@
    "game": "",
    "event": "insider gaming makes strategic investment in dayone",
    "msg": 1126
+  },
+  {
+   "id": "23ceafc4f367",
+   "ts": 1796657191.1316168,
+   "source": "GamesRadar",
+   "title": "Warhammer 40K: Dawn of War 4 sets a Steam record for the strategy game series",
+   "game": "Warhammer 40K: Dawn of War 4",
+   "event": "warhammer 40k dawn of war 4 sets steam record",
+   "msg": 1127
+  },
+  {
+   "id": "b9c3db31c262",
+   "ts": 1796657192.7766697,
+   "source": "GamesRadar",
+   "title": "Rockstar boss says GTA 6 NPCs are so angry because they're a \"funny version of the world that we all live in today\"",
+   "game": "Grand Theft Auto VI",
+   "event": "rockstar boss discusses gta 6 npcs",
+   "msg": 1128
+  },
+  {
+   "id": "9338ef447794",
+   "ts": 1796657194.3255537,
+   "source": "Polygon",
+   "title": "WoW: Forever’s First Big Balancing Pass Hugely Nerfs One Class and Buffs Another",
+   "game": "World of Warcraft: Forever",
+   "event": "wow forever first big balancing pass",
+   "msg": 1129
+  },
+  {
+   "id": "019fba21d46b",
+   "ts": 1796657195.8552914,
+   "source": "GamesRadar",
+   "title": "Rockstar revealed GTA 6's big early game plot twist months ago, but almost nobody noticed",
+   "game": "Grand Theft Auto VI",
+   "event": "rockstar revealed gta 6 early plot twist",
+   "msg": 1130
+  },
+  {
+   "id": "cb0b77fea20d",
+   "ts": 1796657197.3957512,
+   "source": "Polygon",
+   "title": "Persona 1 and 2 Remakes Are Officially on the Table, Atlus Says",
+   "game": "Persona",
+   "event": "persona 1 and 2 remakes considered by atlus",
+   "msg": 1131
   }
  ],
  "pending": {
-  "b7425aa682b5": {
-   "url": "https://www.eurogamer.net/arc-raiders-pve-returns-permanent-map",
-   "source": "Eurogamer",
-   "title": "Arc Raiders PvE returns as a permanent map condition in December, after 86% of surveyed players asked for it to stay",
-   "summary": "Embark Studios' famously PvPvE extraction shooter Arc Raiders is adding a permanent PvE map condition next month, after the vast majority of surveyed players asked for a less aggressive way to play the game. Read more",
-   "content": "",
-   "image": "https://assetsio.gnwcdn.com/arc-raiders-headline.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "ts": 1796063764.8983643,
-   "msg": 789
-  },
-  "f1979c839e47": {
-   "url": "https://www.videogameschronicle.com/guide/gta-6-mushroom-trip-secret-mission/",
-   "source": "VGC",
-   "title": "GTA 6 Mushroom Trip: Find the secret mission and get a permanent Stamina boost",
-   "summary": "Learn how to complete the obstacle course, pull the lever and unlock the Stamina boost and secret tattoo.",
-   "content": "Learn how to complete the obstacle course, pull the lever and unlock the Stamina boost and secret tattoo. Source",
-   "image": "https://www.videogameschronicle.com/files/2026/11/gta-6-mushroom-trip-secret-mission-5.jpg",
-   "ts": 1796063766.8228183,
-   "msg": 790
-  },
-  "ad0ce1f12bc0": {
-   "url": "https://www.ign.com/articles/rockstar-kills-gta-6-xbox-60fps-glitch-with-latest-patch",
-   "source": "IGN",
-   "title": "Rockstar Kills GTA 6 Xbox 60fps Glitch With Latest Patch",
-   "summary": "Shortly after launch, GTA 6 players found a glitch that unlocks the game's framerate on Xbox Series X, but Rockstar has now patched it out of the game.",
-   "content": "Shortly after launch, GTA 6 players found a glitch that unlocks the game's framerate on Xbox Series X, but Rockstar has now patched it out of the game. Rockstar addressed the fix in the patch notes for GTA 6 update 01.003.000 , writing: \"Fixed an issue that resulted in incorrect framerate on Xbox Series X and S consoles after resuming the game.\" The way the glitch worked was booting the game when your Xbox was set to a 60Hz output, returning to the home page, swapping the console to 120Hz mode, launching another game, and then using Quick Resume to boot GTA 6 with an unlocked framerate. But, while that glitch made it theoretically possible to play GTA 6 at 60 fps, the game was only really able to hit that number when you were in the middle of the water and looking straight up at the sky. The rest of the time, GTA 6 peaked at around 40 fps, with the same performance dips in particularly busy sections of the world. GTA 6's performance has been a hot-button topic since the game launched targeting 30 fps on all consoles, including the PS5 Pro. And while this 60 fps glitch offered glimmer of hope that a higher framerate version of GTA 6 was possible, at the end of the day it just made it clear that 60 fps wasn't possible on current-generation consoles. Rockstar recently said that despite its slightly more powerful CPU, the PS5 Pro just isn't powerful enough to run GTA 6's complex simulations at 60 fps. Instead, anyone hoping to play the game at a higher framerate will likely have to wait until either the PC port comes out or the inevitable next-gen ports for the PS6 and whatever Xbox ends up calling Project Helix. But, the PC version may come out a bit earlier than previous Rockstar PC ports. Ahead of GTA 6's launch, former Rockstar technical director Obbe Vermeij told Rock Paper Shotgun that Rockstar may port the game to PC earlier than anticipated due to AI recompilations and ports. And while the company hasn't confirmed that approach, Take-Two is working to fight a wave of AI-accelerated GTA 6 PC ports that keep popping up across the internet, including one from a 15-year-old hobbyist. We’ve got the Official Grand Theft Auto 6 guide here on IGN, complete with comprehensive walkthroughs up to Chapter 5 , guides for the Optional Missions and Illegal Operations you’ll find in Leonida, and much more. Just getting started in Chapter 1 ? Check out our Beginner's Guide - 67 Tips and Tricks , and make a note of the Best Free Weapons to Find Early . If you're already driving all around Leonida and want to know everything there is to find and do, see the Leonida interactive map .",
-   "image": "https://assets-prd.ignimgs.com/2026/11/30/gtavi-18-1796059994242.jpg",
-   "ts": 1796067784.1246095,
-   "msg": 791
-  },
-  "4e3e6e343ef1": {
-   "url": "https://www.polygon.com/gta-6-no-crime-treasure-hunting/",
-   "source": "Polygon",
-   "title": "Sorry, GTA 6 Will Never Be a Great RPG",
-   "summary": "GTA 6 may feature a huge open world, but it still forces players into a life of crime, even when alternatives exist.",
-   "content": "Grand Theft Auto 6 was already the game of the decade before it even launched. Rockstar Games promised the game’s world would feature a never-before-seen level of depth and detail, and as the millions of players who have visited Leonida during the past week can say, the developer delivered.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/gta-6-jason-and-lucia-2.jpg",
-   "ts": 1796067785.8272266,
-   "msg": 792
-  },
-  "d05c36030999": {
-   "url": "https://www.gematsu.com/2026/11/phantom-blade-zero-new-gameplay-content-in-development",
-   "source": "Gematsu",
-   "title": "Phantom Blade Zero “new gameplay content” in development",
-   "summary": "“New gameplay content” for Phantom Blade Zero is currently in development, S-GAME announced in a …",
-   "content": "“New gameplay content” for Phantom Blade Zero is currently in development, S-GAME announced in a … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/11/Phantom-Blade-Zero_11-30-26.jpg",
-   "ts": 1796067787.511366,
-   "msg": 793
-  },
   "1d48a2b449e9": {
    "url": "https://www.eurogamer.net/gears-of-war-eday-second-season-horde-characters",
    "source": "Eurogamer",
@@ -9573,7 +9577,47 @@
    "image": null,
    "ts": 1796652876.2104201,
    "msg": 1126
+  },
+  "23ceafc4f367": {
+   "url": "https://www.gamesradar.com/games/real-time-strategy/warhammer-40k-dawn-of-war-4-sets-a-steam-record-for-the-strategy-game-series-launching-to-a-peak-of-71-000-concurrent-players/",
+   "source": "GamesRadar",
+   "title": "Warhammer 40K: Dawn of War 4 sets a Steam record for the strategy game series",
+   "summary": "It's a new dawn (of war)",
+   "content": "<p>Anthony is an Irish entertainment and games journalist, now based in Glasgow. He previously served as Senior Anime Writer at Dexerto and News Editor at The Digital Fix, on top of providing work for Variety, IGN, Den of Geek, PC Gamer, and many more. Besides Studio Ghibli, horror movies, and The Muppets, he enjoys action-RPGs, heavy metal, and pro-wrestling. He interviewed Animal once, not that he won’t stop going on about it or anything.</p> Nearly nine years on from the previous installment, Warhammer 40,000: Dawn of War 4 came out last week. Between all the waiting and a strong critical reception, players have been making time to check it out, leading to a worthy opening on Steam. Per data gleaned from SteamDB , Dawn of War 4 peaked at 71,163 concurrent players during the first weekend it was publicly available. Fans who pre-ordered got access starting on Monday, November 30, whereas everyone else could jump in on December 3, the following Thursday. To put that amount in context, Dawn of War's peak concurrent players on SteamDB is 25,676, making this a great showing for the series generally. Within the real-time strategy space, Dawn of War 4 is right behind Age of Empires 4, which peaked at 73,928. Falling just short of the latest entry in a true titan of the genre is good company to keep. This offering from King Art Games is almost double the concurrent players high of the Command and Conquer Remastered Collection from 2020, which was 42,587, and Anno 117: Pax Romana's 50,848 from 2025. The fourth Dawn of War seems to be off to a flying start, in other words. It's the kind of first weekend that pleases the Emperor a great deal, though the devs may want to be wary, because now the standard is set. There's no room for error; such numbers must continue. The sequel marks a sea change, since Relic Entertainment handled development of the previous trilogy. King Art Games, who're responsible for 2020's Iron Harvest, were given the reins this go around. I'm happy to see the team do well, because I poured quite a few hours into Iron Harvest and came away impressed. I suspect we're in for a strong few years of post-launch support for Dawn of War 4. The Emperor decrees it. Free Dawn of War 4 model paint tool is an \"absolutely S tier\" way of testing Warhammer 40K color schemes",
+   "image": "https://cdn.mos.cms.futurecdn.net/BoYwLzhq7gtvHcP6xws5kW-1920-80.jpg",
+   "ts": 1796657191.131622,
+   "msg": 1127
+  },
+  "b9c3db31c262": {
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/rockstar-boss-says-gta-6-npcs-are-so-angry-because-theyre-a-funny-version-of-the-world-that-we-all-live-in-today/",
+   "source": "GamesRadar",
+   "title": "Rockstar boss says GTA 6 NPCs are so angry because they're a \"funny version of the world that we all live in today\"",
+   "summary": "The science goes back to Red Dead Redemption 2",
+   "content": "<p>Anthony is an Irish entertainment and games journalist, now based in Glasgow. He previously served as Senior Anime Writer at Dexerto and News Editor at The Digital Fix, on top of providing work for Variety, IGN, Den of Geek, PC Gamer, and many more. Besides Studio Ghibli, horror movies, and The Muppets, he enjoys action-RPGs, heavy metal, and pro-wrestling. He interviewed Animal once, not that he won’t stop going on about it or anything.</p> There are lots of angry or annoyed people in the world. You'll find many of them in your day-to-day life, and that's why Rockstar wanted to make sure you see plenty while roaming the streets of Leonida in GTA 6 . In a conversation with GamesBeat , Rob Nelson, head of development and co-studio head at Rockstar, explains why the NPCs can be standoffish, to say the least. \"It was really about trying to recreate a funny version of the world that we all live in today,\" he explains. \"Where everyone is quick to anger, quick to be exasperated or infuriated with their fellow human,\" he adds. You certainly don't need to go far to find people launching into each other over just about anything. Social media is rife with arguments over practically anything, and road rage and bile directed towards public-facing employees are commonplace. Play GTA 6 enough, you'll encounter these phenomena yourself. In some cases, they'll be aimed at you, if you cut someone off driving or just act suspiciously or inconvenience a person somehow. The playable characters have genuine personalities that you can witness without trying too hard. Nelson explains that the technology stems back to the work done in Red Dead Redemption 2 to make the old west seem particularly vibrant. \"We build it out together systemically, and then we start to [ask], what dialogue do we need. And you come up with the template of all the huge possibilities of things these people can say,\" he says. \"Then we have a whole team of writers from various wide array of backgrounds, mainly in the US, bringing their own lived experience to these crazy characters that they write.\" A fundamental idea is that all of these characters are the centre of their universe, just like in real life, and you're merely intersecting with them, however which way that happens. \"Every one of these NPCs is the main character in their own story, and then it’s just iteration and making it work,\" Nelson adds. \"It’s a real collaborative effort across all of these disciplines to bring this illusion of intelligence to the world.\" Try to keep that in mind the next time someone annoys you in GTA 6, and choose empathy for Jason and Lucia. Or not - whatever, man, it's a video game, you decide how to go about things. GTA 6 is still meant to be a \"power fantasy,\" but Rockstar also wanted to \"give players an objective that is larger than yourself\"",
+   "image": "https://cdn.mos.cms.futurecdn.net/LYy5s8t5ZGbsasdySVPchD-1920-80.jpg",
+   "ts": 1796657192.776675,
+   "msg": 1128
+  },
+  "9338ef447794": {
+   "url": "https://www.polygon.com/wow-forever-balance-changes-hunter-nerf-rogue-buff/",
+   "source": "Polygon",
+   "title": "WoW: Forever’s First Big Balancing Pass Hugely Nerfs One Class and Buffs Another",
+   "summary": "Blizzard is making big class changes to World of Warcraft: Forever, especially to Hunters and Rogues",
+   "content": "Blizzard has been promising (or threatening?) it since before World of Warcraft: Forever launched in November, and now the time has come: the first set of major class balance changes is here.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/wow_forever_skyborne_launchart.png",
+   "ts": 1796657194.3255572,
+   "msg": 1129
+  },
+  "019fba21d46b": {
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/rockstar-revealed-gta-6s-big-early-game-plot-twist-months-ago-but-almost-nobody-noticed-how-did-we-miss-this/",
+   "source": "GamesRadar",
+   "title": "Rockstar revealed GTA 6's big early game plot twist months ago, but almost nobody noticed",
+   "summary": "Hidden in plain sight",
+   "content": "<p>I'm GamesRadar+'s Deputy News Editor, working alongside the rest of the news team to deliver cool gaming stories that we love. After spending more hours than I can count filling The University of Sheffield's student newspaper with Pokemon and indie game content, and picking up a degree in Journalism Studies, I started my career at GAMINGbible where I worked as a journalist for over a year and a half. I then became TechRadar Gaming's news writer, where I sourced stories and wrote about all sorts of intriguing topics. In my spare time, you're sure to find me on my Nintendo Switch or PS5 playing through story-driven RPGs like Xenoblade Chronicles and Persona 5 Royal, nuzlocking old Pokemon games, or going for a Victory Royale in Fortnite.</p> One of GTA 6 's major plot points, revealed during the game's prologue, was kept a total secret in all pre-launch marketing… or so we thought. It turns out it was actually hidden in plain sight months ago, and fans can't believe they missed it. Obviously, we're about to discuss some spoilers for the prologue of GTA 6 – you'll already know what this is about if you've played the first hour of the game, but if you've not and you want to remain unspoiled, feel free to bookmark this for later. (Image credit: Rockstar Games) The big plot twist is, of course, the fact that protagonists Jason and Lucia have a son together, Tomás. Getting him back in their lives and building a good future for him is a massive driving force of the story, but Rockstar didn't reveal any of that in any of the game's trailers or pre-release footage. It was always meant to be a surprise, Rockstar North co-studio head Rob Nelson previously said – he was \"praying\" it'd \"stay under wraps\" given all the leaks the game faced – and miraculously, it did. But it turns out that Rockstar wasn't quite as tight-lipped as it first appeared. In fact, in a couple of screenshots released in late August following the big Extended Look which premiered on Netflix, Lucia can be seen wearing her gold necklace with Tomás's name on it. It's tiny, of course, but perfectly readable when zoomed in – yet it wasn't a major point of discussion prior to launch, or at the very least, one which amounted to anything accurate. To be fair, hindsight is a wonderful thing – a thread on Twitter discussing what the necklace says back in October shows some people struggling with the slightly blurry letters. \"It looks like 'familia' to me, if it is, then it makes sense because her official description focused on her family a lot, even her personal goals are related to them,\" one speculated at the time. \"Could it be 'jamás'? Meaning never or ever,\" another pondered . I know we’ve discussed this on TikTok already but it’s bothering me so bad what this necklace says, mysterious necklace you WILL be investigated on release day! https://t.co/GQScZmX3sg October 23, 2026 Another eagle-eyed fan actually got it right – but didn't quite stick the landing. \"Tomás, her brother's name,\" they declared . So close, yet so far. Ironically, one person in the thread who suggested it could be the name of a potential child got completely shot down. Needless to say, looking back now, fans are shocked that what feels like such an obvious hint went (almost) completely unnoticed. \"HOW DID WE MISS THIS ALL THIS TIME?\" one questions , as another says : \"10 years ago this would've been in a huge red circle on multiple thumbnails for 20+ minute video breakdowns.\" But hey, perhaps it's a good thing that the theorycrafting here didn't end up gaining much traction. After all, it made the plot twist even more of a surprise. For our thoughts on Rockstar's latest game, be sure to read our GTA 6 review . You can also check out our GTA 6 guide for some helpful tips.",
+   "image": "https://cdn.mos.cms.futurecdn.net/kWw9FEwneArzWxypW9xKMh-1920-80.jpg",
+   "ts": 1796657195.8552964,
+   "msg": 1130
   }
  },
- "updated_at": "2026-12-07T14:18:32Z"
+ "updated_at": "2026-12-07T15:31:05Z"
 }
