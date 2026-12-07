@@ -1203,7 +1203,9 @@
   "c04109daa1f0": 1796615806.1982746,
   "54e618af59de": 1796615806.1982746,
   "1e386c32a5ee": 1796615806.1982746,
-  "641a57a52abe": 1796615902.4185636
+  "641a57a52abe": 1796615902.4185636,
+  "f32a4899ab36": 1796620221.3564794,
+  "fe403aab5972": 1796620226.124982
  },
  "sent": [
   {
@@ -6317,19 +6319,18 @@
    "game": "Remote Control Dandy",
    "event": "grasshopper manufacture trademarks remote control dandy",
    "msg": 1103
+  },
+  {
+   "id": "f32a4899ab36",
+   "ts": 1796620224.924861,
+   "source": "Polygon",
+   "title": "Final Fantasy Officially Returns to Midgar in New 2027 Release",
+   "game": "Final Fantasy VII Remake Part 3",
+   "event": "final fantasy 7 remake part 3 release 2027",
+   "msg": 1104
   }
  ],
  "pending": {
-  "ae3897f57f82": {
-   "url": "https://www.ign.com/articles/bioware-blog-shut-down-fans-save",
-   "source": "IGN",
-   "title": "After Studio Closure and the Death of Mass Effect 5, EA Nukes Official BioWare Website Only for Fans to Save It",
-   "summary": "EA shut down the BioWare blog, making it redirect to a post confirming the studio has shut down. Now, fans have saved it",
-   "content": "Last week, EA unceremoniously pulled the entire BioWare website. Now, clicking on any page or previous blog post will redirect you to the statement confirming that BioWare has been shut down, erasing years' worth of the studio's history. However, BioWare fans quickly stepped up to make sure that these old blog posts weren't gone for good. The #SaveMassEffect movement has archived the site, preserving posts that go back as far as 2008, and leaving them online for everyone to access. \"Following the shutdown of BioWare's official website on November 26, the #SaveMassEffect community took action to preserve 18 years of the studio's digital heritage,\" a post on the #SaveMassEffect website reads. \"Through Vigil's Archive, hundreds of publications, development insights, announcements and memories are once again accessible to the public.\" The BioWare Blog Archive is easy to navigate, and is much quicker than going through the Wayback Machine to access old posts. Everything is included, from the welcome post made on October 31, 2008, to N7 Day celebrations in 2025, a little under a year before the studio would be shut down. Over the years, BioWare would use its blog to reveal features about its upcoming games, give us updates on development, and share insights from those who were working on these projects — all of which could have been lost, since EA hasn't shared an archive itself. One page of the BioWare site that EA has continued to maintain is the merch store. Controversially, this is still being updated with new Mass Effect and Dragon Age merch , a move that has been widely criticised by fans. With Dragon Age Day fast approaching on December 4, it's likely that more merch will be released, as we saw with Mass Effect's N7 Day. However, since the rest of the blog has been taken down, it doesn't seem that EA has anything planned for the community outside of this. Meanwhile, the #SaveMassEffect group has continued to fight for the future of the series. Their petition has amassed 337,597 signatures at the time of writing, following a highly publicised promotional campaign in various regions. Fans in Canada have even petitioned the government to step in and preserve BioWare and its work .",
-   "image": "https://assets-prd.ignimgs.com/2026/10/30/ss-4b2b412307b72a21f68148c32fab7a278875d139-1920x1080-1793370780028.jpg",
-   "ts": 1796048761.2080748,
-   "msg": 766
-  },
   "697dff9de868": {
    "url": "https://www.ign.com/articles/gta-6-flying-aircrafts-weather-effects",
    "source": "IGN",
@@ -9319,7 +9320,17 @@
    "image": "https://www.gematsu.com/wp-content/uploads/2026/12/RCD-Trademark_12-06-26.jpg",
    "ts": 1796615902.8982286,
    "msg": 1103
+  },
+  "f32a4899ab36": {
+   "url": "https://www.polygon.com/final-fantasy-7-revelation-midgar-2027/",
+   "source": "Polygon",
+   "title": "Final Fantasy Officially Returns to Midgar in New 2027 Release",
+   "summary": "The quest to save the planet comes full circle",
+   "content": "The Final Fantasy 7 trilogy has had a long, eventful journey. The Square Enix project set out to adapt the 1997 RPG, capturing the epic scale, cinematic spectacle, emotional story, and deep gameplay with all the power that modern tech can provide. The first entry, Final Fantasy 7 Remake (2020), opens the tale in Midgar—a steampunk metropolis controlled by the Shinra Electric Power Company. Mercenary Cloud Strife falls in with an eco-terrorist group called Avalanche, which fights to stop the megacorporation from exploiting the planet. However, a bigger threat emerges in the form of Sephiroth , an unhinged war hero viewing himself as the world's anointed ruler. Realizing the stakes, Cloud and company set out to stop this maniac before he lays everything to waste. Of course, doing so requires venturing outside Midgar.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/midgar-final-fantasy-7.jpg",
+   "ts": 1796620224.9248674,
+   "msg": 1104
   }
  },
- "updated_at": "2026-12-07T04:02:18Z"
+ "updated_at": "2026-12-07T05:14:21Z"
 }
