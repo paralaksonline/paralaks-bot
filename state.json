@@ -1205,7 +1205,8 @@
   "1e386c32a5ee": 1796615806.1982746,
   "641a57a52abe": 1796615902.4185636,
   "f32a4899ab36": 1796620221.3564794,
-  "fe403aab5972": 1796620226.124982
+  "fe403aab5972": 1796620226.124982,
+  "7776f402eaae": 1796624689.5631776
  },
  "sent": [
   {
@@ -6328,19 +6329,18 @@
    "game": "Final Fantasy VII Remake Part 3",
    "event": "final fantasy 7 remake part 3 release 2027",
    "msg": 1104
+  },
+  {
+   "id": "7776f402eaae",
+   "ts": 1796624690.088341,
+   "source": "IGN",
+   "title": "Halo Co-Creator Marcus Lehto Says He's Open to Helping Methodical Games With the Franchise's Next Chapter",
+   "game": "Halo",
+   "event": "marcus lehto open to helping next halo game",
+   "msg": 1105
   }
  ],
  "pending": {
-  "697dff9de868": {
-   "url": "https://www.ign.com/articles/gta-6-flying-aircrafts-weather-effects",
-   "source": "IGN",
-   "title": "Yes, Different Weather Effects Make It Harder To Pilot Aircraft in GTA 6",
-   "summary": "Flying in GTA 6 is impacted by the weather, so you shouldn't always make your escape by helicopter.",
-   "content": "As we all expected, GTA 6 doubles down on realism even more than Rockstar's previous games. That means that things that were easier in GTA 5 are much harder this time around, whether it's evading the police or making sure your car doesn't get totaled after one crash. However, there's another change that's so subtle that you may not have noticed it just yet, but I promise that you've felt it. That is the change to aircraft piloting, which means that the handling is impacted by weather effects. So, even if you're piloting the same plane or helicopter you have before, it can feel wildly different depending on the day. Technical director of physics, Ben Lyons, said in comments sent to reviewers including IGN ahead of GTA 6's release that Rockstar \"completely rewrote\" the vehicle simulation for every vehicle type, in order to add more \"detail and realism, as well as more \"authenticity and believability.\" Lyons then went on to explain just how this works when you're flying over Leonida: \"The aircrafts simulate each individual air foil, propeller, and control surface, as well as different types of engines, all of which can be affected by turbulence from clouds and different weather conditions,\" So, flying on a clear day should feel different from going out during a storm — something that I am sure many of us can attest to as we find ourselves struggling to pilot an aircraft we were controlling just fine a few days ago. The physics at play go further still. \"We can get a higher-fidelity experience because of this, allowing us to simulate the effects of damage and breaking on each individual part of the aircraft in more realistic and variable ways, which you will have to fight against to avoid crashing,\" Lyons said. That one is less surprising — of course a helicopter is harder to control if it's taken heavy damage. It makes navigating out of enemy fire all the more urgent, since your entire getaway plan will be thrown out of the window if your propeller has taken enough hits to make flying a useless endeavour. So, there you go, you might not suck at flying after all. You just have to be smarter about when you take to the skies, and know when to give up on a vehicle that's taken too much damage. Elsewhere, Rockstar just released a new GTA 6 patch that makes a long list of fixes. Check out the patch notes here , as well as fan reaction to the end of GTA 6's popular first-person glitch . We’ve got the Official Grand Theft Auto 6 guide here on IGN, complete with comprehensive walkthroughs up to Chapter 5 , guides for the Optional Missions and Illegal Operations you’ll find in Leonida, and much more. Just getting started in Chapter 1 ? Check out our Beginner's Guide - 67 Tips and Tricks , and make a note of the Best Free Weapons to Find Early . If you're already driving all around Leonida and want to know everything there is to find and do, see the Leonida interactive map .",
-   "image": "https://assets-prd.ignimgs.com/2026/11/30/mount-kalaga-national-park-02-1796042352453.jpg",
-   "ts": 1796048762.9621215,
-   "msg": 767
-  },
   "1ace5fcf98df": {
    "url": "https://www.eurogamer.net/grand-theft-auto-6-xbox-first-mythic-achivement-unlocked",
    "source": "Eurogamer",
@@ -9330,7 +9330,17 @@
    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/midgar-final-fantasy-7.jpg",
    "ts": 1796620224.9248674,
    "msg": 1104
+  },
+  "7776f402eaae": {
+   "url": "https://www.ign.com/articles/halo-co-creator-marcus-lehto-says-hes-open-to-helping-methodical-games-with-the-franchises-next-chapter",
+   "source": "IGN",
+   "title": "Halo Co-Creator Marcus Lehto Says He's Open to Helping Methodical Games With the Franchise's Next Chapter",
+   "summary": "The next Halo game is being overseen by Xbox and Activision's Methodical Games, and franchise co-creator Marcus Lehto said he's willing to lend a hand if it wants the help.",
+   "content": "The next Halo game is being overseen by Xbox and Activision's Methodical Games, and franchise co-creator Marcus Lehto said he's willing to lend a hand if it wants the help. The flagship Xbox franchise has been in a rough patch the last few years. It's been almost five years to the day since Halo Infinite launched for Xbox Series X/S, and outside of Paramount's short-lived TV show and this year's original Halo remake , the franchise hasn't given fans much reason to be excited – but Xbox aims to change that. Activision, which was handed the reins to the series back in September, announced just last week that it had acquired Methodical so that it could lead the development of the Halo franchise moving forward . Comprised of staff with experience on shooters like Gears of War, Call of Duty, Apex Legends, Titanfall, Destiny, Fortnite, and even Halo, the goal is to get things back on track. Microsoft clearly cares about bringing Halo back into the public consciousness, but doing that will be easier said than done. It's safe to say Lehto, who helped Bungie mold Halo, Master Chief, and the series as a whole across multiple installments, knows a thing or two about the franchise. He also headed up the now-shuttered V1 Interactive and chipped in on EA's Battlefield for a few years. Now, working as a consultant for game studios and startups, he's taken the time to congratulate the Methodical team on its new gig. Oh, and if they ever need a bit of guidance, he took the time to remind them that he won't be too hard to reach. \"Halo is a universe I've spent a huge part of my life building, and I'm excited to see where this team takes it. Wishing you all the best,\" he said on X/Twitter . \"If my experience can help along the way, I’d welcome the conversation.\" As far as we know, Lehto hasn't talked to anyone at Activision or Microsoft, and it's been a long time since he last officially contributed to a Halo game's development. There's no telling if Methodical will take him up on his offer, but just the thought that the door is open already has longtime fans on the edges of their seats. \"Please hire Marcus,\" one fan said , tagging Methodical and Activision. \"Please hire him ASAP,\" another said . As noted by Windows Central and many, many of Lehto's social media followers, Methodical is, indeed, hiring for a number of positions , including art director. After designing Master Chief, one of the most iconic video game characters of all time, it is a role that would seemingly make a lot of sense. His brief comment on the matter suggested that he's simply open to consulting for now, but with the future uncertain, there's no telling where things could go. \"Art director role looks good on you sir....\" another reply said . \"Hope they at the very least give you the time of day to chat :)\" @game_fabricator @MethodicalGames Even if you're considered as a consultant is good enough for me https://t.co/cAMqUvcZfM — Stache Twentyfour (@StacheTwenty4) December 4, 2026 For now, there is no word on what shape Methodical's first shot at Halo will take or when it will even release. We're hoping for the best . In the meantime, you can read IGN's 7/10 review of Halo: Campaign Evolved.",
+   "image": "https://assets-prd.ignimgs.com/2026/09/29/assets-2026-06-1780857686-3b-hce-energy-sword-no-logo-3840x2180-1790710842204.png",
+   "ts": 1796624690.0883467,
+   "msg": 1105
   }
  },
- "updated_at": "2026-12-07T05:14:21Z"
+ "updated_at": "2026-12-07T06:28:46Z"
 }
