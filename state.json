@@ -1,11 +1,6 @@
 {
  "telegram_offset": 990434161,
  "seen": {
-  "71adb839b0f9": 1795510516.6722913,
-  "f40abc5666b4": 1795510518.5247452,
-  "bc60aa105dca": 1795514246.1666346,
-  "22dff3a4c595": 1795514252.1451569,
-  "818029fae1f5": 1795514253.650842,
   "9ebae96c2b91": 1795517458.5132227,
   "73635f50ed86": 1795517499.869669,
   "8388ee38815d": 1795517501.533653,
@@ -1308,45 +1303,14 @@
   "6bef66cf2f56": 1796702980.4647481,
   "8ab5bc07565a": 1796702981.9889097,
   "88b35cb14ddb": 1796710757.1257296,
-  "5aae68abf27d": 1796719853.1930737
+  "5aae68abf27d": 1796719853.1930737,
+  "10ca74f345fb": 1796723930.8527396,
+  "064a7474b1c1": 1796724256.0586638,
+  "e35ccec516ad": 1796724257.8071353,
+  "8bfd066bf9b3": 1796724259.554831,
+  "05494bc35a43": 1796724259.5549076
  },
  "sent": [
-  {
-   "id": "71adb839b0f9",
-   "ts": 1795510517.3246317,
-   "source": "Gematsu",
-   "title": "VTuber visual novels Rabbitfoot Gakuen: Tokimeki no Oto and Rabbitfoot Gakuen: Yasuragi no Koe announced for PS4, Switch, PC, iOS, and Android",
-   "game": "",
-   "event": "rabbitfoot gakuen visual novels announced",
-   "msg": 485
-  },
-  {
-   "id": "f40abc5666b4",
-   "ts": 1795510519.053054,
-   "source": "Gematsu",
-   "title": "Hot spring bathhouse life simulation game Fluffy Hot Spring announced for PC",
-   "game": "Fluffy Hot Spring",
-   "event": "fluffy hot spring announced for pc",
-   "msg": 486
-  },
-  {
-   "id": "22dff3a4c595",
-   "ts": 1795514252.4506328,
-   "source": "Eurogamer",
-   "title": "Modders already have GTA 6 running on PC, after CyberLeek released a full Xbox build of the game",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 pc build leaked by cyberleek",
-   "msg": 492
-  },
-  {
-   "id": "818029fae1f5",
-   "ts": 1795514254.0096626,
-   "source": "VGC",
-   "title": "Wave Race Blue Storm is the 12th GameCube game to be added to Switch Online’s library",
-   "game": "Wave Race: Blue Storm",
-   "event": "wave race blue storm added to switch online",
-   "msg": 493
-  },
   {
    "id": "73635f50ed86",
    "ts": 1795517500.3335354,
@@ -6980,29 +6944,27 @@
    "game": "Back 4 Blood 2",
    "event": "back 4 blood 2 closed beta test listed on steamdb",
    "msg": 1186
+  },
+  {
+   "id": "064a7474b1c1",
+   "ts": 1796724256.6069705,
+   "source": "Gematsu",
+   "title": "Lenin Street Geek Shop launches January 22, 2027",
+   "game": "Lenin Street Geek Shop",
+   "event": "lenin street geek shop release date announced",
+   "msg": 1187
+  },
+  {
+   "id": "e35ccec516ad",
+   "ts": 1796724258.3547103,
+   "source": "Eurogamer",
+   "title": "Portal 2 co-op has been disabled in new update, and people seem to think it's because of a dangerous new hack",
+   "game": "Portal 2",
+   "event": "portal 2 online co-op disabled in new update",
+   "msg": 1188
   }
  ],
  "pending": {
-  "c92b78490a7d": {
-   "url": "https://www.eurogamer.net/gta-6-first-person-glitch-take-two",
-   "source": "Eurogamer",
-   "title": "Just hours after Rockstar patched out a first-person glitch in GTA 6, intrepid players have found another one",
-   "summary": "Yesterday, Rockstar pushed out GTA 6's biggest update yet . The patch addressed many issues - including a glitch that sort-of let you play the game in 60FPS mode on Xbox Series X/S - but the most headline-catching fix related to a sneaky first-person mode players had managed to activate via using their in-game phones. Read more",
-   "content": "",
-   "image": "https://assetsio.gnwcdn.com/Pink-Growler-dog-drawing.png?width=690&quality=85&format=jpg&auto=webp",
-   "ts": 1796140638.6074476,
-   "msg": 836
-  },
-  "4e042c346226": {
-   "url": "https://www.gematsu.com/2026/12/second-stone-adds-ps5-xbox-series-and-switch-2-versions",
-   "source": "Gematsu",
-   "title": "Second Stone adds PS5, Xbox Series, and Switch 2 versions",
-   "summary": "Action RPG Second Stone will launch for PlayStation 5, Xbox Series, and Switch 2 alongside …",
-   "content": "Action RPG Second Stone will launch for PlayStation 5, Xbox Series, and Switch 2 alongside … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Second-Stone-Consoles-Announce_12-01-26.jpg",
-   "ts": 1796140640.3020866,
-   "msg": 837
-  },
   "11801b47ace8": {
    "url": "https://www.polygon.com/teamfight-tactics-tft-set-19-prismatic-tours-release-time/",
    "source": "Polygon",
@@ -9982,7 +9944,27 @@
    "image": "https://www.gematsu.com/wp-content/uploads/2026/12/B4B2-CBT-Listing_12-08-26.jpg",
    "ts": 1796710757.573736,
    "msg": 1186
+  },
+  "064a7474b1c1": {
+   "url": "https://www.gematsu.com/2026/12/lenin-street-geek-shop-launches-january-22-2027",
+   "source": "Gematsu",
+   "title": "Lenin Street Geek Shop launches January 22, 2027",
+   "summary": "Geek store shopkeeper simulation game Lenin Street Geek Shop, formerly known as Snow Town Geek …",
+   "content": "Geek store shopkeeper simulation game Lenin Street Geek Shop, formerly known as Snow Town Geek … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Lenin-Street-Geek-Shop_12-08-26.jpg",
+   "ts": 1796724256.6069746,
+   "msg": 1187
+  },
+  "e35ccec516ad": {
+   "url": "https://www.eurogamer.net/portal-2-co-op-disabled-source-engine-hacking-rce-exploit",
+   "source": "Eurogamer",
+   "title": "Portal 2 co-op has been disabled in new update, and people seem to think it's because of a dangerous new hack",
+   "summary": "Valve has disabled Portal 2 's Find a Partner Online, the game's online co-op feature. Co-op was disabled in a small patch released Monday, though Valve didn't say why the feature was removed. Read more",
+   "content": "",
+   "image": "https://assetsio.gnwcdn.com/portal-2-header_CfZGr99.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "ts": 1796724258.354715,
+   "msg": 1188
   }
  },
- "updated_at": "2026-12-08T08:54:48Z"
+ "updated_at": "2026-12-08T10:08:14Z"
 }
