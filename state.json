@@ -1303,7 +1303,9 @@
   "0d8d200aa43f": 1796695684.402938,
   "9756363f41af": 1796695686.1215649,
   "06104f994844": 1796695687.8378694,
-  "6ea3e8fcb563": 1796695689.5429926
+  "6ea3e8fcb563": 1796695689.5429926,
+  "a7a0c1f463cb": 1796699068.2616384,
+  "11840b94164f": 1796699070.0749235
  },
  "sent": [
   {
@@ -6930,29 +6932,27 @@
    "game": "Arkheron",
    "event": "bonfire studios closes arkheron servers shutting down",
    "msg": 1181
+  },
+  {
+   "id": "a7a0c1f463cb",
+   "ts": 1796699068.874796,
+   "source": "Gematsu",
+   "title": "Time-loop RPG Rewinding Cadence ‘First Loop Closed Beta Test’ sign-ups now available",
+   "game": "Rewinding Cadence",
+   "event": "rewinding cadence closed beta sign ups open",
+   "msg": 1182
+  },
+  {
+   "id": "11840b94164f",
+   "ts": 1796699070.6393862,
+   "source": "Gematsu",
+   "title": "ANANTA ‘Game Overview’ trailer, PS5 pre-orders now available",
+   "game": "ANANTA",
+   "event": "ananta game overview trailer and ps5 preorders",
+   "msg": 1183
   }
  ],
  "pending": {
-  "abf09f37aa3b": {
-   "url": "https://www.gematsu.com/2026/12/voivod-the-nuclear-warrior-launches-january-26-2027",
-   "source": "Gematsu",
-   "title": "Voivod: The Nuclear Warrior launches January 26, 2027",
-   "summary": "Metroidvania / side-scrolling action adventure game Voivod: The Nuclear Warrior will launch for PlayStation 5, …",
-   "content": "Metroidvania / side-scrolling action adventure game Voivod: The Nuclear Warrior will launch for PlayStation 5… Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/11/Voivod-Dated_11-11-26.jpg",
-   "ts": 1796132726.3121173,
-   "msg": 831
-  },
-  "361f6c012982": {
-   "url": "https://www.ign.com/articles/swery-says-he-might-have-to-stop-playing-gta-6-because-of-npc-road-rage",
-   "source": "IGN",
-   "title": "Swery Says He Might Have to Stop Playing GTA 6 Because of NPC Road Rage",
-   "summary": "Deadly Premonition creator Swery says he might have to stop playing GTA 6 because of all the abuse he's getting from NPCs.",
-   "content": "Since GTA 6 burst onto consoles on November 19, game developers have been sharing their own impressions of Rockstar’s long-awaited tour-de-force. This includes Japanese game creator and writer Hidetaka Suehiro, AKA Swery65, known for creating a wide variety of eccentric titles with cult followings, including the Twin Peaks-inspired Deadly Premonition series. Swery praised GTA 6 in Japanese when it first launched, saying: “GTA 6 feels really good. Beyond just being realistic or beautiful, the character modelling is excellent. They are appealing and have a certain depth to them,” adding in English that it was “great work.” From Swery’s official X / Twitter account, it seems he spent a lot of time in Leonida on GTA 6's launch day. He posted about being shocked at how many hours he put in, before booting up the PS5 again to play some more GTA 6 instead of going to bed. However, you can have too much of a good thing. By November 26, dealing with errands outside the game had made Swery feel less like driving around in GTA 6. “Today I cleared a bunch of real-life errand quests like ‘Head to point A,’ and, ‘Next, go to point B.’ I drove so much I’m completely wiped out, so I’m not playing GTA 6 tonight…” he tweeted . By November 29, he confessed that GTA 6’s motorists were really getting to him. “I’m in Chapter 3 of GTA 6. I’ll just be driving around and people swear at me, honk at me, sometimes even chase me in their cars. It’s really wearing me down. Turning off subtitles helped a little, but hearing all that abuse still gets to me. I’m not sure I can keep playing.” However, commenters weighed in that the road rage in GTA 6 also felt like a realistic, if somewhat exaggerated, representation of what it feels like to drive around large American cities like Miami. “I'm very impressed how the AI actually chooses to just break the road laws and run red lights or break (sic) check people like assholes,” one person said. GTA 6's Leonida is, after all, based on an over-the-top version of Florida. Swery is well-known for creating eccentric (and often amusingly janky) games populated by odd characters including stealth action title Spy Fiction and The Good Life, which features the most charmingly picturebook English village whose inhabitants just happen to turn into cute animals at night. In recent years, he’s made limb-losing VR poker game Death Game Hotel and 2025’s Hotel Barcelona , a slasherflick-inspired action roguelike made in collaboration with fellow game creator Suda51. This complaint about GTA 6’s motorists from Swery is quite funny to anyone who has played his over-the-top games, as you will either love the quirkiness or find them annoying as heck. I’m personally ready to make a Sinner’s Sandwich as a late Thanksgiving treat and tell you what Mr. Stewart said. Since GTA 6’s release, many other game developers have been praising the game’s realism. This includes Naughty Dog’s Michael Barcley, who described how GTA 6 had raised the bar : “I’ve made video games for 19 years and GTA 6 appears to me as a Bugatti Veyron would to a nervous Victorian child.” He also praised the game’s realistic lighting. “I'm always astonished that their environmental lighting is mostly dynamic and looks as good if not better than most baked lighting,” he said on X / Twitter, before continuing : \"They do matte style overcast lighting during cloudy days that looks so realistic I just sit and look at the street.\" We’ve got the Official Grand Theft Auto 6 guide here on IGN, complete with comprehensive walkthroughs up to Chapter 5 , guides for the Optional Missions and Illegal Operations you’ll find in Leonida, and much more. Just getting started in Chapter 1 ? Check out our Beginner's Guide - 67 Tips and Tricks , and make a note of the Best Free Weapons to Find Early . If you're already driving all around Leonida and want to know everything there is to find and do, see the Leonida interactive map .",
-   "image": "https://assets-prd.ignimgs.com/2026/12/01/gtavi-15-1796129075003.jpg",
-   "ts": 1796140579.9570322,
-   "msg": 832
-  },
   "b294e1d3e58c": {
    "url": "https://www.gematsu.com/2026/12/demon-turf-coming-to-switch-2-on-december-22",
    "source": "Gematsu",
@@ -9932,7 +9932,27 @@
    "image": null,
    "ts": 1796695690.1688604,
    "msg": 1181
+  },
+  "a7a0c1f463cb": {
+   "url": "https://www.gematsu.com/2026/12/time-loop-rpg-rewinding-cadence-first-loop-closed-beta-test-sign-ups-now-available",
+   "source": "Gematsu",
+   "title": "Time-loop RPG Rewinding Cadence ‘First Loop Closed Beta Test’ sign-ups now available",
+   "summary": "Sign-ups for the “First Loop Closed Beta Test” for Rewinding Cadence, a “time-loop RPG where …",
+   "content": "Sign-ups for the “First Loop Closed Beta Test” for Rewinding Cadence, a “time-loop RPG where … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Rewinding-Cadence-PV_12-07-26.jpg",
+   "ts": 1796699068.8748085,
+   "msg": 1182
+  },
+  "11840b94164f": {
+   "url": "https://www.gematsu.com/2026/12/ananta-game-overview-trailer-ps5-pre-orders-now-available",
+   "source": "Gematsu",
+   "title": "ANANTA ‘Game Overview’ trailer, PS5 pre-orders now available",
+   "summary": "Publisher NetEase Games and developer Naked Rain have released an eight-minute overview trailer for free-to-play …",
+   "content": "Publisher NetEase Games and developer Naked Rain have released an eight-minute overview trailer for free-to-play … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/ANANTA-PS5-Pre-Order_12-07-26.jpg",
+   "ts": 1796699070.63939,
+   "msg": 1183
   }
  },
- "updated_at": "2026-12-08T02:12:06Z"
+ "updated_at": "2026-12-08T03:08:27Z"
 }
