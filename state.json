@@ -1,9 +1,6 @@
 {
  "telegram_offset": 990434161,
  "seen": {
-  "0dd5c284c48d": 1795520862.574964,
-  "c482ac1a7e6b": 1795520941.2539308,
-  "cefa0243066a": 1795520941.2539608,
   "e2bfae1ecdc0": 1795524605.7674267,
   "ecf7ec6cb7aa": 1795524623.8889718,
   "5dd6d75d0eab": 1795524625.5641735,
@@ -1310,18 +1307,21 @@
   "123eaf69a866": 1796727348.63787,
   "859edde398af": 1796727350.3874526,
   "ae0fb26ec1b7": 1796727353.8081133,
-  "2bc9e6589063": 1796727353.8081782
+  "2bc9e6589063": 1796727353.8081782,
+  "8b0bed6755ac": 1796730759.601012,
+  "f1515639b740": 1796730759.6010404,
+  "a5df28c9c1e2": 1796730759.6010466,
+  "534c10a6a052": 1796730761.1184115,
+  "03b5534c728d": 1796730762.6331487,
+  "53fe7a0d5ff3": 1796730762.633219,
+  "d63dc632be02": 1796730762.633226,
+  "cc68e4a4e50e": 1796730766.7919533,
+  "3ea69d1e9bd5": 1796730786.2034316,
+  "af2abf9bfe07": 1796730786.2034626,
+  "221c4ef28e98": 1796730787.7289636,
+  "17056676716a": 1796730789.2756743
  },
  "sent": [
-  {
-   "id": "cefa0243066a",
-   "ts": 1795520941.622341,
-   "source": "Eurogamer",
-   "title": "Warhammer 40,000: Boltgun 2 captures the franchise's bloody absurdity like nothing else",
-   "game": "Warhammer 40,000: Boltgun 2",
-   "event": "warhammer 40000 boltgun 2 preview and gameplay impressions",
-   "msg": 499
-  },
   {
    "id": "ecf7ec6cb7aa",
    "ts": 1795524624.364063,
@@ -6937,59 +6937,54 @@
    "game": "ARC Raiders",
    "event": "arc raiders update 290 adds pve content",
    "msg": 1190
+  },
+  {
+   "id": "a5df28c9c1e2",
+   "ts": 1796730759.918297,
+   "source": "Polygon",
+   "title": "Epic Games Boss Shuts Down Talk of Halting AI Use After Fortnite Infinite Backlash",
+   "game": "Fortnite",
+   "event": "epic games defends ai use after fortnite backlash",
+   "msg": 1191
+  },
+  {
+   "id": "534c10a6a052",
+   "ts": 1796730761.43305,
+   "source": "GamesRadar",
+   "title": "Path of Exile 2 1.0 patch notes are over 35,000 words long, introducing the last 2 acts and more",
+   "game": "Path of Exile 2",
+   "event": "path of exile 2 patch notes detailed",
+   "msg": 1192
+  },
+  {
+   "id": "d63dc632be02",
+   "ts": 1796730765.5918477,
+   "source": "Insider Gaming",
+   "title": "New GTA 6 Update Today Features Several Key Mission and Autosave Fixes",
+   "game": "GTA 6",
+   "event": "gta 6 new update fixes missions and autosave",
+   "msg": 1193
+  },
+  {
+   "id": "af2abf9bfe07",
+   "ts": 1796730786.5288606,
+   "source": "GamesRadar",
+   "title": "WoW: Forever patch buffs Rogues and brings various other class changes – but leaves Warriors in dust",
+   "game": "World of Warcraft",
+   "event": "world of warcraft forever patch class changes",
+   "msg": 1194
+  },
+  {
+   "id": "221c4ef28e98",
+   "ts": 1796730788.0755696,
+   "source": "PC Gamer",
+   "title": "Blizzard will need to reset everyone's WoW UI after Midnight's latest update, which deleted macros, keybindings, and more for some players",
+   "game": "World of Warcraft",
+   "event": "blizzard resets wow ui after midnight update bug",
+   "msg": 1195
   }
  ],
  "pending": {
-  "2c58fdc69b96": {
-   "url": "https://www.ign.com/articles/world-of-warcraft-gets-a-roguelite-game-mode-today",
-   "source": "IGN",
-   "title": "World of Warcraft Gets a Roguelite Game Mode Today",
-   "summary": "World of Warcraft Midnight: Echoes of the Worldcore, or patch 12.1.7, launches today, and while it moves the story of Midnight forward — ironically by going back to The War Within zone of Dornogal — the real highlight is Talebound, a temporary roguelite game mode.",
-   "content": "World of Warcraft Forever blew up last month, becoming the biggest launch in WoW history , but retail (or modern) WoW has continued cooking in the background. And today, the game is getting an entirely new game mode, at least for a while. World of Warcraft Midnight: Echoes of the Worldcore , or patch 12.1.7, launches today, and while it moves the story of Midnight forward — ironically by going back to The War Within zone of Dornogal — the real highlight is Talebound, a temporary roguelite game mode. Talebound will live in the World of Warcraft client, and to access it you just need to go to 'Game Mode' on the top of the screen and then select 'Talebound.' It's a roguelite built into WoW, and you'll play as one of three bespoke classes (Witch, Slayer, and Inquisitor), and try to progress as far as you can in one of four stories. You'll return to a hub between each run, and you'll be able to upgrade abilities and buy equipment that'll help you progress further next time, just like any other roguelite. But while this game mode exists on its own, you'll earn a currency that you can spend on things like mounts, transmog and housing items that you can buy on your actual retail toons. Blizzard hasn't announced an end date for Talebound, but there are a lot of rewards to buy, and my past experience doesn't exactly fill me with confidence that this game mode is going to stick around for the long term. After all, Talebound is not the first extra game mode Blizzard has released for retail WoW. Back in 2024, Blizzard released Plunderstorm, a Battle Royale mode that was around for about six weeks, and had a lot of pirate-themed cosmetics that you could earn. Blizzard did bring it back for a while in 2025, so it might end up being some kind of recurring event. Beyond the new Roguelite mode, WoW is getting a new chapter to the Midnight story campaign, new Lorewalking Quests, and the Turbulent Timeways event is returning. This time around, the reward is the 'Markeet of the Infinite' mount, which is basically a giant eagle with an Infinite Dragonflight colorway. It does look nice, but it looks like another recolor of the existing eagle mounts from Dragonflight. It's far from the worst mount added to the game recently, though. There won't be any new dungeons or raids with this update, those will be coming in patch 12.2 sometime early next year. However, it does sound like that update is going to be pretty significant, with Blizzard even coming out and saying that it's going to make raids have less punishing 'one-shot' mechanics . So, we'll just have to wait and see how that plays out next season.",
-   "image": "https://assets-prd.ignimgs.com/2026/12/01/c2plhucsvmad1789246424707-1796141005118.avif",
-   "ts": 1796147128.943312,
-   "msg": 840
-  },
-  "b35d28a9aba7": {
-   "url": "https://www.polygon.com/pokemon-tcg-pocket-new-set-legend-of-the-silver-ocean-lugia/",
-   "source": "Polygon",
-   "title": "Pokémon TCG Pocket’s Next Set Leaks Online",
-   "summary": "Pokémon TCG Pocket’s YouTube account accidentally announced the game’s next set before deleting the video.",
-   "content": "It seems the Pokémon YouTube channel accidentally leaked Pokémon TCG Pocket 's next set early with a trailer that was removed about 45 minutes after it was posted. Titled Legend of the Silver Ocean, the new set will be released on Dec. 16, 2026. It’s centered on the Johto region's Lugia, which will receive its second ex card. While the trailer was quickly delisted, the fan wiki Serebii compiled all the new cards announced so far.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/lugia-screenshot.jpg",
-   "ts": 1796147130.6329072,
-   "msg": 841
-  },
-  "4fcabc7c1765": {
-   "url": "https://www.polygon.com/skyrim-skyblivion-oblivion-mod-release-date-announced/",
-   "source": "Polygon",
-   "title": "Skyrim’s Massive Oblivion Mod Finally Has a Release Date ‘Locked In’",
-   "summary": "Skyrim’s massive Skyblivion mod that remakes The Elder Scrolls 4 will officially release in 2027",
-   "content": "Elder Scrolls fans are finally getting a long-awaited release next year, but it isn't The Elder Scrolls 6: Sentinel . Skyblivion , the massive community mod that recreates Oblivion within Skyrim ' s engine, has announced that it has set a release date , though the team isn't revealing the exact date just yet . We do know that it will release in the first quarter of next year, with more news to come soon.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/10/skyrim-card-art-unrelenting-force-1.jpg",
-   "ts": 1796147132.3965318,
-   "msg": 842
-  },
-  "64ba38c835d3": {
-   "url": "https://www.eurogamer.net/steam-monopoly-player-survey-platform-features",
-   "source": "Eurogamer",
-   "title": "61% of Steam users reckon Valve has a \"monopoly\", but most don't really care because the user experience is so good",
-   "summary": "Steam's dominance of the PC platform has often been described as a functional monopoly, given the store's sheer scale and reach compared to all its competitors. That sentiment is most frequently shared by game developers, publishers, and industry watchers, but new research has shown players agree - even if they won't change where they buy their games. Read more",
-   "content": "",
-   "image": "https://assetsio.gnwcdn.com/steam_share_image.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "ts": 1796147134.0926087,
-   "msg": 843
-  },
-  "67222783d939": {
-   "url": "https://www.eurogamer.net/monster-hunter-wilds-ascendance-saturation-filter-changes",
-   "source": "Eurogamer",
-   "title": "Monster Hunter Wilds' expansion, Ascendance, isn't just adding new stuff: it's also addressing one of my main complaints about the base game",
-   "summary": "Today, Capcom posted an announcement about how it's leveraging community voices in the development of Monster Hunter Wilds Ascendance to - hopefully - make a better final product. This isn't a surprise: the release of the base game was marred by various controversies - from a lack of challenge to poor performance , the game attracted a lot of negative attention in its first few months on sale. Read more",
-   "content": "",
-   "image": "https://assetsio.gnwcdn.com/MH_Wilds_Ascendance.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "ts": 1796147136.0000138,
-   "msg": 844
-  },
   "92bf6d45f774": {
    "url": "https://www.polygon.com/blizzard-wow-forever-diablo-starcraft-holly-longdale/",
    "source": "Polygon",
@@ -9939,7 +9934,57 @@
    "image": null,
    "ts": 1796727352.6079888,
    "msg": 1190
+  },
+  "a5df28c9c1e2": {
+   "url": "https://www.polygon.com/fortnite-infinite-ai-backlash-epic-games-response/",
+   "source": "Polygon",
+   "title": "Epic Games Boss Shuts Down Talk of Halting AI Use After Fortnite Infinite Backlash",
+   "summary": "Fan backlash following the launch of Fortnite Infinite was not enough to dissuade Epic Games from stopping its use of AI.",
+   "content": "Fortnite Infinite began this Saturday, marking a new chapter in Fortnite history. The new season began after the final Treasure Hours, the Drake concert, and the Out of Time event. It was a busy and exciting day in Fortnite — so much so that the Battle Royale was able to reach an all-time peak of nearly 20 million concurrent players.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/fortnite-battle-pass.jpeg",
+   "ts": 1796730759.9183073,
+   "msg": 1191
+  },
+  "534c10a6a052": {
+   "url": "https://www.gamesradar.com/games/action-rpg/path-of-exile-2s-1-0-patch-notes-are-over-35-000-words-long-introducing-the-last-2-acts-in-the-story-couch-co-op-and-more-for-the-action-rpg/",
+   "source": "GamesRadar",
+   "title": "Path of Exile 2 1.0 patch notes are over 35,000 words long, introducing the last 2 acts and more",
+   "summary": "Change is afoot for the Diablo-like",
+   "content": "<p>Anthony is an Irish entertainment and games journalist, now based in Glasgow. He previously served as Senior Anime Writer at Dexerto and News Editor at The Digital Fix, on top of providing work for Variety, IGN, Den of Geek, PC Gamer, and many more. Besides Studio Ghibli, horror movies, and The Muppets, he enjoys action-RPGs, heavy metal, and pro-wrestling. He interviewed Animal once, not that he won’t stop going on about it or anything.</p> Charlie and the Chocolate Factory by Roald Dahl, the famous children's book, is 30,644 words long. The patch notes for the Path of Exile 2 1.0 update are longer, offering a large number of changes for players to sift through. Over 35,000 words worth, in fact. Yes, really - Grinding Gear Games has published a novella's worth of a changelog for Path of Exile 2's full launch. Given this is an action-RPG to rival the Diablo series, would you expect anything less? The early access league is now finished, for obvious reasons. All characters created in this period can still be used, though. The last two acts of the main narrative have been added. \"Return to an Oriath ravaged by countless disasters, make your way through the horrors that await and put an end to the Twilight Order and the Beast once and for all!\" read the notes. You have 24 new areas to explore across these acts, and 18 new bosses and over 20 new Champion encounters. Almost more impressive, to me at least, is the amount of fresh item types, at over 120. That's a lot of fresh inventory! Interludes are gone; the existing ones have been shuffled around through the game. More mechanical changes include now having to spend mana on Totems, better support for changing between a controller and your mouse and keyboard in-game, and the death recap option. This lets you see exactly how you last died and provides info on how you might be able to improve in future. Very handy. There's now couch co-op as well, if you have separate Path of Exile 2 accounts. Wonderful, honestly. Grinding Gear Games has truly gone for it for the 1.0 version, and you can check it out fully on December 11. \"Blizzard, I'm looking at you\" - Path of Exile 2 boss calls out AAA studios' lackluster game announcements, implores devs to stop trying to have a \"'one more thing' moment\"",
+   "image": "https://cdn.mos.cms.futurecdn.net/roqCkW6y6ZNKt2kL2dfpei-1920-80.jpg",
+   "ts": 1796730761.4330542,
+   "msg": 1192
+  },
+  "d63dc632be02": {
+   "url": "https://insider-gaming.com/gta-6-update-today-features-rockstar-game/",
+   "source": "Insider Gaming",
+   "title": "New GTA 6 Update Today Features Several Key Mission and Autosave Fixes",
+   "summary": "Rockstar Games has published a fresh GTA 6 update, pulling more optimizations and improvements into the game a week after the last one. The post New GTA 6 Update Today Features Several Key Mission and Autosave Fixes appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1796730765.591852,
+   "msg": 1193
+  },
+  "af2abf9bfe07": {
+   "url": "https://www.gamesradar.com/games/world-of-warcraft/world-of-warcraft-forever-patch-buffs-rogues-and-brings-various-other-class-changes-but-still-leaves-warriors-in-the-dust/",
+   "source": "GamesRadar",
+   "title": "WoW: Forever patch buffs Rogues and brings various other class changes – but leaves Warriors in dust",
+   "summary": "They just want a crumb of acknowledgement from Blizzard",
+   "content": "<p><br></p> World of Warcraft: Forever just got a new patch featuring a plethora of class changes – but, as fans declare, Blizzard's evidently missed the mark for some of the MMO's players. Overall, it's a hefty hotfix. You can find the accompanying World of Warcraft: Forever patch notes on Blizzard's official news page , along with a message from the developers outlining their reasoning behind the changes. \"Over the last couple of weeks, we've seen an increasing number of WoW: Forever players completing their leveling journey to 60,\" the studio's message begins – and, along this journey, fans have shared plenty of thoughts. \"We've gotten a great deal of data about how the classes are faring, in addition to feedback directly from players that lines up with the data,\" as Blizzard says. \"We've come to the conclusion that a round of class tuning is in order, to bring those that are under- and over-performing closer together.\" Hence the new WoW: Forever changes, which primarily affect Druids, Paladins, Priests, Shamans, and Rogues. The most notable tweaks – I'd say, anyway – are those targeting the Rogue. We're talking some serious buffs: \"Eviscerate damage increased by 11%. Deadly Poison damage increased by 35%. Instant Poison damage increased by 20%. Garrote damage increased by 18%. Rupture damage increased by 18%.\" There's more, too – and, yes, it's all increases, pretty much. It's a lot, and folks on forums like Reddit have certainly noticed. WoW: Forever Hotfixes - December 7, 2026 from r/classicwow As one commenter puts it, \"They love Rogues right now.\" Another adds, \"Laughs in Rogue.\" Further down, disgruntled fans call for Blizzard to \"nerf Rogue\" – not even 24 hours after the studio buffed them, amusingly enough. Sadly, though, not every class is receiving that \"love\" from Blizzard. The Warrior has, once again, been left in the dust… and players aren't too thrilled about devs forgetting the melee class this time around. One such player asks, \"Warrior changes, when?\" Another disappointedly writes, \"I wish they just mentioned Warrior just to know they know we exist at this point.\" Fans go as far as declaring that devs \"hate\" Warriors – heck, it's even drawing sympathy from fans of other classes: \"I'm sorry, Warriors.\" Thankfully, however, there's more to the hotfix than only class changes (a breath of fresh air for dampened Warriors' spirits). \"Bind-on-Pickup rewards from encounters are now restricted to players that were present when the boss was defeated,\" as per Blizzard's notes – and, yep, \"this includes the Tribute chest at the end of Dire Maul.\" There are also a couple of bug fixes and the like, but nothing else that's too major. Patches are quite frequent, though, which means we might see more soon… hopefully with Warrior adjustments in tow. BlizzCon 2028 dates confirmed as Blizzard sets the stage for more Diablo 5 and World of Warcraft news",
+   "image": "https://cdn.mos.cms.futurecdn.net/QJ7WdCAewE9Hz9wXpm9ssY-1920-80.jpg",
+   "ts": 1796730786.5288632,
+   "msg": 1194
+  },
+  "221c4ef28e98": {
+   "url": "https://www.pcgamer.com/games/world-of-warcraft/blizzard-will-need-to-reset-everyones-wow-ui-after-midnights-latest-update-which-deleted-macros-keybindings-and-more-for-some-players/",
+   "source": "PC Gamer",
+   "title": "Blizzard will need to reset everyone's WoW UI after Midnight's latest update, which deleted macros, keybindings, and more for some players",
+   "summary": "UIs will be reset to their December 1 state.",
+   "content": "<p><br></p> World of Warcraft: Midnight's retail version has had a big problem over the past week, in that keybinds, macros, and UI settings—some of which players have been enjoying for years—were randomly getting wiped clean and reset. The bug had something to do with retail's new Talebound roguelike mode, a limited-time event similar to Plunderstorm. The good news is that Blizzard's pretty sure it's fixed the problem: \"Thank you so much for your patience while we looked for a way to recover these settings,\" writes community manager Linxy on the game's forums. \"We know how much time goes into getting your settings just right, and we know what a pain it is to lose them.\" The bad news—insofar that if you made any changes after the patch—is that everyone's UI needs to be rolled back: \"While the underlying issue has been fixed, restoring the affected data requires us to roll back everyone’s keybindings, macros, Edit Mode settings, and CVars to our most recent backup taken before the Midnight: Echoes of the Worldcore update. \"This restoration will take place during a short downtime period on Wednesday, December 9 (Thursday, December 10 in EU, KR, and TW).\" As Linxy points out, players who did make changes after the update, which released December 1/2 (depending on your time zone), will need to back up their current UIs through a process that's a bit of a pain. You've gotta save a backup of your WTF folder (which stores all this info) to your PC before the hotfix, launch the game to let it re-download your recovered settings, wait for the hotfix to go live, then go to your backup, select what you actually want to replace, and copy it all back over. Granted, I think a rollback is probably fine. The amount of people who will have made major, game-altering changes to their UI in the span of a week, as opposed to folks who'd lost macros they might've built up over years of play, is teeny-tiny by comparison. But it's still frustrating that this happened in the first place. Retail WoW has been plagued by buggy patches like this since Midnight's release, marring an otherwise promising expansion with issues. And it continues to beg the question— is Blizzard simply moving too fast for its current ability to handle QA issues and bugs? If you're accidentally deleting players' UI settings, then the answer to that might genuinely be 'yes'. Best MMOs : Most massive Best strategy games : Number crunching Best open world games : Unlimited exploration Best survival games : Live craft love Best horror games : Fight or flight",
+   "image": "https://cdn.mos.cms.futurecdn.net/NMkcWYnUiW6Fr8h3UReQXR-1920-80.png",
+   "ts": 1796730788.0755737,
+   "msg": 1195
   }
  },
- "updated_at": "2026-12-08T10:59:48Z"
+ "updated_at": "2026-12-08T11:57:03Z"
 }
