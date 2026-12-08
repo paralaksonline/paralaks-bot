@@ -1,20 +1,6 @@
 {
  "telegram_offset": 990434161,
  "seen": {
-  "87d78cbd01b9": 1795536821.2421412,
-  "7dd5661165e9": 1795536821.2421412,
-  "9f2d78a17d8f": 1795536821.2421412,
-  "c69ae9d6aea8": 1795536821.2421412,
-  "2a76ff4215be": 1795536821.2421412,
-  "204f49fc59da": 1795536821.2421412,
-  "6e4e988aceb6": 1795536821.2421412,
-  "d4fa4f50af0f": 1795536821.2421412,
-  "13353df875ba": 1795536821.2421412,
-  "8af9459a6864": 1795536821.2421412,
-  "26be2ba9b517": 1795536945.8661847,
-  "963b6b2d51fc": 1795536945.8662121,
-  "e9672de5414b": 1795536947.602801,
-  "bfc495153021": 1795536949.365236,
   "e1d1c01c0900": 1795540607.2875822,
   "c1c56b77dd95": 1795540607.2875822,
   "12896923bf48": 1795540607.2875822,
@@ -1364,36 +1350,27 @@
   "5c0d76d222be": 1796743714.994786,
   "4278473f4541": 1796743716.606961,
   "8766745edaab": 1796743716.6070507,
-  "8878122ebbbd": 1796743716.607062
+  "8878122ebbbd": 1796743716.607062,
+  "99421046e26a": 1796747650.1018548,
+  "928d070d4d93": 1796747650.1018548,
+  "f6d8619c67fa": 1796747650.1018548,
+  "e5dc226736b1": 1796747650.1018548,
+  "19e1b33dae3d": 1796747650.1018548,
+  "e1d6aad454d1": 1796747650.1018548,
+  "badaef465d2e": 1796747663.781292,
+  "2ce0f18cdcaf": 1796747663.7813265,
+  "73c80c8f9177": 1796747663.781341,
+  "02ed96a4e60a": 1796747663.7813468,
+  "12255ed4f9bd": 1796747663.7820654,
+  "fc78d371416b": 1796747665.4493318,
+  "ac2e77ff6a25": 1796747667.1663058,
+  "3d817e7b4a65": 1796747668.8581634,
+  "798ff457cbc0": 1796747817.5181694,
+  "627cbfb24121": 1796747819.4154425,
+  "9ca88163652e": 1796747821.3682852,
+  "f98cd77e169a": 1796747822.9988093
  },
  "sent": [
-  {
-   "id": "963b6b2d51fc",
-   "ts": 1795536946.402686,
-   "source": "VGC",
-   "title": "Can you buy houses in GTA 6? Property, garages and safehouses explained",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 property safehouse buying guide",
-   "msg": 503
-  },
-  {
-   "id": "e9672de5414b",
-   "ts": 1795536948.1650972,
-   "source": "VGC",
-   "title": "Where To Get The Car Key Cloner In GTA 6",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 car key cloner location guide",
-   "msg": 504
-  },
-  {
-   "id": "bfc495153021",
-   "ts": 1795536950.0360422,
-   "source": "Polygon",
-   "title": "Pokémon’s Hyped Countdown Might Be Leading to a Letdown",
-   "game": "Pokémon",
-   "event": "pokemon countdown announcement music video speculation",
-   "msg": 505
-  },
   {
    "id": "98855ca828cc",
    "ts": 1795540795.6332781,
@@ -7189,79 +7166,72 @@
    "game": "Rayman Legends Retold",
    "event": "daft punk declined gta 6 features in rayman",
    "msg": 1216
+  },
+  {
+   "id": "12255ed4f9bd",
+   "ts": 1796747664.2491872,
+   "source": "PC Gamer",
+   "title": "Onimusha: Way of the Sword has sold 2 million copies within just 3 months, and the devs are astounded that 'so many of you are still playing'",
+   "game": "Onimusha: Way of the Sword",
+   "event": "onimusha way of the sword sales reach 2 million",
+   "msg": 1217
+  },
+  {
+   "id": "fc78d371416b",
+   "ts": 1796747665.966172,
+   "source": "GamesRadar",
+   "title": "New Cyberpunk 2077 patch nerfs dual-wielding, which players called \"remarkably awful already\"",
+   "game": "Cyberpunk 2077",
+   "event": "cyberpunk 2077 new patch nerfs dual wielding",
+   "msg": 1218
+  },
+  {
+   "id": "ac2e77ff6a25",
+   "ts": 1796747667.658013,
+   "source": "GamesRadar",
+   "title": "Arc Raiders and Marathon both add PvE today, if you're wondering how extraction shooters are doing",
+   "game": "",
+   "event": "arc raiders and marathon add pve content",
+   "msg": 1219
+  },
+  {
+   "id": "798ff457cbc0",
+   "ts": 1796747818.2153316,
+   "source": "Insider Gaming",
+   "title": "PlayStation Wrap-Up 2026 Goes Live This Week",
+   "game": "",
+   "event": "playstation wrap up 2026 goes live this week",
+   "msg": 1220
+  },
+  {
+   "id": "627cbfb24121",
+   "ts": 1796747820.1681976,
+   "source": "Insider Gaming",
+   "title": "Marvel Rivals Promises ‘Major Overhaul’ To Competitive Mode",
+   "game": "Marvel Rivals",
+   "event": "marvel rivals promises major overhaul to competitive mode",
+   "msg": 1221
+  },
+  {
+   "id": "9ca88163652e",
+   "ts": 1796747821.7986503,
+   "source": "Gematsu",
+   "title": "Cairn coming to Xbox Series in spring 2027",
+   "game": "Cairn",
+   "event": "cairn coming to xbox series in spring 2027",
+   "msg": 1222
+  },
+  {
+   "id": "f98cd77e169a",
+   "ts": 1796747823.4398832,
+   "source": "Polygon",
+   "title": "Bugsnax Devs Teases That Its Next Game Is Something 'Entirely New'",
+   "game": "Bugsnax",
+   "event": "bugsnax devs tease next game is entirely new",
+   "msg": 1223
   }
  ],
  "pending": {
-  "bd3e12a735d6": {
-   "url": "https://www.ign.com/articles/gta-6-players-attack-npcs-for-clear-glasses",
-   "source": "IGN",
-   "title": "GTA 6 Has Gorgeous Glasses You Can't Buy, So Everyone Is Robbing Innocent NPCs To Get Them",
-   "summary": "GTA 6 players can't buy clear glasses from stores, so they're sharing the best random NPCs you can rob to get theirs.",
-   "content": "GTA 6 is full of so many customisation options that it's easy to lose yourself in them . Before you know it, you haven't added to your savings for days, all because Jason and Lucia keep going on shopping sprees. However, try as you might, there's something you'll apparently never find in the stores across Vice City: glasses. As in, clear glasses that are not sunglasses. True enough, I can't say I've come across any in my time playing GTA 6, and other players are in the same boat. But as some players have discovered, that doesn't mean you can't find any glasses in GTA 6; you just have to get a little creative. And by creative, we obviously mean violent, because you're going to have to get comfortable with the idea of robbing random NPCs for their specs. For whatever reason, NPCs can spawn with the glasses that players are unable to buy. So, to get around this, players are punching or slapping NPCs in the street to try and knock the glasses off their faces. Then, they pick them up from the ground and take them back to their wardrobe, which makes them available permanently. The best part of all of this is that a community of fans has formed around finding the perfect glasses for Jason and Lucia, and are sharing tips on how to find them. Or, as one player said, they're putting a hit out on NPCs with desirable glasses. sighs dreamily https://t.co/MyX7DoStoS — yz ☃️ (@whyyyzed) November 30, 2026 This all kicked off with Twitter user @whyyyzed sharing a picture of their Jason, featuring some unique glasses. Others were wondering where they could find them, prompting @_NamessTairn to share that they came across them on a clerk in the Key Lento Kahuna souvernir store. \"That poor fella is about to get decked endlessly for this tweet,\" said @AbeStopPlayin. \"Bouta put this guy in a coffin for his fit,\" added @OKiZEMEdoki . This is far from the only pair of glasses on the wanted list. @1941crowley also shared a picture of their Jason, with another player quickly asking what NPC they're going to have to beat up this time. If you're curious, they say they came across on older person wearing them, so be on the lookout for the elderly. more jason with glasses #GTAVI https://t.co/jzlKmR1WRH — kaz (@1941crowley) November 30, 2026 For a less violent approach, @bisuh0 said that they found their own Jason a pair of glasses in someone's home. So, you just have to be prepared to walk straight into someone's private residence and have a look around. This does sometimes make NPCs violent, mind you, so you could still have a fight on your hands. hi i already replied to some ppl but: i looted them off a residential house in Key, it was inside one of those garages you break in. if not in those houses on the northern coast near donnie’s trailer, then probably those houses on the southern coast. it was a while ago srry https://t.co/E1SSTzCQDN — lari (@bisuh0) November 23, 2026 It isn't just Jason either. @ih0dy also came across a lovely pair of circle frame glasses for Lucia. Alas, they were on the face of an old lady, so they had to be taken out too. The best part of all of this is that they said this action is what caused their criminal profile to rise from Professional to Hardened. @huntiemustard Yeah I unfortunately had to beat up an old lady to get them https://t.co/SfLAogwFCy — hody | حسن 🇵🇸 (@ih0dy) December 1, 2026 The same goes for this pair from @Steven_VP1. They even remember the exact location they got theirs from, so we have a better idea of where to start looking for the unfortunuate victim. @sign_some @RockstarGames You have to steal them from a lady here, if she's not there, just switch between Jason and Lucia until she spawns 👍 https://t.co/yNhMtGsAye — スティーブン (@Steven_VP1) November 25, 2026 So, there you have it. If you want some decent glasses in GTA 6 right now, it sounds like your best place is to find where older NPCs congregate, and go hunting. Perhaps Rockstar will be merciful and add glasses to the stores in one of the updates, but ",
-   "image": "https://assets-prd.ignimgs.com/2026/12/01/vintage-vice-city-pack-exclusive-looks-05-1796127531523.jpg",
-   "ts": 1796206636.964216,
-   "msg": 866
-  },
-  "dff0d2703d31": {
-   "url": "https://www.videogameschronicle.com/news/xbox-is-reportedly-close-to-selling-arkane-lyon-saving-the-studio-and-its-blade-game/",
-   "source": "VGC",
-   "title": "Xbox is reportedly close to selling Arkane Lyon, saving the studio and its Blade game",
-   "summary": "The developer has been trying to find a buyer to avoid being shut down by Microsoft",
-   "content": "The developer has been trying to find a buyer to avoid being shut down by Microsoft… Source",
-   "image": "https://www.videogameschronicle.com/files/2026/11/Marvels-Blade.jpg",
-   "ts": 1796206638.5177143,
-   "msg": 867
-  },
-  "b9d3ddfdd7c0": {
-   "url": "https://www.polygon.com/fortnite-final-treasure-hour-pirate-shop-token-odds-dec-5/",
-   "source": "Polygon",
-   "title": "Fortnite Officially Raises Pirate Shop Token Odds for Final Treasure Hour",
-   "summary": "Epic Games is giving players one last chance to find the Pirate Shop token before Chapter 7 comes to an end.",
-   "content": "The Pirate Shop Access token took the Fortnite community by storm this season. This extremely rare item guarantees 28 days' worth of free Item Shop goodies, making it almost too good to be true. Players have opened thousands of chests in hopes of finding it, but with a 0.0007273% drop rate (1 per 137,500 chests), it's not an easy task.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/one-piece-luffy-and-zoro.jpg",
-   "ts": 1796206640.078463,
-   "msg": 868
-  },
-  "b4e1b5d9c2a7": {
-   "url": "https://www.gematsu.com/2026/12/my-hero-ultra-rumble-mobile-now-available",
-   "source": "Gematsu",
-   "title": "My Hero Ultra Rumble Mobile now available",
-   "summary": "My Hero Ultra Rumble Mobile, the mobile version of the free-to-play battle royale, is now …",
-   "content": "My Hero Ultra Rumble Mobile, the mobile version of the free-to-play battle royale, is now … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/MHA-Mobile_12-02-26.jpg",
-   "ts": 1796214594.9839404,
-   "msg": 869
-  },
-  "a3610a12f09f": {
-   "url": "https://www.gematsu.com/2026/12/mirth-island-launches-january-28-2027",
-   "source": "Gematsu",
-   "title": "Mirth Island launches January 28, 2027",
-   "summary": "Cozy rhythm adventure game Mirth Island will launch for PlayStation 5, Xbox Series, PlayStation 4, …",
-   "content": "Cozy rhythm adventure game Mirth Island will launch for PlayStation 5, Xbox Series, PlayStation 4… Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Mirth-Island-Date_12-02-26.jpg",
-   "ts": 1796214596.593245,
-   "msg": 870
-  },
-  "aec849008a95": {
-   "url": "https://www.gematsu.com/2026/12/console-archives-heavy-barrel-launches-december-3",
-   "source": "Gematsu",
-   "title": "Console Archives Heavy Barrel launches December 3",
-   "summary": "Console Archives Heavy Barrel will launch for PlayStation 5 and Switch 2 on December 3 …",
-   "content": "Console Archives Heavy Barrel will launch for PlayStation 5 and Switch 2 on December 3 … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Console-Archives-Heavy-Barrel_12-02-26.jpg",
-   "ts": 1796214598.1894853,
-   "msg": 871
-  },
-  "558a00ee09d0": {
-   "url": "https://www.eurogamer.net/steam-november-revenue-dip-gta-6",
-   "source": "Eurogamer",
-   "title": "Steam has just recorded its first-ever November revenue drop, and it looks like GTA 6 is to blame",
-   "summary": "Steam's revenue dropped in November 2026 compared to the same period the year before - the first time Valve has ever recorded a loss for the year-to-year window, Alinea Analytics has reported . The virtual storefront had an estimated income of $1.59bn last month, which is 2.7 percent less than the $1.63bn it took in November 2025. That's a dip of about $40m. Given that November is often a period of growth for Steam (it was up 14 percent in 2024, and seven percent in 2025, for example), it's quite a notable result for the company. Read more",
-   "content": "",
-   "image": "https://assetsio.gnwcdn.com/steam-chart-down.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "ts": 1796214600.952091,
-   "msg": 872
-  },
   "d987a913b184": {
    "url": "https://www.polygon.com/rayman-legends-retold-review/",
    "source": "Polygon",
@@ -10191,7 +10161,77 @@
    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/11/fortnite-daft-punk.jpg",
    "ts": 1796743715.4068112,
    "msg": 1216
+  },
+  "12255ed4f9bd": {
+   "url": "https://www.pcgamer.com/games/action/onimusha-way-of-the-sword-has-sold-2-million-copies-within-just-3-months-and-the-devs-are-astounded-that-so-many-of-you-are-still-playing/",
+   "source": "PC Gamer",
+   "title": "Onimusha: Way of the Sword has sold 2 million copies within just 3 months, and the devs are astounded that 'so many of you are still playing'",
+   "summary": "Hopefully, we'll see some more wins this Thursday at The Game Awards.",
+   "content": "<p>Elie is a news writer with an unhealthy love of horror games—even though their greatest fear is being chased. When they're not screaming or hiding, there's a good chance you'll find them testing their metal in metroidvanias or just admiring their Pokemon TCG collection. Elie has previously worked at TechRadar Gaming as a staff writer and studied at JOMEC in International Journalism and Documentaries – spending their free time filming short docs about Smash Bros. or any indie game that crossed their path.</p> Onimusha: Way of the Sword is the most fun I've had in an action game for a very long time. I don't think any game excels at sword fights in the same way it managed to do. But I'm not the only one who fell in love with Musashi, as Capcom recently celebrated a huge sales milestone. \"Congratulations, Onimusha: Way of the Sword has surpassed 2 million copies sold,\" Capcom says in a social media post. \"Thank you all so much for playing our game. Even now, three months after its release, so many of you are still playing, and we're thrilled.\" 🎉祝！『鬼武者 Way of the Sword』【200万本突破】🎉皆様、本作をプレイしていただき、本当にありがとうございます！✨発売から3ヶ月経った今でも、多くの方々に本作をプレイいただけており、嬉しい限りです！⚔これからも #鬼武者WS をよろしくお願いいたします！#鬼武者 https://t.co/6J9l4cFB8L December 8, 2026 As you're all probably aware, there are a hell of a lot of games out there. Because of this, I rarely try to 100% a game. Usually, by the time I've finished the main story, it's time to move on to the next release, but Onimusha had me hooked for almost 50 hours. I set out to 100% almost immediately, and miraculously, it wasn't a chore (except for getting all those chain issens). Onimusha makes even the most miscellaneous tasks fun, so it's really no surprise that it's been such a success with so many players. But there's still room for more success, at least before the week runs out. Onimusha: Way of the Sword has been nominated for best action game at The Game Awards, competing against Ace Combat 8: Wings of Theve, Gears of War: E-Day, Phantom Blade Zero, and Saros. I think Onimusha easily clears the other nominations for best action game, but we'll have to wait and see if that's really the case. Even if it doesn't manage to walk away with a win, Onimusha: Way of the Sword is still the best action game I've played in years. It may even entice me back in for my first 200% playthrough, or perhaps that's excessive. 2026 games : All the upcoming games Best PC games : Our all-time favorites Free PC games : Freebie fest Best FPS games : Finest gunplay Best RPGs : Grand adventures Best co-op games : Better together",
+   "image": "https://cdn.mos.cms.futurecdn.net/qxoUYt4GHnwx8CxMxugyb4-1920-80.jpg",
+   "ts": 1796747664.2491937,
+   "msg": 1217
+  },
+  "fc78d371416b": {
+   "url": "https://www.gamesradar.com/games/cyberpunk/new-cyberpunk-2077-patch-inexplicably-nerfs-dual-wielding-which-players-called-remarkably-awful-already/",
+   "source": "GamesRadar",
+   "title": "New Cyberpunk 2077 patch nerfs dual-wielding, which players called \"remarkably awful already\"",
+   "summary": "CD Projekt Red has improved mod support on consoles too",
+   "content": "<p>Anthony is an Irish entertainment and games journalist, now based in Glasgow. He previously served as Senior Anime Writer at Dexerto and News Editor at The Digital Fix, on top of providing work for Variety, IGN, Den of Geek, PC Gamer, and many more. Besides Studio Ghibli, horror movies, and The Muppets, he enjoys action-RPGs, heavy metal, and pro-wrestling. He interviewed Animal once, not that he won’t stop going on about it or anything.</p> Change is afoot in Night City, as the latest Cyberpunk 2077 update has arrived. There's a pretty long list of changes across combat, mods and more, though not all for the better as far as players are concerned. At the top , you have the Boar Carver Knife getting upgraded to iconic status, with a unique effect to boot. This means there's now a dedicated space for it in your apartment in the dystopian metropolis, and anyone who already got rid of the blade will now be given a replacement. That's rather nice of CD Projekt Red . The option to clear mod data's been added to other platforms outside of the Switch 2, in case you've ever wanted to do a clean sweep of the mods you've activated on console. All downloaded mods will now be fully turned off if you deactivated user-generated additions, and a rare glitch where saves on an unmodded file would be marked as modded has been remedied. This is all well and good, but the lightning rod of the whole patch lays in a couple of changes to weapon-wielding. Dual-wielding now gives weapons a slower rate of fire, and the Heywood Hurricane part of the Double Trouble perk now has a cooldown. Some players who believe dual-wielding is already a weaker way to approach the sci-fi RPG are a little shocked CD Projekt Red has seemingly made it worse. \"They NERFED dual wielding? But it was remarkably awful already,\" reads the title of a Reddit thread . \"The limited fire rate hurts more than people think, from testing it seems to limit the fire rate of pretty much every weapon when dual wielded,\" another Redditor observes. \"Headshot chaining was pretty fun but Heywood Hurricane was borderline useless already and the reduced fire-rate just makes dual wield worse,\" a third player adds. Getting things right in a massive role-playing game is always a tricky process, and it seems the devs may have mistepped here. We'll see if anything is rolled back in upcoming patches. Cyberpunk 2077 lead says Phantom Liberty's scariest mission was \"an intentional and targeted change of the genre\" for the RPG \"to strengthen its impact.\"",
+   "image": "https://cdn.mos.cms.futurecdn.net/TkoGsTQHLWzDaToA5fKE66-1920-80.jpg",
+   "ts": 1796747665.966176,
+   "msg": 1218
+  },
+  "ac2e77ff6a25": {
+   "url": "https://www.gamesradar.com/games/fps/arc-raiders-and-marathon-are-both-adding-pve-today-if-youre-wondering-how-extraction-shooters-are-doing/",
+   "source": "GamesRadar",
+   "title": "Arc Raiders and Marathon both add PvE today, if you're wondering how extraction shooters are doing",
+   "summary": "Arc Raiders Ceasefire and Marathon Symbiosis are both out December 8",
+   "content": "null In December 8 updates, Arc Raiders and Marathon are both adding PvE modes. Embark Studios' extraction shooter has a new friendly map condition called Ceasefire, and Bungie's adding a whole new roguelite mode called Expedition . The PvPvE extraction shooter gold rush seems to be over, with Call of Duty's DMZ also adding a pure PvE mode this month – in the form of a Neutral playlist toggle – in what seems like a shared effort to expand the audience of a genre which turned out to be a lot smaller than some people thought when they greenlit development on their own extraction contender several years ago. The backdrop to this is a rise in co-operative play across the industry, with a new fun-with-friends game reaching meteoric highs what seems like every month. Escape from Tarkov, grandfather of modern extraction shooters, has remained the genre's premier PvP merchant through sheer consistency and the power of doing it first. That is a game made by sickos, for sickos – a proud purveyor of pain and suffering. Marathon seems to have had similarly exacting ideas, but despite truly stellar gunplay, music, world building, and heart-pounding highs, Bungie's latest release struggled to find and maintain the same sort of audience. There has been a small but devoted group of players logging into Marathon every day or week, but that group is too small to sustain a game with these production costs. We've not gotten an exact budget figure from Bungie or the owner, Sony, but the length of Marathon's development and the peak size of its team give us a reasonable estimate. Suffice it to say, Bungie and Sony were hoping more people would turn up. (Image credit: Embark Studios) Arc Raiders is in a very different position. It was a humongous success and remains popular, but a kinder-than-expected player base cultivated an appetite for friendlier play styles including PvE. Embark tried a slapdash PvE mode earlier this year as an experiment, and it hit raiders like Spam hit Hawaiians . The people wanted more, so despite repeated concerns regarding the tone and tension of the game, Embark got to work on a permanent PvE mode that can, hopefully, satisfy everyone. The irony, of course, is that Arc Raiders started as a PvE game but pivoted to extraction PvPvE late in a very troubled development cycle, and that decision proved a stroke of genius. Marathon, meanwhile, was initially positioned as a PvP-first option that would sit alongside the PvE-powered Destiny 2 – before Destiny 2 declared end of service, that is. That brings us to today. Arc Raiders is rolling out update 2.9.0, with the headliner being the new Ceasefire map condition, which basically disables PvP, adjusts loot rarity distribution, and considerably beefs up Arc presence. At least one map will always have Ceasefire active, meaning PvE will always be available in some form even if your desired map may not always support it. Marathon's Expedition, meanwhile, is kind of like a Lost Sector or Strike from Destiny – a more curated and dedicated queue with its own unique reward and progression systems. \"Each session will consist of three runs of escalating difficulty called a Run Series. Build up your shell, complete your series, push your limits and profits that would even make Traxus proud,\" Bungie explains, lining up armies of robots and beefed-up Ticks to slay. Marathon's spiffy new trailer is all about the Tick Queen, a major boss battle coming to the game as part of the reworked Perimeter map. Embark says Ceasefire will continue to evolve in the future based on feedback, and Bungie says the Symbiosis update is partly a stepping stone toward a bigger overhaul coming in March. Like all live service games, they remain in flux, but Arc Raiders and Marathon have both decided that PvE is a valuable and important part of their path forward. I've got about 500 hours between these two games, so today I find myself facing one of life's heaviest burdens: two cakes. Bungie chief says \"when Destiny",
+   "image": "https://cdn.mos.cms.futurecdn.net/64LbJdiSjPgsfHVnHWr6yK-1920-80.jpg",
+   "ts": 1796747667.6580243,
+   "msg": 1219
+  },
+  "798ff457cbc0": {
+   "url": "https://insider-gaming.com/playstation-wrap-up-2026/",
+   "source": "Insider Gaming",
+   "title": "PlayStation Wrap-Up 2026 Goes Live This Week",
+   "summary": "A new announcement reveals that PlayStation Wrap-Up 2026 goes live later this week for all regions. Here are more details. The post PlayStation Wrap-Up 2026 Goes Live This Week appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1796747818.215336,
+   "msg": 1220
+  },
+  "627cbfb24121": {
+   "url": "https://insider-gaming.com/marvel-rivals-promises-major-overhaul-to-competitive-mode/",
+   "source": "Insider Gaming",
+   "title": "Marvel Rivals Promises ‘Major Overhaul’ To Competitive Mode",
+   "summary": "In the latest Dev Vision from Marvel Rivals, a \"major overhaul\" has been promised for the hero shooter's competitive mode. The post Marvel Rivals Promises ‘Major Overhaul’ To Competitive Mode appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1796747820.168203,
+   "msg": 1221
+  },
+  "9ca88163652e": {
+   "url": "https://www.gematsu.com/2026/12/cairn-coming-to-xbox-series-in-spring-2027",
+   "source": "Gematsu",
+   "title": "Cairn coming to Xbox Series in spring 2027",
+   "summary": "The Game Bakers will release survival climbing adventure game Cairn for Xbox Series and PC …",
+   "content": "The Game Bakers will release survival climbing adventure game Cairn for Xbox Series and PC … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Cairn-Xbox_12-08-26.jpg",
+   "ts": 1796747821.7986553,
+   "msg": 1222
+  },
+  "f98cd77e169a": {
+   "url": "https://www.polygon.com/bugsnax-young-horses-next-game/",
+   "source": "Polygon",
+   "title": "Bugsnax Devs Teases That Its Next Game Is Something 'Entirely New'",
+   "summary": "After it brings Bugsnax Plus to Apple Arcade in January, Young Horses confirmed it’ll work on an ‘entirely new’ indie game",
+   "content": "Over six years after Bugsnax's release , Young Horses is finally teasing what's next for the studio. First, we can expect Bugsnax to hit a new gaming subscription service next month. After that, we should expect something entirely different from the studio.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/22024970/Bugsnax_guide___How_to_find_Lizbert.png",
+   "ts": 1796747823.4398878,
+   "msg": 1223
   }
  },
- "updated_at": "2026-12-08T15:32:31Z"
+ "updated_at": "2026-12-08T16:40:59Z"
 }
