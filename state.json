@@ -1,29 +1,6 @@
 {
  "telegram_offset": 990434161,
  "seen": {
-  "e1d1c01c0900": 1795540607.2875822,
-  "c1c56b77dd95": 1795540607.2875822,
-  "12896923bf48": 1795540607.2875822,
-  "2c4fb5815acf": 1795540607.2875822,
-  "039b119d1ee8": 1795540607.2875822,
-  "f3f234db50c6": 1795540607.2875822,
-  "4cd443474897": 1795540607.2875822,
-  "27b849f05162": 1795540607.2875822,
-  "cfb64750774c": 1795540607.2875822,
-  "c954d901472f": 1795540607.2875822,
-  "3049a12e6b7e": 1795540607.2875822,
-  "98855ca828cc": 1795540795.0659277,
-  "662ea8fd1206": 1795540796.833398,
-  "e62602da3146": 1795540796.8334577,
-  "14fe6db95859": 1795540798.6530352,
-  "53c16a430722": 1795540798.6530938,
-  "a00a2b7de5df": 1795540800.3902156,
-  "9f487804d853": 1795540802.1981506,
-  "88f1ba8f0f50": 1795540804.2015462,
-  "57aa9f72654c": 1795540953.0801063,
-  "5369499c4efb": 1795540954.9160895,
-  "40c94a07311f": 1795540956.6545825,
-  "de9dca79731e": 1795540956.6546443,
   "5028f60e2877": 1795543648.2604277,
   "e8a0f7a7fb0f": 1795547028.9669185,
   "2717bbe0c3d8": 1795547028.9669185,
@@ -1368,81 +1345,39 @@
   "798ff457cbc0": 1796747817.5181694,
   "627cbfb24121": 1796747819.4154425,
   "9ca88163652e": 1796747821.3682852,
-  "f98cd77e169a": 1796747822.9988093
+  "f98cd77e169a": 1796747822.9988093,
+  "b78b2b6b7328": 1796751226.7382543,
+  "77235a94fe5d": 1796751226.7382543,
+  "5ab838965aea": 1796751226.7382543,
+  "90d3737a7a9d": 1796751226.7382543,
+  "dfe1f7980169": 1796751226.7382543,
+  "0d9f5545528c": 1796751226.7382543,
+  "fa9f963d8dd3": 1796751226.7382543,
+  "56ceb11abd97": 1796751226.7382543,
+  "519b44bf852f": 1796751226.7382543,
+  "418b087bb7cc": 1796751226.7382543,
+  "d897365ba699": 1796751226.7382543,
+  "2394493b5cf6": 1796751226.7382543,
+  "1776672a8202": 1796751226.7382543,
+  "6b3c895f405b": 1796751226.7382543,
+  "53780d353d6b": 1796751317.1955745,
+  "5951ae5b7af4": 1796751318.9318995,
+  "be24ffb96981": 1796751320.5746603,
+  "c0d69f1d0b8f": 1796751320.574741,
+  "193a658823c4": 1796751322.176892,
+  "b45d692b7dbe": 1796751323.962478,
+  "ca02bae43ed2": 1796751323.9625514,
+  "2736e7e002c7": 1796751323.9625752,
+  "2040e038cc19": 1796751422.1651852,
+  "2bd6fe08606a": 1796751423.7885618,
+  "14e51f3cf07b": 1796751425.3743098,
+  "6bfef8533e9a": 1796751425.374381,
+  "dad4883a4695": 1796751425.3743873,
+  "6d7f8dca645e": 1796751426.961156,
+  "2c7260dfe625": 1796751428.6231055,
+  "ef0ba75e8bb5": 1796751428.6231902
  },
  "sent": [
-  {
-   "id": "98855ca828cc",
-   "ts": 1795540795.6332781,
-   "source": "Polygon",
-   "title": "Canceled Mass Effect Addressed Squad Members’ Fates, Writer Reveals",
-   "game": "Mass Effect",
-   "event": "canceled mass effect project details revealed",
-   "msg": 506
-  },
-  {
-   "id": "e62602da3146",
-   "ts": 1795540797.4529157,
-   "source": "IGN",
-   "title": "The Definitive Proof That GTA 6 and Red Dead Redemption Share The Same Universe",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 and red dead redemption universe connection",
-   "msg": 507
-  },
-  {
-   "id": "53c16a430722",
-   "ts": 1795540799.1900172,
-   "source": "Gematsu",
-   "title": "Atomic Heart: The CUBE teaser trailer ‘Archive File #1’",
-   "game": "Atomic Heart: The CUBE",
-   "event": "atomic heart the cube teaser trailer released",
-   "msg": 508
-  },
-  {
-   "id": "a00a2b7de5df",
-   "ts": 1795540800.998028,
-   "source": "Polygon",
-   "title": "Pokémon Go 'Twilight Wishes' event guide",
-   "game": "Pokémon GO",
-   "event": "pokemon go twilight wishes event guide",
-   "msg": 509
-  },
-  {
-   "id": "9f487804d853",
-   "ts": 1795540803.0014133,
-   "source": "Gematsu",
-   "title": "Paper Shredder launches January 12, 2027",
-   "game": "Paper Shredder",
-   "event": "paper shredder release date announced",
-   "msg": 510
-  },
-  {
-   "id": "57aa9f72654c",
-   "ts": 1795540953.7160041,
-   "source": "Polygon",
-   "title": "Bungie Officially Shows Off Marathon’s Most Exciting Update Feature",
-   "game": "Marathon",
-   "event": "marathon symbiosis update bishop shell revealed",
-   "msg": 511
-  },
-  {
-   "id": "5369499c4efb",
-   "ts": 1795540955.4544613,
-   "source": "Polygon",
-   "title": "This GTA 6 Moment Is A Trolling Master Class From Rockstar",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 crashing issues and rockstar trolling",
-   "msg": 512
-  },
-  {
-   "id": "de9dca79731e",
-   "ts": 1795540957.1916652,
-   "source": "Gematsu",
-   "title": "Demon Tides coming to PS5, Switch 2, and Switch on January 21, 2027",
-   "game": "Demon Tides",
-   "event": "demon tides release date announced for consoles",
-   "msg": 513
-  },
   {
    "id": "9259c0358563",
    "ts": 1795547041.9448123,
@@ -7229,109 +7164,99 @@
    "game": "Bugsnax",
    "event": "bugsnax devs tease next game is entirely new",
    "msg": 1223
+  },
+  {
+   "id": "53780d353d6b",
+   "ts": 1796751317.7317803,
+   "source": "PC Gamer",
+   "title": "You can start earning Guild Wars 3 goodies by playing Guild Wars 2 now",
+   "game": "Guild Wars 2",
+   "event": "guild wars 2 cross game rewards for guild wars 3",
+   "msg": 1224
+  },
+  {
+   "id": "5951ae5b7af4",
+   "ts": 1796751319.3745434,
+   "source": "GamesRadar",
+   "title": "It took 19 days, but Rockstar has finally killed GTA 6's stash bag money exploit",
+   "game": "Grand Theft Auto VI",
+   "event": "gta 6 stash bag money exploit patched",
+   "msg": 1225
+  },
+  {
+   "id": "c0d69f1d0b8f",
+   "ts": 1796751320.976795,
+   "source": "VGC",
+   "title": "Stage Tour review: Guitar Hero veterans get the Rock Band back together for a triumphant comeback",
+   "game": "Stage Tour",
+   "event": "stage tour game review released",
+   "msg": 1226
+  },
+  {
+   "id": "193a658823c4",
+   "ts": 1796751322.7623882,
+   "source": "Insider Gaming",
+   "title": "Until Dawn 2 Gameplay Reveal Will Be At Alamo Drafthouse On December 11",
+   "game": "Until Dawn 2",
+   "event": "until dawn 2 gameplay reveal set for december 11",
+   "msg": 1227
+  },
+  {
+   "id": "2736e7e002c7",
+   "ts": 1796751324.3482795,
+   "source": "VGC",
+   "title": "GTA 6 leads BAFTA Games Awards 2027 longlist with 12 nominations",
+   "game": "Grand Theft Auto VI",
+   "event": "gta 6 leads bafta games awards 2027 longlist",
+   "msg": 1228
+  },
+  {
+   "id": "2040e038cc19",
+   "ts": 1796751422.5884073,
+   "source": "VGC",
+   "title": "BAFTA Awards says games that use AI won’t be banned, but ‘the emphasis really is on the human contribution’",
+   "game": "",
+   "event": "bafta awards outlines ai usage policy for games",
+   "msg": 1229
+  },
+  {
+   "id": "2bd6fe08606a",
+   "ts": 1796751424.1741726,
+   "source": "VGC",
+   "title": "GTA 6: Ten Pin trophy and achievement guide",
+   "game": "Grand Theft Auto VI",
+   "event": "gta 6 ten pin trophy achievement guide",
+   "msg": 1230
+  },
+  {
+   "id": "dad4883a4695",
+   "ts": 1796751425.7609992,
+   "source": "GamesRadar",
+   "title": "Indie game where you get drunk with anime girl hits Steam with \"Overwhelmingly Positive\" reviews",
+   "game": "Drunken Goddess Reflux",
+   "event": "indie game drunken goddess reflux hits steam",
+   "msg": 1231
+  },
+  {
+   "id": "6d7f8dca645e",
+   "ts": 1796751427.4229555,
+   "source": "GamesRadar",
+   "title": "Despite BioWare closure and layoffs, EA co-founder says controversial $55b buyout will work",
+   "game": "",
+   "event": "ea co founder defends 55b buyout despite layoffs",
+   "msg": 1232
+  },
+  {
+   "id": "ef0ba75e8bb5",
+   "ts": 1796751429.26377,
+   "source": "Insider Gaming",
+   "title": "Riot Games Brings League of Legends and TFT to Roblox",
+   "game": "Roblox",
+   "event": "riot games brings league of legends and tft to roblox",
+   "msg": 1233
   }
  ],
  "pending": {
-  "d987a913b184": {
-   "url": "https://www.polygon.com/rayman-legends-retold-review/",
-   "source": "Polygon",
-   "title": "Rayman Legends Retold Is Exactly What We Don’t Want From Remakes",
-   "summary": "Rayman Legends Retold finds Ubisoft trying too hard to modernize an already modern game.",
-   "content": "Ever since the series debuted in 1995, Ubisoft has struggled to lock down what exactly makes Rayman stand out from its platforming peers. Mario has the iconic power-ups. Sonic has the speed. Rayman? Its defining feature is mostly that its hero lacks arms. The series’ true calling card is that it has delivered tightly designed adventures packed with style and attitude over three decades, but there are increasingly more high-quality platformers that check the same boxes these days. To fight for a spot on the genre’s Mount Rushmore, a reintroduction was in order.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/rayman-legends-retold-luchador-boss-battle.jpg",
-   "ts": 1796214615.6704705,
-   "msg": 873
-  },
-  "bde789e15b59": {
-   "url": "https://www.gematsu.com/2026/12/panzer-dragoon-ii-zwei-remake-launches-january-21-2027-for-ps5-xbox-series-switch-2-and-pc",
-   "source": "Gematsu",
-   "title": "Panzer Dragoon II Zwei: Remake launches January 21, 2027 for PS5, Xbox Series, Switch 2, and PC",
-   "summary": "Rail shooter remake Panzer Dragoon II Zwei: Remake will launch for PlayStation 5, Xbox Series, …",
-   "content": "Rail shooter remake Panzer Dragoon II Zwei: Remake will launch for PlayStation 5, Xbox Series… Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Panzer-Dragoon-Zwei_12-02-26.jpg",
-   "ts": 1796214617.4109328,
-   "msg": 874
-  },
-  "151bfad9a49a": {
-   "url": "https://www.videogameschronicle.com/news/the-sims-4-gets-a-free-update-adding-clothes-and-items-for-disabled-and-neurodiverse-characters/",
-   "source": "VGC",
-   "title": "The Sims 4 gets a free update adding clothes and items for disabled and neurodiverse characters",
-   "summary": "The free items include headphones, a medical ID wristband and an ostomy bag",
-   "content": "The free items include headphones, a medical ID wristband and an ostomy bag… Source",
-   "image": "https://www.videogameschronicle.com/files/2026/12/TS4_Dec-QOL_16x9_3840x2160.jpg",
-   "ts": 1796214670.0834572,
-   "msg": 875
-  },
-  "f2ba7587d948": {
-   "url": "https://www.eurogamer.net/grand-theft-auto-6-thanksgiving-holiday-radio-ads-secret-content",
-   "source": "Eurogamer",
-   "title": "GTA 6 seems to be hinting at holiday-themed content, as players spot Thanksgiving-themed radio ad",
-   "summary": "Something unusual is happening in Grand Theft Auto 6 . Either Rockstar has secretly added some new things to the game - perhaps in some of the recently released patches - or the developer has intentionally hidden time-specific events that are only now starting to unlock. Read more",
-   "content": "",
-   "image": "https://assetsio.gnwcdn.com/gta-6-headline-launch-gallery-23.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "ts": 1796214671.7348807,
-   "msg": 876
-  },
-  "20fdd2343afe": {
-   "url": "https://www.videogameschronicle.com/news/the-next-batch-of-xbox-game-pass-titles-include-a-number-of-paid-dlc-expansions-for-bethesda-games/",
-   "source": "VGC",
-   "title": "The next batch of Xbox Game Pass titles includes a number of paid DLC expansions for Bethesda games",
-   "summary": "Paid DLC for Starfield, Doom Eternal and others are now part of Game Pass",
-   "content": "Paid DLC for Starfield, Doom Eternal and others are now part of Game Pass… Source",
-   "image": "https://www.videogameschronicle.com/files/2024/09/starfield-shattered-space-b-1.jpg",
-   "ts": 1796214673.591225,
-   "msg": 877
-  },
-  "26a0d662184f": {
-   "url": "https://www.eurogamer.net/steam-generative-ai-disclosures-game-releases-increase",
-   "source": "Eurogamer",
-   "title": "The number of Steam games with gen-AI disclosures is on the rise, and it's making Steam's already challenging discoverability problem worse",
-   "summary": "The number of games disclosing generative-AI use on Steam continues to rise. According to new analysis, of the 11,127 games released in November, 230 of which had gen-AI disclosures on their Steam store pages. Read more",
-   "content": "",
-   "image": "https://assetsio.gnwcdn.com/steam-as-a-memorial.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "ts": 1796223032.4706316,
-   "msg": 878
-  },
-  "08c99115e4d6": {
-   "url": "https://www.eurogamer.net/thief-the-dark-project-remastered-review",
-   "source": "Eurogamer",
-   "title": "Thief: The Dark Project Remastered review",
-   "summary": "Early on while revisiting The Sword, one of Thief: The Dark Project 's most celebrated missions, a thought occurred that I don't think I've ever had before when playing the stealth classic: 'Wow, that looks beautiful'. Developer Looking Glass' original Thief has many fine attributes - incredible atmosphere, world-class audio design, and stealth mechanics that, in many ways, are yet to be bettered - but looks were historically not one of them. Its blocky buildings, lumpen characters and featureless cave networks look like they were forged by a drunk Hammerite. Read more",
-   "content": "",
-   "image": "https://assetsio.gnwcdn.com/thief-the-dark-project-remastered-header.png?width=690&quality=85&format=jpg&auto=webp",
-   "ts": 1796223034.1658583,
-   "msg": 879
-  },
-  "9282c8817a2b": {
-   "url": "https://www.polygon.com/rockstar-games-dan-houser-new-open-world-game-absurdaverse/",
-   "source": "Polygon",
-   "title": "Rockstar Co-Founder Announces New Satirical Open-World Adventure Game",
-   "summary": "Dan Houser, co-founder of Rockstar Games, just announced a new AAA open-world satirical game packed with unhinged characters.",
-   "content": "Dan Houser co-founded Rockstar Games alongside his brother, Sam Houser. After more than two decades working as a lead writer and creative director on acclaimed franchises such as Red Dead Redemption, GTA, and Bully, he left the company in 2020 to focus on Absurd Ventures , a company devoted to story-driven entertainment.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/01/ABSURDAVERSE_Characters.jpg",
-   "ts": 1796223035.8735666,
-   "msg": 880
-  },
-  "b56a9e8d841a": {
-   "url": "https://www.gematsu.com/2026/12/pokemon-pokopia-dlc-expansion-pass-part-2-dazzling-decorations-details-new-features-version-3-0-0-update",
-   "source": "Gematsu",
-   "title": "Pokemon Pokopia DLC ‘Expansion Pass Part 2: Dazzling Decorations’ details new features, version 3.0.0 update",
-   "summary": "Publisher The Pokemon Company and developers Game Freak and Koei Tecmo have released a new …",
-   "content": "Publisher The Pokemon Company and developers Game Freak and Koei Tecmo have released a new … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Pokopia-DLC_12-02-26.jpg",
-   "ts": 1796223037.5565717,
-   "msg": 881
-  },
-  "734989ebe4fd": {
-   "url": "https://www.polygon.com/gta-6-standout-vehicles-vice-city-north-locations-list-grand-theft-auto/",
-   "source": "Polygon",
-   "title": "All north Vice City standout vehicles in GTA 6",
-   "summary": "Standout vehicles are one of one cars in GTA 6, and there are a lot of them. Here's where every standout vehicle is located in north Vice City.",
-   "content": "There are over 20 Grand Theft Auto 6 standout vehicles in north Vice City — that is, the part of the city above the highway running east to west, encompassing Crosstown, Rockridge, Balsero, La Perle, Bayside, Stockyard, and the Decor District — making it one of the most densely packed areas in all of Leonida.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta-6-standout-vehicles-north-vice-city-header.jpg",
-   "ts": 1796230305.6243165,
-   "msg": 882
-  },
   "3c243215635d": {
    "url": "https://www.gematsu.com/2026/12/akiba-lost-now-available-for-xbox-series-xbox-one",
    "source": "Gematsu",
@@ -10231,7 +10156,107 @@
    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/22024970/Bugsnax_guide___How_to_find_Lizbert.png",
    "ts": 1796747823.4398878,
    "msg": 1223
+  },
+  "53780d353d6b": {
+   "url": "https://www.pcgamer.com/games/mmo/you-can-start-earning-guild-wars-3-goodies-by-playing-guild-wars-2-now/",
+   "source": "PC Gamer",
+   "title": "You can start earning Guild Wars 3 goodies by playing Guild Wars 2 now",
+   "summary": "Complete achievements to earn rewards in both games.",
+   "content": "null Ever since I saw Guild Wars 3 in action back at Gamescom, I've been simultaneously buzzing with excitement and extremely frustrated with the slow passage of time. What am I going to do with myself between now and autumn 2027, when the beta kicks off? Thankfully, Arenanet has a solution. The Hall of Monuments is back. The OG system launched back in 2007 to allow Guild Wars players to prepare for the sequel by linking their accomplishments in the original game to the follow-up. As of today, you'll be able to do the same for Guild Wars 2 and 3. Here's how it works: Guild Wars 2 now features a Hall of Monuments panel in the top menu bar which will list objectives and accomplishments that will net you rewards in both games. Arenanet will be expanding this list over the next year, but as of today the achievements are focused on \"core game experiences\"—specifically, fundamentals, PvP and WvW. You may have already completed a few of these achievements already, as some are retroactive, like earning 1,000 achievement points or unlocking 200 waypoints with a single character. Others can only be earned after the system has gone live, like killing 300 enemy caravans in WvW. Working through your objectives will net you rewards you can use straight away, in Guild Wars 2, including a Monument weapon set, which you can customise with Monument Sparks earned by completing enough achievements. These sparks will let you mix and match various magical effects. Three sparks will be available today, with more coming. You'll also be able to get your hands on a pair of variant weapon sets by completing PvP and WvW achievements. Completing two meta-achievements will also net you a bunch of rewards at set milestones, and at the end of them you'll get a new legendary backpack and a title. These meta-achievements will require you to complete most non-retroactive objectives, however, including ones that aren't yet live. Diligent achievement hunters will also earn a Prismatic armour set to use in both GW2 and 3. And that's not the only bit of future loot you'll be able to enjoy once GW3 launches. A bunch of cosmetic armour skins will be available, along with various prestige dyes. The Hall of Monuments is a permanent addition to GW2, so it's not feeding on FOMO. That said, I'm absolutely going to be getting my ass back to Tyria to start earning these goodies. Arenanet is also bringing a bunch of quality-of-life improvements with this returning system. When Central Tyria achievements are added in February, for instance, the update will include a rework of the boss fight at the end of Victory or Death at the conclusion of the base game's story. The launch of the Hall of Monuments, meanwhile, brings with it an update to the Eye of the North, which has been refurbished and now contains a bunch of new services. You'll be able to display banners showing off your achievements on a new floor, and the banners can also be used in your homestead and guild hall, along with some other Hall of Monuments decor. Arenanet hit pause on GW2's expansions a wee while ago so it could prepare for GW3, but clearly the current game is still getting plenty of attention, not just with the Hall of Monuments, but also with QoL and modernisation updates. Arenanet also plans to continue supporting and expanding GW2 after the sequel launches—much like it has been with the original game. 2026 games : All the upcoming games Best PC games : Our all-time favorites Free PC games : Freebie fest Best FPS games : Finest gunplay Best RPGs : Grand adventures Best co-op games : Better together",
+   "image": "https://cdn.mos.cms.futurecdn.net/9iU3Q8cggPVZjhpxu34Nz4-1920-80.jpg",
+   "ts": 1796751317.7317865,
+   "msg": 1224
+  },
+  "5951ae5b7af4": {
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/it-took-19-days-but-rockstar-has-finally-killed-gta-6s-stash-bag-money-exploit/",
+   "source": "GamesRadar",
+   "title": "It took 19 days, but Rockstar has finally killed GTA 6's stash bag money exploit",
+   "summary": "Back to making an honest living",
+   "content": "null Rest in peace, GTA 6 money glitch – Rockstar has finally patched you. Yes, the ludicrously easy stash bag exploit is gone as of the latest update, so you're gonna have to find more honest ways of making cash in GTA 6 , like robbing banks and stealing cars. The latest GTA 6 patch notes make no mention of the exploit being fixed, yet multiple reports are coming in from players that it no longer works. I've tested it on my PS5 copy of the game and can confirm it no longer functions. Previously, you could simply drop a stash bag filled with jewels, drugs, or marked bills on the ground, look down at it, and pick it back up again. Whatever you had in that bag would then dramatically increase in value. It was trivially easy to pull off, and could quickly make you millions in a handful of minutes. The real surprise is that it's taken this long – nearly three weeks since launch – to patch the exploit, though I suppose it may not have been a pressing concern for Rockstar compared with the more serious progression-blocking bugs . After all, who really cares if you're exploiting to get extra cash in a single-player game? You can consider the end of this exploit an opportunity to roleplay as a Rockstar developer. After all, co-studio head Rob Nelson insists that Rockstar did not have \"unlimited money\" to burn , even if it did have enough cash to have several dozen Jasons and Lucias set for life. Check out our GTA 6 review for our full thoughts on Rockstar's underworld epic, or dig into all our GTA 6 guides if you need help surviving Leonida",
+   "image": "https://cdn.mos.cms.futurecdn.net/LYy5s8t5ZGbsasdySVPchD-1920-80.jpg",
+   "ts": 1796751319.3745487,
+   "msg": 1225
+  },
+  "c0d69f1d0b8f": {
+   "url": "https://www.videogameschronicle.com/review/stage-tour-review/",
+   "source": "VGC",
+   "title": "Stage Tour review: Guitar Hero veterans get the Rock Band back together for a triumphant comeback",
+   "summary": "The newly reformed RedOctane ensures plastic instrument fans are 'reunited, and it feels so good'",
+   "content": "The newly reformed RedOctane ensures plastic instrument fans are 'reunited, and it feels so good' Source",
+   "image": "https://www.videogameschronicle.com/files/2026/11/Stage-Tour_Screenshot_03.jpg",
+   "ts": 1796751320.9767983,
+   "msg": 1226
+  },
+  "193a658823c4": {
+   "url": "https://insider-gaming.com/until-dawn-2-gameplay-reveal-will-be-at-alamo-drafthouse-on-december-11/",
+   "source": "Insider Gaming",
+   "title": "Until Dawn 2 Gameplay Reveal Will Be At Alamo Drafthouse On December 11",
+   "summary": "The Until Dawn 2 showcase will not only be live on YouTube, but will also stream to Alamo Drafthouse for a dine-in theater experience. The post Until Dawn 2 Gameplay Reveal Will Be At Alamo Drafthouse On December 11 appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1796751322.7623928,
+   "msg": 1227
+  },
+  "2736e7e002c7": {
+   "url": "https://www.videogameschronicle.com/news/gta-6-leads-bafta-games-awards-2027-longlist-with-12-nominations/",
+   "source": "VGC",
+   "title": "GTA 6 leads BAFTA Games Awards 2027 longlist with 12 nominations",
+   "summary": "The winners will be announced in April",
+   "content": "The winners will be announced in April… Source",
+   "image": "https://www.videogameschronicle.com/files/2026/11/gta-grand-theft-auto-6-pic09.jpg",
+   "ts": 1796751324.3482826,
+   "msg": 1228
+  },
+  "2040e038cc19": {
+   "url": "https://www.videogameschronicle.com/news/bafta-awards-says-games-that-use-ai-wont-be-banned-but-the-emphasis-really-is-on-the-human-contribution/",
+   "source": "VGC",
+   "title": "BAFTA Awards says games that use AI won’t be banned, but ‘the emphasis really is on the human contribution’",
+   "summary": "\"BAFTA’s criteria is excellence,\" it tells VGC",
+   "content": "BAFTA’s criteria is excellence… Source",
+   "image": "https://www.videogameschronicle.com/files/2020/03/BAFTA-games-2020-scaled.jpg",
+   "ts": 1796751422.5884106,
+   "msg": 1229
+  },
+  "2bd6fe08606a": {
+   "url": "https://www.videogameschronicle.com/guide/gta-6-ten-pin-trophy-achievement-guide/",
+   "source": "VGC",
+   "title": "GTA 6: Ten Pin trophy and achievement guide",
+   "summary": "How to unlock the Ten Pin trophy and achievement in Grand Theft Auto 6",
+   "content": "How to unlock the Ten Pin trophy and achievement in Grand Theft Auto 6… Source",
+   "image": "https://www.videogameschronicle.com/files/2026/12/GTA-6-Ten-Pin-trophy-and-achievement-guide-1.jpg",
+   "ts": 1796751424.174177,
+   "msg": 1230
+  },
+  "dad4883a4695": {
+   "url": "https://www.gamesradar.com/games/roguelike/indie-game-where-you-drink-with-an-anime-girl-and-throw-up-a-lot-is-steams-latest-banger-boasts-overwhelmingly-positive-reviews-and-a-concurrent-peak-of-over-100k-players/",
+   "source": "GamesRadar",
+   "title": "Indie game where you get drunk with anime girl hits Steam with \"Overwhelmingly Positive\" reviews",
+   "summary": "Drunken Goddess Reflux is exactly what it sounds like",
+   "content": "<p><br></p> Another week, another indie hit on Steam – except this time, it's Drunken Goddess Reflux: a game in which you drink alongside a demonic anime girl… and vomit, a lot. Yes, you read that right. Drunken Goddess Reflux, as developer and publisher Alliance Arts describes it over on Steam , has you \"face off in a Russian roulette drinking survival with a demon who'd kill for you – or kill you – where it's puke or be puked on for your soul.\" The demon in question is, of course, a pink-haired yandere anime girl that reviewers are already dubbing \"mommy.\" And, perhaps unsurprisingly, the game is doing serious numbers. It's got a solid \"Overwhelmingly Positive\" rating despite launching only earlier today, with players hyping its \"insanely good value\" and calling it \"a great roguelike game of chance.\" There's tons of praise for the sound design and, sigh , the visuals – and, honestly, I can't fault it after taking a look through the trailer and screenshots myself. The color pop, music, and psychological horror elements are both eye- and ear-catching, to say the least. I'm not surprised to see it blowing up, either. According to SteamDB , Drunken Goddess Reflux is soaring the charts, having hit a mind-boggling peak of 109,934 concurrent players a couple of hours ago. Heck, as I'm writing this, there are a whopping 71,177 fans in-game – probably throwing up in front of the evidently revered demon girl adorning all of the Russian roulette's vivid art… because why not? Drunken Goddess Reflux (as eloquently put as its title is) appears to be one great time – even if it involves puking and risking your virtual life, I suppose. Searching for more new games to wishlist? Browse through our roundup of the best upcoming indie games for other great titles to look forward to.",
+   "image": "https://cdn.mos.cms.futurecdn.net/KrocDcjmjjSWTDfko2sq5h-1920-80.jpg",
+   "ts": 1796751425.7610025,
+   "msg": 1231
+  },
+  "6d7f8dca645e": {
+   "url": "https://www.gamesradar.com/games/despite-bioware-closure-and-layoffs-ea-co-founder-says-controversial-usd55b-buyout-will-work-because-the-publisher-is-getting-owned-by-someone-who-seems-to-love-games-and-has-deep-pockets/",
+   "source": "GamesRadar",
+   "title": "Despite BioWare closure and layoffs, EA co-founder says controversial $55b buyout will work",
+   "summary": "There's certainly plenty of money involved",
+   "content": "<p>Anthony is an Irish entertainment and games journalist, now based in Glasgow. He previously served as Senior Anime Writer at Dexerto and News Editor at The Digital Fix, on top of providing work for Variety, IGN, Den of Geek, PC Gamer, and many more. Besides Studio Ghibli, horror movies, and The Muppets, he enjoys action-RPGs, heavy metal, and pro-wrestling. He interviewed Animal once, not that he won’t stop going on about it or anything.</p> Since BioWare closed this past October , optimism isn't high about what else may happen at EA, given the publisher's public buyout completed this year. A number of investment firms now own stakes in the company, including the Saudi Arabia Public Investment Fund, and the belief is we'll see more closures and layoffs in the years ahead. Regardless, a former higher-up at the corporation believes things will eventually improve. Chatting to The Game Business , Bing Gordon, co-founder and former CEO of EA, discusses why he believes the move to be a publicly owned entity will be helpful in the long run. \"A good reason to do acquisition is to change your investors and change your governance,\" he starts. \"I'm pretty sure that Andrew [Wilson] and Laura [Miele] are going to get better owners and better governance,\" he continues, \"because they're getting owned by someone who seems to love games and has deep pockets. Now we'll see, but the hope is that they can get back to mission.\" The pockets do seem deep in this instance. The Saudi Arabian PIF has a combined value of around $900 billion across all its assets, and it's the largest shareholder in Electronic Arts. Likewise, the PIF was already making moves in the video game space, acquiring a minority stake in Take-Two, the corporation that oversees GTA 6 studio Rockstar. But the skepticism is in what defines having \"better governance\" and \"better owners.\" The bar is low here, since EA has closed plenty of studios over the years, including Visceral Games, Mythic Entertainment, and numerous satellite offices, on top of a considerable number of layoffs. $20 billion of debt was part of the deal for EA to go private, which is exactly the kind of financial margin that leads to decisions like shutting down the development team behind the Mass Effect and Dragon Age games. Expansion and finding ways to reinvigorate dormant IP don't seem to be part of the mandate right now. I'd like to be optimistic, and I hope we see creative choices stem from all of this in time, but the pragmatic side of me considers it a lot of wishful thinking. Saving Mass Effect and Dragon Age is \"very hard,\" BioWare co-founder says: \"Support is like thick fog. It looks solid, but as you approach it melts away\"",
+   "image": "https://cdn.mos.cms.futurecdn.net/fEdmdSWuCDdYumTt6ikdwi-1920-80.jpg",
+   "ts": 1796751427.422959,
+   "msg": 1232
+  },
+  "ef0ba75e8bb5": {
+   "url": "https://insider-gaming.com/riot-games-brings-league-of-legends-and-tft-to-roblox/",
+   "source": "Insider Gaming",
+   "title": "Riot Games Brings League of Legends and TFT to Roblox",
+   "summary": "Riot Games is hoping to draw in young fans with Roblox versions of LoL and TFT in League of Legends: Wreck the Nexus and Teamfight Tactics: Spatula Smackdown The post Riot Games Brings League of Legends and TFT to Roblox appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1796751429.2637746,
+   "msg": 1233
   }
  },
- "updated_at": "2026-12-08T16:40:59Z"
+ "updated_at": "2026-12-08T17:41:05Z"
 }
