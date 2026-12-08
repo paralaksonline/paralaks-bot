@@ -1,9 +1,6 @@
 {
  "telegram_offset": 990434161,
  "seen": {
-  "8dbe6df9dda4": 1795529125.9106877,
-  "0ec409733a33": 1795529125.9106877,
-  "a8b52e4d96f4": 1795529330.1187143,
   "fe549765d6b1": 1795532656.852601,
   "6c740f3eb53b": 1795532656.852601,
   "87d78cbd01b9": 1795536821.2421412,
@@ -1333,18 +1330,21 @@
   "d945ab7c0d12": 1796735027.2219064,
   "2796d9ae0ded": 1796735027.2219136,
   "e446e2efe655": 1796735027.2219195,
-  "44df32a6ed5e": 1796735027.2219236
+  "44df32a6ed5e": 1796735027.2219236,
+  "7523acc27d9a": 1796739571.4244597,
+  "19cd3a323282": 1796739571.4244597,
+  "e165c87a9653": 1796739571.4244597,
+  "25ef74b0e297": 1796739571.4244597,
+  "cd310ccfc046": 1796739598.732173,
+  "4c83180ce50b": 1796739600.294296,
+  "5b705b00605c": 1796739601.8369427,
+  "260a6bd8611c": 1796739601.8370605,
+  "bb1df3ff82ee": 1796739603.3993611,
+  "02c4690befb9": 1796739604.9685447,
+  "061a30565452": 1796739609.3615007,
+  "5bdc30f8dde3": 1796739610.9517639
  },
  "sent": [
-  {
-   "id": "a8b52e4d96f4",
-   "ts": 1795529330.5623844,
-   "source": "Gematsu",
-   "title": "Showa American Story delayed to October 28, 2027",
-   "game": "Showa American Story",
-   "event": "showa american story delayed to october 28 2027",
-   "msg": 502
-  },
   {
    "id": "963b6b2d51fc",
    "ts": 1795536946.402686,
@@ -7005,79 +7005,72 @@
    "game": "",
    "event": "anime style gta like game trailer",
    "msg": 1198
+  },
+  {
+   "id": "cd310ccfc046",
+   "ts": 1796739599.0941966,
+   "source": "Gematsu",
+   "title": "Winning Post DREAMS announced for PS5, Switch 2, Switch, and PC",
+   "game": "Winning Post DREAMS",
+   "event": "winning post dreams announced for multiple platforms",
+   "msg": 1199
+  },
+  {
+   "id": "4c83180ce50b",
+   "ts": 1796739600.6368103,
+   "source": "Gematsu",
+   "title": "Cozy camping simulation game Nickelodeon Cozy Adventures announced for PS5, Xbox Series, Switch 2, Switch, and PC",
+   "game": "Nickelodeon Cozy Adventures",
+   "event": "nickelodeon cozy adventures announced for multiple platforms",
+   "msg": 1200
+  },
+  {
+   "id": "260a6bd8611c",
+   "ts": 1796739602.1992111,
+   "source": "Eurogamer",
+   "title": "Why is Persona 4 Revival's nearly \"impossible\" Switch 2 version shipping three months late? Because of \"a lot of Unreal Engine features\", apparently",
+   "game": "Persona 4 Revival",
+   "event": "persona 4 revival switch 2 version delayed",
+   "msg": 1201
+  },
+  {
+   "id": "bb1df3ff82ee",
+   "ts": 1796739603.7684126,
+   "source": "Gematsu",
+   "title": "Corpse Party II: Darkness Distortion adds Switch 2 version, delayed to July 22, 2027",
+   "game": "Corpse Party II: Darkness Distortion",
+   "event": "corpse party ii darkness distortion delayed to 2027",
+   "msg": 1202
+  },
+  {
+   "id": "02c4690befb9",
+   "ts": 1796739608.161392,
+   "source": "Insider Gaming",
+   "title": "Does GTA 6 Have A Post-Credits Cutscene? Credits Length & Future of GTA 6, Explained",
+   "game": "Grand Theft Auto VI",
+   "event": "gta 6 post credits scene guide",
+   "msg": 1203
+  },
+  {
+   "id": "061a30565452",
+   "ts": 1796739609.7516465,
+   "source": "VGC",
+   "title": "GTA 6: Bravado Gauntlet Hellfire vehicle location",
+   "game": "Grand Theft Auto VI",
+   "event": "gta 6 bravado gauntlet hellfire location guide",
+   "msg": 1204
+  },
+  {
+   "id": "5bdc30f8dde3",
+   "ts": 1796739611.3046067,
+   "source": "Gematsu",
+   "title": "Rockbeasts launches January 27, 2027 for PS5 and PC, later in 2027 for Xbox Series and Switch 2",
+   "game": "Rockbeasts",
+   "event": "rockbeasts release date announced",
+   "msg": 1205
   }
  ],
  "pending": {
-  "a1b319195c0e": {
-   "url": "https://www.ign.com/articles/there-is-no-gta-6-graphics-downgrade-tech-experts-say-its-just-cloudy",
-   "source": "IGN",
-   "title": "There Is No GTA 6 Graphics Downgrade, Tech Experts Say — It's Just Cloudy",
-   "summary": "Ever since GTA 6's first patch was released, a theory about an apparent graphics \"downgrade\" emerged online. However, it turns out that there was actually no downgrade at all. Rather, the weather just started changing.",
-   "content": "Ever since GTA 6's first patch was released, a theory about an apparent graphics \"downgrade\" emerged online. However, it turns out that there was actually no downgrade at all. Rather, the weather just started changing. After hearing about the controversy the folks over at Digital Foundry put the supposed downgrade to the test, comparing footage from patch 1.002.002 to their launch footage, and it turns out there is virtually no difference. According to DF, shadows, global illumination, textures and crowd density are all unchanged over the launch build, and the only real difference is that weather changes more often now – and that was the whole point of patch 1.002.002. Rockstar released patch 1.002.002 on November 23 , and one of the headline changes was fixing \"an issue that resulted in the weather not changing for extended periods.\" And, due to the way the game's RTGI works, a cloudy day is going to change the way lighting appears in the game pretty dramatically, and according to DF's testing, that's where the bulk of the difference lies. It also turns out that GTA 6 doesn't save the exact weather conditions when you load up a save. DF's Oliver Mackenzie mentioned in the accompanying video that \"it's not actually that unusual in GTA 6 to load up the same shot on the same game version, or even on two different game versions, and get slightly different weather patterns.\" So, what's likely happening is that after update, people loaded up their saves, and the lighting changed the way the game looked a bit, and people assumed the worst. Realistically, if Rockstar was going to adjust the way the game looks to make it run better, it would probably put that in the patch notes, as it'd be a pretty significant change. And with all the talk about frame drops on the PS5, I don't know why Rockstar would be shy about admitting it was making some graphics tweaks in the first place. But in the week since patch 1.002.002, Rockstar has again updated GTA 6, with patch 1.003.000 , which did technically make a performance tweak by killing a first-person glitch and the unlocked frame rate glitch on Xbox Series X . But just like the patch that preceded it, Rockstar seems more interested in fixing gameplay bugs than tweaking the graphics presentation right now. We’ve got the Official Grand Theft Auto 6 guide here on IGN, complete with comprehensive walkthroughs up to Chapter 5 , guides for the Optional Missions and Illegal Operations you’ll find in Leonida, and much more. Just getting started in Chapter 1 ? Check out our Beginner's Guide - 67 Tips and Tricks , and make a note of the Best Free Weapons to Find Early . If you're already driving all around Leonida and want to know everything there is to find and do, see the Leonida interactive map .",
-   "image": "https://assets-prd.ignimgs.com/2026/12/01/gtavi-55-1796143641187.jpg",
-   "ts": 1796161202.1931994,
-   "msg": 848
-  },
-  "e27f56cc2dcc": {
-   "url": "https://www.ign.com/articles/gta-6-steam-deck-streaming-impressions",
-   "source": "IGN",
-   "title": "GTA 6 Streaming on Steam Deck: Better Than It Has Any Right to Be",
-   "summary": "After 20 hours of streaming GTA 6 to a Steam Deck from an Xbox Series S, here is how performance, 60fps streaming, and visuals hold up.",
-   "content": "I’ve put more than 50 hours into GTA 6 so far, and at least 20 of those have been spent playing on a Steam Deck. Whether repairing Jason’s house, going on a car chase with Brian, raiding stash houses, or nabbing cars for Moses, I’ve spent hour after hour lying on my couch with my trusty handheld inches from my face streaming the biggest game of the last decade from my Xbox Series S. Why on earth would I take this massive game, exquisitely detailed and optimized, stream it over (admittedly pretty fast) Wi-Fi and squash it down to a 7.4-inch screen? I guess the answer is I wanted to see if I could. I’m a handheld gamer at heart. Growing up, while all my friends were tethered to their Super Nintendo or SEGA Genesis consoles, I more often than not found myself in the back of my parents’ Volvo station wagon with my trusty SEGA Game Gear loaded up with Sonic 2, NBA Jam, or Mortal Kombat. That portable, tactile sense of gaming is something that never truly left me, and I still find myself playing handheld games as much as I possibly can. Plus, I have a teenager in my house so prime gaming hours on the household Xbox Series X are often spoken for, especially during Thanksgiving break. Star Wars Jedi: Survivor, Hogwarts Legacy, and 007 First Light are all games I played a substantial portion of on my Steam Deck. So when the game of the decade came out a week before last, I knew I was going to have to try it on the Deck. I played the first few hours of GTA 6 directly from my Xbox, but once I got the feel of the controls and the world of Leonida, I booted up the XBPlay app and started streaming the game to my Steam Deck. And you know what? It ran pretty well! I was able to take Lucia from the Starlet motel to Port Gellhorn, grab a taco, steal a variety of vehicles including a luxury SUV, a scooter, and a cherry picker, drive all the way to Vice City, knock over a fire hydrant, beat up a lifeguard, and dip my toes into the ocean, all without a hitch. Would I want to play the entire game this way? No. There’s absolutely no comparison between playing the game directly from a console and streaming it to a handheld with a 1280x800 resolution. The graphics aren’t as crisp, there are occasional jitters, and you lose some of the immersive detail that’s essential to the game. But if you’re really into handheld gaming like I am, playing GTA 6 on the Steam Deck is a great experience. For the vast majority of the time I spent playing on the Steam Deck, the game had zero lag. Jason and Lucia moved through the map swiftly and cleanly. The vehicles handled the same, the landscapes loaded smoothly, and graphics were above average for what the Steam Deck has to offer. Whether freely exploring numerous areas of the map, picking up guns and ammo, grabbing an empanada at a Cuban restaurant, or letting ⅓ of a bachelor party get eaten by a shark, I was frequently impressed by the relatively frictionless experience of a handheld GTA 6. The Steam Deck streamed consistently at 60fps, so GTA 6’s native 30fps held up nicely throughout. There were some moments, like during the Chapter 1 mission Hey Arnold!, where pops of severe lag meant I had to restart a mission. Some of the moments in GTA 6 that contain the most detail or processing power, like in a cutscene where Jason is staring out a window while rain pours down, are best viewed on the most high-powered console you can get your hands on. But those incidents were few and far between, in contrast to some of the other AAA titles I’ve streamed to the Steam Deck (the number of times my Hogwarts Legacy character randomly took off on their own with zero joystick input would make your head spin). If you’re pressed for couch space in front of your main console, enjoy gaming while lying flat on your back, or just prefer the overall experience of handheld gaming like I do, streaming GTA 6 to a Steam Deck is a great way to scratch that itch without sacrificing too much of what makes the game great. It’s no substitute for",
-   "image": "https://assets-prd.ignimgs.com/2026/11/30/gta6-steamdeck-blogroll2-1796077467685.jpg",
-   "ts": 1796161203.782003,
-   "msg": 849
-  },
-  "d0bd0ac063c5": {
-   "url": "https://www.ign.com/articles/there-might-be-hope-for-arkanes-blade-after-all-as-xbox-nears-deal",
-   "source": "IGN",
-   "title": "There Might Be Hope for Arkane's Blade After All, as Xbox Nears Deal",
-   "summary": "Ever since Xbox started its 'reset,' Marvel's Blade, developed by Arkane, has been hanging in the balance. But while it's still likely that Xbox is going to sell Arkane off, it's starting to look like Blade is actually going to come out.",
-   "content": "Ever since Xbox started its big reset, Marvel's Blade, developed by Arkane, has been hanging in the balance. But while it's still likely that Xbox is going to sell Arkane off, it's starting to look like Blade is actually going to come out. Xbox is actively considering a deal to sell Arkane, according to a new report from The Verge , even though it isn't likely to be fully signed until after Xbox's consultation period with Arkane Lyon's union council later this month. According to the report, the deal is with an unnamed party, and would allow the developer to finish Blade and release it, with a day-one launch on Xbox Game Pass. This isn't the first time Microsoft has considered deals to sell off Arkane. Xbox has been trying to offload the studio since June as part of its grand Reset, which has seen the company close down Ninja Theory and offload studios like Double Fine and Compulsion Games. Just last month, a report from Bloomberg highlighted that Ubisoft was one of the likely suitors for Arkane Lyon, but according to this new report from The Verge, that's not the offer that Xbox is considering this time around. Regardless, development on Marvel's Blade has been rocky. The game was first revealed back at The Game Awards in 2023, and at the time, it seemed like a heavy hitter for Xbox. But according to The Verge's sources, the game has run over budget, which the Arkane Lyon union is blaming on Xbox itself. The union shared an open letter about the game's production problems last month , saying, \"Microsoft is actually why those economic reasons even exist. Because after freezing hiring for 19 months, which artificially caused delay and additional cost, Microsoft now use those same delay and additional cost as a reason to close down the studio.\" Only time will tell if this mystery deal will actually happen, though. There's absolutely a chance that it falls through, but given the studio's history with games like Dishonored 2 and Deathloop, this Blade game could end up being incredible . It just needs to make it across the finish line in an era where Xbox is doing everything it can to stem the bleeding.",
-   "image": "https://assets-prd.ignimgs.com/2026/11/03/blade-blogroll-1702003922219-1793739341910.jpg",
-   "ts": 1796161205.474883,
-   "msg": 850
-  },
-  "a789a8665301": {
-   "url": "https://www.polygon.com/fortnite-out-of-time-chapter-finale-treasure-hour-bonus/",
-   "source": "Polygon",
-   "title": "Fortnite 'Out of Time' Chapter Finale event start time in your time zone",
-   "summary": "Log in to Fortnite during the \"Out of Time\" Chapter Finale event to get a free gold captain skin, and to see the end of this Fortnite era.",
-   "content": "Fortnite 's Chapter 7 mini season is coming to a close, and Fortnite Infinite Season 1 will take its place. Before all that, there'll be a huge end-of-chapter event called \"Out of Time,\" so you'll want to hop in to see the identity of Captain X, watch a musical performance, and experience this limited-time cinematic in real time.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/hyeoog6xeaapwjt.jpg",
-   "ts": 1796161207.0227416,
-   "msg": 851
-  },
-  "09265a0fbad7": {
-   "url": "https://www.polygon.com/stardew-valley-1-7-update-joja-run-pierre-tease/",
-   "source": "Polygon",
-   "title": "Stardew Valley Creator Officially Teases Something Big for Long-awaited Update",
-   "summary": "Stardew Valley creator ConcernedApe’s cryptic tease has fans hoping for a new Joja run in massive 1.7 update",
-   "content": "Over a decade after its initial release, Stardew Valley is still getting substantial updates even while its creator works on his next project. Developer Eric \"ConcernedApe\" Barone has been teasing Stardew Valley 's update 1.7 for about a year now, and it looks to be another massive update to the cozy life-sim. It has already been confirmed that it will add two new marriage candidates.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/22217274/Stardew_Valley_Beginner_s_guide_Polygon.jpg",
-   "ts": 1796161208.599389,
-   "msg": 852
-  },
-  "ae55ad581ab4": {
-   "url": "https://www.ign.com/articles/kirby-and-the-world-beyond-is-up-for-preorder-and-physical-copies-are-game-key-cards",
-   "source": "IGN",
-   "title": "Kirby and the World Beyond Is Up for Preorder – but Physical Copies Are Game-Key Cards",
-   "summary": "",
-   "content": "Kirby and the World Beyond is set to release exclusively for Nintendo Switch 2 on March 4, 2027 . It’s the pink puffball's first open-world 3D adventure, and preorders are now live ( see it at Amazon ) . Notably, physical copies are Game-Key Cards rather than cartridges containing the game itself (more about that below). And if you're looking to add more color to your Switch 2 setup, pink Kirby Edition Joy-Con 2 ( see at Nintendo ) are also out the same day. Let’s dive in. Kirby and the World Beyond Physical Copy (Game-Key Card) - $79.99 Get it at Amazon Get it at Nintendo Store Digital Copy - $69.99 Get it at Nintendo Store - $69.99 As Nintendo has been doing for a while now, physical copies of Kirby and the World Beyond cost $10 more than digital copies. I'll add more retailers above as the listings go live. Joy-Con 2 Kirby Edition Get at Nintendo Store - $109.99 These Kirby Edition Joy-Con 2 controllers are out the same day. They’re pink and covered in subtle stars, with a little Kirby on the bottom of the left half. They’re not cheap, though, at $110 for a pair – that's $10 more than usual. A Game-Key Card? Really? Yes, really. The 'physical' version of Kirby and the World Beyond is a Game-Key Card. That means that while you need the cartridge to play, it doesn't actually contain the game; you'll still have to download it the first time you insert the card. This is the first time Nintendo has released a first-party game as a Game-Key Card. Before this, its physical carts have always, you know, contained the game. I’m not sure why this one doesn't, seeing as Nintendo Kirby and the World Beyond is only listed at 9.7gb. It makes sense for larger file sizes, since they make cartridges more expensive – that's why many third-party physical releases come as Game-Key Cards. But this isn’t a big game at all. For comparison, Kirby Air Riders, whose cart includes the full game, is 21.9GB. Despite that this is a Game-Key Card, Nintendo is still charging $10 more for physical copies . What Is Kirby and the World Beyond? In Kirby and the World Beyond, Kirby discovers a giant wall surrounding Dream Land. So he teams up with “the mysterious” Thelecia to figure out what’s going on beyond the wall. It turns out, some villainous characters are destroying Dream Land beyond the wall, so it's up to you to stop them. This is a Kirby game, so of course you can use Kirby’s vacuum breath to suck up enemies and absorb their powers. This time around, Nintendo says, you can also “transform certain Copy Abilities with Star Energy to give them even greater power.” The examples Nintendo has shown so far include the Ultra Sword Star Form, which gives you an enormous sword that lets you destroy the walls dividing Dream Land and slash through giant trees. Then there’s Titan Star Form, which has you become a giant boulder that can crush obstacles and enemies alike. More Preorder Guides",
-   "image": "https://assets-prd.ignimgs.com/2026/12/01/kirby-world-beyond-preorder-1796145764710.png",
-   "ts": 1796161210.160087,
-   "msg": 853
-  },
-  "6a296db24876": {
-   "url": "https://www.polygon.com/marathon-symbiosis-anniversary-update-details-playstation-bungie/",
-   "source": "Polygon",
-   "title": "Marathon’s Massive Symbiosis Update Is Only the Start, Bungie Teases",
-   "summary": "Marathon’s Symbiosis update will help Bungie build toward a 2.0 expereince for the extraction shooter’s upcoming anniversary",
-   "content": "Bungie is one week away from releasing the Symbiosis update for Marathon , but that will just be the beginning of the studio's plans for overhauling its troubled extraction shooter. Ahead of the update's Dec. 8 release, Bungie shared a lengthy behind-the-scenes video with insights into Symbiosis ' development . While much of the video details the many new modes and features coming to Marathon with the update, developers also discuss something even bigger planned for the game's anniversary next year.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/04/marathon-rooks-ganging-up-header-2.jpg",
-   "ts": 1796161211.7280195,
-   "msg": 854
-  },
   "c1e873caa886": {
    "url": "https://www.polygon.com/gta-6-nonlethal-playthrough-interview/",
    "source": "Polygon",
@@ -10007,7 +10000,77 @@
    "image": "https://cdn.mos.cms.futurecdn.net/yzppMSYLiPuK9PUWbJEbrW-1920-80.jpg",
    "ts": 1796734979.703479,
    "msg": 1198
+  },
+  "cd310ccfc046": {
+   "url": "https://www.gematsu.com/2026/12/winning-post-dreams-announced-for-ps5-switch-2-switch-and-pc",
+   "source": "Gematsu",
+   "title": "Winning Post DREAMS announced for PS5, Switch 2, Switch, and PC",
+   "summary": "Koei Tecmo has announced horse racing simulation game Winning Post DREAMS for PlayStation 5, Switch …",
+   "content": "Koei Tecmo has announced horse racing simulation game Winning Post DREAMS for PlayStation 5, Switch … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Winning-Post-DREAMS-Ann_12-08-26.jpg",
+   "ts": 1796739599.0942001,
+   "msg": 1199
+  },
+  "4c83180ce50b": {
+   "url": "https://www.gematsu.com/2026/12/cozy-camping-simulation-game-nickelodeon-cozy-adventures-announced-for-ps5-xbox-series-switch-2-switch-and-pc",
+   "source": "Gematsu",
+   "title": "Cozy camping simulation game Nickelodeon Cozy Adventures announced for PS5, Xbox Series, Switch 2, Switch, and PC",
+   "summary": "Publisher Trailmark Games and developer Fair Play Labs have announced Nickelodeon Cozy Adventures, a cozy …",
+   "content": "Publisher Trailmark Games and developer Fair Play Labs have announced Nickelodeon Cozy Adventures, a cozy … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Nick-Cozy-Adv-Ann_12-08-26.jpg",
+   "ts": 1796739600.6368144,
+   "msg": 1200
+  },
+  "260a6bd8611c": {
+   "url": "https://www.eurogamer.net/persona-4-revival-switch-2-late-port-unreal",
+   "source": "Eurogamer",
+   "title": "Why is Persona 4 Revival's nearly \"impossible\" Switch 2 version shipping three months late? Because of \"a lot of Unreal Engine features\", apparently",
+   "summary": "Persona 4 Revival lands on Xbox, PlayStation and PC early next year, but Nintendo Switch 2 players are going to have to wait a little bit longer before they can get their hands on the game. Why? It seems like it's all down to a bit of fog. Read more",
+   "content": "",
+   "image": "https://assetsio.gnwcdn.com/p4r-rise-header.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "ts": 1796739602.1992142,
+   "msg": 1201
+  },
+  "bb1df3ff82ee": {
+   "url": "https://www.gematsu.com/2026/12/corpse-party-ii-darkness-distortion-adds-switch-2-version-delayed-to-july-22-2027",
+   "source": "Gematsu",
+   "title": "Corpse Party II: Darkness Distortion adds Switch 2 version, delayed to July 22, 2027",
+   "summary": "Corpse Party II: Darkness Distortion will launch for PlayStation 5, Switch 2, PlayStation 4, Switch, …",
+   "content": "Corpse Party II: Darkness Distortion will launch for PlayStation 5, Switch 2, PlayStation 4, Switch… Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Corpse-Party-2-Date_12-08-26.jpg",
+   "ts": 1796739603.7684157,
+   "msg": 1202
+  },
+  "02c4690befb9": {
+   "url": "https://insider-gaming.com/gta-6-post-credit-cutscene/",
+   "source": "Insider Gaming",
+   "title": "Does GTA 6 Have A Post-Credits Cutscene? Credits Length & Future of GTA 6, Explained",
+   "summary": "If you're wondering whether it's worth sticking around until the end of the GTA 6 credits, you're in the right place. The post Does GTA 6 Have A Post-Credits Cutscene? Credits Length & Future of GTA 6, Explained appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1796739608.1613972,
+   "msg": 1203
+  },
+  "061a30565452": {
+   "url": "https://www.videogameschronicle.com/guide/gta-6-bravado-gauntlet-hellfire-vehicle-location/",
+   "source": "VGC",
+   "title": "GTA 6: Bravado Gauntlet Hellfire vehicle location",
+   "summary": "Where to find the Bravado Gauntlet Hellfire Muscle car in Grand Theft Auto 6",
+   "content": "Where to find the Bravado Gauntlet Hellfire Muscle car in Grand Theft Auto 6… Source",
+   "image": "https://www.videogameschronicle.com/files/2026/12/GTA-6-Bravado-Gauntlet-Hellfire-vehicle-location-1-1.jpg",
+   "ts": 1796739609.7516499,
+   "msg": 1204
+  },
+  "5bdc30f8dde3": {
+   "url": "https://www.gematsu.com/2026/12/rockbeasts-launches-january-27-2027-for-ps5-and-pc-later-in-2027-for-xbox-series-and-switch-2",
+   "source": "Gematsu",
+   "title": "Rockbeasts launches January 27, 2027 for PS5 and PC, later in 2027 for Xbox Series and Switch 2",
+   "summary": "Story-driven band management RPG Rockbeasts will launch for PlayStation 5 and PC via Steam on …",
+   "content": "Story-driven band management RPG Rockbeasts will launch for PlayStation 5 and PC via Steam on … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Rockbeasts-Date_12-07-26.jpg",
+   "ts": 1796739611.3046105,
+   "msg": 1205
   }
  },
- "updated_at": "2026-12-08T13:07:41Z"
+ "updated_at": "2026-12-08T14:27:47Z"
 }
