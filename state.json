@@ -1294,7 +1294,10 @@
   "b234b9eed4a9": 1796687294.8820693,
   "0255c0896d1d": 1796687551.8832278,
   "6388695f36d9": 1796687553.4827495,
-  "0b3b2b798318": 1796687553.4828162
+  "0b3b2b798318": 1796687553.4828162,
+  "aaf8d1844bd7": 1796690480.2275374,
+  "aa778c76482b": 1796690482.0001013,
+  "245fb9c05553": 1796690483.6934662
  },
  "sent": [
   {
@@ -6867,29 +6870,27 @@
    "game": "Rayman Legends Retold",
    "event": "rayman game hides anti ai message against ubisoft",
    "msg": 1175
+  },
+  {
+   "id": "aaf8d1844bd7",
+   "ts": 1796690480.7999716,
+   "source": "GamesRadar",
+   "title": "RPG veteran Josh Sawyer says Elden Ring's open world gives it an edge \"compared to the Souls games\"",
+   "game": "Elden Ring",
+   "event": "josh sawyer praises elden ring open world",
+   "msg": 1176
+  },
+  {
+   "id": "aa778c76482b",
+   "ts": 1796690482.493346,
+   "source": "Polygon",
+   "title": "GTA 6’s Capri Is a Perfect Parody of Snooty Boomer Enclaves",
+   "game": "Grand Theft Auto VI",
+   "event": "gta 6 capri town analysis",
+   "msg": 1177
   }
  ],
  "pending": {
-  "8ce84ec7df2f": {
-   "url": "https://www.gematsu.com/2026/12/bloodbreaker-labyrinth-of-the-witch-launches-in-july-2027-for-ps5-xbox-series-switch-2-switch-and-pc",
-   "source": "Gematsu",
-   "title": "Bloodbreaker: Labyrinth of the Witch launches in July 2027 for PS5, Xbox Series, Switch 2, Switch, and PC",
-   "summary": "Metroidvania / side-scrolling action adventure game Bloodbreaker: Labyrinth of the Witch will launch for PlayStation …",
-   "content": "Metroidvania / side-scrolling action adventure game Bloodbreaker: Labyrinth of the Witch will launch for PlayStation … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/11/Bloodbreaker_12-01-26.jpg",
-   "ts": 1796132658.358926,
-   "msg": 825
-  },
-  "5446c8810f5c": {
-   "url": "https://www.gematsu.com/2026/12/ironwing-valiant-record-of-astera-public-playtest-updated-with-new-mechs-arena-fights-more",
-   "source": "Gematsu",
-   "title": "Ironwing Valiant: Record of Astera public playtest updated with new mechs, arena fights, more",
-   "summary": "Tiger Team has announced a public playtest update for Japanese-inspired mecha action RPG Ironwing Valiant: …",
-   "content": "Tiger Team has announced a public playtest update for Japanese-inspired mecha action RPG Ironwing Valiant… Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/11/Ironwing-Valiant_12-01-26.jpg",
-   "ts": 1796132660.0181596,
-   "msg": 826
-  },
   "10b5c9e3ade4": {
    "url": "https://www.gematsu.com/2026/12/dressmaker-free-update-launches-december-5",
    "source": "Gematsu",
@@ -9869,7 +9870,27 @@
    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/05/rayman-legends-retold-fire-level.png",
    "ts": 1796687554.8519213,
    "msg": 1175
+  },
+  "aaf8d1844bd7": {
+   "url": "https://www.gamesradar.com/games/open-world/rpg-veteran-josh-sawyer-says-elden-rings-open-world-gives-it-an-edge-compared-to-the-souls-games-fromsoftware-gave-players-the-come-back-later-card/",
+   "source": "GamesRadar",
+   "title": "RPG veteran Josh Sawyer says Elden Ring's open world gives it an edge \"compared to the Souls games\"",
+   "summary": "The Souls games feel \"more constrained\"",
+   "content": "null Elden Ring is by far developer FromSoftware's most commercially successful game, and it also has a pretty comfortable lead in terms of review scores, breaking the studio's tried-and-true formula wide open with a seamless, expansive world inviting you to explore at your own pace. The rich but elusive lore, tough but rewarding boss battles, and gloriously grotesque creature designs are certainly points in its favor, but where it really stands out from previous FromSoftware games is in its open world and generally non-linear approach to exploration. RPG veteran Josh Sawyer, best-known for leading Fallout: New Vegas, the Pillars of Eternity series, and Pentiment at Obsidian, says that's the reason it has an edge over the Souls games. In a new YouTube Q&A (embedded below), Sawyer touches on the advantages of open world design that gives players the freedom to tackle challenges at different points throughout the critical path, which he says is \"a lot more difficult when the game is linear,\" adding that it's \"cool and good\" to allow players to walk away from a battle they're finding too difficult and come back several levels higher or even \"super overpowered.\" \"I think it becomes a lot more challenging because you gotta go through. You gotta go through this thing, and the player has limited opportunities to vertically progress, horizontally progress, to get other gear, so I think it's challenging,\" says Sawyer. \"I like working on open world or open-ish world games in part because the player can do that, it's a lot of fun.\" Sawyer then invokes FromSoftware and compares the generally linear Souls games to the open world Elden Ring, which is an example of a game that lets you dip out of a seemingly unbeatable boss fight and return when you feel more prepared. \"It's one of the reasons – I mean Elden Ring is a great game – but I think compared to the Souls games, which can feel more constrained, Elden Ring, if you're poking at something and you just get the shit kicked out of you, you can just be like, 'Never mind. I'm fine. I'll come back later,'\" Sawyer says, laughing. Confession time: I've never beaten a FromSoftware game, even though I've played almost all of them from Dark Souls 1 on. That said, Elden Ring is definitely the most invested I've ever been in any Soulslike, and I attribute that to its gorgeous open world and exactly the freedom of exploration and progression Sawyer is describing here. If it forced me to confront the Tree Sentinel right out of the gate, I almost certainly would've noped out way sooner than I ultimately did.... you know, for what it's worth. You already know what tops our ranking of the best FromSoftware games , but can you guess the rest?",
+   "image": "https://cdn.mos.cms.futurecdn.net/Z7W5CumL4EstrmrrKnNZYV-1920-80.jpg",
+   "ts": 1796690480.7999835,
+   "msg": 1176
+  },
+  "aa778c76482b": {
+   "url": "https://www.polygon.com/gta-6-capri-rich-boomers/",
+   "source": "Polygon",
+   "title": "GTA 6’s Capri Is a Perfect Parody of Snooty Boomer Enclaves",
+   "summary": "GTA 6’s fanciest small town, Capri, located on the west coast of Leonida, is indulgent, infuriating, and enviable at once.",
+   "content": "Have you ever ventured into a store and instantly realized you’ve made a huge, tiny mistake? A quick scan of the space reveals everything is both wildly unappealing and wildly overpriced. A bored staffer senses your disinterest and, rightly or wrongly, assumes you can’t afford anything. “Can I help you?” they ask. There aren’t any other customers. You do an obligatory lap of the space, feigning interest to avoid being disrespectful. They are unburdened by these anchors. “Looking for anything in particular ?” they ask seconds later, in a tone that’s polite but could not possibly be interpreted as nice. Feeling like a mouse that’s been shooed away with a big broom, you leave soon after. I’ve experienced this weirdo nonsense in real life, but I’ve never experienced it in a video game until Grand Theft Auto 6 .",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/5737a600-a42c-4ebf-9a2f-e3b4a9ab4d61.png",
+   "ts": 1796690482.4933507,
+   "msg": 1177
   }
  },
- "updated_at": "2026-12-07T23:56:30Z"
+ "updated_at": "2026-12-08T00:45:18Z"
 }
