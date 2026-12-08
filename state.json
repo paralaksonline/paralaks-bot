@@ -1,7 +1,6 @@
 {
  "telegram_offset": 990434161,
  "seen": {
-  "5028f60e2877": 1795543648.2604277,
   "e8a0f7a7fb0f": 1795547028.9669185,
   "2717bbe0c3d8": 1795547028.9669185,
   "6c3e26471ce0": 1795547028.9669185,
@@ -1375,7 +1374,19 @@
   "dad4883a4695": 1796751425.3743873,
   "6d7f8dca645e": 1796751426.961156,
   "2c7260dfe625": 1796751428.6231055,
-  "ef0ba75e8bb5": 1796751428.6231902
+  "ef0ba75e8bb5": 1796751428.6231902,
+  "ac8adb09b6d2": 1796754381.6334465,
+  "b68921920a9e": 1796754381.6334465,
+  "705348fd62cf": 1796754519.044009,
+  "b8a6dfc1cf8e": 1796754519.0440388,
+  "8a88aa79f472": 1796754520.6224263,
+  "c1fca686e6ba": 1796754520.6225035,
+  "2682df0df7d6": 1796754522.1734176,
+  "47611289b42e": 1796754522.173482,
+  "2c58d1ed0e6d": 1796754523.8370783,
+  "ecf9211684d3": 1796754523.8371403,
+  "3ee461fbff7b": 1796754812.0585246,
+  "128d7eb9f4ae": 1796754813.6141531
  },
  "sent": [
   {
@@ -7254,69 +7265,63 @@
    "game": "Roblox",
    "event": "riot games brings league of legends and tft to roblox",
    "msg": 1233
+  },
+  {
+   "id": "b8a6dfc1cf8e",
+   "ts": 1796754519.422284,
+   "source": "Polygon",
+   "title": "All Neighbors and favorite gifts in Petit Planet",
+   "game": "Petit Planet",
+   "event": "petit planet neighbors favorite gifts guide",
+   "msg": 1234
+  },
+  {
+   "id": "c1fca686e6ba",
+   "ts": 1796754520.9732976,
+   "source": "GamesRadar",
+   "title": "Quote of the Day by Skyrim and Fallout veteran Bruce Nesmith: \"No a**holes\"",
+   "game": "",
+   "event": "bruce nesmith reflects on bethesda studio culture",
+   "msg": 1235
+  },
+  {
+   "id": "47611289b42e",
+   "ts": 1796754522.636963,
+   "source": "Insider Gaming",
+   "title": "Xbox Brings GTA 6 to Samsung Smart TVs Without a Console",
+   "game": "Grand Theft Auto VI",
+   "event": "gta 6 xbox cloud gaming samsung tv",
+   "msg": 1236
+  },
+  {
+   "id": "ecf9211684d3",
+   "ts": 1796754524.2819247,
+   "source": "Insider Gaming",
+   "title": "All Character Deaths in GTA 6—Every Death Scene",
+   "game": "Grand Theft Auto VI",
+   "event": "gta 6 all character deaths guide",
+   "msg": 1237
+  },
+  {
+   "id": "3ee461fbff7b",
+   "ts": 1796754812.4140046,
+   "source": "GamesRadar",
+   "title": "PlayStation devs have till December 2027 to make their final physical games, according to new report",
+   "game": "",
+   "event": "playstation physical games deadline december 2027 report",
+   "msg": 1238
+  },
+  {
+   "id": "128d7eb9f4ae",
+   "ts": 1796754813.963975,
+   "source": "Polygon",
+   "title": "All pool table fragment locations in Subnautica 2",
+   "game": "Subnautica 2",
+   "event": "subnautica 2 pool table fragment locations guide",
+   "msg": 1239
   }
  ],
  "pending": {
-  "3c243215635d": {
-   "url": "https://www.gematsu.com/2026/12/akiba-lost-now-available-for-xbox-series-xbox-one",
-   "source": "Gematsu",
-   "title": "AKIBA LOST now available for Xbox Series, Xbox One",
-   "summary": "Long-form live-actin game AKIBA LOST is now available for Xbox Series, Xbox One, and PC …",
-   "content": "Long-form live-actin game AKIBA LOST is now available for Xbox Series, Xbox One, and PC … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/AKIBA-LOST-Xbox_12-02-26.jpg",
-   "ts": 1796230307.3188882,
-   "msg": 883
-  },
-  "58bf21a9226d": {
-   "url": "https://www.videogameschronicle.com/news/ea-sports-fc-is-marking-late-footballer-diogo-jotas-return-to-ultimate-team-by-giving-every-player-his-hero-card-for-free/",
-   "source": "VGC",
-   "title": "EA Sports FC is marking late footballer Diogo Jota’s return to Ultimate Team by giving every player his Hero card for free",
-   "summary": "The Liverpool and Portugal star is returning to the game to celebrate his birthday",
-   "content": "The Liverpool and Portugal star is returning to the game to celebrate his birthday… Source",
-   "image": "https://www.videogameschronicle.com/files/2026/12/diogo-jota-ea-fc.jpg",
-   "ts": 1796230308.8538592,
-   "msg": 884
-  },
-  "b698d8133135": {
-   "url": "https://www.polygon.com/petit-planet-release-time-est-pst/",
-   "source": "Polygon",
-   "title": "What time does Petit Planet release in your time zone?",
-   "summary": "Petit Planet's release times mean you can play a bit earlier than the Dec. 4 launch date depending on your time zone",
-   "content": "Petit Planet 's release time is rolling up fast, as Genshin Impact -maker Hoyoverse prepares to launch its first cozy life-sim. It's a very Animal Crossing-adjacent game with shades of other cozy hits , with a big focus on letting you figure out how you want to spend each day and make the game your own. Hoyoverse set Dec. 4 as Petit Planet 's release date, but the official release time means you can get started the night before, depending on your time zone.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/petit-planet-release-time.jpg",
-   "ts": 1796230310.4390192,
-   "msg": 885
-  },
-  "a7ba6f88bd19": {
-   "url": "https://www.eurogamer.net/horses-controversy-steam-epic-anniversary-edition",
-   "source": "Eurogamer",
-   "title": "A year after its ban from Steam and Epic, controversial farmyard horror Horses is back with an Anniversary Edition",
-   "summary": "Subversive horror game Horses, which found itself embroiled in controversy last year when both Steam and Epic refused to sell it on their stores, celebrates its first birthday this week. And to mark the occasion, developer and publisher Santa Ragione - which also released the acclaimed likes of Saturnalia and Mediterranea Inferno - has created a new Anniversary Edition featuring a wealth of behind-the-scenes material in partnership with GOG. Read more",
-   "content": "",
-   "image": "https://assetsio.gnwcdn.com/horses-review-header.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "ts": 1796230311.9908936,
-   "msg": 886
-  },
-  "20981f7665e6": {
-   "url": "https://www.polygon.com/pokemon-tcg-pocket-legend-of-the-silver-ocean-lugia-update/",
-   "source": "Polygon",
-   "title": "Pokémon TCG Pocket’s New Set Officially Reveals Return of Beloved Legendary",
-   "summary": "Pokémon TCG Pocket's new set, Legends of the Silver Ocean, has been officially revealed, and it’s out in two weeks.",
-   "content": "Just a day after Pokémon TCG Pocket ' s next set was accidentally leaked early through its official YouTube channel, the game’s next big update has been officially revealed. The Legend of the Silver Ocean set will launch on Dec. 15, at 8 p.m. EST, and centers on the Gen 2 Legendary bird Lugia.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/lugia-tcg-pocket-c-set-2-screengrab.jpg",
-   "ts": 1796230313.5650222,
-   "msg": 887
-  },
-  "3138fff21682": {
-   "url": "https://www.polygon.com/fields-of-mistria-romance-options-cozy-farming-rpg/",
-   "source": "Polygon",
-   "title": "Forget Stardew Valley, This Magical Farming RPG Has 12 Romance Options and a Town Full of Secrets",
-   "summary": "Fields of Mistria packs 12 romance options, a magic-fueled mystery, and one suspicious trapdoor into a cozy farming RPG",
-   "content": "I started Fields of Mistria convinced I'd romance Juniper. She’s perfect — by which I mean, she’s a bathhouse owner slash sorceress whose love language is being kinda mean to you while being the gatekeeper to stamina-refilling baths. I could so easily picture our lives together: Juniper brewing her concoctions, her dog snoozing on the tile, me arriving with random herbs for her to critique. But then I met Valen. This quiet, capable doctor with short lilac hair scolds you for overworking and cares for you with weary warmth. Her clinic has a tea set (charming!) and a trapdoor in the corner (less charming!). I refuse to open it. If Valen has Bluebeard-esque secrets to hide, I don’t care. The doctor and I are going to live happily in Mistria forever, no matter what’s in her basement.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/07/fields-of-mistria.png",
-   "ts": 1796230315.2688122,
-   "msg": 888
-  },
   "50d035208e12": {
    "url": "https://www.eurogamer.net/itch-festival-steam-next-fest-cancelled",
    "source": "Eurogamer",
@@ -10256,7 +10261,67 @@
    "image": null,
    "ts": 1796751429.2637746,
    "msg": 1233
+  },
+  "b8a6dfc1cf8e": {
+   "url": "https://www.polygon.com/petit-planet-all-neighbors-list-best-favorite-gifts/",
+   "source": "Polygon",
+   "title": "All Neighbors and favorite gifts in Petit Planet",
+   "summary": "Here's a list of all the recruitable Neighbors in Petit Planet, along with their favorite gifts to receive.",
+   "content": "To add life to your planet in Petit Planet , you'll want to recruit Neighbors to live there. Each Neighbor has a distinct personality and interests. If you want to grow your relationships with these characters, you'll need to bring them to your planet and shower them in their favorite gifts.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/petitplanet_2026-12-06_12-22-41.jpg",
+   "ts": 1796754519.4222946,
+   "msg": 1234
+  },
+  "c1fca686e6ba": {
+   "url": "https://www.gamesradar.com/games/rpg/quote-of-the-day-by-skyrim-and-fallout-veteran-bruce-nesmith-no-a-holes/",
+   "source": "GamesRadar",
+   "title": "Quote of the Day by Skyrim and Fallout veteran Bruce Nesmith: \"No a**holes\"",
+   "summary": "\"You needed to be able to say what you needed to say, politely, nicely, and people needed to be able to hear that\"",
+   "content": "null This is Quote of the Day, a daily column exclusive to GamesRadar+ members, highlighting the biggest talking points from major industry trends and our extensive magazine archive. How do you make an era-defining RPG like Fallout or Skyrim? The potential answers to that question are myriad, but according to veteran Bethesda game designer Bruce Nesmith, the studio owed a lot to a specific hiring and culture edict: \"No assholes.\" Speaking to The Examined Game, Nesmith - who served as lead designer on Skyrim in a career at Bethesda that spanned from Daggerfall right the way to Starfield - said that in that time, \"the corporate culture was one of [the studio's] defining aspects.\" A culture spanning multiple decades and hundreds of staff might have been tricky to define, but for Nesmith it appeared pretty easy: \"It was basically a 'no assholes' rule.\" What that actually meant was that feedback had to be clear, actionable, and well-received: \"You needed to be able to say what you needed to say, politely, nicely, and people needed to be able to hear that. And they could do that - I could take feedback from just about anybody, and the way that they posed that feedback was [in] a way that was meaningful.\" Maintaining that approach was a company-wide effort, but it was one that started at the top, with Todd Howard, who Nesmith says had \"an oversized impact on it.\" That meant that existing staff had to be good to each other, but it also affected who the studio chose to bring on board. \"One of the hiring principles that Todd pushed really hard on is he wanted someone who felt like they'd fit into the culture. There were cases where we turned down people who we felt like they were extremely talented, but who didn't fit that culture. Because it was important - you can get someone who's a brilliant game designer, but if all they do is cause problems in how they interact with everyone else, you're not getting the benefit of that brilliance. They're actually causing you more problem than they are contributing benefit.\" It's a tale as old as time, and one that's not unique to Bethesda, or even the game industry. Bring in a brilliant asshole and you'll be dealing with the fallout (no pun intended) of their interactions with the other members of your team just as often as they're doing the work you're paying them for. Perhaps it shrinks the hiring pool, but when you've made Fallout 3, Oblivion, and Skyrim, I imagine you probably have so many people clamoring to work with you that it doesn't really matter all that much.",
+   "image": "https://cdn.mos.cms.futurecdn.net/oEE4LpPuhwsbhWt5Fty8aa-1920-80.jpg",
+   "ts": 1796754520.9733024,
+   "msg": 1235
+  },
+  "47611289b42e": {
+   "url": "https://insider-gaming.com/gta-6-samsung-smart-tvs-xbox-cloud-gaming/",
+   "source": "Insider Gaming",
+   "title": "Xbox Brings GTA 6 to Samsung Smart TVs Without a Console",
+   "summary": "GTA 6 is now playable on supported Samsung Smart TVs through Xbox Cloud Gaming, giving players another way to experience Rockstar's blockbuster The post Xbox Brings GTA 6 to Samsung Smart TVs Without a Console appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1796754522.6369665,
+   "msg": 1236
+  },
+  "ecf9211684d3": {
+   "url": "https://insider-gaming.com/major-character-deaths-gta-6/",
+   "source": "Insider Gaming",
+   "title": "All Character Deaths in GTA 6—Every Death Scene",
+   "summary": "Rockstar Games isn't afraid to bring down the curtain on major characters in its games, so here's every key death in GTA 6. The post All Character Deaths in GTA 6—Every Death Scene appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1796754524.2819297,
+   "msg": 1237
+  },
+  "3ee461fbff7b": {
+   "url": "https://www.gamesradar.com/games/playstation-devs-have-until-december-2027-to-make-their-final-physical-games-according-to-new-report/",
+   "source": "GamesRadar",
+   "title": "PlayStation devs have till December 2027 to make their final physical games, according to new report",
+   "summary": "We have a date to put on the gravestone of PlayStation discs",
+   "content": "null Sony has apparently given devs their final cutoff for PlayStation discs. According to a new report, publisher orders for physical PlayStation games will end December 1, 2027. After that point, any new releases on PlayStation platforms will be digital-only, making good on the threat that Sony made about ending physical games earlier this year . Reports on the December 1 cutoff began to emerge from community watchdogs like Does it play? on Bluesky earlier today, and now a new report from Stephen Totilo of Game File offers some additional details. While the deadline is December 1, the people at Sony \"strongly recommend\" getting game code and art approved for new releases by November 22, according to the report. Either way, the cutoff is a publisher-facing one – some new disc games may be released into 2028, as long as developers have their games ready to go by December 1. This is the end for new physical releases on PS5 and PS4, but publishers can apparently re-order discs for games that have already been released physically even after the cutoff. Sony also seemingly has plans for \"physical\" game releases without discs, though whether that's a GTA 6-style code-in-a-box or some other solution is currently unclear. While some figures in the industry have noted that PlayStation is \"hearing the feedback from customers\" on discs , it seems that feedback wasn't enough to get the publisher to change course. Certainly, the digital-only release of GTA 6 generating billions might make the idea of hanging onto physical games seem ludicrous from a business perspective – especially when the bean counters consider the death of the used market and the possibility of selling GTA 6 at $80 effectively forever. GTA 6 didn't need a disc to be the best-selling physical game of the year, and the biggest US release since Zelda: Tears of the Kingdom",
+   "image": "https://cdn.mos.cms.futurecdn.net/iNipzX2RDFsdYhFLAA7SiY-1920-80.jpg",
+   "ts": 1796754812.4140084,
+   "msg": 1238
+  },
+  "128d7eb9f4ae": {
+   "url": "https://www.polygon.com/subnautica-2-pool-table-locations-fragments-blueprint/",
+   "source": "Polygon",
+   "title": "All pool table fragment locations in Subnautica 2",
+   "summary": "Here's where to find the three pool table blueprint fragments in Subnautica 2",
+   "content": "Crafting a pool table in Subnautica 2 is the best way to liven up your deep-sea home. It may not be particularly useful, especially since the pool table doesn't feature a mini-game, but it'll look lovely. As usual, you must unlock the crafting recipe first.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/subnautica-2-pool-table-locations-1.jpg",
+   "ts": 1796754813.9639785,
+   "msg": 1239
   }
  },
- "updated_at": "2026-12-08T17:41:05Z"
+ "updated_at": "2026-12-08T18:37:29Z"
 }
