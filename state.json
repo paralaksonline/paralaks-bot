@@ -1307,7 +1307,8 @@
   "a7a0c1f463cb": 1796699068.2616384,
   "11840b94164f": 1796699070.0749235,
   "6bef66cf2f56": 1796702980.4647481,
-  "8ab5bc07565a": 1796702981.9889097
+  "8ab5bc07565a": 1796702981.9889097,
+  "88b35cb14ddb": 1796710757.1257296
  },
  "sent": [
   {
@@ -6970,19 +6971,18 @@
    "game": "Onimusha: Way of the Sword",
    "event": "onimusha way of the sword sales top two million",
    "msg": 1185
+  },
+  {
+   "id": "88b35cb14ddb",
+   "ts": 1796710757.5737247,
+   "source": "Gematsu",
+   "title": "Back 4 Blood 2 Closed Beta Test appears on SteamDB",
+   "game": "Back 4 Blood 2",
+   "event": "back 4 blood 2 closed beta test listed on steamdb",
+   "msg": 1186
   }
  ],
  "pending": {
-  "d92bb4dfc360": {
-   "url": "https://www.gematsu.com/2026/12/lufia-i-ii-the-sinistrals-saga-launches-april-22-2027",
-   "source": "Gematsu",
-   "title": "Lufia I & II: The Sinistrals Saga launches April 22, 2027",
-   "summary": "Lufia I & II: The Sinistrals Saga will launch for PlayStation 5, Switch 2, Switch, …",
-   "content": "Lufia I & II: The Sinistrals Saga will launch for PlayStation 5, Switch 2, Switch… Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Lufia-1-2-Date_12-01-26.jpg",
-   "ts": 1796140584.7843187,
-   "msg": 835
-  },
   "c92b78490a7d": {
    "url": "https://www.eurogamer.net/gta-6-first-person-glitch-take-two",
    "source": "Eurogamer",
@@ -9972,7 +9972,17 @@
    "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Onimusha-WotS_12-07-26.jpg",
    "ts": 1796702982.3082435,
    "msg": 1185
+  },
+  "88b35cb14ddb": {
+   "url": "https://www.gematsu.com/2026/12/back-4-blood-2-closed-beta-test-appears-on-steamdb",
+   "source": "Gematsu",
+   "title": "Back 4 Blood 2 Closed Beta Test appears on SteamDB",
+   "summary": "A SteamDB page for a “Back 4 Blood 2 Closed Beta Test” has been registered. …",
+   "content": "A SteamDB page for a “Back 4 Blood 2 Closed Beta Test” has been registered. Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/B4B2-CBT-Listing_12-08-26.jpg",
+   "ts": 1796710757.573736,
+   "msg": 1186
   }
  },
- "updated_at": "2026-12-08T05:18:54Z"
+ "updated_at": "2026-12-08T06:23:13Z"
 }
