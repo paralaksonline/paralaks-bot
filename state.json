@@ -1,11 +1,6 @@
 {
  "telegram_offset": 990434161,
  "seen": {
-  "5b62c2d73c94": 1795550760.9896524,
-  "2c1d5547b0af": 1795550760.9896524,
-  "b46dedd8a05e": 1795550810.073734,
-  "89991132dfb2": 1795550811.6201375,
-  "ca5446bf311a": 1795550813.1754477,
   "6699b4753a40": 1795553871.310385,
   "c77d02ebbf8b": 1795553871.3104184,
   "100eff5912ed": 1795553872.8868492,
@@ -1392,27 +1387,21 @@
   "afd462285114": 1796758505.98373,
   "40a91c08082a": 1796758507.9356294,
   "495ac526cc4f": 1796758509.6977332,
-  "bb030d25c28a": 1796758511.4166543
+  "bb030d25c28a": 1796758511.4166543,
+  "629c29b5cf44": 1796761742.323819,
+  "42c2ce888dc2": 1796761742.323819,
+  "784ef8a00566": 1796761742.323819,
+  "6a7f9a6d0e1c": 1796761742.323819,
+  "b529fbd992a8": 1796761751.365235,
+  "d54adbcc96fd": 1796761751.365264,
+  "e1c56802476e": 1796761751.3652716,
+  "7128c47a0116": 1796761753.0755856,
+  "6647fec477e1": 1796761754.9315803,
+  "c7df633305ed": 1796761754.9316478,
+  "e0cec8e7d3b2": 1796761756.6668355,
+  "82014a6ec4c2": 1796761758.522686
  },
  "sent": [
-  {
-   "id": "b46dedd8a05e",
-   "ts": 1795550810.4200406,
-   "source": "Polygon",
-   "title": "GTA 6 Data Reveals Only 40% of Players Have Cleared Chapter 2",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 players chapter 2 achievement data",
-   "msg": 524
-  },
-  {
-   "id": "89991132dfb2",
-   "ts": 1795550811.9753296,
-   "source": "Polygon",
-   "title": "The One Thing to Know About Jason and Lucia Before You Play Too Much GTA 6",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 jason lucia character details",
-   "msg": 525
-  },
   {
    "id": "c77d02ebbf8b",
    "ts": 1795553871.6867337,
@@ -7316,49 +7305,45 @@
    "game": "",
    "event": "sony patents feature to play streamer gameplay moments",
    "msg": 1248
+  },
+  {
+   "id": "e1c56802476e",
+   "ts": 1796761751.8754945,
+   "source": "Gematsu",
+   "title": "Camouflaj returns as independent studio",
+   "game": "",
+   "event": "camouflaj becomes independent studio",
+   "msg": 1249
+  },
+  {
+   "id": "7128c47a0116",
+   "ts": 1796761753.7314818,
+   "source": "Gematsu",
+   "title": "PAYDAY: Aces High coming to PS VR2 in early 2027",
+   "game": "PAYDAY: Aces High",
+   "event": "payday aces high ps vr2 release date window",
+   "msg": 1250
+  },
+  {
+   "id": "c7df633305ed",
+   "ts": 1796761755.4667203,
+   "source": "Gematsu",
+   "title": "FlatOut 4: Total Insanity VR for PS VR2 launches December 15",
+   "game": "FlatOut 4: Total Insanity VR",
+   "event": "flatout 4 total insanity vr ps vr2 release date",
+   "msg": 1251
+  },
+  {
+   "id": "e0cec8e7d3b2",
+   "ts": 1796761757.3225725,
+   "source": "Insider Gaming",
+   "title": "LoL Patch 26.24: Huge List of Buffs and Nerfs in Final Patch Notes of 2026",
+   "game": "League of Legends",
+   "event": "league of legends patch 26 24 released",
+   "msg": 1252
   }
  ],
  "pending": {
-  "55d148e9bd28": {
-   "url": "https://www.ign.com/articles/ea-sets-up-iron-man-game-reveal-with-trailer-teaser-first-look-image",
-   "source": "IGN",
-   "title": "EA Sets Up Iron Man Game Reveal With Trailer Teaser, First Look Image",
-   "summary": "EA has released the first teaser video for Marvel’s Iron Man and confirmed plans to release its debut trailer this week.",
-   "content": "EA has released the first teaser video for Marvel’s Iron Man and confirmed plans to release its debut trailer this week. The teaser, below, shows Tony Stark suiting up as Iron Man in what amounts to a brief look at the in-game character model. The trailer is set for 8am PT / 11am PT / 4pm UK time tomorrow, December 3. Armor up. Power on. See you tomorrow. https://t.co/dvjyel3juQ — Marvel's Iron Man (@ironmangame) December 2, 2026 Gameplay had leaked online in August , but this will be our first official look at Iron Man since the game was announced four years ago, in 2022. In 2024, EA insisted the Iron Man game was still in the works after adding developer Motive to the list of owned studios working on the Battlefield franchise. The Iron Man game was announced in September 2022 as \"an all-new single-player, action-adventure\" and the first of three Marvel video games coming from EA. Then, in October 2023, Motive confirmed it was developing Iron Man using Unreal Engine 5. At the time, Iron Man was said to be Motive’s focus after its well-received Dead Space Remake came out earlier that year. \"We're still early in pre-production and taking our time to make sure we set the best possible foundation for development\" EA Motive said at the time. \"But already, we’re finding so many opportunities to explore story, design and gameplay with Iron Man, and it’s exciting to see the fantasy start coming alive.\" However, in February 2024, EA announced plans to lay off around 670 workers , cancel or close various games, and move away from future licensed intellectual property. EA would later cancel its planned Black Panther game and shut down developer Cliffhanger Games .",
-   "image": "https://assets-prd.ignimgs.com/2026/12/02/iron-man-1796229948938.jpg",
-   "ts": 1796244740.3082888,
-   "msg": 898
-  },
-  "da4dfdf8c2d2": {
-   "url": "https://www.ign.com/articles/wow-forever-december-1-hotfix-is-showing-the-cracks-in-blizzards-reboot",
-   "source": "IGN",
-   "title": "WoW Forever December 1 Hotfix Is Showing the Cracks in Blizzard's Reboot",
-   "summary": "Now that WoW Forever has been around for about a month, with raids poised to open in the next week, Blizzard continues to update the game, trying to dial everything in to the dev team's vision of what the game should be long-term. But, for the community, it seems like these updates are showing cracks in Forever's design.",
-   "content": "Now that WoW Forever has been around for about a month, with raids poised to open in the next week, Blizzard continues to update the game to match developers' long-term vision. But for the community, it seems like these updates are showing cracks in Forever's design. The latest hotfix came out last night, and the biggest change was to how the Stamina stat works. For the uninitiated, Stamina is a stat found on gear, and the more of it you have, the higher your health pool is. Yesterday's hotfix changed it so that for every one point of Stamina, you gain 15 health, compared to 10 health per point previously. In the developer's note for this change, community manager Kaivax says that the change should mean the health of the \"typical leveling character\" will be buffed by around 25%, varying by class and gear. Right off the bat, that seems like a pretty strong buff to make players a little tankier, but Blizzard also changed the amount of damage that enemies do at the same time. In high-level dungeons, damage done by enemies was increased by 10%. That's not terrible on its own — mostly tanks are taking hits from dungeon enemies — and those are the classes that are stacking Stamina. But out in the open world, enemies got an even bigger damage buff. Damage done by \"all outdoor world enemies\" was increased by 20%. For classes that naturally get a lot of stamina on their gear, this damage buff doesn't really affect them, but there are some classes — particularly casters — that were already getting demolished by enemies out in the open world, and this change is going to make it even worse. It's not surprising, then, that there's a ton of backlash for this latest update. On the ClassicWoW subreddit, there are multiple threads complaining not only about this latest hotfix, but Blizzard's strategy for updating the game since launch. One thread is titled \" WoW Forever was rushed out, and now the hotfixes feel rushed too, \" and another, posted an hour later simply, says, \" Blizzard couldn't make it one month without the community losing faith in their decision making. \" Over on the WoW forums, it seems like healers especially are feeling the pain. Player Thesco posted , saying, \"Mobs are doing 20% more damage now, and healing stayed the same. Healers leveling on their own, which is probably 70% of the process even if you’re doing every dungeon, already had a huge issue – to the point that everyone was complaining about a healing shortage. Now it just got that much more difficult. A huge problem, even worse. A lot more people are going to give up on healing, leveling as a healer, and learning to heal in the process. Is the point to tell the playerbase to give up on lower level dungeons in the leveling process completely? Have everyone roll a dps spec and hopfully learn to heal when they get every skill at once instead of organically like it always has been?\" This hotfix was just the latest blow to healers trying to level up. In previous updates, Blizzard completely changed the way dungeon experience is earned in dungeons in the hopes of punishing boosting groups. But a bystander to that change was the dungeons themselves, which now reward so little experience that a lot of players don't really see the point of running through them. I've been a healer main in retail for nearly 20 years, and this alone is why I'm wary of leveling a healer in Forever. It's not just healers complaining on the WoW forums, though. In another thread about the 20% world mob buff, a slew of players are sounding off about the change. One player, Hugjob posted, saying, \"This is just amateur hour at Blizz. They are just throwing crap against the wall. There is no vision, no plan. They don’t even understand the game. We’re paying to play Beta Part 2, the Betamaxing.\" Meanwhile, Ashefire sees the actual problems with the change, saying, \"Yeah, what people wont see and have to have explained to them is, 'Yeah, we got more HP so in a 1v1 with a mob situation its even, but VS,",
-   "image": "https://assets-prd.ignimgs.com/2026/11/05/rulesetsthumb-1793902309981.png",
-   "ts": 1796244742.4933324,
-   "msg": 899
-  },
-  "a1e241937aa8": {
-   "url": "https://www.polygon.com/gta-6-birdwatchers-birding/",
-   "source": "Polygon",
-   "title": "Forget Crimes, GTA 6 Players Are Spending Hours on Its Most Peaceful Activity",
-   "summary": "GTA 6 may be spectacular and violent, but the game's intricately detailed wildlife has attracted hobbyists who are anything but: birdwatchers.",
-   "content": "It is no overstatement to compare Grand Theft Auto 6 to a cathedral: it's a monument to human skill and ingenuity, the product of thousands of people working toward a common goal over many years. Everywhere you look in Leonida, you'll find evidence of someone who cared very, very much about getting some small detail just right. That level of craftsmanship is a major reason why this flashy, violent game has become so popular among fans of a famously gentle hobby: birdwatching. GTA 6 features 60 bird species alone, among more than 170 types of animals that appear in the game.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta-6-flamingos-grasslands.webp",
-   "ts": 1796244744.134793,
-   "msg": 900
-  },
-  "fdbe7f3b4012": {
-   "url": "https://www.ign.com/articles/gta-6-is-the-best-selling-physical-game-of-2026-in-the-united-states-despite-not-having-a-disc",
-   "source": "IGN",
-   "title": "GTA 6 Is the Best-Selling Physical Game of 2026 in the United States, Despite Not Having a Disc",
-   "summary": "GTA 6 is already the best-selling physical game of the year in the United States, even though it doesn't have a disc.",
-   "content": "GTA 6 is already the best-selling physical game of the year in the United States, even though it doesn't have a disc. GTA 6 is one of the biggest games of all time, as shown by its record-breaking launch that raked in nearly $4 billion in a single day . Although it has a ways to go before it has a chance of becoming the best-selling game in history, its release was an unprecedented pop culture event that was impossible to ignore. Still, despite all its hype and success, Rockstar made some controversial decisions with it latest title ahead of launch. Over the summer, the studio confirmed that it would not offer a disc for GTA 6, with physical copies merely including a code in a box. This understandably upset fans who wanted to own a copy of one of the most significant video game releases in history, rather than being granted use of a digital license. Still, despite all of the hooplah about this decision, it was a massive success; Circana's Matt Piscatella reported that after just one week, GTA 6 became the best-selling physical release in 2026 in the United States. It's the USA's biggest physical launch in units and dollars since The Legend of Zelda: Tears of the Kingdom in 2023. Although it's no surprise that GTA 6 is a massive success in general, this specific stat is a bit surprising. The Legend of Zelda: Ocarina of Time's physical release had a massive turnout, partially thanks to midnight launches. The game sold over a million physical copies in its first week, and 5.2 million units were sold in total within the first four days , suggesting roughly 20% of people who bought the game got a hard copy. This means GTA 6 sold more than 1 million physical copies, though the exact figure hasn't yet been revealed. Of course, GTA 6 reached audiences that aren't totally in the loop on gaming news. It's entirely possible that some people bought it without realizing it didn't include a disc. Some fans are still holding out hope that there will be a proper physical version of GTA 6 later down the line, which Take-Two itself hasn't ruled out . CEO Strauss Zelnick noted that they're \"open minded,\" but ultimately had nothing to announce regarding a disc for the game. IGN also asked Zelnick about why they went with a digital-only release for GTA 6 earlier this summer. Zelnick noted that he believes discs \"don't really make sense for the consumer\" in an all-digital world. “In order to play video games, you need to be connected today,” Zelnick said. “So everyone's connected. So it's just a matter of the most efficient way to get the title into people's hands.” He also suggested that the game's commercial performance wouldn't suffer due to the lack of a disc, and it seems he was proven right. GTA 6 became the biggest game launch in the history of PlayStation , pulling in 39 million players in its first week. Rockstar has set a radically high bar for the entertainment industry, and it remains to be seen if anyone will be able to clear it. Just getting started in GTA 6 or wondering what to do next? Check out the Official Grand Theft Auto 6 guide right here on IGN. If you're still getting your bearings, discover GTA's new systems with the Beginner's Guide - 67 Tips and Tricks , or get all the details on the first chapters with the Chapter 1 Guide and Tips , Chapter 2 Guide and Tips , and Chapter 3 Guide and Tips . If you're already driving all around Leonida and want to know everything there is to find and do, see the Leonida interactive map .",
-   "image": "https://assets-prd.ignimgs.com/2026/12/02/hyjuyq-xsaars-a-1796233801799.jpeg",
-   "ts": 1796244745.8789787,
-   "msg": 901
-  },
   "df801e41470e": {
    "url": "https://www.gematsu.com/2026/12/xbox-announces-developer-updates-for-performance-shipping-and-testing",
    "source": "Gematsu",
@@ -10318,7 +10303,47 @@
    "image": null,
    "ts": 1796758512.0896256,
    "msg": 1248
+  },
+  "e1c56802476e": {
+   "url": "https://www.gematsu.com/2026/12/camouflaj-returns-as-independent-studio",
+   "source": "Gematsu",
+   "title": "Camouflaj returns as independent studio",
+   "summary": "Camouflaj, the studio behind Batman: Arkham Shadow and Marvel’s Iron Man VR, has split from …",
+   "content": "Camouflaj, the studio behind Batman: Arkham Shadow and Marvel’s Iron Man VR, has split from … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Camouflaj-Returns_12-08-26.jpg",
+   "ts": 1796761751.8755033,
+   "msg": 1249
+  },
+  "7128c47a0116": {
+   "url": "https://www.gematsu.com/2026/12/payday-aces-high-coming-to-ps-vr2-in-early-2027",
+   "source": "Gematsu",
+   "title": "PAYDAY: Aces High coming to PS VR2 in early 2027",
+   "summary": "Fast Travel Games will release a PlayStation VR2 version of virtual reality cooperative heist game …",
+   "content": "Fast Travel Games will release a PlayStation VR2 version of virtual reality cooperative heist game … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/PAYDAY-Aces-High-PSVR2_12-10-26.jpg",
+   "ts": 1796761753.7314856,
+   "msg": 1250
+  },
+  "c7df633305ed": {
+   "url": "https://www.gematsu.com/2026/12/flatout-4-total-insanity-vr-for-ps-vr2-launches-december-15",
+   "source": "Gematsu",
+   "title": "FlatOut 4: Total Insanity VR for PS VR2 launches December 15",
+   "summary": "Virtual reality off-road racing game FlatOut 4: Total Insanity VR will launch for PlayStation VR2 …",
+   "content": "Virtual reality off-road racing game FlatOut 4: Total Insanity VR will launch for PlayStation VR2 … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/FlatOut-4-VR_12-08-26.jpg",
+   "ts": 1796761755.466723,
+   "msg": 1251
+  },
+  "e0cec8e7d3b2": {
+   "url": "https://insider-gaming.com/lol-patch-26-24-champion-buffs-nerfs/",
+   "source": "Insider Gaming",
+   "title": "LoL Patch 26.24: Huge List of Buffs and Nerfs in Final Patch Notes of 2026",
+   "summary": "LoL Patch 26.24 has a total of 18 different champions getting either buffed or nerfed for the end of the 2026 League of Legends ranked season. The post LoL Patch 26.24: Huge List of Buffs and Nerfs in Final Patch Notes of 2026 appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1796761757.3225765,
+   "msg": 1252
   }
  },
- "updated_at": "2026-12-08T19:39:08Z"
+ "updated_at": "2026-12-08T20:33:13Z"
 }
