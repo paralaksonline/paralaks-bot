@@ -1,12 +1,6 @@
 {
  "telegram_offset": 990434161,
  "seen": {
-  "6699b4753a40": 1795553871.310385,
-  "c77d02ebbf8b": 1795553871.3104184,
-  "100eff5912ed": 1795553872.8868492,
-  "8e4e1d456db5": 1795553872.886937,
-  "d02cab844ee1": 1795553872.886966,
-  "71f0f740f4a7": 1795553872.8869727,
   "f22f3eff331b": 1795557000.0698104,
   "8d5470a0c1d8": 1795557019.1500738,
   "e4d2c860fc91": 1795560178.2497592,
@@ -1399,27 +1393,12 @@
   "6647fec477e1": 1796761754.9315803,
   "c7df633305ed": 1796761754.9316478,
   "e0cec8e7d3b2": 1796761756.6668355,
-  "82014a6ec4c2": 1796761758.522686
+  "82014a6ec4c2": 1796761758.522686,
+  "f422ba34681e": 1796764924.1451786,
+  "345053fdbc3e": 1796764943.5305514,
+  "4246e4dfae68": 1796764945.8387086
  },
  "sent": [
-  {
-   "id": "c77d02ebbf8b",
-   "ts": 1795553871.6867337,
-   "source": "IGN",
-   "title": "Over Half of GTA 6 Watch Time Came From Viewers Under 25 Years Old",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 watch time demographics under 25",
-   "msg": 532
-  },
-  {
-   "id": "71f0f740f4a7",
-   "ts": 1795553873.2458081,
-   "source": "Polygon",
-   "title": "GTA 6's Staggering Sales Still Might Never Catch GTA 5",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 sales vs gta 5 lifetime sales",
-   "msg": 533
-  },
   {
    "id": "8d5470a0c1d8",
    "ts": 1795557019.7697992,
@@ -7341,19 +7320,18 @@
    "game": "League of Legends",
    "event": "league of legends patch 26 24 released",
    "msg": 1252
+  },
+  {
+   "id": "345053fdbc3e",
+   "ts": 1796764944.6385717,
+   "source": "Insider Gaming",
+   "title": "Astrae Oratio Release Window Teased By Developers in New QA",
+   "game": "Astrae Oratio",
+   "event": "astrae oratio release window teased",
+   "msg": 1253
   }
  ],
  "pending": {
-  "df801e41470e": {
-   "url": "https://www.gematsu.com/2026/12/xbox-announces-developer-updates-for-performance-shipping-and-testing",
-   "source": "Gematsu",
-   "title": "Xbox announces developer updates for performance, shipping, and testing",
-   "summary": "Xbox has announced a series of developer updates focused on delivering tools for better performance, …",
-   "content": "Xbox has announced a series of developer updates focused on delivering tools for better performance… Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Xbox-Dev-Update_12-02-26.jpg",
-   "ts": 1796244747.5047777,
-   "msg": 902
-  },
   "526347b643e9": {
    "url": "https://www.polygon.com/2026-best-video-game-action/",
    "source": "Polygon",
@@ -10343,7 +10321,17 @@
    "image": null,
    "ts": 1796761757.3225765,
    "msg": 1252
+  },
+  "345053fdbc3e": {
+   "url": "https://insider-gaming.com/astrae-oratio-release-window-revealed-dev/",
+   "source": "Insider Gaming",
+   "title": "Astrae Oratio Release Window Teased By Developers in New QA",
+   "summary": "During a recent South Korean Q&A, Astrae Oratio's director suggested when the game will hit the market on mobile. The post Astrae Oratio Release Window Teased By Developers in New Q&A appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1796764944.638579,
+   "msg": 1253
   }
  },
- "updated_at": "2026-12-08T20:33:13Z"
+ "updated_at": "2026-12-08T21:26:21Z"
 }
