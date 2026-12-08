@@ -1,13 +1,6 @@
 {
  "telegram_offset": 990434161,
  "seen": {
-  "9ebae96c2b91": 1795517458.5132227,
-  "73635f50ed86": 1795517499.869669,
-  "8388ee38815d": 1795517501.533653,
-  "d04b353ea8e2": 1795517503.122359,
-  "d57343493e64": 1795517504.7136662,
-  "3b9973608985": 1795517504.7137697,
-  "71bd250dd032": 1795517506.3204074,
   "0dd5c284c48d": 1795520862.574964,
   "c482ac1a7e6b": 1795520941.2539308,
   "cefa0243066a": 1795520941.2539608,
@@ -1308,54 +1301,18 @@
   "064a7474b1c1": 1796724256.0586638,
   "e35ccec516ad": 1796724257.8071353,
   "8bfd066bf9b3": 1796724259.554831,
-  "05494bc35a43": 1796724259.5549076
+  "05494bc35a43": 1796724259.5549076,
+  "ddbc642c35bc": 1796727322.311082,
+  "cb7bafb6eb7c": 1796727322.311082,
+  "f4b677981a15": 1796727322.311082,
+  "51d8fa24a6fa": 1796727348.637816,
+  "e775ad3ceca6": 1796727348.6378567,
+  "123eaf69a866": 1796727348.63787,
+  "859edde398af": 1796727350.3874526,
+  "ae0fb26ec1b7": 1796727353.8081133,
+  "2bc9e6589063": 1796727353.8081782
  },
  "sent": [
-  {
-   "id": "73635f50ed86",
-   "ts": 1795517500.3335354,
-   "source": "Eurogamer",
-   "title": "Microsoft reportedly looked into killing paid multiplayer for next-gen Xbox Helix consoles",
-   "game": "",
-   "event": "microsoft xbox paid multiplayer removal next gen",
-   "msg": 494
-  },
-  {
-   "id": "8388ee38815d",
-   "ts": 1795517501.9222333,
-   "source": "Eurogamer",
-   "title": "Rockstar Games reveals 23 extra tracks in GTA 6's deluxe edition soundtrack, featuring Denzel Curry, HEALTH, and more",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 deluxe edition soundtrack tracks revealed",
-   "msg": 495
-  },
-  {
-   "id": "d04b353ea8e2",
-   "ts": 1795517503.513536,
-   "source": "Polygon",
-   "title": "GTA 6 is Officially the Biggest Launch in PlayStation History",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 biggest launch playstation history player stats",
-   "msg": 496
-  },
-  {
-   "id": "3b9973608985",
-   "ts": 1795517505.12029,
-   "source": "Polygon",
-   "title": "Scott Pilgrim Is Officially Coming to Fortnite",
-   "game": "Fortnite",
-   "event": "scott pilgrim comes to fortnite battle royale",
-   "msg": 497
-  },
-  {
-   "id": "71bd250dd032",
-   "ts": 1795517506.690245,
-   "source": "VGC",
-   "title": "Cyberpunk 2 creative director jokes that he’s cancelling the game after playing GTA 6",
-   "game": "",
-   "event": "cyberpunk director praises gta 6 artistic achievement",
-   "msg": 498
-  },
   {
    "id": "cefa0243066a",
    "ts": 1795520941.622341,
@@ -6962,29 +6919,27 @@
    "game": "Portal 2",
    "event": "portal 2 online co-op disabled in new update",
    "msg": 1188
+  },
+  {
+   "id": "123eaf69a866",
+   "ts": 1796727349.187301,
+   "source": "Insider Gaming",
+   "title": "VCT Outlines New Valorant Championship Points Structure",
+   "game": "Valorant",
+   "event": "vct 2027 championship points structure announced",
+   "msg": 1189
+  },
+  {
+   "id": "859edde398af",
+   "ts": 1796727352.6079845,
+   "source": "Insider Gaming",
+   "title": "ARC Raiders Update 2.9.0 Adds PvE Content with Minor Mention",
+   "game": "ARC Raiders",
+   "event": "arc raiders update 290 adds pve content",
+   "msg": 1190
   }
  ],
  "pending": {
-  "11801b47ace8": {
-   "url": "https://www.polygon.com/teamfight-tactics-tft-set-19-prismatic-tours-release-time/",
-   "source": "Polygon",
-   "title": "What time does TFT Set 19 release in your time zone?",
-   "summary": "TFT Set 19: \"Prismatic Tours\" is coming on Wed. Dec. 2, along with the return of a beloved mechanic. Here's what time you can play in your time zone.",
-   "content": "Teamfight Tactics Set 19 , also known as \" Prismatic Tours ,\" is going live on Wednesday, Dec. 2 with patch 19.1.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/c31535ee876aaaa636616f9144e49734b34fee82-1920x1080.webp",
-   "ts": 1796140641.8516896,
-   "msg": 838
-  },
-  "86513f387305": {
-   "url": "https://www.ign.com/articles/subnautica-2-tar-trek-is-its-biggest-update-yet-and-adds-several-new-biomes-and-a-very-scary-squid",
-   "source": "IGN",
-   "title": "Subnautica 2: Tar Trek Is its Biggest Update Yet and Adds Several New Biomes and a Very Scary Squid",
-   "summary": "After crafting a new depth module for the Tadpole that increased my safe dive depth to 800 meters, as opposed to the 450 meters of the previous version, I set to exploring the new Tar Delta region. This is always one of my favorite moments in a new Subnautica playthrough: imagining how much new stuff I can find now that I can explore so much deeper than before. And like the first game, Subnautica 2 doesn't disappoint with the wonders and dangers a few more fathoms hide.",
-   "content": "Key Preview Takeaways: A new tar-themed region expands the size of Subnautica 2's map significantly. Big story revelations reframe what we're doing on Proteus. The Collector Leviathan is one of the scariest creatures Unknown Worlds has ever devised. Subnautica 2 has always had big shoes to fill… or, fins I guess? Especially when it comes to the iconic and bone-chilling apex predators from the first game, like the Reaper leviathan. But in the 2.0 update for the Early Access version, entitled Tar Trek, I think we might have a new friend truly worthy of my thalassophobic nightmares. And coming along with him is a significant map expansion featuring some new areas that aren't quite like anything we've seen in this series before. Getting Sticky With It Let me be honest up-front here: I wasn't even going to play Subnautica 2 until it released out of Early Access so I could experience the whole story all at once. But it was so tempting that I did end up putting about six hours, mostly messing around and building stuff, into the original release. I mostly avoided following the story so as not to spoil myself. And that meant that jumping right into a pre-made save for Tar Trek was a little bit like reading the first 20 pages of a book, and then suddenly skipping to page 100. For that, and general spoiler reasons, I'm not going to talk too much about the story side of this update. But it's impossible to ignore that we're dealing with some massive alien megastructures this time around, like a colossal underwater power plant bigger than anything in the first game – except maybe the wreck of the Aurora. Guiding me down into the depths was a familiar set of breadcrumbs in the form of black boxes and audio memos left by the colonists who came before me. There is a pretty big and pretty dark plot reveal fairly shortly into this chapter that reframes what we're even doing on Proteus. Without saying exactly what it is, it did make me stop in my tracks and really think for a minute about where the story was headed. Subnautica 1 was all about escaping its watery planet. I have a feeling Subnautica 2 is going to be quite different. New Depths After crafting a new depth module for the Tadpole that increased my safe dive depth to 800 meters, as opposed to the 450 meters of the previous version, I set to exploring the new Tar Delta region. This is always one of my favorite moments in a new Subnautica playthrough: imagining how much new stuff I can find now that I can explore so much deeper than before. And like the first game, Subnautica 2 doesn't disappoint with the wonders and dangers a few more fathoms hide. The delta is made up of six subregions, characterized by rivers of sticky tar that flow along the sea floor and even create formations like waterfalls in some areas. It really feels distinct from anything we've seen in Subnautica previously. And, of course, it's populated by a whole host of new creatures and resources. There's a giant squid in the room I haven't addressed yet: the Collector Leviathan. Tar eels live beneath the grime itself and can spit tar at your submersible to temporarily blind you. Outside of the Tadpole, they can also simply eat you, as I discovered to my dismay. Unlike some of the smaller predators in earlier biomes who might take a little nibble and swim off, it only takes a couple chomps from the tar eel to send you back to the bioprinter. One area is populated by the dried-out remains of Great Jaws, which appear to be giant clam-like creatures. I haven't seen any living ones yet. But the fossilized specimens contain one of the two new resources needed to craft the next tier of gear and tech modules. I also found plans for something called a Resource Crusher in the vicinity, but I never actually built one to find out what it does. Bigger Problems Now, there's a giant squid in the room I haven't addressed yet: the Collector Leviathan. This huge, bioluminescent, squid-like creature patrols the whole Tar Delta region and e",
-   "image": "https://assets-prd.ignimgs.com/2026/11/30/subnautica2-1796074007451.jpg",
-   "ts": 1796147126.664495,
-   "msg": 839
-  },
   "2c58fdc69b96": {
    "url": "https://www.ign.com/articles/world-of-warcraft-gets-a-roguelite-game-mode-today",
    "source": "IGN",
@@ -9964,7 +9919,27 @@
    "image": "https://assetsio.gnwcdn.com/portal-2-header_CfZGr99.jpg?width=690&quality=85&format=jpg&auto=webp",
    "ts": 1796724258.354715,
    "msg": 1188
+  },
+  "123eaf69a866": {
+   "url": "https://insider-gaming.com/vct-outlines-new-valorant-championship-points-structure/",
+   "source": "Insider Gaming",
+   "title": "VCT Outlines New Valorant Championship Points Structure",
+   "summary": "The Valorant Champions Tour (VCT) has unveiled the Valorant Championship Points structure for the VCT 2027 season. The post VCT Outlines New Valorant Championship Points Structure appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1796727349.1873055,
+   "msg": 1189
+  },
+  "859edde398af": {
+   "url": "https://insider-gaming.com/arc-raiders-update-adds-pve-minor-mention/",
+   "source": "Insider Gaming",
+   "title": "ARC Raiders Update 2.9.0 Adds PvE Content with Minor Mention",
+   "summary": "ARC Raiders has finally received a PvE map condition in the latest update, but it's an afterthought at best from Embark Studios. The post ARC Raiders Update 2.9.0 Adds PvE Content with Minor Mention appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1796727352.6079888,
+   "msg": 1190
   }
  },
- "updated_at": "2026-12-08T10:08:14Z"
+ "updated_at": "2026-12-08T10:59:48Z"
 }
