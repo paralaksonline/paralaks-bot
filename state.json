@@ -1,21 +1,6 @@
 {
  "telegram_offset": 990434161,
  "seen": {
-  "e8a0f7a7fb0f": 1795547028.9669185,
-  "2717bbe0c3d8": 1795547028.9669185,
-  "6c3e26471ce0": 1795547028.9669185,
-  "9259c0358563": 1795547041.5216546,
-  "4e4fe0fa0977": 1795547043.1449387,
-  "d8fe3705a9c1": 1795547044.777642,
-  "cd4fc1e5571c": 1795547046.4084227,
-  "e5d983fc01c6": 1795547048.0383008,
-  "52532ec402cc": 1795547049.6738248,
-  "9ab409be4404": 1795547051.3184597,
-  "06789b213a90": 1795547051.3185236,
-  "a759d8af430b": 1795547287.6466994,
-  "96d3c2148c80": 1795547287.6467292,
-  "0f24ea27b621": 1795547289.3202877,
-  "de99d1837fbe": 1795547290.951603,
   "5b62c2d73c94": 1795550760.9896524,
   "2c1d5547b0af": 1795550760.9896524,
   "b46dedd8a05e": 1795550810.073734,
@@ -1386,99 +1371,30 @@
   "2c58d1ed0e6d": 1796754523.8370783,
   "ecf9211684d3": 1796754523.8371403,
   "3ee461fbff7b": 1796754812.0585246,
-  "128d7eb9f4ae": 1796754813.6141531
+  "128d7eb9f4ae": 1796754813.6141531,
+  "ae12de1dfb7d": 1796758310.2398906,
+  "757e05ccee5e": 1796758310.2398906,
+  "6b3ff755c9a8": 1796758310.2398906,
+  "49f7ade83fa1": 1796758310.2398906,
+  "d666831d05db": 1796758310.2398906,
+  "f0ac46d79694": 1796758351.869514,
+  "84d1181ff3ab": 1796758351.8695476,
+  "4498d87568fd": 1796758353.6340334,
+  "66bf01f83e8b": 1796758353.6341019,
+  "f4ca5fb7f460": 1796758355.3819733,
+  "e5c8111afdc4": 1796758357.100941,
+  "934b89b95c0f": 1796758358.840773,
+  "d182f032ce15": 1796758358.840836,
+  "26132a5b3a6d": 1796758504.1214674,
+  "aa1fec760630": 1796758504.1215065,
+  "f7b287bbd8af": 1796758504.1215193,
+  "064a80df04c2": 1796758505.9836652,
+  "afd462285114": 1796758505.98373,
+  "40a91c08082a": 1796758507.9356294,
+  "495ac526cc4f": 1796758509.6977332,
+  "bb030d25c28a": 1796758511.4166543
  },
  "sent": [
-  {
-   "id": "9259c0358563",
-   "ts": 1795547041.9448123,
-   "source": "IGN",
-   "title": "Should You Trust Halifax in GTA 6?",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 halifax mission choice guide",
-   "msg": 514
-  },
-  {
-   "id": "4e4fe0fa0977",
-   "ts": 1795547043.5775344,
-   "source": "VGC",
-   "title": "Official GTA 6 trading cards are coming next month",
-   "game": "Grand Theft Auto VI",
-   "event": "official gta 6 physical trading cards",
-   "msg": 515
-  },
-  {
-   "id": "d8fe3705a9c1",
-   "ts": 1795547045.2083066,
-   "source": "IGN",
-   "title": "Real Life Strip Club Says It's Had 'Hundreds of Inquiries' From GTA 6 Fans, as Pornhub Traffic Plummets",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 impact on real strip clubs",
-   "msg": 516
-  },
-  {
-   "id": "cd4fc1e5571c",
-   "ts": 1795547046.8381858,
-   "source": "Eurogamer",
-   "title": "GTA 6 launch knocked Call of Duty's daily players down 42 percent, Alinea estimates",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 launch drops call of duty players",
-   "msg": 517
-  },
-  {
-   "id": "e5d983fc01c6",
-   "ts": 1795547048.4737103,
-   "source": "Polygon",
-   "title": "GTA 6 Has Recaptured the Beautifully Borked Energy of Skyrim",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 bugs compared to skyrim",
-   "msg": 518
-  },
-  {
-   "id": "52532ec402cc",
-   "ts": 1795547050.1183453,
-   "source": "Gematsu",
-   "title": "The Wolf Among Us Remastered for Switch launches November 29",
-   "game": "The Wolf Among Us Remastered",
-   "event": "the wolf among us remastered switch release date",
-   "msg": 519
-  },
-  {
-   "id": "06789b213a90",
-   "ts": 1795547051.7693086,
-   "source": "Eurogamer",
-   "title": "You can expect a similar leap between The Witcher 3 and The Witcher 4 as there is between GTA 5 and GTA 6, CD Projekt Red says",
-   "game": "The Witcher 4",
-   "event": "cd projekt red witcher 4 gta 6 comparison",
-   "msg": 520
-  },
-  {
-   "id": "96d3c2148c80",
-   "ts": 1795547288.1201725,
-   "source": "Eurogamer",
-   "title": "The Steam Awards turn 10 with throwback categories and a Game of the Year Hall of Fame",
-   "game": "",
-   "event": "steam awards 2026 nominations open",
-   "msg": 521
-  },
-  {
-   "id": "0f24ea27b621",
-   "ts": 1795547289.7514882,
-   "source": "VGC",
-   "title": "CDPR has entered a marketing agreement with Sony for The Witcher 4",
-   "game": "The Witcher 4",
-   "event": "cd projekt red sony marketing agreement",
-   "msg": 522
-  },
-  {
-   "id": "de99d1837fbe",
-   "ts": 1795547291.4143662,
-   "source": "Gematsu",
-   "title": "Lords of the Fallen II launches in April 2027",
-   "game": "Lords of the Fallen II",
-   "event": "lords of the fallen 2 release date",
-   "msg": 523
-  },
   {
    "id": "b46dedd8a05e",
    "ts": 1795550810.4200406,
@@ -7319,99 +7235,90 @@
    "game": "Subnautica 2",
    "event": "subnautica 2 pool table fragment locations guide",
    "msg": 1239
+  },
+  {
+   "id": "84d1181ff3ab",
+   "ts": 1796758352.433882,
+   "source": "IGN",
+   "title": "Back 4 Blood 2 Closed Beta Leaks on SteamDB, Right Before The Game Awards",
+   "game": "Back 4 Blood 2",
+   "event": "back 4 blood 2 closed beta leaked on steamdb",
+   "msg": 1240
+  },
+  {
+   "id": "66bf01f83e8b",
+   "ts": 1796758354.1818428,
+   "source": "IGN",
+   "title": "One of the Weirdest Games of the Last Six Years Is Coming to Apple Arcade",
+   "game": "Bugsnax",
+   "event": "bugsnax apple arcade release date announced",
+   "msg": 1241
+  },
+  {
+   "id": "f4ca5fb7f460",
+   "ts": 1796758355.9007933,
+   "source": "IGN",
+   "title": "Metro 2039's Bilyash Is the Leader of a Children’s Underground Movement | IGN First",
+   "game": "Metro 2039",
+   "event": "metro 2039 character bilyash previewed",
+   "msg": 1242
+  },
+  {
+   "id": "e5c8111afdc4",
+   "ts": 1796758357.6406462,
+   "source": "Polygon",
+   "title": "Dungeons & Dragons Meets Stardew Valley In Brand-New Fantasy RPG",
+   "game": "Dungeons & Dragons: Long Rest Tavern",
+   "event": "dungeons and dragons long rest tavern announced",
+   "msg": 1243
+  },
+  {
+   "id": "f7b287bbd8af",
+   "ts": 1796758504.7835197,
+   "source": "Polygon",
+   "title": "GTA 6’s Biggest Secret Yet Is Tied to a Brand-New Song on Its Techno Station",
+   "game": "Grand Theft Auto VI",
+   "event": "gta 6 techno station secret message discovered",
+   "msg": 1244
+  },
+  {
+   "id": "afd462285114",
+   "ts": 1796758506.7354934,
+   "source": "Insider Gaming",
+   "title": "Marvel Rivals Season 11.5 Patch Notes—All Buffs & Nerfs",
+   "game": "Marvel Rivals",
+   "event": "marvel rivals season 11 5 patch notes released",
+   "msg": 1245
+  },
+  {
+   "id": "40a91c08082a",
+   "ts": 1796758508.4976144,
+   "source": "Gematsu",
+   "title": "Lumines Arise coming to Quest 3 on December 14",
+   "game": "Lumines Arise",
+   "event": "lumines arise launches quest 3 december 14",
+   "msg": 1246
+  },
+  {
+   "id": "495ac526cc4f",
+   "ts": 1796758510.2165346,
+   "source": "Gematsu",
+   "title": "METEORA: The Race Against Spacetime launches in spring 2027",
+   "game": "METEORA: The Race Against Spacetime",
+   "event": "meteora the race against spacetime spring 2027 release",
+   "msg": 1247
+  },
+  {
+   "id": "bb030d25c28a",
+   "ts": 1796758512.0896218,
+   "source": "Insider Gaming",
+   "title": "Sony Could Turn Iconic Streamer Moments Into Playable Game Experiences",
+   "game": "",
+   "event": "sony patents feature to play streamer gameplay moments",
+   "msg": 1248
   }
  ],
  "pending": {
-  "50d035208e12": {
-   "url": "https://www.eurogamer.net/itch-festival-steam-next-fest-cancelled",
-   "source": "Eurogamer",
-   "title": "As Valve cancels February Steam Next Fest, Itch.io rushes to plug the gap and announces a February games festival of its own",
-   "summary": "Indie-focused PC gaming platform Itch.io has sniffed an opportunity. A day or so after Valve announced it was cancelling February's Steam Next Fest - while it works out how to deal with increasingly overwhelming amounts of game submissions - Itch.io has announced a gaming festival of its own. Read more",
-   "content": "",
-   "image": "https://assetsio.gnwcdn.com/itch-steam-fest.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "ts": 1796230370.7547438,
-   "msg": 889
-  },
-  "9f7d545619de": {
-   "url": "https://www.gematsu.com/2026/12/marvels-iron-man-announced-for-ps5-xbox-series-and-pc",
-   "source": "Gematsu",
-   "title": "Marvel’s Iron Man announced for PS5, Xbox Series, and PC",
-   "summary": "Publisher Electronic Arts and developer Motive have officially announced Marvel’s Iron Man for PlayStation 5, …",
-   "content": "Publisher Electronic Arts and developer Motive have officially announced Marvel’s Iron Man for PlayStation 5… Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Marvel-Iron-Man-Ann_12-02-26.jpg",
-   "ts": 1796230372.283954,
-   "msg": 890
-  },
-  "60a7b1775aab": {
-   "url": "https://www.videogameschronicle.com/guide/gta-6-fresh-evidence-puzzle-solution/",
-   "source": "VGC",
-   "title": "GTA 6 Fresh Evidence Puzzle Solution: How to complete the puzzle in Fresh Evidence",
-   "summary": "What is the Fresh Evidence Puzzle Solution? This guide explains it",
-   "content": "What is the Fresh Evidence Puzzle Solution? This guide explains it… Source",
-   "image": "https://www.videogameschronicle.com/files/2026/12/gta-6-fresh-evidence-walkthrough-drequan-puzzle-x.jpg",
-   "ts": 1796230373.806098,
-   "msg": 891
-  },
-  "4b83bdd61eec": {
-   "url": "https://www.ign.com/articles/metro-2039-shows-off-18-minutes-of-exclusive-new-gameplay-ign-first",
-   "source": "IGN",
-   "title": "Metro 2039 Shows Off 18 Minutes of Exclusive New Gameplay – IGN First",
-   "summary": "Metro 2039 is the latest in the post-apocalyptic first-person shooter series from developer 4A Games. IGN is kicking off a month of exclusive IGN First coverage with this: an 18-minute gameplay video showcasing a work-in-progress beta build, with a friendly reminder that this doesn’t represent final quality. It’s captured on PC, and it's your first look at the user interface. And while it is 18 minutes, it is but a fraction of one level that can take 3-4 hours to complete, and it jumps to different locations to show the variety of gameplay. Finally, this footage removes most cutscenes and shortens a couple of others to avoid spoilers.",
-   "content": "Metro 2039 is the latest in the post-apocalyptic first-person shooter series from developer 4A Games. Today, IGN is kicking off a month of exclusive IGN First coverage with the video above: an 18-minute gameplay sequence showcasing a work-in-progress beta build, with a friendly reminder that this doesn’t represent final quality. It’s captured on PC, and it's your first look at the user interface. And while it is 18 minutes, it is but a fraction of one level that can take 3-4 hours to complete, and it jumps to different locations to show the variety of gameplay. Finally, this footage removes most cutscenes and shortens a couple of others to avoid spoilers. We'll have a lot more exclusive Metro 2039 coverage all December long, including an interview with Metro book series author Dmitry Glukhovsky, in-depth looks at the characters you'll interact with, more gameplay, an exclusive new preview, etc. In the meantime, you can check out our first hands-on preview from August, which, quite simply, left us extremely impressed. Metro 2039 will be released on February 4, 2027 for PC (via Steam and the Epic Games Store), PS5, and Xbox Series X|S.",
-   "image": "https://assets-prd.ignimgs.com/2026/12/01/ignfirst-metro2039-1-gameplay-blogroll-1796156455023.jpg",
-   "ts": 1796237204.0242856,
-   "msg": 892
-  },
-  "2eeb17d15c58": {
-   "url": "https://www.ign.com/articles/state-of-decay-3-new-publisher-and-early-access-launch-date-announced",
-   "source": "IGN",
-   "title": "State of Decay 3: New Publisher and Early Access Launch Date Announced",
-   "summary": "State of Decay 3, which was put into limbo earlier this year when developer Undead Labs was one of five studios that Microsoft parted ways with as part of its Xbox \"reset,\" has found a new publisher and locked-in an Early Access release date. While Undead Labs as a studio remains independent, State of Decay 3 will now be published by Secret Mode, the British publisher who released the very well-received Star Wars: Galactic Racer earlier this Fall. And it will launch into Steam Early Access and PC Gaming Preview on March 2, 2027.",
-   "content": "State of Decay 3, which was put into limbo earlier this year when developer Undead Labs was one of five studios that Microsoft parted ways with as part of its Xbox \" reset ,\" has found a new publisher and locked-in an Early Access release date. While Undead Labs as a studio remains independent , State of Decay 3 will now be published by Secret Mode, the British publisher who released the very well-received Star Wars: Galactic Racer earlier this fall. And it will launch into Steam Early Access and PC Gaming Preview on March 2, 2027. Undead Labs promises regular updates throughout Early Access on the road to the 1.0 launch, which has no public target date as of yet. And while Early Access will only be available on PC, the 1.0 launch will bring the 1-4 player co-op zombie survival sequel to PS5 and Xbox Series X|S as well. Check out the new trailer above and new screenshots in the gallery below. “State of Decay has always been about the people you choose to protect,” said Undead Labs studio head Philip Holt. “Every survivor has a name, a story and a reason to keep going, and for more than a decade our players have turned those stories into their own. That idea is how we make the game too. ‘Community is Survival’, in the Plague War, and in the studio. State of Decay 3 is the most ambitious game we have ever made, and Early Access means the community who know this series best get to help decide what it becomes.” On the publisher side, Secret Mode also gains publishing rights to State of Decay and State of Decay 2. We got our first hands-on time with State of Decay 3 back at Gamescom in August, and last month we visited Undead Labs in Seattle and talked to the team about its unexpected divorce from Xbox, surviving with its community, Xbox Game Pass, and more if you'd like to read that interview . And feel free to wishlist State of Decay 3 on Steam if you're interested.",
-   "image": "https://assets-prd.ignimgs.com/2026/11/18/sod3-2-1795038108424.jpg",
-   "ts": 1796237205.9665885,
-   "msg": 893
-  },
-  "ece697a38e9e": {
-   "url": "https://www.ign.com/articles/state-of-decay-3-devs-discuss-xbox-divorce-finding-a-new-publisher-and-surviving-with-their-community",
-   "source": "IGN",
-   "title": "State of Decay 3 Devs Discuss Xbox Divorce, Finding a New Publisher, and Surviving With Their Community",
-   "summary": "Last month I visited Undead Labs in Seattle to talk to studio leadership about a range of topics, from how they’re holding up in the wake of Microsoft spinning them out, what the period immediately after was like as they sought to find a new publisher for State of Decay 3, Xbox Game Pass, and more.",
-   "content": "Last month I visited Undead Labs in Seattle to talk to studio leadership about a range of topics, from how they’re holding up in the wake of Microsoft spinning them out , what the period immediately after was like as they sought to find a new publisher for State of Decay 3, whether or not the upcoming zombie-survival sequel is coming to Xbox Game Pass on day one as Microsoft itself has stated , and more. I also got to play the latest build of State of Decay 3, which I’ll tell you all about in the near future. But I was eager to speak with the team as they adjust to their newfound independence, as my love for this series goes all the way back to the Xbox Live Arcade original, which I reviewed for IGN. First I wanted to see how the team was doing, just as human beings, after going through such professional upheaval. “I think the team's doing fantastic,” studio head Philip Holt told me. “I mean, the game is always the thing that sort of solves all problems. So when you're sitting on top of a great game, I think that generates the momentum and the motivation for the team to carry forward. So I think the team's in a really good spot. I think we're super proud of what we've got. We can't wait to bring it to an audience.” I wondered if the uncertainty following Microsoft’s decision set the team’s progress back at all. “Maybe a little,” Holt said. “We elected to be really transparent with the team from the very beginning. And the news was public pretty soon after even I found out. And so we had really no choice other than to sort of address it head on. And I think because we were so open and answered questions and sort of explained every step of the journey with the team, I think that really helped people stay focused on the task at hand. And it was the one sort of place where the team had agency.” “We talked actually about being undeniable and just this idea that the team and the game can influence outcomes if the game just sparkles.” That makes sense, right? It’s the one thing the Undead Labs developers can control. “We talked actually about being undeniable and just this idea that the team and the game can influence outcomes if the game just sparkles,” Holt responded. “We're talking to investors, we were talking to publishers. The best way that the team can contribute is just to continue carrying on.” “Yeah,” added executive producer Patrick Hooley. “That transparency involved being transparent about a lot of ambiguity, and we were really proud about how the team really rose to the moment. Our summer was kind of colored with that ambiguity: ‘What does our future hold?’ And the team just kept their noses down and they kept working on the game, and the progress that we've seen from the beginning of the summer to our alpha and beta builds to now is undeniable.” I asked Holt about how he went about trying to secure a new publisher for State of Decay 3. “It was a bit of a blur over summer,” he explained. “Yeah, I think there was a combo of activity. So Xbox was interested in supporting us as best they could in the divestiture. So they brought people to the table. We brought people to the table. We set up a data room. Fortunately, we were in an active alpha, and so we could just give a link to people and they could just jump into the game. So that made demonstrating progress, I think, quite simple, [helping to answer] lots of questions about our forecast and our cost basis and all of those kinds of things. So we were presenting frequently, but yeah, it was a lot of phone calls. We talked to a lot of people over the summer, investors and publishers alike.” Star Wars: Galactic Racer publisher Secret Mode ended up becoming State of Decay 3’s new publisher, and I asked Holt what made them an appealing partner. “It's interesting how you have to establish trust rapidly, and they gave us a lot of opportunity to feel trustworthy, frankly. And when we first met them, we were really impressed with their expertise. We learned things in our conversa",
-   "image": "https://assets-prd.ignimgs.com/2026/11/18/sod3-1-1795038898468.jpg",
-   "ts": 1796237207.750287,
-   "msg": 894
-  },
-  "db21d5e3c4d6": {
-   "url": "https://www.polygon.com/gta-6-cozy-game/",
-   "source": "Polygon",
-   "title": "GTA 6 Is For Sims and Stardew Fans Too",
-   "summary": "With a bit of effort, GTA 6 turns into a cozy life sim experience",
-   "content": "Once upon a time in Grand Theft Auto 6 , my greatest concern was whether to paint Jason's bedroom blue, green, or peach. I'd feed my pet snake, play video games with my pal Cal, and commit a petty crime or two before I'd call it a day. Life was good — cozy, almost.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta6-cozy-games-week-1.jpg",
-   "ts": 1796237209.4641953,
-   "msg": 895
-  },
-  "ccf3bc510cdd": {
-   "url": "https://www.polygon.com/gta-6-clothing-store-locations-stock/",
-   "source": "Polygon",
-   "title": "Clothing store locations and options in GTA 6",
-   "summary": "GTA 6's clothing stores give you dozens of outfit options. Here's where to find GTA 6's clothing stores and what they have for sale",
-   "content": "Clothing stores in Grand Theft Auto 6 run the gamut from vintage graphic tees to garish tourist shirts and everything in between. You want formal wear? You got it. Thousands of dollars in spare cash burning a hole in your pocket? Good thing there's a luxury clothing store to throw it all at. Not that you'll see most of this early in the game. For the first two chapters, assuming you're following the main story path, you'll only have access to a few thrift stores. The selection is varied, but with no access to athletic wear, formal clothes, or even a lot of denim. That changes dramatically once you reach Vice City, though, which is full of chain stores and a handful of unique shops you won't find anywhere else.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta-6-clothing-stores.jpg",
-   "ts": 1796237211.2370596,
-   "msg": 896
-  },
-  "a5945e1ff27b": {
-   "url": "https://www.polygon.com/star-wars-games-all-updates-release-dates/",
-   "source": "Polygon",
-   "title": "Every Star Wars Game Currently in Development, and When They Will Be Released",
-   "summary": "The latest news and release dates for every known Star Wars game, like Galactic Racer, Zero Company, and more.",
-   "content": "Star Wars gamers had a great 2026 with two standout releases. Star Wars Zero Company brought XCOM-like tactics gameplay to a galaxy far, far away while introducing a new cast of loveable scoundrels caught up in the Clone Wars. A few weeks later, Galactic Racer established itself as one of the best Star Wars games around, due in no small part to the perfect Weird Little Guy Biddy Blas .",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/sharedimages/2025/12/star-wars-fate-of-the-old-republic-press-image-5.jpeg",
-   "ts": 1796237249.3508375,
-   "msg": 897
-  },
   "55d148e9bd28": {
    "url": "https://www.ign.com/articles/ea-sets-up-iron-man-game-reveal-with-trailer-teaser-first-look-image",
    "source": "IGN",
@@ -10321,7 +10228,97 @@
    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/subnautica-2-pool-table-locations-1.jpg",
    "ts": 1796754813.9639785,
    "msg": 1239
+  },
+  "84d1181ff3ab": {
+   "url": "https://www.ign.com/articles/back-4-blood-2-closed-beta-leaks-on-steamdb-right-before-the-game-awards",
+   "source": "IGN",
+   "title": "Back 4 Blood 2 Closed Beta Leaks on SteamDB, Right Before The Game Awards",
+   "summary": "Ever since Back 4 Blood stopped receiving new updates all the way back in 2023, we've known that developer Turtle Rock has been working on something new. Well, a closed beta for Back 4 Blood 2 just leaked on SteamDB.",
+   "content": "Ever since Back 4 Blood stopped receiving new updates all the way back in 2023, we've known that developer Turtle Rock has been working on something new. Well, a closed beta for Back 4 Blood 2 just leaked on SteamDB. The SteamDB entry was added last night, and suggests that a closed beta is going to launch soon. The only real information in the entry is a collection of library images and icons for the game. However, looking at the images, it's clear that it's going to look fairly similar to Back 4 Blood if this is a legitimate entry. The timing of this SteamDB leak also suggests the game may appear at The Game Awards later this week. Turtle Rock has been working on its next game for a while, and although it hasn't announced anything, there is a big old 'TBA' on the company's website right on top of Back 4 Blood. It only makes sense that Turtle Rock Studios would want to follow up on the success of Back 4 Blood, too. After it made Left 4 Dead and split from Valve, the company made Evolve , which faded into obscurity shortly after launch despite getting good reviews . But Turtle Rock learned from that game, and went back to its roots with Back 4 Blood in 2021, which is still live to this day – even if the studio has stopped developing new content for it. That first Back 4 Blood game was great, too. IGN gave the game an 8 out of 10, with reviewer Kyle Campbell saying , \"Back 4 Blood doesn’t nail all the twists it attempts, but a creative card-based progression system, fantastic campaign, and lighthearted tone make it a fun spin on a familiar genre.\" It tried a lot of new things for the genre, and a sequel could really polish some of its rougher edges. Even if Back 4 Blood 2 is one of the games that's going to be revealed at The Game Awards 2026, it's starting to look like the annual awards show is going to be stacked this year. We've already heard that CD Projekt Red is bringing something to the show , whether that's The Witcher 4 or the Witcher 3 Expansion. And, because GTA 6 has been nominated for eight different awards, you can probably expect some kind of appearance from Rockstar celebrating its success.",
+   "image": "https://assets-prd.ignimgs.com/2022/12/06/back4bloodexpansion3riverofbloodlaunchtrailer-ign-blogroll-1670337138837.jpg",
+   "ts": 1796758352.4338887,
+   "msg": 1240
+  },
+  "66bf01f83e8b": {
+   "url": "https://www.ign.com/articles/one-of-the-weirdest-games-of-the-last-six-years-is-coming-to-apple-arcade",
+   "source": "IGN",
+   "title": "One of the Weirdest Games of the Last Six Years Is Coming to Apple Arcade",
+   "summary": "Bugsnax is heading to Apple Arcade as Bugsnax+ on January 7, 2027, with no new content. Young Horses also teased its next game.",
+   "content": "If you’ve ever wanted to spend your morning commute hunting down a sentient strawberry with legs, then boy, do we have good news for you. Bugsnax, the delightfully bizarre adventure from Octodad developer Young Horses, is coming to Apple Arcade on January 7, 2027. Originally released alongside the PlayStation 5 in November 2020, Bugsnax casts you as a journalist investigating the mysterious Snaktooth Island, home to a collection of creatures that are part insect, part delicious foodstuff. There are 100 different species to catch, a missing explorer to find, and a population of furry little weirdos who physically transform according to what you feed them... and that’s before things get really weird. Our reviewer called it \"a puzzle-adventure packed full of charm, mystery and a surprising amount of emotional depth.\" The Apple Arcade edition, dubbed Bugsnax+, will be available on iPhone, iPad, and Apple TV, although Young Horses has confirmed it won’t feature any new content beyond what’s already available in the existing iOS version of the game. Still, this is a chance for Apple Arcade players to get their fill of Bungers and Flamin' Cheepoofs. When you do start playing, be sure to check out our extensive Bugsnax guide. Perhaps more interesting for those of us who’ve already had our fill of Bugsnax, however, is an update on what the Chicago-based studio has been working on since. “We’ve been pretty quiet these past few years as we’ve been deep in development for our next game,” said Young Horses Community Director Bria Davis. “It’s something entirely new, unrelated to the world of Bugsnax or Octodad, but it still definitely has that Young Horses flavor! Hopefully we can share more before we become the Dead Horses.” The studio hasn’t been entirely quiet in the six years since Bugsnax’s release, having put out free expansion The Isle of Bigsnax, a VR mode on Steam, a physical card game, and a collection of experimental games and prototypes as part of its Free Range initiative. Quite where a studio goes creatively after making a game about an octopus masquerading as a suburban dad and another about the existential horrors of anthropomorphic snack foods is anyone’s guess, but I'm looking forward to finding out.",
+   "image": "https://assets-prd.ignimgs.com/2026/12/08/1-1796748742752.jpg",
+   "ts": 1796758354.1818478,
+   "msg": 1241
+  },
+  "f4ca5fb7f460": {
+   "url": "https://www.ign.com/articles/metro-2039s-bilyash-is-the-leader-of-a-childrens-underground-movement-ign-first",
+   "source": "IGN",
+   "title": "Metro 2039's Bilyash Is the Leader of a Children’s Underground Movement | IGN First",
+   "summary": "In my journey throughout the ruined lands of Metro 2039 as part of our exclusive all-December-long IGN First coverage, one of the more interesting characters I encountered was a foul-mouthed little troublemaker named Bilyash – a perfect example of resistance manifesting in unexpected (and in Bilyash’s case, often hilarious) ways. Today, we bring you a sneak preview of this new character, provided by 4A Games.",
+   "content": "In my journey throughout the ruined lands of Metro 2039 as part of our exclusive all-December-long IGN First coverage, one of the more interesting characters I encountered was a foul-mouthed little troublemaker named Bilyash – a perfect example of resistance manifesting in unexpected (and in Bilyash’s case, often hilarious) ways. Today, we bring you a sneak preview of this new character, provided by 4A Games. Character Profile Name: Bilyash About: Bilyash is the leader of a children’s underground movement, who has the traits of both a cunning teenager and rebel. He was among the first orphans captured by the Novoreich, but due to his physiological disabilities, he was rejected by the regime’s cruel ideology. His irrepressible nature and innate leadership allowed him to create an underground children’s organization that resists the regime and prepares to make their escape. Bilyash is defined by his boldness, courage, and unconventional thinking. Crawling through tunnels is second nature to him: a master of the underground, he knows every hidden passage and crawlspace, and he thinks nothing of getting dirty if it means slipping by unseen. Small but unbreakable, he isn’t afraid to challenge, even if his mischief might cost him his life. His language is rough, filled with curses, and his behaviour often leaves adults in disbelief, especially when he’s behind yet another piece of mischief at their expense. Bilyash symbolizes the spirit of resistance, even in the harshest conditions. His character illustrates how even in the darkest corners of humanity, resistance can arise, and children like him can become the catalysts for change. This is just a teaser of one of many memorable characters you will meet as you journey into the dark heart of the Metro as The Stranger in METRO 2039 on February 4th. For more Metro 2039, be sure to check out our kickoff video from last week, which gives an extended look at gameplay for this upcoming shooter, and for everything else in the world of video games stick with IGN.",
+   "image": "https://assets-prd.ignimgs.com/2026/12/08/maincharacters-bilyash-4k-1796752703626.jpg",
+   "ts": 1796758355.9007976,
+   "msg": 1242
+  },
+  "e5c8111afdc4": {
+   "url": "https://www.polygon.com/dungeons-dragons-long-rest-tavern-impressions/",
+   "source": "Polygon",
+   "title": "Dungeons & Dragons Meets Stardew Valley In Brand-New Fantasy RPG",
+   "summary": "Dungeons & Dragons: Long Rest Tavern is a cozy game planned for early 2027 that's showing early promise in new Steam demo.",
+   "content": "The best reward I ever received in a game of Dungeons & Dragons wasn’t a powerful magic item. It was a rundown, haunted tavern gifted to my party at the start of the 5th edition adventure module Waterdeep: Dragon Heist . My group put in the work to find the city’s missing treasury and navigate scheming rival factions, but our real passion was turning Trollskull Manor into a thriving business and pillar of the community that hosted parties, chamber of commerce meetings, and gaming tournaments.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/d-d-long-rest-tavern-featured-image-header.jpg",
+   "ts": 1796758357.640652,
+   "msg": 1243
+  },
+  "f7b287bbd8af": {
+   "url": "https://www.polygon.com/gta-6-rhythm-of-the-night-circoloco-mystery/",
+   "source": "Polygon",
+   "title": "GTA 6’s Biggest Secret Yet Is Tied to a Brand-New Song on Its Techno Station",
+   "summary": "A song on GTA 6’s Circoloco Records channel appears to contain a secret message directing players to a mysterious location",
+   "content": "Rockstar Games has become notorious for inserting elaborate mysteries and Easter eggs into their vast open worlds, and Grand Theft Auto 6 is no exception. The latest enigma to capture the attention of GTA fans revolves around a song called ‘Rhythm of the Night’ by Michael Bibi on the Circoloco Records radio station. In the game, the song includes a lengthy spoken interlude that appears to direct players to a secret location on the map. Players are still puzzling over which location the song refers to, and it’s not yet clear what — if anything — they’re supposed to do or find once they get there.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/05/cal_hampton_landscape.jpg",
+   "ts": 1796758504.783523,
+   "msg": 1244
+  },
+  "afd462285114": {
+   "url": "https://insider-gaming.com/marvel-rivals-season-11-5-patch-notes-all-buffs-nerfs/",
+   "source": "Insider Gaming",
+   "title": "Marvel Rivals Season 11.5 Patch Notes—All Buffs & Nerfs",
+   "summary": "Season 11.5 is almost here for Marvel Rivals, and with it comes a brand new sweep of buffs and nerfs for a host of characters. The post Marvel Rivals Season 11.5 Patch Notes—All Buffs & Nerfs appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1796758506.735498,
+   "msg": 1245
+  },
+  "40a91c08082a": {
+   "url": "https://www.gematsu.com/2026/12/lumines-arise-coming-to-quest-3-on-december-14",
+   "source": "Gematsu",
+   "title": "Lumines Arise coming to Quest 3 on December 14",
+   "summary": "Publisher and developer Enhance, and developers Monstars and Camouflaj will release rhythm puzzle game Lumines …",
+   "content": "Publisher and developer Enhance, and developers Monstars and Camouflaj will release rhythm puzzle game Lumines … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Lumines-Arise-Quest_12-08-26.jpg",
+   "ts": 1796758508.4976187,
+   "msg": 1246
+  },
+  "495ac526cc4f": {
+   "url": "https://www.gematsu.com/2026/12/meteora-the-race-against-spacetime-launches-in-spring-2027",
+   "source": "Gematsu",
+   "title": "METEORA: The Race Against Spacetime launches in spring 2027",
+   "summary": "PlayStation India Hero Project title and cosmic survival racing game METEORA: The Race Against Spacetime …",
+   "content": "PlayStation India Hero Project title and cosmic survival racing game METEORA: The Race Against Spacetime … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Meteora-Ann_12-08-26.jpg",
+   "ts": 1796758510.2165382,
+   "msg": 1247
+  },
+  "bb030d25c28a": {
+   "url": "https://insider-gaming.com/sony-patent-playable-streamer-moments/",
+   "source": "Insider Gaming",
+   "title": "Sony Could Turn Iconic Streamer Moments Into Playable Game Experiences",
+   "summary": "Sony's latest patent could allow you to experience streamer gameplay moments yourself though a watermark embedded in the clips. The post Sony Could Turn Iconic Streamer Moments Into Playable Game Experiences appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1796758512.0896256,
+   "msg": 1248
   }
  },
- "updated_at": "2026-12-08T18:37:29Z"
+ "updated_at": "2026-12-08T19:39:08Z"
 }
