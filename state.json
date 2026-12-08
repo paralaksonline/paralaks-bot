@@ -1305,7 +1305,9 @@
   "06104f994844": 1796695687.8378694,
   "6ea3e8fcb563": 1796695689.5429926,
   "a7a0c1f463cb": 1796699068.2616384,
-  "11840b94164f": 1796699070.0749235
+  "11840b94164f": 1796699070.0749235,
+  "6bef66cf2f56": 1796702980.4647481,
+  "8ab5bc07565a": 1796702981.9889097
  },
  "sent": [
   {
@@ -6950,29 +6952,27 @@
    "game": "ANANTA",
    "event": "ananta game overview trailer and ps5 preorders",
    "msg": 1183
+  },
+  {
+   "id": "6bef66cf2f56",
+   "ts": 1796702980.788791,
+   "source": "Gematsu",
+   "title": "PlayStation Portal system update now available, adds cloud streaming for child accounts, redesigned quick menu, and more",
+   "game": "PlayStation Portal",
+   "event": "playstation portal system update adds cloud streaming",
+   "msg": 1184
+  },
+  {
+   "id": "8ab5bc07565a",
+   "ts": 1796702982.3082392,
+   "source": "Gematsu",
+   "title": "Onimusha: Way of the Sword sales top two million",
+   "game": "Onimusha: Way of the Sword",
+   "event": "onimusha way of the sword sales top two million",
+   "msg": 1185
   }
  ],
  "pending": {
-  "b294e1d3e58c": {
-   "url": "https://www.gematsu.com/2026/12/demon-turf-coming-to-switch-2-on-december-22",
-   "source": "Gematsu",
-   "title": "Demon Turf coming to Switch 2 on December 22",
-   "summary": "Publisher Playtonic Friends and developer Fabraz will release Demon Turf – Nintendo Switch 2 Edition on …",
-   "content": "Publisher Playtonic Friends and developer Fabraz will release Demon Turf – Nintendo Switch 2 Edition on … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/11/Demon-Turf-Switch-2_12-01-26.jpg",
-   "ts": 1796140581.6546507,
-   "msg": 833
-  },
-  "e20854150afd": {
-   "url": "https://www.ign.com/articles/gta-6-players-share-best-heists-getaways",
-   "source": "IGN",
-   "title": "GTA 6 Players Are Already Pulling Off Ridiculously Stylish Heists That Even Rockstar Probably Never Saw Coming",
-   "summary": "GTA 6 players are pulling off perfect heists with creative strategies none of us saw coming.",
-   "content": "As I write this, GTA 6 hasn't even been out for two weeks. And yet, some players seem to already know the game like the back of their hand, pulling off heists using tricks that many of us would never even think of. Warning! GTA 6 spoilers follow. Most of these tricks are centred around the heists and hold-ups you can pull off across Leonida. Once you have access to all the tools you need, you can rob any business you like; the hard part is getting away unscathed, and with all of your loot in hand. But some of you just make it look easy, while the rest of us can only look on in awe, so we thought it would be fun to create a roundup of the most stylish GTA 6 heists we've seen so far. Most stylish GTA 6 heists from across social media First up are the creative getaways. There are a few floating around right now, with the most popular looking like something straight out of a heist movie. I present you with my most elaborate extract technique by u/AuthenticWeeb in GTA6 This getaway, from Redditor AuthenticWeeb, requires some prep work. The player has Jason camped out in a truck far away from the business they just robbed. Lucia makes her way over to Jason by bike, evading the cops. They then have Lucia hop into the back of a truck, which Jason drives away to safety, keeping Lucia out of the police's line of sight. A smiliar method comes courtesy of streamer NickEh30 — who you may know as the guy who is playing GTA 6 like a serial killer . Don't worry, you don't need to adopt all of his methods for this bank robbery strat, you just need access to both Jason and Lucia, and have one of them in a tow truck. Here, NickEh30 has Lucia rob the bank, speed away in her car, and then swap to Jason. Jason then uses his truck to tow Lucia away in her own car. Then, pull over and have them swap outfits, and the cops are none the wiser. NickEh30 pulls off a PERFECT silent heist in GTA 6, using a GENIUS tow truck escape 🤯 https://t.co/QMuo7gnCJY — KickChamp (@Kick_Champ) November 28, 2026 Another method is to give the cops something else to worry about. One player does that by luring them into a gang's territory, creating a fight between the police and the gang. In the confusion and violence that ensues, it's easier for Jason and Lucia to make their escape. 😳 UN JOUEUR TROUVE UNE TECHNIQUE DE GÉNIE POUR ÉCHAPPER À 5 ÉTOILES DE POLICE DANS GTA 6 ! Il attire les policiers vers un repaire de gang, provoque un affrontement entre les deux camps et en profite pour s’échapper. https://t.co/zB5hUUGUbQ — La Twitchance (@LaTwitchance) November 30, 2026 Then, we have the only strat here that I can personally attest to: escaping by boat. If you can find one, it's always worth it, as the cops seem to struggle to mobilise coastguard support. And even when they do, you have much more space to play around with. Normally, you'd have to make your way to a dock and hope there's a boat there for the taking. However, streamer Cash Nasty managed to work with what he had. When he came across another car towing a boat, he quickly carjacked them, and then drove straight into the ocean, with the cops already hot on his tail. He crashes into the water, forcing Jason out of the car, but the boat lands perfectly, ready for him to jump on and make his way to safety. CashNasty pulled off a 200 IQ escape in GTA 6 after getting chased by cops and realizing he could use a boat attached to a truck to make his getaway on the water 😭🔥 https://t.co/8LpoMox1px — Salt 💫 (@ilySalt) November 22, 2026 Finally, we have to spotlight the heists that are pulled off so flawlessly that you don't quite know how they pulled them off. First up, there's this one with a solo Lucia, which gets a shoutout for no other reason than it begins and ends with Lucia calmly smoking a cigarette. Considering all the high speed chases we end up in, it's a great flex to make it look this effortless. Solo Lucia Jewelry Store Robbery (Clean Getaway) Working on faster cleaner runs but learning how to get out before a",
-   "image": "https://assets-prd.ignimgs.com/2026/12/01/gtavi-18-1796133698825.jpg",
-   "ts": 1796140583.2069054,
-   "msg": 834
-  },
   "d92bb4dfc360": {
    "url": "https://www.gematsu.com/2026/12/lufia-i-ii-the-sinistrals-saga-launches-april-22-2027",
    "source": "Gematsu",
@@ -9952,7 +9952,27 @@
    "image": "https://www.gematsu.com/wp-content/uploads/2026/12/ANANTA-PS5-Pre-Order_12-07-26.jpg",
    "ts": 1796699070.63939,
    "msg": 1183
+  },
+  "6bef66cf2f56": {
+   "url": "https://www.gematsu.com/2026/12/playstation-portal-system-update-now-available-adds-cloud-streaming-for-child-accounts-redesigned-quick-menu-and-more",
+   "source": "Gematsu",
+   "title": "PlayStation Portal system update now available, adds cloud streaming for child accounts, redesigned quick menu, and more",
+   "summary": "Sony Interactive Entertainment have released a new system software update for PlayStation Portal, which adds …",
+   "content": "Sony Interactive Entertainment have released a new system software update for PlayStation Portal, which adds … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/PS-Portal_12-07-26.jpg",
+   "ts": 1796702980.7887974,
+   "msg": 1184
+  },
+  "8ab5bc07565a": {
+   "url": "https://www.gematsu.com/2026/12/onimusha-way-of-the-sword-sales-top-two-million",
+   "source": "Gematsu",
+   "title": "Onimusha: Way of the Sword sales top two million",
+   "summary": "Total sales for swordplay action game Onimusha: Way of the Sword have surpassed two million …",
+   "content": "Total sales for swordplay action game Onimusha: Way of the Sword have surpassed two million … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Onimusha-WotS_12-07-26.jpg",
+   "ts": 1796702982.3082435,
+   "msg": 1185
   }
  },
- "updated_at": "2026-12-08T03:08:27Z"
+ "updated_at": "2026-12-08T04:13:37Z"
 }
