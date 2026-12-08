@@ -1,10 +1,6 @@
 {
  "telegram_offset": 990434161,
  "seen": {
-  "e2bfae1ecdc0": 1795524605.7674267,
-  "ecf7ec6cb7aa": 1795524623.8889718,
-  "5dd6d75d0eab": 1795524625.5641735,
-  "98cca609875f": 1795524625.564273,
   "8dbe6df9dda4": 1795529125.9106877,
   "0ec409733a33": 1795529125.9106877,
   "a8b52e4d96f4": 1795529330.1187143,
@@ -1319,27 +1315,27 @@
   "3ea69d1e9bd5": 1796730786.2034316,
   "af2abf9bfe07": 1796730786.2034626,
   "221c4ef28e98": 1796730787.7289636,
-  "17056676716a": 1796730789.2756743
+  "17056676716a": 1796730789.2756743,
+  "291abcd65157": 1796734803.0355906,
+  "50b8a431ac2f": 1796734803.0355906,
+  "153e7400f05b": 1796734803.0355906,
+  "65a9645a7391": 1796734803.0355906,
+  "76425c1f1fdc": 1796734803.0355906,
+  "342a18e27421": 1796734975.862637,
+  "1b46c01ffdc0": 1796734975.8626654,
+  "778722c08aa3": 1796734975.862671,
+  "d6aaa2ff1f4d": 1796734977.6027844,
+  "718008168221": 1796734977.602807,
+  "51c3c7799408": 1796734979.2970846,
+  "9d0726516a82": 1796734979.2971387,
+  "8d13da8e8b42": 1796734980.9035444,
+  "4cbcd307007b": 1796735027.2218645,
+  "d945ab7c0d12": 1796735027.2219064,
+  "2796d9ae0ded": 1796735027.2219136,
+  "e446e2efe655": 1796735027.2219195,
+  "44df32a6ed5e": 1796735027.2219236
  },
  "sent": [
-  {
-   "id": "ecf7ec6cb7aa",
-   "ts": 1795524624.364063,
-   "source": "Eurogamer",
-   "title": "GTA 6 players are already starting to get very good at heists, despite all the new challenges Rockstar has added to the game",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 players mastering heists",
-   "msg": 500
-  },
-  {
-   "id": "98cca609875f",
-   "ts": 1795524626.048322,
-   "source": "Polygon",
-   "title": "GTA 6 Is Bigger Than Taylor Swift, Analysts Say",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 launch revenue beats taylor swift eras tour",
-   "msg": 501
-  },
   {
    "id": "a8b52e4d96f4",
    "ts": 1795529330.5623844,
@@ -6982,39 +6978,36 @@
    "game": "World of Warcraft",
    "event": "blizzard resets wow ui after midnight update bug",
    "msg": 1195
+  },
+  {
+   "id": "778722c08aa3",
+   "ts": 1796734976.4027028,
+   "source": "Eurogamer",
+   "title": "Leaked Star Wars KOTOR remake screenshots appear ahead of rumoured Game Awards reveal",
+   "game": "Star Wars: Knights of the Old Republic Remake",
+   "event": "kotor remake screenshots leaked",
+   "msg": 1196
+  },
+  {
+   "id": "718008168221",
+   "ts": 1796734978.096991,
+   "source": "Insider Gaming",
+   "title": "NRG to Miss Red Bull Home Ground with Visa Issues",
+   "game": "Valorant",
+   "event": "nrg misses red bull home ground",
+   "msg": 1197
+  },
+  {
+   "id": "9d0726516a82",
+   "ts": 1796734979.7034771,
+   "source": "GamesRadar",
+   "title": "\"Anime Grand Theft Auto\" shows off martial arts combat and Spider-Man swinging in new trailer",
+   "game": "",
+   "event": "anime style gta like game trailer",
+   "msg": 1198
   }
  ],
  "pending": {
-  "92bf6d45f774": {
-   "url": "https://www.polygon.com/blizzard-wow-forever-diablo-starcraft-holly-longdale/",
-   "source": "Polygon",
-   "title": "Blizzard Shakeup Suggests Diablo and StarCraft Will Get the WoW: Forever Treatment",
-   "summary": "World of Warcraft producer Holly Longdale has a new job overseeing legacy games in Blizzard's other franchises",
-   "content": "Holly Longdale, who has been Blizzard's head producer on World of Warcraft since 2022 and who oversaw the incredibly successful launch of WoW: Forever this year, has a new job at Blizzard with intriguing ramifications for the studio's future plans.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/wow_forever_dwarfshaman_launchart-1.png",
-   "ts": 1796147137.7020226,
-   "msg": 845
-  },
-  "25fbacb497cb": {
-   "url": "https://www.polygon.com/pokemon-go-tropical-paradise-event-shiny-pyukumuku/",
-   "source": "Polygon",
-   "title": "Pokémon Go 'Tropical Paradise' event guide",
-   "summary": "Our Pokémon Go guide explains how to find a Pyukumuku and the other bonuses as part of the \"Tropical Paradise\" event.",
-   "content": "Pokémon Go is kicking off December with a tropical event, \"Tropical Paradise,\" featuring the debut of Pyukumuku . This event runs from Dec. 1-7 , and also includes the debut of Super Max Level Mega Slowbro .",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/unnamed.jpg",
-   "ts": 1796147433.5949607,
-   "msg": 846
-  },
-  "4c9db16c55d0": {
-   "url": "https://www.gematsu.com/2026/12/game-pass-adds-there-are-no-ghosts-at-the-grand-schedule-i-doki-doki-literature-club-plus-and-more-in-early-to-mid-december",
-   "source": "Gematsu",
-   "title": "Game Pass adds There Are No Ghosts at the Grand, Schedule I, Doki Doki Literature Club Plus!, and more in early to mid December",
-   "summary": "Microsoft has announced new titles coming to Game Pass in early to mid December, including …",
-   "content": "Microsoft has announced new titles coming to Game Pass in early to mid December, including … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Xbox-Game-Pass_12-01-26.jpg",
-   "ts": 1796147435.395742,
-   "msg": 847
-  },
   "a1b319195c0e": {
    "url": "https://www.ign.com/articles/there-is-no-gta-6-graphics-downgrade-tech-experts-say-its-just-cloudy",
    "source": "IGN",
@@ -9984,7 +9977,37 @@
    "image": "https://cdn.mos.cms.futurecdn.net/NMkcWYnUiW6Fr8h3UReQXR-1920-80.png",
    "ts": 1796730788.0755737,
    "msg": 1195
+  },
+  "778722c08aa3": {
+   "url": "https://www.eurogamer.net/kotor-remake-screenshots-star-wars-rpg-saber-aspyr",
+   "source": "Eurogamer",
+   "title": "Leaked Star Wars KOTOR remake screenshots appear ahead of rumoured Game Awards reveal",
+   "summary": "Screenshots allegedly from the Star Wars: Knights of the Old Republic remake have appeared online ahead of the game's rumoured re-reveal at The Game Awards later this week. Read more",
+   "content": "",
+   "image": "https://assetsio.gnwcdn.com/kotor-remake-trailer-revan.png?width=690&quality=85&format=jpg&auto=webp",
+   "ts": 1796734976.402705,
+   "msg": 1196
+  },
+  "718008168221": {
+   "url": "https://insider-gaming.com/nrg-to-miss-red-bull-home-ground-with-visa-issues/",
+   "source": "Insider Gaming",
+   "title": "NRG to Miss Red Bull Home Ground with Visa Issues",
+   "summary": "NRG's Valorant roster will miss Red Bull Home Ground 2026 due to Visa Issues, the North American org has revealed. The post NRG to Miss Red Bull Home Ground with Visa Issues appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1796734978.0969944,
+   "msg": 1197
+  },
+  "9d0726516a82": {
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/anime-grand-theft-auto-game-ananta-shows-off-martial-arts-combat-and-spider-man-swinging-in-new-trailer-reveals-it-will-be-a-ps5-console-exclusive-for-at-least-6-months/",
+   "source": "GamesRadar",
+   "title": "\"Anime Grand Theft Auto\" shows off martial arts combat and Spider-Man swinging in new trailer",
+   "summary": "Truly, the GTA-like we've been searching for",
+   "content": "<p>Anthony is an Irish entertainment and games journalist, now based in Glasgow. He previously served as Senior Anime Writer at Dexerto and News Editor at The Digital Fix, on top of providing work for Variety, IGN, Den of Geek, PC Gamer, and many more. Besides Studio Ghibli, horror movies, and The Muppets, he enjoys action-RPGs, heavy metal, and pro-wrestling. He interviewed Animal once, not that he won’t stop going on about it or anything.</p> If you'd prefer GTA 6 was more anime, luckily the game for you is coming out in January. Ananta is essentially Rockstar 's epic crime sandbox, but chock-full of tropes from the world of Japanese animation, including superpowers and martial arts-based combat. This one's a lot wackier than Grand Theft Auto 6. You literally play as someone whose job it is to investigate and wrangle incredible phenomena, including possessed lavatories and sound-emitting graffiti. Your playground is Nova City, where you're a captain of the anti-chaos directorate, an ironic-sounding job given the mischief you can cause. In between working in the line of duty, you can go bowling, hang out at a nightclub, or peruse in-game social media, because we all need timesinks within our timesinks. We just got a new, eight-minute trailer for the release, demonstrating many of the facets and mechanics. \"During missions, collaboration is key - you can swap between different characters to unlock new paths forward,\" writes Kun Lin, the global publishing lead for developer Naked Rain Studio, in a Sony blog . \"Outside of missions, you’re free to experience any job you want!\" Although GTA is an obvious comparison - and a fair one - Marvel's Spider-Man is another definite calling card. All the swinging about and rhythmic combat, Insomniac through and through. It looks less weighty than what Jason and Lucia get up to in Leonida, which is fair considering they're career criminals, and here you are, well, not. Pre-orders for Ananta are now open, and it'll be exclusive to PS5 for the first six months. I've always said the PlayStation 5 is for the anime fans. New GTA 6 update fixes progression blockers – but it remains to be seen if Rockstar is leaving a popular money-making exploit alone",
+   "image": "https://cdn.mos.cms.futurecdn.net/yzppMSYLiPuK9PUWbJEbrW-1920-80.jpg",
+   "ts": 1796734979.703479,
+   "msg": 1198
   }
  },
- "updated_at": "2026-12-08T11:57:03Z"
+ "updated_at": "2026-12-08T13:07:41Z"
 }
