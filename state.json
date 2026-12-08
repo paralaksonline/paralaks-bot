@@ -1297,7 +1297,13 @@
   "0b3b2b798318": 1796687553.4828162,
   "aaf8d1844bd7": 1796690480.2275374,
   "aa778c76482b": 1796690482.0001013,
-  "245fb9c05553": 1796690483.6934662
+  "245fb9c05553": 1796690483.6934662,
+  "0bf92abf5985": 1796695670.03207,
+  "9cb695568894": 1796695670.03207,
+  "0d8d200aa43f": 1796695684.402938,
+  "9756363f41af": 1796695686.1215649,
+  "06104f994844": 1796695687.8378694,
+  "6ea3e8fcb563": 1796695689.5429926
  },
  "sent": [
   {
@@ -6888,49 +6894,45 @@
    "game": "Grand Theft Auto VI",
    "event": "gta 6 capri town analysis",
    "msg": 1177
+  },
+  {
+   "id": "0d8d200aa43f",
+   "ts": 1796695684.921389,
+   "source": "IGN",
+   "title": "Pragmata Star David Menkin Literally Fell Off His Chair Hearing Grace Saif's Diana Voice for the First Time",
+   "game": "Pragmata",
+   "event": "pragmata voice actor praised co star performance",
+   "msg": 1178
+  },
+  {
+   "id": "9756363f41af",
+   "ts": 1796695686.637749,
+   "source": "IGN",
+   "title": "GTA 6 Is a Big Success, But Some Fans Have a Wishlist of Quality of Life Improvements",
+   "game": "Grand Theft Auto VI",
+   "event": "gta 6 fans suggest quality of life improvements",
+   "msg": 1179
+  },
+  {
+   "id": "06104f994844",
+   "ts": 1796695688.3428822,
+   "source": "GamesRadar",
+   "title": "Rockstar wanted GTA 6 to feel \"timeless, tonally,\" which is why it passed on \"'6-7' memes\"",
+   "game": "Grand Theft Auto VI",
+   "event": "rockstar wanted gta 6 to feel timeless avoiding memes",
+   "msg": 1180
+  },
+  {
+   "id": "6ea3e8fcb563",
+   "ts": 1796695690.1688547,
+   "source": "Insider Gaming",
+   "title": "Arkheron Shuts Down December 31 as Bonfire Studios Closes",
+   "game": "Arkheron",
+   "event": "bonfire studios closes arkheron servers shutting down",
+   "msg": 1181
   }
  ],
  "pending": {
-  "10b5c9e3ade4": {
-   "url": "https://www.gematsu.com/2026/12/dressmaker-free-update-launches-december-5",
-   "source": "Gematsu",
-   "title": "Dressmaker free update launches December 5",
-   "summary": "Publisher Free Lives and developer Cozy Lives will release a free update for dressmaking simulation …",
-   "content": "Publisher Free Lives and developer Cozy Lives will release a free update for dressmaking simulation … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/11/Dressmaker-Update_12-01-26.jpg",
-   "ts": 1796132661.6728468,
-   "msg": 827
-  },
-  "4062b28048fc": {
-   "url": "https://www.gematsu.com/2026/12/co-op-demolition-and-exploration-game-junkers-announced-for-pc",
-   "source": "Gematsu",
-   "title": "Co-op demolition and exploration game JUNKERS announced for PC",
-   "summary": "Publisher and developer ROGUE GERBIL STUDIO have announced cooperative demolition and exploration game JUNKERS. It …",
-   "content": "Publisher and developer ROGUE GERBIL STUDIO have announced cooperative demolition and exploration game JUNKERS. It … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/11/JUNKERS-Ann_12-01-26.jpg",
-   "ts": 1796132721.235427,
-   "msg": 828
-  },
-  "4fac91474722": {
-   "url": "https://www.eurogamer.net/grand-theft-auto-6-40-percent-playtime-ps5-xbox-series-x-s",
-   "source": "Eurogamer",
-   "title": "GTA 6 reportedly captured 40% of all playtime across PS5 and Xbox Series X/S during its launch week",
-   "summary": "Everyone knows Grand Theft Auto 6 sold incredibly well at launch - it shifted over 32.5m copies by Rockstar's count - but beyond the money and sales, it reportedly also managed a different sort of record as players dropped everything to focus on the highly anticipated game. Read more",
-   "content": "",
-   "image": "https://assetsio.gnwcdn.com/GTA6_5nov-(1).jpg?width=690&quality=85&format=jpg&auto=webp",
-   "ts": 1796132722.9713087,
-   "msg": 829
-  },
-  "9b3bd781a98d": {
-   "url": "https://www.gematsu.com/2026/12/magical-girl-taboo-village-launches-april-27-2027-for-pc-later-for-switch",
-   "source": "Gematsu",
-   "title": "Magical Girl Taboo Village launches April 27, 2027 for PC, later for Switch",
-   "summary": "Folk horror suspense visual novel Magical Girl Taboo Village will launch for PC via Steam …",
-   "content": "Folk horror suspense visual novel Magical Girl Taboo Village will launch for PC via Steam … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/11/Magical-Girl-Taboo-Village-Date_12-01-26.jpg",
-   "ts": 1796132724.6496973,
-   "msg": 830
-  },
   "abf09f37aa3b": {
    "url": "https://www.gematsu.com/2026/12/voivod-the-nuclear-warrior-launches-january-26-2027",
    "source": "Gematsu",
@@ -9890,7 +9892,47 @@
    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/5737a600-a42c-4ebf-9a2f-e3b4a9ab4d61.png",
    "ts": 1796690482.4933507,
    "msg": 1177
+  },
+  "0d8d200aa43f": {
+   "url": "https://www.ign.com/articles/pragmata-star-david-menkin-literally-fell-off-his-chair-hearing-grace-saifs-diana-voice-for-the-first-time",
+   "source": "IGN",
+   "title": "Pragmata Star David Menkin Literally Fell Off His Chair Hearing Grace Saif's Diana Voice for the First Time",
+   "summary": "David Menkin, the voice of Pragmata’s Hugh Williams, said he literally fell out of his chair after hearing Grace Saif’s Diana voice for the first time.",
+   "content": "Warning: Mild spoilers for Pragmata ahead! David Menkin, the voice of Pragmata’s Hugh Williams, said he literally fell out of his chair after hearing Grace Saif’s Diana voice for the first time. Pragmata is up for two awards at the 2026 Game Awards , best direction and best action-adventure game. The game follows system auditor Hugh Williams as he attempts to repair a lunar facility that’s been overrun with malicious robots and a rogue AI. Along the way, he meets Diana, a peppy, childlike android who's lost her memory. The two grow to have a father-daughter bond as the story progresses — and while we won’t spoil the ending here, the performances of its two main characters make for some tear-jerking moments later down the line. We got the chance to chat with David Menkin and Grace Saif, the voices behind these protagonists, who revealed that much of their performances were recorded separately from each other. However, when they did their first script reading together over Microsoft Teams, Menkin was absolutely floored by the startlingly realistic, child-like voice that Grace had created for Diana. “In the read-through, I actually fell off [my chair],” he told us. “She was sitting in the corner of a cafeteria and this beautiful woman is just there going, ‘Hello, I'm sorry.’ And then you edged yourself into a corner of this place and you could hear glasses clattering in the background, and then a child fell out of your mouth.” “And it was great, because I was on my side with Teams malfunctioning, couldn't see anyone, didn't know when David was about to start speaking or not, because I'm literally just looking at an error code. What a great time that was,” Saif joked. Saif told us how she managed to pull off such a convincing, child-like voice. She took a two-pronged approach: one that was physical, and another that was psychological. She told us that she performed lots of drills and vocal warmups to essentially \"shorten\" her voicebox and achieve the voice of a 6-year-old girl. “What's different between a child's voice box and our voice box is that theirs is shorter and smaller, and even their heads are smaller — maybe proportionally big on their bodies. But it's like if you have a very tiny ukulele, the way it sounds is very different to a cello or a double bass or something, literally just by size. If you made that bass the size of a ukulele, it just sounds higher, so you have to cheat that in some way. I know some actors can literally bring their chin down or you can reduce the space in your mouth. There's a bunch of technical things, but that's just one part of the equation, I suppose,” she explained. Saif said she would also spend time chatting with her little cousin and watching documentaries to get a feel for how children spoke, as well as taking herself back to her own childhood memories when things were still fresh and new. “Diana's a fresh bot. AI literally hasn't existed for very long, in the same way that a child hasn't existed for very long. Everything's new, everything's abundantly interesting. There are things that me now as a 31-year-old, I'm maybe a bit jaded about or I know how that thing works. It's not actually that exciting. “But if you to tell yourself once again that you've never seen this before, you've never experienced this before, we don't get as many of those moments as adults, I would say, those moments where you just see a very beautiful sunrise and it stops you in your track and you're like, ‘I've never seen that before.’ We've just seen so many things before, and it takes away that enthusiasm. So just going back to that mindset of what life was like. And also there's a trap of her sounding too sweet, too sugary, and I wanted to try and avoid that as much as possible,” she continued. The duo’s performance directors also kept them on track; Saif credited them for helping to bring the “humor” to Diana's interactions with Hugh. “I think the edge she brings is her humor,” Saif said. “Kids are so funny, u",
+   "image": "https://assets-prd.ignimgs.com/2026/05/07/ss-9699288b90d0aad320e998f107b59edd27e9ea61-1920x1080-1778147420246.jpg",
+   "ts": 1796695684.9213972,
+   "msg": 1178
+  },
+  "9756363f41af": {
+   "url": "https://www.ign.com/articles/gta-6-is-a-big-success-but-some-fans-have-a-wishlist-of-quality-of-life-improvements",
+   "source": "IGN",
+   "title": "GTA 6 Is a Big Success, But Some Fans Have a Wishlist of Quality of Life Improvements",
+   "summary": "Despite receiving no shortage of praise since launch, some GTA 6 fans have a wishlist for how the game could be improved via post-launch updates.",
+   "content": "Despite receiving no shortage of praise since launch, some GTA 6 fans have shared a steadily-growing wishlist of changes to improve the game via post-launch updates. Now that more players are finishing GTA 6's story and viewing the game in its entirety, we're starting to see fans identifying a few of its shortcomings. Although GTA 6 is one of the best-reviewed titles in history , nothing is perfect, and there's always room for improvement. Some of the biggest critiques center around GTA 6 being a much more realistic game compared to previous entries in the series. For starters, it requires players go to a salon to get their hair and makeup done anytime they want to make any changes to Lucia's look. At players' safehouse, they have a few hairstyles and makeup options to choose from, but they're pretty basic. One fan wants Rockstar to add an option that allows you to permanently purchase hairstyles and makeup options, and then be able to use them freely at home. \"I definitely think Rockstar Games should add the hairstyles and makeup we’ve purchased to our mirror at home, because it’s annoying to try and remember where we got a certain hair, color, or makeup look from. Plus we have to drive over there and some of these places aren’t near [Vice City],\" one wrote. This ties into another request players have: GTA 6's map is massive, and you can spend a lot of time exploring all of its nooks and crannies. However, Jason and Lucia need to sleep to maintain their energy. It can be a huge pain in the butt when you're all the way up north and realize that you haven't slept in a while, so now you have to drive all the way back to Vice City for a quick power nap. Fans came up with a simple solution: let us sleep in our car, in an owned garage, or at the numerous motels/hotels around Leonida. In addition to all of this, fans want the ability to hang out with other characters like Cal. GTA 4 and 5 both allowed players to spend time with other characters, allowing you to connect with them more and hear new dialogue. Given that so much of the game is built around Jason and Lucia being a couple, slotting in other characters could probably work equally as well with some extra work. Things I'd add/change in GTA 6 after 160 hours of playtime: - Add a way to sleep while away from a safehouse, whether thats in the garages that you buy or in hotels. Both work. - A feature that allows you to register and buy airplanes/boats, plus a way to refuel boats and aircrafts. It's actually a super weird omission that you can't refuel boats at all. - Bring back the ability to hangout with side characters in the open world. I guess this is just a hold over from Red Dead 2 but not being able to go out with Cal or Dre'quan or Andy feels like such an odd omission because we do see Jason/Lucia doing that when character switching. I get the whole \"Jason & Lucia are on the run\" angle but they already hangout with these characters plenty in the story and don't see why they can't in the open world. - Make thunderstorms, hurricanes, fog, and other weather types far more common throughout the entire game. - The AI in racing's rubberbanding is far too aggressive - Hairstyles and Makeups bought at salons/barbers should be reapplyable at home for convenience - Mission replay, I think gold medals were probably removed to encourage more player expression rather than adhere to a rigid gameplay style but mission replay being gone makes no sense. - First person mode, guessing this will probably come in an update alongside the PC launch in 2027. — Synth Potato🥔 (@SynthPotato) December 5, 2026 Customizable aircrafts/boats, purchasable properties, and much more are also high up on fans' wishlists. One of their other big requests is a menu to replay missions. This was in GTA 5 and Red Dead Redemption 2, and was even originally planned for GTA 6 . Rockstar chose to ditch it, though, because the team felt that it would lessen the weight of your choices throughout the story. However, the",
+   "image": "https://assets-prd.ignimgs.com/2026/12/07/gta-6-jason-field-1796683395829.jpg",
+   "ts": 1796695686.6377618,
+   "msg": 1179
+  },
+  "06104f994844": {
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/rockstar-wanted-gta-6-to-feel-timeless-tonally-which-is-why-it-passed-on-6-7-memes-in-favor-of-classics-from-the-60s-and-70s/",
+   "source": "GamesRadar",
+   "title": "Rockstar wanted GTA 6 to feel \"timeless, tonally,\" which is why it passed on \"'6-7' memes\"",
+   "summary": "\"The trickiest stuff to play with is the most modern stuff that may age poorly, but Michael Mann? Always.\"",
+   "content": "null GTA 6 feels like a deliberately current, topical video game from its unparalleled photorealism to its examination of modern-day life in coastal Florida, but in terms of its in-game references and inspirations, Rockstar was careful not to draw from any sources that might not stand the test of time. Thank goodness for that, I say. I'm loving GTA 6, but if I stumbled across a reference to Skibidi Toilet, Taylor Swift's marriage to Travis Kelce, or anything with the -maxxing suffix, I'd probably put it down and never pick it back up again. GTA games have a certain pedigree to them, and although they're never afraid to tackle current issues, they tend to stick to ones that actually have lasting cultural influence. That is very much by design, according to Rockstar North co-studio head Rob Nelson. \"Classic is classic, and like the satire, we didn’t want to focus too hard on right now, on what might be forgotten in six months,\" he tells Slate . \"We didn’t want to do ‘6-7’ memes, for example. We chose to be careful, but hopefully consistent, timeless, tonally. \"We looked at The Getaway. Peckinpah was inspirational, obviously Bonnie and Clyde. Lots from the ’60s and ’70s. The trickiest stuff to play with is the most modern stuff that may age poorly, but Michael Mann? Always.\" One of the great things about a new GTA game is the way it reflects a very specific time in US culture. GTA 6 will always feel distinctly 2026, a time when you're more likely to huff vape clouds than plug-in air fresheners, when citizens are on edge about hyper-surveillance via Flock-style traffic cameras, and when everything you say and do could be captured by a stray influencer's mobile phone. At the same time, we're always living at the blossoms of roots laid down by our forebearers, and it's lovely that Rockstar would rather pay tribute to those roots than passing dalliances like, oh god , that damn 6-7 nonsense... Am I officially old? \"We don't consider ourselves to be the masters of anything\": GTA 6's Rob Nelson on building lived-in open worlds",
+   "image": "https://cdn.mos.cms.futurecdn.net/9fst5TAM4PncQmLQFGsT7Y-1920-80.jpg",
+   "ts": 1796695688.3428867,
+   "msg": 1180
+  },
+  "6ea3e8fcb563": {
+   "url": "https://insider-gaming.com/arkheron-shutting-down-bonfire-studios-closes/",
+   "source": "Insider Gaming",
+   "title": "Arkheron Shuts Down December 31 as Bonfire Studios Closes",
+   "summary": "Rob Pardo says Bonfire Studios will close after funding ran out, and Arkheron servers shut down on December 31. Refunds are planned. The post Arkheron Shuts Down December 31 as Bonfire Studios Closes appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1796695690.1688604,
+   "msg": 1181
   }
  },
- "updated_at": "2026-12-08T00:45:18Z"
+ "updated_at": "2026-12-08T02:12:06Z"
 }
