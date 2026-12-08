@@ -1,18 +1,6 @@
 {
  "telegram_offset": 990434161,
  "seen": {
-  "e4d2c860fc91": 1795560178.2497592,
-  "09448655c71e": 1795560178.2497592,
-  "965eff374de6": 1795560178.2497592,
-  "003f1eb00982": 1795560178.2497592,
-  "cdf8ec2943d6": 1795560256.8362844,
-  "f43e47a2c2d6": 1795560258.364678,
-  "9f678c22aefc": 1795560259.9036853,
-  "6adfec3a19f9": 1795560259.9037786,
-  "cdfae641408c": 1795560261.4291062,
-  "9d5f82def64a": 1795560262.9643362,
-  "a1e78003f5cb": 1795560264.5073423,
-  "566c5890be61": 1795560266.0391562,
   "a1633ea34175": 1795566541.5229652,
   "c880d7c24c13": 1795566543.1603162,
   "2feda3b8ec94": 1795571563.9917922,
@@ -1402,72 +1390,16 @@
   "1d00f0c991e7": 1796768673.459484,
   "3c0679695a91": 1796768673.4604437,
   "2b1f6891e34d": 1796768673.460451,
-  "72a758895a19": 1796768675.0867083
+  "72a758895a19": 1796768675.0867083,
+  "e303b3d8ecc2": 1796772549.4265575,
+  "f037e74fb9a8": 1796772549.4265895,
+  "51a2aed90896": 1796772551.0168495,
+  "f1534b962111": 1796772551.0169287,
+  "7ff97411fd79": 1796772551.0169375,
+  "d453ada78eff": 1796772551.0169435,
+  "605e2d827c22": 1796772552.5557063
  },
  "sent": [
-  {
-   "id": "cdf8ec2943d6",
-   "ts": 1795560257.164557,
-   "source": "IGN",
-   "title": "Cyberpunk 2 Is Still a Ways Out, but CD Projekt Red Says Its RPGs Will Come Out Faster in the Future",
-   "game": "Cyberpunk 2",
-   "event": "cd projekt red cyberpunk 2 development speed",
-   "msg": 535
-  },
-  {
-   "id": "f43e47a2c2d6",
-   "ts": 1795560258.7035432,
-   "source": "IGN",
-   "title": "'Crazy Secretive' — GTA 6 Voice Actor Reveals Details of Rockstar's 'Humongous' NDA",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 voice actor reveals massive nda details",
-   "msg": 536
-  },
-  {
-   "id": "6adfec3a19f9",
-   "ts": 1795560260.2289917,
-   "source": "Polygon",
-   "title": "Best way to reveal the map in GTA 6",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 how to reveal full map guide",
-   "msg": 537
-  },
-  {
-   "id": "cdfae641408c",
-   "ts": 1795560261.764199,
-   "source": "VGC",
-   "title": "GTA 6 has more framerate drops on PS5 than Xbox Series X, according to analysis",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 ps5 vs xbox series x performance comparison",
-   "msg": 538
-  },
-  {
-   "id": "9d5f82def64a",
-   "ts": 1795560263.3072007,
-   "source": "Polygon",
-   "title": "Vice City portal Easter egg location in GTA 6",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 vice city portal easter egg location",
-   "msg": 539
-  },
-  {
-   "id": "a1e78003f5cb",
-   "ts": 1795560264.8390706,
-   "source": "VGC",
-   "title": "Cyberpunk 2’s development team has grown, with plans to get even bigger next year",
-   "game": "Cyberpunk 2",
-   "event": "cyberpunk 2 development team grows to nearly 200",
-   "msg": 540
-  },
-  {
-   "id": "566c5890be61",
-   "ts": 1795560266.365297,
-   "source": "VGC",
-   "title": "Should You Participate in the Safe Word Mission in GTA 6?",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 safe word mission guide choices",
-   "msg": 541
-  },
   {
    "id": "a1633ea34175",
    "ts": 1795566541.960219,
@@ -7362,29 +7294,27 @@
    "game": "Destiny 2",
    "event": "bungie executive addresses destiny future and player frustration",
    "msg": 1257
+  },
+  {
+   "id": "f037e74fb9a8",
+   "ts": 1796772549.8167415,
+   "source": "IGN",
+   "title": "GTA 6 Has a Massive Conspiracy That Is Sending Fans All Over the Map Trying to Connect the Dots",
+   "game": "Grand Theft Auto VI",
+   "event": "gta 6 fans investigate map conspiracy",
+   "msg": 1258
+  },
+  {
+   "id": "d453ada78eff",
+   "ts": 1796772551.3556166,
+   "source": "GamesRadar",
+   "title": "\"If Metal Gear sells well, they'll let me make a weird game,\" Hideo Kojima hoped",
+   "game": "",
+   "event": "hideo kojima reflects on early metal gear career",
+   "msg": 1259
   }
  ],
  "pending": {
-  "b7261c4f7840": {
-   "url": "https://www.ign.com/articles/103-year-old-woman-competes-in-tekken-8-tournament-against-fellow-senior-citizens",
-   "source": "IGN",
-   "title": "103-Year-Old Woman Competes in Tekken 8 Tournament Against Fellow Senior Citizens",
-   "summary": "A 103-year-old woman is going viral after announcing her intentions to compete in a Tekken 8 tournament against fellow seniors.",
-   "content": "A 103-year-old woman is going viral after announcing her intentions to compete in a Tekken 8 tournament against fellow seniors. Toshiko Morishita is 103 years old. That means she was already in her 70s by the time the first Tekken game released in Japanese arcades in the mid-90s; now, more than 30 years later, she’s picking up an arcade stick and going to work practicing combos in the latest entry in Bandai Namco’s flagship fighting game franchise. Morishita made her debut in a YouTube video from Care Esports , an esports company that specializes in tournaments for senior citizens across a variety of video games to help keep them sharp and give them a fun activity. She’ll be taking part in a Tekken 8 tournament organized by this group as part of the 14th Care Esports Cup on December 6. She mains Jun Kazama, a character who was first introduced in Tekken 2 . She’s been playable in a handful of games in the franchise since then, with her most recent iteration being in Tekken 8. Jun isn’t exactly an easy character to learn, so it’s quite impressive that she’s Morishita’s fighter of choice — but it might have something to do with their shared love for nature, as Morishita is a big fan of flowers and even dabbled in flower arrangement as a hobby in the past. \"Well, at my age, I don’t expect to win, but even if I lose, it’s all in good fun,\" she said. “I’ll do my best.” Hiroshi Saito, facility director for Amigo Club Konan, described Morishita as “incredibly sharp,” saying she hasn’t shown any signs of cognitive decline and is fiercely independent. “She takes care of all her own needs and has a very clear sense of judgement, and she’s such a kind person who only asks for help when she truly can’t do something herself,” he said. “Regarding Tekken, I worried she might find a fighting game a bit too barbaric, but when she tried it, she said it was fun. “We really wanted to see a 103-year-old taking on such a new challenge. I think that’s something that can really encourage everyone, so I hope she enjoys herself this time.” Morishita isn’t the only elder who’s taking up fighting games; last year, French nursing home chain Domitys held a Street Fighter 6 tournament that paired its residents with younger players, with the winners getting an all-expenses paid trip to Evo France. And this November, a 52-year-old YouTuber revealed that he was using Tekken as a way to learn martial arts in order to keep up with his son. The elderly aren’t the only ones making a splash in the fighting game scene. A swath of young talent has also turned heads at tournaments over the last few years, with names like 14-year-old Craime making Top 8 at Evo 2026 , 17-year-old Blaz leading his team to victory at the Street Fighter League Americas Finals , and even a 13-year-old player wrecking shop in his Tekken bracket at Thaiger Uppercut just last month. Image Credits: Care Esports, YouTube",
-   "image": "https://assets-prd.ignimgs.com/2026/12/02/103-year-old-woman-competes-tekken-tournament-1796252716705.jpg",
-   "ts": 1796258190.6783614,
-   "msg": 907
-  },
-  "3743d4368d64": {
-   "url": "https://www.ign.com/articles/turtle-beach-is-doing-a-scavenger-hunt-inside-gta-6-and-you-can-win-25000-irl",
-   "source": "IGN",
-   "title": "Turtle Beach Is Doing a Scavenger Hunt Inside GTA 6, And You Can Win $25,000 IRL",
-   "summary": "Turtle Beach has announced a scavenger hunt within GTA 6, and the winner will get $25,000 in real, cold, hard cash.",
-   "content": "Turtle Beach has announced a scavenger hunt within GTA 6, and the winner will get $25,000 in real, cold, hard cash. For the last couple of months, we've seen countless brands riding the GTA 6 hype wave. Popeyes and Subway made a GTA sandwich, a burger chain partnered with Rockstar Games to turn itself into a fast food joint from the GTA universe, and much, much more. However, Turtle Beach isn't really asking you to buy anything; instead, they're giving one person a heap of money as part of a viral marketing campaign. The gaming hardware company has tasked fans with finding a palm tree in GTA 6 that closely resembles the one in their own logo. Vice City is of course filled with all kinds of palm trees, so it's sort of a needle-in-a-haystack situation. Players can snap a picture of various palm trees and upload it to Turtle Beach's website , where they will then give you a score based on how closely it matches up with the one in the company's logo. WIN $25,000 IN CASH 💰 No heist required. Just capture the palm trees you spot in-game for a chance to win. See you on the hunt. Details via link in bio or below. Open to individuals residing in a market where Turtle Beach products are sold, age of majority in their jurisdiction of residence. Void where prohibited. Entry Period ends 12/10/26. Subject to Rules; link in bio or here: https://t.co/jjx6Wyto2x — Turtle Beach (@TurtleBeach) December 1, 2026 The contest will run until December 10, and then a real arborist will review the top submissions to select a winner. It's a pretty crazy marketing stunt, but one that is bound to lead to a fun side quest for fans. Some GTA 6 players have been complaining there's not much to do after you finish the main story, so if you're spending a lot of time driving around, looking for cars to steal or corner stores to rob, this may be productive. Of course, you'll be competing against a lot of other people. Rockstar Games confirmed that GTA 6 sold 32.5 million copies in pre-sales alone , and PlayStation stated that 39 million people played the game on PS5 in the first week. As a result, there may be anywhere between 50 to 60 million people playing this game right now, if not more. In somewhat related news, a recent report also revealed new details about how much money Rockstar spent licensing the various songs featured in GTA 6 . As you might guess, it's a lot, but not every artist was pleased with the offers they received. Just getting started in GTA 6 or wondering what to do next? Check out the Official Grand Theft Auto 6 guide right here on IGN. If you're still getting your bearings, discover GTA's new systems with the Beginner's Guide - 67 Tips and Tricks , or get all the details on the first chapters with the Chapter 1 Guide and Tips , Chapter 2 Guide and Tips , and Chapter 3 Guide and Tips . If you're already driving all around Leonida and want to know everything there is to find and do, see the Leonida interactive map .",
-   "image": "https://assets-prd.ignimgs.com/2026/11/17/gta-6-spekulationen-beziehungssystem-1794933650291.jpg",
-   "ts": 1796258192.4169376,
-   "msg": 908
-  },
   "ba9b9d379e98": {
    "url": "https://www.ign.com/articles/it-felt-like-a-gut-punch-former-id-software-devs-say-devastating-xbox-layoffs-were-completely-unexpected-due-to-teams-small-size",
    "source": "IGN",
@@ -10364,7 +10294,27 @@
    "image": "https://cdn.mos.cms.futurecdn.net/aKsinAhHaPAXyLZ3PqPb6o-1920-80.jpg",
    "ts": 1796768675.5046434,
    "msg": 1257
+  },
+  "f037e74fb9a8": {
+   "url": "https://www.ign.com/articles/gta-6-gliding-man-conspiracy-easter-egg-firewatch-towers",
+   "source": "IGN",
+   "title": "GTA 6 Has a Massive Conspiracy That Is Sending Fans All Over the Map Trying to Connect the Dots",
+   "summary": "There's a massive GTA 6 conspiracy that is sending fans all around Leonida in hopes of tying various clues together.",
+   "content": "There's a massive GTA 6 conspiracy that is sending fans all around Leonida in hopes of tying various clues together. A few days ago, I was exploring GTA 6's map with no real goal; I just wanted to see what I would stumble across. I eventually pulled up to a firewatch tower in one of the game's northern mountain ranges and explored it. There, I found a locked shed with a keypad, so I figured the code must be nearby. Inside the tower itself, there was a sticky note with the code written on it. I cracked it open, expecting to find drugs, a stack of cash, or maybe a hidden weapon, but what I found was far more compelling: a log book for whoever mans the tower. It was clear that the employee who kept the log didn't take their job too seriously, rambling about orgies and whatnot. But the more I read, the more I realized there were subtle mentions of weird lights and strange happenings at one of the other towers. The author largely wrote these off, until I found an entire page that had an eerie drawing of a tall faceless figure, not unlike Slender Man. It didn't seem like just a random one-off discovery, so I tracked down the other watch tower mentioned in the log. When I got there, it was burnt to a crisp with no log book. The only thing left intact was a working radio, bizarrely enough. Other nearby firewatch towers had similar logs, mentioning a fire, other odd occurrences, and something ominously referred to as \"the gliding man.\" And of course, the gliding man was paired with a drawing of a tall faceless figure, similar to the one I found in the first tower. There's a much larger mystery afoot here, and the internet has already started trying to put the pieces together. I stumbled upon a video from YouTuber Ch0pper that shows how deep this thing really goes, which may help us understand more about the so-called gliding man. I highly recommend watching the entire video to get the full picture, but this goes beyond a mere few watch towers. It seems to connect to all of the alien abductions found elsewhere in GTA 6, the satirical indie game that you can play at your safehouse, and potentially even the larger history of Leonida itself. Ch0pper was able to connect the stories of the various towers, determining that they're at the center of a larger alien conspiracy. Pieces of meteorites, NPCs, and other buildings in the area also suggest that there's something extraterrestrial going on in this part of the world. He theorized that the black-and-white video game, Tenebrae Lux, may contain answers to this mystery... and he appears to be right. There are a bunch of notes you can find in this in-universe game with random, incomplete symbols. If you line them all up, they eventually create an eyeball... a symbol that was prominently featured in the watchtower log books. Again, if you want to learn more, watch Ch0pper's video, because it paints a very clear picture of just how wide-ranging this whole conspiracy is, but there's one thing that isn't included in that video that may tie into this wild goose chase. Earlier this week, fans discovered that one of the songs on the Circoloco Records Radio station appears to have a hidden broadcast . The cryptic message gives players instructions on how to find a hidden town. Is it related? I have no idea, but it wouldn't be too surprising. I tried to play the song on the radio found in the burnt watchtower, as it was already on that station by default, but nothing happened. The radio does have some use, though. If players show up to the burnt tower between 9PM and 3AM in-game, they will reportedly hear distorted noises emitted from the radio which will prompt confusion from Jason and Lucia. Anyone who played GTA 5 will likely get a bit of deja vu, as this feels very similar to the Mount Chiliad Mystery. In that game, the biggest mountain in San Andreas had a cryptic mural which seemed to hint at some grand conspiracy. Ultimately, it never really led anywhere, though Rockstar seemed to lean on the var",
+   "image": "https://assets-prd.ignimgs.com/2026/12/08/gta-6-jason-flashlight-1796756649848.jpg",
+   "ts": 1796772549.8167474,
+   "msg": 1258
+  },
+  "d453ada78eff": {
+   "url": "https://www.gamesradar.com/games/metal-gear/if-metal-gear-sells-well-theyll-let-me-make-a-weird-game-hideo-kojima-hoped-before-konami-sentenced-him-to-17-years-of-metal-gear-solid-sequels/",
+   "source": "GamesRadar",
+   "title": "\"If Metal Gear sells well, they'll let me make a weird game,\" Hideo Kojima hoped",
+   "summary": "\"I'm going to seize the opportunity to put 'A Hideo Kojima Game' on something totally bizarre!\"",
+   "content": "null Hideo Kojima's best-known and best-loved creation is certainly the Metal Gear Solid series, but it seems his ambitions lied elsewhere even when the classic PS1 entry was about to hit store shelves. Even then, he aspired to create something \"totally bizarre\" after Metal Gear's success, which casts the decades he then spent on the game's sequels in something of a disappointing light. Kojima said as much in a 1998 interview for Hyper PlayStation magazine, which was recently translated by shmuplations . Joined by fellow iconoclastic game creator Kenji Eno ahead of Metal Gear Solid's launch, Kojima boasted that he was already \"thinking about making\" his next project, which was \"going to be something truly outrageous.\" \"If Metal Gear sells well, they'll let me make a weird game,\" Kojima said. \"I'm going to seize the opportunity to put 'A Hideo Kojima Game' on something totally bizarre! (laughs)\" Of course, Kojima did put his name on plenty of bizarre things that followed, but I can't imagine that further Metal Gear sequels were what he had in mind when he was making these statements. Konami may have put him to work on 17 years' worth of Metal Gear Solid sequels, but he did manage to fill them with \"truly outrageous\" plot twists, \"totally bizarre\" characters, and unquestionably \"weird\" set pieces. He did work on other games during his Konami tenure, though largely as a producer while his focus remained on Metal Gear. He did, at least, manage to bring us Boktai: The Sun is in Your Hand, a GBA cult classic with a built-in sun sensor that requires you to go outside and soak up some rays in order to power your weapon. But his first opportunity to direct something other than Metal Gear was Silent Hills, which was cancelled as he and Konami had their messy breakup, leaving only the memories of PT behind. Maybe one of those games was the project Kojima was dreaming of. Or, maybe, it was Death Stranding, his first creation after going independent. Either way, I'm delighted to learn that the celebrated director was already considering the legacy of the \"a Hideo Kojima game\" moniker even this early in his career. Nintendo's Shigeru Miyamoto never wanted to compete with other game devs: \"I view the Rubik's Cube as my eternal rival\"",
+   "image": "https://cdn.mos.cms.futurecdn.net/UZ5WWHD35Q77mnsZMgSkCA-1920-80.jpg",
+   "ts": 1796772551.3556209,
+   "msg": 1259
   }
  },
- "updated_at": "2026-12-08T22:28:31Z"
+ "updated_at": "2026-12-08T23:33:07Z"
 }
