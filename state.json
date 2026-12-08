@@ -1,8 +1,6 @@
 {
  "telegram_offset": 990434161,
  "seen": {
-  "f22f3eff331b": 1795557000.0698104,
-  "8d5470a0c1d8": 1795557019.1500738,
   "e4d2c860fc91": 1795560178.2497592,
   "09448655c71e": 1795560178.2497592,
   "965eff374de6": 1795560178.2497592,
@@ -1396,18 +1394,17 @@
   "82014a6ec4c2": 1796761758.522686,
   "f422ba34681e": 1796764924.1451786,
   "345053fdbc3e": 1796764943.5305514,
-  "4246e4dfae68": 1796764945.8387086
+  "4246e4dfae68": 1796764945.8387086,
+  "2778d0448eb5": 1796768659.5887105,
+  "a60d52bb81bd": 1796768659.5887105,
+  "2c3368da9979": 1796768670.2026944,
+  "d8af983bc6b9": 1796768671.8348594,
+  "1d00f0c991e7": 1796768673.459484,
+  "3c0679695a91": 1796768673.4604437,
+  "2b1f6891e34d": 1796768673.460451,
+  "72a758895a19": 1796768675.0867083
  },
  "sent": [
-  {
-   "id": "8d5470a0c1d8",
-   "ts": 1795557019.7697992,
-   "source": "VGC",
-   "title": "GTA 6 Chapter 5 Mission List: Every Mission in Order & Point Of No Return",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 chapter 5 mission list",
-   "msg": 534
-  },
   {
    "id": "cdf8ec2943d6",
    "ts": 1795560257.164557,
@@ -7329,49 +7326,45 @@
    "game": "Astrae Oratio",
    "event": "astrae oratio release window teased",
    "msg": 1253
+  },
+  {
+   "id": "2c3368da9979",
+   "ts": 1796768670.6347349,
+   "source": "GamesRadar",
+   "title": "GTA 6 is \"mind-blowing,\" says Kingdom Come 2 lead: \"It's the sum of all the little things\"",
+   "game": "Grand Theft Auto VI",
+   "event": "kingdom come 2 lead calls gta 6 mind blowing",
+   "msg": 1254
+  },
+  {
+   "id": "d8af983bc6b9",
+   "ts": 1796768672.2593603,
+   "source": "GamesRadar",
+   "title": "Pokemon Pokopia now works on Switch 1 thanks to hackers, and other Switch 2 games are getting ported",
+   "game": "Pokemon Pokopia",
+   "event": "hackers port switch 2 games to switch 1",
+   "msg": 1255
+  },
+  {
+   "id": "2b1f6891e34d",
+   "ts": 1796768673.886599,
+   "source": "GamesRadar",
+   "title": "Valve is officially going to court: monopoly lawsuit against Steam maker gets trial date",
+   "game": "",
+   "event": "valve steam monopoly lawsuit receives trial date",
+   "msg": 1256
+  },
+  {
+   "id": "72a758895a19",
+   "ts": 1796768675.5046384,
+   "source": "PC Gamer",
+   "title": "Bungie's head of product says frustration over Destiny's fate is 'justified'",
+   "game": "Destiny 2",
+   "event": "bungie executive addresses destiny future and player frustration",
+   "msg": 1257
   }
  ],
  "pending": {
-  "526347b643e9": {
-   "url": "https://www.polygon.com/2026-best-video-game-action/",
-   "source": "Polygon",
-   "title": "Inside 2026’s Best Video Game Action",
-   "summary": "The makers of Onimusha, Gears of War, Denshattack, Ace Combat, Mina the Hollower, Galactic Racer, and more tell all.",
-   "content": "We love watching people do impossible things in movies. And us action obsessives will happily spend 20 minutes watching stunt performers explain how they threw themselves through a window, or VFX artists break down exactly how they made a spaceship explode without actually exploding a spaceship. There is something irresistible about pulling back the curtain on the machinery that makes action feel real.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/action.jpg",
-   "ts": 1796244749.1487777,
-   "msg": 903
-  },
-  "5d0e4f733fd4": {
-   "url": "https://www.ign.com/articles/fateextra-record-we-played-the-remakes-alice-in-wonderland-inspired-round-3",
-   "source": "IGN",
-   "title": "Fate/Extra Record: We Played the Remake’s Alice in Wonderland-Inspired Round 3",
-   "summary": "Through roughly two hours of hands-on play, it was clear that the signature character charm and mystery-filled scenario of the Fate series have been faithfully translated into modern graphics and a modern combat system in Fate/Extra Record. It shows great promise as a remake that can be enjoyed even by Fate fans who haven't played the original or players unfamiliar with deck-building battles.",
-   "content": "Fate/Extra Record, the remake of the 2010 RPG Fate/Extra, will finally be released on January 28, 2027 — seven years after its announcement on the original game's 10th anniversary in 2020. IGN had the exclusive opportunity to play its Round 3 stage, experiencing a story of charismatic Masters and Servants rendered with modern graphics, as well as exhilarating battles reimagined as a deck-building command battle system. The story takes place in SE.RA.PH, a digital virtual world constructed on the moon. Here, players take on the role of an amnesiac Master, fighting alongside a partner Servant in the Moon Holy Grail War over the Holy Grail, an omnipotent wish-granting device. We begin Round 3 after the player has already won two matches in the tournament-style Holy Grail War. Players are given a seven-day grace period between matches, during which they must complete missions such as traversing the Arena, obtaining two keys required to enter the final battle, and uncovering the True Name of the opposing Servant. The Arena is a 3D dungeon featuring symbol encounters, where battles begin upon making contact with roaming enemies. Fate/Extra Record's basic loop involves solving puzzles in the Arena, defeating enemies to unlock checkpoints, periodically returning to base to rest and replenish items, and gathering information leading to the opposing Servant's True Name before time runs out. The next opponents are two identical-looking girls: Alice and, uh, Alice. The two propose playing make-believe with the protagonist and announce that they are waiting in the deepest part of the dungeon alongside a giant monster that appeared out of nowhere. Who are these two girls, who are said to have mercilessly torn off the limbs of their previous opponents? Is the monster waiting by their side their Servant for this battle? Amid this air of mystery, the protagonist and their Servant explore the Arena in search of the first key needed for the decisive battle against Alice and Alice. The Arena the protagonist faces in Round 3 is filled with custard pudding, candy and waffles, and patrolled by Trump Soldiers. Despite technically being cyberspace, the environment’s aesthetic is clearly inspired by Alice's Adventures in Wonderland and Through the Looking-Glass. The Trump Soldiers fire moon-shaped cannonballs with faces to block your progress, requiring players to find the Hero’s Shield hidden somewhere in the dungeon to deflect them. This adds a new combat mechanic to Round 3, shaking up the gameplay from simply fighting roaming enemies. Fate/Extra Record's basic loop involves solving puzzles in the Arena, defeating enemies to unlock checkpoints, periodically returning to base to rest and replenish items, and gathering information leading to the opposing Servant's True Name before time runs out. As mentioned earlier, combat plays out as a deck-building command card battle, where you spend Action Points to play command cards that you draw each turn. Since Round 3 occurs at a point where the protagonist has experienced a fair amount of combat and is beginning to be recognized as a formidable contender, the enemies in the Arena are starting to put up quite a fight. Players can choose their partner Servant from three characters: Saber, who aims for devastating one-hit kills; Archer, who overwhelms opponents with high-volume attacks; and Caster, who specializes in tricky, technical strikes. Saber, the partner I used, features a tactic centered on accumulating Rose cards in her hand to boost the power of specific Attack cards. These Rose cards can be obtained one at a time by using specific cards such as Rose Display, and carry over between turns to remain in your hand. Rose increases Saber's attack power; for example, the Attack card Rosa Ictus gains +4 damage for every Rose card in your hand. As turns progress, you can easily accumulate four or five Rose cards, causing the card's power to multiply in no time. You can also consume Rose cards to boost the p",
-   "image": "https://assets-prd.ignimgs.com/2026/12/02/ss-d560f539876bba23efce9bfbcb66a874186e436a-1920x1080-1796239572022.jpg",
-   "ts": 1796244750.7920191,
-   "msg": 904
-  },
-  "0cfee563868c": {
-   "url": "https://www.ign.com/articles/gta-6s-music-licensing-costs-have-reportedly-leaked-rockstar-estimated-to-have-spent-as-much-as-16-million-on-songs",
-   "source": "IGN",
-   "title": "GTA 6's Music Licensing Costs Have Reportedly Leaked, Rockstar Estimated to Have Spent as Much as $16 Million On Songs",
-   "summary": "Rockstar Games spent an eye-watering amount of money licensing music for GTA 6, according to leaked details.",
-   "content": "Rockstar Games spent an eye-watering amount of money licensing music for GTA 6 , according to leaked details. A new report from The Ankler states that Rockstar Games is estimated to have spent anywhere from $11 million to $16 million+ licensing music for GTA 6. This doesn't even account for the original music that was created for the game's flashy album, which features new songs from Travis Scott, Morgan Wallen, and Keith Richards. The game itself utilizes a plethora of specially-created music from Michael McDonald and The Weeknd in collaboration with French electronic duo Justice, who scored the game. The numbers we're discussing here, however, are strictly regarding pre-existing songs licensed for the game's radio. According to The Ankler , Rockstar Games employed a flat fee structure based on the popularity of an artist. Typically, licensing music is a negotiation process, but the report claims that wasn't the case here due to the massive catalog of songs needed for the game. To streamline the process and avoid a ballooning budget, Rockstar reportedly based fees on the artists' most popular record. If an artist's most popular record hit gold status (about 500k units sold), they would get $7,500. Rockstar also has to pay the record label, so they essentially pay the same amount twice. You can view the breakdown, per The Ankler's reporting on a leaked document, below. Rockstar's Alleged Licensing Fees for GTA 6 Music Below Gold (Fewer than 500k units sold of a record): $6,875 ($13,750 combined cost) Gold: $7,500 ($15,000 combined cost) Platinum (1 million records sold): $8,750 ($17,500 combined cost) 2x Platinum: $10,000 ($20,000 combined cost) 5x Platinum : $15,000 ($30,000 combined cost) 10x Platinum : $20,000 ($40,000 combined cost) The Ankler noted that this would mean Rockstar paid $80,000 for the two U2 songs featured in GTA 6, as the band's album, The Joshua Tree, hit 10x platinum. Neither song is sourced from that album, but Rockstar's formula operates based on an artist's peak popularity, rather than the success of individual records or songs. That may not seem like a lot for a game that grossed just shy of $3.8 billion dollars in its first day of release and has shattered all kinds of entertainment records , but it can pay off in other ways. GTA 6 is a game that is being played by tens of millions of people, and the in-game soundtrack may expose them to songs that they'll seek outside of the game. There's already proof of this happening, as Carly Rae Jepsen's 2015 song, Run Away With Me, is featured prominently in the game's story. Spotify streams of the song have skyrocketed by 940% in the United States alone and it re-emerged on various charts following the game's release , showing a huge boost in popularity for the track. There are a handful of significant needledrops in GTA 6's story, including Jepsen's pop song and Dire Straits' Money for Nothing. Given they're more prominently placed in GTA 6's story during key moments, it's unclear if they commanded a larger licensing fee compared to music exclusively played on the radio, or if the promise of exposure was enough. Regardless, not everyone was interested in Rockstar's flat-rate pay structure. In 2024, a band known as Heaven 17 was sent an offer to include their song, Temptation, in GTA 6. The band's co-founder, Martyn Ware, blasted Rockstar on social media for offering them a $7,500 figure . Users were divided on Ware's response, urging him that GTA 6's popularity could actually help him more than a single payment, while others applauded him for sticking to his guns. The Ankler also noted that there are no additional royalty payments for songs featured in GTA 6, so any extra revenue would have to be sparked by fan interest following the game's release. Whether it would've made a big impact for Heaven 17 would've come down to if the song resonated with players in a big way.",
-   "image": "https://assets-prd.ignimgs.com/2026/12/02/gta-6-jason-bags-1796244934007.jpg",
-   "ts": 1796250715.5777886,
-   "msg": 905
-  },
-  "8481c12f02cc": {
-   "url": "https://www.ign.com/articles/this-skyrim-mod-manages-to-make-killing-npcs-uncomfortably-awkward",
-   "source": "IGN",
-   "title": "This Skyrim Mod Manages to Make Killing NPCs Uncomfortably Awkward",
-   "summary": "A new Skyrim mod transforms routine NPC murders into deeply awkward encounters, adding realistic reactions and lingering consequences that change how you play.",
-   "content": "Serial Skyrim modder 'Blurbs' has created a mod that might make you think twice about gutting that NPC on your next playthrough — not because you'll incur the wrath of the local guards or rack up a hefty bounty, but because you'll have to deal with something far worse: an uncomfortable conversation. The mod requires players to personally inform the friends and family of any NPC they murder that their loved one has shuffled off this mortal coil. Making the whole experience significantly more brilliant is the fact that those grieving relatives are voiced by members of Blurbs' Twitch chat. \"I modded Skyrim so that every time you kill an NPC, you have to break the news to their family and friends,\" Blurbs explained in a post on X. In the clip he shared, a naked NPC responds with, \"I'm so upset, you have no idea,\" while another asks for the dead body. I modded Skyrim so that everytime you kill an NPC, you have to break the news to their family & friends ...who of course are voiced by Twitch Chat https://t.co/yEqsRuIkiq — Blurbs (@Blurbstv) December 1, 2026 There's something particularly funny about introducing the emotional consequences of murder to a game in which most of us have, at some point, slaughtered an entire household just to see what was in a chest. It's considerably easier to justify your actions when the extent of the fallout is a guard shouting at you about crimes against Skyrim and her people. The mod is part of Blurbs' Mod Factory series, in which the content creator solicits ideas from his viewers and makes them a reality, regardless of how ridiculous they might be. Previous efforts have seen Blurbs introduce the ability to defeat dragons by engaging them in political debates , replace the effects of dragon shouts with an explosion of chickens, and give the notoriously irritating Nazeem the ability to replicate himself. He's also previously turned Red Dead Redemption 2 into a Pokémon-style RPG. I modded Skyrim so you can only defeat dragons by debating them on the geopolitics of Tamriel. Unfortunately, Twitch chat forgot the geopolitics part almost immediately... https://t.co/Ad6Grw87ZR — Blurbs (@Blurbstv) April 15, 2026 Fifteen years after its original release, Skyrim 's modding community is still finding new and increasingly inventive ways to breathe life into Bethesda's RPG. Though in this particular instance, it's less about breathing life into its inhabitants and more about making you feel sufficiently terrible for taking it away.",
-   "image": "http://assets2.ignimgs.com/2012/05/24/0104010506jpgjpg-8cdb40.jpg",
-   "ts": 1796250717.2491677,
-   "msg": 906
-  },
   "b7261c4f7840": {
    "url": "https://www.ign.com/articles/103-year-old-woman-competes-in-tekken-8-tournament-against-fellow-senior-citizens",
    "source": "IGN",
@@ -10331,7 +10324,47 @@
    "image": null,
    "ts": 1796764944.638579,
    "msg": 1253
+  },
+  "2c3368da9979": {
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6s-open-world-is-mind-blowing-says-kingdom-come-deliverance-2-lead-its-the-sum-of-all-the-little-things/",
+   "source": "GamesRadar",
+   "title": "GTA 6 is \"mind-blowing,\" says Kingdom Come 2 lead: \"It's the sum of all the little things\"",
+   "summary": "\"It's how Lucia greets you when you come home or when Jason greets you\"",
+   "content": "null At this point, we've heard from enough game developers about how amazing GTA 6 is, but I'm making an exception in this case because the praise is coming from someone responsible for one of the greatest open world RPGs I've ever played, Kingdom Come: Deliverance 2. I've you've read my work with any regularity over the last year-and-change, you'll know how much I love Kingdom Come: Deliverance 2. In fact, until GTA 6, I probably would've said it's the most immersive open world game I've ever played. That's why Kingdom Come: Deliverance 2 lead designer Prokop Jirsa's words hold some extra weight when commenting on another game's open world. Talking to PCGamesN about GTA 6's impact on the genre, Jirsa says he's \"amazed at how well crafted the GTA 6 world is,\" even if his expectations going in were already sky high based on available information. \"They worked on it for many years,\" says Jirsa. \"There were estimates of the budget they had, so I expected something great, but to actually see it, to see the level of polish, the amount of work put into every little nook and cranny in the world, it's just mind-blowing to be honest. \"I think it's the sum of all the little things,\" he adds. \"It's how Lucia greets you when you come home or when Jason greets you; it's what they say to each other when they wake up; it's what they say after a successful heist; it's how you can hold hands. It's amazing.\" Gamers and game developers alike have been experiencing Rockstar's opus, mouths agape, for the past few weeks now, and pretty much everyone agrees that it's a technical achievement beyond anyone's expectations. One of my favorite reactions has been from Naughty Dog design director Michael Barclay, who said: \"GTA VI appears to me as a Bugatti Veyron would to a nervous Victorian child,\" really underscoring how impossible Rockstar's world seems even to fellow AAA game devs. From my perspective, I tend to agree with Jirsa. The biggest advancement in open world realism has been GTA 6's NPCs, which react to a living world with a level of depth and variety I've never seen any other game come close to. It's the first game to actually make me feel bad for killing NPCs, which hopefully says more about GTA 6 than me. Any-who... Rockstar wanted GTA 6 to feel \"timeless, tonally,\" which is why it passed on \"'6-7' memes\" in favor of classics \"from the '60s and '70s\"",
+   "image": "https://cdn.mos.cms.futurecdn.net/ZXZG5Fz6pTkbGmN9zrfbvN-1920-80.jpg",
+   "ts": 1796768670.6347394,
+   "msg": 1254
+  },
+  "d8af983bc6b9": {
+   "url": "https://www.gamesradar.com/games/pokemon/pokemon-pokopia-now-works-on-switch-1-thanks-to-hackers-and-other-switch-2-games-are-getting-ported-too/",
+   "source": "GamesRadar",
+   "title": "Pokemon Pokopia now works on Switch 1 thanks to hackers, and other Switch 2 games are getting ported",
+   "summary": "Ounce2NX \"fills in what the Switch 1 is missing and converts the game's shaders for its GPU\"",
+   "content": "null A hacker has done something that once seemed impossible: porting Switch 2 games to Switch 1. Yes, if you've got a jailbroken OG Switch you can now play Pokemon Pokopia on it at a perfectly reasonable frame rate. Other Switch 2 games are also getting backported, though you shouldn't expect the entire Switch 2 library to come to the last-gen console. The ports are made possible with a tool called Ounce2NX, from developer traumzip (via GBAtemp ). Notably, the project's GitHub doesn't indicate any use of AI coding agents, unlike many recent homebrew projects. \"Ounce2NX runs Switch 2 games natively on a Switch 1, from your own game dumps,\" as traumzip explains. The tool takes a dumped Switch 2 game and converts it to work with the Switch 1 hardware via a PC application. The program itself \"contains no game files, keys or Nintendo code\" – it simply \"fills in what the Switch 1 is missing and converts the game's shaders for its GPU.\" Here's Pokémon Pokopia running on an original Nintendo Switch 1 via Ounce2NX. No overclocking, default settings, recorded on the console itself.It runs at around 30fps, with some drops in busy areas.➡️ https://t.co/4C6rSWLap4 https://t.co/h2QHht79X7 December 7, 2026 Currently, three games have been tested and confirmed to work: Pokemon Pokopia, Mario Tennis Fever, and Fast Fusion. Of those, Pokopia is certainly the most notable. Performance tests suggest that it \"runs at around 30fps, with some drops in busy areas,\" though those can be smoothed out somewhat by overclocking the jailbroken console. Everything is compressed to fit within the Switch 1's limited RAM, so you'll see a dramatic hit to the quality of textures in particular. It's a bit, uh, 'potato mode,' but if that's what it takes to get a current-gen game running at 30fps on a last-gen console, the visual hit is a small price to pay. It's a miracle this thing runs at all. While support for additional games is in development, there's a limit to how far this can go. To The Legend of Zelda: Ocarina of Time remake in particular, tramzip says it \"will be hard to do,\" since it's unlikely to fit within the Switch 1's RAM limits. \"Even if it fits,\" traumzip continues, \"I don't think the gpu and cpu can keep up with it.\" New PS5 system update arrives days after hacker teases new jailbreak, but Sony's \"security fixes\" may be too little, too late",
+   "image": "https://cdn.mos.cms.futurecdn.net/V9gurAjmyTHEYm8uheYBBm-1920-80.jpg",
+   "ts": 1796768672.2593641,
+   "msg": 1255
+  },
+  "2b1f6891e34d": {
+   "url": "https://www.gamesradar.com/games/valve-is-officially-going-to-court-monopoly-lawsuit-against-steam-maker-gets-trial-date/",
+   "source": "GamesRadar",
+   "title": "Valve is officially going to court: monopoly lawsuit against Steam maker gets trial date",
+   "summary": "Valve was accused of suppressing competition and exploiting its dominance in 2021",
+   "content": "null A lawsuit against Valve stretching back to 2021 is set to go to jury trial in May 2027, according to court documents released this month. Spotted by the GameDiscoverCo newsletter , the Valve antitrust litigation will begin trial May 17. The latest proceedings confirm the trial is set to run for three weeks, with a pretrial conference on May 3. Jury selection begins May 14. \"Following the December 1, 2026, scheduling conference, the Court sets the following trial and related dates for the claims of the certified class of game developers and publishers ('Publisher Class,' Dkt. No. 392) against Valve Corporation,\" it reads. This antitrust lawsuit now encompasses over 700 documents. In the very first complaint, filed April 27, 2021, plaintiffs Wolfire Games, a publisher seeking to represent game developers, and William Herbert and Daniel Escobar, residents of Florida and New York respectively, jointly accused Valve of leveraging an illegal monopoly over the PC gaming market to suppress competition and exploit consumers, developers, and publishers. The lawsuit was made on behalf of a class defined as: \"All persons and entities who, directly or through an agent, purchased or sold a PC game on the Steam Store in the United States from January 28, 2017 through the present (the 'Class Period').\" Specific allegations included: \"Steam has illegally monopolized the market for PC desktop game distribution,\" \"Valve distorts competition through the Steam key price parity provision,\" and \"Valve uses its key-based model to block competition for third-party distribution.\" The case also claimed that \"attempts at entry into the relevant markets have failed because of Valve's conduct.\" That point highlighted EA, Discord, Microsoft, Amazon, Google, and the Epic Games Store as would-be Steam competitors – all of which, you might argue, failed to oust Steam simply because they produced god awful ways to buy and play games. This should not be confused with the $900 million UK lawsuit over Valve allegedly over-charging for games and DLC, which was cleared to go to trial earlier this year. The trial period is still months away, but the fact it's happening at all, and that this whole case is still going after more than five years, speaks to just how deep both sides have dug in their heels. A settlement looks unlikely. That initial complaint demanded \"a trial by jury on all issues so triable,\" and the plaintiffs will seemingly get most of their wish, at least for now. Valve's Gabe Newell argued gamers \"have enormous choice\" when grilled over Steam's alleged monopoly on PC gaming – report",
+   "image": "https://cdn.mos.cms.futurecdn.net/e9BjePmSgrZEco3CobRWCU-1920-80.jpg",
+   "ts": 1796768673.886603,
+   "msg": 1256
+  },
+  "72a758895a19": {
+   "url": "https://www.pcgamer.com/games/fps/bungies-head-of-product-says-frustration-over-destinys-fate-is-justified/",
+   "source": "PC Gamer",
+   "title": "Bungie's head of product says frustration over Destiny's fate is 'justified'",
+   "summary": "The studio's chief strategist says restoring Destiny is a \"life mission.\"",
+   "content": "null This week, Bungie is releasing Marathon's massive Symbiosis update as an attempt to reorient its extraction shooter's trajectory with PvE and team deathmatch offerings. That substantial revision is emblematic of the greater course correction ongoing at the studio as it works to climb back from its nadir of studio mismanagement, repeated layoff waves, and the all-in gamble on Marathon's extraction-centric future. One of the most dramatic casualties of Bungie's recent history was Destiny 2, which was ushered into end-of-service in May—and then drew enough grieving Guardians with its farewell update to dwarf Marathon's player activity. While Destiny has since been un-canceled , Bungie head of product Josh Deane said in a video interview with Jake Lucky this week that any lingering frustration over the fates of Destiny and Marathon is \"justified.\" Deane moved into the role of head of product at Bungie in June during the shuffling of studio leadership and staff cuts that accompanied Destiny 2's end-of-service announcement. On LinkedIn , he describes his role as being \"responsible for stewarding Bungie’s values, studio / product vision, and portfolio strategy.\" It's notable then that, when asked what it was like to see the reactions from players who felt Destiny 2 was being shelved for Marathon's sake, he said he empathized with the feeling. \"I don't think it was just about viewing it from the community. It was also what I felt. And that is in very much a shared space of not just empathy but frustration that we had gotten to the point where we were,\" Deane said. \"Because the community reaction—I think they're justified, in looking at how us as a studio were managing both of these games and worlds and communities.\" According to Deane, it's now a \"life mission\" to restore Destiny as \"an essential part of our future\"—a sentiment that Bungie had expressed in September 2026 as it laid out its initial plans for the studio's future . But he said he can \"appreciate the skepticism,\" accepting that the studio's operating on a good will deficit until it can deliver on those promises. Still, he insisted that—even during a pivotal week for Marathon's success—\"probably the majority\" of his efforts are devoted to locking down a meaningful trajectory for Destiny's future. \"It's a very tough space. It's a road to recovery. It's going to take longer than any of us would like. That's probably the thing that we got to solve the most,\" Deane said. \"But we believe in the vision that we have for how to do this in a really powerful way.\" 2026 games : All the upcoming games Best PC games : Our all-time favorites Free PC games : Freebie fest Best FPS games : Finest gunplay Best RPGs : Grand adventures Best co-op games : Better together",
+   "image": "https://cdn.mos.cms.futurecdn.net/aKsinAhHaPAXyLZ3PqPb6o-1920-80.jpg",
+   "ts": 1796768675.5046434,
+   "msg": 1257
   }
  },
- "updated_at": "2026-12-08T21:26:21Z"
+ "updated_at": "2026-12-08T22:28:31Z"
 }
