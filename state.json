@@ -1,11 +1,6 @@
 {
  "telegram_offset": 990434161,
  "seen": {
-  "79addfe68996": 1795639132.8063421,
-  "4e08b6a3ec37": 1795639186.0507026,
-  "24aad67d3cbd": 1795639187.5983107,
-  "76c2b0b1a5ed": 1795639187.5983758,
-  "ed24b65e2ed0": 1795639187.5983822,
   "782cc6dc85c6": 1795642847.9114332,
   "e614da20d17c": 1795642847.9114676,
   "59446fc27a7b": 1795646024.937372,
@@ -1500,27 +1495,25 @@
   "0d55a8cbd657": 1796847021.738342,
   "d2c80a530c89": 1796847032.4711754,
   "3ede267b67fd": 1796847034.2036695,
-  "8545d22cf583": 1796847034.2037787
+  "8545d22cf583": 1796847034.2037787,
+  "23fe49312dae": 1796851024.0043206,
+  "b7584b7d1f69": 1796851025.6458588,
+  "b4a7729711ac": 1796851025.6459303,
+  "2c28efda72ef": 1796851027.2692487,
+  "7ed4497bbe80": 1796851027.2693691,
+  "4e56d4010854": 1796851027.2693746,
+  "907a4a693514": 1796851027.269379,
+  "f6e20388b01d": 1796851028.878126,
+  "1ea9570b0865": 1796851062.0967634,
+  "8e5f5615ec4e": 1796851062.0967987,
+  "fb2b3cc1595f": 1796851062.096805,
+  "bc145e2aa474": 1796851062.0968103,
+  "d38d41f9d860": 1796851063.780948,
+  "e696339144d4": 1796851063.7810283,
+  "8f162fa796a4": 1796851063.7810369,
+  "89f14b227023": 1796851065.5263374
  },
  "sent": [
-  {
-   "id": "4e08b6a3ec37",
-   "ts": 1795639186.3981793,
-   "source": "Polygon",
-   "title": "Fortnite Cracks Down on Pirate Shop Token Cheaters and Teammates",
-   "game": "Fortnite",
-   "event": "fortnite pirate shop token cheaters crackdown",
-   "msg": 603
-  },
-  {
-   "id": "ed24b65e2ed0",
-   "ts": 1795639187.9417255,
-   "source": "VGC",
-   "title": "‘No one gets left behind’: CDPR says The Witcher 4 will launch on Xbox day one, despite Sony agreement",
-   "game": "The Witcher 4",
-   "event": "the witcher 4 xbox day one launch confirmed",
-   "msg": 604
-  },
   {
    "id": "e614da20d17c",
    "ts": 1795642848.448883,
@@ -7577,69 +7570,63 @@
    "game": "Marathon",
    "event": "marathon player count surges after new update",
    "msg": 1331
+  },
+  {
+   "id": "23fe49312dae",
+   "ts": 1796851024.445761,
+   "source": "IGN",
+   "title": "Call of Juarez: Gunslinger Is Free to Keep on Steam",
+   "game": "Call of Juarez: Gunslinger",
+   "event": "call of juarez gunslinger free on steam",
+   "msg": 1332
+  },
+  {
+   "id": "b4a7729711ac",
+   "ts": 1796851026.0691442,
+   "source": "GamesRadar",
+   "title": "GTA 6 Online reportedly at least 6 months away",
+   "game": "Grand Theft Auto VI",
+   "event": "gta 6 online delayed to summer 2027",
+   "msg": 1333
+  },
+  {
+   "id": "907a4a693514",
+   "ts": 1796851027.678021,
+   "source": "PC Gamer",
+   "title": "Heck yeah, another word nerd game about deduction and translation has me hooked",
+   "game": "The Archives of Trevosa",
+   "event": "the archives of trevosa word deduction game feature",
+   "msg": 1334
+  },
+  {
+   "id": "f6e20388b01d",
+   "ts": 1796851033.3298583,
+   "source": "Insider Gaming",
+   "title": "‘GTA 6 Lucia’ Nude Searches Drove GTA Up 8,600% on PornHub This Year",
+   "game": "Grand Theft Auto VI",
+   "event": "gta 6 lucia pornhub search statistics",
+   "msg": 1335
+  },
+  {
+   "id": "bc145e2aa474",
+   "ts": 1796851062.5808504,
+   "source": "Polygon",
+   "title": "3 Reasons Final Fantasy 17 Won't Show Up at The Game Awards 2026",
+   "game": "Final Fantasy XVII",
+   "event": "final fantasy 17 game awards rumors",
+   "msg": 1336
+  },
+  {
+   "id": "8f162fa796a4",
+   "ts": 1796851064.326224,
+   "source": "Insider Gaming",
+   "title": "Tencent to Invest Nearly $500M More in Ubisoft’s Vantage Studios",
+   "game": "",
+   "event": "tencent invests 500m in ubisoft vantage",
+   "msg": 1337
   }
  ],
  "pending": {
-  "897058ac14bb": {
-   "url": "https://www.ign.com/articles/gta-6-speedrunning-irredeemable-pick-up-lucia-1-million-dollars",
-   "source": "IGN",
-   "title": "From Picking Up Lucia to Becoming Irredeemable, Here Are All the Ways People Are Already Speedrunning GTA 6",
-   "summary": "The leaderboards for GTA 6 speedrunning open later this month. In the meantime, runners are practicing in their own creative categories.",
-   "content": "GTA 6 has been out for a couple of weeks now, so inevitably, players are already looking for ways to speedrun it. After all, GTA 5 has a very competitive speedrunning scene, with the Any% speedrun down to five hours and 36 minutes. Warning! GTA 6 spoilers follow. However, with many of us still struggling to get through GTA 6 at a normal pace, speedrunning for this game hasn't kicked off in earnest just yet. Some streamers are practicing techniques, trying to find skips, and knuckle down in earlier parts of the game ahead of their full speedruns. For now, we're still waiting to see where the records land. In fact, Speedrun.com hasn't even opened its GTA 6 leaderboards yet. The embargo lifts on December 14, giving runners time to both beat the game normally and research their speedruns. In the meantime, some players are still eager to speedrun something to do with GTA 6, which is where smaller, often more lighthearted categories spring up. The first category like this is Lucia%. The rules here are simple: blast your way through GTA 6, up until the point you pick up Lucia from prison. That means doing the first few tasks as Jason as quickly as possible, and all without getting distracted by unnecessary side content. Speedrunner EZScape has shared his own run , where he breaks down each step. Here, he manages to pull everything off in 49 minutes, 27 seconds. This is accomplished with a few tricks, particularly one that lets you skip phone calls which take up a lot of time. However, you also need to know every early game mission like the back of your hand, so you're doing everything as quickly as possible. If we break it down to milliseconds, this has been ever so slightly beaten by another runner , but we can expect it to come down much further than that as more skips and more optimal paths are discovered. The other category I'm seeing float around is much less sane than this. Others are speedrunning how fast they can get their criminal profile to go from Professional to Irredeemable. Yes, that basically means just going on a giant killing spree until you're told you've committed so much evil that you cannot come back from it. From what I can see, PR0B4BL3C4US3S has the record over on YouTube, managing to become Irredeemable in just three minutes and 15 seconds. They accomplish this by driving a huge vehicle across the beach, running over as many NPCs as possible. Another method is to just go on a huge shooting spree, although you'll need to avoid dying before your criminal profile dips far enough. You can see this in YouTuber Trojan's attempt here, which took three minutes and 22 seconds. Going from Professional to Irredeemable in just 3.5 minutes in GTA 6 😭 https://t.co/PMBeAmA2Bd — Urban GTA 6 (@Urban_GTA_6) November 27, 2026 Others are sticking to speedrunning individual missions, so they can practice for the big categories when they go live. One of the longest earlier categories we're seeing at this stage involves going from $0 to $1 million as fast as you can. YouTuber Zemie has shared an attempt of this, pulling off the feat later into the game, when you can rob from more businesses. It takes three hours and 14 minutes, so you better get comfortable if you're willing to try this category out. How to Rob Large Banks Back to Back in GTA 6 https://t.co/Z36bdC4b87 — Zemie (@Zemie) December 2, 2026 Right now, none of these are on any formal leaderboards. We know that Lucia% will be added as a side category when the Speedrun.com leaderboards open, but it remains to be seen if Irredeemable and $1 million take off. When the leaderboards are live, the following main categories will be included: Any%: Get an ending as fast as possible. Separate categories for mission checkpoint skips or no mission checkpoint skips. Chapters: The speedrun of individual chapters, rather than the full game. Right now, there are only plans in place for Chapters 1 and 2, with moderators still deciding how to handle later chapters. The GTA 5 leaderboards h",
-   "image": "https://assets-prd.ignimgs.com/2026/11/25/gtavi-10-1795610461067.jpg",
-   "ts": 1796384144.360401,
-   "msg": 1004
-  },
-  "b47ab405fee7": {
-   "url": "https://www.eurogamer.net/uk-government-loot-boxes-report",
-   "source": "Eurogamer",
-   "title": "UK government: games industry \"must strengthen protections around loot boxes\" because it's not been protecting children",
-   "summary": "The campaign against loot boxes is gathering momentum, it seems. The UK government has just announced the results of independent research into loot boxes - paid-for packs or containers containing randomised items - in games, concluding that the industry \"must strengthen protections\" because the current measures \"have not been fully effective in protecting children\". Read more",
-   "content": "",
-   "image": "https://assetsio.gnwcdn.com/overwatch-2-loot-box-uk-government.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "ts": 1796388213.2740238,
-   "msg": 1005
-  },
-  "1a5d6cedf8cf": {
-   "url": "https://www.ign.com/articles/disney-dreamlight-valleys-lilo-stitch-update-home-alone",
-   "source": "IGN",
-   "title": "The Home Alone House Is Coming to Disney Dreamlight Valley",
-   "summary": "The house from Home Alone will be available in the Disney Dreamlight Valley store very soon.",
-   "content": "Disney Dreamlight Valley has revealed new details about its next update, which is themed around Lilo & Stitch. The Ohana Holidays update will be free to all players and is set to go live on December 9. However, it isn't just Lilo & Stitch content coming to the game over the holidays. It's also been confirmed that Home Alone is coming to Disney Dreamlight Valley for the first time, with the iconic McCallister family home from the film available in-game. The Home Alone house will be part of a separate paid add-on, so it won't be included in the free update. The 'Home Alone House Style' will transform your player house into the one from the beloved Christmas film, and will be available through the in-game store once the Ohana Holidays update goes live. If you're confused as to why Home Alone is showing up in the game at all, it's because Disney owns 21st Century Fox, the studio that released the films back in the day. Following the acquisition, Home Alone became part of Disney's catalogue, which is why the films are on its streaming service, Disney+, and it's why we can expect to see more films referenced in Disney games. On top of all of this, there will be a new battle pass — although it sounds like the Home Alone cosmetic will be exclusive to the in-game store. Two events will run throughout the month: the Winter Floating Festival from December 9-31, and the Gift of Giving from December 16-31. Lastly, we're promised quality-of-life updates as part of the Ohana Holidays update. From December 9, quest tracking will be improved, and the quest menu is being revamped. Fast travel is also being expanded, allowing players to teleport from \"a variety of new places.\" Disney Dreamlight Valley launched in 2023 to mostly positive reviews. Over the years, it's been supported by regular update, usually adding new Disney-themed content and events to the game. As for Home Alone, last month it was reported that Macaulay Culkin had signed on to return as Kevin McCallister in a new Home Alone sequel for Disney . The project is said to be in early development at Disney, and it's already got other interesting names attached, too. Included in the lineup of talent in the mix are The Studio and This Is the End collaborators Evan Goldberg and Seth Rogen. The comedy duo have signed on via their Point Grey banner to produce the Home Alone follow-up and will also help Culkin hammer out the details of the movie's plot. One early idea Culkin had involved bringing Kevin back on the big screen as an older, wiser version of the character who also happens to be a dad now.",
-   "image": "https://assets-prd.ignimgs.com/2026/12/04/home-alone-1796382585906.png",
-   "ts": 1796392655.3451128,
-   "msg": 1006
-  },
-  "4476b2796e1b": {
-   "url": "https://www.ign.com/articles/some-gta-6-players-are-confused-about-how-to-get-the-various-chapter-3-final-mission-endings-heres-how-it-actually-works",
-   "source": "IGN",
-   "title": "Some GTA 6 Players Are Confused About How to Get the Various Chapter 3 Final Mission Endings — Here's How It Actually Works",
-   "summary": "Some GTA 6 players are confused about how to get the various Chapter 3 final mission endings — here's how it actually works.",
-   "content": "Warning: spoilers for chapter three of GTA 6 follow. There are tonnes of little ways in which some of GTA 6’s missions can change depending on your actions. From the way you approach its opening prologue in the lead-up to Lucia’s arrest to whether you decide to save a best man from a shark attack as Jason, missions can end in a variety of different outcomes. But none in Grand Theft Auto 6 quite branch like chapter three’s big bank job finale. The second half of The Cartel Heist can branch so severely that some players have expressed confusion as to what exactly factors into the way it can turn out, creating debate amongst the community. And, admittedly, there is a lot that goes into it, some of which isn't so obvious to see when playing through without a walkthrough. Well, the good news is, we have the definitive answers. Perform the “perfect” heist, and you’ll simply drive away from the Sinfrontera National Bank with the maximum amount of cash, a lack of police attention, and your safecracking expert Nicole still alive. This is reasonably difficult to achieve, though, and, frankly, unlikely your first time through the game, seeing as you’ll need to be as efficient as possible. The main thing that factors into the clean escape outcome is time. The moment this mission kicks off, you’ll be very aware of your lack of it, as a timer pops up in the bottom right corner to remind you. To make that window as long as possible, you’ll have needed to prep properly, making sure to have done all of the smaller pre-heist missions with Raul’s crew correctly. For example, planting all three explosive charges on the downtown Vice City towers. You can check out how to do this, plus a full step-by-step guide on how to pull off the perfect heist in our official GTA 6 strategy guide . Once inside the mission itself, there are a few steps you’ll have to do as quickly as possible, but none are more important than cracking the vault itself. Practice is key here, as Lucia has to navigate the intricate insides of the mechanism without triggering the failsafe alarm. Once inside, you’ll need to get all the stacks of marked bills in your bag before the alarm eventually goes off. By this point, though, your fate may well have been long sealed, with only a handful of seconds left in order to stash the cash in. More than likely, you’ll end up playing through the messier version on your first playthrough, but don’t let that dishearten you. If anything, being bad at the heist means you’re in for more fun of a time. Yes, there’s a satisfaction that comes with being an elusive master criminal, but the much more explosive, Heat-like shootout and car chase that comes from messing up is arguably GTA 6’s finest blockbuster sequence, and perhaps Rockstar’s greatest ever mission when done this way. We’ve got the Official Grand Theft Auto 6 guide here on IGN, complete with comprehensive walkthroughs up to Chapter 5 , guides for the Optional Missions and Illegal Operations you’ll find in Leonida, and much more. Just getting started in Chapter 1 ? Check out our Beginner's Guide - 67 Tips and Tricks , and make a note of the Best Free Weapons to Find Early . If you're already driving all around Leonida and want to know everything there is to find and do, see the Leonida interactive map .",
-   "image": "https://assets-prd.ignimgs.com/2026/12/04/gta-6-chap-3-blog-1796386525818.jpg",
-   "ts": 1796392657.0263076,
-   "msg": 1007
-  },
-  "4bf8633ac7e1": {
-   "url": "https://www.eurogamer.net/no-mans-sky-light-no-fire-hello-games-sean-murray-its-coming",
-   "source": "Eurogamer",
-   "title": "No Man's Sky boss assures eager fans planet sim Light No Fire is still on the way, but the studio isn't showing \"anything new just yet\"",
-   "summary": "It's been close to three years since No Man's Sky follow-up Light No Fire made its intriguing Game Awards debut, and we've seen nothing more of the promising planet simulator since then. In a new interview, Hello Games boss Sean Murray has suggested that isn't likely to change in the immediate term, although he assured eager fans \"it's coming\". Read more",
-   "content": "",
-   "image": "https://assetsio.gnwcdn.com/light-no-fire-header.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "ts": 1796392658.7009177,
-   "msg": 1008
-  },
-  "b8e396ef4dc4": {
-   "url": "https://www.eurogamer.net/guilty-gear-strive-modern-controls-nexus-simplified",
-   "source": "Eurogamer",
-   "title": "Guilty Gear Strive takes a leaf out of Street Fighter 6's book, reintroduces its own version of Capcom's controversial 'Modern Controls'",
-   "summary": "Arc System Works has announced 'Nexus Controls' for Guilty Gear Strive , the brilliant fighting game that launched in 2021 and has been consistently and thoughtfully updated ever since. These new controls are similar to Street Fighter 6's controversial 'Modern Controls' : the new method sits alongside a 'Classic' input layout, but everything is simplified and much easier to pull off in the new-fangled setup. Read more",
-   "content": "",
-   "image": "https://assetsio.gnwcdn.com/GGS-header.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "ts": 1796392660.415204,
-   "msg": 1009
-  },
   "0cf851011ad7": {
    "url": "https://www.gematsu.com/2026/12/genshin-impact-version-version-7-3-update-the-world-she-loves-launches-december-16",
    "source": "Gematsu",
@@ -10579,7 +10566,67 @@
    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/05/marathon-season-2-start-time-header.jpg",
    "ts": 1796847033.0035748,
    "msg": 1331
+  },
+  "23fe49312dae": {
+   "url": "https://www.ign.com/articles/call-of-juarez-gunslinger-free-steam-december-2026",
+   "source": "IGN",
+   "title": "Call of Juarez: Gunslinger Is Free to Keep on Steam",
+   "summary": "",
+   "content": "If you like free games and you have basically any Windows PC, you’ll want to head over to Steam right now. That’s because Call of Juarez: Gunslinger, which normally costs $14.99, is currently free to add to your library , with no strings attached. It's yours to keep and play forever. The offer ends on December 11, so don’t dilly-dally too long before adding it to your account. Call of Juarez: Gunslinger Is Free on Steam Call of Juarez: Gunslinger is a first-person shooter set in the Wild West. It was developed by Techland (better known these days as the makers of the Dying Light franchise) and released in 2013, during the Xbox 360 era. You play as Silas Greaves, a bounty hunter on the trail of some of the most notorious outlaws in the Old West. We’re talking villains like Billy the Kid, Jesse James, Butch Cassidy, and more. You search for them through locations like goldmines, saloons, and oil rigs, spilling the blood of their henchmen along the way. It’s not a revolutionary game or anything, but it controls well and it’s certainly fun enough to spend a few hours in, exploring the dusty olde-timey locales and blasting bad guys with your six-shooter. We gave it a 7.5/10 in our review , and Steam’s user reviews put it in “Very Positive” territory. I got this game for free at some point and put a couple of hours into it on Steam Deck a year or two ago. It was fun! It was fine! I don’t regret it, but I also didn’t finish it, if that tells you anything. So go ahead and add Call of Juarez: Gunslinger to your Steam account, as there’s no reason not to. Who knows, one day in the future you just might be scrolling through your library and stumble upon it and say to yourself, “I could go for a Wild West shooter right about now.” At just 5GB in size, it downloads fast, so you can start playing it quickly. If you find you don’t like it? No harm done. Move on with your life. But if you enjoy it? That’s a free game, baby.",
+   "image": "https://assets-prd.ignimgs.com/2026/12/09/call-of-juarez-gunslinger-1796841617837.jpg",
+   "ts": 1796851024.4457695,
+   "msg": 1332
+  },
+  "b4a7729711ac": {
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-online-reportedly-at-least-6-months-away/",
+   "source": "GamesRadar",
+   "title": "GTA 6 Online reportedly at least 6 months away",
+   "summary": "It's looking like a long wait for the next-gen online mode",
+   "content": "null Rockstar has not yet announced a new version of GTA Online to accompany GTA 6 , but a new report suggests that it's coming – just not as soon as you might've hoped. GTA 6 Online is said to be at least six months away, though it could take even longer than that. That's according to Kotaku , citing \"multiple\" anonymous sources familiar with the game's development. The report directly pushes back on rumors that the mode could launch soon, saying instead that it's simply not ready. Rockstar had planned to release the online mode about six months after the single-player game, \"possibly\" following in the footsteps of Red Dead Online with a beta launch, according to the report. Even that timeframe, however, may be optimistic. Some of Kotaku's sources say that the mode may be delayed beyond summer 2027, though others believe that summer target is still \"likely\" to be hit. The devs themselves have only vaguely acknowledged the possibility of GTA 6 Online, noting that the map is \"built for the long term\" with areas that \"give us options in the future.\" We do know, however, that 32-player online features were in development at some point , as that fact was revealed during Rockstar's legal dispute with union advocates at the studio. The GTA 5 version of GTA Online released just a handful of weeks after the original game. It was a similarly short wait for Red Dead Online after the launch of Red Dead Redemption 2, though in that case the online mode was billed as a beta and wasn't officially released until six months after the single-player game. Regardless, the release of a new version of GTA Online seems inevitable, given just how financially successful the existing multiplayer mode is . If GTA 6 earning billions at launch seemed impressive, just wait until the microtransactions start ramping up. Check out our GTA 6 review to find out why the single-player game is so special, or dig into our GTA 6 guides if you need a helping hand",
+   "image": "https://cdn.mos.cms.futurecdn.net/NnRLcujy7xjWDUq5xRqoCG-1920-80.jpg",
+   "ts": 1796851026.0691473,
+   "msg": 1333
+  },
+  "907a4a693514": {
+   "url": "https://www.pcgamer.com/games/puzzle/heck-yeah-another-word-nerd-game-about-deduction-and-translation-has-me-hooked/",
+   "source": "PC Gamer",
+   "title": "Heck yeah, another word nerd game about deduction and translation has me hooked",
+   "summary": "The Archives of Trevosa makes it so fun seeing my own \"king???\" appear in a bunch of mysterious documents.",
+   "content": "<p><br></p> A writer likes a game about words? May as well say a dog likes belly rubs. Who's a good little investigator of plural noun formations? Me, me, I'm a good word nerd who's totally taken by yet another dorky game about reading old letters and piecing them together to translate a non-existent language. It's called The Archives of Trevosa and you can play its public playtest on Steam until December 17. In Trevosa, you're trying to uncover the true heir to the throne of a forgotten country by unpicking all the connections in its giant family tree. A trove of old letters and official documents have all the clues, but they're in a language you don't speak. They've been partially translated, but there's a ton of work left to do, so the real challenge is building your own translation so you can find out who banished whom, and which secret affairs muddied the line of succession. (Image credit: Jamwitch) A royal decree with a numbered list of laws may finally clue me in on the words \"first\" and \"second\" which I then take back to another letter to sort out which of the queen's sons (the second) became her true heir. And so on it goes with each letter giving context clues to translate more words in other documents. As you work through all the goss in the docs, you can pencil in your translations of each word you don't know in your handy notebook which will then replace those unknown words for you. I don't know what these paw-having mounts are that tons of letters are referencing, but until I see evidence to the contrary I've translated them as tigers. Trevosa reminds me a lot of Chants of Sennaar , another puzzle-y translation game that I liked a lot and still think is one of the best cozy games . Both really nail the feeling of creating a mental whiteboard full of hunches marred by partial erasing and corrections. It's the joy of being in the middle of figuring something out. Seeing my own guesses appear written into the documents I'm scouring is so mentally tickling, even if it's a placeholder \"king(?)\" that I've written in. Trevosa started out as a game jam for its developers Jamwitch, who're now working on the full version with its current playtest and expected full launch to come in 2027.",
+   "image": "https://cdn.mos.cms.futurecdn.net/L2EckrVHghdntyaV6QtXsh-1920-80.jpg",
+   "ts": 1796851027.678024,
+   "msg": 1334
+  },
+  "f6e20388b01d": {
+   "url": "https://insider-gaming.com/gta-6-lucia-nude-report-pornhub-searches-gta/",
+   "source": "Insider Gaming",
+   "title": "‘GTA 6 Lucia’ Nude Searches Drove GTA Up 8,600% on PornHub This Year",
+   "summary": "Grand Theft Auto skyrocketed on PornHub this year thanks to everyone wanting to see Lucia nude all over the place. The post ‘GTA 6 Lucia’ Nude Searches Drove GTA Up 8,600% on PornHub This Year appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1796851033.3298614,
+   "msg": 1335
+  },
+  "bc145e2aa474": {
+   "url": "https://www.polygon.com/final-fantasy-17-game-awards-tga-2026/",
+   "source": "Polygon",
+   "title": "3 Reasons Final Fantasy 17 Won't Show Up at The Game Awards 2026",
+   "summary": "A viral internet rumor claims Square Enix will reveal the next Final Fantasy game on Dec. 10, but we're not convinced",
+   "content": "Final Fantasy is in a perpetual state of reinvention. Final Fantasy 16 took inspiration from character action games like God of War and Devil May Cry . Final Fantasy 15 was an all-boys road trip that centered on exploring an expansive open world. Before that, Final Fantasy 14 had a disastrous launch but miraculously went on to reinvent the massively multiplayer online RPG. Given how many different directions the series has taken in recent years , it's only natural to wonder what Square Enix has planned next. Earlier this week, a viral rumor took social media by storm, claiming that Final Fantasy 17 would be revealed at The Game Awards on Dec. 10. The original Reddit post has since been removed, but that hasn't stopped the hype train from leaving the station.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/04/screenshot-2026-04-09-at-11-26-46-am-1.jpg",
+   "ts": 1796851062.5808554,
+   "msg": 1336
+  },
+  "8f162fa796a4": {
+   "url": "https://insider-gaming.com/tencent-to-invest-nearly-500m-more-in-ubisofts-vantage-studios/",
+   "source": "Insider Gaming",
+   "title": "Tencent to Invest Nearly $500M More in Ubisoft’s Vantage Studios",
+   "summary": "Ubisoft signed a binding agreement for €448 million (about $487 million) from Tencent, the first part of its refinancing, per a new report. The post Tencent to Invest Nearly $500M More in Ubisoft’s Vantage Studios appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1796851064.3262277,
+   "msg": 1337
   }
  },
- "updated_at": "2026-12-09T20:14:29Z"
+ "updated_at": "2026-12-09T21:21:40Z"
 }
