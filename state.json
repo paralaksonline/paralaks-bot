@@ -1,8 +1,6 @@
 {
  "telegram_offset": 990434161,
  "seen": {
-  "a1633ea34175": 1795566541.5229652,
-  "c880d7c24c13": 1795566543.1603162,
   "2feda3b8ec94": 1795571563.9917922,
   "558d32223e51": 1795575017.6084228,
   "19f2fe71deb7": 1795575019.3308258,
@@ -1397,27 +1395,13 @@
   "f1534b962111": 1796772551.0169287,
   "7ff97411fd79": 1796772551.0169375,
   "d453ada78eff": 1796772551.0169435,
-  "605e2d827c22": 1796772552.5557063
+  "605e2d827c22": 1796772552.5557063,
+  "3accf6216fb4": 1796775997.5423136,
+  "0e6aed7560aa": 1796776068.485262,
+  "e78889a56ebf": 1796776070.5460804,
+  "e8a605109ede": 1796776070.546142
  },
  "sent": [
-  {
-   "id": "a1633ea34175",
-   "ts": 1795566541.960219,
-   "source": "IGN",
-   "title": "Some GTA 6 Fans Love Chapter 1 for Its Slower Pace and Are Spending Dozens of Hours Roleplaying in It",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 fans roleplaying in chapter 1",
-   "msg": 542
-  },
-  {
-   "id": "c880d7c24c13",
-   "ts": 1795566543.5431604,
-   "source": "Polygon",
-   "title": "GTA 6's Most Heartbreaking Scene Is Exactly Why You Had To Do All Those Chores",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 chapter 1 ending heartbreaking scene",
-   "msg": 543
-  },
   {
    "id": "2feda3b8ec94",
    "ts": 1795571564.3783772,
@@ -7312,29 +7296,27 @@
    "game": "",
    "event": "hideo kojima reflects on early metal gear career",
    "msg": 1259
+  },
+  {
+   "id": "0e6aed7560aa",
+   "ts": 1796776069.3459666,
+   "source": "Steam",
+   "title": "Team Fortress 2 Update Released",
+   "game": "Team Fortress 2",
+   "event": "team fortress 2 smissmas 2026 update",
+   "msg": 1260
+  },
+  {
+   "id": "e8a605109ede",
+   "ts": 1796776070.8935366,
+   "source": "GamesRadar",
+   "title": "Warframe director says the game will run on \"your 2012 hardware\" if it has to amid GPU shortages",
+   "game": "Warframe",
+   "event": "warframe director hardware optimization comments",
+   "msg": 1261
   }
  ],
  "pending": {
-  "ba9b9d379e98": {
-   "url": "https://www.ign.com/articles/it-felt-like-a-gut-punch-former-id-software-devs-say-devastating-xbox-layoffs-were-completely-unexpected-due-to-teams-small-size",
-   "source": "IGN",
-   "title": "‘It Felt Like a Gut Punch’ — Former id Software Devs Say Devastating Xbox Layoffs Were Completely Unexpected Due to Team’s Small Size",
-   "summary": "Former staff at id Software who were laid off as part of Xbox’s massive internal restructuring efforts spoke out about the experience, recalling how unexpected it was due to the team’s already small size at the time.",
-   "content": "Former staff at id Software who were laid off this summer as part of Xbox’s massive internal restructuring efforts spoke out about the experience, recalling how unexpected it was due to the team’s already small size at the time. Id Software is the developer behind iconic gaming franchises like Doom, Quake, and Wolfenstein. They run a small but tight ship, which is now even smaller after Xbox axed 136 of its employees in July 2026. While it was well-known at the time that this was a major blow to the studio, former staff at the company are revealing just how gnarly things really were behind the scenes. Several developers who were laid off by Xbox described it as a completely unexpected turn of events, as told in a Youtube video uploaded by the team’s new company, Hidden Horses, on November 10. Jeffrey Listman, a former UI programmer at id Software, recalled a meeting with a large chunk of essential staff members, saying he believed everyone invited to the call would be “safe.” “I was wrong,” he said. “That was the bad meeting.” Other staff members described it like a “gut punch,” with one saying it was “emotionally, the worst day of my life.” In a November 30 interview with FRVR , id Studio co-founders Andrew Willis and Dustin Land admitted that they knew layoffs were coming — they just didn’t know how devastating they would be. “People were nervous after the previous year’s layoffs and just how poorly things had been going,” Land told the outlet. “We knew something was coming. But we thought it would’ve been ten people, max, which would’ve been bad, but it was just shocking. It really did take like two weeks for people to get over what exactly happened.” Willis described a sense of security prior to the layoffs, saying id “has this historical and cultural legacy in the video game world.” On top of that, the studio was deep in the trenches making a DLC expansion for the newest Doom game at the time, leading employees to assume that they'd be protected from redundancy. “We put out AAA level products but a team of just 100-plus and shy of 200 is not huge compared to the thousand-people armies that Call of Duty and other titles in the similar space,” he said. “We always punched above our weight, but at the end, I guess it wasn’t enough.” Following news of the layoffs, id Software claimed that it was back at its size from the days of Doom 2016. Land claims that executive producer Marty Stratton had intentionally kept the team lean to help fend off layoffs, since there would be no room to make cuts. “We had IdTech, so all the engineers are working on the next version of the engine and the tools already,” Land revealed. “So it’s not like people were just sitting around…. [Stratton] didn’t want for us to be a target for typical layoff rounds because look at our roster, there’s nowhere to cut. He was very proud of that for years. So, there again, it just comes back to, it didn’t make sense for people.” Some of these affected developers have now formed a new game studio called Hidden Horses, which is hard at work on a game called Danger Pay. It’s described as a “single-player FPS based on a deadly gameshow with high-octane action, slick optimization, and arena style combat,” and it’s got a Kickstarter page that will open up for fans to contribute to at an as-yet unrevealed date.",
-   "image": "https://assets-prd.ignimgs.com/2025/03/26/doomthedarkages-interview-blogroll-1742952635312.jpg",
-   "ts": 1796267530.3143308,
-   "msg": 909
-  },
-  "77884f130cbf": {
-   "url": "https://www.ign.com/articles/rockstar-games-considered-a-third-protagonist-for-gta-6-and-fans-have-apparently-discovered-references-to-it",
-   "source": "IGN",
-   "title": "Rockstar Games Considered a Third Protagonist for GTA 6, and Fans Have Apparently Discovered References to It",
-   "summary": "Rockstar Games has confirmed that it considered a third protagonist for GTA 6, and players may have even found some references to the unknown character.",
-   "content": "Rockstar Games has confirmed that it considered a third protagonist for GTA 6 , and players may have even found some references to this unknown character. Rockstar Games loves the idea of multiple protagonists. GTA 4 really began to show the studio's interest in this idea by having three protagonists across the base game and its two DLCs. All of their stories stood on their own, but intersected at key points to give them a connection. GTA 5 took this a bit further by having three characters that players could freely swapped between, all of whom were part of one big story. And of course, both Red Dead Redemption games change protagonists in the epilogue. Depending on who you ask, GTA 6 is the best version of this concept so far. The two protagonists are a couple, after all, meaning they're far more intertwined than the likes of Michael, Franklin, and Trevor. Although they have their own storylines, they are a consistent unit and the player can influence their relationship. As it turns out, though, Rockstar actually considered a third protagonist for GTA 6. When speaking with Slant Magazine , Rockstar North co-studio head Rob Nelson revealed that the studio had a third protagonist in mind. They also contemplated a story where you just play as one person, like the older GTA games, but eventually felt like a couple was a strong idea. “We started thinking of doing three protagonists again, who lived connected but separate lives,\" he said. \"That eventually became, ‘Okay, but what if we went back to only one protagonist?’ That became, ‘What if we had a couple?’ And that was the a-ha moment. We had an angle, we could make it believable, and then the question became, ‘Can we make a love story work in Grand Theft Auto?’\" So, it sounds like this wasn't Jason, Lucia, and a mysterious third person. It was an entirely different set of characters, and as Nelson notes, they would've had separate lives that were united by... something. A previous version of GTA 6 was also reportedly expected to have players trafficking drugs between Vice City and South America, so it's entirely possible that the three-protagonist story would've centered more around those ideas. Over on the GTA Forums, a user known as HeySlickThatsMe claimed that they discovered texture files for this supposed third protagonist. They noted that the character had two different faces, one younger and the other older, which may suggest the game would've taken place over an extended period of time or had flashbacks. They went on to note that he would've sported a blue Hawaiian shirt, as well. Not much else is known about this character, so we can't decipher much about them, but obviously the choice of clothing may lead some to speculate this is Tommy Vercetti. However, it's worth noting that the GTA PS2 games are set in a different universe (but Rockstar has tinkered with the continuity, so nothing is sacred or precious in that regard). We may never know who the third protagonist was, or what the other story was. But it's interesting to see how a game as expansive as this evolved over the course of its prolonged development. Although Jason and Lucia have been met with some mixed reception online, GTA 6 itself is shattering records and will go down as one of the biggest successes in entertainment history. Just getting started in GTA 6 or wondering what to do next? Check out the Official Grand Theft Auto 6 guide right here on IGN. If you're still getting your bearings, discover GTA's new systems with the Beginner's Guide - 67 Tips and Tricks , or get all the details on the first chapters with the Chapter 1 Guide and Tips , Chapter 2 Guide and Tips , and Chapter 3 Guide and Tips . If you're already driving all around Leonida and want to know everything there is to find and do, see the Leonida interactive map .",
-   "image": "https://assets-prd.ignimgs.com/2026/12/03/hybgs05wyaaefo7-1796257537251.jpeg",
-   "ts": 1796267531.921087,
-   "msg": 910
-  },
   "571bf84c3e44": {
    "url": "https://www.videogameschronicle.com/guide/gta-6-janjaks-garage-safe-code/",
    "source": "VGC",
@@ -10314,7 +10296,27 @@
    "image": "https://cdn.mos.cms.futurecdn.net/UZ5WWHD35Q77mnsZMgSkCA-1920-80.jpg",
    "ts": 1796772551.3556209,
    "msg": 1259
+  },
+  "0e6aed7560aa": {
+   "url": "https://store.steampowered.com/news/297840/",
+   "source": "Steam",
+   "title": "Team Fortress 2 Update Released",
+   "summary": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include: Happy Smissmas 2026! All players who play TF2 during the event will receive a Stuffed Stocking as a gift! Stockings contain goodies for good little Mercenaries. Featuring 5 new community maps: Permafrost, Sawtooth, Outpost, Fjord, and Snowbank Added the Winter 2026 Cosmetic Case Contains 23 new community-contributed items The Festivizer can be found as a bonus drop when opening the case Added 3 new community-contributed taunts to the Mann Co. Store Taunt: No Sweat! Taunt: Tex Support Taunt: Get Well Soon Added 16 new community-created Unusual effects 7 new effects for Unusual hats 9 new effects for Unusual taunts Added lots of weapons to the ",
+   "content": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include: Happy Smissmas 2026! All players who play TF2 during the event will receive a Stuffed Stocking as a gift! Stockings contain goodies for good little Mercenaries. Featuring 5 new community maps: Permafrost, Sawtooth, Outpost, Fjord, and Snowbank Added the Winter 2026 Cosmetic Case Contains 23 new community-contributed items The Festivizer can be found as a bonus drop when opening the case Added 3 new community-contributed taunts to the Mann Co. Store Taunt: No Sweat! Taunt: Tex Support Taunt: Get Well Soon Added 16 new community-created Unusual effects 7 new effects for Unusual hats 9 new effects for Unusual taunts Added lots of weapons to the list that can be Festivized (community-created changes!) All cosmetic and taunt cases will grant Smissmas 2026 Unusual effects instead of their normal Unusual effects during the event. This does not include crates. Mann Co. Store winter sale! Smissmas runs through January 7th, 2027 General Security and stability improvements Added Festivizer Support for weapons that change their models (community fix from Piogre) Added support to \"Inspect Item\" from Backpack for Sappers, Construction PDA, Disguise (community fix from Piogre) Fixed missing BLU skin for the Bird's Eye Viewer Fixed client crash related to the Scout's Grand Slam taunt attack (community fix from fooberticus) Fixed Exorcism not working properly for the Stickybomb launcher and Ullapool Caber's explosion kills (community fix from FrozenDragon) Fixed jiggle bone inconsistency for the Florida LAN 2014 medals (community fix from Chickenman) Fixed missing smoke effect for The Bolted Bombardier, The Scoper's Smoke, The Horned Honcho, and Minnesota Slick items (community fix from Chickenman) Fixed inconsistent VMT parameters for The Finder's Fee and The Holiday Headcase (community fix from DiskIntegrity) Fixed inconsistent VMT parameters for BLU team zombie Demoman (community fix from Chickenman) Fixed The Holiday Punch's VMTs lacking support for crit & minicrit glows (community fix from Whurrhurr) Fixed the Voodoo-Cursed Spy Soul eyes not glowing when the player is Übercharged Fixed Strangle Wrangler not tracking Dominations Fixed the \"Health\" material proxy not working on cosmetics Fixed Festivizer not attaching to jigglebones correctly in Loadout screen and other UI contexts (community fix from Piogre) Fixed team color of attachments and Übersaw vial in inventory inspect and backpack icons (community fix from Piogre) Fixed Lollichop being invisible to players not using Pyrovision (community fix from Piogre) Fixed Half-Zatoichi being invisible when held by disguised Spy (community fix from Piogre) Fixed Demoman using the wrong animations for the Half-Zatoichi in the Loadout screen and other UI contexts (community fix from Piogre) Fixed some original Festivize weapons not displaying properly when inspecting them (community fix from Piogre) Fixed Beach Ball temporarily going invisible when shot at (community fix from Joey) Fixed some projectiles not pushing the Beach Ball when colliding with it Updated Beach Ball collision to be an actual sphere Updated item_type_name and pickup/drop sounds for many items (community fix from Chickenman) Updated backpack image for the Stahlhelm Updated the Frantic Spooker, Frightened Poltergeist, and Energetic Haunter Unusual effects to fix a parenting issue Updated equip_region for Archimedes, Mecha-Medes, Archimedes the Undying, and Santarchimedes (community fix from DiskIntegrity) Updated/Added some tournament medals Updated some default settings Raised default FOV from 75 to 90 Enabled hit and kill sound effects Enabled the bell when Sniper's charge reaches full Default Medi Gun to toggle instead of hold down Updated cp_gravelpit_snowy Restructured events Removed unnecessary files",
+   "image": null,
+   "ts": 1796776069.3459723,
+   "msg": 1260
+  },
+  "e8a605109ede": {
+   "url": "https://www.gamesradar.com/games/third-person-shooter/even-if-nvidia-amd-and-others-abandon-the-gaming-consumer-altogether-warframe-director-says-the-game-will-run-on-your-2012-hardware-if-it-has-to/",
+   "source": "GamesRadar",
+   "title": "Warframe director says the game will run on \"your 2012 hardware\" if it has to amid GPU shortages",
+   "summary": "And \"it's not an accident\"",
+   "content": "null One thing you might've noticed over the last couple of years is that components crucial to your PC build, specifically GPUs, have become unaffordable largely due to the increase in demand caused by AI data centers. AMD executive vice president and CTO Mark Papermaster suggested this week that there could be a silver lining to fewer people being able to afford GPUs, saying it could \"free up more memory\" for AI data centers , which of course are largely to blame for exorbitant hardware prices. It's a mess, in other words, but there's one game you'll be able to depend on even in the worst case scenario of GPU manufacturers like AMD and Nvidia completely abandoning the consumer in favor of big AI companies: Warframe. Warframe creative director Rebecca Ford tells PC Gamer the game's robust performance underpinnings are partly to thank for its enduring popularity since its launch back in 2013. \"We have a very durable machine,\" Ford says. \"Warframe can withstand a lot of thrash because we're extremely proud of our technical competence in terms of optimization.\" Here's where my ears perk up as someone still rocking with the same 2018-era gaming PC whose only upgrades have been RAM and an RX 580 graphics card from years back. I had plans to get a new PC right around the time private jets became more affordable, so it seems I'm stuck with it for the time being. But that's OK, I'll just keep playing Warframe when I feel like gaming on my PC. \"We can withstand a market where GPUs leave and abandon the gaming consumer altogether, because Warframe will still run on your 2012 hardware. That technical acumen matters and we're very conscious of that,\" Ford says. \"It's not an accident. Our team loves to work on Warframe and Soulframe because it's our own engine. It's our own everything. They can make it how they want to make it. So that's pretty great, especially with the market and contractions being what they are for the price of hardware itself.\" The GeForce RTX 5090 isn't a \"gaming GPU\" if AI companies are buying them by the pallet",
+   "image": "https://cdn.mos.cms.futurecdn.net/nxYXfgLqXRTg86fQX7u4Qm-1920-80.jpg",
+   "ts": 1796776070.8935413,
+   "msg": 1261
   }
  },
- "updated_at": "2026-12-08T23:33:07Z"
+ "updated_at": "2026-12-09T00:31:46Z"
 }
