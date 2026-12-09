@@ -1,12 +1,6 @@
 {
  "telegram_offset": 990434161,
  "seen": {
-  "5389e62879db": 1795615488.5221567,
-  "edec9b59fe82": 1795615490.2426345,
-  "01338dd43384": 1795615492.022995,
-  "ebbb3e8a71d2": 1795615492.0230575,
-  "260c73494527": 1795615493.7542481,
-  "8155848f5f27": 1795615495.484552,
   "810ad0ecfb7a": 1795619359.0066953,
   "2c05b3ba6009": 1795619377.6173754,
   "3d92eafd15a7": 1795619379.317658,
@@ -1433,54 +1427,33 @@
   "f6ec19ea122a": 1796821179.9608,
   "802c6318c817": 1796821179.9608843,
   "029e5c3bec73": 1796821179.960897,
-  "c0fcdafb0a69": 1796821181.6239605
+  "c0fcdafb0a69": 1796821181.6239605,
+  "8c7602b4537d": 1796827983.7597,
+  "5c0666c9e8e3": 1796827983.7597,
+  "28eb44411edf": 1796827983.7597,
+  "816832ca7929": 1796827983.7597,
+  "c9503fe03269": 1796827983.7597,
+  "57eabd58ad2b": 1796827983.7597,
+  "511c78852c4c": 1796827983.7597,
+  "8ddee713a4a3": 1796827983.7597,
+  "1e28a3defc47": 1796828005.080739,
+  "373bc8435200": 1796828005.0807695,
+  "b78eaf0329b0": 1796828005.0807762,
+  "45512f0a151c": 1796828005.080781,
+  "40c7bf008cea": 1796828006.9089139,
+  "26d68198bf4b": 1796828008.7440338,
+  "cb433346ee66": 1796828008.744096,
+  "848ded0b43e6": 1796828010.4136705,
+  "6c984ed51be3": 1796828213.8117812,
+  "e0f348c22aa2": 1796828215.680126,
+  "dfa85e68aa2b": 1796828217.515004,
+  "2e37d02d36ac": 1796828219.266976,
+  "dd2718322520": 1796828220.942704,
+  "d9c2e87a15a4": 1796828222.6546474,
+  "eb2113661770": 1796828222.6547074,
+  "cd14eb355750": 1796828222.6547134
  },
  "sent": [
-  {
-   "id": "5389e62879db",
-   "ts": 1795615489.042541,
-   "source": "IGN",
-   "title": "Raul Bautista Actor Manny Perez Bought a PS5 So He Could Play GTA 6",
-   "game": "Grand Theft Auto VI",
-   "event": "manny perez buys ps5 for gta 6",
-   "msg": 565
-  },
-  {
-   "id": "edec9b59fe82",
-   "ts": 1795615490.8228755,
-   "source": "IGN",
-   "title": "Take-Two Appears to Be Trying to Scrub GTA 6 PC Ports From the Internet, as Vibecoders Race Toward Controversial World First",
-   "game": "Grand Theft Auto VI",
-   "event": "take two removing unofficial gta 6 pc ports",
-   "msg": 566
-  },
-  {
-   "id": "ebbb3e8a71d2",
-   "ts": 1795615492.554149,
-   "source": "VGC",
-   "title": "21-year Call of Duty veteran says he ‘can no longer recommend a career in game development’",
-   "game": "",
-   "event": "call of duty veteran discourages game development career",
-   "msg": 567
-  },
-  {
-   "id": "260c73494527",
-   "ts": 1795615494.2844377,
-   "source": "Eurogamer",
-   "title": "Blizzard is making a lot of the Diablo 4's event-specific Diablo 2 anniversary content permanent because everyone loved it in Season 15",
-   "game": "Diablo IV",
-   "event": "diablo 4 season of tyraels gambit announced",
-   "msg": 568
-  },
-  {
-   "id": "8155848f5f27",
-   "ts": 1795615496.0163608,
-   "source": "Gematsu",
-   "title": "Digimon Alysion now available",
-   "game": "Digimon Alysion",
-   "event": "digimon alysion now available on mobile",
-   "msg": 569
-  },
   {
    "id": "2c05b3ba6009",
    "ts": 1795619378.117569,
@@ -7420,89 +7393,81 @@
    "game": "Neverness to Everness",
    "event": "neverness to everness version 1.6 update announced",
    "msg": 1290
+  },
+  {
+   "id": "45512f0a151c",
+   "ts": 1796828005.7088013,
+   "source": "Insider Gaming",
+   "title": "Petit Planet Won Me Over Where Animal Crossing Didn’t",
+   "game": "Petit Planet",
+   "event": "petit planet preview preferred over animal crossing",
+   "msg": 1291
+  },
+  {
+   "id": "40c7bf008cea",
+   "ts": 1796828007.5439203,
+   "source": "Insider Gaming",
+   "title": "Fortnite Infinite Shop Token Rumor, Explained",
+   "game": "Fortnite",
+   "event": "fortnite infinite shop token rumor explained",
+   "msg": 1292
+  },
+  {
+   "id": "cb433346ee66",
+   "ts": 1796828009.2135575,
+   "source": "Polygon",
+   "title": "The Status of Every 2025 Game Awards Reveal, One Year Later",
+   "game": "",
+   "event": "status of all the game awards 2025 reveals",
+   "msg": 1293
+  },
+  {
+   "id": "6c984ed51be3",
+   "ts": 1796828214.4800146,
+   "source": "Insider Gaming",
+   "title": "Honkai: Nexus Anima Shows Serious Potential in Closed Beta Test",
+   "game": "Honkai: Nexus Anima",
+   "event": "honkai nexus anima closed beta impressions",
+   "msg": 1294
+  },
+  {
+   "id": "e0f348c22aa2",
+   "ts": 1796828216.3149173,
+   "source": "Insider Gaming",
+   "title": "Is Fortnite’s Pirate Token Coming Back? Petition, Explained",
+   "game": "Fortnite",
+   "event": "fortnite pirate token petition explained",
+   "msg": 1295
+  },
+  {
+   "id": "dfa85e68aa2b",
+   "ts": 1796828218.066855,
+   "source": "Gematsu",
+   "title": "RollerCoaster Tycoon Wonderworks launches in Early Access on January 21, 2027",
+   "game": "RollerCoaster Tycoon Wonderworks",
+   "event": "rollercoaster tycoon wonderworks early access release date",
+   "msg": 1296
+  },
+  {
+   "id": "2e37d02d36ac",
+   "ts": 1796828219.742585,
+   "source": "Polygon",
+   "title": "Should you buy Eddie's NFT in GTA 6?",
+   "game": "Grand Theft Auto 6",
+   "event": "gta 6 eddie acosta nft mission guide",
+   "msg": 1297
+  },
+  {
+   "id": "dd2718322520",
+   "ts": 1796828221.4545605,
+   "source": "Gematsu",
+   "title": "New DokeV gameplay to premiere on December 16",
+   "game": "DokeV",
+   "event": "dokev new gameplay premiere december 16",
+   "msg": 1298
   }
  ],
  "pending": {
-  "32c5b1454a4b": {
-   "url": "https://www.gematsu.com/2026/12/europa-coming-to-ps5-xbox-series",
-   "source": "Gematsu",
-   "title": "Europa coming to PS5, Xbox Series",
-   "summary": "Publishers Future Friends Games and Seashell Studio, and developer Helder Pinto will release adventure game …",
-   "content": "Publishers Future Friends Games and Seashell Studio, and developer Helder Pinto will release adventure game … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Europa_12-03-26.jpg",
-   "ts": 1796318545.3037403,
-   "msg": 941
-  },
-  "3c7a569b8386": {
-   "url": "https://www.ign.com/articles/arc-raiders-game-pass-subscription",
-   "source": "IGN",
-   "title": "Arc Raiders Shadow-Drops on Xbox Game Pass",
-   "summary": "Extraction shooter Arc Raiders has shadow-dropped on Xbox Game Pass.",
-   "content": "Xbox’s Game Pass strategy for December 2026 is an interesting one. First the company left off all three BioShock games coming to Game Pass this month from its official lineup announcement , and now one of the biggest games of 2025 has shadow-dropped on the subscription service. Arc Raiders was added to the Game Pass library today. The third-person extraction shooter is available on Xbox Series X and S and PC with Game Pass Ultimate, Game Pass Premium, and PC Game Pass. You can play it on both console and PC via Xbox Play Anywhere. Arc Raiders really popped off in 2025 due to its cool world, systemic AI, clip-worthy physics, and slick extraction gameplay. It’s the closest we’ll probably get to The Last of Us: Factions 2 in terms of gamefeel, and it’s worth playing just for the incredible audio work. Despite being nowhere near its peak (at one point, there were 465,097 concurrent players on Steam alone), there’s still a dedicated playerbase. The Arc Raiders 2.0 update for the game’s anniversary in October triggered a seven-month high for its concurrent player count on Steam as people showed up for its Spider-Man-style grappling hook, a new map, a free weekend, and more. Originally, the game was getting small updates each month, with new robot enemies and map conditions added regularly. Embark changed approach in May last year to focus on more significant Arc Raiders updates landing twice per year . The launch on Game Pass arrives alongside new seasonal and gameplay updates, giving Raiders even more to explore, per Embark: Flickering Flames: Now live through December 28, this free Player Project celebrates Speranza’s annual festival of light. Raiders can collect specific items Topside to earn gameplay rewards. Ceasefire: Arriving December 8, this new PvE-only Map Condition will rotate between maps and always be available somewhere in the Rust Belt, offering players a way to explore and take on ARC without the threat of PvP.",
-   "image": "https://assets-prd.ignimgs.com/2025/10/31/arcraiders-review-blogroll-1761948620613.jpg",
-   "ts": 1796325913.8250856,
-   "msg": 956
-  },
-  "ad4a2ccc3552": {
-   "url": "https://www.ign.com/articles/baldurs-gate-3-the-most-perfect-video-game-representation-of-dd-wizards-of-the-coast-boss-teases-announcements-in-the-not-too-distant-future",
-   "source": "IGN",
-   "title": "Baldur's Gate 3 'The Most Perfect Video Game Representation' of D&D, Wizards of the Coast Boss Teases Announcements 'In the Not Too Distant Future'",
-   "summary": "Baldur's Gate 3 may have come out all the way back in 2023, but Wizards of the Coast still looks at it as an excellent on-ramp to D&D, and even as a substitute when you can't get a table. And it sounds like the company is taking that success and trying to replicate it in future games.",
-   "content": "Baldur's Gate 3 may have come out all the way back in 2023, but Wizards of the Coast still looks at it as an excellent on-ramp to D&D, and even as a substitute when you can't get a table. And it sounds like the company is taking that success and trying to replicate it in future games. I got a chance to sit down with president of Wizards of the Coast and Hasbro Digital Games Dan Ayoub to talk about the company's acquisition of Hero Forge . Naturally, we got to talking about Baldur's Gate 3 and WotC's upcoming slate of new games. And it sounds like Wizards is especially happy about the role Baldur's Gate serves for getting people into D&D. Ayoub told me \"I grew up playing tabletop, but as I went through periods of my life where maybe I couldn't get a game together or a table together, and I think video games are another great way to experience D&D.\" And, of course, Baldur's Gate 3 plays into that, after all the game basically takes D&D 5th edition and turns it into a single-player game that you don't need a play group to enjoy. When I brought up Baldur's Gate 3 as a sort of single-player version of D&D, Ayoub agreed, telling me \"It's remarkable, right? I mean, I think that is... Excuse me. What I tell people is that is in recent memory, potentially ever, the most perfect video game representation [of D&D]. I told so many people who were curious about what D&D was, \"Just go play BG3.\" That will literally give you the digital video game experience of what it is to play at a table.\" So, it's not surprising that Wizards wants to use that momentum to get more people into Dungeons & Dragons. The next video game WotC is publishing is Exodus, which is its own little thing, but the company has already announced its next D&D game, Warlock , and it sounds like there may be more in the works. When I asked Ayoub about the future of D&D and even Magic: The Gathering in video games, he told me \"Short answer, yes, absolutely. [Warlock and Exodus ] are the two games we've talked about at this point, right? We've got a number of video game studios across North America working on some very cool stuff that we're going to start being ready to announce.\" But he followed that up by saying he's not sure when these future D&D games will actually come out, \"Again, not sure on timeline, but in the not too distant future, I think we talk about, you may have heard me talk about this in the past, of doorways into the franchise and just how people experience D&D.\" While Wizards of the Coast is undoubtedly working on more D&D video games, it's important to remember that it hasn't actually published many, instead licensing D&D out to other publishers, like it did with Larian for Baldur's Gate 3. Once Warlock comes out, it'll be the first WotC-published D&D game since Dark Alliance back in 2021. Back when IGN reviewed that game, we gave it a 4, with reviewer Travis Northup saying \"Dungeons & Dragons: Dark Alliance is a tedious co-op adventure with lots of goblins and even more bugs.\" But, now that Baldur's Gate 3 has come out and shown Wizards the potential CRPGs have to expand D&D to a huge audience, maybe it's learned its lesson. We'll see once Warlock hits shelves sometime next year.",
-   "image": "https://assets-prd.ignimgs.com/2025/04/11/bg3-patch-8-biggest-changes-br-1744386603699.png",
-   "ts": 1796325915.5518005,
-   "msg": 957
-  },
-  "ebc5ff603b31": {
-   "url": "https://www.polygon.com/gta-6-yago-can-you-save-grand-theft-auto/",
-   "source": "Polygon",
-   "title": "Can you save Yago in GTA 6?",
-   "summary": "Our guide explains whether it's possible to save Yago in GTA 6 or not.",
-   "content": "If you've gotten to the end of the street racing optional missions, and you're wondering if you can save Yago or not in Grand Theft Auto 6 , we don't blame you. From the moment Jason meets him, Yago is super keen for the pair to be friends, blowing up his phone with texts and pestering him to join in the races. However, in Yago's final mission, things take a turn.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta-6-yago-can-you-save-header-1.jpg",
-   "ts": 1796325917.2496488,
-   "msg": 958
-  },
-  "3385280553b7": {
-   "url": "https://www.polygon.com/gta-6-third-protagonist-rockstar-clues/",
-   "source": "Polygon",
-   "title": "GTA 6's Cut Third Protagonist Is Real, and Fans Are Already Piecing Together the Clues",
-   "summary": "GTA 6 was rumored to have had more than two protagonists in early development, and Rockstar confirmed that to be accurate in a recent interview",
-   "content": "Ever since Rockstar Games shared the first official information about Grand Theft Auto 6 back in 2023, fans have speculated that there was a secret third protagonist in addition to Jason and Lucia. Turns out, Rockstar was considering a third playable character early in development, but scrapped those plans to focus on the relationship between the core duo.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/05/cal_hampton_landscape.jpg",
-   "ts": 1796325999.9548795,
-   "msg": 959
-  },
-  "69e42f1f6455": {
-   "url": "https://www.polygon.com/gta-6-lucia-makeup-magazine-locations-all/",
-   "source": "Polygon",
-   "title": "All makeup magazine locations for Lucia in GTA 6",
-   "summary": "You can unlock additional makeup styles for Lucia if you scan the right magazines in GTA 6. Here's where to find them.",
-   "content": "There are a few makeup looks for Lucia hidden around Leonida in Grand Theft Auto 6 , only unlockable by scanning specific magazines . Whether you just want to take a look at them to decide if it's worth trekking across Leonida, or you want to unlock them all for completionist's sake, we have them all listed for you.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/obs64_2026-12-03_13-18-14.jpg",
-   "ts": 1796326001.720401,
-   "msg": 960
-  },
-  "67e6018fe8f0": {
-   "url": "https://www.polygon.com/game-awards-2026-confirmed-announcements-reveals-witcher-4/",
-   "source": "Polygon",
-   "title": "The Game Awards 2026: All the Confirmed Game Announcements at This Year’s Show",
-   "summary": "The Game Awards 2026 has already confirmed updates for The Witcher 4 and Disney games",
-   "content": "On Dec. 10, Geoff Keighley will host the 2026 Game Awards . And while there will be plenty of trophies handed out during the evening, including the sought-after GOTY prize, there is much more in store for audiences. As is tradition , the night will also include plenty of game announcements and reveals, some of which will be world premieres.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/21904001/TGA2020_RedRoom_SUNMOON_Statue_Center_01.jpg",
-   "ts": 1796326003.4327135,
-   "msg": 961
-  },
-  "6950b3219a68": {
-   "url": "https://www.polygon.com/path-of-exile-2-poe2-shadow-duelist-preview/",
-   "source": "Polygon",
-   "title": "Path of Exile 2's Brand-New Classes Are Both Amazing For Completely Different Reasons",
-   "summary": "During a preview session, we played with a few builds of the two new classes coming out with Path of Exile 2 1.0 version, the Shadow and the Duelist",
-   "content": "In short, both classes kick ass, but for different reasons. Between the two, Shadow felt the most difficult but exciting to play, while Duelist perfectly hit the spot of power fantasy I usually look for in Path of Exile 2 .",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/poe2_shadow_officialart.jpg",
-   "ts": 1796332924.584823,
-   "msg": 962
-  },
   "a2aab192a46d": {
    "url": "https://www.gematsu.com/2026/12/frostrail-launches-in-early-access-on-january-21-2027",
    "source": "Gematsu",
@@ -10422,7 +10387,87 @@
    "image": "https://www.gematsu.com/wp-content/uploads/2026/12/NTE-Update_12-09-26.jpg",
    "ts": 1796821180.4237947,
    "msg": 1290
+  },
+  "45512f0a151c": {
+   "url": "https://insider-gaming.com/petit-planet-animal-crossing-prefer/",
+   "source": "Insider Gaming",
+   "title": "Petit Planet Won Me Over Where Animal Crossing Didn’t",
+   "summary": "I've sunk a few hours into Petit Planet, and I can now say that I prefer it to Animal Crossing: New Horizons for a few reasons. The post Petit Planet Won Me Over Where Animal Crossing Didn’t appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1796828005.7088058,
+   "msg": 1291
+  },
+  "40c7bf008cea": {
+   "url": "https://insider-gaming.com/fortnite-infinite-token/",
+   "source": "Insider Gaming",
+   "title": "Fortnite Infinite Shop Token Rumor, Explained",
+   "summary": "Reports of a new token in Fortnite emerged in December 2026, with the community wondering if an alleged 'Infinite Token' was real. The post Fortnite Infinite Shop Token Rumor, Explained appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1796828007.5439246,
+   "msg": 1292
+  },
+  "cb433346ee66": {
+   "url": "https://www.polygon.com/game-awards-2025-every-announcement-one-year-later/",
+   "source": "Polygon",
+   "title": "The Status of Every 2025 Game Awards Reveal, One Year Later",
+   "summary": "Ahead of The Game Awards 2026, we check in on every \"world premiere\" from the 2025 awards show, including a few games that are already out.",
+   "content": "The Game Awards crowns the biggest and best games each year. Grand Theft Auto 6 , The Legend of Zelda: Ocarina of Time , Resident Evil: Requiem , and more great titles are vying for top honors and more prizes this year. But as much as The Game Awards is an award show, it's also a marketing extravaganza that showcases upcoming games.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/07/lara-croft-in-tomb-raider-catalyst-teaser.jpg",
+   "ts": 1796828009.2135613,
+   "msg": 1293
+  },
+  "6c984ed51be3": {
+   "url": "https://insider-gaming.com/honkai-nexus-anima-closed-beta-test-impressions/",
+   "source": "Insider Gaming",
+   "title": "Honkai: Nexus Anima Shows Serious Potential in Closed Beta Test",
+   "summary": "Honkai: Nexus Anima's closed beta test has left me impressed and wanting more. Here's my full preview of this auto-battling RPG. The post Honkai: Nexus Anima Shows Serious Potential in Closed Beta Test appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1796828214.480018,
+   "msg": 1294
+  },
+  "e0f348c22aa2": {
+   "url": "https://insider-gaming.com/fortnites-pirate-token-coming-back/",
+   "source": "Insider Gaming",
+   "title": "Is Fortnite’s Pirate Token Coming Back? Petition, Explained",
+   "summary": "Epic Games removed the Pirate Shop Token in December 2026, but is that the end of the game's most famous collectible? The post Is Fortnite’s Pirate Token Coming Back? Petition, Explained appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1796828216.3149216,
+   "msg": 1295
+  },
+  "dfa85e68aa2b": {
+   "url": "https://www.gematsu.com/2026/12/rollercoaster-tycoon-wonderworks-launches-in-early-access-on-january-21-2027",
+   "source": "Gematsu",
+   "title": "RollerCoaster Tycoon Wonderworks launches in Early Access on January 21, 2027",
+   "summary": "RollerCoaster Tycoon Wonderworks, the latest entry in the theme park tycoon simulation game series, will …",
+   "content": "RollerCoaster Tycoon Wonderworks, the latest entry in the theme park tycoon simulation game series, will … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/RCTWW_12-09-26.jpg",
+   "ts": 1796828218.0668585,
+   "msg": 1296
+  },
+  "2e37d02d36ac": {
+   "url": "https://www.polygon.com/gta-6-nft-eddie-acosta-say-yes-to-yield-should-you-buy-grand-theft-auto/",
+   "source": "Polygon",
+   "title": "Should you buy Eddie's NFT in GTA 6?",
+   "summary": "This is a guide explaining whether you should spend $20,000 on Eddie Acosta's NFT or refuse during the \"Say Yes To Yield\" mission in GTA 6.",
+   "content": "During Chapter 4 in Grand Theft Auto 6 , you're given a choice: spend $20,000 on Eddie Acosta's NFT or refuse . This happens during the \"Say Yes To Yield\" mission, where you attend Eddie's \"party\" on the roof of an apartment building in Vice Beach. From the moment you meet Eddie at the Y Hotel pool bar in Chapter 4, you know he's insufferable as he tells you about \"a node in a limitless decentralized fiscal web\" while bragging about \"molly, models, and million-dollar deals\" at his party.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta-6-eddie-nft-header.jpg",
+   "ts": 1796828219.742588,
+   "msg": 1297
+  },
+  "dd2718322520": {
+   "url": "https://www.gematsu.com/2026/12/new-dokev-gameplay-to-premiere-on-december-16",
+   "source": "Gematsu",
+   "title": "New DokeV gameplay to premiere on December 16",
+   "summary": "Pearl Abyss will premiere new gameplay for collectible massively multiplayer online RPG DokeV on December …",
+   "content": "Pearl Abyss will premiere new gameplay for collectible massively multiplayer online RPG DokeV on December … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/DokeV-Tease_12-09-26.jpg",
+   "ts": 1796828221.4545639,
+   "msg": 1298
   }
  },
- "updated_at": "2026-12-09T13:03:36Z"
+ "updated_at": "2026-12-09T15:00:57Z"
 }
