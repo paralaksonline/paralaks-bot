@@ -1,8 +1,6 @@
 {
  "telegram_offset": 990434161,
  "seen": {
-  "c05caf0c7bc7": 1795649223.3886757,
-  "6b03a8c53ae9": 1795649223.3886757,
   "a1ad1410ab20": 1795652225.113143,
   "99e215e677f9": 1795657480.3025835,
   "4271e6207dc9": 1795657482.1152062,
@@ -1512,7 +1510,13 @@
   "639f6c2518c0": 1796855547.2986898,
   "b4688922ac7d": 1796855548.9294546,
   "2412545d750d": 1796855548.929561,
-  "c05624bcc06f": 1796855550.5548885
+  "c05624bcc06f": 1796855550.5548885,
+  "efd9642d57ab": 1796859542.3377845,
+  "a42bb0f8ebcd": 1796859543.9029243,
+  "7b6c7c7e5df0": 1796859543.9029913,
+  "b3bd3501022d": 1796859545.4485047,
+  "be36b1c8ec31": 1796859546.991613,
+  "f9e63c23fbbd": 1796859548.525112
  },
  "sent": [
   {
@@ -7625,59 +7629,54 @@
    "game": "Team Fortress 2",
    "event": "team fortress 2 update released",
    "msg": 1341
+  },
+  {
+   "id": "efd9642d57ab",
+   "ts": 1796859542.7028062,
+   "source": "IGN",
+   "title": "Path of Exile 2 Gets Massive Class Nerfs Ahead of Launch and the Community Is Celebrating",
+   "game": "Path of Exile 2",
+   "event": "path of exile 2 class nerfs ahead of launch",
+   "msg": 1342
+  },
+  {
+   "id": "7b6c7c7e5df0",
+   "ts": 1796859544.248378,
+   "source": "GamesRadar",
+   "title": "The Witcher 4 and Cyberpunk 2 are made \"by people\" for \"everything the player sees and experiences\"",
+   "game": "The Witcher 4",
+   "event": "cd projekt red specifies human made content for future games",
+   "msg": 1343
+  },
+  {
+   "id": "b3bd3501022d",
+   "ts": 1796859545.7914793,
+   "source": "Gematsu",
+   "title": "City Connection launches ‘irem Revival’ brand, teases three upcoming games",
+   "game": "",
+   "event": "city connection launches irem revival brand",
+   "msg": 1344
+  },
+  {
+   "id": "be36b1c8ec31",
+   "ts": 1796859547.3249826,
+   "source": "Polygon",
+   "title": "Inscryption Creator Reveals Spiritual Sequel Steam Release in April 2027",
+   "game": "Pony Island 2: Panda Circus",
+   "event": "pony island 2 panda circus release date announced",
+   "msg": 1345
+  },
+  {
+   "id": "f9e63c23fbbd",
+   "ts": 1796859548.8678071,
+   "source": "Gematsu",
+   "title": "Street Fighter 6 sales top eight million",
+   "game": "Street Fighter 6",
+   "event": "street fighter 6 sales surpass 8 million",
+   "msg": 1346
   }
  ],
  "pending": {
-  "bb139f48dbf3": {
-   "url": "https://www.eurogamer.net/dressmaker-review",
-   "source": "Eurogamer",
-   "title": "Dressmaker review",
-   "summary": "I've been fussing in the moonlight over my silk flowers. I'd like to trail their prosecco petals down the neck of my newest dress, but I don't know if Marie would find the style too lachrymose for what's meant to be a romantic Spring Fete. I'm always facing these issues of time and taste as I play the made-to-order fashion sim Dressmaker, but they never deter me. Actually, they're part of the Christmas gift euphoria Dressmaker makes me feel - I haven't experienced this since my nightly routine of playing browser dress-up games in the early 00s. But, even then, no other game has quite captured the creative tension and subsequent eureka moment of meticulously putting an outfit together like Dressmaker. Read more",
-   "content": "",
-   "image": "https://assetsio.gnwcdn.com/dressmaker-header.png?width=690&quality=85&format=jpg&auto=webp",
-   "ts": 1796396343.1831524,
-   "msg": 1014
-  },
-  "dac633a9a336": {
-   "url": "https://www.polygon.com/genshin-impact-version-7-3-livestream-code-redeem/",
-   "source": "Polygon",
-   "title": "Genshin Impact version 7.3 livestream codes",
-   "summary": "Redeem these Genshin Impact codes from the version 7.3 livestream to get some free and easy Primogems.",
-   "content": "Hoyoverse just wrapped up the Genshin Impact version 7.3 preview livestream, showing off all sorts of details about the upcoming patch. Most importantly, there were several codes that award Primogems and other rewards shown during the stream. Our Genshin Impact 7.3 livestream code list provides you with the three stream codes for rewards and explains how to redeem them.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/anastasya-1.png",
-   "ts": 1796396347.3209257,
-   "msg": 1015
-  },
-  "3d6b44471fb4": {
-   "url": "https://www.gematsu.com/2026/12/sanitarium-enhanced-launches-december-15-for-ps5-xbox-series-ps4-and-pc-shortly-after-for-switch",
-   "source": "Gematsu",
-   "title": "Sanitarium Enhanced launches December 15 for PS5, Xbox Series, PS4, and PC, shortly after for Switch",
-   "summary": "Sanitarium Enhanced, a modernized and improved version of DreamForge Intertainment’s award-winning 1998 cult horror adventure …",
-   "content": "Sanitarium Enhanced, a modernized and improved version of DreamForge Intertainment’s award-winning 1998 cult horror adventure … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Sanitarium-Enhanced_12-04-26.jpg",
-   "ts": 1796396348.8908384,
-   "msg": 1016
-  },
-  "b7794a1f6aa4": {
-   "url": "https://www.videogameschronicle.com/news/fanaticals-build-your-own-mega-bento-bundle-lets-you-pick-up-to-30-anime-inspired-games-for-as-low-as-0-95-each/",
-   "source": "VGC",
-   "title": "Fanatical’s Build Your Own Mega Bento Bundle lets you pick up to 30 anime-inspired games for as low as $0.95 each",
-   "summary": "Games include Until Then and the Gal Gun series",
-   "content": "Games include Until Then and the Gal Gun series… Source",
-   "image": "https://www.videogameschronicle.com/files/2026/12/b5ee998c-8581-49c2-8823-190d27179f61.jpeg",
-   "ts": 1796396350.4751961,
-   "msg": 1017
-  },
-  "738b264c1a4f": {
-   "url": "https://www.ign.com/articles/this-is-the-new-benchmark-video-game-developers-blown-away-by-gta-6",
-   "source": "IGN",
-   "title": "'This Is the New Benchmark for All of Us' — Video Game Developers Explain Why GTA 6 Is So Special",
-   "summary": "How do other game developers feel about GTA 6? Is it the technological leap it seems to be, and what stands out to other industry professionals the most? IGN asked devs from across the industry to share what makes GTA 6 special for them.",
-   "content": "GTA 6 isn’t just the result of a lot of money thrown at developing a video game. It’s also proof that keeping a development team together across many projects results in better work, and it’s a vindication of all the research and development Rockstar has invested in over the years. We wouldn’t have GTA 6 without GTA 4 and 5, but we also wouldn’t have it without Red Dead Redemption 2, which innovated with its novel interaction mechanic, allowing you to aim and talk with any NPC. We’d have none of the modern GTA games without Rockstar Games Presents Table Tennis, which was a testbed for the unique advanced physics simulation bubbling away under modern Rockstar games — it’s the reason why every video you see of Jason launching basketballs at NPC heads in GTA 6 is endlessly entertaining. But how do other game developers feel about GTA 6? Is it the technological leap it seems to be, and what stands out to other industry professionals the most? IGN asked devs from across the industry to share what makes GTA 6 special for them. Harvey Smith — Dishonored 2 co-director and co-founder of Black Pony Immersive I love how in media res it feels all the time, with Jason dropped into a situation where Lucia might have troubling contact with someone dangerous, all told by past text messages and social media posts. I'm still early in the game, like 9%, but I can't wait for her to get out of prison. All the little home improvement and personal life stuff is great. It feels well-tuned in terms of frequency; if you had to work out constantly, it would be onerous. (Or if it harassed you to eat, I'd lose my mind, see Ultima.) The series continues its movement toward RPG/life-sim, which appeals to me. I love crime fiction as you know, but sometimes the non-crime elements are fun to play with. I want more of that. It's all gorgeous and detailed. If there's a downside to that, it's that it makes me yearn for more depth. Everyone interesting wants to fight me or tell me to f**k off. I have to provoke or defuse constantly. So part of me wants more connection there, more depth, even if simplified, as it is in the Sims. There's a power fantasy in most games (books and films too). Jason is gruff, but that's fine… not everyone has to be chatty Charlie, and it's a smart contrast with a vibrant Latina. Someone was giving me shit, and when I pressed the more aggressive interact option, Jason just slapped him and he ran off. For some reason it just sent me. I could not stop laughing. The writing is generally great, and as always the satire is sharp. I saw a plane crash, so I made a madcap effort to get there, reaching it and collecting a bunch of coke before anyone else got to the site. It was a super fun event, reminding me of RDR. On my way to rob the Kingfishers, I heard a weird growl. Eventually I came upon an effigy. Something blacked me out, and I got a Bigfoot (or Wicker forest man) scene. Woke up after who knows what. I like the addition of the weird, especially in a Florida analogue setting. Evokes the idea of a southern gothic True Detective version of the game, which would be creepy. Anyway, I am into tragic crime stories, especially about people who love one another deep down. So I am very excited about getting Lucia out. Already, as with the original Mercenaries or Far Cry 2, I've experienced great emergent stories arising from the systems. All these player-devised goals and the systems reacting. The addition of some lite stealth/awareness support adds to that potential. You know I love this stuff. Arnaldo Licea — world design director at Naughty Dog GTA 6 is a maximalist game by design. It’s a game where the world and its simulation are at the core of the experience. The amount of detail it has may feel gratuitous for the majority of other games, but it’s absolutely necessary for it to immerse you into that world without compromises. Anything less would remove you from the illusion. The ability to produce this amount of content and dynamism while m",
-   "image": "https://assets-prd.ignimgs.com/2026/12/04/gtavi-16-1796387738542.jpg",
-   "ts": 1796399866.2863379,
-   "msg": 1018
-  },
   "6a72d1261c58": {
    "url": "https://www.ign.com/articles/rockstars-rob-nelson-on-how-gta-6-makes-money-matter-more-than-gta-5-and-red-dead-redemption-2-ever-did",
    "source": "IGN",
@@ -10627,7 +10626,57 @@
    "image": null,
    "ts": 1796855551.6884506,
    "msg": 1341
+  },
+  "efd9642d57ab": {
+   "url": "https://www.ign.com/articles/path-of-exile-2-gets-massive-class-nerfs-ahead-of-launch-and-the-community-is-celebrating",
+   "source": "IGN",
+   "title": "Path of Exile 2 Gets Massive Class Nerfs Ahead of Launch and the Community Is Celebrating",
+   "summary": "Path of Exile 2 finally leaves early access in less than 48 hours, and while people are eagerly awaiting washing up on the beach in the completed game, Grinding Gear Games (GGG) has made some substantial balance changes ahead of the full launch.",
+   "content": "Path of Exile 2 finally leaves early access in less than 48 hours, and while players are eagerly awaiting washing up on the beach in the completed game, Grinding Gear Games (GGG) has made some substantial balance changes ahead of the full launch. In the patch notes GGG released on Monday — beyond a lot of information about the two new classes, the Shadow and the Duelist — there are a bunch of nerfs hitting some of the most powerful ascendencies from the last league. The Gemling Legionnaire ascendency for the Mercenary class seems to be the hardest hit, with over 70 lines of nerfs coming to Advanced Thaumaturgy. Beyond Gemlings, Martial Artist, Spirit Walker, and Oracle have all been hit with nerfs, which will probably see those ascendancies drop a bit further down the tier list. However, there are still some meta builds that were left relatively untouched. Deadeye's only change is some wording for the Gathering Winds ascendancy passive skill, but it'll perform just as it did in 0.5. Titan even got a buff, with the Earthbreaker ascendancy passive skill granting 35% Surpassing chance for Slam skills to trigger an extra Aftershock, up from 25% in 0.5. One of the side effects of all of these nerfs may end up being a more difficult game when Path of Exile 2 has its full release later this week. That would typically drive some communities into a frenzy, but it really seems like the Path of Exile 2 community is actually celebrating. There are several threads on the Path of Exile 2 subreddit with hundreds of replies and upvotes celebrating the nerfs. One post, from user MarioMCP simply says, \"Nerfs were absolutely necessary,\" with more than a thousand upvotes. In that post, they criticize the way that early access ended up, where players were simply able to delete entire screens of enemies, with most of the effort going into optimizing how fast your character moved through the content, rather than trying to survive. And it's true; the game has become a lot easier since the initial early access launch at the end of 2024, and so it's not surprising that players are celebrating the game potentially returning to that more difficult state. Even in MarioMCP's comments, most people agree that the nerfs to player power are a good thing for the game, with the top comment from alwayslookingout adding, \"Nerfs were needed, although I wish they also made unpopular skills and boring ascendancies better.\" Though, as others pointed out, there are plenty of buffs that were added to some of the non-meta builds, even if it's impossible to tell how those buffs will play out in the meta until the game actually comes out on Friday. There are still some players that are skeptical that Path of Exile 2 is going to get its early access difficulty back, though. User Mysterious-Steak-480 commented on MarioMCP's thread, saying, \"I think you're overestimating the nerfs. Jonathan (and mark) have said a few times in interviews that the time to kill bosses is actually fine because the average player is taking minutes. New players were already going to get the experience you aren't having by virtue of them being new as long as they aren't following a really good build guide that is.\" However, it does seem like there was initially some pushback to the changes when the patch notes first dropped, but most of the negativity has been completely drowned out by people memeing that negativity. Even after every interview mentioned a TON OF NERFS beforehand. by u/Logical_Wrangler_809 in PathOfExile2 Warrior mains since day 1 enjoying the patch notes meltdown by in PathOfExile2 Only time will tell whether or not these nerfs are actually going to make the game more difficult or if other builds are just going to rise in their place to delete entire maps in a matter of minutes. But either way, we don't have to wait much longer to see it play out. Path of Exile 2 launches on December 11 at 11am PST / 2pm EST, with all of these changes baked in. IGN was also able to go hands-on with ",
+   "image": "https://assets-prd.ignimgs.com/2026/08/25/path-of-exile-2-1-0-release-date-1787687331803.png",
+   "ts": 1796859542.7028153,
+   "msg": 1342
+  },
+  "7b6c7c7e5df0": {
+   "url": "https://www.gamesradar.com/games/rpg/cd-projekt-red-embraces-ai-for-efficiency-but-the-witcher-4-and-cyberpunk-2-are-made-by-people-for-everything-the-player-sees-and-experiences/",
+   "source": "GamesRadar",
+   "title": "The Witcher 4 and Cyberpunk 2 are made \"by people\" for \"everything the player sees and experiences\"",
+   "summary": "\"The ⁠storyline, graphics, animations and music\" will all be human-made",
+   "content": "null It's one of the great bummers of the modern age watching generative AI increasingly creep its way into our precious video games, but if you're a fan of CD Projekt Red, you won't actually have to see it see it in upcoming CDPR games like The Witcher 4 and Cyberpunk 2, the studio insists. CDPR chief financial officer Piotr Nielubowicz tells Reuters the studio plans to significantly beef up its development personnel from 1,050 to more than 1,300 by the end of the 2027. That's encouraging as the proliferation of AI continues to wreak havoc on job security in the games industry, but CDPR is far from an anti-AI company. Nielubowicz says CDPR is developing AI tools to increase efficiency, but assures that everything you'll actually see and do in its upcoming games will be made by warm-blooded humans. \"Essentially ​everything the player sees and ​experiences, that is, the ⁠storyline, graphics, animations and music, is created by people for people,\" Nielubowicz says. That's more or less in line with what most AAA developers and game companies are currently saying about the role of AI in the production pipeline. Capcom, for instance, has said it won't \"be implementing any AI-generated assets\" into its games , but it'll still \"actively\" use the tech to improve, you guessed it, \"efficiency.\" Meanwhile, the CEO of Kingdom Come: Deliverance 2 developer Warhorse has gone on record to say replacing devs with AI is \"fundamentally flawed,\" but he also said it could help make \"bigger games for the same cost.\" Remarkably similar statements have been made by veteran Square Enix developers , leadership at Epic Games , and even the universally admired Hideo Kojima . That is all to say, CDPR isn't exactly coming out with a scorching hot take on AI in game development, but at least we can be pretty certain we won't be seeing an official AI-generated Geralt any time soon. Point-counterpoint: Why so many game developers don't want to use generative AI",
+   "image": "https://cdn.mos.cms.futurecdn.net/HPgP38Qg9EhcgopyPh9gXS-1920-80.jpg",
+   "ts": 1796859544.2483833,
+   "msg": 1343
+  },
+  "b3bd3501022d": {
+   "url": "https://www.gematsu.com/2026/12/city-connection-launches-irem-revival-brand-teases-three-upcoming-games",
+   "source": "Gematsu",
+   "title": "City Connection launches ‘irem Revival’ brand, teases three upcoming games",
+   "summary": "City Connection has launched a portal website for “irem Revival,” a new brand established in …",
+   "content": "City Connection has launched a portal website for “irem Revival,” a new brand established in … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Irem-Revival-Ann_12-09-26.jpg",
+   "ts": 1796859545.791484,
+   "msg": 1344
+  },
+  "be36b1c8ec31": {
+   "url": "https://www.polygon.com/inscryption-sequel-pony-island-2-release-date-2027/",
+   "source": "Polygon",
+   "title": "Inscryption Creator Reveals Spiritual Sequel Steam Release in April 2027",
+   "summary": "Inscryption creator Daniel Mullins reveals new details on spiritual sequel Pony Island 2: Panda Circus at Day of the Devs.",
+   "content": "In announcing an April 2027 release date for his upcoming game Pony Island 2: Panda Circus , Daniel Mullins can’t help but admit that what he has created is a very… Daniel Mullins game. That might come off as vain if it were anyone else, but Mullins is a legit mad scientist and Pony Island 2 looks extreme in every sense of the word. As the people who named Mullins’ Inscryption the best game of 2021, we could not be more thrilled.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/baphomet_memory_3-1.png",
+   "ts": 1796859547.3249867,
+   "msg": 1345
+  },
+  "f9e63c23fbbd": {
+   "url": "https://www.gematsu.com/2026/12/street-fighter-6-sales-top-eight-million",
+   "source": "Gematsu",
+   "title": "Street Fighter 6 sales top eight million",
+   "summary": "Total sales for Street Fighter 6 have surpassed eight million units worldwide, Capcom announced. Street …",
+   "content": "Total sales for Street Fighter 6 have surpassed eight million units worldwide, Capcom announced. Street … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/SF6-Sales_12-09-26.jpg",
+   "ts": 1796859548.867812,
+   "msg": 1346
   }
  },
- "updated_at": "2026-12-09T22:36:27Z"
+ "updated_at": "2026-12-09T23:43:04Z"
 }
