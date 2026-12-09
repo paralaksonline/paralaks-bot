@@ -1,36 +1,6 @@
 {
  "telegram_offset": 990434161,
  "seen": {
-  "3328ddce5638": 1795627152.2248626,
-  "a8341b8a9e44": 1795627152.2248626,
-  "f2fa439af157": 1795627152.2248626,
-  "36ab593dbdf2": 1795627152.2248626,
-  "85e360da842c": 1795627152.2248626,
-  "20a4de60ed42": 1795627152.2248626,
-  "8086432a1848": 1795627152.2248626,
-  "e01f58d34a25": 1795627152.2248626,
-  "bac6471c40ae": 1795627152.2248626,
-  "60cd00f82df5": 1795627152.2248626,
-  "6db14869c8ca": 1795627152.2248626,
-  "f101a51c7d63": 1795627152.2248626,
-  "775d0bb583c8": 1795627152.2248626,
-  "dc20cc8752af": 1795627193.099421,
-  "be3b34439080": 1795627193.0994523,
-  "bf71d5f0a5e9": 1795627194.8680546,
-  "97494126191d": 1795627196.6663017,
-  "d01b996e8cfc": 1795627198.449761,
-  "1320dfda07bf": 1795627198.4498336,
-  "bfb32062e95b": 1795627200.2127,
-  "2216e6e40ba7": 1795627201.953893,
-  "c96610ad17de": 1795627250.1122096,
-  "d8ab2a89ade5": 1795627251.872606,
-  "b5389f152851": 1795627253.6295993,
-  "f39b656a9e8a": 1795627253.6297047,
-  "4258c2b88505": 1795629854.1222334,
-  "280b1cae1a04": 1795629854.1222334,
-  "77614b941fb2": 1795629854.1222334,
-  "7c33824291f7": 1795629854.1222334,
-  "1436dac23d1a": 1795629854.1222334,
   "918ac71840b3": 1795630030.5539563,
   "150b05720600": 1795630032.2364101,
   "e3c35c86dd80": 1795630033.7739992,
@@ -1479,81 +1449,62 @@
   "d1d4542e4b97": 1796834035.3127215,
   "faf9f7ffc6f0": 1796834037.075718,
   "da9d90ec05ad": 1796834038.8255687,
-  "ca63f6ca55f4": 1796834038.825638
+  "ca63f6ca55f4": 1796834038.825638,
+  "603ff2d9e3d2": 1796839196.5536327,
+  "d5c29b732231": 1796839196.5536327,
+  "3f2fd8489176": 1796839196.5536327,
+  "851438fb616f": 1796839196.5536327,
+  "fdb55d91e5ac": 1796839196.5536327,
+  "f58b7399537b": 1796839196.5536327,
+  "03a50988374d": 1796839196.5536327,
+  "98483c3dc171": 1796839196.5536327,
+  "ec7e11c8cd7a": 1796839196.5536327,
+  "29d384806be8": 1796839196.5536327,
+  "cbc9507bf77e": 1796839196.5536327,
+  "f55f8f743a05": 1796839196.5536327,
+  "316cce1b1117": 1796839196.5536327,
+  "11110a15f808": 1796839196.5536327,
+  "1822a66c99d4": 1796839196.5536327,
+  "dc0327770061": 1796839196.5536327,
+  "93e53cd7269f": 1796839196.5536327,
+  "4f05fd6d9677": 1796839196.5536327,
+  "a4a7ddd7bcec": 1796839196.5536327,
+  "c758fccc390f": 1796839196.5536327,
+  "57d1b5aa6684": 1796839196.5536327,
+  "dd993a820c0f": 1796839196.5536327,
+  "4ded86afd0b4": 1796839196.5536327,
+  "72b64aa66af0": 1796839196.5536327,
+  "7586fb45ed59": 1796839196.5536327,
+  "7f7804559b8b": 1796839196.5536327,
+  "17e1c0d123e0": 1796839196.5536327,
+  "f53b2ce91f17": 1796839196.5536327,
+  "31c618deef14": 1796839196.5536327,
+  "dca109d24aa5": 1796839196.5536327,
+  "56aafa61dbac": 1796839196.5536327,
+  "ba8c7b8c371e": 1796839196.5536327,
+  "4b737822be05": 1796839196.5536327,
+  "ac0c4315a037": 1796839196.5536327,
+  "dabfac651db1": 1796839196.5536327,
+  "3351caf17dbe": 1796839196.5536327,
+  "35fe285985e0": 1796839196.5536327,
+  "14b1650cdde9": 1796839219.6907115,
+  "e035f8cf46a2": 1796839221.2932458,
+  "fa15ff3be660": 1796839236.8798862,
+  "145b92143164": 1796839238.503374,
+  "589d1f723a44": 1796839240.126979,
+  "eb1a97100de2": 1796839241.7587087,
+  "81ea77ff9b69": 1796839243.5379858,
+  "53a5e97e76be": 1796839243.5380652,
+  "9fccbee44923": 1796839264.1243627,
+  "b13b8bbeeefa": 1796839264.1243925,
+  "0201e63f8cf4": 1796839265.891481,
+  "047eb640feab": 1796839267.532585,
+  "010b346e3889": 1796839269.1309862,
+  "f7282a9240a8": 1796839270.790721,
+  "7a424ef0896e": 1796839274.040343,
+  "2f45a8840dba": 1796839274.0404246
  },
  "sent": [
-  {
-   "id": "be3b34439080",
-   "ts": 1795627193.667798,
-   "source": "Gematsu",
-   "title": "PlayStation Plus Monthly Games lineup for December 2026 announced",
-   "game": "",
-   "event": "playstation plus monthly games december 2026 announced",
-   "msg": 572
-  },
-  {
-   "id": "bf71d5f0a5e9",
-   "ts": 1795627195.466167,
-   "source": "Polygon",
-   "title": "Mario Kart World Officially Adds New Courses, Fan Requested Features",
-   "game": "Mario Kart World",
-   "event": "mario kart world adds new courses and features",
-   "msg": 573
-  },
-  {
-   "id": "97494126191d",
-   "ts": 1795627197.2495854,
-   "source": "Eurogamer",
-   "title": "Why did Rockstar Games make empathy a key mechanic in GTA 6? \"Because it's fun\" says head of development Rob Nelson",
-   "game": "Grand Theft Auto 6",
-   "event": "gta 6 empathy mechanic and criminal profile details",
-   "msg": 574
-  },
-  {
-   "id": "1320dfda07bf",
-   "ts": 1795627199.0125947,
-   "source": "Polygon",
-   "title": "GTA 6 Owes Everything to The Legend of Zelda: Ocarina of Time",
-   "game": "Grand Theft Auto 6",
-   "event": "gta 6 comparison to zelda ocarina of time",
-   "msg": 575
-  },
-  {
-   "id": "bfb32062e95b",
-   "ts": 1795627200.7537699,
-   "source": "Polygon",
-   "title": "Hollow Knight: Silksong Dev Officially Breaks Silence on Sea Of Sorrow DLC With New Showcase",
-   "game": "Hollow Knight: Silksong",
-   "event": "hollow knight silksong sea of sorrow dlc showcase",
-   "msg": 576
-  },
-  {
-   "id": "2216e6e40ba7",
-   "ts": 1795627202.5382733,
-   "source": "Gematsu",
-   "title": "Rayman Legends Retold ‘Story’ trailer",
-   "game": "Rayman Legends Retold",
-   "event": "rayman legends retold story trailer released",
-   "msg": 577
-  },
-  {
-   "id": "c96610ad17de",
-   "ts": 1795627250.6724885,
-   "source": "VGC",
-   "title": "Yooka-Laylee and the Impossible Lair is getting a Switch 2 Definitive Edition",
-   "game": "Yooka-Laylee and the Impossible Lair",
-   "event": "yooka laylee and the impossible lair switch 2 definitive edition announced",
-   "msg": 578
-  },
-  {
-   "id": "d8ab2a89ade5",
-   "ts": 1795627252.42948,
-   "source": "VGC",
-   "title": "GTA 6: Auntie’s Place location in LaPerle",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 aunties place location in laperle guide",
-   "msg": 579
-  },
   {
    "id": "918ac71840b3",
    "ts": 1795630031.0362666,
@@ -7574,139 +7525,126 @@
    "game": "Astro Bot",
    "event": "astro bot joins playstation plus for christmas",
    "msg": 1309
+  },
+  {
+   "id": "14b1650cdde9",
+   "ts": 1796839220.0931084,
+   "source": "Polygon",
+   "title": "Twin Peaks Is Finally Getting an Official Video Game",
+   "game": "Twin Peaks",
+   "event": "twin peaks official game announced",
+   "msg": 1310
+  },
+  {
+   "id": "e035f8cf46a2",
+   "ts": 1796839235.6797466,
+   "source": "Polygon",
+   "title": "Untitled Goose Game Meets Zelda in a New Open-World Adventure With a Completely Free Demo",
+   "game": "",
+   "event": "bad magpie bird adventure demo released",
+   "msg": 1311
+  },
+  {
+   "id": "fa15ff3be660",
+   "ts": 1796839237.3032498,
+   "source": "Gematsu",
+   "title": "Machinarium 2 launches in 2027",
+   "game": "Machinarium 2",
+   "event": "machinarium 2 announced release window 2027",
+   "msg": 1312
+  },
+  {
+   "id": "145b92143164",
+   "ts": 1796839238.9268901,
+   "source": "Gematsu",
+   "title": "Demi and the Fractured Dream launches February 11, 2027",
+   "game": "Demi and the Fractured Dream",
+   "event": "demi and the fractured dream release date announced",
+   "msg": 1313
+  },
+  {
+   "id": "589d1f723a44",
+   "ts": 1796839240.5586061,
+   "source": "GamesRadar",
+   "title": "Rockstar boss says you can play GTA 6 \"exactly the way\" you played older Grand Theft Auto games",
+   "game": "Grand Theft Auto VI",
+   "event": "rockstar boss discusses gta 6 gameplay style",
+   "msg": 1314
+  },
+  {
+   "id": "eb1a97100de2",
+   "ts": 1796839242.337859,
+   "source": "Gematsu",
+   "title": "Chaotic online co-op game Dogs vs. Robots announced for PC",
+   "game": "Dogs vs. Robots",
+   "event": "dogs vs robots announced for pc",
+   "msg": 1315
+  },
+  {
+   "id": "53a5e97e76be",
+   "ts": 1796839243.9665895,
+   "source": "Gematsu",
+   "title": "Three-in-one short comedy adventure games collection Quest Quest announced for PC, now available",
+   "game": "Quest Quest",
+   "event": "quest quest announced and released on pc",
+   "msg": 1316
+  },
+  {
+   "id": "b13b8bbeeefa",
+   "ts": 1796839264.6913862,
+   "source": "GamesRadar",
+   "title": "Epic Games co-founder responds to Fortnite backlash, says don't call it \"slop\" because it uses AI",
+   "game": "Fortnite",
+   "event": "epic co founder defends fortnite ai usage",
+   "msg": 1317
+  },
+  {
+   "id": "0201e63f8cf4",
+   "ts": 1796839266.3324854,
+   "source": "Gematsu",
+   "title": "Midnight Horde launches in Early Access on February 15, 2027",
+   "game": "Midnight Horde",
+   "event": "midnight horde early access release date announced",
+   "msg": 1318
+  },
+  {
+   "id": "047eb640feab",
+   "ts": 1796839267.930863,
+   "source": "Gematsu",
+   "title": "PixelJunk Monsters 3 limited-time demo now available",
+   "game": "PixelJunk Monsters 3",
+   "event": "pixeljunk monsters 3 limited time demo released",
+   "msg": 1319
+  },
+  {
+   "id": "010b346e3889",
+   "ts": 1796839269.5905645,
+   "source": "Gematsu",
+   "title": "Salt and Sacrilege announced for PS5, Xbox Series, Switch 2, Switch, and PC",
+   "game": "Salt and Sacrilege",
+   "event": "salt and sacrilege announced",
+   "msg": 1320
+  },
+  {
+   "id": "f7282a9240a8",
+   "ts": 1796839272.840244,
+   "source": "GamesRadar",
+   "title": "CD Projekt Red \"would be a great home\" for Mass Effect, BioWare co-founder says amid fan hopes",
+   "game": "Mass Effect",
+   "event": "bioware co founder mass effect cd projekt red comments",
+   "msg": 1321
+  },
+  {
+   "id": "2f45a8840dba",
+   "ts": 1796839274.5683086,
+   "source": "VGC",
+   "title": "Here’s everything announced at Day of the Devs: The Game Awards 2026 Edition",
+   "game": "",
+   "event": "day of the devs 2026 roundup",
+   "msg": 1322
   }
  ],
  "pending": {
-  "3b4c97041c1b": {
-   "url": "https://www.eurogamer.net/roadwarden-spiritual-sequel-roadless-fantasy-rpg",
-   "source": "Eurogamer",
-   "title": "One of the prettiest and deepest retro RPGs in recent years, Roadwarden, is getting a spiritual sequel",
-   "summary": "Roadwarden, one of the best role-playing games we've played in recent years, is getting a spiritual sequel. It's called Roadless and it was announced by developer Moral Anxiety today. Read more",
-   "content": "",
-   "image": "https://assetsio.gnwcdn.com/roadless-key-art.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "ts": 1796339301.6903915,
-   "msg": 982
-  },
-  "4f8573bede39": {
-   "url": "https://www.polygon.com/thief-reign-of-ash-preview/",
-   "source": "Polygon",
-   "title": "Dishonored's Best Replacement Officially Returns as a Slay the Spire Clone",
-   "summary": "Thief: Reign of Ash revives a classic stealth game series as a card-based tactical roguelike rather than an immersive sim",
-   "content": "Some of Thief’s original developers are bringing back the classic stealth series , but not in the way you might expect. Waves All Day’s Thief: Reign of Ash isn’t a first-person immersive sim stealth game, but a turn-based stealth tactics roguelike. It also has shades of Slay the Spire in its use of cards and Wildermyth in how it encourages players to shape the story through their actions.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/embargoed-for-dec-3-thief_roa_keyart_3840-x-2160-1.jpg",
-   "ts": 1796339303.2337735,
-   "msg": 983
-  },
-  "bb6baede8214": {
-   "url": "https://www.gematsu.com/2026/12/match-3-mining-adventure-game-basalt-the-cursed-vein-to-be-published-by-devolver-digital",
-   "source": "Gematsu",
-   "title": "Match-3 mining adventure game Basalt: The Cursed Vein to be published by Devolver Digital",
-   "summary": "Devolver Digital will publish Rubarb-developed match-3 mining adventure game Basalt: The Cursed Vein when it …",
-   "content": "Devolver Digital will publish Rubarb-developed match-3 mining adventure game Basalt: The Cursed Vein when it … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Basalt-The-Cursed-Vein_2026_12-03-26_009.jpg",
-   "ts": 1796339304.7800255,
-   "msg": 984
-  },
-  "ea0f336f3831": {
-   "url": "https://www.gematsu.com/2026/12/studio-ghibli-inspired-monster-hunting-cozy-soulslike-game-apomo-district-to-be-published-by-devolver-digital",
-   "source": "Gematsu",
-   "title": "Studio Ghibli-inspired monster-hunting cozy Soulslike game Apomo District to be published by Devolver Digital",
-   "summary": "Devolver Digital will publish Apomo-developed Studio Ghibli-inspired monster-hunting cozy Soulslike game Basalt: The Cursed Vein …",
-   "content": "Devolver Digital will publish Apomo-developed Studio Ghibli-inspired monster-hunting cozy Soulslike game Basalt: The Cursed Vein … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Apomo-District_2026_12-03-26_011-1.jpg",
-   "ts": 1796339306.3916876,
-   "msg": 985
-  },
-  "6d30ae6ffc97": {
-   "url": "https://www.gematsu.com/2026/12/weird-physics-based-pool-game-snailshock-grand-supreme-tournament-to-be-published-by-devolver-digital",
-   "source": "Gematsu",
-   "title": "‘Weird’ physics-based pool game Snailshock: Grand Supreme Tournament to be published by Devolver Digital",
-   "summary": "Devolver Digital will publish Oroshibu-developed “weird” physics-based pool game Snailshock: Grand Supreme Tournament when it …",
-   "content": "Devolver Digital will publish Oroshibu-developed “weird” physics-based pool game Snailshock: Grand Supreme Tournament when it … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Snailshock-Ann_12-03-26.jpg",
-   "ts": 1796339394.7127128,
-   "msg": 986
-  },
-  "42505e68b5b9": {
-   "url": "https://www.gematsu.com/2026/12/steampunk-kunai-action-platformer-inari-the-seven-daughters-to-be-published-by-devolver-digital",
-   "source": "Gematsu",
-   "title": "Steampunk kunai action platformer INARI: The Seven Daughters to be published by Devolver Digital",
-   "summary": "Devolver Digital will publish 1HP STUDIO-developed steampunk kunai action platformer INARI: The Seven Daughters when …",
-   "content": "Devolver Digital will publish 1HP STUDIO-developed steampunk kunai action platformer INARI: The Seven Daughters when … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/INARI-The-Seven-Daughters_2026_12-03-26_011.jpg",
-   "ts": 1796339396.248346,
-   "msg": 987
-  },
-  "ce74cccbb816": {
-   "url": "https://www.gematsu.com/2026/12/supernatural-ice-skating-adventure-game-north-shore-to-be-published-by-devolver-digital",
-   "source": "Gematsu",
-   "title": "Supernatural ice skating adventure game North Shore to be published by Devolver Digital",
-   "summary": "Devolver Digital will publish Ravine Studios-developed supernatural ice skating adventure game North Shore when it …",
-   "content": "Devolver Digital will publish Ravine Studios-developed supernatural ice skating adventure game North Shore when it … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/North-Shore_2026_12-03-26_009.jpg",
-   "ts": 1796339397.781825,
-   "msg": 988
-  },
-  "99bbcf241bda": {
-   "url": "https://www.gematsu.com/2026/12/god-save-birmingham-launches-in-early-access-in-march-2027",
-   "source": "Gematsu",
-   "title": "God Save Birmingham launches in Early Access in March 2027",
-   "summary": "Medieval Birmingham-set physics-driven zombie survival simulator God Save Birmingham will launch in Early Access for …",
-   "content": "Medieval Birmingham-set physics-driven zombie survival simulator God Save Birmingham will launch in Early Access for … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/GSB_12-03-26.jpg",
-   "ts": 1796347253.3382418,
-   "msg": 989
-  },
-  "840ff7f8790e": {
-   "url": "https://www.gematsu.com/2026/12/y2k-london-set-eight-player-sandbox-party-game-botsu-re-revealed-as-robobash",
-   "source": "Gematsu",
-   "title": "Y2K London-set eight-player sandbox party game BOTSU re-revealed as ROBOBASH",
-   "summary": "Publisher Devolver Digital and developer Peculiar Pixels have re-revealed ROBOBASH, its Y2K London-set eight-player sandbox …",
-   "content": "Publisher Devolver Digital and developer Peculiar Pixels have re-revealed ROBOBASH, its Y2K London-set eight-player sandbox … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/ROBOBASH_2026_12-03-26_016.jpg",
-   "ts": 1796347254.8978162,
-   "msg": 990
-  },
-  "e43b1dde1c77": {
-   "url": "https://www.gematsu.com/2026/12/post-apocalyptic-farming-survival-game-echoranch-announced-for-pc",
-   "source": "Gematsu",
-   "title": "Post-apocalyptic farming survival game Echoranch announced for PC",
-   "summary": "Publisher XD and developer WILDERTEK have announced Echoranch, a third-person open-world farming, hunting, and survival …",
-   "content": "Publisher XD and developer WILDERTEK have announced Echoranch, a third-person open-world farming, hunting, and survival … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Echoranch-Announce_12-03-26.jpg",
-   "ts": 1796347256.4752007,
-   "msg": 991
-  },
-  "4c913eec2542": {
-   "url": "https://www.ign.com/articles/vampire-the-masquerade-eternal-whispers-is-a-disco-elysium-inspired-rpg-with-fangs-ign-preview",
-   "source": "IGN",
-   "title": "Vampire: The Masquerade — Eternal Whispers Is a Disco Elysium-Inspired RPG with Fangs | IGN Preview",
-   "summary": "After Bloodlines 2 landed with less than perfect grace, I found myself wondering if Vampire: The Masquerade might ever get another RPG worthy of its dark world of mystery and political intrigue. After a few sips of Eternal Whispers, a top-down isometric journey through the Montreal nights made by a much smaller team, I found myself intrigued to say the least. With a striking and evocative art style, dice mechanics clawed straight from the tabletop game, and a little bit of Disco Elysium, I think they might be onto something here.",
-   "content": "Key Preview Takeaways: There are violent options, and vampires are powerful, but it's not the focus. A failure on the dice can still progress the story, and sometimes might be more interesting than succeeding. The player character is ex-Sabbat, awakening to a Montreal where the sect has been defeated by the Camarilla. After Bloodlines 2 landed with less than perfect grace, I found myself wondering if Vampire: The Masquerade might ever get another RPG worthy of its dark world of mystery and political intrigue. After a few sips of Eternal Whispers, a top-down isometric journey through the Montreal nights made by a much smaller team, I found myself intrigued to say the least. With a striking and evocative art style, dice mechanics clawed straight from the tabletop game, and a little bit of Disco Elysium, I think they might be onto something here. Damned If You Do You take the role of Gabe in Eternal Whispers, a vampire who has been in torpor for a decade and is waking up to find Montreal changed. The character's gender can be selected, as well as their attributes and skills to some extent. But there are a couple of things set in stone. First, Gabe is a Caitiff – that is, a vampire without a proper clan. It's a situation that gives you some flexibility, but also puts you a bit on the outside of normal Kindred society. Over the course of a playthrough, you will be able to meet mentors from the major clans and learn their unique disciplines, adopting an \"archetype\" of the clan you prefer. These characters can even reaffirm if the decisions you've taken are in line with what a member of their clan would do, building deeper personal ties. But you'll never be seen as fully one of them. And this, the developers told me, was largely a question of resources. To properly make a game where every NPC reacts to you differently depending on any of several clan choices was outside the scope of the project. Eternal Whispers is full of mechanics from the tabletop RPG. The other more interesting thing you don't get to decide about Gabe's backstory is that they are a former member of the Sabbat, a group of misanthropic and domineering vampires who normally serve as antagonists. They used to run things in Montreal, and Gabe is now waking up to find the \"good guy\" (in enormous quotation marks) Camarilla in charge. You won't be working with the Sabbat directly. At least, not in the portion I played. We're not even sure if they're still around after being purged from the city. But the fact that you were one of them will follow you around and change how other vampires react to you. And there will be options to embrace your Sabbat heritage more directly, but not without consequences. Behind the Mask Eternal Whispers is full of mechanics from the tabletop RPG – particularly 2018's 5th Edition (V5). One of these, naturally, is The Masquerade, which demands that vampires stay hidden from the mortal world. There are multiple levels of breaches you can achieve by doing things like killing and leaving bodies around or being a bit too obvious with your powers on various missions, with each step up the chain carrying higher consequences. The devs didn't want to reveal too much about this system yet, but they said it wouldn't simply be someone sneaking up behind you and stabbing a stake through your heart. Most tasks in Eternal Whispers use a dice pool made up of d10s, just like the tabletop game, and my favorite addition from V5 is Hunger Dice. These measure how long it’s been since your character has slaked their thirst on tasty human blood, and certain actions like using vampiric powers or healing wounds make you hungrier faster. For each level of Hunger you have, you replace one black die with a red Hunger die. These can cause the monster inside of you to take control on either a critical success or a critical failure. Maybe you knock out that security guard successfully… but also kill him in the process. It's even possible to Frenzy if you ignore your hunger",
-   "image": "https://assets-prd.ignimgs.com/2026/12/03/vampire-the-masquerade-eternal-whispers-blogroll-1796259573815.jpg",
-   "ts": 1796347258.1046252,
-   "msg": 992
-  },
-  "428cb15f1bcc": {
-   "url": "https://www.ign.com/articles/larian-studios-share-new-divinity-details-with-promises-that-it-will-be-even-more-massive-and-interactive-than-baldurs-gate-3",
-   "source": "IGN",
-   "title": "Larian Studios Share New Divinity Details With Promises That It Will Be Even More Massive and Interactive Than Baldur's Gate 3",
-   "summary": "Larian Studios has shared a few exciting updates on Divinity, though there's still no word on a release date just yet.",
-   "content": "Larian Studios has shared a few exciting updates on Divinity, though there's still no word on a release date just yet. Divinity was first revealed at The Game Awards last year in a wild trailer that went viral for reasons you can probably guess. Hot on the heels of Larian's critically-acclaimed Baldur's Gate 3 , Divinity promises to build on he systems and details of the studio's previous award-winning title, which won TGA's Game of the Year in 2023. Divinity is already an award-winning title, too, having won Most Wanted Game at the PC Gaming Show. As told in a short documentary from Larian's development team, the studio has made a few significant improvements to how it makes games that will be reflected in Divinity. For starters, the team vetted the inconsistent, time-jumping lore of the series to tack down an official timeline of events. Divinity takes elements from dark fantasy and horror, specifically horror films of the '60s and '70s, with one developer citing The Wicker Man and The Devils as inspiration. While player choices changed things in Baldur's Gate 3, players will have even greater impact on the world around them in Divinity. For instance, in its multiplayer mode, one player can make a decision on the other side of the map that will affect their mates playing at the opposite end of the world. \"We've never done something like this before,\" the team says. What's more, Larian now has an in-house motion capture studio, allowing them to turn around animations within a span of hours in a process that used to take days. Every single character, NPC or otherwise, is fully motion-captured, bringing a stunning level of detail to every interaction. \"There were a million lines of dialogue in Baldur's Gate 3. There's gonna be even more in Divinity,\" one dev said. Elemental attractions in the world of Divinity are also making a comeback. Players can electrify the water, for instance, and the world will boast dynamic physics running in the background. This dynamic world includes enemies with updated capabilities, with a developer describing monsters with more physicality. Two species in Divinity have already been revealed: Orcs and Lizards, the latter of which players will have full customization over — and yes, that means you can make their genitals look however you like, if you're into that sort of thing. Divinity's release date is still under wraps, but the team at Larian Studios is hard at work on what's sure to be the next evolution of interactive RPGs. For more Divinity news, you can check out everything we learned from Larian's Reddit AMA earlier this year, as well as our interview with Larian studios founder Swen Vincke.",
-   "image": "https://assets-prd.ignimgs.com/2025/12/12/divinity-blogroll-1765502791272.jpg",
-   "ts": 1796347259.6617286,
-   "msg": 993
-  },
-  "2ff6195f5dd6": {
-   "url": "https://www.ign.com/articles/gta-6-locked-casino-reason-rockstar-games",
-   "source": "IGN",
-   "title": "Here's Why GTA 6's Casinos Are Locked and Prohibit You From Gambling",
-   "summary": "GTA 6 doesn't allow players to visit any of its massive casinos, but that doesn't mean it will always be that way.",
-   "content": "GTA 6 doesn't allow players to visit any of its massive casinos, but that doesn't mean it will always be that way. One of the big talking points with GTA 6 is that there's nothing to spend all of your money on after you finish the game . Once the savings account is maxed out, you've fleshed out your arsenal of weapons, and filled up your wardrobe with clothes, there's not much else to buy. Some want to see properties added to the game, but that would go against the narrative of GTA 6 since Jason and Lucia are trying to escape Leonida. So, what about gambling? Well, you can't do that either, despite there being sizable casinos placed around the map. This has been confusing for a lot of people, since Rockstar had an incredibly fleshed-out casino with gambling minigames in GTA Online. Even the Red Dead Redemption games allow you to play things like blackjack and poker. GTA 6, however, does not. So, why is that? When speaking with Kotaku ahead of GTA 6's release, Rockstar's VP of design Stephen Donkin explained that gambling didn't fit within the story they were trying to tell. “Jason and Lucia’s story didn’t feel like the right place for us to introduce gambling,” said Donkin. “Especially with the fine balance we sought throughout the economy.” GTA 6 places a much finer point on the value of money. It's not a game where you can end up with $20 million at the end of the story. Gambling would inevitably be exploited to farm money, and ironically, it may have only led to further critiques about there not being enough things to spend money on. GTA 6's uniquely structured and styled story has been a big reason for a lot of core changes to the franchise. You also can't have sex with prostitutes in GTA 6 , because it would go against the story that's being told about a romantic couple. Rockstar also said that it didn't include the ability to replay missions because it could conflict with the choices players make in the game. These decisions have been divisive; some feel GTA should allow more freedom and adhering to the core themes may be holding the game back. Others, however, think it's the right decision and makes the story feel more important than in past games. However, that doesn't mean we'll never get casinos in GTA 6. Donkin also told Kotaku that the map and game was created with longevity in mind , meaning updates could make them accessible in the future. “The map has been built for the long term and with many factors in mind,” said Donkin. “So there are a few areas on the map that give us options in the future should we have a gameplay or narrative need for them.” As of right now, we're not quite sure what the plans are for GTA 6's future. Presumably there will be an online mode and some fans are hoping for single player expansions, possibly with new characters like GTA 4. Regardless, it would make sense for casinos to be part of one of these future updates. GTA 5 underwent a similar idea, where the casino was closed for literal years. In 2019, Rockstar added the casino to GTA Online via an update and it became a prominent hub for players. Just getting started in GTA 6 or wondering what to do next? Check out the Official Grand Theft Auto 6 guide right here on IGN. If you're still getting your bearings, discover GTA's new systems with the Beginner's Guide - 67 Tips and Tricks , or get all the details on the first chapters with the Chapter 1 Guide and Tips , Chapter 2 Guide and Tips , and Chapter 3 Guide and Tips . If you're already driving all around Leonida and want to know everything there is to find and do, see the Leonida interactive map .",
-   "image": "https://assets-prd.ignimgs.com/2026/12/03/gta-6-jason-smoking-1796331847961.jpg",
-   "ts": 1796347261.293227,
-   "msg": 994
-  },
   "d65453a1ded5": {
    "url": "https://www.polygon.com/petit-planet-beginners-tips-tricks-guide/",
    "source": "Polygon",
@@ -10576,7 +10514,137 @@
    "image": "https://www.videogameschronicle.com/files/2024/10/Astro-Bot-5.jpg",
    "ts": 1796834039.3737378,
    "msg": 1309
+  },
+  "14b1650cdde9": {
+   "url": "https://www.polygon.com/twin-peaks-game-announced/",
+   "source": "Polygon",
+   "title": "Twin Peaks Is Finally Getting an Official Video Game",
+   "summary": "David Lynch's Twin Peaks is getting a game adaptation from Observer Interactive and PM Studios.",
+   "content": "After leaks and speculation, the rumored Twin Peaks video game spinoff is real . The U.K. studio Observer Interactive, PM Studios, and Paramount Games Studio have teamed up with the David Lynch estate for a Twin Peaks video game.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/2322026/twin-peaks.0.jpg",
+   "ts": 1796839220.0931137,
+   "msg": 1310
+  },
+  "e035f8cf46a2": {
+   "url": "https://www.polygon.com/bad-magpie-day-devs-2026-free-demo/",
+   "source": "Polygon",
+   "title": "Untitled Goose Game Meets Zelda in a New Open-World Adventure With a Completely Free Demo",
+   "summary": "Bad Magpie shows off charming Metroid-inspired bird mischief at Game Awards 2026 Day of the Devs",
+   "content": "Ahead of the Game Awards , Day of the Devs returned for a winter edition to show off several upcoming indie games worth putting on your radar. Before Geoff Keighley's big show reveals updates on The Witcher 4, Resident Evil Veronica , and more, why not turn your attention to something a little more unique? One standout title from the show was Bad Magpie , an open-world puzzle game that looks a lot like what would happen if you combined Untitled Goose Game with Metroid or even The Legend of Zelda .",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/02_starhub.png",
+   "ts": 1796839235.6797504,
+   "msg": 1311
+  },
+  "fa15ff3be660": {
+   "url": "https://www.gematsu.com/2026/12/machinarium-2-launches-in-2027",
+   "source": "Gematsu",
+   "title": "Machinarium 2 launches in 2027",
+   "summary": "Hand-drawn adventure game sequel Machinarium 2 will launch for PC via Steam, Epic Games Store, …",
+   "content": "Hand-drawn adventure game sequel Machinarium 2 will launch for PC via Steam, Epic Games Store… Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Machinarium-2_12-09-26.jpg",
+   "ts": 1796839237.3032534,
+   "msg": 1312
+  },
+  "145b92143164": {
+   "url": "https://www.gematsu.com/2026/12/demi-and-the-fractured-dream-launches-february-11-2027",
+   "source": "Gematsu",
+   "title": "Demi and the Fractured Dream launches February 11, 2027",
+   "summary": "Action adventure game Demi and the Fractured Dream will launch for PlayStation 5, Xbox Series, …",
+   "content": "Action adventure game Demi and the Fractured Dream will launch for PlayStation 5, Xbox Series… Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Demi-Fractured-Dream_12-09-26.jpg",
+   "ts": 1796839238.926893,
+   "msg": 1313
+  },
+  "589d1f723a44": {
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/rockstar-boss-says-you-can-play-gta-6-exactly-the-way-you-played-older-grand-theft-auto-games-the-new-stuff-is-meant-to-ask-do-you-care/",
+   "source": "GamesRadar",
+   "title": "Rockstar boss says you can play GTA 6 \"exactly the way\" you played older Grand Theft Auto games",
+   "summary": "There are just added ramifications to your choices now",
+   "content": "<p>Anthony is an Irish entertainment and games journalist, now based in Glasgow. He previously served as Senior Anime Writer at Dexerto and News Editor at The Digital Fix, on top of providing work for Variety, IGN, Den of Geek, PC Gamer, and many more. Besides Studio Ghibli, horror movies, and The Muppets, he enjoys action-RPGs, heavy metal, and pro-wrestling. He interviewed Animal once, not that he won’t stop going on about it or anything.</p> There's a particular kind of depth to GTA 6 that wasn't present in the series beforehand. You perform chores for other characters and interact with them in a way that could be seen as mundane, but is all about demonstrating everyone's humanity. One of the leads at Rockstar says you can still approach the game like the earlier installments, that just needs to be more of a conscious choice. In an interview with Eurogamer , Rob Nelson, the co-studio head and head of development at Rockstar, explained that it's all about challenging your moral compass, even a little bit. \"You can still play the game exactly the way that you could play it before, but you have this new way of playing it,\" he points out. \"Do you care? Do you care about these characters and what they want and their savings account?\" he says. All of the things GTA games previously let you invest in, like suping up your car and getting cooler outfits, are still present, but piling your money into them now means letting other aspects suffer. \"[it is] the tension between: do I just want to spend this money on cars for myself, lots of outfits?\" he adds. \"And when you're like \"Shit, I mean I really want this nitrous, but I really should be…'\" If you've played, you'll know there's a bank account you can put money into for no obvious reason. It's just an option available to you, and however much you put into it will come into effect later. That kind of ambiguous storytelling and nuance isn't something Grand Theft Auto is known for, but it's a part of this entry Rockstar proudly includes in order to make your choices more immediate and prescient. \"You don't even know why you're putting the money in there. We don't tell you,\" Nelson adds. We've come a long way from Tommy Vercetti becoming the kingpin Vice City. You can still follow his lead in Leonida, but you'll be all too aware of the life you're turning away from in GTA 6 - and that seems to be the whole point. Rockstar knew people would say \"that's not my GTA\" in response to Grand Theft Auto 6's relationship, but \"you can't listen to too much of it\"",
+   "image": "https://cdn.mos.cms.futurecdn.net/adN8dqaKAijkARo8npWmKJ-1920-80.jpg",
+   "ts": 1796839240.5586104,
+   "msg": 1314
+  },
+  "eb1a97100de2": {
+   "url": "https://www.gematsu.com/2026/12/chaotic-online-co-op-game-dogs-vs-robots-announced-for-pc",
+   "source": "Gematsu",
+   "title": "Chaotic online co-op game Dogs vs. Robots announced for PC",
+   "summary": "Tender Claws has announced Dogs vs. Robots, a “chaotic online cooperative game where players take …",
+   "content": "Tender Claws has announced Dogs vs. Robots, a “chaotic online cooperative game where players take … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Dogs-vs-Robots-Ann_12-09-26.jpg",
+   "ts": 1796839242.3378625,
+   "msg": 1315
+  },
+  "53a5e97e76be": {
+   "url": "https://www.gematsu.com/2026/12/three-in-one-short-comedy-adventure-games-collection-quest-quest-announced-for-pc-now-available",
+   "source": "Gematsu",
+   "title": "Three-in-one short comedy adventure games collection Quest Quest announced for PC, now available",
+   "summary": "Publisher and developer nap club, and developer WINGS has announced Quest Quest, a three-in-one collection …",
+   "content": "Publisher and developer nap club, and developer WINGS has announced Quest Quest, a three-in-one collection … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Quest-Quest-Launch_12-09-26.jpg",
+   "ts": 1796839243.9665926,
+   "msg": 1316
+  },
+  "b13b8bbeeefa": {
+   "url": "https://www.gamesradar.com/games/fortnite/fortnite-ai-backlash-is-silly-epic-games-co-founder-says-not-a-single-asset-looks-like-slop-and-hed-know-because-hes-played-fortnite-longer-than-you-and-owns-2-807-skins/",
+   "source": "GamesRadar",
+   "title": "Epic Games co-founder responds to Fortnite backlash, says don't call it \"slop\" because it uses AI",
+   "summary": "Mark Rein says \"all this negative talk about AI is so silly\"",
+   "content": "<p>I'm GamesRadar+'s Deputy News Editor, working alongside the rest of the news team to deliver cool gaming stories that we love. After spending more hours than I can count filling The University of Sheffield's student newspaper with Pokemon and indie game content, and picking up a degree in Journalism Studies, I started my career at GAMINGbible where I worked as a journalist for over a year and a half. I then became TechRadar Gaming's news writer, where I sourced stories and wrote about all sorts of intriguing topics. In my spare time, you're sure to find me on my Nintendo Switch or PS5 playing through story-driven RPGs like Xenoblade Chronicles and Persona 5 Royal, nuzlocking old Pokemon games, or going for a Victory Royale in Fortnite.</p> As AI backlash overshadows the launch of Fortnite Infinite Season 1, yet another Epic Games lead has stepped in to defend the use of the tech, dismissing fans' concerns as he says \"all this negative talk about AI is so silly.\" Since the launch of Fortnite Infinite, players spotted a number of assets in the battle royale that they suspected may have been created with the help of generative AI . These included signs featuring some suspiciously inconsistent-looking text, while unreleased Sprite designs also seemed to feature telltale signs of AI use. Epic hasn't clarified where AI has been used in the development of Fortnite's latest season, or to what extent, but CEO Tim Sweeney responded to concerns, saying: \"Epic is all in on AI.\" Now, Epic vice president and co-founder Mark Rein has weighed in on Twitter , balancing praise for the human devs at the studio with a defence of AI. \"Having an outstanding group of incredibly passionate people working on the game is the main reason\" why Fortnite is so good, he says, and \"that's why all this negative talk about AI is so silly.\" He argues: \"It's our people that make the game so great. Having the best tools helps them be even better, improves their efficiency and lets them take more chances more often.\" Responding to one user who criticizes his apparent prioritization of \"efficiency\" over \"quality\" and \"fun,\" Rein doesn't seem best pleased. \"Oh come on!\" he begins . \"Better means higher quality and more fun. Efficient means we can hopefully be profitable enough to protect the jobs of the people who make it. People seem to have no concept of how expensive it is to make and operate a game like Fortnite.\" This all comes months after Epic Games laid off over 1,000 employees , with the \"downturn in Fortnite engagement\" blamed by Sweeney. At the time, the CEO said \"the layoffs aren't related to AI,\" but naturally, many players have still been wondering if the changes we're now seeing to the game are the result of AI being used to fill in the gaps where human developers once were, which obviously begs the question of whether the technology is helping people keep their jobs as Rein suggests. (Image credit: Epic Games) Regardless, though, the co-founder certainly isn't happy about the criticisms fans of the game have been airing. \"Over 4,000 amazing people currently work at Epic and I resent people calling their work 'slop' because it is not and never will be,\" he says , before going on to argue how big of a fan of Fortnite he is, listing the exact number of skins (2,807, if you were wondering) and cosmetics he owns. \"I've played Fortnite longer than you have and probably way more hours than you have. That doesn't make me any better or more important that anyone else – it's just pointing out that I've played every season of Fortnite since before there were even seasons in the game and I've seen every cosmetic in the game since even before there were cosmetics available in the game and I've spent my own money buying nearly each and every one of them,\" he says. Tangent aside, he goes back to say: \"We listen to plenty of criticism and we take it VERY seriously. We don't always agree with each point and we can't always immediately fix things even when we do.\" ",
+   "image": "https://cdn.mos.cms.futurecdn.net/z9comQUKWDYHt5rYWYvdCe-1920-80.jpg",
+   "ts": 1796839264.6913912,
+   "msg": 1317
+  },
+  "0201e63f8cf4": {
+   "url": "https://www.gematsu.com/2026/12/midnight-horde-launches-in-early-access-on-february-15-2027",
+   "source": "Gematsu",
+   "title": "Midnight Horde launches in Early Access on February 15, 2027",
+   "summary": "Roguelite action game Midnight Horde will launch in Early Access for PC via Steam on …",
+   "content": "Roguelite action game Midnight Horde will launch in Early Access for PC via Steam on … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Midnight-Horde-Date_12-09-26.jpg",
+   "ts": 1796839266.3324885,
+   "msg": 1318
+  },
+  "047eb640feab": {
+   "url": "https://www.gematsu.com/2026/12/pixeljunk-monsters-3-limited-time-demo-now-available",
+   "source": "Gematsu",
+   "title": "PixelJunk Monsters 3 limited-time demo now available",
+   "summary": "A limited-time demo for tower defense game sequel PixelJunk Monsters 3 is now available for …",
+   "content": "A limited-time demo for tower defense game sequel PixelJunk Monsters 3 is now available for … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/PJM3-Demo_12-09-26.jpg",
+   "ts": 1796839267.930866,
+   "msg": 1319
+  },
+  "010b346e3889": {
+   "url": "https://www.gematsu.com/2026/12/salt-and-sacrilege-announced-for-ps5-xbox-series-switch-2-switch-and-pc",
+   "source": "Gematsu",
+   "title": "Salt and Sacrilege announced for PS5, Xbox Series, Switch 2, Switch, and PC",
+   "summary": "Ska Studios and Devoured Studios have announced Salt and Sacrilege, the third entry in its …",
+   "content": "Ska Studios and Devoured Studios have announced Salt and Sacrilege, the third entry in its … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Salt-Sacrilege-Announce_12-09-26.jpg",
+   "ts": 1796839269.590567,
+   "msg": 1320
+  },
+  "f7282a9240a8": {
+   "url": "https://www.gamesradar.com/games/rpg/cd-projekt-red-would-be-a-great-home-for-mass-effect-bioware-co-founder-says-and-shows-what-could-have-been-for-the-rpg-studio-ea-closed/",
+   "source": "GamesRadar",
+   "title": "CD Projekt Red \"would be a great home\" for Mass Effect, BioWare co-founder says amid fan hopes",
+   "summary": "\"If we had been able to self-capitalize and not have to sell,\" that is",
+   "content": "null Cyberpunk 2077 and The Witcher 3 developer CD Projekt Red demonstrates \"what would have been for Bioware\" if the now-closed RPG studio hadn't been absorbed by big companies, says BioWare co-founder and now Beamdog CEO Trent Oster. Oster responded to a Twitter post from an RPG fan who, amid word that CD Projekt Red is looking to expand its library of IP, expressed hopes that the newly orphaned Mass Effect IP might be bought by the house of Cyberpunk. \"CD Projekt Red is a study in what could have been for Bioware if we had been able to self-capitalize and not have to sell,\" Oster argues. \"As well, Bioware was not sold to EA, we sold to Elevation Partners, who presented a great vision of what could be only to sell out.\" Additionally, he agrees CD Projekt Red \"would be a great home\" for Mass Effect, were such a dreamy deal to materialize. Of course, CDPR already has a lot of RPGs on its plate, The Witcher 4 and Cyberpunk 2 chief among them . While EA is blamed for running BioWare into the ground in the past decade and change, Oster is correct about Elevation. An old SEC press release outlines the 2007 deal that saw the RPG studio change hands. \"Electronic Arts Inc. (NASDAQ:ERTS) today announced an agreement with Elevation Partners to acquire VG Holding Corp. — the owner of both BioWare Corp. and Pandemic Studios. This acquisition gives EA a strong competitive position in key genres in interactive entertainment: action, adventure and role-playing games. The two studios have been recognized for creating some of the highest-quality games in the industry.\" Last month, former Dragon Age lead Mark Darrah argued EA's mismanagement set BioWare up for failure by repeatedly forcing the studio to choose the least-awful option among a bad bunch. \"EA doesn't shoot you, it puts a gun on the table and then comes in everyday and asks you if you'll shoot yourself,\" he said. When EA was, itself, acquired by an even larger fish – in this case, an investor group led by Saudi Arabia's PIF in a $55 billion deal – studios like BioWare were immediately suspect for cuts as the company looked to reduce overhead and service the near-$20 billion debt it inherited as part of the leveraged buyout. Former BioWare staff, including Dragon Age narrative chief David Gaider, also repeatedly said EA never knew what to do with BioWare , and frankly didn't seem to like it very much. Games like Mass Effect and Dragon Age were \"just an afterthought\" to EA, Darrah added . Saudi Arabian PIF reportedly looking to merge EA with its own Savvy Games Group following $55 billion buyout",
+   "image": "https://cdn.mos.cms.futurecdn.net/W44EyrZgzMNjCyW5tubgJj-1920-80.jpg",
+   "ts": 1796839272.8402476,
+   "msg": 1321
+  },
+  "2f45a8840dba": {
+   "url": "https://www.videogameschronicle.com/news/heres-everything-announced-at-day-of-the-devs-the-game-awards-2026-edition/",
+   "source": "VGC",
+   "title": "Here’s everything announced at Day of the Devs: The Game Awards 2026 Edition",
+   "summary": "21 games (including seven world premieres) were shown during the latest presentation",
+   "content": "21 games (including seven world premieres) were shown during the latest presentation… Source",
+   "image": "https://www.videogameschronicle.com/files/2026/12/day-of-the-devs.jpg",
+   "ts": 1796839274.5683112,
+   "msg": 1322
   }
  },
- "updated_at": "2026-12-09T16:37:55Z"
+ "updated_at": "2026-12-09T18:05:10Z"
 }
