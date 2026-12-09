@@ -1,15 +1,6 @@
 {
  "telegram_offset": 990434161,
  "seen": {
-  "534c1d20e529": 1795635998.0368416,
-  "f4a11fe42ac8": 1795636051.1483984,
-  "daeae6e5eb8c": 1795636052.7221544,
-  "9748ee3e69dd": 1795636052.7222202,
-  "309f1af7545c": 1795636052.7222278,
-  "9ad462295049": 1795636054.2629838,
-  "9357c63fd7bb": 1795636054.263083,
-  "72a06e4e18f9": 1795636055.8209517,
-  "38dcc8e44b5e": 1795636057.352155,
   "79addfe68996": 1795639132.8063421,
   "4e08b6a3ec37": 1795639186.0507026,
   "24aad67d3cbd": 1795639187.5983107,
@@ -1496,54 +1487,22 @@
   "39e98ac48474": 1796842706.5240302,
   "9cbf10c9a1c0": 1796842706.524061,
   "155ffab8b3fd": 1796842708.3349733,
-  "9255b9d6e7f5": 1796842708.3350646
+  "9255b9d6e7f5": 1796842708.3350646,
+  "4fd52fd51ded": 1796847004.27614,
+  "6778aa89c0fd": 1796847004.27614,
+  "1e3d407a3055": 1796847016.2127337,
+  "0769f456063f": 1796847016.2127695,
+  "fca79326bb75": 1796847016.2127826,
+  "aff656a40ff2": 1796847018.1442533,
+  "25e42bedefff": 1796847018.1443236,
+  "034dcadb12ef": 1796847019.8804307,
+  "c7595666c594": 1796847019.8805048,
+  "0d55a8cbd657": 1796847021.738342,
+  "d2c80a530c89": 1796847032.4711754,
+  "3ede267b67fd": 1796847034.2036695,
+  "8545d22cf583": 1796847034.2037787
  },
  "sent": [
-  {
-   "id": "f4a11fe42ac8",
-   "ts": 1795636051.522041,
-   "source": "IGN",
-   "title": "One of GTA 6's Best Features Was Actually Planned for GTA: Vice City, Reveals Ex-Rockstar Dev",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 headphones mechanic planned vice city",
-   "msg": 598
-  },
-  {
-   "id": "309f1af7545c",
-   "ts": 1795636053.0628538,
-   "source": "Eurogamer",
-   "title": "Original Devil May Cry and Bayonetta director Hideki Kamiya really wants Konami to let him make a \"truly insane\" Castlevania game",
-   "game": "",
-   "event": "hideki kamiya wants to make castlevania game",
-   "msg": 599
-  },
-  {
-   "id": "9357c63fd7bb",
-   "ts": 1795636054.6208267,
-   "source": "Gematsu",
-   "title": "Incremental mining and blacksmithing game Mello & Omega announced for PC",
-   "game": "Mello & Omega",
-   "event": "mello and omega announced for pc",
-   "msg": 600
-  },
-  {
-   "id": "72a06e4e18f9",
-   "ts": 1795636056.1520402,
-   "source": "Polygon",
-   "title": "All Key Lento standout vehicles in GTA 6",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 key lento vehicles guide",
-   "msg": 601
-  },
-  {
-   "id": "38dcc8e44b5e",
-   "ts": 1795636057.735698,
-   "source": "VGC",
-   "title": "Ubisoft is reportedly requiring developers to justify not using generative AI",
-   "game": "",
-   "event": "ubisoft requires devs justify not using generative ai",
-   "msg": 602
-  },
   {
    "id": "4e08b6a3ec37",
    "ts": 1795639186.3981793,
@@ -7573,59 +7532,54 @@
    "game": "",
    "event": "xbox highlights 50 console improvements in 2026",
    "msg": 1326
+  },
+  {
+   "id": "fca79326bb75",
+   "ts": 1796847016.9441347,
+   "source": "Insider Gaming",
+   "title": "Minecraft on Nintendo Switch 2 Gets Joy-Con 2 Mouse Mode",
+   "game": "Minecraft",
+   "event": "minecraft switch 2 joycon mouse mode",
+   "msg": 1327
+  },
+  {
+   "id": "25e42bedefff",
+   "ts": 1796847018.6803093,
+   "source": "Polygon",
+   "title": "Cyberpunk 2077's Latest Update Finally Gives Modders Their Credit",
+   "game": "Cyberpunk 2077",
+   "event": "cyberpunk 2077 update adds modders to credits",
+   "msg": 1328
+  },
+  {
+   "id": "c7595666c594",
+   "ts": 1796847020.538233,
+   "source": "Eurogamer",
+   "title": "Marvel Rivals fans are convinced the game's next hero Dracula is an elaborate ruse to hide Doctor Doom's arrival at The Game Awards",
+   "game": "Marvel Rivals",
+   "event": "marvel rivals doctor doom leak rumor",
+   "msg": 1329
+  },
+  {
+   "id": "0d55a8cbd657",
+   "ts": 1796847022.2842534,
+   "source": "GamesRadar",
+   "title": "Sony adds Mass Effect Legendary Edition to PlayStation Plus after EA's BioWare shutdown",
+   "game": "Mass Effect Legendary Edition",
+   "event": "mass effect legendary edition coming to ps plus",
+   "msg": 1330
+  },
+  {
+   "id": "d2c80a530c89",
+   "ts": 1796847033.0035694,
+   "source": "Polygon",
+   "title": "Marathon Officially Resurges on Steam as Fans Rave About New Update",
+   "game": "Marathon",
+   "event": "marathon player count surges after new update",
+   "msg": 1331
   }
  ],
  "pending": {
-  "f30e071c22b5": {
-   "url": "https://www.ign.com/articles/fourteen-years-of-flames-new-far-east-wwii-era-fps-revealed",
-   "source": "IGN",
-   "title": "Fourteen Years of Flames: New Far-East WWII-Era FPS Revealed",
-   "summary": "Developer Flames Studio has announced Fourteen Years of Flames, a new cinematic, linear, narrative-driven single-player first-person shooter set during Japan's invasion of China during the 1930s and '40s. Players will experience 16 battles through the eyes of seven different protagonists. It's in development for PC and consoles and it will be published by 2P Games.",
-   "content": "Developer Flames Studio has announced Fourteen Years of Flames, a new cinematic, linear, narrative-driven single-player first-person shooter set during Japan's invasion of China during the 1930s and '40s. Players will experience 16 battles through the eyes of seven different protagonists. It's in development for PC and consoles and it will be published by 2P Games. The team says that Fourteen Years of Flames is \"set against the backdrop of pivotal events including the Battle of Pingxingguan, the raid on Yangmingbao Airfield, the Defence of Nanjing and the Hundred Regiments Offensive.\" It certainly sounds like it's taking a page from the Call of Duty playbook with \"bayonet fighting, cavalry charges and a sequence in which a character clings to an aircraft with their bare hands.\" The team also notes that \"as battlefield conditions change, players must adapt their approach, sometimes moving covertly and sometimes confronting the enemy head-on to complete their objectives.\" Fourteen Years of Flames is being built with Unreal Engine 5. You can wishlist it on Steam if you're interested.",
-   "image": "https://assets-prd.ignimgs.com/2026/12/02/11-1796242029016.png",
-   "ts": 1796353897.4204178,
-   "msg": 999
-  },
-  "25939a6e594c": {
-   "url": "https://www.polygon.com/pokemon-emerald-crystal-collection-30th-anniversary/",
-   "source": "Polygon",
-   "title": "Pokémon Emerald and Crystal Collection Officially Releasing for Series' 30th Anniversary",
-   "summary": "Gotta cash 'em all!",
-   "content": "Pokémon is a classic case of \"if it ain't broke, don't fix it.\" Since its 1996 debut, the Game Freak franchise has released countless entries, most of which follow the familiar formula of collecting gym badges and battling for the top spot in the Pokémon League. What's kept fans coming back is how the developers fashion that formula around different settings. Players love exploring new regions and meeting the exotic pocket monsters within. Taking these journeys is the gaming equivalent of comfort food, and that acclaim isn't lost on publishers.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/suicune-pokemon-sleep-2023.jpg",
-   "ts": 1796353898.9819906,
-   "msg": 1000
-  },
-  "cf9a3b374645": {
-   "url": "https://www.gematsu.com/2026/12/dispatch-season-2-announced",
-   "source": "Gematsu",
-   "title": "Dispatch Season 2 announced",
-   "summary": "AdHoc Studio has announced superhero workplace comedy adventure game sequel Dispatch Season 2. The news …",
-   "content": "AdHoc Studio has announced superhero workplace comedy adventure game sequel Dispatch Season 2. The news … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Dispatch-Season-2-Script_12-04-26.jpg",
-   "ts": 1796366764.5783048,
-   "msg": 1001
-  },
-  "2229ee3c0ca7": {
-   "url": "https://www.gematsu.com/2026/12/doom-breaker-roguelike-action-game-announced-for-ps5-xbox-series-switch-2-and-pc",
-   "source": "Gematsu",
-   "title": "Doom Breaker roguelike action game announced for PS5, Xbox Series, Switch 2, and PC",
-   "summary": "Seoul-based developer Offbeat has announced Doom Breaker, a roguelike action game based on the original …",
-   "content": "Seoul-based developer Offbeat has announced Doom Breaker, a roguelike action game based on the original … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Doom-Breaker-Announce_12-04-26.jpg",
-   "ts": 1796366766.128044,
-   "msg": 1002
-  },
-  "c36e98419c24": {
-   "url": "https://www.videogameschronicle.com/news/classic-ps1-shooter-alien-trilogy-is-getting-a-remaster-by-nightdive-studios/",
-   "source": "VGC",
-   "title": "Classic PS1 shooter Alien Trilogy is getting a remaster by Nightdive Studios",
-   "summary": "It's the game's first official re-release in 30 years",
-   "content": "It's the game's first official re-release in 30 years… Source",
-   "image": "https://www.videogameschronicle.com/files/2026/12/Alien_Trilogy_16-9.jpg",
-   "ts": 1796380533.74877,
-   "msg": 1003
-  },
   "897058ac14bb": {
    "url": "https://www.ign.com/articles/gta-6-speedrunning-irredeemable-pick-up-lucia-1-million-dollars",
    "source": "IGN",
@@ -10575,7 +10529,57 @@
    "image": null,
    "ts": 1796842707.134868,
    "msg": 1326
+  },
+  "fca79326bb75": {
+   "url": "https://insider-gaming.com/minecraft-on-switch-2-gets-mouse-mode/",
+   "source": "Insider Gaming",
+   "title": "Minecraft on Nintendo Switch 2 Gets Joy-Con 2 Mouse Mode",
+   "summary": "When playing Minecraft on the Nintendo Switch 2, you can now choose to use your Joy-Con 2 in mouse mode to make building more precise. The post Minecraft on Nintendo Switch 2 Gets Joy-Con 2 Mouse Mode appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1796847016.9441423,
+   "msg": 1327
+  },
+  "25e42bedefff": {
+   "url": "https://www.polygon.com/cyberpunk-2077-cd-projekt-red-adds-modders-to-credits/",
+   "source": "Polygon",
+   "title": "Cyberpunk 2077's Latest Update Finally Gives Modders Their Credit",
+   "summary": "CD Projekt Red is honoring modders by adding them to Cyberpunk 2077's credits in RPG's latest patch.",
+   "content": "The story of Cyberpunk 2077 has been one of ongoing work and iteration. When CD Projekt Red released its sci-fi RPG in 2020, the launch was all but a disaster, though players could glimpse something greater beneath the mess. Over the next few years, the developer committed to the game and eventually released significant reworks and a major expansion , helping turn Cyberpunk 2077 into something much better than it initially was. All that work wasn't done by CD Projekt Red, however, as the studio worked with and built on the work of the modding community. Now, the developer is giving those dedicated fans their due.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/games-like-witcher-3-cyberpunk-2077.jpg",
+   "ts": 1796847018.680315,
+   "msg": 1328
+  },
+  "c7595666c594": {
+   "url": "https://www.eurogamer.net/marvel-rivals-dracula-doom-game-awards",
+   "source": "Eurogamer",
+   "title": "Marvel Rivals fans are convinced the game's next hero Dracula is an elaborate ruse to hide Doctor Doom's arrival at The Game Awards",
+   "summary": "Marvel Rivals' next playable character is Dracula… or is he? A portion of the player base is convinced that Doctor Doom is actually next in line, waiting in the wings to claim his place on the roster during The Game Awards 2026 show. The evidence is certainly convincing, too. Read more",
+   "content": "",
+   "image": "https://assetsio.gnwcdn.com/Marvel-Rivals-Dracula.png?width=690&quality=85&format=jpg&auto=webp",
+   "ts": 1796847020.538237,
+   "msg": 1329
+  },
+  "0d55a8cbd657": {
+   "url": "https://www.gamesradar.com/games/mass-effect/the-mass-effect-games-are-more-accessible-than-ever-as-sony-adds-the-rpg-trilogy-to-playstation-plus-after-eas-bioware-shutdown/",
+   "source": "GamesRadar",
+   "title": "Sony adds Mass Effect Legendary Edition to PlayStation Plus after EA's BioWare shutdown",
+   "summary": "A very small silver lining",
+   "content": "null The untimely and shocking closure of legendary RPG studio BioWare was one of the most disheartening events in what's been an extraordinarily challenging year for the video game industry, but as we approach the winter break with hopes for a better 2027, I'm here to report on a small, but still shimmering, silver lining. After EA's BioWare shutdown, Sony is making one of the studio's most beloved series easier to access and play than ever by adding Mass Effect Legendary Edition to the PlayStation Plus game catalog for December. In an writeup for the PlayStation Blog , Sony Interactive Entertainment (SIE) senior director of game services Adam Michel reveals the entire remastered Mass Effect trilogy, not to mention the more than 40 DLC packs released across the three games, are coming to PlayStation Plus Extra and Premium tiers on December 15. \"Heart-pounding action meets gripping interactive storytelling where you decide how your unique story unfolds,\" writes Michel. \"Experience an amazingly rich and detailed universe where your decisions have profound consequences on the action and the outcome.\" For me, Mass Effect is one of those series that I've flirted with over the past nearly two decades but never fully committed to finishing despite insistence from friends, family, and co-workers that I'm doing myself a massive disservice. I've always known fate would one day present Mass Effect to me at the right moment, and I'm thinking this might be that day. The other games being added to PlayStation Plus this month are Tales of the Shire: A The Lord of the Rings Game, The Alters, Marvel Cosmic Invasion, Lego Party!, Dynasty Warriors: Origins, and Astro Bot. The original Ratchet & Clank and Tetris Forever are also new December drops, but they're exclusive to the PlayStation Plus Premium tier. Saving Mass Effect and Dragon Age is \"very hard,\" BioWare co-founder says: \"Support is like thick fog. It looks solid, but as you approach it melts away\"",
+   "image": "https://cdn.mos.cms.futurecdn.net/yGRE4BFeAMnmhfXJNKNrjb-1920-80.jpg",
+   "ts": 1796847022.284259,
+   "msg": 1330
+  },
+  "d2c80a530c89": {
+   "url": "https://www.polygon.com/marathon-50k-players-symbiosis-update/",
+   "source": "Polygon",
+   "title": "Marathon Officially Resurges on Steam as Fans Rave About New Update",
+   "summary": "Marathon just hit over 50K concurrent Steam players for the first time since launch thanks to a well-received new update and free trial week.",
+   "content": "After several rounds of updates, Marathon may finally be making a comeback. On Tuesday, Bungie’s latest shooter peaked at over 50,000 concurrent players on Steam , marking the first time the game reached those figures since its March 2026 launch.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/05/marathon-season-2-start-time-header.jpg",
+   "ts": 1796847033.0035748,
+   "msg": 1331
   }
  },
- "updated_at": "2026-12-09T19:02:23Z"
+ "updated_at": "2026-12-09T20:14:29Z"
 }
