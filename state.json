@@ -1,25 +1,6 @@
 {
  "telegram_offset": 990434161,
  "seen": {
-  "918ac71840b3": 1795630030.5539563,
-  "150b05720600": 1795630032.2364101,
-  "e3c35c86dd80": 1795630033.7739992,
-  "d582e3d13236": 1795630033.7740989,
-  "c18b76da0f4c": 1795632906.9293647,
-  "6787f7e33a28": 1795632906.9293647,
-  "f98b47c2d9f2": 1795632906.9293647,
-  "871fb0e72878": 1795632906.9293647,
-  "09a1fc9fb5c9": 1795633005.0159533,
-  "0deff58e7c89": 1795633006.599887,
-  "1a68f04d2392": 1795633008.1692727,
-  "ba4486d24f5e": 1795633009.700444,
-  "9fc248884698": 1795633011.288766,
-  "5ae7689400b1": 1795633012.8708973,
-  "cc4c0177fc48": 1795633014.4203598,
-  "3cd931151944": 1795633014.4204245,
-  "dae73712ce8b": 1795633202.058539,
-  "9dc9578e04b2": 1795633203.6535969,
-  "024314311b4c": 1795633205.2433872,
   "534c1d20e529": 1795635998.0368416,
   "f4a11fe42ac8": 1795636051.1483984,
   "daeae6e5eb8c": 1795636052.7221544,
@@ -1502,108 +1483,22 @@
   "010b346e3889": 1796839269.1309862,
   "f7282a9240a8": 1796839270.790721,
   "7a424ef0896e": 1796839274.040343,
-  "2f45a8840dba": 1796839274.0404246
+  "2f45a8840dba": 1796839274.0404246,
+  "4f4d89223df0": 1796842650.34665,
+  "6b9c452d9f06": 1796842683.4921908,
+  "fc5484f78883": 1796842683.492224,
+  "97f580726069": 1796842683.492232,
+  "bc79c29e04d6": 1796842683.492239,
+  "5fa5d82dffc1": 1796842685.1643171,
+  "8d335e5fc581": 1796842685.1643817,
+  "511fb4b22f80": 1796842686.775124,
+  "831c6ddce970": 1796842688.4030051,
+  "39e98ac48474": 1796842706.5240302,
+  "9cbf10c9a1c0": 1796842706.524061,
+  "155ffab8b3fd": 1796842708.3349733,
+  "9255b9d6e7f5": 1796842708.3350646
  },
  "sent": [
-  {
-   "id": "918ac71840b3",
-   "ts": 1795630031.0362666,
-   "source": "VGC",
-   "title": "GTA 6 Hidden Charges: Ask for Help or Go Solo?",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 help or go solo guide",
-   "msg": 580
-  },
-  {
-   "id": "150b05720600",
-   "ts": 1795630032.5738866,
-   "source": "Polygon",
-   "title": "GTA 6 Fans Are Hissing Mad About Dolores the Snake",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 fans angry about dolores the snake",
-   "msg": 581
-  },
-  {
-   "id": "09a1fc9fb5c9",
-   "ts": 1795633005.3997748,
-   "source": "IGN",
-   "title": "Fan-Made GTA 5 Port for iPhone Shuts Down After Take-Two Cease and Desist",
-   "game": "Grand Theft Auto V",
-   "event": "take two shuts down fan made gta 5 iphone port",
-   "msg": 583
-  },
-  {
-   "id": "0deff58e7c89",
-   "ts": 1795633006.9691617,
-   "source": "IGN",
-   "title": "You Can Already Get Physical Copies of Tloz Ocarina of Time Remake for Under £50 Thanks to an Argos Trick — Here’s How",
-   "game": "The Legend of Zelda: Ocarina of Time",
-   "event": "tloz ocarina of time remake discounted at argos",
-   "msg": 584
-  },
-  {
-   "id": "1a68f04d2392",
-   "ts": 1795633008.500313,
-   "source": "IGN",
-   "title": "Grand Theft Auto 6 Is Out, and There Are Already Black Friday GTA 6 Deals",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 gets first black friday discounts",
-   "msg": 585
-  },
-  {
-   "id": "ba4486d24f5e",
-   "ts": 1795633010.088654,
-   "source": "IGN",
-   "title": "The Witcher 3 and Assassin's Creed 'Reset Player Expectations' for Open-World Action RPGs, So the Fable Reboot Devs Had to Look Beyond the Original Trilogy for Inspiration",
-   "game": "Fable",
-   "event": "fable reboot devs discuss open world expectations",
-   "msg": 586
-  },
-  {
-   "id": "9fc248884698",
-   "ts": 1795633011.6707869,
-   "source": "IGN",
-   "title": "GTA 6: Breaking Down The Cleanest Bank Robbery We've Seen So Far",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 player executes clean bank robbery",
-   "msg": 587
-  },
-  {
-   "id": "5ae7689400b1",
-   "ts": 1795633013.2202442,
-   "source": "IGN",
-   "title": "This GTA 6 Radio Station Represents Its Florida-Inspired Setting Perfectly",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 radio station celebrates southern hip hop",
-   "msg": 588
-  },
-  {
-   "id": "dae73712ce8b",
-   "ts": 1795633202.4534876,
-   "source": "Polygon",
-   "title": "New 'GTA 6' Leak Is Great News For PC Gamers, But There's A Catch",
-   "game": "Grand Theft Auto 6",
-   "event": "gta 6 new pc leak and settings details",
-   "msg": 589
-  },
-  {
-   "id": "9dc9578e04b2",
-   "ts": 1795633204.0432909,
-   "source": "Polygon",
-   "title": "GTA 6 Players Are Running Into a Game-Breaking Bug",
-   "game": "Grand Theft Auto 6",
-   "event": "gta 6 players reporting game breaking bug",
-   "msg": 590
-  },
-  {
-   "id": "024314311b4c",
-   "ts": 1795633205.689975,
-   "source": "VGC",
-   "title": "GTA 6 Marbelle Hotel location and safe code: How to find the Silent Hill Easter egg",
-   "game": "Grand Theft Auto 6",
-   "event": "gta 6 silent hill easter egg location",
-   "msg": 591
-  },
   {
    "id": "f4a11fe42ac8",
    "ts": 1795636051.522041,
@@ -7642,49 +7537,45 @@
    "game": "",
    "event": "day of the devs 2026 roundup",
    "msg": 1322
+  },
+  {
+   "id": "bc79c29e04d6",
+   "ts": 1796842683.9641995,
+   "source": "Gematsu",
+   "title": "MR. RECORDS launches March 25, 2027",
+   "game": "MR. RECORDS",
+   "event": "mr records release date announced",
+   "msg": 1323
+  },
+  {
+   "id": "8d335e5fc581",
+   "ts": 1796842685.57501,
+   "source": "IGN",
+   "title": "Story of Seasons Celebrates 30 Years With New Art, Special Giveaway",
+   "game": "Story of Seasons",
+   "event": "story of seasons celebrates 30th anniversary",
+   "msg": 1324
+  },
+  {
+   "id": "511fb4b22f80",
+   "ts": 1796842687.2028854,
+   "source": "GamesRadar",
+   "title": "Star Wars Galactic Racer's Biddy Blas actor: \"I'm in tears\"",
+   "game": "Star Wars Galactic Racer",
+   "event": "star wars galactic racer actor reaction",
+   "msg": 1325
+  },
+  {
+   "id": "9cbf10c9a1c0",
+   "ts": 1796842707.1348639,
+   "source": "Insider Gaming",
+   "title": "Asha Sharma Highlights “More Than 50 Improvements” to Xbox in 2026",
+   "game": "",
+   "event": "xbox highlights 50 console improvements in 2026",
+   "msg": 1326
   }
  ],
  "pending": {
-  "d65453a1ded5": {
-   "url": "https://www.polygon.com/petit-planet-beginners-tips-tricks-guide/",
-   "source": "Polygon",
-   "title": "10 beginner's tips to help your planet flourish in Petit Planet",
-   "summary": "Here's 10 things to know before you start the new cozy game, Petit Planet, including how to make money and make the most of what you have early on.",
-   "content": "Petit Planet is Genshin Impact developer Hoyoverse's foray into the cozy game genre. Your job is to grow your island into something you can be proud of. You'll need to bring in neighbors, catch critters, decorate the land, and explore the galaxy to make something truly unique. There's a lot to do in this game, so it can be overwhelming to start with, but don't worry, we have some tips to help you get a grasp on what you should be doing.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/petitplanet_2026-11-24_13-12-56.jpg",
-   "ts": 1796347262.8470333,
-   "msg": 995
-  },
-  "2311c2354265": {
-   "url": "https://www.polygon.com/petit-planet-hexia-taffeh-galaxy-which-to-pick/",
-   "source": "Polygon",
-   "title": "Should you start in the Hexia or Taffeh Galaxy in Petit Planet?",
-   "summary": "Our guide lists the differences between the Hexia and Taffeh Galaxies in Petit Planet, so you can decide which you want to make your home in.",
-   "content": "One of the earliest things you'll do in Petit Planet is pick what galaxy you want your planet to be in: Hexia or Taffeh? These galaxies are quite different, and your choice will influence the early game for you. Don't be afraid of getting locked out of any content though, as the objects in both galaxies will become available to you later in the game.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/jlee_261201_1001_petitp_outfit3.jpg",
-   "ts": 1796347264.405344,
-   "msg": 996
-  },
-  "2bcef1241579": {
-   "url": "https://www.gematsu.com/2026/12/palworld-version-1-1-update-side-by-side-launches-december-15",
-   "source": "Gematsu",
-   "title": "Palworld version 1.1 update ‘Side by Side’ launches December 15",
-   "summary": "Pocketpair will release the version 1.1 update for Palworld, dubbed “Side by Side,” on December …",
-   "content": "Pocketpair will release the version 1.1 update for Palworld, dubbed “Side by Side,” on December … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Palworld-Update_12-03-26.jpg",
-   "ts": 1796347386.5321527,
-   "msg": 997
-  },
-  "bee9b4781045": {
-   "url": "https://www.ign.com/articles/sony-opens-refurbished-ps5-slim-model-bundles-for-pre-order-as-console-demand-soars",
-   "source": "IGN",
-   "title": "Sony Opens Refurbished PS5 Slim Model Bundles for Pre-Order as Console Demand Soars",
-   "summary": "Demand for PlayStation 5 consoles is so high that Sony has opened up pre-orders for refurbished PS5 Slim models.",
-   "content": "Demand for PlayStation 5 consoles is so high that Sony has opened up pre-orders for refurbished PS5 Slim models. It’s been difficult for Sony to keep the PlayStation 5 in stock lately, what with the GTA 6 hype and the holiday season inspiring gamers’ letters to Santa. But now, things are getting so dire that PlayStation is turning to used consoles to help fill consumer demand. A quick look at the PlayStation store shows that almost every version of the PS5 is listed as ‘currently unavailable.’ However, two refurbished Slim models are available to pre-order as part of a bundle with a DualSense controller. Both digital and disc versions are up for grabs, running at $499 for digital with a magenta controller and $549 for disc edition with a black controller. The consoles’ release dates are listed for December 18, 2026, so there’s still time to snag one before Christmas. It might be your only chance to get it at a reasonable price, too, given that retailers around the globe and even Sony themselves have struggled to keep up with consumer demand. As previously mentioned, GTA 6 has had a massive impact on the company, which says the game “plays best” on its hardware. In fact, it was the single biggest launch in PlayStation’s history , with more than 39 million unique players and a total of 683 million hours played. Even more impressive is the sheer amount of people who purchased a console just to play the game. As told by PlayStation’s November 23 blog post, GTA 6’s November 19 launch saw the “largest number of newly-connected PS5 consoles on a single day” since it first released in 2020. It was also the first game ever played on 70% of these new consoles. PS5 sales were already up 22% before GTA 6’s launch, either in anticipation of the game or thanks to Marvel’s Wolverine. PlayStation even knocked $40 off refurbished console bundles ahead of its release, so it’s no surprise that there was a flurry of interest that’s now caused a shortage as the holiday season ramps up. GTA 6 continues to be a juggernaut in the gaming space, netting Rockstar an estimated $3.79 billion on day one, alone. It’s already up for eight awards at The Game Awards next week, and Rockstar have even hinted at future expansions using pre-existing areas on its map. Rising tides raise all ships, as they say, as PlayStation has obviously benefited from the biggest media launch of all time... and that's despite all the backlash around their decision to stop making physical discs starting in 2028. Just getting started in GTA 6 or wondering what to do next? Check out the Official Grand Theft Auto 6 guide right here on IGN. If you're still getting your bearings, discover GTA's new systems with the Beginner's Guide - 67 Tips and Tricks , or get all the details on the first chapters with the Chapter 1 Guide and Tips , Chapter 2 Guide and Tips , and Chapter 3 Guide and Tips . If you're already driving all around Leonida and want to know everything there is to find and do, see the Leonida interactive map .",
-   "image": "https://assets-prd.ignimgs.com/2024/09/23/ps5-pro-1-blogroll-1727135689150.jpg",
-   "ts": 1796353895.84016,
-   "msg": 998
-  },
   "f30e071c22b5": {
    "url": "https://www.ign.com/articles/fourteen-years-of-flames-new-far-east-wwii-era-fps-revealed",
    "source": "IGN",
@@ -10644,7 +10535,47 @@
    "image": "https://www.videogameschronicle.com/files/2026/12/day-of-the-devs.jpg",
    "ts": 1796839274.5683112,
    "msg": 1322
+  },
+  "bc79c29e04d6": {
+   "url": "https://www.gematsu.com/2026/12/mr-records-launches-march-25-2027",
+   "source": "Gematsu",
+   "title": "MR. RECORDS launches March 25, 2027",
+   "summary": "Rhythm adventure game MR. RECORDS will launch for PlayStation 5, Xbox Series, Switch 2, and PC …",
+   "content": "Rhythm adventure game MR. RECORDS will launch for PlayStation 5, Xbox Series, Switch 2, and PC … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/MR-RECORDS-Date_12-09-26.jpg",
+   "ts": 1796842683.9642093,
+   "msg": 1323
+  },
+  "8d335e5fc581": {
+   "url": "https://www.ign.com/articles/story-of-seasons-celebrates-30-years-with-new-art-special-giveaway",
+   "source": "IGN",
+   "title": "Story of Seasons Celebrates 30 Years With New Art, Special Giveaway",
+   "summary": "Story of Seasons and IGN both turn 30. Check out character designer Igusa Matsuyama's anniversary poster, plus enter to win plushies, game keys and more.",
+   "content": "Story of Seasons, the cozy game franchise that started out as a farming simulator where players are tasked with maintaining the farm that their late grandfather left them and acclimating to their new home, celebrated its 30th anniversary this year. To commemorate both that milestone and the 30-year history of IGN, Story of Seasons character designer and illustrator Igusa Matsuyama has designed a special poster highlighting three decades of the series and IGN. “I created this illustration with a wish for many more bountiful harvests to come for both IGN and the Story of Seasons series,” Matsuyama says. “The boy is a character born 30 years ago, and the girl is a character born 26 years ago. One of the wonderful things about games is that the characters stay forever young, and those of us who play stay forever young at heart!” In addition to growing crops, the Story of Seasons games allow players to raise a variety of animals, such as cows, chickens, capybaras, sheep, alpacas, rabbits and more. Originally titled Harvest Moon, the series was officially renamed more than a decade ago in an announcement made exclusively with IGN . In the years since, Story of Seasons has seen numerous entries including Story of Seasons: Friends of Mineral Town, Story of Seasons: Grand Bazaar, and Story of Seasons: Trio of Towns. Story of Seasons: Your Wonderful Life will be the first AR/VR experience for the series and is expected to release for Meta Quest 3S and Meta Quest 3 in 2027. Hikaru Nakano, Story of Seasons series manager, says he hopes the series continues long past its 30th anniversary. “Congratulations on your 30th anniversary, IGN!” Nakano says. “With Story of Seasons also celebrating its 30th anniversary, I can’t help but feel a special connection. Over these years, we’ve been through so much, with both tears and laughter along the way. I imagine the same has been true for everyone at IGN. Let’s both keep writing our histories as we look toward our 50th anniversaries, our 100th, and beyond!” As part of the 30th anniversary celebration, IGN is partnering with Story of Seasons for a special giveaway, where you can enter to win special plushies, game keys, and more. Head over to IGN Rewards now for your chance to win.",
+   "image": "https://assets-prd.ignimgs.com/2026/12/09/story-1796775403149.png",
+   "ts": 1796842685.5750148,
+   "msg": 1324
+  },
+  "511fb4b22f80": {
+   "url": "https://www.gamesradar.com/games/racing/quote-of-the-day-by-star-wars-galactic-racers-biddy-blas-actor-im-in-tears/",
+   "source": "GamesRadar",
+   "title": "Star Wars Galactic Racer's Biddy Blas actor: \"I'm in tears\"",
+   "summary": "Richard Summers-Calvert has had a meteoric rise",
+   "content": "null This is Quote of the Day, a daily column exclusive to GamesRadar+ members, highlighting the biggest talking points from major industry trends and our extensive magazine archive. I'd say it's been a big year for Richard Summers-Calvert, the breakout voice-acting star of Star Wars: Galactic Racer's Biddy Blas, but I'm not sure that would be accurate. In reality, it's been an absolutely whirlwind nine weeks since the game that catapulted him into the spotlight released. And now, that's culminated in a spot on the BAFTA longlist. The top ten in each category for the 2027 awards was announced yesterday, with Summers-Calvert listed alongside the likes of 007: First Light's Lennie James and GTA 6's Bobby Moynihan. After the announcement, Summers-Calvert tweeted \"as you can imagine, I'm in tears. To be on the Longlist for nominees for Best Supporting Actor for a BAFTA is just mind-blowing\" before signing off with his character's signature \"Ding Dong Pookies.\" Traditionally, I pick Quote of the Day from insightful comments made by industry greats, hoping to offer pearls of wisdom that might resonate even with people who aren't expert game designers. Clearly, today's quote is not quite as inspiring as Kojima encouraging creators to use their anxiety in order to keep moving forward , or Hades creator Greg Kasavin offering the light at the end of the difficult tunnel that the world of game development is currently working through. But I picked up on it because it stands for something I find to be a fascinating new part of the industry. The rise of the performance actor in recent years has been astronomical. Obviously there've been stars for several years - the likes of Troy Baker, Laura Bailey, and Nolan North, for instance. But in the past few years we've seen a new generation of actors take the spotlight - and have to hold firmly onto it. I think Baldur's Gate 3 started the trend - when I spoke to Karlach actor Samantha Béart at the 2023 Golden Joystick Awards, they suggested that the prevalence of their cast mates on our social media feeds was not just part of the game's success, but part of a need on their behalf to make sure they stayed in the spotlight. Games don't offer the same royalty schemes that can sustain TV and film actors' careers, so staying relevant (and financially solvent) is a responsibility that rests firmly on the performers' shoulders. For Summers-Calvert - very much a member of the supporting rather than main cast in a game that doesn't really rely on storytelling or character development in anything like the way a massive RPG does - the need to maintain that relevance is even more important. Today's QOTD, then, is less about the words themselves, and more about what they stand for in a fast-changing creative environment.",
+   "image": "https://cdn.mos.cms.futurecdn.net/eFS6yx9cvvZ7SSf6KtHphi-1920-80.jpg",
+   "ts": 1796842687.202889,
+   "msg": 1325
+  },
+  "9cbf10c9a1c0": {
+   "url": "https://insider-gaming.com/asha-sharma-highlights-more-than-50-improvements-to-xbox-in-2026/",
+   "source": "Insider Gaming",
+   "title": "Asha Sharma Highlights “More Than 50 Improvements” to Xbox in 2026",
+   "summary": "In a post on social media, Xbox head Asha Sharma flaunted the \"more than 50 improvements\" to consoles in 2026. The post Asha Sharma Highlights “More Than 50 Improvements” to Xbox in 2026 appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1796842707.134868,
+   "msg": 1326
   }
  },
- "updated_at": "2026-12-09T18:05:10Z"
+ "updated_at": "2026-12-09T19:02:23Z"
 }
