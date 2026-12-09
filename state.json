@@ -1,12 +1,6 @@
 {
  "telegram_offset": 990434161,
  "seen": {
-  "810ad0ecfb7a": 1795619359.0066953,
-  "2c05b3ba6009": 1795619377.6173754,
-  "3d92eafd15a7": 1795619379.317658,
-  "9dfa807aad9e": 1795623434.1964204,
-  "33203c4b5c53": 1795623434.1964204,
-  "911aa72150c5": 1795623434.1964204,
   "3328ddce5638": 1795627152.2248626,
   "a8341b8a9e44": 1795627152.2248626,
   "f2fa439af157": 1795627152.2248626,
@@ -1451,27 +1445,43 @@
   "dd2718322520": 1796828220.942704,
   "d9c2e87a15a4": 1796828222.6546474,
   "eb2113661770": 1796828222.6547074,
-  "cd14eb355750": 1796828222.6547134
+  "cd14eb355750": 1796828222.6547134,
+  "e13e2f4ab4f1": 1796833974.7910256,
+  "9dd284a9cda8": 1796833974.7910256,
+  "076969a343f8": 1796833974.7910256,
+  "2770508b1c48": 1796833974.7910256,
+  "d0c673cee057": 1796833974.7910256,
+  "4cbcf5b8a0aa": 1796833974.7910256,
+  "3c62e3e59d49": 1796833974.7910256,
+  "5556abe9aacd": 1796833974.7910256,
+  "a2f7d7c34883": 1796833974.7910256,
+  "f74fe7b39d22": 1796833974.7910256,
+  "a497fa0063dd": 1796833974.7910256,
+  "e7f8d2426645": 1796833974.7910256,
+  "5041b0b41e97": 1796833974.7910256,
+  "666e26af31cf": 1796833974.7910256,
+  "f301fffc6af4": 1796833974.7910256,
+  "49d30c309ccd": 1796833974.7910256,
+  "0ff016c1f281": 1796833974.7910256,
+  "1455c3e1f4b7": 1796833974.7910256,
+  "e115930a271a": 1796834000.7408128,
+  "e8d58a41f015": 1796834002.6446614,
+  "eb47e7a555f6": 1796834002.6447325,
+  "63f578316baa": 1796834004.5013654,
+  "d877eca7047f": 1796834006.3989918,
+  "11f181f7e093": 1796834008.14056,
+  "ba274b674f6f": 1796834009.8917227,
+  "fdb4d21f4cd4": 1796834009.891795,
+  "1df13f795ca0": 1796834030.5547009,
+  "f94f6649e3b0": 1796834030.554731,
+  "cde43abd2b05": 1796834032.5821555,
+  "3fc3f7f68b8c": 1796834035.3126428,
+  "d1d4542e4b97": 1796834035.3127215,
+  "faf9f7ffc6f0": 1796834037.075718,
+  "da9d90ec05ad": 1796834038.8255687,
+  "ca63f6ca55f4": 1796834038.825638
  },
  "sent": [
-  {
-   "id": "2c05b3ba6009",
-   "ts": 1795619378.117569,
-   "source": "Eurogamer",
-   "title": "I'm having a much better time in GTA 6 now I've disabled its pesky Criminal Profile pings",
-   "game": "Grand Theft Auto 6",
-   "event": "gta 6 criminal profile ui settings",
-   "msg": 570
-  },
-  {
-   "id": "3d92eafd15a7",
-   "ts": 1795619379.6434646,
-   "source": "VGC",
-   "title": "GTA 6: Find and steal Paul Walker’s car, a Fast & Furious reference",
-   "game": "Grand Theft Auto 6",
-   "event": "gta 6 paul walker fast furious car easter egg",
-   "msg": 571
-  },
   {
    "id": "be3b34439080",
    "ts": 1795627193.667798,
@@ -7465,119 +7475,108 @@
    "game": "DokeV",
    "event": "dokev new gameplay premiere december 16",
    "msg": 1298
+  },
+  {
+   "id": "e115930a271a",
+   "ts": 1796834001.4445446,
+   "source": "Insider Gaming",
+   "title": "Star Fox Developer Is Working on at Least Three Unannounced Games",
+   "game": "",
+   "event": "velan studios working on unannounced games",
+   "msg": 1299
+  },
+  {
+   "id": "eb47e7a555f6",
+   "ts": 1796834003.301271,
+   "source": "Insider Gaming",
+   "title": "Hollow Knight: Silksong Sea of Sorrow DLC—Release Date, Times & Price",
+   "game": "Hollow Knight: Silksong",
+   "event": "hollow knight silksong sea of sorrow dlc details",
+   "msg": 1300
+  },
+  {
+   "id": "63f578316baa",
+   "ts": 1796834005.1988804,
+   "source": "Insider Gaming",
+   "title": "ESL Pro League Season 25 Moved From Saudi Arabia to Sweden",
+   "game": "Counter-Strike 2",
+   "event": "esl pro league season 25 moved to sweden",
+   "msg": 1301
+  },
+  {
+   "id": "d877eca7047f",
+   "ts": 1796834006.940418,
+   "source": "GamesRadar",
+   "title": "EA adds AI disclosure back to Marvel's Iron Man on Steam, doesn't explain takedown or how it's used",
+   "game": "Marvel's Iron Man",
+   "event": "ea adds ai disclosure back to marvels iron man steam page",
+   "msg": 1302
+  },
+  {
+   "id": "11f181f7e093",
+   "ts": 1796834008.6916163,
+   "source": "PC Gamer",
+   "title": "Surprise! Fallout's cat-themed hidden object spin-off is out today as part of a larger celebration of pets in Fallout",
+   "game": "A Wasteland Full of Cats",
+   "event": "a wasteland full of cats released fallout spin off",
+   "msg": 1303
+  },
+  {
+   "id": "fdb4d21f4cd4",
+   "ts": 1796834010.4523087,
+   "source": "GamesRadar",
+   "title": "A stolen GTA 6 animation has become a flashpoint for hard-to-spot gen AI slop",
+   "game": "Grand Theft Auto VI",
+   "event": "stolen gta 6 animation sparks gen ai debate",
+   "msg": 1304
+  },
+  {
+   "id": "f94f6649e3b0",
+   "ts": 1796834031.3820336,
+   "source": "Insider Gaming",
+   "title": "Marvel Rivals Season 11.5 Roadmap Revealed",
+   "game": "Marvel Rivals",
+   "event": "marvel rivals season 11 point 5 roadmap revealed",
+   "msg": 1305
+  },
+  {
+   "id": "cde43abd2b05",
+   "ts": 1796834034.112534,
+   "source": "Insider Gaming",
+   "title": "STALZONE Hits New All-Time High As Huge Festive Event and Client Update Lands",
+   "game": "STALZONE",
+   "event": "stalzone reaches new peak player count with festive update",
+   "msg": 1306
+  },
+  {
+   "id": "d1d4542e4b97",
+   "ts": 1796834035.8756013,
+   "source": "GamesRadar",
+   "title": "Rockstar knew people would say \"that's not my GTA\" in response to Grand Theft Auto 6's relationship",
+   "game": "Grand Theft Auto VI",
+   "event": "rockstar developer discusses gta 6 relationship reactions",
+   "msg": 1307
+  },
+  {
+   "id": "faf9f7ffc6f0",
+   "ts": 1796834037.6254737,
+   "source": "Gematsu",
+   "title": "Drunken Goddess Reflux sales top one million",
+   "game": "Drunken Goddess Reflux",
+   "event": "drunken goddess reflux sales pass one million",
+   "msg": 1308
+  },
+  {
+   "id": "ca63f6ca55f4",
+   "ts": 1796834039.373735,
+   "source": "VGC",
+   "title": "PlayStation’s Game of the Year winner is coming to PlayStation Plus",
+   "game": "Astro Bot",
+   "event": "astro bot joins playstation plus for christmas",
+   "msg": 1309
   }
  ],
  "pending": {
-  "a2aab192a46d": {
-   "url": "https://www.gematsu.com/2026/12/frostrail-launches-in-early-access-on-january-21-2027",
-   "source": "Gematsu",
-   "title": "Frostrail launches in Early Access on January 21, 2027",
-   "summary": "Open-world survival first-person shooter Frostrail will launch in Early Access for PC via Steam and …",
-   "content": "Open-world survival first-person shooter Frostrail will launch in Early Access for PC via Steam and … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Frostrail-Date-EA_12-03-26.jpg",
-   "ts": 1796332926.1105623,
-   "msg": 963
-  },
-  "5506a1bb788b": {
-   "url": "https://www.gematsu.com/2026/12/slashzero-stellar-reveal-trailer-screenshots",
-   "source": "Gematsu",
-   "title": "SlashZero – STELLAR reveal trailer, screenshots",
-   "summary": "Publisher Skystone Games and developer Streetlamp Studio have released a new trailer and screenshots for …",
-   "content": "Publisher Skystone Games and developer Streetlamp Studio have released a new trailer and screenshots for … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/SlashZero_2026_12-03-26_008.jpg",
-   "ts": 1796332927.6731815,
-   "msg": 964
-  },
-  "2cc777d0bf6e": {
-   "url": "https://www.gematsu.com/2026/12/story-driven-job-simulation-game-corporeal-fulfilment-announced-for-pc",
-   "source": "Gematsu",
-   "title": "Story-driven job simulation game Corporeal: Fulfilment announced for PC",
-   "summary": "Publisher Mythwright and developer Rat Race have announced Corporeal: Fulfilment, a story-driven job simulation game …",
-   "content": "Publisher Mythwright and developer Rat Race have announced Corporeal: Fulfilment, a story-driven job simulation game … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Corporeal-Fulfilment-Ann_12-03-26.jpg",
-   "ts": 1796332929.1925128,
-   "msg": 965
-  },
-  "558dd743a5e7": {
-   "url": "https://www.gematsu.com/2026/12/blighted-launches-in-spring-2027",
-   "source": "Gematsu",
-   "title": "Blighted launches in spring 2027",
-   "summary": "Metroidvania action RPG Blighted will launch for Switch 2 and PC via Steam in spring …",
-   "content": "Metroidvania action RPG Blighted will launch for Switch 2 and PC via Steam in spring … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/11/Blighted_12-03-26.jpg",
-   "ts": 1796332930.7009366,
-   "msg": 966
-  },
-  "c3dc51de7e11": {
-   "url": "https://www.polygon.com/amazon-prime-free-games-luna-december-2026-warhammer-40k-lego-star-wars/",
-   "source": "Polygon",
-   "title": "Amazon Prime Officially Makes 6 Games Free to Keep Forever in December",
-   "summary": "Amazon’s December gaming lineup brings Space Marine 2, Lego Star Wars, Pink Panther and more to Prime members.",
-   "content": "Amazon Prime members have another batch of games to look forward to this month, with Amazon Luna adding several recognizable franchises to its cloud gaming library. December's lineup includes a major Warhammer 40,000 release, a new Lego Star Wars adventure , and a shooter that looks like it came straight out of a 1930s cartoon.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/24319359/ss_90d54dd35ea29f80ccbe7618682d36736c2697df.jpg",
-   "ts": 1796332932.2273176,
-   "msg": 967
-  },
-  "fadf3c2dac38": {
-   "url": "https://www.gematsu.com/2026/12/wild-wild-eden-pc-gaming-show-2026-most-wanted-trailer",
-   "source": "Gematsu",
-   "title": "Wild Wild Eden – PC Gaming Show 2026: Most Wanted trailer",
-   "summary": "Publisher Shueisha Games and developer Magnus Games Studio have released a new trailer for open-world …",
-   "content": "Publisher Shueisha Games and developer Magnus Games Studio have released a new trailer for open-world … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Wild-Eden-PV_12-03-26.jpg",
-   "ts": 1796332933.7407496,
-   "msg": 968
-  },
-  "6ad6848753d0": {
-   "url": "https://www.gematsu.com/2026/12/post-apocalyptic-action-adventure-game-perfect-hosts-announced-for-consoles-pc",
-   "source": "Gematsu",
-   "title": "Post-apocalyptic action adventure game Perfect Hosts announced for consoles, PC",
-   "summary": "Warsaw-based developer Bambaa has announced Perfect Hosts, a “hand-crafted journey of stealth, tense combat and …",
-   "content": "Warsaw-based developer Bambaa has announced Perfect Hosts, a “hand-crafted journey of stealth, tense combat and … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Perfect-Hosts-Ann_12-03-26.jpg",
-   "ts": 1796332935.2621014,
-   "msg": 969
-  },
-  "9d41ef397b0c": {
-   "url": "https://www.gematsu.com/2026/12/open-world-crafting-survival-sandbox-game-reboop-announced-for-pc",
-   "source": "Gematsu",
-   "title": "Open-world crafting survival sandbox game Reboop announced for PC",
-   "summary": "Atari publishing label Infogrames and developer Plot Twist have announced Reboop, an open-world crafting survival …",
-   "content": "Atari publishing label Infogrames and developer Plot Twist have announced Reboop, an open-world crafting survival … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Reboop_2026_12-03-26_016.jpg",
-   "ts": 1796332954.8084054,
-   "msg": 970
-  },
-  "c400ac14a9ba": {
-   "url": "https://www.gematsu.com/2026/12/wardens-of-avalon-launches-february-9-2027",
-   "source": "Gematsu",
-   "title": "Wardens of Avalon launches February 9, 2027",
-   "summary": "Wardens of Avalon, a top-down action RPG playable entirely solo or by up to four …",
-   "content": "Wardens of Avalon, a top-down action RPG playable entirely solo or by up to four … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Wardens-Avalon-Date_12-03-26.jpg",
-   "ts": 1796339297.01091,
-   "msg": 979
-  },
-  "29c4cd8ca5fc": {
-   "url": "https://www.gematsu.com/2026/12/maximum-thunderness-launches-january-12-2027",
-   "source": "Gematsu",
-   "title": "Maximum Thunderness launches January 12, 2027",
-   "summary": "Side-scrolling roguelike cooperative action game Maximum Thunderness will launch for PC via Steam on January …",
-   "content": "Side-scrolling roguelike cooperative action game Maximum Thunderness will launch for PC via Steam on January … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Max-Thunder_12-03-26.jpg",
-   "ts": 1796339298.5505934,
-   "msg": 980
-  },
-  "5150fa811730": {
-   "url": "https://www.gematsu.com/2026/12/first-person-narrative-horror-thriller-breathless-announced-for-ps5-xbox-series-and-pc",
-   "source": "Gematsu",
-   "title": "First-person narrative horror thriller Breathless announced for PS5, Xbox Series, and PC",
-   "summary": "SHHHH Studio has announced Breathless, a first-person narrative horror thriller about “fighting for every breath …",
-   "content": "SHHHH Studio has announced Breathless, a first-person narrative horror thriller about “fighting for every breath … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Breathless_2026_12-03-26_006.jpg",
-   "ts": 1796339300.109276,
-   "msg": 981
-  },
   "3b4c97041c1b": {
    "url": "https://www.eurogamer.net/roadwarden-spiritual-sequel-roadless-fantasy-rpg",
    "source": "Eurogamer",
@@ -10467,7 +10466,117 @@
    "image": "https://www.gematsu.com/wp-content/uploads/2026/12/DokeV-Tease_12-09-26.jpg",
    "ts": 1796828221.4545639,
    "msg": 1298
+  },
+  "e115930a271a": {
+   "url": "https://insider-gaming.com/velan-studios-multiple-unannounced-games/",
+   "source": "Insider Gaming",
+   "title": "Star Fox Developer Is Working on at Least Three Unannounced Games",
+   "summary": "Velan Studios, the developer of Star Fox and Mario Kart Live, is working on at least three new unannounced games, as per job listings. The post Star Fox Developer Is Working on at Least Three Unannounced Games appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1796834001.44455,
+   "msg": 1299
+  },
+  "eb47e7a555f6": {
+   "url": "https://insider-gaming.com/hollow-knight-silksong-sea-of-sorrow-dlc-release-2/",
+   "source": "Insider Gaming",
+   "title": "Hollow Knight: Silksong Sea of Sorrow DLC—Release Date, Times & Price",
+   "summary": "The Hollow Knight: Silksong Sea of Sorrow DLC is a major add-on coming for the Metroidvania title, so find out its release date and times. The post Hollow Knight: Silksong Sea of Sorrow DLC—Release Date, Times & Price appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1796834003.3012753,
+   "msg": 1300
+  },
+  "63f578316baa": {
+   "url": "https://insider-gaming.com/esl-pro-league-season-25-moved-from-saudi-arabia/",
+   "source": "Insider Gaming",
+   "title": "ESL Pro League Season 25 Moved From Saudi Arabia to Sweden",
+   "summary": "The ESL Pro League 25 CS2 esports event is moving to ESL's studio in Stockholm due to the ongoing conflicts in the Middle East The post ESL Pro League Season 25 Moved From Saudi Arabia to Sweden appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1796834005.198885,
+   "msg": 1301
+  },
+  "d877eca7047f": {
+   "url": "https://www.gamesradar.com/games/action/ea-adds-ai-disclosure-back-to-marvels-iron-man-on-steam-doesnt-explain-takedown-or-how-the-tech-is-being-used/",
+   "source": "GamesRadar",
+   "title": "EA adds AI disclosure back to Marvel's Iron Man on Steam, doesn't explain takedown or how it's used",
+   "summary": "The publisher simply dubs it a \"standard AI disclosure\"",
+   "content": "<p><br></p> Marvel's Iron Man only just came back into the limelight after its 2022 announcement with a new trailer and release window of 2027 in tow – but its grand re-appearance is muddied by a growing concern regarding the superhero game's generative AI usage. That's because of a confusing AI disclosure that popped up on Steam – a disclosure that EA took down promptly… only to later reinstate it. It's now back on the game's Steam page , and there's as little context surrounding it as there was before. All it outlines is that \"generative AI may have been used in creating pre-rendered or live-generated content for this game\" and \"all such content is the result of a human-led artistic and creative process.\" If that's got you scratching your head, you're certainly not alone. Unfortunately, however, EA isn't ready to share more. The studio did respond to requests for comment from Rock Paper Shotgun – but its reply isn't all that fruitful. \"It's our standard AI disclosure statement for Steam and it is now back up,\" it reads. So, what does that mean? In terms of how gen AI falls into Iron Man's development, not a whole lot. The response is basically just EA acknowledging that the disclosure is there again – the disclosure that only says AI \"may have been used\" and not whether, or how, it is actively being utilized by developers. And, sigh , the disclosure doesn't expand on what \"pre-rendered or live-generated content\" really means, aside from attempting to assure fans it's \"the result of a human-led\" process (seeing as humans run prompts and all). It's the very same disclosure, as EA points out by dubbing it \"standard,\" you'll find on some of its other games' Steam listings, like EA Sports FC 27 and EA Sports Madden NFL 27. Some of these do have more specific explanations attached, though, like EA Sports College Football 27, which goes over which particular elements were made with gen AI (storyline content, commentary scripting support, and the like). But, of course, not Marvel's Iron Man. I suppose we'll just have to wait and see whether or not EA chooses to disclose more on how and why the controversial tech is playing a part in the making of Iron Man – a move I'd say would be wise considering how hot a topic AI is right now. Searching for even more to look forward to? Browse through our roundup of the best new games coming this year and beyond to wishlist.",
+   "image": "https://cdn.mos.cms.futurecdn.net/6RnJWK6NEvb4famEJJQji8-1920-80.jpg",
+   "ts": 1796834006.9404216,
+   "msg": 1302
+  },
+  "11f181f7e093": {
+   "url": "https://www.pcgamer.com/games/fallout/surprise-fallouts-cat-themed-hidden-object-spin-off-is-out-today-as-part-of-a-larger-celebration-of-pets-in-fallout/",
+   "source": "PC Gamer",
+   "title": "Surprise! Fallout's cat-themed hidden object spin-off is out today as part of a larger celebration of pets in Fallout",
+   "summary": "A Wasteland Full of Cats is here.",
+   "content": "<p>Jody's first computer was a Commodore 64, so he remembers having to use a code wheel to play Pool of Radiance. A former music journalist who interviewed everyone from Giorgio Moroder to Trent Reznor, Jody also co-hosted Australia's first radio show about videogames, <a href=\"https://zedgamesau.net/tag/jody-macgregor\" target=\"_blank\">Zed Games</a>. He's written for <a href=\"https://www.rockpapershotgun.com/authors/jody-macgregor\" target=\"_blank\">Rock Paper Shotgun</a>, The Big Issue, <a href=\"https://www.gamesradar.com/author/jody-macgregor/\" target=\"_blank\">GamesRadar</a>, <a href=\"http://www.zam.com/author/jody-macgregor\" target=\"_blank\">Zam</a>, <a href=\"https://web.archive.org/web/20170606042647/http://www.glixel.com/contributor/jody-macgregor\" target=\"_blank\">Glixel</a>, <a href=\"https://fiveoutoftenmagazine.com/downloads/issue-16-identity/\" target=\"_blank\">Five Out of Ten Magazine</a>, and <a href=\"https://web.archive.org/web/20171009125722/https://www.playboy.com/authors/jody-macgregor\" target=\"_blank\">Playboy.com</a>, whose cheques with the bunny logo made for fun conversations at the bank. Jody's first article for PC Gamer was about the <a href=\"https://www.pcgamer.com/the-audio-of-alien-isolation/\">audio of Alien Isolation</a>, published in 2015, and since then he's written about <a href=\"https://www.pcgamer.com/why-silent-hill-belongs-on-pc/\">why Silent Hill belongs on PC</a>, <a href=\"https://www.pcgamer.com/10-years-on-recettear-an-item-shops-tale-is-still-the-best-fantasy-shopkeeper-tycoon-game/\">why Recettear: An Item Shop's Tale is the best fantasy shopkeeper tycoon game</a>, and <a href=\"https://www.pcgamer.com/there-is-so-so-much-weird-shit-in-lost-ark/\">how weird Lost Ark can get</a>. Jody edited PC Gamer Indie from 2017 to 2018, and he eventually lived up to his promise to play every Warhammer videogame.</p> After the Australian Classification Board accidentally leaked it in November, Bethesda confirmed the truth—there really was a Fallout hidden-object game called A Wasteland Full of Cats in development by Devcats, an indie studio known for games like A Planet Full of Cats . Here's another surprising development: A Wasteland Full of Cats is out today. Bethesda also announced that it's donating its revenue share to Dallas Pets Alive, a nonprofit animal rescue the studio's been working with for over 10 years. This is part of a larger celebration of Fallout pets that includes the World Pets update for Fallout 76 released on December 1, which lets players summon their pet cat, dog, roadhog, or deathclaw in the Wasteland rather than having to leave them back at C.A.M.P. There's also a German Shepard available for free in the in-game store if you don't already have a pet, and a free profile pic of Fofiño, the protagonist of A Wasteland Full of Cats. Fallout Shelter's getting a pet-themed update as well, with baby deathclaws available from December 11 through January 15. A Wasteland Full of Cats is more than just a \"spot the cat\" game. While you do have to track down cats who escaped when the Vault door was left open (I blame Liam Neeson) across a bunch of colorful cartoon interpretations of locations like Megaton, Diamond City, the Cathedral, and New Vegas, there are also minigames for hacking, radio-tuning, and shooting mutants with VATS. There's a merchant who sells upgrades and maps leading to subsequent levels (even cats have switched to the bottlecap standard), and you can talk to NPCs based on familiar Fallout archetypes, only reinterpreted as cats. \"At Bethesda, we see pets as more than tagalongs for our journeys,\" said senior community manager Richard Stanford. \"They are our companions, our partners, and members of our family.\" A Wasteland Full of Cats is available on Steam. Fallout 4 cheats : Nuclear codes New Vegas console commands : Stacked deck Oblivion console commands : Crisis controls Skyrim console commands : Tune your Tamriel Skyrim Anniversary Edition : What it includes",
+   "image": "https://cdn.mos.cms.futurecdn.net/ihCVmjEU6bvoWnNujnhjbc-1920-80.jpg",
+   "ts": 1796834008.6916206,
+   "msg": 1303
+  },
+  "fdb4d21f4cd4": {
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/a-stolen-gta-6-animation-has-become-a-flashpoint-for-hard-to-spot-gen-ai-slop/",
+   "source": "GamesRadar",
+   "title": "A stolen GTA 6 animation has become a flashpoint for hard-to-spot gen AI slop",
+   "summary": "Grand Theft Auto 6 protagonists Jason and Lucia star in a very different brawl",
+   "content": "null On December 7, a fun GTA 6 animation showing Lucia unwittingly summoning Jason like a Final Fantasy 16 Eikon exploded on Twitter, racking up 3 million views according to the site's metrics. To the dismay of many viewers who seem to consider themselves AI-savvy, it was quickly outed as a generative AI ripoff of an animation from Darent Z Art , fed into the slop machine by Instagram user Zincou92 , whose post has over 234,000 likes on the platform. Between the popularity of GTA 6, the blatant plagiarism on display, and the hard-to-spot-for-some nature of this particular slop, this animation has been a wakeup call for many on the deceptive properties of AI-generated art. It's an exhausting reminder of the specter AI will put over media, and it shows how the quantity and cloning issue afflicting games is already present in other areas. This animation first crossed my Twitter feed via crestfallen people sharing it with reticence, shocked that they hadn't immediately identified it as AI-generated art. \"Cause what do you mean this is AI. Bro I need AI to die off like yesterday. It’s so hard to recognize now,\" says one user. \"I hate that I needed other people to tell me this is AI,\" admits another. The post's shares are full of responses like this, many of them not in English and posted by users around the world. \"It's terrifying just how much gen AI has advanced to the point where it’s sadly becoming rlly hard to differentiate it from real art,\" one user puts it . Hey papi https://t.co/oulOKvzHk9 December 7, 2026 And make no mistake: it is AI slop. Zincou92 describes their work as \"hybrid animation,\" and one of their handles includes \"AI.\" The ripoff is compelling at first blush, though the unlucky few forced to see AI art regularly may suspect Lucia's movements. The obvious tells are Lucia's hovering earring, the illogical buildings in the background (with mismatched columns that change and teleport between shots), and cars randomly strewn about the sidewalk and street. Fan animations are among the best parts of many communities, and it's not uncommon for one popular animation to spark lookalikes featuring new characters, art styles, or flourishes. If anything, this kind of trend is encouraged – by artists thrilled to see their art inspire others, and by fans who get to enjoy a conga line of similar-but-different works. But when artists with morals and pride want to riff, they'll source, credit, and link the original art profusely. When AI merchants want to present ideas as their own, they'll bury replies calling them out . Darent Z Art seemed surprised to see their animation lifted wholesale. \"Mann what a shame…wait THAT'S ME,\" they said in a post reacting to the news. It should come as no surprise, on a platform under the AI-addicted Meta, that their post on Instagram saw roughly half the reach of the AI copy. A question underpinning this is: was the problem with AI-generated art the fact that it wasn't polished or convincing enough? Is AI art that can more consistently pass as original art less problematic? When I spoke to dozens of game developers about gen AI earlier this year , this question came up several times, including with multiple artists, and they consistently told me that the quality of AI output isn't the problem – it's the obsession with output, and how that AI is made and trained. (Image credit: Rockstar Games) When a tool made by stealing from countless creators spits out work that can closely mimic those creators, to many people it doesn't matter how convincing the work is. The problem is at the root, nevermind the other deleterious effects of gen AI, like the environmental or market impacts of the data centers behind it. Which is to say nothing of the other risks of more believable AI art becoming accessible, like its applications in propaganda, threats, and misinformation. And to many creators, how \"good\" AI is doesn't determine whether they use it, especially for art. AI has been pitched by enthusiasts as",
+   "image": "https://cdn.mos.cms.futurecdn.net/DJ5yrctKvkVPiUUuSo36xg-1920-80.jpg",
+   "ts": 1796834010.4523134,
+   "msg": 1304
+  },
+  "f94f6649e3b0": {
+   "url": "https://insider-gaming.com/marvel-rivals-season-11-5-roadmap-revealed/",
+   "source": "Insider Gaming",
+   "title": "Marvel Rivals Season 11.5 Roadmap Revealed",
+   "summary": "Marvel Rivals has revealed its roadmap for Season 11.5, and there's a ton of content coming to the hero shooter over the next month. The post Marvel Rivals Season 11.5 Roadmap Revealed appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1796834031.382037,
+   "msg": 1305
+  },
+  "cde43abd2b05": {
+   "url": "https://insider-gaming.com/stalzone-player-count-soar-steam-new-festive-update/",
+   "source": "Insider Gaming",
+   "title": "STALZONE Hits New All-Time High As Huge Festive Event and Client Update Lands",
+   "summary": "STALZONE is going wild on Steam, hitting a new peak player count as the game's massive festive update hits the market. The post STALZONE Hits New All-Time High As Huge Festive Event and Client Update Lands appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1796834034.112538,
+   "msg": 1306
+  },
+  "d1d4542e4b97": {
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/rockstar-knew-people-would-say-thats-not-my-gta-in-response-to-grand-theft-auto-6s-relationship-but-you-cant-listen-to-too-much-of-it/",
+   "source": "GamesRadar",
+   "title": "Rockstar knew people would say \"that's not my GTA\" in response to Grand Theft Auto 6's relationship",
+   "summary": "Extreme reactions to the relationship are among \"the more surprising takes that we've seen come out of this,\" says Rob Nelson",
+   "content": "null GTA 6 devs knew some people would object to the focus on Jason and Lucia's relationship, Rockstar North co-studio head Rob Nelson says. Speaking to Eurogamer , Nelson acknowledges the people who feel like \"that's not my GTA,\" due to the early-game focus on the couple's relationship and the mechanics associated with it. While he notes that, in the opening hours, you are somewhat forced into the romance as \"the characters start by wanting to be together,\" Nelson says, \"we didn't want to foist the relationship on anybody. Equally, we don't want to put you in a naggy relationship if you're not around\" at risk of irritating players. Rockstar's goal with the relationship was \"about striking a balance,\" with Nelson noting, \"hopefully, the only people who are seeing these sort of intimacy scenes have worked for them, or have nurtured the relationship to the point that they're there.\" But of all the potential controversies GTA 6 could've stirred up, Nelson admits \"I never thought people would go, 'Wow, you're not going to be having a virtual relationship with somebody!'\" He seems to be alluding to the pseudo-cheating discourse around the game, which he calls \"one of the more surprising takes that we've seen come out of this.\" Grand Theft Auto and controversy go hand in hand, but Nelson explains, \"You can't listen to too much of it because no matter what you think people will take issue with, you never know.\" While it does seem to be the loud minority that sincerely hate the relationship being a focus in GTA 6, it certainly wasn't what I expected to see the most controversy about given pretty much everything else that's in there. Playing Rockstar's new game? Be sure to read through our GTA 6 review and look through our GTA 6 guides for more knowledge on the 2026 behemoth.",
+   "image": "https://cdn.mos.cms.futurecdn.net/WXcVqu7yt4KSLhe4AgGHGA-1920-80.jpg",
+   "ts": 1796834035.8756046,
+   "msg": 1307
+  },
+  "faf9f7ffc6f0": {
+   "url": "https://www.gematsu.com/2026/12/drunken-goddess-reflux-sales-top-one-million",
+   "source": "Gematsu",
+   "title": "Drunken Goddess Reflux sales top one million",
+   "summary": "Total sales for Russian roulette drinking survival game Drunken Goddess Reflux have surpassed one million …",
+   "content": "Total sales for Russian roulette drinking survival game Drunken Goddess Reflux have surpassed one million … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Drunken-Goddess-Sales_12-09-26_Top.jpg",
+   "ts": 1796834037.6254787,
+   "msg": 1308
+  },
+  "ca63f6ca55f4": {
+   "url": "https://www.videogameschronicle.com/news/playstations-game-of-the-year-winner-is-coming-to-playstation-plus/",
+   "source": "VGC",
+   "title": "PlayStation’s Game of the Year winner is coming to PlayStation Plus",
+   "summary": "Astro Bot joins PS Plus in time for Christmas",
+   "content": "Astro Bot joins PS Plus in time for Christmas… Source",
+   "image": "https://www.videogameschronicle.com/files/2024/10/Astro-Bot-5.jpg",
+   "ts": 1796834039.3737378,
+   "msg": 1309
   }
  },
- "updated_at": "2026-12-09T15:00:57Z"
+ "updated_at": "2026-12-09T16:37:55Z"
 }
