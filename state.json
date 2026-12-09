@@ -1,8 +1,6 @@
 {
  "telegram_offset": 990434161,
  "seen": {
-  "558d32223e51": 1795575017.6084228,
-  "19f2fe71deb7": 1795575019.3308258,
   "59883a57b623": 1795578482.0439265,
   "4f19ee4648c8": 1795578483.8011594,
   "36c81436ed1b": 1795585852.655555,
@@ -1411,27 +1409,12 @@
   "119fde090556": 1796781126.7550159,
   "a68bf658f65f": 1796781128.4940503,
   "0ad240602559": 1796781128.4952173,
-  "a11b048e828e": 1796781137.3728943
+  "a11b048e828e": 1796781137.3728943,
+  "44000f84b0b9": 1796785058.602271,
+  "82d9b7fcf67b": 1796785124.9306166,
+  "88c3d1d6725d": 1796785126.6713228
  },
  "sent": [
-  {
-   "id": "558d32223e51",
-   "ts": 1795575018.130708,
-   "source": "Gematsu",
-   "title": "Mario Kart World version 1.9.0 update now available, adds new rallies and courses",
-   "game": "Mario Kart World",
-   "event": "mario kart world version 1 9 0 update released",
-   "msg": 545
-  },
-  {
-   "id": "19f2fe71deb7",
-   "ts": 1795575019.812107,
-   "source": "Gematsu",
-   "title": "Dinghai: The Ocean Pillar launches December 3",
-   "game": "Dinghai: The Ocean Pillar",
-   "event": "dinghai the ocean pillar launches december 3",
-   "msg": 546
-  },
   {
    "id": "59883a57b623",
    "ts": 1795578482.6009822,
@@ -7362,29 +7345,27 @@
    "game": "Llamalandia",
    "event": "llamalandia to be published by raw fury",
    "msg": 1266
+  },
+  {
+   "id": "82d9b7fcf67b",
+   "ts": 1796785125.4712067,
+   "source": "Gematsu",
+   "title": "Steampunk 2.5D Metroidvania Under the Frozen Fate announced for PC",
+   "game": "Under the Frozen Fate",
+   "event": "under the frozen fate announced for pc",
+   "msg": 1267
+  },
+  {
+   "id": "88c3d1d6725d",
+   "ts": 1796785127.204491,
+   "source": "Gematsu",
+   "title": "Action adventure Metroidvania game Xplorite launches March 18, 2027 for PS5, Xbox Series, Switch, and PC",
+   "game": "Xplorite",
+   "event": "xplorite release date announced",
+   "msg": 1268
   }
  ],
  "pending": {
-  "31f61c1a766c": {
-   "url": "https://www.gematsu.com/2026/12/zaleste-delayed-to-2027-in-japan",
-   "source": "Gematsu",
-   "title": "Zaleste delayed to 2027 in Japan",
-   "summary": "Publisher Compile Heart and developer M2 have delayed shoot ’em up Zaleste from its previously …",
-   "content": "Publisher Compile Heart and developer M2 have delayed shoot ’em up Zaleste from its previously … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Zaleste-Delay_12-02-26.jpg",
-   "ts": 1796276049.7241528,
-   "msg": 916
-  },
-  "d9e5d4b30cae": {
-   "url": "https://www.videogameschronicle.com/news/gamestop-is-selling-game-informers-entire-vault-of-nearly-15000-items-and-its-former-editor-is-angry/",
-   "source": "VGC",
-   "title": "GameStop is selling Game Informer’s entire vault of nearly 15,000 items and its former editor is angry",
-   "summary": "Bidding is currently at $100 million for the trove of games, hardware and promotional items",
-   "content": "Bidding is currently at $100 million for the trove of games, hardware and promotional items… Source",
-   "image": "https://www.videogameschronicle.com/files/2026/12/game-informer-vault.jpg",
-   "ts": 1796294098.1208947,
-   "msg": 917
-  },
   "71c8927c0b1a": {
    "url": "https://www.ign.com/articles/gta-6-players-want-more-things-to-spend-money-on-but-what-they-really-want-is-a-totally-different-game",
    "source": "IGN",
@@ -10364,7 +10345,27 @@
    "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Llamalandia_12-08-26.jpg",
    "ts": 1796781128.9930966,
    "msg": 1266
+  },
+  "82d9b7fcf67b": {
+   "url": "https://www.gematsu.com/2026/12/steampunk-2-5d-metroidvania-under-the-frozen-fate-announced-for-pc",
+   "source": "Gematsu",
+   "title": "Steampunk 2.5D Metroidvania Under the Frozen Fate announced for PC",
+   "summary": "Chilean developer Secret Mixture Studios has announced Under the Frozen Fate, a 2.5D Metroidvania set …",
+   "content": "Chilean developer Secret Mixture Studios has announced Under the Frozen Fate, a 2.5D Metroidvania set … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Under-Frozen-Fate-Ann_12-08-26.jpg",
+   "ts": 1796785125.471211,
+   "msg": 1267
+  },
+  "88c3d1d6725d": {
+   "url": "https://www.gematsu.com/2026/12/action-adventure-metroidvania-game-xplorite-launches-march-18-2027-for-ps5-xbox-series-switch-and-pc",
+   "source": "Gematsu",
+   "title": "Action adventure Metroidvania game Xplorite launches March 18, 2027 for PS5, Xbox Series, Switch, and PC",
+   "summary": "Action adventure Metroidvania game Xplorite will launch for PlayStation 5, Xbox Series, switch, and PC …",
+   "content": "Action adventure Metroidvania game Xplorite will launch for PlayStation 5, Xbox Series, switch, and PC … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Xplroite-Date_12-08-26.jpg",
+   "ts": 1796785127.204494,
+   "msg": 1268
   }
  },
- "updated_at": "2026-12-09T01:56:12Z"
+ "updated_at": "2026-12-09T03:02:43Z"
 }
