@@ -1,7 +1,6 @@
 {
  "telegram_offset": 990434161,
  "seen": {
-  "2feda3b8ec94": 1795571563.9917922,
   "558d32223e51": 1795575017.6084228,
   "19f2fe71deb7": 1795575019.3308258,
   "59883a57b623": 1795578482.0439265,
@@ -1399,18 +1398,22 @@
   "3accf6216fb4": 1796775997.5423136,
   "0e6aed7560aa": 1796776068.485262,
   "e78889a56ebf": 1796776070.5460804,
-  "e8a605109ede": 1796776070.546142
+  "e8a605109ede": 1796776070.546142,
+  "ecf4fd32f80e": 1796781109.8536167,
+  "f5361b5d55b3": 1796781109.8536167,
+  "2b6d7c6f5f96": 1796781109.8536167,
+  "36a8f34f83de": 1796781109.8536167,
+  "618cac013784": 1796781119.1287363,
+  "02c28e0c4bd0": 1796781120.8709588,
+  "19aa23deb4e4": 1796781120.8709977,
+  "ae00277d839c": 1796781125.05031,
+  "01c41032fca1": 1796781126.7549772,
+  "119fde090556": 1796781126.7550159,
+  "a68bf658f65f": 1796781128.4940503,
+  "0ad240602559": 1796781128.4952173,
+  "a11b048e828e": 1796781137.3728943
  },
  "sent": [
-  {
-   "id": "2feda3b8ec94",
-   "ts": 1795571564.3783772,
-   "source": "IGN",
-   "title": "Max Verstappen Spent 40 Hours Playing GTA 6 and Still Won the Las Vegas Grand Prix",
-   "game": "Grand Theft Auto VI",
-   "event": "max verstappen plays gta 6",
-   "msg": 544
-  },
   {
    "id": "558d32223e51",
    "ts": 1795575018.130708,
@@ -7314,59 +7317,54 @@
    "game": "Warframe",
    "event": "warframe director hardware optimization comments",
    "msg": 1261
+  },
+  {
+   "id": "618cac013784",
+   "ts": 1796781119.6708405,
+   "source": "Gematsu",
+   "title": "SOPA: Tale of the Stolen Potato coming to Switch on February 5, 2027",
+   "game": "SOPA: Tale of the Stolen Potato",
+   "event": "sopa tale of the stolen potato switch release date announced",
+   "msg": 1262
+  },
+  {
+   "id": "19aa23deb4e4",
+   "ts": 1796781123.850192,
+   "source": "Gematsu",
+   "title": "Anime-inspired beat ’em up RPG Unrivaled Under The Sun announced for PC",
+   "game": "Unrivaled Under The Sun",
+   "event": "unrivaled under the sun announced for pc",
+   "msg": 1263
+  },
+  {
+   "id": "ae00277d839c",
+   "ts": 1796781125.5548744,
+   "source": "Gematsu",
+   "title": "HYPERyuki: Snowboard Syndicate PC demo now available",
+   "game": "HYPERyuki: Snowboard Syndicate",
+   "event": "hyperyuki snowboard syndicate pc demo available",
+   "msg": 1264
+  },
+  {
+   "id": "119fde090556",
+   "ts": 1796781127.2939324,
+   "source": "Gematsu",
+   "title": "Storyteller: Special Edition coming to PS5, Xbox Series, and Switch 2 on January 20, 2027",
+   "game": "Storyteller",
+   "event": "storyteller special edition ps5 xbox series switch 2 release date",
+   "msg": 1265
+  },
+  {
+   "id": "0ad240602559",
+   "ts": 1796781128.9930935,
+   "source": "Gematsu",
+   "title": "Llamalandia to be published by Raw Fury for PS5, Xbox Series, Switch 2, and PC",
+   "game": "Llamalandia",
+   "event": "llamalandia to be published by raw fury",
+   "msg": 1266
   }
  ],
  "pending": {
-  "571bf84c3e44": {
-   "url": "https://www.videogameschronicle.com/guide/gta-6-janjaks-garage-safe-code/",
-   "source": "VGC",
-   "title": "GTA 6 Janjak’s Garage safe code: How to find and open the safe",
-   "summary": "Open the Janjak's Garage safe with this guide",
-   "content": "Open the Janjak's Garage safe with this guide… Source",
-   "image": "https://www.videogameschronicle.com/files/2026/12/gta-6-janjaks-garage-safe-code-1.jpg",
-   "ts": 1796267533.4673345,
-   "msg": 911
-  },
-  "f87a6fbb8d03": {
-   "url": "https://www.videogameschronicle.com/guide/gta-6-nova-auto-junkyard-safe-code/",
-   "source": "VGC",
-   "title": "GTA 6 Nova Auto Junkyard safe code: How to find and open the safe",
-   "summary": "Open the Nova Auto Junkyard safe with this guide",
-   "content": "Open the Nova Auto Junkyard safe with this guide… Source",
-   "image": "https://www.videogameschronicle.com/files/2026/12/gta-6-nova-auto-junkyard-safe-code-1.jpg",
-   "ts": 1796267534.991371,
-   "msg": 912
-  },
-  "361ad7de3ba7": {
-   "url": "https://www.polygon.com/powerwash-simulator-2-cozy-games-no-farming-combat/",
-   "source": "Polygon",
-   "title": "PowerWash Simulator 2 Deserves a Place in the Cozy Gaming Hall of Fame",
-   "summary": "PowerWash Simulator 2 skips farming, combat, and big drama, and still ranks among the coziest games around",
-   "content": "A text message buzzes while you're halfway up the scaffolding. Your cats — Ulysses, Bubbles, and Squeak — nap on the seats below. You can hear them purring. You ignore the text and turn back to your work: Foam slides down the wall in a thick white sheet, the hose rinses it away in one satisfying pass, and the muck on the roof gives way to individual leaves while water beads and streams across every surface. You hear a faint ding . You’ve scrubbed another patch clean, and unearthed a new small clue about the cute but dusty town of Muckingham. There’s much to consider. But equally importantly, there’s more grime to attack. Back to work you go, as the hours pleasantly slip on by.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/10/powerwash-simulator-2-dirty-dj-booth.png",
-   "ts": 1796267537.2810438,
-   "msg": 913
-  },
-  "f1960f423d09": {
-   "url": "https://www.gematsu.com/2026/12/funghi-days-launches-april-22-2027-for-switch-2",
-   "source": "Gematsu",
-   "title": "Funghi Days launches April 22, 2027 for Switch 2",
-   "summary": "Funghi Days, the newly announced console game celebrating the 15th anniversary of the Nameko / …",
-   "content": "Funghi Days, the newly announced console game celebrating the 15th anniversary of the Nameko / Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Funghi-Days-Date_12-02-26.jpg",
-   "ts": 1796267538.872339,
-   "msg": 914
-  },
-  "7d77beb0e8aa": {
-   "url": "https://www.gematsu.com/2026/12/kuro-games-announces-multiplayer-action-game-burn-nor-blaze",
-   "source": "Gematsu",
-   "title": "Kuro Games announces multiplayer action game Burn Nor Blaze",
-   "summary": "Wuthering Waves developer Kuro Games has announced Burn Nor Blaze, its first internally developed multiplayer …",
-   "content": "Wuthering Waves developer Kuro Games has announced Burn Nor Blaze, its first internally developed multiplayer … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Burn-Nor-Blaze-Ann_12-02-26.jpg",
-   "ts": 1796267540.402783,
-   "msg": 915
-  },
   "31f61c1a766c": {
    "url": "https://www.gematsu.com/2026/12/zaleste-delayed-to-2027-in-japan",
    "source": "Gematsu",
@@ -10316,7 +10314,57 @@
    "image": "https://cdn.mos.cms.futurecdn.net/nxYXfgLqXRTg86fQX7u4Qm-1920-80.jpg",
    "ts": 1796776070.8935413,
    "msg": 1261
+  },
+  "618cac013784": {
+   "url": "https://www.gematsu.com/2026/12/sopa-tale-of-the-stolen-potato-coming-to-switch-on-february-5-2027",
+   "source": "Gematsu",
+   "title": "SOPA: Tale of the Stolen Potato coming to Switch on February 5, 2027",
+   "summary": "Publisher PM Studios and developer StudioBando will release emotional narrative adventure game SOPA: Tale of …",
+   "content": "Publisher PM Studios and developer StudioBando will release emotional narrative adventure game SOPA: Tale of … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/SOPA-Switch_12-08-26.jpg",
+   "ts": 1796781119.6708453,
+   "msg": 1262
+  },
+  "19aa23deb4e4": {
+   "url": "https://www.gematsu.com/2026/12/anime-inspired-beat-em-up-rpg-unrivaled-under-the-sun-announced-for-pc",
+   "source": "Gematsu",
+   "title": "Anime-inspired beat ’em up RPG Unrivaled Under The Sun announced for PC",
+   "summary": "Brazilian studio Ragdoll Frog has announced Unrivaled Under The Sun, a beat ’em up RPG …",
+   "content": "Brazilian studio Ragdoll Frog has announced Unrivaled Under The Sun, a beat ’em up RPG … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Unrivaled-Under-The-Sun_2026_12-08-26_024.jpg",
+   "ts": 1796781123.8501976,
+   "msg": 1263
+  },
+  "ae00277d839c": {
+   "url": "https://www.gematsu.com/2026/12/hyperyuki-snowboard-syndicate-pc-demo-now-available",
+   "source": "Gematsu",
+   "title": "HYPERyuki: Snowboard Syndicate PC demo now available",
+   "summary": "A demo for Y2K-style extreme snowboarding game HYPERyuki: Snowboard Syndicate is now available for PC …",
+   "content": "A demo for Y2K-style extreme snowboarding game HYPERyuki: Snowboard Syndicate is now available for PC … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/HyperYuki-Demo_12-05-26.jpeg",
+   "ts": 1796781125.554878,
+   "msg": 1264
+  },
+  "119fde090556": {
+   "url": "https://www.gematsu.com/2026/12/storyteller-special-edition-coming-to-ps5-xbox-series-and-switch-2-on-january-20-2027",
+   "source": "Gematsu",
+   "title": "Storyteller: Special Edition coming to PS5, Xbox Series, and Switch 2 on January 20, 2027",
+   "summary": "Publisher Annapurna Interactive and developer Daniel Benmergui will release Storyteller: Special Edition for PlayStation 5, …",
+   "content": "Publisher Annapurna Interactive and developer Daniel Benmergui will release Storyteller: Special Edition for PlayStation 5… Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Storyteller-Specail-Edition_12-08-26.jpg",
+   "ts": 1796781127.2939358,
+   "msg": 1265
+  },
+  "0ad240602559": {
+   "url": "https://www.gematsu.com/2026/12/llamalandia-to-be-published-by-raw-fury-for-ps5-xbox-series-switch-2-and-pc",
+   "source": "Gematsu",
+   "title": "Llamalandia to be published by Raw Fury for PS5, Xbox Series, Switch 2, and PC",
+   "summary": "Llamalandia, the single-player and cooperative cozy adventure game developed by Paramo Games, will be published …",
+   "content": "Llamalandia, the single-player and cooperative cozy adventure game developed by Paramo Games, will be published … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Llamalandia_12-08-26.jpg",
+   "ts": 1796781128.9930966,
+   "msg": 1266
   }
  },
- "updated_at": "2026-12-09T00:31:46Z"
+ "updated_at": "2026-12-09T01:56:12Z"
 }
