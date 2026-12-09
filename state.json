@@ -1,11 +1,6 @@
 {
  "telegram_offset": 990434161,
  "seen": {
-  "2294bc703c91": 1795603395.1344028,
-  "655fc1b33947": 1795603395.1344028,
-  "2783dbe2f4b3": 1795603400.1837792,
-  "21b92a81ea4b": 1795603401.7916944,
-  "29a0cf603089": 1795603403.4108164,
   "b1e59dcbb4e8": 1795606916.6221478,
   "d85018864848": 1795606936.779356,
   "7203a3334f4d": 1795606938.420796,
@@ -1413,27 +1408,27 @@
   "bf3c49dc1dfe": 1796809556.031032,
   "9cac875cf1b8": 1796809556.031037,
   "4a4fd445bb8b": 1796809557.7369487,
-  "05c57be272f5": 1796809559.3389895
+  "05c57be272f5": 1796809559.3389895,
+  "e48a4ed9c53d": 1796815652.1066442,
+  "3433694abff6": 1796815652.1066442,
+  "8261e73164bb": 1796815652.1066442,
+  "0bfe133f68e9": 1796815652.1066442,
+  "da7d32219f7d": 1796815652.1066442,
+  "17209ff9f3de": 1796815652.1066442,
+  "45dcf33bf90c": 1796815652.1066442,
+  "8667d09a443f": 1796815697.1898906,
+  "e7b6b23c554a": 1796815697.1899273,
+  "e9d274c94acd": 1796815709.71771,
+  "ff4c156e7f95": 1796815711.487755,
+  "b5a04e64b10c": 1796815713.3724043,
+  "ff3bb8911138": 1796815715.2042918,
+  "5a1f9d4ea3af": 1796815715.2043538,
+  "d40f59bc3aaa": 1796815716.936848,
+  "a5ed05bccbee": 1796815755.1998377,
+  "5085c432135d": 1796815756.9981794,
+  "ebe8f834683d": 1796815760.640991
  },
  "sent": [
-  {
-   "id": "2783dbe2f4b3",
-   "ts": 1795603400.5915716,
-   "source": "Gematsu",
-   "title": "Romancing SaGa 3: Destinies United details more traveling companions, business minigames, Zwei Tournament, and battle elements",
-   "game": "Romancing SaGa 3: Destinies United",
-   "event": "romancing saga 3 destinies united details shared",
-   "msg": 551
-  },
-  {
-   "id": "21b92a81ea4b",
-   "ts": 1795603402.2107263,
-   "source": "Eurogamer",
-   "title": "Promising action-RPG, Showa American Story, has been delayed into late 2027 in order to feel \"cohesive, responsive and complete\" at launch",
-   "game": "Showa American Story",
-   "event": "showa american story delayed to 2027",
-   "msg": 552
-  },
   {
    "id": "d85018864848",
    "ts": 1795606937.220672,
@@ -7355,99 +7350,90 @@
    "game": "",
    "event": "sony physical playstation discs deadline",
    "msg": 1271
+  },
+  {
+   "id": "e7b6b23c554a",
+   "ts": 1796815708.51759,
+   "source": "Insider Gaming",
+   "title": "Kicks Transfers from Mandatory, Set to Join Team Liquid",
+   "game": "Valorant",
+   "event": "kicks transfers to team liquid valorant roster",
+   "msg": 1272
+  },
+  {
+   "id": "e9d274c94acd",
+   "ts": 1796815710.2876244,
+   "source": "Polygon",
+   "title": "The Witcher 4 Appears on Storefronts, Teasing a Big The Game Awards Announcement",
+   "game": "The Witcher 4",
+   "event": "the witcher 4 listed on xbox store before tga",
+   "msg": 1273
+  },
+  {
+   "id": "ff4c156e7f95",
+   "ts": 1796815712.1722906,
+   "source": "Polygon",
+   "title": "GTA 6 and 007 First Light Are Among the BAFTA 2027 Games Awards Finalists",
+   "game": "",
+   "event": "gta 6 and 007 first light bafta games awards finalists",
+   "msg": 1274
+  },
+  {
+   "id": "b5a04e64b10c",
+   "ts": 1796815714.0041633,
+   "source": "Insider Gaming",
+   "title": "EXCLUSIVE: Injustice 3 Story Synopsis Reveals First Game Details",
+   "game": "Injustice 3",
+   "event": "injustice 3 story synopsis details leaked",
+   "msg": 1275
+  },
+  {
+   "id": "5a1f9d4ea3af",
+   "ts": 1796815715.736723,
+   "source": "Eurogamer",
+   "title": "New report seemingly reveals Nintendo has been using \"NDSR\" on the Switch 2, upscaling tech similar to PlayStation 5's remarkable \"PSSR\"",
+   "game": "",
+   "event": "nintendo switch 2 ndsr upscaling technology reported",
+   "msg": 1276
+  },
+  {
+   "id": "d40f59bc3aaa",
+   "ts": 1796815717.6064317,
+   "source": "Insider Gaming",
+   "title": "Build a Rocket Boy Creditors Approve Plans to Pursue $200 Million Litigation Against YouTuber",
+   "game": "",
+   "event": "build a rocket boy creditors approve litigation against youtuber",
+   "msg": 1277
+  },
+  {
+   "id": "a5ed05bccbee",
+   "ts": 1796815755.7980626,
+   "source": "VGC",
+   "title": "After Meta laid off most of its staff, Batman Arkham Shadow studio Camouflaj is now indie and releasing Lumines Arise VR",
+   "game": "Lumines Arise VR",
+   "event": "camouflaj goes indie releases lumines arise vr",
+   "msg": 1278
+  },
+  {
+   "id": "5085c432135d",
+   "ts": 1796815759.4408329,
+   "source": "GamesRadar",
+   "title": "Saudi Arabian PIF reportedly looking to merge EA with own Savvy Games Group after $55 billion buyout",
+   "game": "",
+   "event": "saudi pif reportedly planning ea merger with savvy",
+   "msg": 1279
+  },
+  {
+   "id": "ebe8f834683d",
+   "ts": 1796815761.2249815,
+   "source": "PC Gamer",
+   "title": "'You thought you were just playing Solitaire': Ex-Microsoft engineer Dave Plummer explains how Windows games weren't just for fun but had real purpose",
+   "game": "Solitaire",
+   "event": "ex microsoft engineer explains purpose of windows games",
+   "msg": 1280
   }
  ],
  "pending": {
-  "ce184e5bb2ab": {
-   "url": "https://www.gematsu.com/2026/12/fate-extra-record-characters-trailer-leo-faction",
-   "source": "Gematsu",
-   "title": "Fate/EXTRA Record characters trailer – Leo Faction",
-   "summary": "Publisher Aniplex and developers Meteorise and TYPE-MOON have released a new trailer for Fate/EXTRA Record, …",
-   "content": "Publisher Aniplex and developers Meteorise and TYPE-MOON have released a new trailer for Fate/EXTRA Record… Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Fate-Extra-PV_12-03-26.jpg",
-   "ts": 1796302554.5810604,
-   "msg": 921
-  },
-  "699364265d07": {
-   "url": "https://www.ign.com/articles/new-call-of-duty-map-is-single-hallway",
-   "source": "IGN",
-   "title": "New Call of Duty: Modern Warfare 4 Map is Just a Single Hallway of Quick-Scope Death",
-   "summary": "Modern Warfare 4 gets two of the smallest maps in Call of Duty history this week, both of which make Nuketown look roomy.",
-   "content": "Modern Warfare 4 gets two of the smallest maps in Call of Duty history this week, both of which make Nuketown look roomy. First up is Hallway, available on December 4 in Multiplayer. It is exactly what it sounds like. The map sees teams fight for control over a single hotel hallway. It’s a straight line with a single tuck-in around the midpoint of the map — whoever controls that mid-point controls the match. Players who grab the midpoint can also use a button to call in a Wheelson. It’s a long press, but it makes up for the fact your airborne killstreaks likely wouldn’t do much here. The map is live now via the private match function, so players have been sharing clips ahead of it going live officially tomorrow. Here’s one such clip: so this is the new Hallway map.. what are we even doing at this point https://t.co/6yVksffdRO — SoaR Zelta (@SoaRZelta) December 2, 2026 “Dope. I f***ing love ridiculous maps like this! Stoked to check it out tonight!! MW4 needs more maps like shipment,” said one excited fan . “At this rate the next map is gonna be a walk-in closet with a 24/7 playlist,” said another . “They added the meme. At first it was the subway map but now they fully did the hallway,” posted another . Hallway isn't the only new tiny map being added to Modern Warfare 4 as part of the Season One Reloaded Update on December 4. Stairway, like Hallway, is exactly what it sounds like, but there's a bit more to it. There are seven floors and two lifts: on one side you can rappel from the bottom all the way to the top, on the other side from the fourth floor to the seventh. There are a bunch of riot shields on the ground floor, a clear nod to The Raid that will let teams of players slowly make their way up the steps from behind relative safety. Modern Warfare 4 has added the 2 SMALLEST MAPS in COD History, literally a Hallway and a Stairway... 😭😭 That's it, that's the maps. https://t.co/7ECqLXjEoD — DETONATED (@DETONATEDcom) December 2, 2026 According to a new report, Call of Duty saw an over 40% drop in players following GTA 6's release. Whether Hallway is enough to bring them back remains to be seen. The Season One Reloaded update also sees the return of Specialist mode, new DMZ Events and PvE deployment options, new playlists in Call of Duty: Warzone, and more.",
-   "image": "https://assets-prd.ignimgs.com/2026/12/03/hallway-1796296042017.jpg",
-   "ts": 1796302556.279802,
-   "msg": 922
-  },
-  "d2cf64f84cbe": {
-   "url": "https://www.videogameschronicle.com/news/83-of-steam-games-released-last-month-failed-to-hit-10-concurrent-players-analysis-finds/",
-   "source": "VGC",
-   "title": "83% of Steam games released last month failed to hit 10 concurrent players, analysis finds",
-   "summary": "Report suggests 'slop' games aren't taking away sales, but they are \"sucking up a lot of oxygen\"",
-   "content": "Report suggests 'slop' games aren't taking away sales, but they are \"sucking up a lot of oxygen\" Source",
-   "image": "https://www.videogameschronicle.com/files/2021/01/Steam-a.jpg",
-   "ts": 1796302557.961306,
-   "msg": 923
-  },
-  "c013e0126b4a": {
-   "url": "https://www.eurogamer.net/rockstar-union-vote-gta-6-bonuses-iwgb",
-   "source": "Eurogamer",
-   "title": "Rockstar employees reportedly \"spooked\" by fears their GTA 6 bonuses could be impacted by voting to recognise union",
-   "summary": "A new investigation into the failed vote for union recognition at Rockstar Games has discovered that staff were \"spooked\" from supporting the union by suggestions their Grand Theft Auto 6 -related bonuses would be in jeopardy if they did. Read more",
-   "content": "",
-   "image": "https://assetsio.gnwcdn.com/rockstar-union-gta-6.webp?width=690&quality=85&format=jpg&auto=webp",
-   "ts": 1796302559.6508155,
-   "msg": 924
-  },
-  "4301fc570448": {
-   "url": "https://www.eurogamer.net/xbox-achievement-stacking-gamerscore-changes-microsoft",
-   "source": "Eurogamer",
-   "title": "Xbox cracks down on Achievement stacking, implementing changes to prevent duplicated shovelware games being used to boost Gamerscore",
-   "summary": "\"Achievement stacking\" is a term that means unlocking the same Achievements in the same game, multiple times across different Xbox platforms. It's an easily exploitable way to inflate an Achievement tally or Gamerscore. But Microsoft is doing something about it. Read more",
-   "content": "",
-   "image": "https://assetsio.gnwcdn.com/XBOX-SITE_ChXumiv.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "ts": 1796302772.977184,
-   "msg": 925
-  },
-  "ffb09a3cce44": {
-   "url": "https://www.eurogamer.net/gta-6-love-and-destruction-captivating-dynamic-at-heart",
-   "source": "Eurogamer",
-   "title": "Love and destruction in Vice City: the captivating dynamic at the heart of GTA 6",
-   "summary": "GTA is legendary for enabling players to indulge in spectacular destruction. In Grand Theft Auto 6 , however, that famous sense of destruction has a counterpart - an equally mighty form of creation - and it's a match that only makes it better. While the familiar implements of destruction are easy to unleash, instantaneous, and flamboyant, the heavy artillery of creation is quite the opposite: annoyingly incremental, mundane, and sometimes tedious. But as we come to find out, it's also extremely powerful. Read more",
-   "content": "",
-   "image": "https://assetsio.gnwcdn.com/gta-hug-header.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "ts": 1796302774.6598945,
-   "msg": 926
-  },
-  "d7a54a5445f3": {
-   "url": "https://www.videogameschronicle.com/news/gta-6-tops-japans-physical-charts-for-the-second-week-in-a-row-as-switch-2-replaces-ps5-in-the-hardware-chart/",
-   "source": "VGC",
-   "title": "GTA 6 tops Japan’s physical charts for the second week in a row, as Switch 2 replaces PS5 in the hardware chart",
-   "summary": "Rockstar's game has sold nearly physical 250,000 copies in Japan",
-   "content": "Rockstar's game has sold nearly physical 250,000… Source",
-   "image": "https://www.videogameschronicle.com/files/2026/11/gta-grand-theft-auto-6-pic09.jpg",
-   "ts": 1796310947.1259673,
-   "msg": 927
-  },
-  "10d6440ba1f2": {
-   "url": "https://www.gematsu.com/2026/12/sea-of-solitude-the-directors-cut-coming-to-ps5-xbox-series-and-pc-in-spring-2027",
-   "source": "Gematsu",
-   "title": "Sea of Solitude: The Director’s Cut coming to PS5, Xbox Series, and PC in spring 2027",
-   "summary": "Publisher PQube and developer Jo-Mei will release adventure game Sea of Solitude: The Director’s Cut …",
-   "content": "Publisher PQube and developer Jo-Mei will release adventure game Sea of Solitude: The Director’s Cut … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Sea-Solitude-DC-Ann_12-03-26.jpg",
-   "ts": 1796310948.902979,
-   "msg": 928
-  },
-  "86691e30c5d3": {
-   "url": "https://www.gematsu.com/2026/12/broken-sword-the-smoking-mirror-reforged-launches-january-21-2027",
-   "source": "Gematsu",
-   "title": "Broken Sword: The Smoking Mirror – Reforged launches January 21, 2027",
-   "summary": "Point-and-click adventure game remaster Broken Sword: The Smoking Mirror – Reforged will launch for PlayStation …",
-   "content": "Point-and-click adventure game remaster Broken Sword: The Smoking Mirror – Reforged will launch for PlayStation … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Broken-Sword-The-Smoking-Mirror-Reforged_2026_12-03-26_019.jpg",
-   "ts": 1796310953.431503,
-   "msg": 929
-  },
   "debd4b672dc6": {
    "url": "https://www.gematsu.com/2026/12/stranger-than-heaven-act-3-minami-story-trailer",
    "source": "Gematsu",
@@ -10357,7 +10343,97 @@
    "image": "https://assetsio.gnwcdn.com/sony-ps5-discs.jpg?width=690&quality=85&format=jpg&auto=webp",
    "ts": 1796809558.1389074,
    "msg": 1271
+  },
+  "e7b6b23c554a": {
+   "url": "https://insider-gaming.com/kicks-transfers-from-mandatory-set-to-join-team-liquid/",
+   "source": "Insider Gaming",
+   "title": "Kicks Transfers from Mandatory, Set to Join Team Liquid",
+   "summary": "Kimmie 'Kicks' Laasner has departed Mandatory only days after qualifying for VCT 2027 EMEA Kickoff with the roster. The post Kicks Transfers from Mandatory, Set to Join Team Liquid appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1796815708.5175948,
+   "msg": 1272
+  },
+  "e9d274c94acd": {
+   "url": "https://www.polygon.com/the-witcher-4-xbox-store-listing/",
+   "source": "Polygon",
+   "title": "The Witcher 4 Appears on Storefronts, Teasing a Big The Game Awards Announcement",
+   "summary": "Microsoft briefly added The Witcher 4 to the Xbox Store, likely by mistake, hyping up fans for The Game Awards.",
+   "content": "It has been over a decade since the launch of The Witcher 3 . Although developer CD Projekt Red has done a great job of keeping fans busy since then — with expansion packs and a full-blown remaster — some players are ready to move on to the next entry in the series, The Witcher 4 .",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/the-witcher-4-ciri.jpg",
+   "ts": 1796815710.2876294,
+   "msg": 1273
+  },
+  "ff4c156e7f95": {
+   "url": "https://www.polygon.com/bafta-2027-game-awards-finalists/",
+   "source": "Polygon",
+   "title": "GTA 6 and 007 First Light Are Among the BAFTA 2027 Games Awards Finalists",
+   "summary": "The 2027 BAFTA Games Awards longlist sees GTA 6 and 007 First Light appear in its major categories",
+   "content": "Grand Theft Auto 6 is dominating the pop culture landscape this year, and will almost certainly feature heavily in The Game Awards , which will take place on Thursday, Dec. 10. Looking further ahead, though, we have the 2027 BAFTA Games Awards, which will be held next April. The British Academy of Film and Television Arts has now published the longlist for next year's event — and GTA 6 appears in 11 of the 17 categories. The final nominations list is scheduled for announcement on March 11, 2027.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/jason_and_lucia_15-1.jpg",
+   "ts": 1796815712.1722944,
+   "msg": 1274
+  },
+  "b5a04e64b10c": {
+   "url": "https://insider-gaming.com/exclusive-injustice-3-story-synopsis-reveals-first-game-details/",
+   "source": "Insider Gaming",
+   "title": "EXCLUSIVE: Injustice 3 Story Synopsis Reveals First Game Details",
+   "summary": "Alongside the first Injustice 3 screenshots, we have the first details on the game's story and the direction the new sequel is headed. The post EXCLUSIVE: Injustice 3 Story Synopsis Reveals First Game Details appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1796815714.0041666,
+   "msg": 1275
+  },
+  "5a1f9d4ea3af": {
+   "url": "https://www.eurogamer.net/nintendo-switch-2-ndsr-tech-revealed-games-list",
+   "source": "Eurogamer",
+   "title": "New report seemingly reveals Nintendo has been using \"NDSR\" on the Switch 2, upscaling tech similar to PlayStation 5's remarkable \"PSSR\"",
+   "summary": "It looks like the Nintendo Switch 2 has been using some dedicated upscaling tech to make the games you play look and feel better. According to a new report from software developer and Nintendo dataminer 'OatmealDome', the as-yet-unannounced tech is a \"neural network-based spatial upscaler\" that has been purpose-built for Switch 2, and is part of the reason games like The Legend of Zelda: Ocarina of Time remake and Donkey Kong Bananza look and perform so well. Read more",
+   "content": "",
+   "image": "https://assetsio.gnwcdn.com/Sheik-ocarina-switch-2.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "ts": 1796815715.7367268,
+   "msg": 1276
+  },
+  "d40f59bc3aaa": {
+   "url": "https://insider-gaming.com/build-a-rocket-boy-creditors/",
+   "source": "Insider Gaming",
+   "title": "Build a Rocket Boy Creditors Approve Plans to Pursue $200 Million Litigation Against YouTuber",
+   "summary": "Build a Rocket Boy's creditors have approved its administrators' plan to continue pursuing litigation reportedly valued at nearly $200 million in an effort to repay its creditors. The post Build a Rocket Boy Creditors Approve Plans to Pursue $200 Million Litigation Against YouTuber appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1796815717.6064363,
+   "msg": 1277
+  },
+  "a5ed05bccbee": {
+   "url": "https://www.videogameschronicle.com/news/after-meta-laid-off-most-of-its-staff-batman-arkham-shadow-studio-camouflaj-is-now-indie-and-releasing-lumines-arise-vr/",
+   "source": "VGC",
+   "title": "After Meta laid off most of its staff, Batman Arkham Shadow studio Camouflaj is now indie and releasing Lumines Arise VR",
+   "summary": "The Quest 3 version of the puzzle game is out next week",
+   "content": "The Quest 3 version of the puzzle game is out next week… Source",
+   "image": "https://www.videogameschronicle.com/files/2026/12/lumines-arise.jpg",
+   "ts": 1796815755.798067,
+   "msg": 1278
+  },
+  "5085c432135d": {
+   "url": "https://www.gamesradar.com/games/saudi-arabian-pif-reportedly-looking-to-merge-ea-with-its-own-savvy-games-group-following-usd55-billion-buyout/",
+   "source": "GamesRadar",
+   "title": "Saudi Arabian PIF reportedly looking to merge EA with own Savvy Games Group after $55 billion buyout",
+   "summary": "Just 1 month after supposedly eyeing Unity deal",
+   "content": "<p><br></p> With the $55 billion deal seeing EA go private under Saudi Arabia's Public Investment Fund, Silver Lake, and Jared Kushner's Affinity Partners well behind us now, the PIF is reportedly looking to merge the FIFA and Sims studio with Savvy Games Group. In case you're out of the loop, Savvy Games is actually the Saudi Arabian PIF's own company – a company founded some five years ago to oversee video game development, publishing, investment, and, yes, Esports. News of the PIF combining EA with Savvy Games comes from the Financial Times , which cites anonymous \"people familiar with the matter\" as a source. And, as per its report, the PIF is already nearing a closure on the deal to merge the two. This deal, should it happen, would apparently see EA's ownership transferred to the PIF's Savvy Games Group sometime in the coming weeks. The then-combined company would fall under the leadership of Andrew Wilson, current CEO of EA, who'd maintain his role. No financial decisions have gone ahead in regards to the deal, however, as the Financial Times notes its sources emphasized, and such merger requires official regulatory clearance. It's eye-catching news nonetheless, to say the least, especially as it comes just a month after reports of the PIF considering a Unity buyout (a potential deal that Silver Lake was also supposedly interested in, much like the initial $55 billion EA buyout itself). Talks on that end have seemingly cooled with nothing more recent springing into the limelight, but it's interesting regardless – particularly now with the possible Savvy Games deal underway. As for how this could affect EA, it's difficult to say. Various concerns hit the web when the PIF and its accompanying firms acquired the company, and these have only grown stronger with the publisher facing backlash following the closure of BioWare and cancellation of Mass Effect 5 this year. There's no telling what direction the company might take in the future – or whether the merger itself will go through at all. EA co-founder says \"the game that excites me the most right now is probably ChatGPT.\"",
+   "image": "https://cdn.mos.cms.futurecdn.net/TJJ57heUnzck2jmpPYq8Fj-1920-80.jpg",
+   "ts": 1796815759.4408355,
+   "msg": 1279
+  },
+  "ebe8f834683d": {
+   "url": "https://www.pcgamer.com/software/windows/you-thought-you-were-just-playing-solitaire-ex-microsoft-engineer-dave-plummer-explains-how-windows-games-werent-just-for-fun-but-had-real-purpose/",
+   "source": "PC Gamer",
+   "title": "'You thought you were just playing Solitaire': Ex-Microsoft engineer Dave Plummer explains how Windows games weren't just for fun but had real purpose",
+   "summary": "I don't know about you, but I want the full list.",
+   "content": "<p>Jacob got his hands on a gaming PC for the first time when he was about 12 years old. He swiftly realised the local PC repair store had ripped him off with his build and vowed never to let another soul build his rig again. With this vow, Jacob the hardware junkie was born. Since then, Jacob's led a double-life as part-hardware geek, part-philosophy nerd, first working as a Hardware Writer for PCGamesN in 2020, then working towards a PhD in Philosophy for a few years while freelancing on the side for sites such as TechRadar, Pocket-lint, and yours truly, PC Gamer. Eventually, he gave up the ruthless mercenary life to join the world's #1 PC Gaming site full-time. It's definitely not an ego thing, he assures us.</p> Odd fact: Every Windows game had a PURPOSE.You thought you were just playing solitaire, while actually we were teaching you drag-drop.You thought you were just marking mines, while actually we were teaching your mom how to right-click.You thought pinball was just for fun, but it was to show Scott McNealy that Windows was realtime. You thought you were sticking your coworkers with the Queen of Spades, but Hearts was really there to show off networking in Windows for Workgroups.You thought FreeCell was just another solitaire, but it shipped with Win32s to prove 32-bit apps could run on 16-bit Windows.And so on! The games weren't just filler, they had reasons to exist! December 8, 2026 Dave Plummer is a seemingly endless well of interesting and nostalgic Windows trivia. The ex-Microsoft engineer who is best known for making the original Task Manager and Pinball has revealed all kinds of Windows-related eyebrow-raisers in the past, so how about one more? Or, rather, a few more, because this one covers a bunch of old Windows games. According to Plummer, explaining on X , \"Every Windows game had a PURPOSE.\" He gives a few examples: \"You thought you were just playing Solitaire, while actually we were teaching you drag-drop. You thought you were just marking mines, while actually we were teaching your mom how to right-click. You thought pinball was just for fun, but it was to show Scott McNealy that Windows was real-time. You thought you were sticking your coworkers with the Queen of Spades, but Hearts was really there to show off networking in Windows for Workgroups. You thought FreeCell was just another solitaire, but it shipped with Win32s to prove 32-bit apps could run on 16-bit Windows.\" Some of this might seem silly to us, today, such as the thought of having to learn to drag-drop or right-click. But if you think about it, before people were used to using home computers, it wouldn't have been obvious that you could hold click to drag things or that right-clicking could be useful. The other ones are even less obvious, of course, and much cooler to my eyes and ears. It makes sense, though—making a simple but fun game to demonstrate some new Windows capabilities. And once the game is made, why remove them from the OS? It seems there are more examples, too, as Plummer says, \"And so on!\" I don't know about you, but I'd be very interested in hearing a full list. Just how much else of old Windows versions was there only to demo different tech?",
+   "image": "https://cdn.mos.cms.futurecdn.net/jTBLUxf7yTcezSALaCPxBa-1920-80.jpg",
+   "ts": 1796815761.2249863,
+   "msg": 1280
   }
  },
- "updated_at": "2026-12-09T09:49:54Z"
+ "updated_at": "2026-12-09T11:33:17Z"
 }
