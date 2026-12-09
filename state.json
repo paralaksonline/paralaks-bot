@@ -1,12 +1,6 @@
 {
  "telegram_offset": 990434161,
  "seen": {
-  "782cc6dc85c6": 1795642847.9114332,
-  "e614da20d17c": 1795642847.9114676,
-  "59446fc27a7b": 1795646024.937372,
-  "29aa884c0149": 1795646026.6615307,
-  "9011affd8b5a": 1795646028.417498,
-  "4e009236c5f6": 1795646030.1918259,
   "c05caf0c7bc7": 1795649223.3886757,
   "6b03a8c53ae9": 1795649223.3886757,
   "a1ad1410ab20": 1795652225.113143,
@@ -1511,45 +1505,16 @@
   "d38d41f9d860": 1796851063.780948,
   "e696339144d4": 1796851063.7810283,
   "8f162fa796a4": 1796851063.7810369,
-  "89f14b227023": 1796851065.5263374
+  "89f14b227023": 1796851065.5263374,
+  "4ba47e440428": 1796855397.9844072,
+  "6256f251f170": 1796855397.9844072,
+  "2f5822967019": 1796855545.4733534,
+  "639f6c2518c0": 1796855547.2986898,
+  "b4688922ac7d": 1796855548.9294546,
+  "2412545d750d": 1796855548.929561,
+  "c05624bcc06f": 1796855550.5548885
  },
  "sent": [
-  {
-   "id": "e614da20d17c",
-   "ts": 1795642848.448883,
-   "source": "IGN",
-   "title": "GTA 6 Doesn't Let You Replay Missions, and Rockstar Says There's a Good Reason for That",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 does not allow mission replay",
-   "msg": 605
-  },
-  {
-   "id": "59446fc27a7b",
-   "ts": 1795646025.46144,
-   "source": "IGN",
-   "title": "GTA 6 Animation Director Reveals Rockstar Made 3 Animations for Each Item Interaction",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 three animations for each item interaction",
-   "msg": 606
-  },
-  {
-   "id": "29aa884c0149",
-   "ts": 1795646027.217385,
-   "source": "Polygon",
-   "title": "All Peewees Billboard locations in GTA 6",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 all peewees billboard locations guide",
-   "msg": 607
-  },
-  {
-   "id": "9011affd8b5a",
-   "ts": 1795646028.9917107,
-   "source": "Polygon",
-   "title": "Capcom Is Officially Killing Its 'Jurassic World Meets Overwatch' Shooter",
-   "game": "Exoprimal",
-   "event": "capcom shutting down exoprimal in 2027",
-   "msg": 608
-  },
   {
    "id": "99e215e677f9",
    "ts": 1795657480.9150612,
@@ -7624,49 +7589,45 @@
    "game": "",
    "event": "tencent invests 500m in ubisoft vantage",
    "msg": 1337
+  },
+  {
+   "id": "2f5822967019",
+   "ts": 1796855546.0985436,
+   "source": "Insider Gaming",
+   "title": "Shroom and Gloom Deeper Underground Update Is Out Now",
+   "game": "Shroom and Gloom",
+   "event": "shroom and gloom deeper underground update released",
+   "msg": 1338
+  },
+  {
+   "id": "639f6c2518c0",
+   "ts": 1796855547.7293103,
+   "source": "PC Gamer",
+   "title": "Lucasfilm Games veteran Hal Barwood has died",
+   "game": "",
+   "event": "lucasfilm games veteran hal barwood passes away",
+   "msg": 1339
+  },
+  {
+   "id": "2412545d750d",
+   "ts": 1796855549.3547287,
+   "source": "Polygon",
+   "title": "All outfits and how to unlock them in Pokémon Pokopia",
+   "game": "Pokémon Pokopia",
+   "event": "pokemon pokopia outfits unlock guide",
+   "msg": 1340
+  },
+  {
+   "id": "c05624bcc06f",
+   "ts": 1796855551.6884465,
+   "source": "Steam",
+   "title": "Team Fortress 2 Update Released",
+   "game": "Team Fortress 2",
+   "event": "team fortress 2 update released",
+   "msg": 1341
   }
  ],
  "pending": {
-  "0cf851011ad7": {
-   "url": "https://www.gematsu.com/2026/12/genshin-impact-version-version-7-3-update-the-world-she-loves-launches-december-16",
-   "source": "Gematsu",
-   "title": "Genshin Impact Version version 7.3 update ‘The World She Loves’ launches December 16",
-   "summary": "The version 7.3 update for Genshin Impact, dubbed “The World She Loves,” will launch on …",
-   "content": "The version 7.3 update for Genshin Impact, dubbed “The World She Loves,” will launch on … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Genshin-Impact_2026_12-04-26_012.jpg",
-   "ts": 1796392662.112246,
-   "msg": 1010
-  },
-  "f059bda9769c": {
-   "url": "https://www.polygon.com/guns-of-eschaton-impressions/",
-   "source": "Polygon",
-   "title": "'World’s First Soulslike FPS' Misses the Mark in Nearly Every Way",
-   "summary": "Guns of Eschaton combines Soulslike genre conventions with FPS mechanics in the wild west to disappointing results.",
-   "content": "Melding the brutal difficulty, opaque storytelling, and labyrinthine level design of a Soulslike with the mechanics of a first-person shooter sounds like a winning formula on paper — video games have done nothing if not perfect shooting gameplay. However, Eschatology Entertainment’s approach to its western FPS falters with rigid mechanics that frustrate when fighting more than one enemy.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/guns-of-eschaton-key-art.png",
-   "ts": 1796396325.8148873,
-   "msg": 1011
-  },
-  "5b2e1acb3dd1": {
-   "url": "https://www.videogameschronicle.com/news/amazon-primes-six-free-games-for-december-include-warhammer-40000-space-marine/",
-   "source": "VGC",
-   "title": "Amazon Prime’s six ‘free’ games for December include Warhammer 40,000 Space Marine",
-   "summary": "Amazon Prime subscribers can claim the games to keep via its Luna service",
-   "content": "Amazon Prime subscribers can claim the games to keep via its Luna service… Source",
-   "image": "https://www.videogameschronicle.com/files/2026/12/ss_9d33a17ab1d49067fceee6ee9bdee75744e0b702.1920x1080.jpg",
-   "ts": 1796396340.0054252,
-   "msg": 1012
-  },
-  "e5214f805497": {
-   "url": "https://www.videogameschronicle.com/blog/podcast/podcast-the-game-informer-vault-belongs-in-a-museum/",
-   "source": "VGC",
-   "title": "Podcast: The Game Informer vault belongs in a museum",
-   "summary": "Plus: Kojima's next game will move you",
-   "content": "Plus: Kojima's next game will move you… Source",
-   "image": "https://www.videogameschronicle.com/files/2026/12/Pod-199-yt.jpg",
-   "ts": 1796396341.5840793,
-   "msg": 1013
-  },
   "bb139f48dbf3": {
    "url": "https://www.eurogamer.net/dressmaker-review",
    "source": "Eurogamer",
@@ -10626,7 +10587,47 @@
    "image": null,
    "ts": 1796851064.3262277,
    "msg": 1337
+  },
+  "2f5822967019": {
+   "url": "https://insider-gaming.com/shroom-and-gloom-deeper-underground-update/",
+   "source": "Insider Gaming",
+   "title": "Shroom and Gloom Deeper Underground Update Is Out Now",
+   "summary": "Shroom and Gloom's first major Early Access update, Deeper Underground, is live on Steam, adding a new character, quests, cards, and enemies. The post Shroom and Gloom Deeper Underground Update Is Out Now appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1796855546.0985518,
+   "msg": 1338
+  },
+  "639f6c2518c0": {
+   "url": "https://www.pcgamer.com/games/lucasfilm-games-veteran-hal-barwood-has-died/",
+   "source": "PC Gamer",
+   "title": "Lucasfilm Games veteran Hal Barwood has died",
+   "summary": "After helping George Lucas launch his film career, Barwood made the move to Lucasfilm Games where he headed up Indiana Jones and the Fate of Atlantis.",
+   "content": "null Hal Barwood, who worked as a writer, director, and producer on Hollywood films before moving into the videogame industry as a part of LucasArts, has died. Barwood's death was announced on Facebook (via Game Developer ) by his daughter-in-law Erin, who said \"he was a brilliant creator, a fierce father and friend and not to mention involved in a lot of cool movies, video games and books.\" \"Above all he was one of the most honorable humans I ever had the pleasure of meeting one day when he pulled up on the street in his little red convertible,\" she wrote. \"Here’s to you, Hal/ Dad.\" A report by the International House of Mojo says Barwood was friends with Star Wars director George Lucas and contributed animation to Lucas' debut film THX-1138. He went on to write films including Corvette Summer and Dragonslayer , which he also produced, and made an uncredited writing contribution to Steven Spielberg's Close Encounters of the Third Kind. In the early 1990s Barwood made the move to videogames at Lucasfilm Games. He was the project lead on the Indiana Jones games Fate of Atlantis, Desktop Adventures, and Infernal Machine, and served as the video director on games including Star Wars: Rebel Assault 2. He also amassed an array of \"thanks\" from games including the original Star Wars: Rebel Assault, The Dig, Curse of Monkey Island, and Outlaws, as well as a few very specific other credits : Monkey Island 2: LeChuck's Revenge: (Image credit: Lucasfilm Games) Maniac Mansion: Day of the Tentacle: (Image credit: Lucasfilm Games) Full Throttle: (Image credit: Lucasfilm Games) \"Very sad to hear about the passing of the great Hal Barwood,\" Double Fine Productions head Tim Schafer, himself a storied Lucasfilm veteran, wrote on Bluesky . \"Hal was a super smart and inspirational mentor to many of us when we were young Scummlets. Learned so much from him about writing, movies, and plastic disc guns. Goodbye to a great guy!\" Also, I have to point out that with “Indiana Jones and his Desktop Adventures,” Hal basically invented mobile games a decade before they happened. — @timoflegend.bsky.social ( @timoflegend.bsky.social.bsky.social ) 2026-12-09T21:52:11.699Z The IHoM report says Barwood was 86. 2026 games : All the upcoming games Best PC games : Our all-time favorites Free PC games : Freebie fest Best FPS games : Finest gunplay Best RPGs : Grand adventures Best co-op games : Better together",
+   "image": "https://cdn.mos.cms.futurecdn.net/VctWDwbJ9ehEkkpJCx72gH-1920-80.jpg",
+   "ts": 1796855547.7293146,
+   "msg": 1339
+  },
+  "2412545d750d": {
+   "url": "https://www.polygon.com/pokemon-pokopia-outfits-cosmetics-hair-unlock-locations/",
+   "source": "Polygon",
+   "title": "All outfits and how to unlock them in Pokémon Pokopia",
+   "summary": "If you want to fancy up your Ditto in Pokopia, here's where you can find the outfits and hairstyles around the island.",
+   "content": "If you want to customize your Ditto in Pokémon Pokopia , you can find outfits and hairstyles around the deserted island to swap in to. Lots of these outfits will look familiar, as they're based off of gym leaders and trainers from previous games.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/obs64_2026-12-09_16-36-24.jpg",
+   "ts": 1796855549.3547328,
+   "msg": 1340
+  },
+  "c05624bcc06f": {
+   "url": "https://store.steampowered.com/news/298269/",
+   "source": "Steam",
+   "title": "Team Fortress 2 Update Released",
+   "summary": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include: Fixed PDA and Sapper Festivizer models not drawing in the loadout screen (community fix from Piogre) Fixed not being able to throw a Festivized Flying Guillotine Fixed missing Pyro sounds for Taunt: No Sweat! Fixed sound timing issue for Heavy's Taunt: No Sweat! Updated the Knight's Oath to fix clipping problems Updated the Permafrost Parka to fix clipping problems",
+   "content": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include: Fixed PDA and Sapper Festivizer models not drawing in the loadout screen (community fix from Piogre) Fixed not being able to throw a Festivized Flying Guillotine Fixed missing Pyro sounds for Taunt: No Sweat! Fixed sound timing issue for Heavy's Taunt: No Sweat! Updated the Knight's Oath to fix clipping problems Updated the Permafrost Parka to fix clipping problems",
+   "image": null,
+   "ts": 1796855551.6884506,
+   "msg": 1341
   }
  },
- "updated_at": "2026-12-09T21:21:40Z"
+ "updated_at": "2026-12-09T22:36:27Z"
 }
