@@ -1,23 +1,6 @@
 {
  "telegram_offset": 990434161,
  "seen": {
-  "b1e59dcbb4e8": 1795606916.6221478,
-  "d85018864848": 1795606936.779356,
-  "7203a3334f4d": 1795606938.420796,
-  "bc7e95c6a5c4": 1795606940.044961,
-  "4c5d0b3054c5": 1795606940.0450304,
-  "aa3a24fbbc29": 1795606941.660793,
-  "9f17bc38c2b1": 1795610994.4212127,
-  "af26ee4eb7e4": 1795610994.4212127,
-  "d2dff54046d1": 1795611004.2204716,
-  "79645bf4d7f1": 1795611004.2205043,
-  "dd2f4ba36ed9": 1795611005.8772898,
-  "a499e3a5b052": 1795611007.4428747,
-  "4795e59371f5": 1795611009.05178,
-  "48e9f2543a55": 1795611010.686905,
-  "b0f13a4b9bd7": 1795611012.3348258,
-  "b502d1d06633": 1795611013.9229608,
-  "133504296f85": 1795611024.615177,
   "5389e62879db": 1795615488.5221567,
   "edec9b59fe82": 1795615490.2426345,
   "01338dd43384": 1795615492.022995,
@@ -1426,117 +1409,33 @@
   "d40f59bc3aaa": 1796815716.936848,
   "a5ed05bccbee": 1796815755.1998377,
   "5085c432135d": 1796815756.9981794,
-  "ebe8f834683d": 1796815760.640991
+  "ebe8f834683d": 1796815760.640991,
+  "e224d16495b6": 1796821121.545369,
+  "36756069c6e5": 1796821121.545369,
+  "ca3c996c7e09": 1796821121.545369,
+  "fa239737ad25": 1796821121.545369,
+  "3bcc085002d8": 1796821121.545369,
+  "43845ba499bd": 1796821121.545369,
+  "5c82cfbba5a7": 1796821121.545369,
+  "e24f3e1303d4": 1796821121.545369,
+  "f72526a0a8a1": 1796821132.951944,
+  "7760945d9f99": 1796821134.5684018,
+  "cde5f48584b2": 1796821136.1670232,
+  "721a42a106ff": 1796821137.927822,
+  "c336cfa3c728": 1796821137.9279149,
+  "211751802067": 1796821137.9279242,
+  "a6c7584431a3": 1796821137.9279299,
+  "593a53731c5e": 1796821139.5406077,
+  "81fb1dac1e73": 1796821173.096766,
+  "869a20bccbdb": 1796821174.7207522,
+  "1c5f362d0bb9": 1796821176.4498093,
+  "0299dcc01827": 1796821178.170402,
+  "f6ec19ea122a": 1796821179.9608,
+  "802c6318c817": 1796821179.9608843,
+  "029e5c3bec73": 1796821179.960897,
+  "c0fcdafb0a69": 1796821181.6239605
  },
  "sent": [
-  {
-   "id": "d85018864848",
-   "ts": 1795606937.220672,
-   "source": "IGN",
-   "title": "GTA 6 Analysis Shows PS5 Version Suffers 'Substantially' More Frequent Frame Rate Drops Than Xbox Series X Version, Sparking Debate About Sony's 'Plays Best on PS5' Marketing",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 ps5 vs xbox series x performance analysis digital foundry",
-   "msg": 553
-  },
-  {
-   "id": "7203a3334f4d",
-   "ts": 1795606938.8448586,
-   "source": "VGC",
-   "title": "GTA 6: How to flip a car in Grand Theft Auto 6",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 how to flip a car guide",
-   "msg": 554
-  },
-  {
-   "id": "4c5d0b3054c5",
-   "ts": 1795606940.4607055,
-   "source": "VGC",
-   "title": "Dirt Dash, Namco’s arcade rival to Sega Rally, is getting a home release for the first time ever",
-   "game": "Dirt Dash",
-   "event": "dirt dash arcades archives home release announced",
-   "msg": 555
-  },
-  {
-   "id": "aa3a24fbbc29",
-   "ts": 1795606942.0731282,
-   "source": "Polygon",
-   "title": "Rust Will Officially Introduce Premium Paid Service With a Most-Requested Feature",
-   "game": "Rust",
-   "event": "rust announces paid premium subscription service feature",
-   "msg": 556
-  },
-  {
-   "id": "79645bf4d7f1",
-   "ts": 1795611004.6771674,
-   "source": "Gematsu",
-   "title": "Console Archives Mezase!! SENKYU-OH launches November 26",
-   "game": "Mezase!! SENKYU-OH",
-   "event": "mezase senkyu oh console archives release date",
-   "msg": 557
-  },
-  {
-   "id": "dd2f4ba36ed9",
-   "ts": 1795611006.2427561,
-   "source": "VGC",
-   "title": "GTA 6: All Criminal Profiles explained",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 criminal profiles guide",
-   "msg": 558
-  },
-  {
-   "id": "a499e3a5b052",
-   "ts": 1795611007.8516736,
-   "source": "VGC",
-   "title": "EA Sports FC 27 is adding an AI-generated John Motson to its commentary team, three years after his death",
-   "game": "EA Sports FC 27",
-   "event": "ea sports fc 27 adds ai john motson commentary",
-   "msg": 559
-  },
-  {
-   "id": "4795e59371f5",
-   "ts": 1795611009.486813,
-   "source": "Gematsu",
-   "title": "Melty Blood: Twi-Lumina main trailer; playable character Satsuki Yumizuka, cross-play, and more revealed",
-   "game": "Melty Blood: Twi-Lumina",
-   "event": "melty blood twi lumina trailer satsuki yumizuka crossplay",
-   "msg": 560
-  },
-  {
-   "id": "48e9f2543a55",
-   "ts": 1795611011.134694,
-   "source": "Eurogamer",
-   "title": "CD Projekt Red signs new marketing partnership deal with Sony for The Witcher 4, and to increase \"the presence\" of its games on PlayStation",
-   "game": "The Witcher 4",
-   "event": "cd projekt red sony marketing deal witcher 4",
-   "msg": 561
-  },
-  {
-   "id": "b0f13a4b9bd7",
-   "ts": 1795611012.7228513,
-   "source": "Gematsu",
-   "title": "Nobunaga’s Ambition: Hishou launches March 12, 2027 in Japan, Asia",
-   "game": "Nobunaga's Ambition: Hishou",
-   "event": "nobunagas ambition hishou release date asia japan",
-   "msg": 562
-  },
-  {
-   "id": "b502d1d06633",
-   "ts": 1795611014.310219,
-   "source": "VGC",
-   "title": "GTA 6: When to sell AudaCity’s Dacity Coin for maximum profit",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 audacity dacity coin stock guide",
-   "msg": 563
-  },
-  {
-   "id": "133504296f85",
-   "ts": 1795611024.9982507,
-   "source": "Eurogamer",
-   "title": "Players discover over 1,500 individual buildings you can enter in GTA 6, nearly 28% of all buildings on the map",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 enterable buildings discovered by players",
-   "msg": 564
-  },
   {
    "id": "5389e62879db",
    "ts": 1795615489.042541,
@@ -7431,109 +7330,99 @@
    "game": "Solitaire",
    "event": "ex microsoft engineer explains purpose of windows games",
    "msg": 1280
+  },
+  {
+   "id": "f72526a0a8a1",
+   "ts": 1796821133.3682766,
+   "source": "PC Gamer",
+   "title": "WoW: Forever makes one of its new systems actually worthwhile in its latest hotfix",
+   "game": "World of Warcraft",
+   "event": "world of warcraft hotfix update released",
+   "msg": 1281
+  },
+  {
+   "id": "7760945d9f99",
+   "ts": 1796821134.966917,
+   "source": "Eurogamer",
+   "title": "It's now possible to play GTA 6 on Samsung TVs without owning a console",
+   "game": "Grand Theft Auto VI",
+   "event": "gta 6 cloud streaming available samsung tvs",
+   "msg": 1282
+  },
+  {
+   "id": "cde5f48584b2",
+   "ts": 1796821136.7276106,
+   "source": "Insider Gaming",
+   "title": "All Fortnite Disney+ Rewards & How to Claim Them—Avengers: Doomsday Rewards",
+   "game": "Fortnite",
+   "event": "fortnite disney plus avengers doomsday rewards guide",
+   "msg": 1283
+  },
+  {
+   "id": "a6c7584431a3",
+   "ts": 1796821138.3403609,
+   "source": "Eurogamer",
+   "title": "The big GTA 6 interview: how Rockstar Games made a modern classic",
+   "game": "Grand Theft Auto VI",
+   "event": "rockstar games interview about gta 6 development",
+   "msg": 1284
+  },
+  {
+   "id": "593a53731c5e",
+   "ts": 1796821139.9661312,
+   "source": "VGC",
+   "title": "All new content in Xenoblade Chronicles 3 Nintendo Switch 2 Edition",
+   "game": "Xenoblade Chronicles 3",
+   "event": "xenoblade chronicles 3 switch 2 edition new content guide",
+   "msg": 1285
+  },
+  {
+   "id": "81fb1dac1e73",
+   "ts": 1796821173.5205595,
+   "source": "GamesRadar",
+   "title": "OD actor Hunter Schafer set for a Game Awards appearance, sparking trailer speculation",
+   "game": "OD",
+   "event": "hunter schafer to appear at the game awards",
+   "msg": 1286
+  },
+  {
+   "id": "869a20bccbdb",
+   "ts": 1796821175.2496245,
+   "source": "Insider Gaming",
+   "title": "Fortnite Winterfest 2026 Expected Start Date & All Leaked Content",
+   "game": "Fortnite",
+   "event": "fortnite winterfest 2026 start date and leaked content",
+   "msg": 1287
+  },
+  {
+   "id": "1c5f362d0bb9",
+   "ts": 1796821176.9702513,
+   "source": "Insider Gaming",
+   "title": "GTA 6 PC Reveal Believed Imminent After Rockstar Steam Updates",
+   "game": "Grand Theft Auto VI",
+   "event": "gta 6 pc version reveal teased via steam updates",
+   "msg": 1288
+  },
+  {
+   "id": "0299dcc01827",
+   "ts": 1796821178.7605765,
+   "source": "Insider Gaming",
+   "title": "All The Last of Us Easter Eggs in GTA 6—We Came Together JoySystem Game & Secret Mushroom Hideout",
+   "game": "Grand Theft Auto VI",
+   "event": "the last of us easter eggs in gta 6 guide",
+   "msg": 1289
+  },
+  {
+   "id": "029e5c3bec73",
+   "ts": 1796821180.4237907,
+   "source": "Gematsu",
+   "title": "Neverness to Everness version 1.6 update ‘Crimson Vows and Final Bows’ launches December 23",
+   "game": "Neverness to Everness",
+   "event": "neverness to everness version 1.6 update announced",
+   "msg": 1290
   }
  ],
  "pending": {
-  "debd4b672dc6": {
-   "url": "https://www.gematsu.com/2026/12/stranger-than-heaven-act-3-minami-story-trailer",
-   "source": "Gematsu",
-   "title": "STRANGER THAN HEAVEN ‘Act 3: Minami’ story trailer",
-   "summary": "Publisher SEGA and developer RGG Studio have released the second “Act 3: Minami” story trailer …",
-   "content": "Publisher SEGA and developer RGG Studio have released the second “Act 3: Minami” story trailer … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/STRANGER-HEAVEN_12-03-26.jpg",
-   "ts": 1796310955.266643,
-   "msg": 930
-  },
-  "241df9a466bb": {
-   "url": "https://www.eurogamer.net/build-a-rocket-boy-mindseye-blacklisted-mission-cyberboi-lawsuit",
-   "source": "Eurogamer",
-   "title": "Amid on-going legal troubles, Build a Rocket Boy quietly removes controversial influencer-hunting mission from MindsEye",
-   "summary": "A controversial mission in MindsEye called Blacklisted has suddenly been removed from the game. The mission, which tasks you with hunting down an influencer who is supposedly part of a sabotage plot, mimics a narrative the game's developer has repeatedly pushed in real-life to explain the game's failures. Read more",
-   "content": "",
-   "image": "https://assetsio.gnwcdn.com/MindsEye-header-showing-a-male-character-bathed-in-a-red-light.jfif?width=690&quality=85&format=jpg&auto=webp",
-   "ts": 1796310957.048822,
-   "msg": 931
-  },
-  "54c58f6cc068": {
-   "url": "https://www.videogameschronicle.com/news/resident-evil-requiem-producer-says-story-dlc-is-going-smoothly-as-it-picks-up-a-playstation-partner-award/",
-   "source": "VGC",
-   "title": "Resident Evil Requiem producer says story DLC is going smoothly as it picks up a PlayStation Partner Award",
-   "summary": "The game was one of three to receive the Grand Award from Sony for third-party PS5 sales",
-   "content": "The game was one of three to receive the Grand Award from Sony for third-party PS5 sales… Source",
-   "image": "https://www.videogameschronicle.com/files/2025/09/resident-evil-requiem-pic7.jpg",
-   "ts": 1796310958.7942874,
-   "msg": 932
-  },
-  "abb01d37f4b9": {
-   "url": "https://www.gematsu.com/2026/12/arctic-eggs-for-ps5-switch-launches-december-10",
-   "source": "Gematsu",
-   "title": "Arctic Eggs for PS5, Switch launches December 10",
-   "summary": "The PlayStation 5 and Switch versions of cooking simulation game Arctic Eggs will launch on …",
-   "content": "The PlayStation 5 and Switch versions of cooking simulation game Arctic Eggs will launch on … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Arctic-Eggs_12-03-26.jpg",
-   "ts": 1796310961.785384,
-   "msg": 933
-  },
-  "e5847de112b7": {
-   "url": "https://www.polygon.com/the-witcher-4-news-the-game-awards-2026/",
-   "source": "Polygon",
-   "title": "The Witcher 4 Officially Set for Big Reveal at The Game Awards",
-   "summary": "The Game Awards 2026 will feature a new look at The Witcher 4, CD Projekt Red and Geoff Keighley have revealed.",
-   "content": "Two years after the game was first revealed, CD Projekt Red is teasing a new look at The Witcher 4 during next week's The Game Awards . The Game Awards host and creator Geoff Keighley teased Thursday, \"Witcher fans, you might want to keep an eye on [The Game Awards]\" when it airs next week, and included a brief shot of a clockwork-like mechanism in motion.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/the-witcher-4-ciri.jpg",
-   "ts": 1796310974.4807255,
-   "msg": 934
-  },
-  "06061e20f536": {
-   "url": "https://www.eurogamer.net/grand-theft-auto-6-the-cartel-heist-nicole-player-debate",
-   "source": "Eurogamer",
-   "title": "One of GTA 6's best missions has two dramatically different outcomes, and nobody seems to know what causes them",
-   "summary": "One of Grand Theft Auto 6 's early big missions takes place at the end of Chapter 3. This is the game's first major heist, requiring a multi-step setup process before you could even attempt it, but one particular detail about the mission has left players confused. Read more",
-   "content": "",
-   "image": "https://assetsio.gnwcdn.com/gta-6-nicole-cartel-heist-outcome-1.png?width=690&quality=85&format=jpg&auto=webp",
-   "ts": 1796310976.2523394,
-   "msg": 935
-  },
-  "046184c94927": {
-   "url": "https://www.videogameschronicle.com/news/disney-dreamlight-valley-will-soon-let-players-turn-their-house-into-the-one-from-home-alone/",
-   "source": "VGC",
-   "title": "Disney Dreamlight Valley will soon let players turn their house into the one from Home Alone",
-   "summary": "The paid DLC will be joined by a free update adding Lilo and other content",
-   "content": "The paid DLC will be joined by a free update adding Lilo and other content… Source",
-   "image": "https://www.videogameschronicle.com/files/2026/12/dreamlight-valley-home-alone.jpg",
-   "ts": 1796310977.9873948,
-   "msg": 936
-  },
-  "eea2027b10b0": {
-   "url": "https://www.polygon.com/epic-games-store-free-games-12-3-2026-download/",
-   "source": "Polygon",
-   "title": "Epic Games Store Officially Makes Cozy Detective Game Free for a Limited Time",
-   "summary": "The Epic Games Store has a selection of free PC games that changes every week. The latest free offering will be available until Dec. 10.",
-   "content": "The Epic Games Store is giving away a much-loved cozy detective PC game for a limited time.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/05/polygon-graphic-free-game-sale-banner-epic-games.jpg",
-   "ts": 1796310979.7447488,
-   "msg": 937
-  },
-  "04351f5c7838": {
-   "url": "https://www.videogameschronicle.com/guide/gta-6-cool-dog-jet-ski-rewards/",
-   "source": "VGC",
-   "title": "GTA 6: How to meet the Cool Jet Ski Dog, all rewards",
-   "summary": "How to meet the jet ski-riding Cool Dog in Grand Theft Auto 6",
-   "content": "How to meet the jet ski-riding Cool Dog in Grand Theft Auto 6… Source",
-   "image": "https://www.videogameschronicle.com/files/2026/12/GTA-6-How-to-meet-the-Cool-Jetski-Dog-all-rewards-3.jpg",
-   "ts": 1796318501.3241172,
-   "msg": 938
-  },
-  "ba94f23eb48f": {
-   "url": "https://www.polygon.com/marvel-iron-man-game-first-official-trailer-ea-motive/",
-   "source": "Polygon",
-   "title": "Marvel’s Iron Man Game Looks Spectacular in First Official Trailer",
-   "summary": "Marvel's Iron Man received its first official trailer today. The game looks incredible ahead of its 2027 release.",
-   "content": "Though you won't see him in this month's Avengers: Doomsday (as far as we know), Marvel 's Iron Man won't be out of the spotlight for long. On Thursday, Motive Studio, EA, and Marvel Games shared the first official trailer for Marvel's Iron Man , due out in 2027.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/marvel-s-iron-man-screenshot-invincible-protrait.jpg",
-   "ts": 1796318503.032733,
-   "msg": 939
-  },
   "32c5b1454a4b": {
    "url": "https://www.gematsu.com/2026/12/europa-coming-to-ps5-xbox-series",
    "source": "Gematsu",
@@ -10433,7 +10322,107 @@
    "image": "https://cdn.mos.cms.futurecdn.net/jTBLUxf7yTcezSALaCPxBa-1920-80.jpg",
    "ts": 1796815761.2249863,
    "msg": 1280
+  },
+  "f72526a0a8a1": {
+   "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-makes-one-of-its-new-systems-actually-worthwhile-in-its-latest-hotfix/",
+   "source": "PC Gamer",
+   "title": "WoW: Forever makes one of its new systems actually worthwhile in its latest hotfix",
+   "summary": "Simple commerce.",
+   "content": "<p><br></p> One of the only real disappointments I've had with World of Warcraft: Forever is in its Azeroth Commerce Authority system—designed to go hand-in-hand with its revamped professions, this was a reputation grind that gave players access to new recipes while levelling up. I wrote about it in my column last weekend and everything. The problem was the rep grind itself—it was only achievable through writs, which would send you at low levels to far-flung locations in the world—sometimes requiring expensive items, too. And then there were the recipes themselves, which often required way too much gold in terms of crafting materials. Turns out that complaint was well-timed, as Blizzard's gone ahead and fixed several of my problems with the whole ordeal in its latest hotfix : \"The crafting cost of many recipes from reputations have been significantly reduced, the reputation gains they provide have been increased, and their required level has been increased to match the required level of each tier of profession skill.\" The main boost comes from two quests, \"You're Hired!\" and \"Special Deliveries.\" The first quest gives you 3,000 rep for turning in three waylaid crates, while Special Deliveries asks you to fulfil three craftsman's writs for 4,000 reputation. That's enough to get you from neutral to most of the way through friendly—which, alongside the 2,000 rep you get from your first crate hand-in, will start you off at Honored after doing all of the one-time quests. This means you can then buy Forged Delivery Receipts to grind out the rest of the reputation with Merchant's Favor and further crates, if you'd like. What's more, the rep reward from writs has been improved, the amount of gold you get for delivering them has increased and—most importantly—the actual recipes themselves are now obtainable. In the aforementioned column piece, I used the Netherpearl Cuffs, which required around 18.6 gold to make from scratch for a pair of level 45 bracers. The reagent cost has been very nearly cut in half. The hotfix continues: \"The primary goal with the changes above is to alleviate the high barrier of entry that disproportionately affects recipes at higher tiers of crafting, in addition to making the system more intuitive and approachable. \"As before, you can choose to use Forged Delivery Receipts and Forger’s Quills to your advantage, but you may find completion of Craftsman’s Writs alongside these new quests to be a more lucrative path towards your goals. We recognize that an undesired consequence of these changes is the difficulty in seeing at-a-glance whether any given writ has already been completed. We’re investigating ways to surface this information in a future update.\" All in all, a big thumbs-up from me. This was an overdue fix to the system and should make it work a lot more as-intended: A rewarding, lucrative side-system you can engage in while levelling up. The hotfix also includes fixes to pet health for warlocks and hunters, who were disproportionately affected by the stamina changes last week . Best MMOs : Most massive Best strategy games : Number crunching Best open world games : Unlimited exploration Best survival games : Live craft love Best horror games : Fight or flight",
+   "image": "https://cdn.mos.cms.futurecdn.net/X3sGbSyKzBsWnDpLiW576C-1920-80.png",
+   "ts": 1796821133.3682806,
+   "msg": 1281
+  },
+  "7760945d9f99": {
+   "url": "https://www.eurogamer.net/grand-theft-auto-6-samsung-tvs-xbox-cloud-gaming",
+   "source": "Eurogamer",
+   "title": "It's now possible to play GTA 6 on Samsung TVs without owning a console",
+   "summary": "Up until this point, owning a gaming console was the only way to play Grand Theft Auto 6 . While you could stream the game through the cloud on Xbox consoles - including last-gen console Xbox One - there was no way to stream it to other devices. Read more",
+   "content": "",
+   "image": "https://assetsio.gnwcdn.com/ULTIMATE_EDITION_STOCK_305_01.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "ts": 1796821134.9669209,
+   "msg": 1282
+  },
+  "cde5f48584b2": {
+   "url": "https://insider-gaming.com/fortnite-disney-plus-avengers-rewards/",
+   "source": "Insider Gaming",
+   "title": "All Fortnite Disney+ Rewards & How to Claim Them—Avengers: Doomsday Rewards",
+   "summary": "Find out how to claim special Fortnite and Avengers: Doomsday items, courtesy of Disney+, for the new movie. The post All Fortnite Disney+ Rewards & How to Claim Them—Avengers: Doomsday Rewards appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1796821136.7276137,
+   "msg": 1283
+  },
+  "a6c7584431a3": {
+   "url": "https://www.eurogamer.net/big-gta-6-interview-rockstar-games-rob-nelson",
+   "source": "Eurogamer",
+   "title": "The big GTA 6 interview: how Rockstar Games made a modern classic",
+   "summary": "If you want an idea of what kind of developer Rockstar Games might be, consider the backflip. Amongst all the breathless hype following GTA 6 's big Netflix gameplay debut in August of this year, there was one, frankly very silly nitpick that began to emerge. Some players took issue with a blink-and-you'll-miss-it moment, when Jason runs down a jetty and backflips into the ocean. There is, for a split second, a tiny pause, as his running animation transitions with ever-so-slight imperfection into the jump. And that was all it took. Reddit threads were formed. Grasping, short-form video was assembled, complete with cross-screen captions in blaring controversy red. All of it was a bit ridiculous, but as attention built and eyeballs turned towards the GTA-o-sphere, any moment that could be ma",
+   "content": "",
+   "image": "https://assetsio.gnwcdn.com/Grand-Theft-Auto-VI_20261209104111_-cropped.png?width=690&quality=85&format=jpg&auto=webp",
+   "ts": 1796821138.340364,
+   "msg": 1284
+  },
+  "593a53731c5e": {
+   "url": "https://www.videogameschronicle.com/guide/xenoblade-chronicles-3-nintendo-switch-2-edition-new-content/",
+   "source": "VGC",
+   "title": "All new content in Xenoblade Chronicles 3 Nintendo Switch 2 Edition",
+   "summary": "How to access all of the new content in Xenoblade Chronicles 3's Nintendo Switch 2 Edition",
+   "content": "How to access all of the new content in Xenoblade Chronicles 3's Nintendo Switch 2 Edition… Source",
+   "image": "https://www.videogameschronicle.com/files/2026/12/All-new-content-in-Xenoblade-Chronicles-3-Nintendo-Switch-2-Edition-8.jpg",
+   "ts": 1796821139.9661355,
+   "msg": 1285
+  },
+  "81fb1dac1e73": {
+   "url": "https://www.gamesradar.com/games/horror/od-actor-hunter-schafer-set-for-a-game-awards-appearance-sparking-speculation-hideo-kojimas-mysterious-horror-game-might-appear/",
+   "source": "GamesRadar",
+   "title": "OD actor Hunter Schafer set for a Game Awards appearance, sparking trailer speculation",
+   "summary": "Geoff Keighley has also seemingly confirmed she will appear in the \"Knock\" segment, too",
+   "content": "null Geoff Keighley's best friend, Hideo Kojima, could be returning to The Game Awards, as OD star Hunter Schafer has been confirmed as a presenter at this week's show. Next in line on the list of upcoming Hideo Kojima games is presumably OD , the upcoming horror game he's making with Xbox Game Studios . I say \"presumably\" because, despite how little we've seen of OD, it's at least had a trailer, whereas for Physint we have confirmed actors and not much else. Plus, Kojima has said that when it comes to OD, he wants to reveal as little as possible to make things even scarier. Again, he's been very outspoken from the start about making a game that will make people poop themselves . So it could be out way sooner than the lack of trailers might suggest Thursday, #TheGameAwards welcomes actress Hunter Schafer, one of the stars of Hideo Kojima's upcoming game OD - KNOCK as a presenter. https://t.co/CQCTMQ9j71 December 8, 2026 Schafer has been confirmed to appear at The Game Awards later this week as a presenter. The Euphoria actress could very well be there to present an award at the show, but multiple Kojima projects have had reveals and trailers at Keighley's shows – including OD, which was revealed at The Game Awards itself. Not to mention the Tweet by Keighley announcing her presence, specifically calling her \"one of the stars of Hideo Kojima's upcoming game OD - Knock,\" which, for me, makes a reveal at the show pretty likely. The game is poised to be a horror anthology with different directors leading segments of the game – with Jordan Peele confirmed and big names attached that Kojima calls \"the Avengers.\" Kojima's segment is \"Knock\" and stars Sophia Lillis; however, Keighley's tweet specifically refers to Schafer as a star of OD – Knock, seemingly confirming that she will appear in this part alongside Lillis, rather than starring in a different segment. Hideo Kojima is a \"genius,\" OD star Hunter Schafer says: \"We just did mocap not too long ago\"",
+   "image": "https://cdn.mos.cms.futurecdn.net/PEb78E4sEcN8gNpGD3DSLK-1920-80.jpg",
+   "ts": 1796821173.5205631,
+   "msg": 1286
+  },
+  "869a20bccbdb": {
+   "url": "https://insider-gaming.com/fortnite-winterfest-2026/",
+   "source": "Insider Gaming",
+   "title": "Fortnite Winterfest 2026 Expected Start Date & All Leaked Content",
+   "summary": "Epic is bringing back Fortnite Winterfest in 2026 for another annual celebration of the Holiday season—find out its dates and more. The post Fortnite Winterfest 2026 Expected Start Date & All Leaked Content appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1796821175.2496288,
+   "msg": 1287
+  },
+  "1c5f362d0bb9": {
+   "url": "https://insider-gaming.com/gta-6-pc-reveal-imminent-speculation-steam/",
+   "source": "Insider Gaming",
+   "title": "GTA 6 PC Reveal Believed Imminent After Rockstar Steam Updates",
+   "summary": "Following a slew of unidentified updates landing in Rockstar's yard on Steam, users now believe a GTA 6 PC reveal is about to happen. The post GTA 6 PC Reveal Believed Imminent After Rockstar Steam Updates appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1796821176.9702544,
+   "msg": 1288
+  },
+  "0299dcc01827": {
+   "url": "https://insider-gaming.com/gta-6-last-of-us-easter-egg/",
+   "source": "Insider Gaming",
+   "title": "All The Last of Us Easter Eggs in GTA 6—We Came Together JoySystem Game & Secret Mushroom Hideout",
+   "summary": "GTA 6 has multiple Last of Us easter eggs that you can find in the game's open world, and this guide explains how to discover them. The post All The Last of Us Easter Eggs in GTA 6—We Came Together JoySystem Game & Secret Mushroom Hideout appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1796821178.7605808,
+   "msg": 1289
+  },
+  "029e5c3bec73": {
+   "url": "https://www.gematsu.com/2026/12/neverness-to-everness-version-1-6-update-crimson-vows-and-final-bows-launches-december-23",
+   "source": "Gematsu",
+   "title": "Neverness to Everness version 1.6 update ‘Crimson Vows and Final Bows’ launches December 23",
+   "summary": "The version 1.6 update for free-to-play supernatural urban open-world action RPG Neverness to Everness, dubbed …",
+   "content": "The version 1.6 update for free-to-play supernatural urban open-world action RPG Neverness to Everness, dubbed … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/NTE-Update_12-09-26.jpg",
+   "ts": 1796821180.4237947,
+   "msg": 1290
   }
  },
- "updated_at": "2026-12-09T11:33:17Z"
+ "updated_at": "2026-12-09T13:03:36Z"
 }
