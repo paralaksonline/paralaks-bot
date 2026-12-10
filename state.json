@@ -1,10 +1,6 @@
 {
  "telegram_offset": 990434163,
  "seen": {
-  "f66b9317cb14": 1795719674.6319697,
-  "5a5e8e08025f": 1795719896.7800941,
-  "30adb5fc353f": 1795719898.4114347,
-  "1cf8f1f66ff5": 1795719900.0564451,
   "87447f573558": 1795723702.5292125,
   "3fda6074280a": 1795724058.9770133,
   "9419c6de0db1": 1795726787.1786337,
@@ -1570,27 +1566,20 @@
   "a38bcf2cab1e": 1796926767.3173647,
   "6753f4694a37": 1796926769.9991348,
   "d43b26e69792": 1796926769.9992113,
-  "cda22993d880": 1796926771.7547784
+  "cda22993d880": 1796926771.7547784,
+  "10b6bef16e43": 1796932072.6714919,
+  "04ef3a7ad47c": 1796932072.6714919,
+  "c4cc80a9c2b5": 1796932072.6714919,
+  "f10a17b1a902": 1796932141.7157462,
+  "dc6e6dae9729": 1796932143.3385835,
+  "eff33f4b5153": 1796932144.8740032,
+  "b2164011ee9d": 1796932144.8740795,
+  "b0515f715a5a": 1796932146.4005213,
+  "7f95605e3fbe": 1796932147.9638042,
+  "d7dbf0ccfbf0": 1796932149.6967869,
+  "4ce4a5fde987": 1796932151.2129714
  },
  "sent": [
-  {
-   "id": "5a5e8e08025f",
-   "ts": 1795719897.2113109,
-   "source": "VGC",
-   "title": "Ubisoft defends calling Skull & Bones a ‘quadruple-A’ game in lawsuit",
-   "game": "Skull & Bones",
-   "event": "ubisoft defends quadruple a term in lawsuit",
-   "msg": 653
-  },
-  {
-   "id": "30adb5fc353f",
-   "ts": 1795719898.8562646,
-   "source": "Eurogamer",
-   "title": "Nioh and Ninja Gaiden studio is using AI for QA, but argues \"that a game becomes fun when crafted by human hands\"",
-   "game": "",
-   "event": "team ninja uses ai for qa workflow",
-   "msg": 654
-  },
   {
    "id": "3fda6074280a",
    "ts": 1795724059.4274867,
@@ -7836,69 +7825,63 @@
    "game": "State of Decay 3",
    "event": "state of decay 3 lead calls microsoft split a challenge",
    "msg": 1414
+  },
+  {
+   "id": "f10a17b1a902",
+   "ts": 1796932142.1384535,
+   "source": "IGN",
+   "title": "Indie Game Drunken Goddess Reflux Sells 1 Million Copies After Cancelling Demo to Prevent AI Cloning",
+   "game": "Drunken Goddess Reflux",
+   "event": "drunken goddess reflux sells 1 million copies",
+   "msg": 1415
+  },
+  {
+   "id": "dc6e6dae9729",
+   "ts": 1796932143.6736863,
+   "source": "IGN",
+   "title": "Girls' Frontline 2's Biggest Update Tells a Dramatic Story of Crisis and All-Out War",
+   "game": "Girls' Frontline 2",
+   "event": "girls frontline 2 receives major update",
+   "msg": 1416
+  },
+  {
+   "id": "b2164011ee9d",
+   "ts": 1796932145.200386,
+   "source": "PC Gamer",
+   "title": "Here's the Path of Exile 2 release time for your region",
+   "game": "Path of Exile 2",
+   "event": "path of exile 2 full release launch time",
+   "msg": 1417
+  },
+  {
+   "id": "b0515f715a5a",
+   "ts": 1796932146.7636507,
+   "source": "Polygon",
+   "title": "GTA 6's Best Chapter Is the One Players Don’t Want to Finish",
+   "game": "GTA 6",
+   "event": "gta 6 players refuse to finish specific chapter",
+   "msg": 1418
+  },
+  {
+   "id": "7f95605e3fbe",
+   "ts": 1796932148.496664,
+   "source": "Insider Gaming",
+   "title": "100 Thieves Enters Riftbound As First Step into Competitive TCGs",
+   "game": "Riftbound",
+   "event": "100 thieves enters riftbound competitive scene",
+   "msg": 1419
+  },
+  {
+   "id": "d7dbf0ccfbf0",
+   "ts": 1796932150.012854,
+   "source": "Gematsu",
+   "title": "BioShock: The Collection ‘Legacy Edition’ updates now available",
+   "game": "BioShock: The Collection",
+   "event": "bioshock the collection legacy edition update released",
+   "msg": 1420
   }
  ],
  "pending": {
-  "54113899b3f8": {
-   "url": "https://www.polygon.com/crusader-kings-3-ai-controversy/",
-   "source": "Polygon",
-   "title": "Crusader Kings 3 Is At The Center Of One Of Gaming's Most Embarrassing AI Controversies Yet",
-   "summary": "Crusader Kings 3's game director used generative AI to write events for the Silk & Silver DLC, and then didn't get his work double-checked",
-   "content": "Paradox Interactive released the $30 Silk & Silver DLC for Crusader Kings 3 in November and quickly found itself embroiled in a generative AI controversy. It turned out that the director of the grand strategy game used generative AI to write those parts of Silk & Silver and then approved it himself despite the AI writing's obvious flaws.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/crusader-kings-3-silk-and-silver.jpg",
-   "ts": 1796574425.2226906,
-   "msg": 1088
-  },
-  "85fd0745d593": {
-   "url": "https://www.pcgamer.com/games/rpg/tar-trek-is-subnautica-2s-scariest-chapter-so-far-but-also-its-smartest/",
-   "source": "PC Gamer",
-   "title": "Tar Trek is Subnautica 2's scariest chapter so far, but also its smartest",
-   "summary": "If early access means well-designed updates like this, I'm all for it.",
-   "content": "null Play This Right Now Welcome to Play This Right Now, the site version of our weekly newsletter in which we celebrate a new game, update, or DLC that we think is well worth checking out. You can subscribe to the newsletter at the link if you want to get our thoughts about a new videogame happening direct to your inbox every Thursday. I can't see shit. Hovering in my Tadpole above a crashed colony ship in a vast tar pool, some little blighter pops out of its muddy surface and spits tar all over my screen. Turns out, tar is heavy. My submersible slowly sinks towards the surface, where a gang of said serpents wait hungrily. The tar clears at the last minute and I pull up, but just in time to spot a bigger problem. A Collector Leviathan emerges from the dark. Turns out I accidentally stumbled into its nest. As this alien kraken rumbles towards me, its crest glowing menacingly, I tuck tail and speed away through the ravines, narrowly threading the needle between its tentacles thrashing above and the black river filled with hungry, spitting creatures below. This is the Tar Delta, Subnautica 2 's new deep biome of giant squids, gooey black tributaries, and Great Jaw farms. It's also the smartest region added to the game so far, seeing you build a mech, before braving its warren of tar-filled, leviathan-haunted ravines to recover materials to repair a reactor. It's the perfect example of Subnautica 2's best-in-class environmental puzzle solving and storytelling, presenting you with an enticing challenge to complete, which necessitates you acquiring new upgrades to delve into its deep zones and tangle with their deadly denizens. The new FROG Chassis can climb rockfaces Unknown Worlds The tar rivers contain all sorts of creatures Unknown Worlds The Collector Leviathans patrol the new biomes close to their nest Unknown Worlds The real standout of the Tar Trek update is the FROG Chassis for your Tadpole sub. This transforms your little submersible into a veritable underwater mech, which can boost, climb, and even give a little discouraging boop on the snoot to any predatory fish that tries to take a bite out of you—though no killing of course . It's perfectly designed for the Tar Delta's ravines as you hop, climb, and bounce across their cliff faces. Similar to repairing the alien power plant in Subnautica 2's first chapter, your goal is to fix an experimental reactor, which requires you to collect a variety of special materials. And guess what? They happen to be down there in that maze of tar rivers, close to the giant squid nest. \"Well, that's not too bad, I can just drive my Tadpole down there, right? Right?\" It's such a great example of Subnautica 2's smart, considered design Alas, these materials are big and can only be conveyed by the FROG Chassis, which has to bring them to a resource grinder to extract the bits you need. Holding onto the material also impairs the FROG's ability to climb. And there lies the smart conundrum at the heart of this update. You have to descend with the FROG into the tar ravines, grab the materials, and haphazardly pathfind your route back (with minimal climbing) to your resource grinder. All the while dogged by tar creatures and Collector Leviathans, and let me tell you, it's scary coming face-to-face with a giant squid and only being able to run away from it, hiding in whatever nook or recess you can find. Though it launched to absolutely massive numbers, Subnautica 2's early access roadmap of gradual additions hasn't gone down well with some players. Me, though? I personally love this chaptered structure . Sure, it's nice to have all your toys at once, but getting to gradually explore each set of biomes and upgrades, plus uncover the story of each region and its colonists, fits the idea of gradually moving towards the tree (our final goal) at the centre of the map so well. It lets you take your time getting to grips with the new content and, as with Tar Trek, appreciate the scenario and specific cha",
-   "image": "https://cdn.mos.cms.futurecdn.net/3VRxMpgKg3h2hq9jCBv9SA-1920-80.jpg",
-   "ts": 1796574426.8334556,
-   "msg": 1089
-  },
-  "097e54ffcad9": {
-   "url": "https://www.pcgamer.com/gaming-industry/andrew-hulshult-composer-for-amid-evil-dusk-and-doom-has-almost-5-000-hours-in-hunt-showdown-i-feel-like-ive-corrupted-most-of-the-new-blood-developers/",
-   "source": "PC Gamer",
-   "title": "Andrew Hulshult, composer for Amid Evil, Dusk, and Doom, has almost 5,000 hours in Hunt: Showdown: 'I feel like I've corrupted most of the New Blood developers'",
-   "summary": "\"It just had this weird thing of: you get an experience every time you play a game, a story every time you play a game.\"",
-   "content": "<p>Rick has been fascinated by PC gaming since he was seven years old, when he used to sneak into his dad's home office for covert sessions of Doom. He grew up on a diet of similarly unsuitable games, with favourites including Quake, Thief, Half-Life and Deus Ex. Between 2013 and 2022, Rick was games editor of Custom PC magazine and associated website <a href=\"http://bit-tech.net/\" target=\"_blank\">bit-tech.net</a>. But he's always kept one foot in freelance games journalism, writing for publications like Edge, Eurogamer, the Guardian and, naturally, PC Gamer. While he'll play anything that can be controlled with a keyboard and mouse, he has a particular passion for first-person shooters and immersive sims.</p> Disk Cleanup (Image credit: Future) Welcome to Disk Cleanup , our regular weekend feature delving into the PCs of PC gaming luminaries. Come back every weekend to read a new interview, digging into the important questions, like \"How tidy is your desktop?\" and \"What game will you never uninstall?\" It's surprisingly rare for the first PC game a person encounters to be the one that defines the rest of their life, but for Andrew Hulshult, that was very much the case. While visiting his uncle's house in Ohio, his cousins invited him to check out a little game called Doom . \"They booted up Doom and I couldn't process what was happening on the screen,\" he says. Doom would prove to have a lasting influence on Hulshult. As a composer, Hulshult was heavily involved with the retro-FPS revival, creating soundtracks for Dusk , Amid Evil , Prodeus and the 2013 remake of Rise of The Triad . More recently, Hulshult has collaborated with id Software itself, scoring the first part of Doom Eternal 's The Ancient Gods expansion, and the recently released Revelations DLC for Doom: The Dark Ages . In addition, his independently created remake of Doom's soundtrack IDKFA , was integrated into Bethesda's remaster of Doom + Doom 2. Alongside his ongoing videogame work, Hulshult is preparing to release a new album—Datafall—co-written with fellow musicians Ryan Ragus and Ryan Scherschell. Datafall has been in production for four years, starting after Hulshult finished work on Doom Eternal's DLC. \"Me and Ragus met up for drinks one night and he was like 'Let's do it,'\" Hulshult says. \"It has nothing to do with games. It has nothing to do with films. It's about getting out my frustration just from working in the entertainment industry and also just seeing the world around me.\" Hulshult took a break from writing albums and scoring gaming's hottest slaughter-fests to give me a guided tour of his Steam library. We talked about racing games, extraction shooters, Cyberpunk 2077 , and naturally, a whole lotta Doom. What game are you currently playing? (Image credit: id Software) This is gonna sounds like a plug, but I fucking promise you it's not. I have been playing [Doom: The Dark Ages] Revelations because of Slaughter mode. Eternal, I spent a lot of time with. Doom 2016, I spent a lot of time with. This one, I spent quite a bit of time with. But I've been so busy that I haven't been able to spend as much time with it as I did the other ones, which I guess is a blessing in disguise. At the same time, I want my time with Doom. And what I find mesmerising about Slaughter mode and the DLC—the DLC is fucking crazy—but Slaughter Mode is so fast to boot up and get in and just mindlessly start hitting an arena, and it's just a puzzle game. It's just, \"Here's a puzzle, solve it.\" Which for somebody like me with ADHD, I'm like, fuck yeah, keep throwing more of this. That's why I can jam with Ultrakill and stuff. It's just incredibly engaging for a short period of time, and then it gives you that dopamine hit, and you're onto the next thing immediately. And then you have the gambling aspect of 'Do you want to risk all of this right now?' And like, have you been looking at my Counter-Strike case acquisition credits over the last eight years? You know what I'm looki",
-   "image": "https://cdn.mos.cms.futurecdn.net/hRZehp8K6m4h2nmsX6ZyME-1920-80.png",
-   "ts": 1796577425.5079424,
-   "msg": 1090
-  },
-  "702867f21cf5": {
-   "url": "https://www.polygon.com/gta-6-mission-failure-shark-breakfast-run/",
-   "source": "Polygon",
-   "title": "GTA 6 Proves More Games Need to Embrace Failure",
-   "summary": "GTA 6 lets you fail several key missions and live with the consequences, if you choose",
-   "content": "I didn’t mean for it to happen. But I was locked in on the steady stream of pings coming from my metal detector. Beneath the silt-covered shipwreck, more glittering treasures beckoned, even though the terrified shouts above me strongly suggested time was running out. Oh well. If I failed the mission and didn’t rescue the boozy bachelor party boys from that shark in time, I’d know precisely where to find this last cache of booty when I inevitably had to redo the sequence from an earlier checkpoint.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/ultimate_edition_vice_city_style_04.jpg",
-   "ts": 1796577427.1661558,
-   "msg": 1091
-  },
-  "c9ab8d8380fd": {
-   "url": "https://www.polygon.com/power-rangers-battle-for-the-grid-delisted/",
-   "source": "Polygon",
-   "title": "Power Rangers' 2019 Fighting Game Is Going Offline This Month",
-   "summary": "Power Rangers: Battle for the Grid got delisted, and its servers are going offline soon",
-   "content": "On Dec. 4, Power Rangers: Battle for the Grid was suddenly delisted from the digital storefronts it was available on. This comes ahead of the Marvel vs. Capcom-like Power Rangers fighting game's online servers going offline later this month.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/power-rangers-battle-for-the-grid.webp",
-   "ts": 1796580159.3270974,
-   "msg": 1092
-  },
-  "f131993e9551": {
-   "url": "https://www.gematsu.com/2026/12/this-weeks-japanese-game-releases-attack-on-titan-3-professor-layton-and-the-new-world-of-steam-more",
-   "source": "Gematsu",
-   "title": "This Week’s Japanese Game Releases: Attack on Titan 3, Professor Layton and the New World of Steam, more",
-   "summary": "Attack on Titan 3 for PlayStation 5, Xbox Series, Switch 2, and PC, and Professor …",
-   "content": "Attack on Titan 3 for PlayStation 5, Xbox Series, Switch 2, and PC, and Professor … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Weekly-Japanese-Game-Releases_12-06-26.jpg",
-   "ts": 1796583380.425523,
-   "msg": 1093
-  },
   "c5c7f5e01109": {
    "url": "https://www.pcgamer.com/games/grand-theft-auto/modder-breaks-into-gta-6s-zombie-minigame-as-jason-and-lucia-to-discover-shockingly-detailed-city/",
    "source": "PC Gamer",
@@ -10838,7 +10821,67 @@
    "image": "https://cdn.mos.cms.futurecdn.net/oKzF4yie3Ee8yrxSTPcjoi-1920-80.jpg",
    "ts": 1796926772.32846,
    "msg": 1414
+  },
+  "f10a17b1a902": {
+   "url": "https://www.ign.com/articles/indie-game-sells-a-million-copies-drunken-goddess-reflux",
+   "source": "IGN",
+   "title": "Indie Game Drunken Goddess Reflux Sells 1 Million Copies After Cancelling Demo to Prevent AI Cloning",
+   "summary": "One indie developer might have just found the trick to selling your indie game in a world where copycats are running clips and demos through AI to deconstruct them and rebuild a clone. The influx of AI has made discoverability a nightmare for indie developers, but the threat of having your game copied (sometimes before it even launches) can be devastating.",
+   "content": "One indie developer might have just found the trick to selling your indie game in a world where copycats are running clips and demos through AI to deconstruct them and rebuild a clone. The influx of AI has made discoverability a nightmare for indie developers, but the threat of having your game copied (sometimes before it even launches) can be devastating. In October, the developer behind Russian roulette drinking game Drunken Goddess Reflux cancelled plans to release a demo amid AI copycat concerns. In its place, the development team opted instead for a \"closed play session for a limited number of participants.\" \"We are concerned that, based on the content of the demo, works imitating or replicating this game's presentation and gameplay could be quickly produced using AI or other tools and released ahead of the game's launch,\" the developers said at the time. The gambit seems to have paid off. Not only did announcing the absence of a demo garner a bunch of media coverage, but the launch of the game did really well. It’s already sold 1 million copies. Obviously, it helps that it’s a good game. At the time of writing, Drunken Goddess Reflux has just short of 80,000 concurrent players on Steam. Yesterday it reached a peak of 128,399. The $4.99 price tag and strong word of mouth seems to be carrying it after that initial buzz. Players have given the game an “overwhelmingly positive” rating on Steam after 6,000 reviews. AI firm Anthropic issued an update for Claude that supposedly put a stop to the AI-generated game clones that have filled platforms like Steam, but it’s out there now and there’s likely no going back to the good times. It's a situation that rapidly spun out of control, prompting a response from Valve itself, as it said it would be \"thinking about how to solve this problem.\" The upcoming Steam Next Fest — which highlights upcoming indies, planned for February 2027 — has been cancelled as Valve attempts to figure out how to curate its store amid the deluge of AI-generated games. The industry is struggling to come to grips with generative AI. Some, such as Epic Games' Tim Sweeney, have insisted that Valve should stray from asking developers to disclose games utilizing generative AI materials . Others, including Super Smash Bros. mastermind Masahiro Sakurai, have compared AI-generated games to \"low-quality goods.\"",
+   "image": "https://assets-prd.ignimgs.com/2026/10/17/drunken-goddess-reflux-1792277336624.png",
+   "ts": 1796932142.138463,
+   "msg": 1415
+  },
+  "dc6e6dae9729": {
+   "url": "https://www.ign.com/articles/girls-frontline-2s-biggest-update-tells-a-dramatic-story-of-crisis-and-all-out-war",
+   "source": "IGN",
+   "title": "Girls' Frontline 2's Biggest Update Tells a Dramatic Story of Crisis and All-Out War",
+   "summary": "",
+   "content": "Event narratives in Girls' Frontline 2: Exilium have tended to focus on self-contained episodes or character-centric stories, but for the game's second anniversary, the writing team knew they needed to go big. With the recently released Iliad update, they've done exactly that. It tells an intense, dramatic story depicting all-out war and an unprecedented crisis facing the Commander. The Elmo has been bombed and its defenses breached, and the heroes are surrounded on all sides, and the long-awaited return of the AR Team will be needed to stem the overwhelming tide that faces the Commander and their crew. The military, the Conglomerate, Mangi Security, and even the powerful creature Ateraxis all have their sights set on the heroes. As tensions rise between all these entities, they lead to explosive conflict on a scale that the game hasn't seen before. \"We realized that Girls' Frontline 2: Exilium needed some truly major events to propel the story into a new era,\" the writing team said. \"After all, ever since launch, the in-game timeline has remained in 2074. In the history of the Girls' Frontline IP, 2075 is the year in which many iconic events that would go on to reshape history take place, and this is something many players are already aware of.\" Who Is the Enemy? The world of Girls' Frontline is not a simple tale of good vs. an obvious evil. There are several competing factions with different goals and viewpoints, so conflict is a matter of perspective. That's at the heart of the Iliad update, as the Commander finds themselves trapped between all these competing interests without a clear distinction between friend and foe. Lentine and Mangi Security have been the game's longest-running adversaries, second only to the Varjagers. And the writing team said they view Lentine as a foil for the Commander and a reflection of what they could have become if things had gone differently. \"We wanted to explore through her the struggle of someone who was never chosen by fate: how an ordinary person survives in a chaotic era, carries the people and things they hold dear, overcomes one obstacle after another, and eventually makes it to the other side,\" the writers said. She's never defeated the Commander, but her cautious nature has kept her safe and helped her rise through the ranks. But her luck has to run out eventually. How will she deal with it when she starts losing the people she cares about? Will she discover that her choice won't lead her where she expected? There's rich ground there, and the writing team expressed excitement about exploring more of those possibilities in the future. Ankyrie is a recently introduced antagonist who the writing team indicated will have a bigger part to play going forward, though she won't be replacing Lentine. Though they're both hostile military figures, they are very different characters who fill different roles in the story. \"One thing we can confirm, however, is that [Ankyrie] is far more frightening than Lentine,\" the writers said. \"Her military background and political connections give her the ability to mobilize overwhelming military force. In Iliad, it is in fact Ankyrie who ultimately breaks through the Elmo's defenses and places the Commander and their companions in genuine peril. And both the Jupiter and the land battleships are only a very small fraction of the resources at her personal disposal.\" And while these conflicts with human adversaries are going on, the crew also has to worry about Ateraxis, who longs to reach Nirvana and is the most powerful enemy the Elmo has faced. Her desire for Nirvana is all-encompassing, but she harbors little actual malice toward others. \"We wanted to portray her almost like a natural disaster: unstoppable, but not necessarily impossible to coexist with, or even to tame,\" the writing team said. \"We wanted to give her some of the qualities we might associate with a higher being: detached from worldly concerns, guided by her own whims, and unconstrained by",
+   "image": "https://assets-prd.ignimgs.com/2026/12/09/hero-image-1796848452909.jpg",
+   "ts": 1796932143.6736956,
+   "msg": 1416
+  },
+  "b2164011ee9d": {
+   "url": "https://www.pcgamer.com/games/rpg/path-of-exile-2-launch-times/",
+   "source": "PC Gamer",
+   "title": "Here's the Path of Exile 2 release time for your region",
+   "summary": "The jam-packed free-to-play action RPG is finally leaving early access.",
+   "content": "null Path of Exile 2 's release is almost here, finally unleashing one of the biggest free-to-play action RPGs around from its early access chains. It'll also kick off a new league with massive, RTS-inspired battles. Path of Exile 2 releases on December 11 or 12, depending on where you're located, but the servers will go live at the same time around the globe. Here's when you can play: West Coast US : 11 am PST (December 11) East Coast US : 2 pm EST (December 11) UK : 7 pm GMT (December 11) Europe : 8 pm CET (December 11) Australia : 6 am AEDT (December 12) New Zealand : 8 am NZDT (December 12) A preload will only be available for players who use the standalone PC client. Steam players will be able to download it as soon as the servers go live, and it will be around 150GB in size. 2026 games : All the upcoming games Best PC games : Our all-time favorites Free PC games : Freebie fest Best FPS games : Finest gunplay Best RPGs : Grand adventures Best co-op games : Better together",
+   "image": "https://cdn.mos.cms.futurecdn.net/AVWseYC6jQYiP9LmZCuk6e-1920-80.jpg",
+   "ts": 1796932145.2003896,
+   "msg": 1417
+  },
+  "b0515f715a5a": {
+   "url": "https://www.polygon.com/gta-6-chapter-3-2-im-not-leaving-trend-tiktok-reddit-gameplay-changes/",
+   "source": "Polygon",
+   "title": "GTA 6's Best Chapter Is the One Players Don’t Want to Finish",
+   "summary": "PS5 stats, alongside viral TikTok and Reddit posts show GTA 6 fans are refusing to leave a specific part of Rockstar's open-world game",
+   "content": "Life is sweet at the start of Grand Theft Auto 6 . Protagonists Jason and Lucia have a large house with a deck, a private dock, new furniture, and a growing savings account. Then, in chapter two, everything changes. By the time chapter three rolls around, many fans have been left traumatized — and now they don't want to leave Jason and Lucia's second shot at paradise.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/jason_lucia_lock_and_load_landscape-1.jpg",
+   "ts": 1796932146.7636547,
+   "msg": 1418
+  },
+  "7f95605e3fbe": {
+   "url": "https://insider-gaming.com/100-thieves-enters-competitive-tcgs-riftbound/",
+   "source": "Insider Gaming",
+   "title": "100 Thieves Enters Riftbound As First Step into Competitive TCGs",
+   "summary": "100 Thieves has moved into competitive trading card games by signing a team in League of Legends-based TCG, Riftbound The post 100 Thieves Enters Riftbound As First Step into Competitive TCGs appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1796932148.4966683,
+   "msg": 1419
+  },
+  "d7dbf0ccfbf0": {
+   "url": "https://www.gematsu.com/2026/12/bioshock-the-collection-legacy-edition-updates-now-available",
+   "source": "Gematsu",
+   "title": "BioShock: The Collection ‘Legacy Edition’ updates now available",
+   "summary": "Publisher 2K has released a free “Legacy Edition” update for BioShock: The Collection, renaming it …",
+   "content": "Publisher 2K has released a free “Legacy Edition” update for BioShock: The Collection, renaming it … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/BioShock-Legacy-Collection_12-10-26.jpg",
+   "ts": 1796932150.012858,
+   "msg": 1420
   }
  },
- "updated_at": "2026-12-10T18:23:28Z"
+ "updated_at": "2026-12-10T19:53:05Z"
 }
