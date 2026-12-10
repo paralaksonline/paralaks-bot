@@ -1,9 +1,6 @@
 {
  "telegram_offset": 990434162,
  "seen": {
-  "d530b8818326": 1795697531.5873685,
-  "768e5600b73c": 1795697531.5874004,
-  "6a761dfe8ca1": 1795697533.1659493,
   "ed2d66bbaa88": 1795701746.9306157,
   "0905a9005906": 1795701746.9306157,
   "797c26ec0588": 1795701746.9306157,
@@ -1544,27 +1541,39 @@
   "9658f77bdb9e": 1796902900.6935225,
   "ecb3490a8ea4": 1796902900.693552,
   "73095439cf5c": 1796902900.6935585,
-  "a3de979ab74f": 1796902900.6935625
+  "a3de979ab74f": 1796902900.6935625,
+  "721ea4cc4e24": 1796908630.130458,
+  "d6c51fe9b757": 1796908630.130458,
+  "6ded90fce6f8": 1796908630.130458,
+  "c8edb6d8ef97": 1796908630.130458,
+  "8c45ad5a2d00": 1796908630.130458,
+  "f3f94f5da83b": 1796908630.130458,
+  "6e640dfb7032": 1796908630.130458,
+  "407efb0ac800": 1796908630.130458,
+  "b580983d449e": 1796908630.130458,
+  "963d4dc6edaa": 1796908630.130458,
+  "ac6b6b30bd6a": 1796908630.130458,
+  "1c1ae8602d3e": 1796908630.130458,
+  "338e2f1da3da": 1796908630.130458,
+  "d8255ad1a490": 1796908630.130458,
+  "4284bac8d6ca": 1796908681.1570523,
+  "3737d7bf9e5b": 1796908683.0461743,
+  "750c817895b1": 1796908684.809971,
+  "f2f5279229be": 1796908684.810032,
+  "0632a01cf945": 1796908686.5317187,
+  "e238d044ef53": 1796908686.5317988,
+  "b2edc60cfce9": 1796908688.2447393,
+  "7ce650f5acc3": 1796908688.2448034,
+  "5541efe5db0d": 1796908732.1599066,
+  "405c34689f0a": 1796908732.1599348,
+  "3c26b58c5329": 1796908732.1599445,
+  "aef3a2e56c49": 1796908732.159949,
+  "78e91341c02f": 1796908733.9229164,
+  "2784353506ff": 1796908735.6234794,
+  "cc4540555c9d": 1796908735.6235824,
+  "7ac3362a6673": 1796908737.3377848
  },
  "sent": [
-  {
-   "id": "768e5600b73c",
-   "ts": 1795697531.9658375,
-   "source": "Eurogamer",
-   "title": "Ubisoft reportedly goes all in on company-wide generative-AI use, and if developers don't want to use it, they have to explain why in detail",
-   "game": "",
-   "event": "ubisoft mandates generative ai use for new game projects",
-   "msg": 617
-  },
-  {
-   "id": "6a761dfe8ca1",
-   "ts": 1795697533.4988046,
-   "source": "Eurogamer",
-   "title": "Fed up of Steam's lack of action regarding AI slop? Maybe you should take a look at the 'Games Without AI' event, instead",
-   "game": "",
-   "event": "steam hosts games without ai event",
-   "msg": 618
-  },
   {
    "id": "d77e2e77dc8d",
    "ts": 1795701837.804919,
@@ -7810,99 +7819,90 @@
    "game": "",
    "event": "playstation portal 128gb internal storage model launched",
    "msg": 1372
+  },
+  {
+   "id": "4284bac8d6ca",
+   "ts": 1796908681.8460581,
+   "source": "Polygon",
+   "title": "Control Resonant’s Biggest Update Yet Is Officially Here — and It’s Free",
+   "game": "Control Resonant",
+   "event": "control resonant largest free update released",
+   "msg": 1373
+  },
+  {
+   "id": "3737d7bf9e5b",
+   "ts": 1796908683.6098814,
+   "source": "GamesRadar",
+   "title": "New Crimson Desert patch increases the Greymanes you can recruit to 100 for full quest assistance",
+   "game": "Crimson Desert",
+   "event": "crimson desert patch increases greymane recruit limit",
+   "msg": 1374
+  },
+  {
+   "id": "f2f5279229be",
+   "ts": 1796908685.3316038,
+   "source": "Polygon",
+   "title": "Did Rahul Kohli give the best game performance of the year?",
+   "game": "Saros",
+   "event": "troy baker praises rahul kohli performance in saros",
+   "msg": 1375
+  },
+  {
+   "id": "e238d044ef53",
+   "ts": 1796908687.044614,
+   "source": "VGC",
+   "title": "GTA 6 Fastest Car: Truffade Thrax vehicle location",
+   "game": "Grand Theft Auto VI",
+   "event": "gta 6 fastest car truffade thrax location guide",
+   "msg": 1376
+  },
+  {
+   "id": "7ce650f5acc3",
+   "ts": 1796908688.8036816,
+   "source": "GamesRadar",
+   "title": "The Duskbloods reportedly gets age rating ahead of The Game Awards",
+   "game": "The Duskbloods",
+   "event": "the duskbloods age rating spotted ahead of tga",
+   "msg": 1377
+  },
+  {
+   "id": "aef3a2e56c49",
+   "ts": 1796908732.7228243,
+   "source": "Eurogamer",
+   "title": "The Game Awards 2026 live report - all the big game reveals while GTA 6 maybe wins everything",
+   "game": "",
+   "event": "the game awards 2026 live coverage and announcements",
+   "msg": 1378
+  },
+  {
+   "id": "78e91341c02f",
+   "ts": 1796908734.4233649,
+   "source": "PC Gamer",
+   "title": "After its demo was cancelled to avoid AI vibe coders, Drunken Goddess Reflux scores a spot on Steam's most played list with 128,399 concurrent players in just 2 days",
+   "game": "Drunken Goddess Reflux",
+   "event": "drunken goddess reflux reaches high steam player count",
+   "msg": 1379
+  },
+  {
+   "id": "cc4540555c9d",
+   "ts": 1796908736.1376548,
+   "source": "Gematsu",
+   "title": "Famitsu Sales: 11/30/26 – 12/6/26",
+   "game": "",
+   "event": "famitsu physical game sales japan",
+   "msg": 1380
+  },
+  {
+   "id": "7ac3362a6673",
+   "ts": 1796908737.914774,
+   "source": "VGC",
+   "title": "Call of Juarez Gunslinger is free to claim on Steam, but only until Friday",
+   "game": "Call of Juarez Gunslinger",
+   "event": "call of juarez gunslinger free on steam",
+   "msg": 1381
   }
  ],
  "pending": {
-  "a0455ea7390e": {
-   "url": "https://www.polygon.com/gta-6-audacity-papa-stock-location-how-to-start/",
-   "source": "Polygon",
-   "title": "Audacity stock mission location and best time to sell in GTA 6",
-   "summary": "Here's how to start the Papa Audacity quest line in GTA 6 and when you should sell your DacityCoins.",
-   "content": "The Papa Audacity mission in Grand Theft Auto 6 takes you through the unusual plans of a mysterious stuntman to make his digital currency appreciate in value and create the AudaCity, a digital utopia. Lucia and Jason will help this eccentric figure attract investors and anyone who has the money to help his project grow. As a reward, they also receive some DacityCoin .",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta6_guide_papaaudacity_lead.jpg",
-   "ts": 1796420321.0737336,
-   "msg": 1039
-  },
-  "1eb95551435f": {
-   "url": "https://www.ign.com/articles/fortnite-confirms-extended-treasure-hours-after-fans-campaign-for-the-pirate-token-at-seasons-end",
-   "source": "IGN",
-   "title": "Fortnite Confirms Extended Treasure Hours After Fans Campaign for the Pirate Token at Season's End",
-   "summary": "Epic Games has officially confirmed Extended Treasure Hours after Fortnite players begged for higher drop rates for the elusive Pirate Token.",
-   "content": "Epic Games has officially confirmed Extended Treasure Hours after Fortnite players begged for higher drop rates for the elusive Pirate Token. After fans got #ExtendTheTreasureHour trending on social media, the developer behind the massively popular multiplayer experience delivered the update the community hoped to see. In its own post , Epic said more Treasure Hours will take place tonight from 6:00pm – 9:00pm ET, bringing boosted rates for both the Pirate Token and the Gold Outfits. The post itself didn't quite specifically mention the hashtag or the thousands of fans and content creators who backed it, instead saying the hours were here to celebrate 100 million Fortnite players. Given the announcement arrived without any heads-up and just hours before the window opens, though, it seems Epic knew exactly what fans wanted and how to make them happy. You can see the stats for boosted rates below. 100! Thanks for the feedback. — Chris Yu 🥨 (Tofu Chris) (@EpicTofuChris) December 4, 2026 Fortnite Treasure Hours Drop Rates December 4 - 3x Pirate Shop Access - 30x Gold Outfits (15x w/ 2x Golden Week Boost) If you're unfamiliar with all of the pirate lingo that's been thrown around by Epic the last few weeks, you should know that Fortnite's new Chapter 7 Mini-Season, Treasure Hunters, has taken the world by storm. Featuring a pile of golden pirate-themed cosmetics and a whole One Piece makeover, millions have flocked to the battle royale shooter in hopes of uncovering the Pirate Token. The collectible, which has a 1:137,000 chance of dropping from any in-game chest, allows players to claim almost any item from the shop for free for a whopping 14 days. It's low odds for unprecedented reward, as the developers did their best to compete with the gaming juggernaut that was and is GTA 6 , but it's almost time for Treasure Hunters – and the Pirate Token – to come to an end. Fortnite will end its latest Chapter and launch into Fortnite Infinite tomorrow, bringing the Mini-Season to an end with it. A one-last-hurrah final Treasure Hours has been scheduled to bring the highest drop rates yet before tomorrow's finale event. Some in-game goodies have helped calm those who have yet to collect the coin even after hundreds of hours, but it's clearly not been enough. #ExtendTheTreasureHour was born as the week and the chances of grabbing a token have drawn to a close. The goal, of course, was to bring boosted rates to Fortnite for at least a little bit longer than the two-hour finale window set for tomorrow, with major content creators in the community – as well as other gaming groups like the Overwatch community – joining in. One of the more popular posts came from family-friendly streamer and GTA 6 NPC murderer Nick Eh 30, who said he would finally \"say a swear word\" if hours weren't extended. (Thank heavens that didn't happen.) Fortnite Chapter 7 will end and Fortnite Infinite will begin when the Out of Time event starts tomorrow, December 5, at 11:00am PT / 2:00pm ET. For a breakdown of the news, rumors, and reveals surrounding the event, click here . #ExtendTheTreasureHour https://t.co/cZeHwzXQDu — gab (@fvzgabriel) December 4, 2026 I finally found the Pirate Token and I want EVERYONE else to find it too! #ExtendTheTreasureHour @Fortnite https://t.co/AQ6KDUA7Tt — Typical Gamer (@TypicalGamer) December 4, 2026 The Cavalry’s Here… #ExtendTheTreasureHour @Fortnite 🪎 https://t.co/tN4l5jqpbw — Overwatch Cavalry (@OWCavalry) December 4, 2026 if fortnite doesnt #ExtendTheTreasureHour ill say a swear word https://t.co/V8N9Jhltxw — Nick Eh 30 (@NickEh30) December 4, 2026",
-   "image": "https://assets-prd.ignimgs.com/2026/12/04/fortnite-extended-treasure-hours-1796413748466.png",
-   "ts": 1796423657.423328,
-   "msg": 1046
-  },
-  "2d67d40e84fb": {
-   "url": "https://www.ign.com/articles/arkham-horror-the-card-game-is-coming-to-pc-and-mac-in-2027",
-   "source": "IGN",
-   "title": "Arkham Horror: The Card Game Is Coming to PC and Mac in 2027",
-   "summary": "",
-   "content": "Announced today during Fantasy Flight Games’ “In-Flight Report” at PAX Unplugged, the popular cooperative Arkham Horror: The Card Game is making the jump from the tabletop and bringing all the cults, demons, and eldritch horrors fans love to PC and Mac next year. Originally released a decade ago, Arkham Horror: The Card Game is set in the 1920’s in a little town in Massachusetts named Arkham where things are never quite as they seem, and dangers lurk in the dark. Part deck builder, part trading card game, part evolving campaign, this new digital adaptation is being developed by Tree Fort Games. Launching with the starter campaign and content found in the Revised Core Set (2021), “Night of the Zealot” and “Dunwich Legacy” expansions and their five stand-alone investigators (Roland Banks, Daisy Walker, “Skids” O’Toole, Agnes Baker, and Wendy Adams), the team is working and focused on making those specific experiences, in their words, “perfect”. For fans of the game, you will also be pleased to know that this digital version will also include the remixed “Return to…” versions of both the Zealot and Dunwich campaigns to really put your team’s skills to the test. These two sets alone equate to hundreds of cards that players will be able to use to construct and build out their investigators' personal decks, and being a deck-builder, Tree Fort Games is taking great care to make sure that it will be able to appeal to both new players and those who have many games of the physical card game under their belt. Chris Fortier, Founder of Tree Fort Games, shares, “We are absolutely implementing full deck building. To support new players, we will ensure a variety of pre-made decks are available but the deck building in this game is one of the core attractions for us and we would never dream of taking a shortcut here. And that includes all of the variety of potential upgrades between scenarios as well.” “Bringing that vaulted content to a whole new set of fans in a super accessible digital format is something that we’re especially excited about. For those longtime fans out there, you - like me - may have been disappointed or upset when Fantasy Flight Games “vaulted” a number of their legacy sets and expansions for the LCG were retired, making these out-of-print products incredibly difficult and expensive to find, but will find new life here with in the digital version. “Bringing that vaulted content to a whole new set of fans in a super accessible digital format is something that we’re especially excited about.\" And while they haven’t laid out a release schedule for any additional content just yet, Chris promises that they are going to keep their releases “simple and incredibly easy to understand”, avoiding the confusion that could arise from the various types of expansions that the physical card game receives. Especially in previous years. “I’ve been a dedicated Arkham Horror player for almost as long as I’ve been building video games,” said Chris Fortier, Founder of Tree Fort Games. “Partnering with Fantasy Flight Games to create an enhanced, digital edition for fellow fans is a literal dream come true. We’re building the game to be an authentic experience that brings core set nostalgia to long-time Arkham Horror fans like me, while also welcoming a whole new group of gamers into this beloved experience.” When asked about what his favorite campaign has been or favorite deck to run, Chris shared, \"My most successful run on tabletop was an Agnes deck with my co-op buddy running Jenny Barnes. This was pre-Taboo so Double or Nothing shenanigans, Lightning Gun, the works. My favorite campaign is Path to Carcosa and we got absolutely destroyed in the final scenario.\" Chris continued, \"My favorite roleplay moment was accepting the 'bad ending' in Circle Undone where the Silver Twilight Lodge wins and you don’t do the final scenario. It made perfect sense in context for our characters!\" The folks over at Fantasy Flight Games is just as excited for t",
-   "image": "https://assets-prd.ignimgs.com/2026/12/04/arkham-horror-tcg-de-screenshot-pc-mac-01-1920x1080-1796408776166.png",
-   "ts": 1796423658.9504528,
-   "msg": 1047
-  },
-  "a401c828e46a": {
-   "url": "https://www.ign.com/articles/carly-rae-jepsen-plays-gta-6-in-new-video-featuring-one-of-the-games-best-missions",
-   "source": "IGN",
-   "title": "Carly Rae Jepsen Plays GTA 6 in New Video Featuring One of the Game's Best Missions",
-   "summary": "Pop star Carly Rae Jepsen might be one of the biggest fans of GTA 6, and to prove it, she shared a video of her playing through one of Chapter 1's best missions.",
-   "content": "Pop star Carly Rae Jepsen might be one of the biggest fans of GTA 6 , and to prove it, she shared a video of herself playing through one of Chapter 1's best missions. Warning! Light spoilers for GTA 6 follow. Jepsen has made headlines the last few weeks, but it's not because she's releasing new music (though she did do that in September). \"Run Away With Me,\" the intro track from her 2015 record Emotion, has exploded since it was featured in Rockstar Games' new Grand Theft Auto game, and its placement toward the end of Chapter 1 has only helped it reach new heights. Making good on her promise to become a \"late-in-life gamer\" after purchasing a PlayStation 5 earlier this week, Jepsen returned to social media to prove that she wasn't messing around. Not only did she share footage of herself playing GTA 6, but the mission she chosen was 'Day Release,' the same one that just so happens to feature her song. You can listen to \"Run Away With Me\" in the game via radio stations in vehicles or headphones, but it's the Chapter 1 moment where the song really shines. Set up almost as a highlight reel as Jason and Lucia truly take Vice City for the first time, the mission sees the duo racing on jet skis and in sports cars, with everything backed by the beat of a remix of Jepsen's music. @carlyraejepsen 🗣️TAKE ME🗣️TO THE 🗣️FEELING… So great to have you in Vice City 🩷 — Rockstar Games (@RockstarGames) December 4, 2026 Plenty of musicians have been featured in GTA games over the decades, and GTA 6 is no different. Jepsen has taken to the series more than most, though, with this new footage only serving as further proof of that fact. Okay, is her gameplay flawless? No, but for someone who said they're only just now getting into gaming, it didn't take her long to get a handle on the controls. Crashes (and maybe one killed NPC) or not, it's a great watch. \"Jason said it's just a scratch, so that's what I call a supportive boyfriend,\" she said. \"Am I getting good? I'm kind of getting good!\" she added. @carlyraejepsen @arthurdesviado \"Am i getting good?\" https://t.co/lIuy0qdhw5 — ⋆୨୧˚ (@eternalchappell) December 4, 2026 Jepsen is an award-winning singer-songwriter with a laundry list of hits – including \"Call Me Maybe,\" \"Good Time,\" and \"Run Away With Me\" – under her belt, and now she's also one of the millions who helped GTA 6 become the biggest entertainment launch of all time . Like many others , IGN gave it a 10/10 review . We’ve got the Official GTA 6 guide here on IGN, complete with comprehensive walkthroughs for every chapter and mission. No matter where you are in the story, you’ll want to check our guides to Chapter 1 Missables , Chapter 2 Missables , Chapter 3 Missables , and Chapter 4 Missables before moving on. Our guides and interactive map can also help you track down Standout Vehicles and Unique Weapon Variants , plus collectibles like Discovered Styles and much more. Image courtesy of Carly Rae Jepsen.",
-   "image": "https://assets-prd.ignimgs.com/2026/12/04/carly-rae-jepsen-playing-gta-6-1796418380444.png",
-   "ts": 1796423660.4812598,
-   "msg": 1048
-  },
-  "0af266ac6814": {
-   "url": "https://www.ign.com/articles/marvels-iron-man-was-reportedly-removed-from-the-game-awards-following-gameplay-leak",
-   "source": "IGN",
-   "title": "Marvel's Iron Man Was Reportedly Removed From The Game Awards Following Gameplay Leak",
-   "summary": "A report from Bloomberg suggests the debut trailer for EA’s Iron Man was originally intended to air at The Game Awards next week but was removed from the event’s programming after a gameplay leak surfaced in August.",
-   "content": "A report from Bloomberg suggests the debut trailer for EA’s Iron Man was originally intended to air at The Game Awards next week but was removed from the event’s programming after a gameplay leak surfaced in August. Yesterday, the trio of Marvel Games, EA, and Motive Studios finally revealed the first trailer for their highly anticipated Iron Man game. Needless to say, fans were hype — but the announcement came at a strange time, given that The Game Awards are right around the corner. Geoff Keighley’s annual The Game Awards presentation is the number one place for game publishers and studios to show off their upcoming projects. World premieres of forthcoming games are the big draw of the event, and a grand reveal for Marvel’s Iron Man on the main stage seemed like a no-brainer. However, Bloomberg sources close to the situation say a gameplay leak that surfaced online earlier this year is to blame for this decision. EA later confirmed that the leak was legit ; the footage showed an armored Tony Stark taking down enemies and flying through the sky, similar to what we saw in the game’s first official trailer. Speaking with reporter Jason Schreier, anonymous sources familiar with EA’s marketing methods say the publisher had initially planned to show yesterday’s trailer at The Game Awards. Schreier says these sources asked not to be identified, explaining that they weren’t permitted to speak to the press. These sources also claimed that the leak was the reason why Iron Man’s grand reveal was moved a week ahead, though it’s still unclear as to whether or not that decision was spearheaded by Keighley and The Game Awards team, or if the trifecta of EA, Marvel, and Motive decided to pull out of the event. Regardless, the excitement for Iron Man still stands. It releases in 2027, though no exact date has yet been shared. The game will come with an actual disc in its physical edition and won’t feature microtransactions, something players have been celebrating online. The trailer showed off a few character cameos in Ultron, The Wasp, and Madame Masque, among a few others who are more ambiguous. Iron Man will also feature an original story that takes players on Tony Stark’s journey from his origins as a celebrity tech billionaire to the superhero we know and love today. Players can use several methods to take down enemies, whether on the ground with melee attacks or from the air using ranged weapons. Armor customization is also a feature that was showcased, allowing players to deck out their suit’s shoulder and forearms — and that’s just from what we’ve seen so far. More information is expected to be revealed at the Iron Man Direct on January 20. IGN has reached out to EA for comment.",
-   "image": "https://assets-prd.ignimgs.com/2026/12/02/iron-man-1796229948938.jpg",
-   "ts": 1796427128.042767,
-   "msg": 1050
-  },
-  "059e4daca3d4": {
-   "url": "https://www.ign.com/articles/brians-voice-actor-recorded-15000-lines-of-dialogue-for-gta-6",
-   "source": "IGN",
-   "title": "Brian's Voice Actor Recorded 15,000 Lines of Dialogue for GTA 6",
-   "summary": "Emmy-award winning actor Stephen Root, now best known as the voice of Brian Heder in GTA 6, says he recorded a jaw-dropping 15,000 lines of ADR for Rockstar’s record-breaking game.",
-   "content": "Emmy-award winning actor Stephen Root, now best known as the voice of Brian Heder in GTA 6, says he recorded a jaw-dropping 15,000 lines of ADR for Rockstar’s record-breaking game. GTA 6 is a massive game. In fact, many players are still working their way through Chapter 3, a section that’s chock full of side quests to complete and different areas to explore. There’s no shortage of things to do in Leonida and all manner of ways players can choose to approach missions, many of which we’ve been seeing in viral clips on social media . Outside of the main story, players also have the relative freedom to choose how they want to interact with the game’s colorful cast of characters, and that includes Brian Heder, a drug-runner and landlord who both employs main character Jason Duval and rents a house to him in Key Lento. He’s a central figure in GTA 6 who impacts the game’s overall plot. But on an average day when you’re not progressing the main story, players can choose to call him on the phone, share a drink with him at the bar, or leave him hanging and walk away. Given the wealth of interactions players can have with the character, Root says that he recorded 15,000 lines of ADR — that is, Additional Dialogue Replacement — to fit all these different scenarios. He dove into the process in an interview on The Today Show , where he joked that he was “typecast” for the role. “Knowing how this game works, there are a thousand different ways a storyline can play out. How do you account for that?” one of the hosts asked off-camera. “15,000 lines of ADR,” he answered. “It’s lots and lots of different scenarios. You can walk up to me and have a drink with me at the bar, or you can walk up to me and say, ‘Nah, I don’t wanna see you today, I’ll see you tomorrow.’ And you have to have different iterations for all of that stuff.” While Root admitted that he hasn’t played GTA 6 yet, he said that he plans on experiencing it with his son once he’s back home from his current media blitz, and even joked that he could technically call himself on the phone in the game. “I would talk to myself. You can actually call yourself on the phone. It’s very weird,” he said. Root is one of a wide swath of skilled actors who lent their talents to GTA 6, which has been nominated for eight different awards at the upcoming Game Awards next week. The actress for Lucia Caminos, Mandi L. Perez, has been nominated for Best Performance, a category that’s stacked with other talent like Resident Evil Requiem 's Angela Sant’Albano and Wolverine 's Liam McIntyre. We’ve got the Official GTA 6 guide here on IGN, complete with comprehensive walkthroughs for every chapter and mission. No matter where you are in the story, you’ll want to check our guides to Chapter 1 Missables , Chapter 2 Missables , Chapter 3 Missables , and Chapter 4 Missables before moving on. Our guides and interactive map can also help you track down Standout Vehicles and Unique Weapon Variants , plus collectibles like Discovered Styles and much more. Image Credits: YouTube. The Today Show / Rockstar Games",
-   "image": "https://assets-prd.ignimgs.com/2026/12/05/stephen-root-brian-gta-6-voice-actor-1796429022223.jpg",
-   "ts": 1796436336.1920772,
-   "msg": 1051
-  },
-  "5cf9237f1084": {
-   "url": "https://www.ign.com/articles/level-5-boss-promises-to-relax-professor-layton-and-the-new-world-of-steam-streaming-restrictions-over-time-amid-backlash",
-   "source": "IGN",
-   "title": "Level 5 Boss Promises to Relax Professor Layton and the New World of Steam Streaming Restrictions Over Time Amid Backlash",
-   "summary": "Level 5 has come under fire for imposing strict spoiler guidelines on Professor Layton and The New World of Steam. Now, the boss of the company has responded.",
-   "content": "Level 5 has come under fire for trying to impose strict spoiler guidelines on Professor Layton and The New World of Steam . Now, the boss of the company has responded. The Japanese developer drew complaints over restrictive guidelines regarding online coverage of the game. First and foremost, Level 5 states that “Posting puzzles, hints, or solutions from the game is prohibited, regardless of where they are posted (including walkthrough websites, blogs, and social media).” The reason given for this is that sharing puzzle solutions for Professor Layton’s eighth outing would “spoil the experience for other players.” So if you get stuck on a puzzle, it's back to the old days of having to figure it out yourself. Not only that, but Level 5 forbids people from sharing any post-Chapter 1 content from the game. “To allow as many players as possible to enjoy the game to the fullest, videos and images may only be shared up to the end of Chapter 1,” Level 5 insisted. Anything beyond that is strictly forbidden. “All content in Chapter 2 and all subsequent chapters falls outside the Allowed Gameplay Segments for Videos and Images. Accordingly, you may not post videos, images, or other content featuring gameplay from these chapters.” So basically, no-one is allowed to post any walkthroughs, images or videos of the game beyond its opening chapter. “We apologize for any inconvenience these restrictions may cause,” stated Level 5. “That said, we'd love to see you share videos and images featuring content from the permitted portion of the game.” Although game publishers sometimes issue guidelines on sharing certain late game sections to prevent story spoilers, these are usually temporary embargoes. Posting on X, Level 5 CEO Akihiro Hino clarified that these Professor Layton guidelines will only apply around the game’s release date. “Don’t worry, the streaming restrictions will be relaxed over time,” he reassured. He emphasized that the guidelines aim to prevent people from coming across puzzle solutions online, which would “spoil half the game’s fun.” He hopes that people will discuss the puzzles with people around them and come up with ideas to solve them, instead of relying on the internet for the answers. Some believe the guidelines will harm the game’s sales and prevent people from discovering it via Let's Plays and livestreams. “I’m all for avoiding spoilers but this is overly restrictive and will be impossible to enforce. Guides and walkthroughs serve a very important role and are used by millions of gamers. I’m afraid this kind approach won’t win over new customers and may in fact lose you customers,” content creator Retro Raconteur responded. There is now concern that Level 5 may use DMCA takedowns to remove content it believes breaks its coverage rules from across various platforms and social media. Level 5 admitted to using gen AI in its trailer showcase back in September, and this controversy is fresh in the minds of fans. Even though the company issued a follow-up statement saying “AI has not been used directly in the contents of the games themselves,” these guidelines for sharing Professor Layton and The New World of Steam have also prompted criticism of the company’s AI use to resurface.",
-   "image": "https://assets-prd.ignimgs.com/2026/12/05/professorlaytonandthenewworldofsteam-gben-02-1796429714612.jpg",
-   "ts": 1796436337.7361848,
-   "msg": 1052
-  },
-  "00afa3440ee8": {
-   "url": "https://www.polygon.com/monomoon-pc-recommendation/",
-   "source": "Polygon",
-   "title": "Forget Silksong DLC, 2026's Best Metroidvania Is a Must-Play on Steam",
-   "summary": "The puzzling Monomoon combines Animal Well and Tunic into the year's best Metroidvania.",
-   "content": "Monomoon is a classic example of a video game that’s nearly impossible to talk about without giving away what makes it special. Like Animal Well and Tunic , two influential games that have their paw prints all over Monomoon , the magic of developer Gentle Giant’s big-brained puzzle platformer is in discovering secrets that are hidden in plain sight from the moment you begin your adventure.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/monomoon-temple-gates.jpg",
-   "ts": 1796469691.4857838,
-   "msg": 1053
-  },
-  "6c06fb275c6b": {
-   "url": "https://www.eurogamer.net/umurangi-generation-penguin-colony-origame-digital-interview",
-   "source": "Eurogamer",
-   "title": "From Umurangi Generation to Penguin Colony: the small indigenous developer tackling the world's biggest issues",
-   "summary": "\"Next time with our games, when the title or logo shows, we're just gonna have someone say the word,\" laughs Naphtali Faulkner, founder of Origame Digital, the studio behind Umurangi Generation and most recently, the critically acclaimed Penguin Colony. \"It's got a little bit of a common notation to origami – that was kind of one of the reasons we chose that,\" Faulkner says, \"but the idea with the studio name was original games from the original people.\" Read more",
-   "content": "",
-   "image": "https://assetsio.gnwcdn.com/penguin-colony-1.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "ts": 1796473206.7913702,
-   "msg": 1054
-  },
   "265027443826": {
    "url": "https://www.polygon.com/iron-man-not-in-game-awards/",
    "source": "Polygon",
@@ -10812,7 +10812,97 @@
    "image": "https://cdn.mos.cms.futurecdn.net/3o6FCEpyAhMo9XZGUFBAi9-1920-80.jpg",
    "ts": 1796902899.4934413,
    "msg": 1372
+  },
+  "4284bac8d6ca": {
+   "url": "https://www.polygon.com/control-resonant-big-update-free-demo/",
+   "source": "Polygon",
+   "title": "Control Resonant’s Biggest Update Yet Is Officially Here — and It’s Free",
+   "summary": "Control Resonant just got its biggest update, featuring a new demo and brilliant quality-of-life improvements.",
+   "content": "Remedy Entertainment has another hit on its hands with Control Resonant , the dynamic and visually unique sequel to its 2019 masterpiece, Control . Not only did it become the fastest-selling Remedy game to date, but the company’s third-quarter revenue more than tripled, surging by 226% , bolstered by its release. It's also a contender at Thursday's The Game Awards for Game of the Year and other honors.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/control-resonant.jpg",
+   "ts": 1796908681.846063,
+   "msg": 1373
+  },
+  "3737d7bf9e5b": {
+   "url": "https://www.gamesradar.com/games/open-world/new-crimson-desert-update-increases-the-amount-of-greymanes-you-can-recruit-to-100-for-maximum-quest-assistance-and-makes-your-weddings-look-a-bit-less-lonely/",
+   "source": "GamesRadar",
+   "title": "New Crimson Desert patch increases the Greymanes you can recruit to 100 for full quest assistance",
+   "summary": "Pearl Abyss is all about the romance",
+   "content": "<p>Anthony is an Irish entertainment and games journalist, now based in Glasgow. He previously served as Senior Anime Writer at Dexerto and News Editor at The Digital Fix, on top of providing work for Variety, IGN, Den of Geek, PC Gamer, and many more. Besides Studio Ghibli, horror movies, and The Muppets, he enjoys action-RPGs, heavy metal, and pro-wrestling. He interviewed Animal once, not that he won’t stop going on about it or anything.</p> There's a new Crimson Desert patch now available, and it's a bit of a doozy. Among the long list of various changes and fixes, we have a significant increase to the amount of Greymanes you can hire, and a couple of irritating bugs have been quashed. I'll start with all the reinforcements that have just been brought in. Right at the bottom of the list of content changes is the increase of Honorary Greymanes Kliff can wrangle from 30 to 100. Yes, one hundred. That's a leap of over 200%. Pretty significant, and extremely helpful in tackling the myriad side quests and what not the fantasy sandbox offers. Other highlights in the same section include that construction work on your castle now takes exactly seven days – one full week – of in-game time to complete. A handy, round window for getting a little bit of work done. In a funny little addition, major NPCs can now be seen in the audience for the wedding ceremony. I've definitely suffered some Mandela effect here because I thought they were already there. But the changelog doesn't lie. Crashes for both PlayStation 5 and Xbox Series S have been remedied, the former occurring during character creation, the latter because of memory issues. There's a laundry list of other minor tweaks that should make playing that much easier and smoother overall. The rollout contains a small caveat in that this patch is unavailable on Mac for the time being. The patch notes simply say it's in progress. With any luck, players on that platform will have it in the coming days. Otherwise, happy questing, and keep an eye out for familiar faces when you're getting hitched. After Crimson Desert's Game Awards snub, Pearl Abyss wins a record-breaking 8 categories at the Korea Game Awards instead.",
+   "image": "https://cdn.mos.cms.futurecdn.net/JLomMtQi9xoCcR8a7C4baA-1920-80.jpg",
+   "ts": 1796908683.609885,
+   "msg": 1374
+  },
+  "f2f5279229be": {
+   "url": "https://www.polygon.com/video/did-rahul-kohli-give-the-best-game-performance-of-the-year/",
+   "source": "Polygon",
+   "title": "Did Rahul Kohli give the best game performance of the year?",
+   "summary": "Troy Baker explains why Rahul Kohli's turn as Arjun in Saros should take Best Performance at The Game Awards 2026. The two sat down with Polygon in our The Game Awards suite to talk games, awards, and the craft of production.#TGA #Saros #GamingNews",
+   "content": "Troy Baker explains why Rahul Kohli's turn as Arjun in Saros should take Best Performance at The Game Awards 2026. The two sat down with Polygon in our The Game Awards suite to talk games, awards, and the craft of production.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/did-rahul-kohli-give-the-best-game-performance-of-the-year.png",
+   "ts": 1796908685.3316073,
+   "msg": 1375
+  },
+  "e238d044ef53": {
+   "url": "https://www.videogameschronicle.com/guide/gta-6-fastest-car-truffade-thrax-vehicle-location/",
+   "source": "VGC",
+   "title": "GTA 6 Fastest Car: Truffade Thrax vehicle location",
+   "summary": "How to find and register the fastest car in Grand Theft Auto 6, the Truffade Thrax",
+   "content": "How to find and register the fastest car in Grand Theft Auto 6… Source",
+   "image": "https://www.videogameschronicle.com/files/2026/12/GTA-6-Fastest-Car-Truffade-Thrax-vehicle-location.jpg",
+   "ts": 1796908687.044617,
+   "msg": 1376
+  },
+  "7ce650f5acc3": {
+   "url": "https://www.gamesradar.com/games/action/the-duskbloods-reportedly-gets-age-rating-ahead-of-the-game-awards-sparking-hopes-that-fromsoftwares-delayed-switch-2-game-isnt-too-far-off/",
+   "source": "GamesRadar",
+   "title": "The Duskbloods reportedly gets age rating ahead of The Game Awards",
+   "summary": "We could be Zorkin it soon",
+   "content": "null FromSoftware 's delayed Nintendo Switch 2 exclusive The Duskbloods has reportedly received an age rating in Brazil, hopefully suggesting that the multiplayer title isn't too far off. Despite telling everyone that it'll definitely be out in 2026, October saw one of the most obvious announcements of the year, which was FromSoftware finally admitting that The Duskbloods would in fact not be coming out in 2026 . However, it was only ever given a generic \"2027\" release window upon the delay's announcement, and given the lack of concrete news about the game, a late 2027 release wasn't exactly out of the realm of possibility. Thankfully, some signs of life for Hidetaka Miyazaki's next game have emerged, as a rating for the game has seemingly been uncovered on the Brazilian government's ratings board website. While the link appears to be dead now, a screenshot from Gematsu on Twitter shows the game was rated on December 8, 2026. The rating itself doesn't give us much more in terms of info other than what we already knew, with fear and violence listed as the factors that gave the game its rating – which is not recommended for anyone under the age of 16. With a rating coming through, it typically means that a game is getting closer to release. However, it is worth noting that the same ratings board was responsible for leaking Metroid Ravenous back in July, and as we know now, that won't be coming out until the end of January, so it doesn't necessarily mean it'll be out too soon. That being said, with Ravenous out in January and Kirby and the World Beyond set to release in March, it does leave a big gap in February for Nintendo to fill with a game. Not to mention The Game Awards is tonight, so we could find out when we'll be playing The Duskbloods soon. Kingdom Hearts 4 and The Simpsons: Hit and Run remake may get trailers at The Game Awards as official Disney registrations pop up.",
+   "image": "https://cdn.mos.cms.futurecdn.net/n2kbqfRT2DaphiLn6D2Syd-1920-80.jpg",
+   "ts": 1796908688.8036854,
+   "msg": 1377
+  },
+  "aef3a2e56c49": {
+   "url": "https://www.eurogamer.net/the-game-awards-2026-live-report-news-announcements",
+   "source": "Eurogamer",
+   "title": "The Game Awards 2026 live report - all the big game reveals while GTA 6 maybe wins everything",
+   "summary": "Prepare your pots of coffee, it's The Game Awards 2026, which takes place tonight at an ungodly hour for Europeans (though a more palatable time if you're in the Americas) and we'll be covering the news and announcements live as they happen, right here. Read more",
+   "content": "",
+   "image": "https://assetsio.gnwcdn.com/the-game-awards-2026-live-report.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "ts": 1796908732.722829,
+   "msg": 1378
+  },
+  "78e91341c02f": {
+   "url": "https://www.pcgamer.com/games/roguelike/after-its-demo-was-cancelled-to-avoid-ai-vibe-coders-drunken-goddess-reflux-scores-a-spot-on-steams-most-played-list-with-128-399-concurrent-players-in-just-2-days/",
+   "source": "PC Gamer",
+   "title": "After its demo was cancelled to avoid AI vibe coders, Drunken Goddess Reflux scores a spot on Steam's most played list with 128,399 concurrent players in just 2 days",
+   "summary": "I'll drink to that.",
+   "content": "<p>Elie is a news writer with an unhealthy love of horror games—even though their greatest fear is being chased. When they're not screaming or hiding, there's a good chance you'll find them testing their metal in metroidvanias or just admiring their Pokemon TCG collection. Elie has previously worked at TechRadar Gaming as a staff writer and studied at JOMEC in International Journalism and Documentaries – spending their free time filming short docs about Smash Bros. or any indie game that crossed their path.</p> You may have heard about the drinking roguelite that had its demo cancelled after its developers were scared it would be cloned by AI vibe coders before its release. Instead, they opted for closed sessions, making sure to apologise to players who had been looking forward to trying it out in the demo. But a few months later, it's finally released for all to enjoy, and it has done very well. Drunken Goddess Reflux has made its way onto Steam's most- played list with a recent peak of 128,399 players within just two days of its release, putting it above Slay the Spire 2 and Call of Duty on Steam. It's also been received spectacularly, with 96% of its 5,484 reviews being overwhelmingly positive. And I'm not surprised, it's got an anime demon girl who's in love with you; it's going to be popular. Alliance Arts Alliance Arts Alliance Arts But demon girls aside, it's also just a really fun roguelite. Somewhere between a deckbuilder and Russian roulette, the whole goal is to make the demon puke before you do. Three different drinks will be placed in front of you on the bar, each with varying alcohol levels, and you need to pick the weakest one. Not every time, mind you, as both you and the demon have an alcohol bar that fills up the more you drink. Winning does take a bit of luck, especially at the beginning, but as you progress, you'll gather special cards, which you can use before taking a shot to help you decide what to do(or just ease your pain). You can light a glass on fire to see the alcohol content before drinking it, stab yourself in the hand to sober you up a bit, or call the demon's bluff and drink two shots (hopefully leaving the worst one for her). You also win demonic coins for each round that passes, which you can use to unlock new kinds of liquor or switch up what kind of alcohol is offered to you at the bar. The more you drink, the higher your level will get, and the harder the drinking competition will be. I've already lost a couple of times to the demon, but that hasn't stopped me from giving it another go. I'm starting to learn how to hold my liquor. Steam sale dates : When's the next event? Epic Store free games : What's free right now? Free PC games : The best freebies you can grab 2026 games : This year's upcoming releases Free Steam games : No purchase necessary",
+   "image": "https://cdn.mos.cms.futurecdn.net/wfJJ98tuFh9XAYfNfbJbsH-1920-80.jpg",
+   "ts": 1796908734.4233685,
+   "msg": 1379
+  },
+  "cc4540555c9d": {
+   "url": "https://www.gematsu.com/2026/12/famitsu-sales-11-30-26-12-6-26",
+   "source": "Gematsu",
+   "title": "Famitsu Sales: 11/30/26 – 12/6/26",
+   "summary": "Famitsu has published its estimated physical game software data for Japan for the week of …",
+   "content": "Famitsu has published its estimated physical game software data for Japan for the week of … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Famitsu-Sales_12-10-26_DQM4.jpg",
+   "ts": 1796908736.137658,
+   "msg": 1380
+  },
+  "7ac3362a6673": {
+   "url": "https://www.videogameschronicle.com/news/call-of-juarez-gunslinger-is-free-to-claim-on-steam-but-only-until-friday/",
+   "source": "VGC",
+   "title": "Call of Juarez Gunslinger is free to claim on Steam, but only until Friday",
+   "summary": "Techland is celebrating its 35th anniversary with the time-limited offer",
+   "content": "Techland is celebrating its 35th anniversary with the time-limited offer… Source",
+   "image": "https://www.videogameschronicle.com/files/2026/12/call-of-juarez-gunslinger.jpg",
+   "ts": 1796908737.914777,
+   "msg": 1381
   }
  },
- "updated_at": "2026-12-10T11:45:35Z"
+ "updated_at": "2026-12-10T13:22:54Z"
 }
