@@ -1,10 +1,6 @@
 {
  "telegram_offset": 990434162,
  "seen": {
-  "8cc32232b4cc": 1795686069.2483609,
-  "39b6790f89ed": 1795686069.2483609,
-  "cc4aca128376": 1795686119.1773005,
-  "bf070608b97f": 1795686119.1773317,
   "41a4868bd4a5": 1795689827.2857482,
   "49b9da034e2f": 1795693272.3072388,
   "6ab5dc6e0c29": 1795693405.6699805,
@@ -1525,18 +1521,16 @@
   "f1c63997217f": 1796882850.8842757,
   "42acf8172ad3": 1796882857.3123646,
   "ec9dd9ad78f5": 1796882858.9066622,
-  "69f1f767f749": 1796889607.1375985
+  "69f1f767f749": 1796889607.1375985,
+  "38d17db9c8dd": 1796896800.423423,
+  "948d577fbdbb": 1796896800.423423,
+  "63f144dfa889": 1796896800.423423,
+  "7d207f9cd05f": 1796896835.054055,
+  "9b1b0ade5306": 1796896836.8583245,
+  "9add0b48e8e6": 1796896836.8583884,
+  "cf6d46acc85b": 1796896838.614062
  },
  "sent": [
-  {
-   "id": "bf070608b97f",
-   "ts": 1795686119.7420504,
-   "source": "Eurogamer",
-   "title": "GTA 6 reinvigorates PlayStation 5 and Xbox Series S/X console sales in the US, even at their inflated prices",
-   "game": "Grand Theft Auto 6",
-   "event": "gta 6 boosts ps5 and xbox series sales in us",
-   "msg": 614
-  },
   {
    "id": "6ab5dc6e0c29",
    "ts": 1795693406.0519109,
@@ -7755,29 +7749,36 @@
    "game": "Star Wars: Knights of the Old Republic Remake",
    "event": "star wars kotor remake store page leaked",
    "msg": 1359
+  },
+  {
+   "id": "7d207f9cd05f",
+   "ts": 1796896835.6581855,
+   "source": "Insider Gaming",
+   "title": "New Fallout Game with Cozy Wasteland Vibes Released on PC",
+   "game": "A Wasteland Full of Cats",
+   "event": "new fallout themed cozy game released on pc",
+   "msg": 1366
+  },
+  {
+   "id": "9add0b48e8e6",
+   "ts": 1796896837.4139538,
+   "source": "Eurogamer",
+   "title": "Ubisoft to receive nearly $500m more from Tencent as it increases stake in subsidiary that controls Assassin's Creed, Rainbow Six and Far Cry",
+   "game": "",
+   "event": "tencent increases investment in ubisoft subsidiary",
+   "msg": 1367
+  },
+  {
+   "id": "cf6d46acc85b",
+   "ts": 1796896839.0977385,
+   "source": "Polygon",
+   "title": "GTA 6 Online is reportedly still months away",
+   "game": "Grand Theft Auto VI",
+   "event": "gta 6 online reportedly still months away",
+   "msg": 1368
   }
  ],
  "pending": {
-  "c835e25598e0": {
-   "url": "https://www.ign.com/articles/gta-6-pc-release-date",
-   "source": "IGN",
-   "title": "GTA 6 PC Release Date: Everything We Know So Far",
-   "summary": "GTA 6 is out on PS5 and Xbox, but PC players are still waiting: What Rockstar has said, what history suggests and when a PC version could arrive",
-   "content": "While millions of players are currently wreaking havoc in Leonida, there's one contingent of gamers still waiting patiently (or, increasingly, impatiently) for their chance to experience Grand Theft Auto 6. GTA 6 launched on November 19, 2026, for PS5 and Xbox Series X and S, but PC players have once again found themselves at the back of the queue when it comes to a major Rockstar Games release. The good news is that there's plenty of reason to be optimistic about a PC version of GTA 6. The bad news is that you might want to hold off on remortgaging your house for a new graphics card just yet. Is GTA 6 Coming to PC? As of December 2, 2026, Rockstar Games has yet to officially announce a PC version of GTA 6. The developer's official launch announcement and parent company Take-Two's latest financial results list only PS5 and Xbox Series X and S as platforms. That doesn't mean a PC version isn't happening, however. Speaking ahead of GTA 6's release in November in an interview with Variety , Take-Two CEO Strauss Zelnick was asked about additional platforms and deferred to Rockstar, rather than ruling them out. It's also notable that Rockstar parent company Take-Two has been brutal when it comes to handing out DMCA (Digital Millennium Copyright Act) notices with GitHub on unofficial GTA 6 PC port projects. Zelnick has also previously acknowledged the growing importance of the PC gaming market to Take-Two, telling shareholders earlier this year that PC is an increasingly significant platform for the company and in May told Bloomberg that Rockstar \"always starts on console because I think with regard to a release like that you're judged by serving the core. Like really serving the core consumer. If your core consumer isn't there, if they're not served first and best, you kind of don't hit your other consumers.” When Will GTA 6 Come Out on PC? In October, GamesBeat reported the game would arrive in Q1 of 2027 , citing four anonymous sources. Meanwhile in an interview with IGN sister site RPS , Rockstar North's former technical director Obbe Vermeij said Rockstar could be keen to port GTA 6 to PC quickly to avoid losing ground to AI clones. Dan Clancy, CEO of Twitch, also let slip in an interview with Bloomberg that his talks with Rockstar suggest the GTA Online component of GTA 6 would launch next year , and it would make sense for a PC release to tie into that. While there's no official GTA 6 PC release date, Rockstar's previous releases offer some clues as to how long we might be waiting. GTA 5 was originally released for PS3 and Xbox 360 in September 2013 but didn't make its way to PC until April 14, 2015, around 19 months later. Red Dead Redemption 2, meanwhile, launched on consoles in October 2018 before arriving on PC in November 2019, just over a year later. If Rockstar follows a similar timeline for GTA 6, we could be looking at a release in late 2027 or the first half of 2028. Of course, trying to predict Rockstar's release schedule is a hobby that has historically aged people considerably, so take those dates with a generous helping of salt. Why Isn't GTA 6 on PC Yet? Developing a game for the comparatively predictable hardware of a console is a rather different proposition to getting it running across the myriad configurations of gaming PCs. There's also a compelling financial argument for staggered releases. How many of us have bought GTA 5 more than once? Releasing GTA 6 on PC at a later date gives Rockstar another opportunity to sell the game, including to people who've already spent hundreds of hours with Jason and Lucia on console. Whether that's a factor in Rockstar's decision-making here is unconfirmed. Will GTA 6 Be Better on PC? Historically, Rockstar has used its PC releases to introduce a number of technical improvements. Red Dead Redemption 2's PC version , for example, featured improved lighting, higher-resolution textures, greater draw distances, and support for higher frame rate. There's also the tantalizing ",
-   "image": "https://assets-prd.ignimgs.com/2026/12/01/vintage-vice-city-pack-exclusive-looks-05-1796127531523.jpg",
-   "ts": 1796410431.1922228,
-   "msg": 1033
-  },
-  "ccb529bce6fa": {
-   "url": "https://www.polygon.com/sony-ps5-refurbished-console-preorders-shortage-gta-6/",
-   "source": "Polygon",
-   "title": "PS5 Shortages Are So Bad, Sony Is Putting Up Pre-Orders for Used Consoles",
-   "summary": "Sony is accepting preorders for refurbished PS5 Slim consoles as GTA 6 demand and holiday shopping contribute to ongoing shortages.",
-   "content": "The PS5 shortage has apparently reached the point where buying a brand-new console is too much to ask. Sony is now accepting preorders for refurbished PlayStation 5 Slim systems, giving shoppers another way to get their hands on the six-year-old hardware as demand surges ahead of the holidays.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/25071775/2.jpg",
-   "ts": 1796410432.9681318,
-   "msg": 1034
-  },
   "85a9326fc282": {
    "url": "https://www.polygon.com/free-star-wars-galactic-racer-update/",
    "source": "Polygon",
@@ -10747,7 +10748,37 @@
    "image": "https://www.gematsu.com/wp-content/uploads/2026/12/TGA-2026-Trailers-Leak-Disney_12-09-26.jpg",
    "ts": 1796882859.254292,
    "msg": 1358
+  },
+  "7d207f9cd05f": {
+   "url": "https://insider-gaming.com/new-fallout-game-released-on-pc-cozy-vibes/",
+   "source": "Insider Gaming",
+   "title": "New Fallout Game with Cozy Wasteland Vibes Released on PC",
+   "summary": "There's an all-new and cozy Fallout game exclusively on PC, and it's a charitable thing backed by Bethesda Game Studios. The post New Fallout Game with Cozy Wasteland Vibes Released on PC appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1796896835.658191,
+   "msg": 1366
+  },
+  "9add0b48e8e6": {
+   "url": "https://www.eurogamer.net/tencent-ubisoft-500-million-investment-vantage-studios",
+   "source": "Eurogamer",
+   "title": "Ubisoft to receive nearly $500m more from Tencent as it increases stake in subsidiary that controls Assassin's Creed, Rainbow Six and Far Cry",
+   "summary": "Ubisoft is receiving additional investment from Tencent , the Chinese conglomerate that already has a large stake in the company. Ubisoft reportedly signed a deal that gives Tencent an even bigger share in subsidiary company Vantage Studios, and voting rights, in exchange for €448m (£373m / $487m). Read more",
+   "content": "",
+   "image": "https://assetsio.gnwcdn.com/ubisoft_twGFEoN.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "ts": 1796896837.4139578,
+   "msg": 1367
+  },
+  "cf6d46acc85b": {
+   "url": "https://www.polygon.com/gta-6-online-summer-2027/",
+   "source": "Polygon",
+   "title": "GTA 6 Online is reportedly still months away",
+   "summary": "A new report from Kotaku suggests that GTA 6 Online could not be coming before summer 2027.",
+   "content": "Fans have been waiting for over a decade for Grand Theft Auto 6 , and if reports are correct, there'll be several months before this generation's version of GTA Online launches. While GTA 5' s online component launched in October 2013, just weeks after the single-player game, Kotaku reports that GTA 6 Online won't appear until at least the summer of 2027.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/jason_and_lucia_02.jpg",
+   "ts": 1796896839.0977418,
+   "msg": 1368
   }
  },
- "updated_at": "2026-12-10T08:04:03Z"
+ "updated_at": "2026-12-10T10:04:35Z"
 }
