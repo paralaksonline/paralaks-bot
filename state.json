@@ -1,15 +1,6 @@
 {
- "telegram_offset": 990434162,
+ "telegram_offset": 990434163,
  "seen": {
-  "f84558de24d1": 1795709215.0161152,
-  "6f2332e9a001": 1795709262.9106796,
-  "592086181c5d": 1795709264.5322337,
-  "1bc582e3cba2": 1795709266.13203,
-  "3c1609e390a0": 1795709267.720501,
-  "218fddb39c33": 1795709269.3131933,
-  "68bd172f94bc": 1795709270.9249694,
-  "0a0783cb3faf": 1795709270.9250612,
-  "963b96fb6b75": 1795709272.5768514,
   "96c04477ebdd": 1795713237.1375797,
   "3cfaed8e60c2": 1795713237.1375797,
   "bbf48198cfd0": 1795713295.829416,
@@ -1566,72 +1557,26 @@
   "0894527e987e": 1796915440.4525115,
   "4aab5b81eb70": 1796915440.452568,
   "978fa5eef21d": 1796915442.0111995,
-  "705b2a5b01fc": 1796915443.6378715
+  "705b2a5b01fc": 1796915443.6378715,
+  "408851fbec14": 1796921139.4267588,
+  "9c8775cc62a6": 1796921139.4267588,
+  "1747b290ab66": 1796921139.4267588,
+  "323f5220b154": 1796921139.4267588,
+  "69e7008f3851": 1796921139.4267588,
+  "bcb551e8ddeb": 1796921206.4270067,
+  "3cac3761c259": 1796921206.4270377,
+  "2d0a4e4293ed": 1796921206.4270422,
+  "685f7b51a9f7": 1796921208.1929188,
+  "83cf4ca61ea5": 1796921209.8683565,
+  "53d5b431df29": 1796921209.8685422,
+  "70cba1b1bf23": 1796921211.5464556,
+  "b3b3bf4c5bb9": 1796921213.3746045,
+  "c2d08fa371c2": 1796921270.8196785,
+  "8b364053745b": 1796921272.5693243,
+  "c80077110051": 1796921274.2326107,
+  "1dec7bc69bad": 1796921275.9183745
  },
  "sent": [
-  {
-   "id": "6f2332e9a001",
-   "ts": 1795709263.3321323,
-   "source": "IGN",
-   "title": "GTA 6's Cartel Heist Might Be Rockstar's Best Ever Mission, But Only If You Do It Badly",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 cartel heist mission details",
-   "msg": 635
-  },
-  {
-   "id": "592086181c5d",
-   "ts": 1795709264.9319422,
-   "source": "IGN",
-   "title": "Watching TV in GTA 6 Is More Depressing Than Fun, Except for One Show",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 tv shows and entertainment analysis",
-   "msg": 636
-  },
-  {
-   "id": "1bc582e3cba2",
-   "ts": 1795709266.520397,
-   "source": "IGN",
-   "title": "GTA 6 Players Have Found a Cheeky Method to Quickly Steal ATMs",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 fast atm robbery method found",
-   "msg": 637
-  },
-  {
-   "id": "3c1609e390a0",
-   "ts": 1795709268.113103,
-   "source": "Gematsu",
-   "title": "Thrifty Business for Switch now available",
-   "game": "Thrifty Business",
-   "event": "thrifty business switch version released",
-   "msg": 638
-  },
-  {
-   "id": "218fddb39c33",
-   "ts": 1795709269.7248304,
-   "source": "VGC",
-   "title": "75% of Rockstar’s workers have voted against a union deal",
-   "game": "",
-   "event": "rockstar games employees vote against union",
-   "msg": 639
-  },
-  {
-   "id": "0a0783cb3faf",
-   "ts": 1795709271.3767638,
-   "source": "Eurogamer",
-   "title": "GTA 6 reportedly sets massive livestreaming record, watched more in its first week than Elden Ring, Diablo 4, Valorant, and Lost Ark combined",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 breaks massive livestreaming records",
-   "msg": 640
-  },
-  {
-   "id": "963b96fb6b75",
-   "ts": 1795709272.9777713,
-   "source": "Gematsu",
-   "title": "HARK THE GHOUL launches January 21, 2027 for PS5, Xbox Series, Switch 2, Switch, and PC",
-   "game": "HARK THE GHOUL",
-   "event": "hark the ghoul release date announced",
-   "msg": 641
-  },
   {
    "id": "bbf48198cfd0",
    "ts": 1795713296.1522362,
@@ -7814,99 +7759,90 @@
    "game": "Grand Theft Auto VI",
    "event": "gta 6 mattia choice guide",
    "msg": 1388
+  },
+  {
+   "id": "2d0a4e4293ed",
+   "ts": 1796921206.99282,
+   "source": "Polygon",
+   "title": "All Hamlet and Pelican Valley standout vehicles in GTA 6",
+   "game": "Grand Theft Auto 6",
+   "event": "gta 6 hamlet and pelican valley vehicles guide",
+   "msg": 1389
+  },
+  {
+   "id": "685f7b51a9f7",
+   "ts": 1796921208.6682491,
+   "source": "PC Gamer",
+   "title": "PlayStation Studios CTO warns that ballooning game budgets are becoming 'dangerous' for the industry",
+   "game": "",
+   "event": "playstation studios cto warns about ballooning game budgets",
+   "msg": 1390
+  },
+  {
+   "id": "53d5b431df29",
+   "ts": 1796921210.3463557,
+   "source": "VGC",
+   "title": "GTA 6: All Bulletproof Car locations",
+   "game": "Grand Theft Auto 6",
+   "event": "gta 6 all bulletproof car locations guide",
+   "msg": 1391
+  },
+  {
+   "id": "70cba1b1bf23",
+   "ts": 1796921212.1744642,
+   "source": "Insider Gaming",
+   "title": "Shiny Yveltal in Pokémon Legends: Z-A as a Holiday Mystery Gift",
+   "game": "Pokémon Legends: Z-A",
+   "event": "shiny yveltal mystery gift pokemon legends za",
+   "msg": 1392
+  },
+  {
+   "id": "b3b3bf4c5bb9",
+   "ts": 1796921213.83752,
+   "source": "Polygon",
+   "title": "Arkheron Devs Reveal Last-Ditch Effort to Save the Game From Shutdown",
+   "game": "Arkheron",
+   "event": "arkheron developer bonfire studios last ditch effort to save game",
+   "msg": 1393
+  },
+  {
+   "id": "c2d08fa371c2",
+   "ts": 1796921271.3691838,
+   "source": "GamesRadar",
+   "title": "Indie devs say Epic asked to use AI in Fortnite crossover, a collab that's \"keeping our studio open\"",
+   "game": "Fortnite",
+   "event": "epic games asked indie devs to use ai in fortnite collab",
+   "msg": 1394
+  },
+  {
+   "id": "8b364053745b",
+   "ts": 1796921273.032483,
+   "source": "Polygon",
+   "title": "Nova Auto Junkyard safe code in GTA 6",
+   "game": "Grand Theft Auto 6",
+   "event": "gta 6 nova auto junkyard safe code guide",
+   "msg": 1395
+  },
+  {
+   "id": "c80077110051",
+   "ts": 1796921274.718245,
+   "source": "Polygon",
+   "title": "Ubisoft Officially Makes ‘AAAA’ Pirate Game Free at Epic for a Limited Time",
+   "game": "Skull and Bones",
+   "event": "skull and bones free on epic games store",
+   "msg": 1396
+  },
+  {
+   "id": "1dec7bc69bad",
+   "ts": 1796921276.394089,
+   "source": "Polygon",
+   "title": "GTA 6 Is About to Enter an Elite Club as Sales Hit 60 Million",
+   "game": "Grand Theft Auto 6",
+   "event": "gta 6 sales hit 60 million copies",
+   "msg": 1397
   }
  ],
  "pending": {
-  "9dd42fb52467": {
-   "url": "https://www.ign.com/articles/fortnite-infinite-kicks-off-new-era-with-major-gameplay-changes-in-launch-trailer",
-   "source": "IGN",
-   "title": "Fortnite Infinite Kicks Off New Era With Major Gameplay Changes in Launch Trailer",
-   "summary": "Epic Games has revealed Fortnite Infinite, a new era for its massively popular multiplayer game that will bring some of the biggest gameplay changes it's seen in years later today.",
-   "content": "Epic Games has revealed Fortnite Infinite , a new era for its massively popular multiplayer game that will bring some of the biggest gameplay changes it's seen in years later today. The launch trailer for the surprise reinvention dropped ahead of the big Out of Time finale event this morning, revealing a mix of cinematic and gameplay footage. It's a first look as Epic aims to keep the experience fresh, with the biggest change being the option for players to hop directly into another battle royale match with their loadout after winning a game. \"Victory is only the beginning. Explore a new world, become an Infinite, and bring the thunder with Stormbreaker,\" a summary featured in the description of the YouTube upload said. \"Win a Battle Royale match and start a Run: drop into the middle of a live match with your winning loadout and unlock the most powerful gear in the game for anyone to find on an all-new map. The new era begins later today - Fortnite Infinite.\" Keeping the winning run going may be the main course, but Fortnite Infinite does more than just redefine the meaning of Victory Royale. As the trailer took players on a sneak peek tour through its vibrant new map, it also showed off a small collection of new weapons. They're just some of the tools everyone will get to try out in third-person and, thanks to a new limited-time battle royale mode, in first-person, too. Players will also be able to sprint while shooting. Other highlights from the footage revealed another look at Stormbreaker and Thor for the Fortnite Infinite Avengers: Doomsday collaboration revealed earlier this week. Following a shot of Cyclops using his concussive blasts, we also see robot arm equipment that gives players the freedom to scale walls and leap to great heights. This all seems to be just a taste of what's in store for later today. In addition to what is positioned as a proper introduction to Fortnite Infinite, today's Out of Time event promises to answer some of the community's burning questions. The identity of Captain X, what's inside the Mega Chest, and the future of the Seven are just some of what we're expecting to learn. Fortnite is available on mobile devices, PC via the Epic Games Store, Amazon Luna, Nintendo Switch, Switch 2, PlayStation 4, PlayStation 5, Xbox One, and Xbox Series X/S. For more, you can read up on the pirate token that players spent the last few weeks trying to get, and how Epic gave fans an even better shot at getting it yesterday.",
-   "image": "https://assets-prd.ignimgs.com/2026/12/05/fortnite-infinite-launch-trailer-1796488219074.png",
-   "ts": 1796495207.3688343,
-   "msg": 1062
-  },
-  "232edf7ee946": {
-   "url": "https://www.gematsu.com/2026/12/kitaria-fables-2-launches-april-22-2027",
-   "source": "Gematsu",
-   "title": "Kitaria Fables 2 launches April 22, 2027",
-   "summary": "Action RPG sequel Kitaria Fables 2 will launch for PlayStation 5, Xbox Series, Switch 2, …",
-   "content": "Action RPG sequel Kitaria Fables 2 will launch for PlayStation 5, Xbox Series, Switch 2… Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Kitaria-2-Date_12-05-26.jpg",
-   "ts": 1796495209.0754023,
-   "msg": 1063
-  },
-  "4636ad6c92b5": {
-   "url": "https://www.gematsu.com/2026/12/everbloom-adds-ps5-xbox-series-versions",
-   "source": "Gematsu",
-   "title": "Everbloom adds PS5, Xbox Series versions",
-   "summary": "Cozy social farming simulation game Everbloom will launch for PlayStation 5 and Xbox Series alongside …",
-   "content": "Cozy social farming simulation game Everbloom will launch for PlayStation 5 and Xbox Series alongside … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Everbloom_12-05-26.jpg",
-   "ts": 1796495210.8173673,
-   "msg": 1064
-  },
-  "b30141e1032b": {
-   "url": "https://www.gematsu.com/2026/12/the-regreening-now-available",
-   "source": "Gematsu",
-   "title": "The Regreening now available",
-   "summary": "Cozy restoration adventure game The Regreening is now available for PC via Steam, two days ahead …",
-   "content": "Cozy restoration adventure game The Regreening is now available for PC via Steam, two days ahead … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Regreening-Launch_12-05-26.jpg",
-   "ts": 1796495212.5511963,
-   "msg": 1065
-  },
-  "070043df30d0": {
-   "url": "https://www.polygon.com/fortnite-all-time-player-peak-chapter-7-finale-drake-event/",
-   "source": "Polygon",
-   "title": "Fortnite Officially Beats All-Time Player Peak with Drake Live Event",
-   "summary": "Nearly 20 million players tuned into Fortnite today for the final Treasure Hour and Drake event, shattering Epic's previous active player count.",
-   "content": "The odds of finding the Pirate Shop Access token in Fortnite were higher than ever during the final Treasure Hours of the game's current season. It was no surprise, then, to see millions of players rush to the battle royale to try their luck one last time. In fact, 18 million players flocked to Fortnite on Saturday, Dec. 5, breaking the game's previous record of 14.3 million players.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/fortnite-mega-chest-drake.jpg",
-   "ts": 1796510262.8646624,
-   "msg": 1066
-  },
-  "84299603369b": {
-   "url": "https://www.polygon.com/gta-6-soundtrack-falls-short-one-major-way/",
-   "source": "Polygon",
-   "title": "GTA 6’s Soundtrack Falls Short in One Major Way",
-   "summary": "GTA 6 has hundreds of licensed songs, but there is a distinct lack of modern heavy bands and artists.",
-   "content": "Grand Theft Auto 6 is what I consider to be the best game of all time. It is a monumental achievement with so much attention to detail that I could spend — and probably will spend — months of my life exploring every corner of Leonida. I want to discover every secret held within Vice City and its surrounding areas, just like I did with San Andreas in GTA 5 . Being able to listen to the in-game radio through headphones is fantastic , and makes that sort of exploration even more enjoyable.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta-6-soundtrack-falls-short-header.jpg",
-   "ts": 1796513004.586941,
-   "msg": 1067
-  },
-  "1f0d54502c0a": {
-   "url": "https://www.polygon.com/fortnite-infinite-season-1-battle-pass-skins-list-outfits/",
-   "source": "Polygon",
-   "title": "All battle pass skins in Fortnite Infinite Season 1",
-   "summary": "Here's a list and gallery of all the Fortnite Infinite Season 1 battle pass skins and styles, as well as how you unlock them.",
-   "content": "Fortnite has gone through one of its biggest updates yet, with the launch of Fortnite Infinite Season 1 . There's no more chapters, and we're just in the world of infinite possibilities. This season's battle pass features Thor, Shakira, and several unique Fortnite designs, including a pretty grizzled-looking Peely. Notably, some of the battle pass outfits have a more \"realistic\" look to them.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/hyzwtqpakaapxw_.jpg",
-   "ts": 1796523879.213807,
-   "msg": 1068
-  },
-  "37d98dda733a": {
-   "url": "https://www.polygon.com/overwatch-hudson-preview/",
-   "source": "Polygon",
-   "title": "Overwatch's Daddy Detective Hudson Might Be Its Most Stylish Hero Yet",
-   "summary": "Overwatch's Hudson is dripping with style, and his kit is a direct result of the noir-infused detective persona Blizzard envisioned for him",
-   "content": "Hudson the Omnic detective is Overwatch 's newest hero, set to round off the game's big relaunch year when he debuts in Season 6 on Dec. 8, and he's intensely daddy-coded. The latter part was, so I'm told, entirely a coincidence.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/overwatch-hudson-1.jpg",
-   "ts": 1796535163.4206226,
-   "msg": 1069
-  },
-  "792ca2f20bd6": {
-   "url": "https://www.ign.com/articles/ed-boon-shuts-down-mortal-kombat-reboot-rumors",
-   "source": "IGN",
-   "title": "Ed Boon Shuts Down Mortal Kombat Reboot Rumors",
-   "summary": "Mortal Kombat co-creator Ed Boon has shut down rumors that the next installment in the brutal fighting game franchise will be yet another reboot.",
-   "content": "Mortal Kombat co-creator Ed Boon has shut down rumors that the next installment in the brutal fighting game franchise will be yet another reboot. Fans of the famously gory game series sounded the alarm after rumors that developer NetherRealm Studios was considering a fresh start emerged late in the week. What followed was a flurry of posts from players who thought the long wait for a new Mortal Kombat game might end with yet another reset. Depending on your perspective, Mortal Kombat has seen a few reboots in the decades since its debut, with the most recent being 2023's Mortal Kombat 1 , but there won't be an additional refresh anytime soon. Boon stepped in to put online chatter to rest with a post on X/TWitter today, giving fans the reassurance they needed to know that, whenever the next game does arrive, it will be some sort of continuation. Next MK not another reboot. — Ed Boon (@noobde) December 5, 2026 \"Next MK not another reboot,\" he said. Whether NetherRealm ever considered making the next Mortal Kombat a reboot or not, what matters is that the fighting game figurehead put expectations firmly in check. Getting a seemingly definite update on a new installment in the series for what could be years before its official unveiling is uncommon, and fans aren't exactly sure how to feel. For some, the idea that they won't have to pick up the pieces of a new soft reboot, timeline restart, or whatever you want to call it, is a relief. A more vocal group that wasn't quite as fond of Mortal Kombat 1's approach to the franchise's roster of classic characters (or its post-launch support ) says a new direction would have actually been nice, even if it's treated as a back-to-back reboot. The last Mortal Kombat game generally received solid reviews upon its launch, including from IGN, which awarded it an 8/10 . Despite seemingly slow-paced sales compared to popular entries like Mortal Kombat 11 and some currently viewing the 2023 entry as the black sheep of the franchise, Mortal Kombat 1 has continued to move copies to this day. Boon said as much in a separate post , confirming that its sales had reached \"about 9.5 million now\" after an update from this past April revealed that they had passed 8 million. Despite the online talk, there are still plenty of people playing the game. Whether they'd want to see its specific narrative continue, retread past storylines, or head somewhere new, though, is another story. Early last month, Boon checked in with the FGC to see what they might want the next Mortal Kombat game to be called . Although far from confirmation that NetherRealm will even use any of the titles he listed, it may have given a bit of insight into where he and the rest of the team's minds are at. All of this said, there's no telling when the next installment will even be announced. Recent rumors surrounding the fighting game developer have said that it is instead planning to return to the DC universe for its next game with Injustice 3 – even if Boon has suggested otherwise .",
-   "image": "https://assets-prd.ignimgs.com/2026/12/06/mortal-kombat-reboot-1796536993563.png",
-   "ts": 1796543326.987524,
-   "msg": 1070
-  },
   "d89a874a4d54": {
    "url": "https://insider-gaming.com/genshin-impact-7-3-artifacts/",
    "source": "Insider Gaming",
@@ -10816,7 +10752,87 @@
    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta6-help-mattia-1.jpg",
    "ts": 1796915443.9672818,
    "msg": 1388
+  },
+  "2d0a4e4293ed": {
+   "url": "https://www.polygon.com/gta-6-standout-vehicles-hamlet-pelican-valley-locations-list-grand-theft-auto/",
+   "source": "Polygon",
+   "title": "All Hamlet and Pelican Valley standout vehicles in GTA 6",
+   "summary": "This is a guide listing all of the standout vehicles in Hamlet and Pelican Valley and where to find them in GTA 6.",
+   "content": "There are 11 Grand Theft Auto 6 standout vehicles in Hamlet and Pelican Valley , two regions next to one another south of Vice City. While the vehicles in Hamlet are straightforward to find, you'll need a boat for those in Pelican Valley, because you'll be traversing extremely swampy terrain, and the crocs and gators will not let you travel on foot.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta-6-standout-vehicles-hamlet-pelican-valley-header.jpg",
+   "ts": 1796921206.992824,
+   "msg": 1389
+  },
+  "685f7b51a9f7": {
+   "url": "https://www.pcgamer.com/software/ai/playstation-studios-cto-warns-that-ballooning-game-budgets-are-becoming-dangerous-for-the-industry/",
+   "source": "PC Gamer",
+   "title": "PlayStation Studios CTO warns that ballooning game budgets are becoming 'dangerous' for the industry",
+   "summary": "Luis Villegas says some studios are beginning to reconsider the \"scope\" of their projects, but he thinks the real solution lies with AI.",
+   "content": "null In an interview recorded for Globant's Converge showcase on \"how the world’s leading companies are reimagining how they operate, compete, and grow with AI,\" PlayStation Studios chief technology officer Luis Villegas said game development budgets are growing to the point where they're \"dangerous for us as an industry\" because they're simply too big to fail. The solution, he said, is two-fold: Making smaller games, and embracing AI. \"We're looking at budgets of $200 million, right—in some cases, higher. Like, trying to keep them smaller, but the reality is some of these games are huge, and then it means you're too big to fail. So then you start aggregating that risk, and I think it's dangerous for us as an industry, because if we have too many failures, the industry starts collapsing.\" Villegas said PlayStation Studios is approaching that problem from two directions. \"Do we really need to make 200, 300 hour games? Is that really what the players want?\" he continued. \"We're looking at that data. We're looking at like, what is the sweet spot? What is the right level of scoping for the games? A lot of studios are actually scoping down as they think about what is the best way to give more entertainment without creating more content.\" The second direction, and the one he's really excited about, is AI. Like most other industry executives who get on the topic, Villegas said the point of employing AI in game development isn't to replace people, but to \"amplify creative throughput\" by eliminating repetitive tasks and ensuring workers can \"focus on the things that are most important.\" \"When I was working on Destiny, the process of finding cheaters, getting the evidence, banning them, was super time-consuming,\" Villegas said. \"We had a security team focused just on that. When AI came in, we said, 'Okay, can we use AI for this?' And all that tedious work of trying to categorize the players, trying to look at the evidence, trying to build a case, we're able to have a machine learning model that will just do all of that. So now the team—and the outcome was not like, hey, we let go half the team or whatever. No, now the team was working on higher level problems while they knew this pipeline was taking care of the hundreds of hours they have to spend doing that manual work.\" Of course, Bungie did lay off hundreds of developers in 2024, just a couple months after Villegas made the move from the Destiny developer to PlayStation Studios. That can't really be laid at the feet of AI, though, but was instead more a problem with \"scoping,\" as Villegas put it: Former Bungie CEO Pete Parsons said at the time that Bungie was \"overly ambitious\" with a \"rapid expansion\" into other projects fuelled by what seemed like infinite Destiny money. Villegas said Sony is also exploring how AI can be used to provide what he called \"context\" in the development process: Having AI explain to him what's changed in a project since the last time he checked in, and what his time would be best be spent doing as a result. That, he said, is another example of how AI can be used to increase efficiency without actually creating content: \"It's building the mental context of what we need to do for the game. And you can extrapolate that to engineering. You can extrapolate that to design. You can extrapolate that to production. I think there's something in that line of thinking where AI can be a huge accelerator.\" PlayStation Studios, and Sony as a whole, are unabashed believers in the role AI can play in game development, although like Villegas they've been careful to emphasize that the goal is not to replace humans but merely to enhance their work: During the company's May 2026 financial report, for instance, Sony CEO Hiroki Totoki said \"the role of our creators will remain unchanged,\" adding that \"AI is meant to augment their capabilities, not to replace them.\" That same month, Sony Interactive Entertainment president and CEO Hideaki Nishino declared that the rise of AI wil",
+   "image": "https://cdn.mos.cms.futurecdn.net/L2WH4mt4ZkrLgBJUyxkcQM-1920-80.jpg",
+   "ts": 1796921208.6682556,
+   "msg": 1390
+  },
+  "53d5b431df29": {
+   "url": "https://www.videogameschronicle.com/guide/gta-6-bulletproof-car-locations/",
+   "source": "VGC",
+   "title": "GTA 6: All Bulletproof Car locations",
+   "summary": "How to register a unique Bulletproof Car in Grand Theft Auto 6",
+   "content": "How to register a unique Bulletproof Car in Grand Theft Auto 6… Source",
+   "image": "https://www.videogameschronicle.com/files/2026/12/GTA-6-All-Bulletproof-Car-locations-1-1.jpg",
+   "ts": 1796921210.3463585,
+   "msg": 1391
+  },
+  "70cba1b1bf23": {
+   "url": "https://insider-gaming.com/shiny-yveltal-in-pokemon-legends-z-a-as-a-holiday-mystery-gift/",
+   "source": "Insider Gaming",
+   "title": "Shiny Yveltal in Pokémon Legends: Z-A as a Holiday Mystery Gift",
+   "summary": "Pokémon trainers can receive Shiny Yveltal in Pokémon Legends: Z-A until February 4. A special code also gives Pokopia furniture! The post Shiny Yveltal in Pokémon Legends: Z-A as a Holiday Mystery Gift appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1796921212.1744678,
+   "msg": 1392
+  },
+  "b3b3bf4c5bb9": {
+   "url": "https://www.polygon.com/arkheron-shutdown-final-push-bonfire-studios-blizzard/",
+   "source": "Polygon",
+   "title": "Arkheron Devs Reveal Last-Ditch Effort to Save the Game From Shutdown",
+   "summary": "Arkheron developer Bonfire Studios is shutting down in a matter of hours but is fighting to stay alive with one final plea to fans",
+   "content": "On Dec. 7, Bonfire Studios announced that it would be closing at the end of the week , with servers for its battle royale game Arkheron shutting down at the end of the year. Days later, the studio revealed it won't go down without a fight. The team is working with the community to make one final push to save Arkheron .",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/arkheron-hed.jpg",
+   "ts": 1796921213.8375247,
+   "msg": 1393
+  },
+  "c2d08fa371c2": {
+   "url": "https://www.gamesradar.com/games/fortnite/indie-studio-says-epic-asked-to-use-ai-in-fortnite-crossover-a-collab-the-devs-admit-is-keeping-our-studio-open-even-if-that-means-selling-out/",
+   "source": "GamesRadar",
+   "title": "Indie devs say Epic asked to use AI in Fortnite crossover, a collab that's \"keeping our studio open\"",
+   "summary": "\"No AI was used in the development of our assets\" as Kaizen Game Works \"said no\" to the tech",
+   "content": "<p>I'm GamesRadar+'s Deputy News Editor, working alongside the rest of the news team to deliver cool gaming stories that we love. After spending more hours than I can count filling The University of Sheffield's student newspaper with Pokemon and indie game content, and picking up a degree in Journalism Studies, I started my career at GAMINGbible where I worked as a journalist for over a year and a half. I then became TechRadar Gaming's news writer, where I sourced stories and wrote about all sorts of intriguing topics. In my spare time, you're sure to find me on my Nintendo Switch or PS5 playing through story-driven RPGs like Xenoblade Chronicles and Persona 5 Royal, nuzlocking old Pokemon games, or going for a Victory Royale in Fortnite.</p> Indie RPG Promise Mascot Agency is getting a Fortnite collaboration, and in the wake of recent AI backlash aimed at the battle royale , developer Kaizen Game Works clarifies that Epic asked permission to use AI in the crossover – a request it denied. Yesterday, Kaizen Game Works announced : \"Our friends at Epic are bringing Promise Mascot Agency to Fortnite! Please stay tuned for further details.\" With that, we can expect some cosmetics are on the way – whether that's in the form of one or more skins or sidekicks remains to be seen, but something is coming. The timing of this comes right in the midst of AI allegations being thrown against Epic following the release of Fortnite Infinite Season 1, with players suspicious of a number of assets potentially being AI-generated. Epic hasn't explicitly confirmed this to be the case, but several execs at the company have come out to defend the use of AI in game development since, with CEO Tim Sweeney specifically saying \"Epic is all in on AI,\" and \"anything we can make better and faster with AI, we'll do it.\" So, y'know, it's evidently being used to some extent. With all that in mind, Kaizen Game Works wants to \"clear something up quickly.\" Over in a thread on Bluesky, the studio says on Epic: \"They asked if they were able to use AI on it, we said no. So no AI was used in the development of our assets. That was very important to us.\" It's an interesting insight into what the development of collaborations like this might look like behind the scenes, as, again, Epic hasn't actually given any real specifics of the technology's use at the company. In addition, it's notable that it sounds like AI use isn't an outright requirement in a given Fortnite collaboration's development pipeline. (Image credit: Epic Games) Regardless, though, the crossover is clearly important to Kaizen Game Works on a financial level, even though the devs themselves do seem to think of it as \"selling out.\" In a follow-up post, the studio says: \"For transparency, we didn't manage to secure a deal for our next game after Promise Mascot Agency. This deal is keeping our studio open and we made it with the best terms we could about a year ago with a lot of excitement.\" Responding to one fan who says they're glad that the deal is allowing the studio to stay up and running, the devs continue: \"Thank you for understanding a difficult position! Selling out for one last ditch at another chance wasn't on our punk-ethos vision board, but it's survival at this point.\" Kaizen Game Works adds: \"Our human team at Epic were great too, it has to be said.\" Even so, though, the devs are clearly aware that not all fans are going to be happy about the collab, and are \"sorry to disappoint\" anyone who feels that way. \"A lot of things have changed since\" the deal was made, they note, and while \"we still think it's going to be funny to see our characters beating up celebrities,\" they \"wish it was in an earlier industry climate.\" CD Projekt Red embraces AI for efficiency, but The Witcher 4 and Cyberpunk 2 are made \"by people\" for \"everything the player sees and experiences\"",
+   "image": "https://cdn.mos.cms.futurecdn.net/HWANekizLcxpW2hRfw6AHY-1920-80.jpg",
+   "ts": 1796921271.3691874,
+   "msg": 1394
+  },
+  "8b364053745b": {
+   "url": "https://www.polygon.com/gta-6-nova-auto-junkyard-safe-code-location-grand-theft-auto/",
+   "source": "Polygon",
+   "title": "Nova Auto Junkyard safe code in GTA 6",
+   "summary": "This is a guide explaining where to find the safe code at Nova Auto Junkyard in Hamlet in GTA 6, along with the other key valuables you can find here.",
+   "content": "The Nova Auto Junkyard safe code in Grand Theft Auto 6 is hidden in plain sight, so if you're wandering around the large M7 robbery opportunity in search of a laptop or sticky note, hold your horses. The Nova Auto Junkyard is a well-defended area with only a couple of access points, and the safe is in the deepest part, along with one of the Hamlet standout vehicles , and a unique weapon found elsewhere in the area.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta-6-nova-auto-junkyard-safe-code-header.jpg",
+   "ts": 1796921273.032486,
+   "msg": 1395
+  },
+  "c80077110051": {
+   "url": "https://www.polygon.com/ubisoft-skull-and-bones-epic-games-store-giveaway/",
+   "source": "Polygon",
+   "title": "Ubisoft Officially Makes ‘AAAA’ Pirate Game Free at Epic for a Limited Time",
+   "summary": "Epic Games Store users can currently grab Skull and Bones for free, Ubisoft's 2024 pirate action game.",
+   "content": "The season of giving is upon us with the winter holidays right around the corner. Gamers will be able to snag even more free games than usual from different digital storefronts throughout December. Ubisoft and the Epic Games Store are getting in on the action too, as PC players can get the 2024 pirate game Skull and Bones free for a limited time.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/skull-and-bones-steam-screenshot.jpg",
+   "ts": 1796921274.7182481,
+   "msg": 1396
   }
  },
- "updated_at": "2026-12-10T15:14:39Z"
+ "updated_at": "2026-12-10T16:51:52Z"
 }
