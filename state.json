@@ -1,5 +1,5 @@
 {
- "telegram_offset": 990434161,
+ "telegram_offset": 990434162,
  "seen": {
   "8cc32232b4cc": 1795686069.2483609,
   "39b6790f89ed": 1795686069.2483609,
@@ -1524,7 +1524,8 @@
   "d7aef002466e": 1796876382.7627263,
   "f1c63997217f": 1796882850.8842757,
   "42acf8172ad3": 1796882857.3123646,
-  "ec9dd9ad78f5": 1796882858.9066622
+  "ec9dd9ad78f5": 1796882858.9066622,
+  "69f1f767f749": 1796889607.1375985
  },
  "sent": [
   {
@@ -7745,19 +7746,18 @@
    "game": "",
    "event": "disney game trailers registered in eidr before tga",
    "msg": 1358
+  },
+  {
+   "id": "69f1f767f749",
+   "ts": 1796889607.5085506,
+   "source": "Gematsu",
+   "title": "Star Wars: Knights of the Old Republic Remake Microsoft Store page appears with trailer, screenshots",
+   "game": "Star Wars: Knights of the Old Republic Remake",
+   "event": "star wars kotor remake store page leaked",
+   "msg": 1359
   }
  ],
  "pending": {
-  "ba88c78a666e": {
-   "url": "https://www.ign.com/articles/wow-forever-gets-pirate-raid-teaser-check-out-a-first-look",
-   "source": "IGN",
-   "title": "WoW Forever Gets Pirate Raid Teaser — Check Out a First Look",
-   "summary": "WoW Forever's raids don't open until December 9, but Blizzard has already teased the first post-launch raid that'll be added to the game, and it seems to be all about pirates. Check out a first look.",
-   "content": "WoW Forever's raids don't open until December 9, but Blizzard has already teased the first post-launch raid that'll be added to the game, and it seems to be all about pirates. Last night, Blizzard hosted a podcast on YouTube all about raiding in WoW Forever, and while the bulk of the episode revolved around tooling mechanics to fit the 2004 philosophy behind the MMO, at the end senior game designers Jay Hartman and Rowan Ryder teased an upcoming 10-player raid for WoW Forever. Hartman and Ryder kicked off the teaser by saying, \"It's a 10-person raid, and that's all I can say,\" giving no further information about the setting or the story. As soon as we cut to early development footage from the raid, soaring in over Booty Bay, it became clear – this is a pirate raid. But it doesn't look like the entirety of the raid is based in the neutral pirate city, either. The environment looks like it takes place mostly somewhere in Stranglethorn, which makes sense because that's the region in which Booty Bay is located. We're also shown some pirate city with a frankly gorgeous courtyard that I've never seen in the game before. If I were to guess, and take this with a grain of salt, players are going to get on some kind of pirate ship to raid a pirate city off the coast of Stranglethorn. Assuming this pirate raid is the next raid to get added to WoW Forever, it'd be the fourth raid that players will encounter. While none of the raids open until next week, Forever launched with three: The Barrow Deeps (10 players), Hyjal Summit (20 players), and Onyxia's Lair (40 players). It's likely that raiders in WoW Forever will have to live with these first three raids for a while before the pirate raid gets added, though. Blizzard has teased a brand new 10 player Booty Bay RAID for WoW Forever: - 10 Player - Features an Ogre boss with a giant gun - Dark Iron Dwarf presence (?) - Lots of pirates, birds and some kind of giant Water Elemental spirit boss thing - A pirate flying a giant bird Maybe one of the new raids for Spring 2027? — NoHitJerome (@nohitjerome) December 3, 2026 When I talked to WoW Forever principal game designer Kris Zierhut, he stuck to the idea of slower content updates than retail is known for. Zierhut told me: \"we're fairly convinced the correct rate is something closer to once every four months or 17 weeks or three times a year, whatever you want to call it. That is a cadence we have in mind for releasing new content.\" So, if this new pirate raid is going to be in WoW Forever's first major patch, that would suggest that players will be able to see it sometime in March or April 2027. Blizzard has been extremely successful with WoW Forever so far, and it's been the biggest launch in the MMO's history. And while there are surely players that are frustrated with some of Blizzard's decisions, it sounds like the development team has some really interesting ideas on where the game could go in the future.",
-   "image": "https://assets-prd.ignimgs.com/2026/12/04/wow-forever-1796403363748.png",
-   "ts": 1796410429.3924346,
-   "msg": 1032
-  },
   "c835e25598e0": {
    "url": "https://www.ign.com/articles/gta-6-pc-release-date",
    "source": "IGN",
@@ -10749,5 +10749,5 @@
    "msg": 1358
   }
  },
- "updated_at": "2026-12-10T06:11:34Z"
+ "updated_at": "2026-12-10T08:04:03Z"
 }
