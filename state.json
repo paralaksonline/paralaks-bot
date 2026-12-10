@@ -1,9 +1,6 @@
 {
  "telegram_offset": 990434161,
  "seen": {
-  "3370d5aa30a8": 1795664574.9505553,
-  "7293b5883762": 1795664574.950585,
-  "4017bdd97522": 1795664576.67035,
   "33432d486e6c": 1795672267.2289784,
   "a4430136afc8": 1795672267.2289784,
   "8cc32232b4cc": 1795686069.2483609,
@@ -1524,27 +1521,11 @@
   "d0c4397a7d73": 1796870404.2331014,
   "d8fb70e5a093": 1796870405.760317,
   "094078e34eac": 1796870407.2981236,
-  "894c7c66a746": 1796870408.8176448
+  "894c7c66a746": 1796870408.8176448,
+  "41f281001195": 1796876382.7626917,
+  "d7aef002466e": 1796876382.7627263
  },
  "sent": [
-  {
-   "id": "7293b5883762",
-   "ts": 1795664575.4702284,
-   "source": "Gematsu",
-   "title": "Dragon Quest Monsters: The Withered World ‘Final’ trailer",
-   "game": "Dragon Quest Monsters: The Withered World",
-   "event": "dragon quest monsters the withered world final trailer released",
-   "msg": 612
-  },
-  {
-   "id": "4017bdd97522",
-   "ts": 1795664577.1702423,
-   "source": "Gematsu",
-   "title": "Funghi Days announced for console",
-   "game": "Funghi Days",
-   "event": "funghi days announced for console",
-   "msg": 613
-  },
   {
    "id": "bf070608b97f",
    "ts": 1795686119.7420504,
@@ -7736,19 +7717,18 @@
    "game": "",
    "event": "the game awards 2026 schedule and expectations",
    "msg": 1355
+  },
+  {
+   "id": "d7aef002466e",
+   "ts": 1796876383.09948,
+   "source": "Gematsu",
+   "title": "Dokapon Kingdom: Connect 2 introduces Mine Yoshizaki-designed characters, Endgame Rush mode",
+   "game": "Dokapon Kingdom: Connect 2",
+   "event": "dokapon kingdom connect 2 characters and mode revealed",
+   "msg": 1356
   }
  ],
  "pending": {
-  "106d3609f147": {
-   "url": "https://www.eurogamer.net/prison-architect-2-indefinite-delay-finally-release-date",
-   "source": "Eurogamer",
-   "title": "Two years after losing its developer and being indefinitely delayed, Prison Architect 2 resurfaces with a new release window - and yet another developer",
-   "summary": "Two years after Paradox Interactive announced an indefinite delay for Prison Architect 2, the publisher has revealed its long-in-the-works management sequel will finally launch in \"spring\" 2027. It's also confirmed the project has shifted developer once more, meaning it's now been in the hands of three known studios since its inception. Read more",
-   "content": "",
-   "image": "https://assetsio.gnwcdn.com/header-prison-architect-2.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "ts": 1796403272.7315338,
-   "msg": 1028
-  },
   "e1a386f5696d": {
    "url": "https://www.polygon.com/fortnite-drake-captain-x-reveal/",
    "source": "Polygon",
@@ -10738,7 +10718,17 @@
    "image": "https://cdn.mos.cms.futurecdn.net/d3GDWQw79MfNTGgYBGiFA9-1920-80.jpg",
    "ts": 1796870409.1482296,
    "msg": 1355
+  },
+  "d7aef002466e": {
+   "url": "https://www.gematsu.com/2026/12/dokapon-kingdom-connect-2-introduces-mine-yoshizaki-designed-characters-endgame-rush-mode",
+   "source": "Gematsu",
+   "title": "Dokapon Kingdom: Connect 2 introduces Mine Yoshizaki-designed characters, Endgame Rush mode",
+   "summary": "Publishers Compile Heart and Idea Factory International, and developer Sting have released new information and …",
+   "content": "Publishers Compile Heart and Idea Factory International, and developer Sting have released new information and … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Dokapon-Kingdom-Connect-2_2026_12-09-26_001.jpg",
+   "ts": 1796876383.0994914,
+   "msg": 1356
   }
  },
- "updated_at": "2026-12-10T02:44:05Z"
+ "updated_at": "2026-12-10T04:23:38Z"
 }
