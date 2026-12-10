@@ -1,8 +1,6 @@
 {
  "telegram_offset": 990434161,
  "seen": {
-  "33432d486e6c": 1795672267.2289784,
-  "a4430136afc8": 1795672267.2289784,
   "8cc32232b4cc": 1795686069.2483609,
   "39b6790f89ed": 1795686069.2483609,
   "cc4aca128376": 1795686119.1773005,
@@ -1523,7 +1521,10 @@
   "094078e34eac": 1796870407.2981236,
   "894c7c66a746": 1796870408.8176448,
   "41f281001195": 1796876382.7626917,
-  "d7aef002466e": 1796876382.7627263
+  "d7aef002466e": 1796876382.7627263,
+  "f1c63997217f": 1796882850.8842757,
+  "42acf8172ad3": 1796882857.3123646,
+  "ec9dd9ad78f5": 1796882858.9066622
  },
  "sent": [
   {
@@ -7726,29 +7727,27 @@
    "game": "Dokapon Kingdom: Connect 2",
    "event": "dokapon kingdom connect 2 characters and mode revealed",
    "msg": 1356
+  },
+  {
+   "id": "42acf8172ad3",
+   "ts": 1796882857.706544,
+   "source": "PC Gamer",
+   "title": "Looks like Injustice 3 has leaked right before The Game Awards",
+   "game": "Injustice 3",
+   "event": "injustice 3 leaked before the game awards",
+   "msg": 1357
+  },
+  {
+   "id": "ec9dd9ad78f5",
+   "ts": 1796882859.2542877,
+   "source": "Gematsu",
+   "title": "Multiple Disney-owned IP game trailers registered in EIDR ahead of The Game Awards 2026",
+   "game": "",
+   "event": "disney game trailers registered in eidr before tga",
+   "msg": 1358
   }
  ],
  "pending": {
-  "e1a386f5696d": {
-   "url": "https://www.polygon.com/fortnite-drake-captain-x-reveal/",
-   "source": "Polygon",
-   "title": "Fortnite's Captain X Has Been Unmasked",
-   "summary": "Drake has confirmed his identity as Captain X, Fortnite's final Chapter 7 villain.",
-   "content": "Captain X has been tormenting the Fortnite Battle Royale island throughout this mini-season. He has spent weeks trying to find a way to get his hands on the treasure inside the Mega Chest. This storyline will end with the Out of Time event on Dec. 5, but Captain X's true identity has been revealed early.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/captain-x-fortnite-teaser.jpg",
-   "ts": 1796403274.4771721,
-   "msg": 1029
-  },
-  "cb4f059153dd": {
-   "url": "https://www.eurogamer.net/play-games-on-lego-playstation-brickstation-kickstarter",
-   "source": "Eurogamer",
-   "title": "Invention that makes Lego PlayStation sets play actual PlayStation games reaches goal on Kickstarter",
-   "summary": "The biggest drawback of the Lego PlayStation kit released earlier this year is that for all it looks like the real thing, it doesn't play games. But a new invention called BrickStation allows you to change that. Read more",
-   "content": "",
-   "image": "https://assetsio.gnwcdn.com/brickstation-lego-playstation-2.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "ts": 1796406733.3593714,
-   "msg": 1030
-  },
   "ba88c78a666e": {
    "url": "https://www.ign.com/articles/wow-forever-gets-pirate-raid-teaser-check-out-a-first-look",
    "source": "IGN",
@@ -10728,7 +10727,27 @@
    "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Dokapon-Kingdom-Connect-2_2026_12-09-26_001.jpg",
    "ts": 1796876383.0994914,
    "msg": 1356
+  },
+  "42acf8172ad3": {
+   "url": "https://www.pcgamer.com/games/fighting/looks-like-injustice-3-has-leaked-right-before-the-game-awards/",
+   "source": "PC Gamer",
+   "title": "Looks like Injustice 3 has leaked right before The Game Awards",
+   "summary": "The new Batsuit looks quite decent.",
+   "content": "<p>Jody's first computer was a Commodore 64, so he remembers having to use a code wheel to play Pool of Radiance. A former music journalist who interviewed everyone from Giorgio Moroder to Trent Reznor, Jody also co-hosted Australia's first radio show about videogames, <a href=\"https://zedgamesau.net/tag/jody-macgregor\" target=\"_blank\">Zed Games</a>. He's written for <a href=\"https://www.rockpapershotgun.com/authors/jody-macgregor\" target=\"_blank\">Rock Paper Shotgun</a>, The Big Issue, <a href=\"https://www.gamesradar.com/author/jody-macgregor/\" target=\"_blank\">GamesRadar</a>, <a href=\"http://www.zam.com/author/jody-macgregor\" target=\"_blank\">Zam</a>, <a href=\"https://web.archive.org/web/20170606042647/http://www.glixel.com/contributor/jody-macgregor\" target=\"_blank\">Glixel</a>, <a href=\"https://fiveoutoftenmagazine.com/downloads/issue-16-identity/\" target=\"_blank\">Five Out of Ten Magazine</a>, and <a href=\"https://web.archive.org/web/20171009125722/https://www.playboy.com/authors/jody-macgregor\" target=\"_blank\">Playboy.com</a>, whose cheques with the bunny logo made for fun conversations at the bank. Jody's first article for PC Gamer was about the <a href=\"https://www.pcgamer.com/the-audio-of-alien-isolation/\">audio of Alien Isolation</a>, published in 2015, and since then he's written about <a href=\"https://www.pcgamer.com/why-silent-hill-belongs-on-pc/\">why Silent Hill belongs on PC</a>, <a href=\"https://www.pcgamer.com/10-years-on-recettear-an-item-shops-tale-is-still-the-best-fantasy-shopkeeper-tycoon-game/\">why Recettear: An Item Shop's Tale is the best fantasy shopkeeper tycoon game</a>, and <a href=\"https://www.pcgamer.com/there-is-so-so-much-weird-shit-in-lost-ark/\">how weird Lost Ark can get</a>. Jody edited PC Gamer Indie from 2017 to 2018, and he eventually lived up to his promise to play every Warhammer videogame.</p> The last time the possibility of NetherRealm making Injustice 3 leaked was in May, thanks to the résumé of a Warner Bros. Games employee . And it's not like anybody was surprised the studio that has made four Kombats Mortal might be making a third Injustice. It is interesting that the latest leak has come so close to The Game Awards, however. Add it to the list of things to expect, just below confirmed stuff like something Witcher-related and whatever \"Soul\" turns out to be , but above Half-Life 3. The leak is a piece of key art showing Batman and Superman, with menacing red eyes, as well as three screens showing Batwoman and Batman, who seems to be piloting a version of the Justice Buster suit he used in the comics as a way of powering up to take on the Justice League if they ever went rogue. While some fans were hoping Injustice 3 might be an opportunity for the series to move past its \"Evil Superman\" storyline and do something different, this art suggests it won't. Unless that's what they want us to think and there's a Shocking Twist at the end of the first act, or an alternate universe, or time travel, or Superboy reboots reality by punching it really hard. It wouldn't be the first time. If Injustice 3 turns out to be more of the same, that would still be fine by me. Injustice 2 is one of the more beginner-friendly fighting games ever made, easy to get your friends into, but with a long-game of gear-collecting and upgrades that can easily devour dozens of hours. Incredible facial animation too, which is an odd thing for a fighting game to prioritize though I'm glad it did. Steam sale dates : When's the next event? Epic Store free games : What's free right now? Free PC games : The best freebies you can grab 2026 games : This year's upcoming releases Free Steam games : No purchase necessary",
+   "image": "https://cdn.mos.cms.futurecdn.net/9D5UDmWP2i7iKJrrnYMtbY-1920-80.jpg",
+   "ts": 1796882857.7065523,
+   "msg": 1357
+  },
+  "ec9dd9ad78f5": {
+   "url": "https://www.gematsu.com/2026/12/multiple-disney-owned-ip-game-trailers-registered-in-eidr-ahead-of-the-game-awards-2026",
+   "source": "Gematsu",
+   "title": "Multiple Disney-owned IP game trailers registered in EIDR ahead of The Game Awards 2026",
+   "summary": "Several announcement trailers for games based on Disney-owned intellectual property have appeared in the Entertainment …",
+   "content": "Several announcement trailers for games based on Disney-owned intellectual property have appeared in the Entertainment … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/TGA-2026-Trailers-Leak-Disney_12-09-26.jpg",
+   "ts": 1796882859.254292,
+   "msg": 1358
   }
  },
- "updated_at": "2026-12-10T04:23:38Z"
+ "updated_at": "2026-12-10T06:11:34Z"
 }
