@@ -1,28 +1,6 @@
 {
  "telegram_offset": 990434162,
  "seen": {
-  "ed2d66bbaa88": 1795701746.9306157,
-  "0905a9005906": 1795701746.9306157,
-  "797c26ec0588": 1795701746.9306157,
-  "d77e2e77dc8d": 1795701837.4116528,
-  "9675ea516879": 1795701839.0050554,
-  "ecf889bf3992": 1795701840.5469987,
-  "7a9dee8803fe": 1795701842.0906513,
-  "dfce377d6b12": 1795701843.65009,
-  "271f45594ba4": 1795701845.2502615,
-  "bd3e7aceb858": 1795701846.8341513,
-  "bbdb6a0186b7": 1795701848.371271,
-  "21e46148c5e3": 1795702050.507967,
-  "b3cc3ea8bb5a": 1795702052.0664816,
-  "637c1ceb546a": 1795705457.7975767,
-  "183babe3e4b4": 1795705457.7975767,
-  "4f8dd1b6ed6b": 1795705650.2503343,
-  "7740705183ed": 1795705651.8294368,
-  "33125f4cecc6": 1795705653.4020102,
-  "f842ca61b818": 1795705654.9437532,
-  "4f63fd399d43": 1795705656.4945614,
-  "7409ffe443a2": 1795705658.032006,
-  "60730915b520": 1795705659.5911045,
   "f84558de24d1": 1795709215.0161152,
   "6f2332e9a001": 1795709262.9106796,
   "592086181c5d": 1795709264.5322337,
@@ -1571,153 +1549,26 @@
   "78e91341c02f": 1796908733.9229164,
   "2784353506ff": 1796908735.6234794,
   "cc4540555c9d": 1796908735.6235824,
-  "7ac3362a6673": 1796908737.3377848
+  "7ac3362a6673": 1796908737.3377848,
+  "937c19fef02f": 1796915370.217442,
+  "d7004097be64": 1796915370.217442,
+  "4763c008b9f0": 1796915370.217442,
+  "7d64f12a3589": 1796915370.217442,
+  "94a87b1e18a5": 1796915370.217442,
+  "407cd7dcb547": 1796915421.903811,
+  "0c078bc4bac5": 1796915421.903845,
+  "ede4ed98895c": 1796915423.5875692,
+  "3d11ad9fcdc1": 1796915423.587641,
+  "73217be031a4": 1796915425.1615262,
+  "c83158b6ffee": 1796915426.7099953,
+  "a280e1edc1d9": 1796915426.7100887,
+  "5626865c8e3f": 1796915426.7100985,
+  "0894527e987e": 1796915440.4525115,
+  "4aab5b81eb70": 1796915440.452568,
+  "978fa5eef21d": 1796915442.0111995,
+  "705b2a5b01fc": 1796915443.6378715
  },
  "sent": [
-  {
-   "id": "d77e2e77dc8d",
-   "ts": 1795701837.804919,
-   "source": "IGN",
-   "title": "Warhammer 40,000: Space Marine 2 Patch 16.0 Goes Live, Expands Vanguard Class, Makes Big Balance Changes, and Much More",
-   "game": "Warhammer 40,000: Space Marine 2",
-   "event": "warhammer 40000 space marine 2 patch 16 released",
-   "msg": 619
-  },
-  {
-   "id": "9675ea516879",
-   "ts": 1795701839.346885,
-   "source": "IGN",
-   "title": "Another Modder Uses AI to Make a Multiplayer Mode for The Last of Us Part 2 — Will Sony Shut This One Down, Too?",
-   "game": "The Last of Us Part 2",
-   "event": "modder uses ai to create tlou part 2 multiplayer mode",
-   "msg": 620
-  },
-  {
-   "id": "ecf889bf3992",
-   "ts": 1795701840.8905425,
-   "source": "Gematsu",
-   "title": "Fate/EXTRA Record characters trailer – Gatou Faction",
-   "game": "Fate/EXTRA Record",
-   "event": "fate extra record gatou faction trailer released",
-   "msg": 621
-  },
-  {
-   "id": "7a9dee8803fe",
-   "ts": 1795701842.449985,
-   "source": "IGN",
-   "title": "GTA 6 Weather Still Not Varied Even After the Patch? PS5 Players Are Sharing a Method That May Help Rain and Thunderstorms Kick In",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 weather issue workaround for ps5 players",
-   "msg": 622
-  },
-  {
-   "id": "dfce377d6b12",
-   "ts": 1795701844.050145,
-   "source": "VGC",
-   "title": "GTA 6 Secret Mission in Capri: How to Find and Complete the Hidden Mission",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 secret capri mission guide",
-   "msg": 623
-  },
-  {
-   "id": "271f45594ba4",
-   "ts": 1795701845.634019,
-   "source": "Gematsu",
-   "title": "Famitsu Sales: 11/16/26 – 11/22/26",
-   "game": "",
-   "event": "famitsu physical game sales japan week of november 22 2026",
-   "msg": 624
-  },
-  {
-   "id": "bd3e7aceb858",
-   "ts": 1795701847.171161,
-   "source": "Eurogamer",
-   "title": "Fans report Umamusume: Pretty Derby AI clone brimming with ads, Cygames gets it taken offline",
-   "game": "Umamusume: Pretty Derby",
-   "event": "umamusume pretty derby ai clone removed from store",
-   "msg": 625
-  },
-  {
-   "id": "21e46148c5e3",
-   "ts": 1795702050.86637,
-   "source": "VGC",
-   "title": "The GTA 6 Spoiler Interview Pt. 1: Rockstar on that Chapter 1 twist, cut content, and more",
-   "game": "GTA 6",
-   "event": "rockstar discusses chapter 1 twist and cut content",
-   "msg": 626
-  },
-  {
-   "id": "b3cc3ea8bb5a",
-   "ts": 1795702052.4221313,
-   "source": "Eurogamer",
-   "title": "\"I'm betting on the sickos\" - Signet City plans to 'expand the scope of RPGs' by drawing on the success of Citizen Sleeper",
-   "game": "",
-   "event": "signet city plans to expand rpg scope",
-   "msg": 627
-  },
-  {
-   "id": "4f8dd1b6ed6b",
-   "ts": 1795705650.6292822,
-   "source": "Gematsu",
-   "title": "Origament: A Paper Adventure now available for PS5, Switch",
-   "game": "Origament: A Paper Adventure",
-   "event": "origament a paper adventure released for ps5 and switch",
-   "msg": 628
-  },
-  {
-   "id": "7740705183ed",
-   "ts": 1795705652.2018697,
-   "source": "Eurogamer",
-   "title": "After playing the game, 30% of polled GTA 6 players want to buy flowers for a loved one, 9% accidentally punched cats",
-   "game": "Grand Theft Auto 6",
-   "event": "gta 6 player survey reveals amusing in-game habits",
-   "msg": 629
-  },
-  {
-   "id": "33125f4cecc6",
-   "ts": 1795705653.7436612,
-   "source": "Gematsu",
-   "title": "Card-based hacking adventure game Hack ’95 to be published by PQube",
-   "game": "Hack ’95",
-   "event": "hack 95 published by pqube",
-   "msg": 630
-  },
-  {
-   "id": "f842ca61b818",
-   "ts": 1795705655.2944443,
-   "source": "Eurogamer",
-   "title": "We are already in a world where people think about promoting games as human-made, Citizen Sleeper creator says",
-   "game": "Citizen Sleeper",
-   "event": "citizen sleeper creator talks about human made game promotion",
-   "msg": 631
-  },
-  {
-   "id": "4f63fd399d43",
-   "ts": 1795705656.831879,
-   "source": "Gematsu",
-   "title": "Retail Hell coming to PS5, Xbox Series, and Switch",
-   "game": "Retail Hell",
-   "event": "retail hell announced for ps5 xbox series and switch",
-   "msg": 632
-  },
-  {
-   "id": "7409ffe443a2",
-   "ts": 1795705658.3909912,
-   "source": "VGC",
-   "title": "Despite being a code in a box, GTA 6’s physical release broke sales records",
-   "game": "Grand Theft Auto 6",
-   "event": "gta 6 physical release breaks sales records in europe",
-   "msg": 633
-  },
-  {
-   "id": "60730915b520",
-   "ts": 1795705660.0230045,
-   "source": "Polygon",
-   "title": "The One Reason Nintendo and Rockstar Can Make Games Like Ocarina of Time and GTA 6",
-   "game": "",
-   "event": "analysis on long term talent retention in game development",
-   "msg": 634
-  },
   {
    "id": "6f2332e9a001",
    "ts": 1795709263.3321323,
@@ -7900,79 +7751,72 @@
    "game": "Call of Juarez Gunslinger",
    "event": "call of juarez gunslinger free on steam",
    "msg": 1381
+  },
+  {
+   "id": "0c078bc4bac5",
+   "ts": 1796915422.3874445,
+   "source": "IGN",
+   "title": "Twin Peaks Co-Creator Gives Just-Announced Game His 'Seal of Approval,' but There's a Mixed Response From Fans",
+   "game": "",
+   "event": "twin peaks co creator gives new game seal of approval",
+   "msg": 1382
+  },
+  {
+   "id": "3d11ad9fcdc1",
+   "ts": 1796915423.961409,
+   "source": "Eurogamer",
+   "title": "CD Projekt Red reportedly developing \"AI-based tools\" to improve efficiency, but everything the player sees \"is created by people for people\"",
+   "game": "",
+   "event": "cd projekt red developing ai tools for efficiency",
+   "msg": 1383
+  },
+  {
+   "id": "73217be031a4",
+   "ts": 1796915425.5098956,
+   "source": "VGC",
+   "title": "GTA 6: Benefactor Schafter S vehicle location",
+   "game": "Grand Theft Auto VI",
+   "event": "gta 6 benefactor schafter s vehicle location",
+   "msg": 1384
+  },
+  {
+   "id": "5626865c8e3f",
+   "ts": 1796915427.0411024,
+   "source": "Polygon",
+   "title": "How Drifloon's Dream Islands work in Pokémon Pokopia",
+   "game": "Pokémon Pokopia",
+   "event": "how drifloons dream islands work in pokemon pokopia",
+   "msg": 1385
+  },
+  {
+   "id": "4aab5b81eb70",
+   "ts": 1796915440.811051,
+   "source": "VGC",
+   "title": "The Game Awards 2026: Here’s where to watch tonight’s big presentation",
+   "game": "",
+   "event": "the game awards 2026 viewing guide",
+   "msg": 1386
+  },
+  {
+   "id": "978fa5eef21d",
+   "ts": 1796915442.4377794,
+   "source": "Polygon",
+   "title": "Dazzling Decorations Pokédex and available Pokémon in Pokémon Pokopia",
+   "game": "Pokémon Pokopia",
+   "event": "pokemon pokopia dazzling decorations pokedex guide",
+   "msg": 1387
+  },
+  {
+   "id": "705b2a5b01fc",
+   "ts": 1796915443.9672768,
+   "source": "Polygon",
+   "title": "Should you help Mattia in GTA 6?",
+   "game": "Grand Theft Auto VI",
+   "event": "gta 6 mattia choice guide",
+   "msg": 1388
   }
  ],
  "pending": {
-  "265027443826": {
-   "url": "https://www.polygon.com/iron-man-not-in-game-awards/",
-   "source": "Polygon",
-   "title": "Iron Man Shows What Can Get A Game Reveal Kicked Out Of The Game Awards",
-   "summary": "Leaks can spoil a trailer's chances of being shown during The Game Awards, according to a new report about Marvel's Iron Man from EA",
-   "content": "While The Game Awards typically features dozens of new game announcements, some don't make the final cut. While we haven't had many public examples of why certain reveals are removed or kicked out of The Game Awards, EA Motive's new Iron Man game changed that.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/iron-man-game.png",
-   "ts": 1796483489.0177712,
-   "msg": 1055
-  },
-  "838004a4783d": {
-   "url": "https://www.gematsu.com/2026/12/silver-palace-version-1-0-burned-to-cinders-launch-trailer-details",
-   "source": "Gematsu",
-   "title": "Silver Palace version 1.0 ‘Burned to Cinders’ launch trailer, details",
-   "summary": "Publisher Elementa and developer Silver Studio shared the official launch trailer and new information for …",
-   "content": "Publisher Elementa and developer Silver Studio shared the official launch trailer and new information for … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Silver-Palace_2026_12-05-26_004.jpg",
-   "ts": 1796486461.3675675,
-   "msg": 1056
-  },
-  "434fe2318c9a": {
-   "url": "https://www.ign.com/articles/another-99-incredible-details-in-gta-6",
-   "source": "IGN",
-   "title": "Another 99 Incredible Details in GTA 6",
-   "summary": "The moment we finalised our first dive into GTA 6’s astonishing attention to detail, GTA 6 immediately provided another avalanche of examples!",
-   "content": "Grand Theft Auto 6 is the best-reviewed video game of the century, and the most successful entertainment product launch of all time. There are a long list of reasons for this, but one of them is its unmatched attention to the smallest of details. The result is yet another long list of blink-and-you’ll-miss-it details, secret systems, and hidden surprises to follow up the previous huge list we made : here are another 99 incredible details in GTA 6. 1. We know that successfully escaping the VCPD in the Prologue triggers an additional cutscene and a bonus segment of gameplay, but did you know that failing in that bonus section – when Lucia must return to the cafe – triggers a different ending for the prologue, where Lucia is bundled into the back of an ambulance rather than than a police car. 2. Relatedly, if you go back to the roof that Lucia runs over in the prologue, her gun can still be found where she tossed it. 3. This is a chapter one/two spoiler but, similarly, if you return to Jason’s house after the devestating end of chapter one, the Rainy Day 5K is still there under the floorboards, and Dolores the snake can be found safe under the stairs. 4. The Thrillbilly Mud Club has its own pirate radio station you can only tune into when nearby. Most of the songs are borrowed from the existing stations, but there are two songs you’ll only hear at the Mud Club: In The End by Linkin Park and Freak on a Leash by Korn. 5. Tyres moving through puddles create their own wakes, and footsteps generate a series of real-time concentric rings. 6. The water from functional sprinklers will trickle off parked cars if you interrupt the streams with them. What’s more, the effect will look different depending on the type of sprinkler. Yes, there are different types of sprinklers in GTA 6. 7. Shadows cast on top of water are clearly visible from below the surface, when looking back up. 8. The effect of blood being released into water is uncannily realistic. 9. Water splashes off swimmers rinsing in freshwater equally realistically. 10. If you shoot a water cooler jug, it will drain to the point you shot it – and the floor around it will be soaked. 11. Shoot an IBC water tank and the water appears to jet out faster near its base, where the pressure is higher, than it does up top. 12. Bullet holes below the waterline will sink a boat, even a large one – it just takes a little longer. 13. Flying through clouds will leave trails of moisture snaking over the cockpit glass, which is something you’ll only ever see if you bring up your phone at that specific moment. 14. Phone screens will realistically accumulate little droplets of water on the screen during rain. 15. The effect of a dye pack explosion can be removed by taking a shower. 16. On that note, however, if Lucia freshens up after applying make-up, it will also be removed. 17. Mirrors in bathrooms fog up after a shower. 18. Yes, you can use waterslides. 19. Holding jump and moving the stick in different directions as you leap into the water will initiate different flips and bombs. 20. Look down at the water in the ports and you’ll see a sheen of oil sitting on the surface. 21. Look into beer bottles, and you’ll see bubbles! 22. If you shake up a can before opening it, it’ll spray out when Jason or Lucia attempt to open it, resulting in a whole different animation where they try to avoid splashing themselves. 23. Splash gasoline over cars and you’ll make a mess of the paint job. 24. Some cars have automatic retractable side mirrors. 25. Steering wheels and seats will automatically adjust for Lucia, since she’s considerably shorter than Jason. 26. Snorkels are not just a cosmetic vehicle option, and they absolutely make it possible to ford deep water that would otherwise disable an unmodified vehicle. 27. Earn golds in all Thrillbilly events and you’ll unlock the coal roll emission type, where you can make your trucks belch sooty back smoke. 28. That’s not the only thing that can smoke while drivin",
-   "image": "https://assets-prd.ignimgs.com/2026/12/04/gta6-another99details-blogroll3-1796352206911.jpg",
-   "ts": 1796486462.9101186,
-   "msg": 1057
-  },
-  "8878759e7c4c": {
-   "url": "https://www.polygon.com/gta-6-national-library-of-france-archive/",
-   "source": "Polygon",
-   "title": "Rockstar Just Preserved GTA 6's Development In An Unprecedented Way",
-   "summary": "The entrusted Bibliothèque nationale de France with never-before-seen materials from GTA 6's development",
-   "content": "It's undeniable that Grand Theft Auto 6 will be one of the most important games of the decade, so efforts to preserve it are certainly appreciated. According to a new report, Rockstar has ensured that the game and its development process will be preserved at the national library of France.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/grand-theft-auto-6-jason-and-lucia-kiss.jpg",
-   "ts": 1796486464.5601177,
-   "msg": 1058
-  },
-  "b977c0e63bc4": {
-   "url": "https://www.gematsu.com/2026/12/yokai-inn-restoration-game-mononoke-inn-announced-for-pc",
-   "source": "Gematsu",
-   "title": "Yokai inn restoration game Mononoke Inn announced for PC",
-   "summary": "Publisher No More Robots and Little Rocket Lab developer Teenage Astronauts have announced Mononoke Inn, …",
-   "content": "Publisher No More Robots and Little Rocket Lab developer Teenage Astronauts have announced Mononoke Inn… Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Mononoke-Inn_2026_12-05-26_006.jpg",
-   "ts": 1796492374.741944,
-   "msg": 1059
-  },
-  "e9a01c605cb8": {
-   "url": "https://www.gematsu.com/2026/12/incremental-city-builder-forager-kingdoms-announced-for-pc",
-   "source": "Gematsu",
-   "title": "Incremental city builder Forager: Kingdoms announced for PC",
-   "summary": "Publisher HopFrog and developer Pataleo Games have announced Forager: Kingdoms, an incremental city builder set …",
-   "content": "Publisher HopFrog and developer Pataleo Games have announced Forager: Kingdoms, an incremental city builder set … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Forager-Kingdoms-Ann_12-05-26.jpg",
-   "ts": 1796492376.3848827,
-   "msg": 1060
-  },
-  "fd6a0815ce7b": {
-   "url": "https://www.gematsu.com/2026/12/cozy-mermaid-adventure-game-merky-bay-announced-for-pc",
-   "source": "Gematsu",
-   "title": "Cozy mermaid adventure game Merky Bay announced for PC",
-   "summary": "Wytchwood developer Alientrap has announced Merky Bay, a cozy mermaid adventure game coming to PC …",
-   "content": "Wytchwood developer Alientrap has announced Merky Bay, a cozy mermaid adventure game coming to PC … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Merky-Bay-Ann_12-05-26.jpg",
-   "ts": 1796492378.144494,
-   "msg": 1061
-  },
   "9dd42fb52467": {
    "url": "https://www.ign.com/articles/fortnite-infinite-kicks-off-new-era-with-major-gameplay-changes-in-launch-trailer",
    "source": "IGN",
@@ -10902,7 +10746,77 @@
    "image": "https://www.videogameschronicle.com/files/2026/12/call-of-juarez-gunslinger.jpg",
    "ts": 1796908737.914777,
    "msg": 1381
+  },
+  "0c078bc4bac5": {
+   "url": "https://www.ign.com/articles/twin-peaks-the-game-mark-frost-approval-fan-reaction",
+   "source": "IGN",
+   "title": "Twin Peaks Co-Creator Gives Just-Announced Game His 'Seal of Approval,' but There's a Mixed Response From Fans",
+   "summary": "Twin Peaks Co-Creator Gives Just-Announced Game His 'Seal of Approval,' but There's a Mixed Response From Fans.",
+   "content": "Yesterday, it was revealed that Twin Peaks is returning — with a new video game . Twin Peaks: The Game is being developed by indie studios Observer Interactive and Radical Forge. It came as a surprise to fans who had long believed that Twin Peaks had come to an end, with the final chapter being the 18-episode Twin Peaks: The Return run in 2017. Twin Peaks: The Game is set between Season 2 of the original run and The Return, so it won't continue the story from where we left off. However, the announcement has drawn a mixed response from fans, some of whom are taking a cynical view of what a Twin Peaks game could look like. Publisher PM Studios describes Twin Peaks as a \"retro-detective game combining investigation with survival horror.\" It's got pixellated visuals in the '90s, PSone style. Here's the official blurb: Twin Peaks: The Game is a retro-inspired, isometric single-player detective game set in the surreal realm of The Black Lodge. The title closely follows Dale Cooper’s shattered and misplaced memories of the eerie events that take place throughout Seasons 1 and 2 of the iconic series. But some are cracking jokes about what kind of features a Twin Peaks game could include, making unfavourable comparisons to games that do a lot to guide players down an intended path. in celebration of the new twin peaks game being announced https://t.co/xHS3QKfd0e — Gecko (@Gecko_alt) December 9, 2026 [Twin Peaks Video Game in 2027] *Orchestral epic version of the intro plays* Gordon Cole: Focus Coop! You can press L3 and R3 Si-multaneously to activate FBI Special Agent vision, where you can see Laura Palmer particles and uncover seeecret hidden clues! — j (@yuandyne) September 9, 2026 \"I can't wait for this to have zero connection to the nuance and spirit of Lynch's work and provide no greater depth than its association to recognisable properties and content,\" said @tsotchke . Others feel that the idea of a Twin Peaks game makes little sense when the show itself inspired so many other games, like the Alan Wake series, the first Life is Strange, and Deadly Premonition. Countering this sentiment, there are some Twin Peaks fans who are very much looking forward to giving the game a try. However, there is one person who definitely believes in the project: Twin Peaks co-creator Mark Frost. He made the series alongside the late David Lynch, who passed away in January 2025. Speaking on Bluesky , Frost threw his support behind Twin Peaks: The Game. \"I’ve been monitoring their progress for years: it has the Frosty seal of approval,\" he said. In response to another fan who expressed their doubts, he says, \"I dig it, but you be the judge.\" Indeed, we now know that the game has been made alongside Frost and the David Lynch estate, at least in consulting roles. In the reveal, the insisted they will remain \"true to the TV series and everything the fans loved about it.\" Given Twin Peaks' place in TV history, that's a tall order. To some, it's a magic that no one else can capture, and many had made their peace with The Return marking the end of the series. Twin Peaks: The Game doesn't currently have a release date. When it launches, it will be available across PC and console.",
+   "image": "https://assets-prd.ignimgs.com/2026/12/09/twinpeaksthumb-1796844690837.png",
+   "ts": 1796915422.3874488,
+   "msg": 1382
+  },
+  "3d11ad9fcdc1": {
+   "url": "https://www.eurogamer.net/cd-projekt-red-the-witcher-4-cyberpunk-2-gen-ai-made-by-people",
+   "source": "Eurogamer",
+   "title": "CD Projekt Red reportedly developing \"AI-based tools\" to improve efficiency, but everything the player sees \"is created by people for people\"",
+   "summary": "CD Projekt Red, one of the world's largest and most successful game developers, is reportedly developing AI-based tools to improve its efficiency. However, the company insisted that everything the player sees in its games will be \"created by people for people\". Read more",
+   "content": "",
+   "image": "https://assetsio.gnwcdn.com/geralt-witcher-3-remastered.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "ts": 1796915423.9614134,
+   "msg": 1383
+  },
+  "73217be031a4": {
+   "url": "https://www.videogameschronicle.com/guide/gta-6-benefactor-schafter-s-vehicle-location/",
+   "source": "VGC",
+   "title": "GTA 6: Benefactor Schafter S vehicle location",
+   "summary": "Where to find the Benefactor Schafter S in Grand Theft Auto 6",
+   "content": "Where to find the Benefactor Schafter S in Grand Theft Auto 6… Source",
+   "image": "https://www.videogameschronicle.com/files/2026/12/GTA-6-Benefactor-Schafter-S-vehicle-location-2-1.jpg",
+   "ts": 1796915425.5098994,
+   "msg": 1384
+  },
+  "5626865c8e3f": {
+   "url": "https://www.polygon.com/pokemon-pokopia-dream-islands-drifloon-dolls/",
+   "source": "Polygon",
+   "title": "How Drifloon's Dream Islands work in Pokémon Pokopia",
+   "summary": "In Pokopia, Drifloon can take you to Dream Islands, which are filled with materials to take home. We explain how they work in our guide.",
+   "content": "In Pokémon Pokopia , you'll meet a Drifloon who will offer to take you to Dream Islands pretty early on. Dream Islands are useful places you can visit every day filled with resources, comparable to the Nook Islands you'd visit in Animal Crossing: New Horizons . The islands you visit will be randomized, and you'll be able to visit a new island every day.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/obs64_2026-12-10_09-31-30.jpg",
+   "ts": 1796915427.0411074,
+   "msg": 1385
+  },
+  "4aab5b81eb70": {
+   "url": "https://www.videogameschronicle.com/news/the-game-awards-2026-heres-where-to-watch-tonights-big-presentation/",
+   "source": "VGC",
+   "title": "The Game Awards 2026: Here’s where to watch tonight’s big presentation",
+   "summary": "A number of big reveals are expected GTA is the favourite to win Game of the Year",
+   "content": "A number of big reveals are expected GTA is the favourite to win Game of the Year… Source",
+   "image": "https://www.videogameschronicle.com/files/2026/11/56601a04-2026_tga_keyart_16x9-copy-scaled-1.webp",
+   "ts": 1796915440.8110566,
+   "msg": 1386
+  },
+  "978fa5eef21d": {
+   "url": "https://www.polygon.com/pokemon-pokopia-dazzling-decorations-dlc-pokedex-list-specialty/",
+   "source": "Polygon",
+   "title": "Dazzling Decorations Pokédex and available Pokémon in Pokémon Pokopia",
+   "summary": "Here's the Pokémon Pokopia Dazzling Decorations DLC Pokédex list with all the new Pokémon, their habitats and specialties.",
+   "content": "A unique Pokédex comes with Pokémon Pokopia 's Dazzling Decorations DLC , expanding the list of Pokémon you can become friends with. This new update lets you meet the fashion enthusiast Galcremie, the naturally gorgeous Butterfree, and many others. However, you only have access to Dazzling Decorations Pokédex if you have purchased the DLC.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/pokopia_guide_dazzlingdecorationspokedex_lead.jpg",
+   "ts": 1796915442.4377844,
+   "msg": 1387
+  },
+  "705b2a5b01fc": {
+   "url": "https://www.polygon.com/gta-6-mattia-help-or-refuse-shoot-spare/",
+   "source": "Polygon",
+   "title": "Should you help Mattia in GTA 6?",
+   "summary": "Here's what happens when you shoot, spare, or help Mattia in GTA 6",
+   "content": "Deciding whether to help or refuse Mattia in Grand Theft Auto 6 is difficult, since he's not exactly your best friend. However, your decisions regarding Mattia will not only affect his story, but also change your criminal profile. You can get extra activities and cutscenes depending on your decision, before discovering Mattia's fate at the end of the main story.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta6-help-mattia-1.jpg",
+   "ts": 1796915443.9672818,
+   "msg": 1388
   }
  },
- "updated_at": "2026-12-10T13:22:54Z"
+ "updated_at": "2026-12-10T15:14:39Z"
 }
