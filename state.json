@@ -1,10 +1,6 @@
 {
  "telegram_offset": 990434161,
  "seen": {
-  "99e215e677f9": 1795657480.3025835,
-  "4271e6207dc9": 1795657482.1152062,
-  "8170b182a863": 1795660937.4594264,
-  "34e09dac08f8": 1795660937.4594588,
   "3370d5aa30a8": 1795664574.9505553,
   "7293b5883762": 1795664574.950585,
   "4017bdd97522": 1795664576.67035,
@@ -1522,36 +1518,15 @@
   "467077bf7bd0": 1796863629.0824656,
   "f95f28162ec1": 1796863630.7653747,
   "e3b8df4e644a": 1796863632.4802704,
-  "932db7a3046c": 1796863634.147854
+  "932db7a3046c": 1796863634.147854,
+  "52a1c0beeb43": 1796870238.7458858,
+  "7fce20eae264": 1796870402.665098,
+  "d0c4397a7d73": 1796870404.2331014,
+  "d8fb70e5a093": 1796870405.760317,
+  "094078e34eac": 1796870407.2981236,
+  "894c7c66a746": 1796870408.8176448
  },
  "sent": [
-  {
-   "id": "99e215e677f9",
-   "ts": 1795657480.9150612,
-   "source": "IGN",
-   "title": "Spotify Reveals Massive Spike in Streams for Music Featured in GTA 6",
-   "game": "Grand Theft Auto 6",
-   "event": "spotify reveals massive spike in gta 6 music streams",
-   "msg": 609
-  },
-  {
-   "id": "4271e6207dc9",
-   "ts": 1795657482.6670306,
-   "source": "Gematsu",
-   "title": "Xenoblade Chronicles 3 – Nintendo Switch 2 Edition ‘Overview’ trailer",
-   "game": "Xenoblade Chronicles 3 – Nintendo Switch 2 Edition",
-   "event": "xenoblade chronicles 3 switch 2 edition overview trailer",
-   "msg": 610
-  },
-  {
-   "id": "34e09dac08f8",
-   "ts": 1795660938.4010856,
-   "source": "Steam",
-   "title": "Team Fortress 2 Update Released",
-   "game": "Team Fortress 2",
-   "event": "team fortress 2 new update released",
-   "msg": 611
-  },
   {
    "id": "7293b5883762",
    "ts": 1795664575.4702284,
@@ -7716,59 +7691,54 @@
    "game": "Alien Architects",
    "event": "alien architects announced for pc",
    "msg": 1350
+  },
+  {
+   "id": "7fce20eae264",
+   "ts": 1796870403.0329845,
+   "source": "Gematsu",
+   "title": "Rizz Dungeon: Skeleton Key to My Heart launches February 9, 2027",
+   "game": "Rizz Dungeon: Skeleton Key to My Heart",
+   "event": "rizz dungeon skeleton key to my heart release date",
+   "msg": 1351
+  },
+  {
+   "id": "d0c4397a7d73",
+   "ts": 1796870404.5601935,
+   "source": "Gematsu",
+   "title": "Cozy magic decorating game Design & Conjure launches April 23, 2027 for PS5, Xbox Series, Switch, and PC",
+   "game": "Design & Conjure",
+   "event": "design and conjure release date announced",
+   "msg": 1352
+  },
+  {
+   "id": "d8fb70e5a093",
+   "ts": 1796870406.0980084,
+   "source": "Gematsu",
+   "title": "Pixel art survival horror game Zero Hope announced for PC",
+   "game": "Zero Hope",
+   "event": "zero hope announced for pc",
+   "msg": 1353
+  },
+  {
+   "id": "094078e34eac",
+   "ts": 1796870407.61753,
+   "source": "GamesRadar",
+   "title": "Palworld communications lead reacts to Pocketpair not receiving any award nominations in 2026",
+   "game": "Palworld",
+   "event": "palworld dev responds to game awards nomination snub",
+   "msg": 1354
+  },
+  {
+   "id": "894c7c66a746",
+   "ts": 1796870409.1482265,
+   "source": "PC Gamer",
+   "title": "The Game Awards premieres live on Thursday, here's exactly when and where to watch and what to expect",
+   "game": "",
+   "event": "the game awards 2026 schedule and expectations",
+   "msg": 1355
   }
  ],
  "pending": {
-  "e072ee41250c": {
-   "url": "https://www.polygon.com/petit-planet-codes-list-redeem-how-to/",
-   "source": "Polygon",
-   "title": "All active Petit Planet codes list",
-   "summary": "Petit Planet codes give you free currency like Sea Whistles and Lucasprouts. These are all the active Petit Planet codes and how to redeem them",
-   "content": "Petit Planet codes make your interstellar life that bit more comfortable with the free stuff they provide. You'll get things like Sea Whistles (one of the game's currency types) and Lucasprouts, another currency you can turn into Sea Whistles, among other things. Petit Planet launched with a handful of active codes, and HoYoverse has a tradition of providing at least a few during every update even well after launch.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/petit-planet-release-date-trailer-thumb.jpg",
-   "ts": 1796399885.552927,
-   "msg": 1023
-  },
-  "86aa075e1c57": {
-   "url": "https://www.ign.com/articles/the-game-awards-live-music-gta-6",
-   "source": "IGN",
-   "title": "The Game Awards 2026 to Feature Live Musical Set From GTA 6",
-   "summary": "A live performance of GTA 6’s soundtrack is heading to The Game Awards 2026. Whether that means it’s French electronic dance duo Justice, who did the game’s original score, or artists who debuted tracks in the game isn’t clear just yet.",
-   "content": "A live performance of GTA 6 ’s soundtrack is heading to The Game Awards 2026. Whether that means it’s French electronic dance duo Justice , who did the game’s original score, or artists who debuted tracks in the game isn’t clear just yet. The news was announced in a tweet from the official TGA account. “THE MUSIC OF GRAND THEFT AUTO VI,” it said . “One night only. A special live performance at #TheGameAwards.” GTA 6: The Album is officially the first game soundtrack to land at No. 1 on the Billboard 200 albums chart . In fact, it was the first game soundtrack to crack the top 20. Flower In A Hurricane by Justice, featuring fellow Grammy winners Tame Impala and SZA alongside King Gizzard & The Lizard Wizard, managed to break into the majority of the major charts’ top 10 lists. Even as all the Christmas music jostles back into the charts, the song sits at number 15 on Apple Music. On Spotify it did even better, sitting in the number one spot since launch and only moving down to third place this week because it’s a Mariah Carey and Wham! time of the year. If I were a betting man, I’d put money on Flower In a Hurricane being one of the tracks featured at TGA. Rockstar reportedly spent $11 million to $16+ million licensing music for GTA 6. It’s no surprise when you look at the track list, which features well-known songs from artists across every major genre. It also features a range of new tracks from artists such as Travis Scott, Morgan Wallen, and Dua Lipa. It feels like one of the only musicians not included is Doja Cat, who recently took to social media to tell everyone how disappointed she was about not being in GTA 6 . It does feel a bit like not being picked for a sports team. You can watch the performance, whatever it turns out to be, during The Game Awards live at 4.30pm PT / 7.30pm ET on December 10, 12.30am UK time on December 11. We’ve got the Official GTA 6 guide here on IGN, complete with comprehensive walkthroughs for every chapter and mission. No matter where you are in the story, you’ll want to check our guides to Chapter 1 Missables , Chapter 2 Missables , Chapter 3 Missables , and Chapter 4 Missables before moving on. Our guides and interactive map can also help you track down Standout Vehicles and Unique Weapon Variants , plus collectibles like Discovered Styles and much more.",
-   "image": "https://assets-prd.ignimgs.com/2026/12/04/gtavi-48-1796400313551.jpg",
-   "ts": 1796403266.0975547,
-   "msg": 1024
-  },
-  "5957cd326a5e": {
-   "url": "https://www.videogameschronicle.com/guide/gta-6-frampton-islands-bunker-code/",
-   "source": "VGC",
-   "title": "GTA 6 Frampton Islands Bunker Code: How to open the bunker and Easter egg explained",
-   "summary": "How to open the Frampton Islands bunker",
-   "content": "How to open the Frampton Islands bunker… Source",
-   "image": "https://www.videogameschronicle.com/files/2026/12/gta-6-frampton-islands-bunker-code-3.jpg",
-   "ts": 1796403267.7822824,
-   "msg": 1025
-  },
-  "893133093eff": {
-   "url": "https://www.gematsu.com/2026/12/marvels-wolverine-update-now-available-adds-new-suit-expanded-combat-options-permadeath-mode-and-more",
-   "source": "Gematsu",
-   "title": "Marvel’s Wolverine update now available, adds new suit, expanded combat options, Permadeath mode, and more",
-   "summary": "Publisher Sony Interactive Entertainment and developer Insomniac Games have released a free update for Marvel’s …",
-   "content": "Publisher Sony Interactive Entertainment and developer Insomniac Games have released a free update for Marvel’s … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Marvels-Wolverine-Update_12-04-26.jpg",
-   "ts": 1796403269.6028202,
-   "msg": 1026
-  },
-  "cbfef78b8630": {
-   "url": "https://www.polygon.com/divinity-rpg-larian-baldurs-gate-3-player-choice/",
-   "source": "Polygon",
-   "title": "Divinity’s Choices ‘Make Baldur’s Gate 3 Look Like It Was a Linear Game,’ Teases Larian",
-   "summary": "Larian Studios says upcoming RPG Divinity will be ‘the same leap as you saw from Divinity: Original Sin 2 to Baldur’s Gate 3’",
-   "content": "It's only been three years since Baldur's Gate 3 was released, but Larian Studios' RPG has already firmly established itself as one of the genre's best games. It delivers complex turn-based combat, an expansive and reactive world, and some of the best-written video game characters ever. But one of the game's most exceptional qualities is how it replicates the experience of playing in a tabletop role-playing game campaign by emphasizing the power of choice. Larian claims its next game will take that design even further.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/12/divinity-town-burning.JPG",
-   "ts": 1796403271.1613631,
-   "msg": 1027
-  },
   "106d3609f147": {
    "url": "https://www.eurogamer.net/prison-architect-2-indefinite-delay-finally-release-date",
    "source": "Eurogamer",
@@ -10718,7 +10688,57 @@
    "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Alien-Architects-Ann_12-09-26.jpg",
    "ts": 1796863634.608426,
    "msg": 1350
+  },
+  "7fce20eae264": {
+   "url": "https://www.gematsu.com/2026/12/rizz-dungeon-skeleton-key-to-my-heart-launches-february-9-2027",
+   "source": "Gematsu",
+   "title": "Rizz Dungeon: Skeleton Key to My Heart launches February 9, 2027",
+   "summary": "Rizz Dungeon: Skeleton Key to My Heart, a monster girl romance dungeon crawler where flirting …",
+   "content": "Rizz Dungeon: Skeleton Key to My Heart, a monster girl romance dungeon crawler where flirting … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Rizz-Dungeon-Date_12-09-26.jpg",
+   "ts": 1796870403.0329893,
+   "msg": 1351
+  },
+  "d0c4397a7d73": {
+   "url": "https://www.gematsu.com/2026/12/cozy-magic-decorating-game-design-conjure-launches-april-23-2027-for-ps5-xbox-series-switch-and-pc",
+   "source": "Gematsu",
+   "title": "Cozy magic decorating game Design & Conjure launches April 23, 2027 for PS5, Xbox Series, Switch, and PC",
+   "summary": "Cozy magic decorating game Design & Conjure will launch for PlayStation 5, Xbox Series, Switch, …",
+   "content": "Cozy magic decorating game Design & Conjure will launch for PlayStation 5, Xbox Series, Switch… Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Design-Conjure-Date_12-09-26.jpg",
+   "ts": 1796870404.5601983,
+   "msg": 1352
+  },
+  "d8fb70e5a093": {
+   "url": "https://www.gematsu.com/2026/12/pixel-art-survival-horror-game-zero-hope-announced-for-pc",
+   "source": "Gematsu",
+   "title": "Pixel art survival horror game Zero Hope announced for PC",
+   "summary": "Night Reverie developer Somber Pixel has announced Zero Hope, a pixel art side-scrolling survival horror …",
+   "content": "Night Reverie developer Somber Pixel has announced Zero Hope, a pixel art side-scrolling survival horror … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Zero-Hope-Ann_12-09-26.jpg",
+   "ts": 1796870406.098012,
+   "msg": 1353
+  },
+  "094078e34eac": {
+   "url": "https://www.gamesradar.com/games/survival/palworld-communications-lead-reacts-to-pocketpair-not-receiving-any-award-nominations-in-2026-id-have-loved-to-see-the-team-recognised/",
+   "source": "GamesRadar",
+   "title": "Palworld communications lead reacts to Pocketpair not receiving any award nominations in 2026",
+   "summary": "Bucky is taking the Game Awards snub in stride",
+   "content": "null It's never easy for a game developer to lose out on a big award, but I can only imagine it's even worse being left out of the list of nominees entirely. That's the position Palworld developer Pocketpair has found itself after releasing the survival hit's 1.0 update this year, but it's famously outspoken publishing and communications lead, Bucky, is taking it all in stride. For the filthy casuals among us (no judgment), Palworld could have been eligible for the 2026 awards season despite initially launching in 2024 because it wasn't until this year that its 1.0 update brought it out of early access and it fully launched. Unfortunately though, with the Golden Joysticks in the rearview and the Game Awards nominations having recently been confirmed as excluding Palworld, it looks like Pocketpair isn't winning any major awards this year. That's been a big blow to the game's diehard community, but people in that group would do well to read this reaction from Mr. Palworld himself: \"With the last few awards lists now out, it looks like Palworld is ending 2026 without any nominations,\" he writes. \"I’d have loved to see the team recognised, but we’ve already had an incredible year and seeing so many of you enjoy 1.0 has given us plenty to celebrate. \"Thank you so much for your endless support! The last 2 years have truly been life-changing and I'm grateful to have played a small part in it.\" While Bucky is respectably dignified in his response to the multiple snubs this year, he's still holding out hope for one last chance at validation. \"That said, if we somehow sneak into the Steam Awards nominations...forgive me for I shall be spamming for your votes!\" he says. \"The beacons will be lit, gamers.\" With the last few awards lists now out, it looks like Palworld is ending 2026 without any nominations.I’d have loved to see the team recognised, but we’ve already had an incredible year and seeing so many of you enjoy 1.0 has given us plenty to celebrate. Thank you so much for your endless support! The last 2 years have truly been life-changing and I'm grateful to have played a small part in it. ...that said, if we somehow sneak into the Steam Awards nominations...forgive me for I shall be spamming for your votes! The beacons will be lit, gamers😇 December 9, 2026 If I can offer some humble words of encouragement to Pocketpair, having played quite a bit of Palworld during early access, it not being nominated probably has much more to do with the unparalleled slate of releases this year across a wide range of genres. GTA 6 , the literal biggest game of all time, came out just a few weeks ago, so it's easy to forget that so did Resident Evil Requiem, Pragmata, Marvel's Wolverine, 007 First Light, The Blood of Dawnwalker, and more relevant to Palworld, huge online co-op sensations like Valheim 1.0, Path of Exile 2 1.0, and Big Walk. In other words, I'm glad to hear Bucky, and hopefully by extension Pocketpair, isn't too disheartened to miss out on this year's awards season. Palworld's a winner in our hearts. Palworld 1.1 is an update \"based on fan requests,\" Pocketpair lead teases, and it's arriving in under 2 weeks",
+   "image": "https://cdn.mos.cms.futurecdn.net/jU3HQtpVt8azFw4GmDC9f8-1920-80.jpg",
+   "ts": 1796870407.6175334,
+   "msg": 1354
+  },
+  "894c7c66a746": {
+   "url": "https://www.pcgamer.com/gaming-industry/events-conferences/what-time-is-the-game-awards-2026/",
+   "source": "PC Gamer",
+   "title": "The Game Awards premieres live on Thursday, here's exactly when and where to watch and what to expect",
+   "summary": "Trailers, more trailers, and some trophies too.",
+   "content": "<p><br></p> The end of another year is here which means its GOTY season. Among oh so many other award-giving bodies (PC Gamer included, not for nuthin'), the flashiest of them is The Game Awards hosted by Geoff Keighley live from Los Angeles. As always, TGA will have musical performances, world premiere trailers, and guest appearances. Oh, and they'll probably remember to hand out some awards too. What time are The Game Awards 2026? The Game Awards take place live in Los Angeles at 4:30 pm Pacific on Thursday, December 10 this year. It streams on basically any service you can name, and a few I didn't even realize aired live events: YouTube , Twitch , Facebook , Spotify , and, for some reason, PlayStation 5 live TV . Here's when it airs in other time zones around the world: Location Time Los Angeles 4:30 pm PST New York 7:30 pm EST São Paulo 9:30 pm BRT London 12:30 am GMT, December 11 Berlin 1:30 am CET, December 11 Sydney 11:30 am AEDT, December 11 Auckland 1:30 pm NZDT, December 11 What games will be at The Game Awards? You can check out the full list of The Game Awards nominees for 2026 and expect all the big names on the nominees list to be present at the show. The biggest nomination categories are pretty dominated by: Rockstar (GTA 6) Remedy (Control Resonant) IO Interactive (007 First Light), Capcom (Resident Evil Requiem, Pragmata) S-Game (Phantom Blade Zero) Nintendo (Ocarina of Time remake) As ever, the actual awards part of The Game Awards is going to get elbowed outta the way by a bunch of World Premiere trailers, so it's a mix of an actual awards show with trophies and speeches with a usual gaming trailer showcase. Here's some of what Geoff Keighley has teased so far: A \"new technology\" called Soul Atomic Heart: The Cube Something about The Witcher series Crossfire Exodus",
+   "image": "https://cdn.mos.cms.futurecdn.net/d3GDWQw79MfNTGgYBGiFA9-1920-80.jpg",
+   "ts": 1796870409.1482296,
+   "msg": 1355
   }
  },
- "updated_at": "2026-12-10T00:51:10Z"
+ "updated_at": "2026-12-10T02:44:05Z"
 }
