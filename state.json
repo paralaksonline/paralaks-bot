@@ -1,9 +1,6 @@
 {
  "telegram_offset": 990434163,
  "seen": {
-  "87447f573558": 1795723702.5292125,
-  "3fda6074280a": 1795724058.9770133,
-  "9419c6de0db1": 1795726787.1786337,
   "ada7084186df": 1795726945.8211844,
   "3c4313737c47": 1795726947.4885414,
   "513a5f13696b": 1795730217.7277737,
@@ -1577,18 +1574,18 @@
   "b0515f715a5a": 1796932146.4005213,
   "7f95605e3fbe": 1796932147.9638042,
   "d7dbf0ccfbf0": 1796932149.6967869,
-  "4ce4a5fde987": 1796932151.2129714
+  "4ce4a5fde987": 1796932151.2129714,
+  "418e0f4e1609": 1796936223.2786689,
+  "2b42e6b2e380": 1796936241.1833022,
+  "0dc646634b6b": 1796936241.1833382,
+  "e66b9b9a33c4": 1796936242.7644506,
+  "8f032da51384": 1796936244.3472612,
+  "431ddc5daadc": 1796936244.34815,
+  "7af5009ad41b": 1796936244.3481596,
+  "25124ad34a41": 1796936245.901942,
+  "fd3be6e4472a": 1796936247.5532675
  },
  "sent": [
-  {
-   "id": "3fda6074280a",
-   "ts": 1795724059.4274867,
-   "source": "Eurogamer",
-   "title": "The Witcher 3's new patch adds 40 cross-platform mods, fixes plenty of game-breaking bugs and \"various lighting issues\"",
-   "game": "The Witcher 3: Wild Hunt",
-   "event": "the witcher 3 new patch adds cross-platform mods and fixes bugs",
-   "msg": 655
-  },
   {
    "id": "ada7084186df",
    "ts": 1795726946.2884116,
@@ -7879,59 +7876,54 @@
    "game": "BioShock: The Collection",
    "event": "bioshock the collection legacy edition update released",
    "msg": 1420
+  },
+  {
+   "id": "0dc646634b6b",
+   "ts": 1796936241.5642922,
+   "source": "IGN",
+   "title": "Humble’s Award Nomination Bundle Includes Citizen Sleeper, Disco Elysium, and 6 More Games for $15",
+   "game": "",
+   "event": "humble award nomination bundle released",
+   "msg": 1421
+  },
+  {
+   "id": "e66b9b9a33c4",
+   "ts": 1796936243.1471431,
+   "source": "IGN",
+   "title": "Embracer CEO Says Proving Company Can Lead Lord of the Rings Is 'Going to Take Time,' After It Went Through 2 Years of 'Reset Mode'",
+   "game": "",
+   "event": "embracer ceo discusses lord of the rings",
+   "msg": 1422
+  },
+  {
+   "id": "7af5009ad41b",
+   "ts": 1796936244.7017992,
+   "source": "GamesRadar",
+   "title": "GTA 6 took \"whatever bits of DNA were appropriate\" from Grand Theft Auto 4 and 5, Rockstar lead says",
+   "game": "Grand Theft Auto VI",
+   "event": "rockstar says gta 6 took dna from gta 4 and 5",
+   "msg": 1423
+  },
+  {
+   "id": "25124ad34a41",
+   "ts": 1796936246.3531296,
+   "source": "Insider Gaming",
+   "title": "LoL Preseason 2027 Will Come With a Huge Quality-of-Life Update",
+   "game": "League of Legends",
+   "event": "league of legends preseason 2027 quality of life update",
+   "msg": 1424
+  },
+  {
+   "id": "fd3be6e4472a",
+   "ts": 1796936248.0506525,
+   "source": "Insider Gaming",
+   "title": "Free Pokémon Pokopia DLC Stream Pack Released",
+   "game": "Pokémon Pokopia",
+   "event": "pokemon pokopia free stream pack dlc",
+   "msg": 1425
   }
  ],
  "pending": {
-  "c5c7f5e01109": {
-   "url": "https://www.pcgamer.com/games/grand-theft-auto/modder-breaks-into-gta-6s-zombie-minigame-as-jason-and-lucia-to-discover-shockingly-detailed-city/",
-   "source": "PC Gamer",
-   "title": "Modder breaks into GTA 6's zombie minigame as Jason & Lucia to discover shockingly detailed city",
-   "summary": "Neat.",
-   "content": "<p><br></p> As reported by Eurogamer , experienced PlayStation-focused modder Speclizer has managed to load into the map from GTA 6's game-within-a-game, Street Trash 3, with full control of Jason and Lucia. This has allowed Speclizer to analyze the in-universe Liberty City pastiche, Freedom City, in greater detail than is usually possible with Street Trash 3's isometric camera. Speclizer has uploaded two videos of the map from GTA 6's normal camera perspective. One shows survival gameplay against zombies in the map at nighttime, essentially converting Street Trash 3's gameplay to GTA 6's normal third person shooting. The other video shows Jason exploring the map during the day with no zombies loaded, allowing a relaxed inspection of the map's details. And it really is something, a level of urban environmental detail that most games can only aspire to. Like many commenters, I'm impressed at how New York it all is, really selling the gag of Freedom City as a videogame parody of Liberty City, as LC is to NYC. I've seen some speculation that this is indicative of future Liberty City DLC, harkening back to the cancelled story addition that was planned for GTA 5, but I just don't buy that. GTA 6 is so lavish as to have multiple game-within-a-game gags, including its showstopper artsy indie sendup, Tenebrae Lux. This Freedom City exercise was undoubtedly good practice for Rockstar's artists to create a Liberty City-style environment at current gen levels of graphical detail, but I think it's a big stretch to read future plans from it. The game-within-a-game is one of my favorite gags a videogame can contain, and GTA 6's offerings have to be the finest execution I've ever seen. We've come a long way from System Shock 2's GamePig , which featured a variety of delightful flip phone-level games like Definitely Not Minesweeper and Pong With The Serial Numbers Filed Off. For more of our GTA 6 coverage, including guides, you can check out our Grand Theft Auto 6 hub page . Grand Theft Auto 6 GTA 6 guide : One-stop info shop GTA 6 PC release : When's it happening? GTA 6 online : Is it happening? GTA 6 characters : Characters and cast GTA 6 achievements : How to check off the list",
-   "image": "https://cdn.mos.cms.futurecdn.net/dwxifSrgRWzUwvmTbTdSRV-1920-80.jpg",
-   "ts": 1796583381.9726248,
-   "msg": 1094
-  },
-  "77a26dd69ffa": {
-   "url": "https://www.polygon.com/mouse-work-impressions-switch-2/",
-   "source": "Polygon",
-   "title": "New Switch 2 Game Finally Puts the Console’s Most Overlooked Feature to Use",
-   "summary": "Mouse Work puts the Switch 2's mouse controls to the work in a fun, if mixed, multiplayer package.",
-   "content": "When Nintendo first announced that the Switch 2’s Joy-cons could be used like computer mice , two thoughts crossed my mind. One was that it would surely be another in a long line of Nintendo gimmicks used sparingly in a handful of first-party games. The other was that some indie developer was going to have a field day with the feature.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/02/switch-2-joycon-mouse.png",
-   "ts": 1796586369.9390836,
-   "msg": 1095
-  },
-  "d07d8783dea5": {
-   "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-gave-steam-a-weaker-november-than-the-previous-year-for-the-first-time-ever-and-83-percent-of-new-steam-games-failed-to-crack-10-concurrent-players-but-its-still-on-track-for-a-record-breaking-2026/",
-   "source": "PC Gamer",
-   "title": "GTA 6 gave Steam a weaker November than the previous year for the first time ever and 83% of new Steam games failed to crack 10 concurrent players, but it's still on track for a record-breaking 2026",
-   "summary": "It's a weird time for enjoying games on the personal computer.",
-   "content": "<p><br></p> The latest Alinea Insight newsletter on December 1 (spotted via VGC ) dug into some of the stats surrounding the current flood of games on Steam⁠—and the absence of one very important game in particular. Alinea's data largely supports my personal experience of Steam remaining perfectly usable, and games still break out like they always have based on word of mouth or third party coverage⁠—see the excellent Queen's Domain , which launched at the end of October. But there's been a yearslong growing tension between player loyalty to Steam and dissatisfaction among developers. As a player, I'm still Steam for life, but the platform's 30% cut of sales and uneven content moderation⁠—laissez faire, except when it's weirdly, glaringly not⁠ —were frustrating developers before the slop game tide added yet another stressor. Valve has generally shied away from overt moderation and curation of Steam as much as possible, and I think it has a lot of runway with ubiquity and player goodwill before developer-side issues become acute. The money's still good, for one, with Steam having already nearly matched its 2025 total revenue at the end of November ($19.86 vs. $19.93 billion, according to Alinea). But Valve clearly has to act if staple events like Next Fest are being so heavily impacted . Steam needs devs to buy into it to keep the machine running. That may not be a problem within the next year, but it will be eventually. On the GTA side, the fact that Rockstar's console-only release had an observable revenue impact on Steam is kind of staggering: This is the first time in Steam's recorded history that its revenue in November (classically a major month for releases) has declined from one year to the next. I'm reminded of how GTA 6's launch had a similar observable impact on all internet traffic , at least according to Comcast. Equally impressive is that this seems to just be a speedbump on Steam's way to a record-breaking year for revenue. Grand Theft Auto 6 GTA 6 guide : One-stop info shop GTA 6 cars : The fastest and flashest GTA 6 unique weapons : The best to grab early Criminal profiles : GTA 6's honor system How to steal cars : All the ways to boost a ride",
-   "image": "https://cdn.mos.cms.futurecdn.net/LYQ9euGgaqKzBnya6b3R4b-1920-80.jpg",
-   "ts": 1796589299.4745712,
-   "msg": 1096
-  },
-  "3ea20c8cb32d": {
-   "url": "https://www.videogameschronicle.com/guide/should-you-shoot-gustavo-in-gta-6/",
-   "source": "VGC",
-   "title": "Should You Shoot Gustavo in GTA 6? Kill or Spare Choice Explained",
-   "summary": "Here's what happens if you shoot Gustavo or don't in GTA 6",
-   "content": "Here's what happens if you shoot Gustavo or don't in GTA 6… Source",
-   "image": "https://www.videogameschronicle.com/files/2026/12/Should-You-Shoot-Gustavo-in-GTA-6-2.jpg",
-   "ts": 1796589301.1854715,
-   "msg": 1097
-  },
-  "994b02707861": {
-   "url": "https://www.gamesradar.com/games/mortal-kombat/mortal-kombat-co-creator-ed-boon-shoots-down-rumors-says-the-next-game-in-the-fighting-series-wont-be-another-reboot/",
-   "source": "GamesRadar",
-   "title": "Mortal Kombat co-creator Ed Boon says the next game in the fighting series won't be another reboot",
-   "summary": "As Mortal Kombat 1 nears 9.5 million in sales",
-   "content": "<p>Kaan freelances for various websites including Rock Paper Shotgun, Eurogamer, and this one, Gamesradar. He particularly enjoys writing about spooky indies, throwback RPGs, and anything that's vaguely silly. Also has an English Literature and Film Studies degree that he'll soon forget.</p> Mortal Kombat ko-kreator Ed Boon seemingly confirms that another Mortal Kombat game is planned, but despite recent rumors swirling around the internet, the next gory fighting romp won't reboot the series yet again. Following Paramount Skydance's controversial acquisition of Warner Bros Discovery - a deal worth around $110 billion - there's been some concern about what might happen to the entertainment company's video game division, which consists of TT Games (Lego), Rocksteady (Batman Arkham), Avalanche Software (Hogwarts Legacy) and Netherrealm (Injustice, Mortal Kombat), among many other development studios. Some recent whispers have raised speculation about the state of Netherrealm in particular, with one rumor suggesting that Injustice 3 is in some form of production, while Mortal Kombat cooks up the series' third reboot - or fourth, depending on who you ask - straight after 2023's Mortal Kombat 1 took us to a completely separate timeline. Ed Boon didn't have much to say about the Injustice 3 rumors, but the fighting game maestro did come out to deny talk of another Mortal Kombat timeline reset. \"Next MK not another reboot,\" he said in a brief tweet this weekend. If Netherrealm Studios is busy making another superpowered DC fighter, I would doubt the next Mortal Kombat is very far along in production at all, though it seems Boon has given the sequel enough thought to definitively say that it won't split the timeline again or take us to another multiverse, at least. With so much corporate upheaval happening behind the scenes at Warner Bros, we won't know for sure until Mortal Kombat 2 (Mortal Kombat 12?) is actually in our hands. Elsewhere, Boon confirmed that Mortal Kombat 1 is actually one of the best-selling fighting games around. The last game in the series is apparently nearing 9.5 million in sales, but \"the online lobbies are a story for another time.\" Mortal Kombat devs are \"definitely pursuing\" another entry in the gory fighting game series, even as Injustice 3 rumors heat up",
-   "image": "https://cdn.mos.cms.futurecdn.net/22hXNmctiQbSnUM3Dz2ez9-1920-80.jpg",
-   "ts": 1796589303.0630937,
-   "msg": 1098
-  },
   "dc17fc3eb1e6": {
    "url": "https://insider-gaming.com/all-petit-planet-food-recipes-explained-how-to-make/",
    "source": "Insider Gaming",
@@ -10881,7 +10873,57 @@
    "image": "https://www.gematsu.com/wp-content/uploads/2026/12/BioShock-Legacy-Collection_12-10-26.jpg",
    "ts": 1796932150.012858,
    "msg": 1420
+  },
+  "0dc646634b6b": {
+   "url": "https://www.ign.com/articles/humble-bundle-award-nomination-bundle-2026",
+   "source": "IGN",
+   "title": "Humble’s Award Nomination Bundle Includes Citizen Sleeper, Disco Elysium, and 6 More Games for $15",
+   "summary": "Humble Bundle's Award Nomination Bundle 2026 includes Citizen Sleeper, Disco Elysium, and 6 more PC games that you can add to your library for just $15. Considering the total value of this bundle is normally $262.86, that's a steal.",
+   "content": "We've reached the end of the year, which means it's time for the 2026 Game Awards . While this big ceremony celebrates the best games to grace our screens this year, award season feels like a great time to celebrate the wonderful world of gaming in general. That's what Humble Bundle is doing with its latest Award Nomination Bundle 2026. This lineup features eight PC games from years past - including Citizen Sleeper and Disco Elysium - The Final Cut - that you can get for just $15. That breaks down to just under $2 a game. The total cost of all eight of these games on their own is $262.86, so this is an absolute steal for a stacked lineup of new games. All of them (which you can see listed below) are redeemable on Steam, but the keys do expire. If you decide to get the bundle, just make sure to redeem them by June 26 next year. Humble Bundle – Award Nomination Bundle 2026 Games included: Humankind Definitive Edition A Space for the Unbound Citizen Sleeper Viewfinder Scorn Tchia Disco Elysium - The Final Cut Before Your Eyes Deluxe As with other Humble Bundles, $15 is at the top end of what you can pay for this selection of games. You can always pay less, but the number of games you get will slim down in return. For example, paying $10 gets you six games (Citizen Sleeper, Viewfinder, Scorn, Tchia, Disco Elysium, Before Your Eyes), while $5 gets you two games (Disco Elysium and Before Your Eyes). The other bonus to buying a bundle like this is part of your payment goes towards a charity, publisher, and Humble. The former is Xperience Studios for the Award Nomination Bundle , and you can adjust where your money goes at the bottom of this offer's page. The Award Nomination Bundle won't be live for long, though. If this selection of games has caught your eye, you only have 15 days left (as of the time of writing) to add them to your Steam library. Be quick before the timer runs out or keys run out of stock.",
+   "image": "https://assets1.ignimgs.com/2021/02/09/disco-elysium-final-cut-1612872686961.jpg",
+   "ts": 1796936241.5643032,
+   "msg": 1421
+  },
+  "e66b9b9a33c4": {
+   "url": "https://www.ign.com/articles/embracer-ceo-says-proving-company-can-lead-lord-of-the-rings-is-going-to-take-time-after-it-went-through-2-years-of-reset-mode",
+   "source": "IGN",
+   "title": "Embracer CEO Says Proving Company Can Lead Lord of the Rings Is 'Going to Take Time,' After It Went Through 2 Years of 'Reset Mode'",
+   "summary": "Embracer CEO Phil Rogers has said it's \"going to take time\" to prove to people that it is the best owner for The Lord of the Rings after the company went through two years of \"reset mode.\"",
+   "content": "Embracer CEO Phil Rogers has said it's \"going to take time\" to prove to people that it is the best owner for The Lord of the Rings after the company went through two years of \"reset mode.\" The boss behind the mega corporation talked about the future of the legendary fantasy IP during an interview with Variety . After Embracer purchased Middle-earth Enterprises for $395 million in 2022 and then laid off staff, canceled games, and closed studios following the loss of a $2 billion deal in 2023, Rogers admitted there's a reason it's taken so long to properly put its plans into action. \"The world changed, we had conflict in the world,\" he explained. \"We had interest rates. We had debt. We had a deal, which failed to materialize. And we’ve been [since] then probably 18 months, two years in a reset mode, in a restructure. I think that didn’t really give us the best opportunity to think about the creative pathways that we would take the IP. \"We haven’t done much, but I think it comes really from the world we’ve been in and the patience to get the right teams working with the property versus [just] anyone.\" The Lord of the Rings movies, such as The Hunt for Gollum and Shadow of the Past , took a while to get off the ground but are now firmly underway. Games, meanwhile, have been few and far between, with what titles we do know about either being quite far away or canceled altogether. Amazon, for example, canceled an MMO based on the fantasy franchise but has assured fans it's still got one game in development . The developers behind the Kingdom Come: Deliverance series are also still toiling away on their open-world RPG . As Embracer braces for another big shift that will see it spun out into multiple companies – one of which being the IP-focused Fellowship Entertainment – Rogers has promised that more is coming. Not only that, but he wants fans to know that Embracer is the best company for the job, even if it takes some time. \"We have to prove that to people, and it’s going to take time,\" Rogers said. \"I always talk about Tomb Raider, now Lara Croft is 30 years old, and when they write the 50-year history or the 100-year history, I want this chapter to look at the creative direction they took, look at the edges they pushed, look at the joy they brought, and the same thing with The Lord of the Rings and Middle-Earth and The Hobbit. I want that ownership to be a period of great creative expression, bravery in the choices we take, delight that we generate, and I can’t think of a better owner.\" The Lord of the Rings: The Hunt for Gollum is set to release December 17, 2027. Shadow of the Past is in the scriptwriting stage but has no release date. We'll have to wait to see what's next for the games. Meanwhile, The Lord of the Rings: The Rings of Power, an Amazon TV show based on different rights still owned by J. R. R. Tolkien's estate, wrapped up Season 3 just weeks ago. Season 4 is on the way , but in the meantime, you can see the showrunners talk us through the finale .",
+   "image": "https://assets-prd.ignimgs.com/2022/10/20/lord-of-the-rings-nfts-1666269072272.jpg",
+   "ts": 1796936243.1471484,
+   "msg": 1422
+  },
+  "7af5009ad41b": {
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6s-criminal-profiles-were-inspired-by-the-tension-in-the-choices-you-had-to-make-in-grand-theft-auto-4-and-5-after-a-rockstar-lead-played-through-them-again/",
+   "source": "GamesRadar",
+   "title": "GTA 6 took \"whatever bits of DNA were appropriate\" from Grand Theft Auto 4 and 5, Rockstar lead says",
+   "summary": "What better inspiration than Liberty City?",
+   "content": "<p>Anthony is an Irish entertainment and games journalist, now based in Glasgow. He previously served as Senior Anime Writer at Dexerto and News Editor at The Digital Fix, on top of providing work for Variety, IGN, Den of Geek, PC Gamer, and many more. Besides Studio Ghibli, horror movies, and The Muppets, he enjoys action-RPGs, heavy metal, and pro-wrestling. He interviewed Animal once, not that he won’t stop going on about it or anything.</p> Part of getting a sequel like GTA 6 right involves understanding what came before. In order to make sure Rockstar was heading in the correct direction, one of the higher-ups made sure to play previous installments to have them fresh in his mind. \"I went back to play [GTA] 4 and play 5, and the Episodes from 4 as well,\" Rob Nelson, head of development and co-studio head of Rockstar North, tells Eurogamer . \"Just to feel them and make sure that we're bringing the salient, or the most important bits, of both of those games into this one. Whatever bits of DNA that were appropriate.\" The extended parts of GTA 4 are The Lost and the Damned and The Ballad of Gay Tony, substantial pieces of DLC for the urban sandbox. Both that game and GTA 5 have particularly distinct vibes within the series, with big technical leaps happening in each, as well as more ambitious storytelling in the main narrative. Going back allowed Nelson to jog his memory, particularly in terms of just how punishing these releases feel now. \"It was 2008; it wasn't necessarily 'good' difficulty. It was just hard missions with lots of enemies, and no checkpoints,\" he says of playing through Niko Bellic's crusade through Liberty City in Grand Theft Auto 4. \"So you'd respawn, and then be able to shortcut back to the mission,\" he explains. \"But you didn't have [body] armor, and you had like half health, and it didn't regen. So then you have a choice: like, fuck, should I go to the Ammu-Nation and buy armor and more ammo? It's going to take time, but then I'm going to have a better chance because the health didn't regen.\" It's all about \"the planning and the risk-versus-reward,\" he says, and \"the tension between me and my need for speed as a player, and what is smart.\" Finding ways to do that in GTA 6 became its own kind of challenge, which is where the criminal profiles come in. \"If you think ahead and you take a bit of time, you're going to likely be better off,\" he muses. \"You certainly will have to kill less people – and so then there's that tension, right?\" That is very foundational to GTA 6, where you switch between doing chores and potentially putting money into the mysterious savings account. It's a game of contrasts, that's very much the product of what came before, even if it mightn't always feel like it. While you're here, be sure to read our GTA 6 review and look at our GTA 6 guides for some handy tips.",
+   "image": "https://cdn.mos.cms.futurecdn.net/qrbcWpiXwQczg2ARoHrCDA-1920-80.jpg",
+   "ts": 1796936244.7018037,
+   "msg": 1423
+  },
+  "25124ad34a41": {
+   "url": "https://insider-gaming.com/lol-preseason-2027-will-come-with-a-huge-quality-of-life-update/",
+   "source": "Insider Gaming",
+   "title": "LoL Preseason 2027 Will Come With a Huge Quality-of-Life Update",
+   "summary": "During LoL Preseason, Patch 27.01 will add a new quality of life feature to the pick and bans phase that will make matches fairer The post LoL Preseason 2027 Will Come With a Huge Quality-of-Life Update appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1796936246.3531344,
+   "msg": 1424
+  },
+  "fd3be6e4472a": {
+   "url": "https://insider-gaming.com/free-pokemon-pokopia-dlc-stream-pack-released/",
+   "source": "Insider Gaming",
+   "title": "Free Pokémon Pokopia DLC Stream Pack Released",
+   "summary": "Get a free stream pack with backgrounds and frames ready to plug and play for Pokémon Pokopia directly from Pokémon's X account. The post Free Pokémon Pokopia DLC Stream Pack Released appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1796936248.0506573,
+   "msg": 1425
   }
  },
- "updated_at": "2026-12-10T19:53:05Z"
+ "updated_at": "2026-12-10T21:01:23Z"
 }
