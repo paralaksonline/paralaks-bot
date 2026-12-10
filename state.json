@@ -1,12 +1,6 @@
 {
  "telegram_offset": 990434163,
  "seen": {
-  "ada7084186df": 1795726945.8211844,
-  "3c4313737c47": 1795726947.4885414,
-  "513a5f13696b": 1795730217.7277737,
-  "43126273a1e6": 1795730219.326502,
-  "f3e432c39e1a": 1795730220.9080822,
-  "a2e0aee92316": 1795730222.4641063,
   "0967be1d254d": 1795733156.4964404,
   "604f844ede6b": 1795736342.559818,
   "bc322ad47a5a": 1795739830.9770467,
@@ -1583,63 +1577,13 @@
   "431ddc5daadc": 1796936244.34815,
   "7af5009ad41b": 1796936244.3481596,
   "25124ad34a41": 1796936245.901942,
-  "fd3be6e4472a": 1796936247.5532675
+  "fd3be6e4472a": 1796936247.5532675,
+  "9094985cdbaa": 1796940657.0349343,
+  "db1ecdf02b60": 1796940684.076604,
+  "d3712be021f3": 1796940685.622164,
+  "b8f6beba3717": 1796940685.6222558
  },
  "sent": [
-  {
-   "id": "ada7084186df",
-   "ts": 1795726946.2884116,
-   "source": "Eurogamer",
-   "title": "EA removes some live service fluff from Skate and ends seasonal structure \"in favour of regular, agile content updates\"",
-   "game": "Skate",
-   "event": "skate drops seasonal structure for regular updates",
-   "msg": 656
-  },
-  {
-   "id": "3c4313737c47",
-   "ts": 1795726947.8666184,
-   "source": "Polygon",
-   "title": "The Sims 4 Officially Makes 13 DLCs Free for a Limited Time",
-   "game": "The Sims 4",
-   "event": "the sims 4 makes 13 dlcs free for limited time",
-   "msg": 657
-  },
-  {
-   "id": "513a5f13696b",
-   "ts": 1795730218.1263602,
-   "source": "IGN",
-   "title": "GTA 6 Fashion in the IGN Community",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 fashion in the ign community",
-   "msg": 661
-  },
-  {
-   "id": "43126273a1e6",
-   "ts": 1795730219.7079644,
-   "source": "Polygon",
-   "title": "GTA: Boston Would Go Wicked Hard, Kid",
-   "game": "Grand Theft Auto VI",
-   "event": "opinion on a potential gta boston setting",
-   "msg": 662
-  },
-  {
-   "id": "f3e432c39e1a",
-   "ts": 1795730221.2639775,
-   "source": "IGN",
-   "title": "Lucia Actress Manni L. Perez Issues First Statement Since GTA 6 Launch",
-   "game": "Grand Theft Auto VI",
-   "event": "lucia actress manni l perez first statement",
-   "msg": 663
-  },
-  {
-   "id": "a2e0aee92316",
-   "ts": 1795730222.7981324,
-   "source": "Polygon",
-   "title": "Star Trek: Voyager Officially Revisits the Series' Best Two-Parter in a Brand-New Way",
-   "game": "Star Trek: Voyager - Across the Unknown",
-   "event": "star trek voyager across the unknown year of hell dlc",
-   "msg": 664
-  },
   {
    "id": "0967be1d254d",
    "ts": 1795733156.8965209,
@@ -7921,29 +7865,27 @@
    "game": "Pokémon Pokopia",
    "event": "pokemon pokopia free stream pack dlc",
    "msg": 1425
+  },
+  {
+   "id": "db1ecdf02b60",
+   "ts": 1796940684.4220393,
+   "source": "Gematsu",
+   "title": "Dungeons of DUSK launches in Early Access for PC in February 2027",
+   "game": "Dungeons of DUSK",
+   "event": "dungeons of dusk early access launch date",
+   "msg": 1426
+  },
+  {
+   "id": "b8f6beba3717",
+   "ts": 1796940685.9597251,
+   "source": "PC Gamer",
+   "title": "WoW: Forever's new raid is demolishing players more than Blizzard intended: 'I think it's pretty safe to say the raids were a bit harder than we expected'",
+   "game": "World of Warcraft",
+   "event": "wow forever raid difficulty nerfs coming soon",
+   "msg": 1427
   }
  ],
  "pending": {
-  "dc17fc3eb1e6": {
-   "url": "https://insider-gaming.com/all-petit-planet-food-recipes-explained-how-to-make/",
-   "source": "Insider Gaming",
-   "title": "All Petit Planet Food Recipes and How to Make Them—Cooking Skill, Explained",
-   "summary": "This ultimate guide to all the Petit Planet recipes has you covered! Find out everything you need to know about Petit Planet food! The post All Petit Planet Food Recipes and How to Make Them—Cooking Skill, Explained appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1796598532.5829709,
-   "msg": 1099
-  },
-  "72f83a863d2e": {
-   "url": "https://www.polygon.com/can-fc-27-grounds-be-gta-online-for-football-fans/",
-   "source": "Polygon",
-   "title": "EA's Football Future Looks a Lot like GTA Sports",
-   "summary": "FC 27's launch of The Grounds multiplayer looks a lot bigger as an open-world concept than many suspect.",
-   "content": "Grand Theft Auto Online has become a universal hangout for millions of gamers, while World of Warcraft has spent the last few years reimagining what players can do together rather than simply giving them more battles to wage. So perhaps it was inevitable that the biggest sports games in the world would start thinking less like sports simulators and more like virtual sandboxes.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/fc-27-bucketball.jpg",
-   "ts": 1796598534.2145574,
-   "msg": 1100
-  },
   "8769c60b9de3": {
    "url": "https://www.gematsu.com/2026/12/fire-emblem-fortunes-weave-dlc-expansion-pass-wave-2-godly-aid-launches-december-16",
    "source": "Gematsu",
@@ -10923,7 +10865,27 @@
    "image": null,
    "ts": 1796936248.0506573,
    "msg": 1425
+  },
+  "db1ecdf02b60": {
+   "url": "https://www.gematsu.com/2026/12/dungeons-of-dusk-launches-in-early-access-for-pc-in-february-2027",
+   "source": "Gematsu",
+   "title": "Dungeons of DUSK launches in Early Access for PC in February 2027",
+   "summary": "Turn-based dungeon RPG Dungeons of DUSK will launch in Early Access for PC via Steam …",
+   "content": "Turn-based dungeon RPG Dungeons of DUSK will launch in Early Access for PC via Steam … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Dungeons-DUSK-EA-Trailer_12-10-26.jpg",
+   "ts": 1796940684.422043,
+   "msg": 1426
+  },
+  "b8f6beba3717": {
+   "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forevers-new-raid-is-demolishing-players-more-than-blizzard-intended-i-think-its-pretty-safe-to-say-the-raids-were-a-bit-harder-than-we-expected/",
+   "source": "PC Gamer",
+   "title": "WoW: Forever's new raid is demolishing players more than Blizzard intended: 'I think it's pretty safe to say the raids were a bit harder than we expected'",
+   "summary": "Nerfs are coming soon.",
+   "content": "null This week is a big moment for World of Warcraft: Forever : Its first raid dropped last night, giving players their first taste of high-level group activities in the spin-off MMO. Early reports made it clear the new raid, Hyjal Summit, wasn't messing around, and Blizzard has since admitted that it might've \"overshot\" the tuning a bit.It isn't just a matter of learning how the boss fights work, players are struggling to make a dent in their health bars, even with what is considered best-in-slot gear. \"Main tank's a [protection warrior] rocking full 0.5 set and the man lives and breathes warrior across all versions of the game and he was getting shredded,\" one Reddit user said of the bloodbath they witnessed last night. \"I think it's pretty safe to say the raids were a bit harder than we expected last night,\" senior game designer Josh \"Aggrend\" Greenfield wrote at the start of his X statement on the raid's difficulty. \"The team is going to review the live data and have some conversations today and figure out a good way forward.\" Greenfield says the goal is to \"overtune rather than undertune at launch\" because it's easier to nerf than to buff after the fact. Early raid bosses are designed to be more approachable than later ones so players still \"have some semblance of progression,\" he added. \"We think the surprise and excitement of everyone seeing something totally new on launch day is worth some friction in those first few days while we dial things in.\" According to Wowhead's read on data from Warcraft Logs—a site that captures combat statistics from players in the raid—most healing classes are struggling to keep up. Restoration druids and holy priests are outputting almost twice as much healing as restoration shamans and holy paladins. Many of the bosses hit the raid with AoE damage instead of targeting a handful of people, which is why the classes equipped to handle that are pulling ahead. That massive discrepancy might be a big factor in the raid being much harder than Blizzard intended. You actually see this happen with Mythic-tier raids in regular WoW all the time. Cutting-edge raiders are often the ones who take the brunt of any bugs or tuning issues, and it's not uncommon for Blizzard to swoop in with hotfixes in between their attempts on a boss. But those raids always get tested in a PTR, so it's pretty rare for things to be that catastrophic. I'm actually surprised WoW: Forever didn't go the PTR route for raids. I guess that's because Blizzard says it wants to preserve the surprise and excitement of them for everyone. I'm still not high enough level to do them yet and I doubt I'm alone on that, so I thank the hardcore blasters for beta testing them for the rest of us. 2026 games : All the upcoming games Best PC games : Our all-time favorites Free PC games : Freebie fest Best FPS games : Finest gunplay Best RPGs : Grand adventures Best co-op games : Better together",
+   "image": "https://cdn.mos.cms.futurecdn.net/TJXTnMEBeZGYSwDNJNZ4k5-1920-80.jpg",
+   "ts": 1796940685.9597292,
+   "msg": 1427
   }
  },
- "updated_at": "2026-12-10T21:01:23Z"
+ "updated_at": "2026-12-10T22:15:21Z"
 }
