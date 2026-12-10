@@ -1,25 +1,6 @@
 {
  "telegram_offset": 990434163,
  "seen": {
-  "96c04477ebdd": 1795713237.1375797,
-  "3cfaed8e60c2": 1795713237.1375797,
-  "bbf48198cfd0": 1795713295.829416,
-  "29db6cc294a1": 1795713297.3524077,
-  "af50b0c69262": 1795713298.8794632,
-  "33c7b839cb1c": 1795713300.395405,
-  "efa259c97c67": 1795713301.9202478,
-  "b07d389dfe0a": 1795713303.432781,
-  "46086f83d325": 1795713304.9600303,
-  "e4d380bf362b": 1795713306.4801388,
-  "2319aa08ff10": 1795716491.7891915,
-  "af3e183395b4": 1795716491.7892277,
-  "0b17d9f6721a": 1795716491.7892406,
-  "b1b188e9d883": 1795716491.7892487,
-  "65d0d42d3ca1": 1795716493.379696,
-  "a4b20c53118e": 1795716494.9790761,
-  "50554f1f9975": 1795716494.9791474,
-  "bb132cd26f7a": 1795716494.9791648,
-  "0cacc6366dda": 1795716628.2024367,
   "f66b9317cb14": 1795719674.6319697,
   "5a5e8e08025f": 1795719896.7800941,
   "30adb5fc353f": 1795719898.4114347,
@@ -1574,108 +1555,24 @@
   "c2d08fa371c2": 1796921270.8196785,
   "8b364053745b": 1796921272.5693243,
   "c80077110051": 1796921274.2326107,
-  "1dec7bc69bad": 1796921275.9183745
+  "1dec7bc69bad": 1796921275.9183745,
+  "42fb1b7e83d6": 1796926519.1159642,
+  "d402d63281ac": 1796926519.1159642,
+  "1b39499766af": 1796926519.1159642,
+  "a061a8c82945": 1796926607.6934588,
+  "efa259c97c67": 1796926609.5879335,
+  "908c17083488": 1796926611.494436,
+  "e380dc381217": 1796926613.3647156,
+  "98d1131a386b": 1796926615.1866522,
+  "dcfb53ad4ff6": 1796926617.022981,
+  "eac4ff582fa2": 1796926622.3780925,
+  "3e87ee6204e5": 1796926624.2595916,
+  "a38bcf2cab1e": 1796926767.3173647,
+  "6753f4694a37": 1796926769.9991348,
+  "d43b26e69792": 1796926769.9992113,
+  "cda22993d880": 1796926771.7547784
  },
  "sent": [
-  {
-   "id": "bbf48198cfd0",
-   "ts": 1795713296.1522362,
-   "source": "IGN",
-   "title": "Creating Fresh Looks Is More Important in GTA 6 Than Any Game Before",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 clothes and customisation details revealed",
-   "msg": 642
-  },
-  {
-   "id": "29db6cc294a1",
-   "ts": 1795713297.6793094,
-   "source": "IGN",
-   "title": "Rockstar North Chief Was Praying GTA 6's Big Story Reveal Stayed Under Wraps Ahead of Launch",
-   "game": "Grand Theft Auto VI",
-   "event": "rockstar north chief talks about gta 6 story leak prevention",
-   "msg": 643
-  },
-  {
-   "id": "af50b0c69262",
-   "ts": 1795713299.1952748,
-   "source": "IGN",
-   "title": "Everything You Need To Know Ahead of The Delta Force Invitationals Grand Final",
-   "game": "Delta Force",
-   "event": "delta force invitationals grand final details",
-   "msg": 644
-  },
-  {
-   "id": "33c7b839cb1c",
-   "ts": 1795713300.720139,
-   "source": "Polygon",
-   "title": "Epic Games Store Officially Makes a Top Co-op Game Free for a Limited Time",
-   "game": "",
-   "event": "epic games store offers top coop game for free",
-   "msg": 645
-  },
-  {
-   "id": "efa259c97c67",
-   "ts": 1795713302.2326496,
-   "source": "Polygon",
-   "title": "Spring Tokyo City region treasure hunt location in Forza Horizon 6",
-   "game": "Forza Horizon 6",
-   "event": "forza horizon 6 spring tokyo city treasure hunt location",
-   "msg": 646
-  },
-  {
-   "id": "b07d389dfe0a",
-   "ts": 1795713303.7599063,
-   "source": "VGC",
-   "title": "GTA 6 on Xbox One is a ‘remarkable feat’, according to analysis",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 xbox one port analysis",
-   "msg": 647
-  },
-  {
-   "id": "46086f83d325",
-   "ts": 1795713305.280025,
-   "source": "VGC",
-   "title": "GTA 6: All Secret Radio Stations and how to unlock them",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 all secret radio stations and how to unlock",
-   "msg": 648
-  },
-  {
-   "id": "e4d380bf362b",
-   "ts": 1795713306.8138046,
-   "source": "Eurogamer",
-   "title": "\"Where's the ding?!!\" - I asked the PowerWash Simulator 2 team what they thought of Jason's nozzle work in GTA 6",
-   "game": "Grand Theft Auto VI",
-   "event": "powerwash simulator developers talk about gta 6 powerwashing",
-   "msg": 649
-  },
-  {
-   "id": "b1b188e9d883",
-   "ts": 1795716492.1795595,
-   "source": "IGN",
-   "title": "Chainsaws 'Would Have Been Too Much' Even for GTA 6, as Rockstar Explains Why Some Extra Violent Weapons Are Missing",
-   "game": "Grand Theft Auto VI",
-   "event": "rockstar explains missing violent weapons in gta 6",
-   "msg": 650
-  },
-  {
-   "id": "65d0d42d3ca1",
-   "ts": 1795716493.7789836,
-   "source": "IGN",
-   "title": "Microsoft-Owned GitHub Stuns Followers as It Celebrates AnyPS5 Repo in Now-Deleted Tweet",
-   "game": "Grand Theft Auto VI",
-   "event": "github celebrates anyps5 repo after gta 6 launch",
-   "msg": 651
-  },
-  {
-   "id": "bb132cd26f7a",
-   "ts": 1795716495.3484254,
-   "source": "Polygon",
-   "title": "Sorry Jason And Lucia, These 5 GTA 6 Side Characters Steal Every Scene They're In",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 side characters that steal the show",
-   "msg": 652
-  },
   {
    "id": "5a5e8e08025f",
    "ts": 1795719897.2113109,
@@ -7840,109 +7737,108 @@
    "game": "Grand Theft Auto 6",
    "event": "gta 6 sales hit 60 million copies",
    "msg": 1397
+  },
+  {
+   "id": "a061a8c82945",
+   "ts": 1796926608.3878508,
+   "source": "VGC",
+   "title": "Housemarque explains why Saros didn’t get co-op: ‘We wanted to create something new’",
+   "game": "Saros",
+   "event": "housemarque explains why saros did not get co-op",
+   "msg": 1404
+  },
+  {
+   "id": "efa259c97c67",
+   "ts": 1796926610.2943323,
+   "source": "Polygon",
+   "title": "Autumn Takashiro region treasure hunt location in Forza Horizon 6",
+   "game": "Forza Horizon 6",
+   "event": "forza horizon 6 autumn takashiro treasure hunt location",
+   "msg": 1405
+  },
+  {
+   "id": "908c17083488",
+   "ts": 1796926612.164562,
+   "source": "Insider Gaming",
+   "title": "Riot Games Bans LoL and Valorant Pros From Prediction Markets",
+   "game": "League of Legends",
+   "event": "riot games bans lol and valorant pros from prediction markets",
+   "msg": 1406
+  },
+  {
+   "id": "e380dc381217",
+   "ts": 1796926613.986561,
+   "source": "PC Gamer",
+   "title": "Rockstar chose GTA 6's location because 'Florida is a good place to give you a wide range of craziness'",
+   "game": "Grand Theft Auto VI",
+   "event": "rockstar chose gta 6 location because florida is crazy",
+   "msg": 1407
+  },
+  {
+   "id": "98d1131a386b",
+   "ts": 1796926615.8228633,
+   "source": "Insider Gaming",
+   "title": "Scooby-Doo! Skins Come to Dead by Daylight",
+   "game": "Dead by Daylight",
+   "event": "scooby-doo skins come to dead by daylight",
+   "msg": 1408
+  },
+  {
+   "id": "dcfb53ad4ff6",
+   "ts": 1796926621.1779873,
+   "source": "PC Gamer",
+   "title": "Control Resonant gets a free demo on Steam, plus a major update that adds photo mode and 'Story mode' difficulty",
+   "game": "Control Resonant",
+   "event": "control resonant gets free demo and major update with photo mode",
+   "msg": 1409
+  },
+  {
+   "id": "eac4ff582fa2",
+   "ts": 1796926623.0594923,
+   "source": "Insider Gaming",
+   "title": "Wardogs To Add New Map and Night Mode in 2027",
+   "game": "Wardogs",
+   "event": "wardogs to add new map and night mode in 2027",
+   "msg": 1410
+  },
+  {
+   "id": "3e87ee6204e5",
+   "ts": 1796926624.800084,
+   "source": "Polygon",
+   "title": "Liam McIntyre on doing WHAT in mocap?!",
+   "game": "",
+   "event": "liam mcintyre talks about motion capture for wolverine",
+   "msg": 1411
+  },
+  {
+   "id": "a38bcf2cab1e",
+   "ts": 1796926768.7990086,
+   "source": "Insider Gaming",
+   "title": "Head of LoL Esports Denies Plans to Merge LCS and CBLOL",
+   "game": "League of Legends",
+   "event": "lol esports head denies lcs cblol merger plans",
+   "msg": 1412
+  },
+  {
+   "id": "d43b26e69792",
+   "ts": 1796926770.5546424,
+   "source": "GamesRadar",
+   "title": "Quote of the Day from RPG legend Josh Sawyer: \"Not everyone needs to be awesome\"",
+   "game": "Fallout: New Vegas",
+   "event": "josh sawyer says not everyone needs to be awesome",
+   "msg": 1413
+  },
+  {
+   "id": "cda22993d880",
+   "ts": 1796926772.328455,
+   "source": "GamesRadar",
+   "title": "State of Decay 3 lead calls Microsoft split \"a challenge,\" but credits former devs for the game now",
+   "game": "State of Decay 3",
+   "event": "state of decay 3 lead calls microsoft split a challenge",
+   "msg": 1414
   }
  ],
  "pending": {
-  "d89a874a4d54": {
-   "url": "https://insider-gaming.com/genshin-impact-7-3-artifacts/",
-   "source": "Insider Gaming",
-   "title": "New Artifacts Coming in Genshin Impact 7.3—Who Are They Good For?",
-   "summary": "Epochal Advent and Empyrean Sojourn are the two new Artifacts coming in Genshin Impact 7.3. Find out what characters should use them. The post New Artifacts Coming in Genshin Impact 7.3—Who Are They Good For? appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1796553121.3634477,
-   "msg": 1071
-  },
-  "3c0b9b2bbff4": {
-   "url": "https://www.pcgamer.com/games/grand-theft-auto/widows-bay-actor-stephen-root-says-he-recorded-15-000-lines-of-incidental-dialogue-for-grand-theft-auto-6s-brian-its-lots-and-lots-of-different-scenarios/",
-   "source": "PC Gamer",
-   "title": "Widow's Bay actor Stephen Root says he recorded 15,000 lines of incidental dialogue for Grand Theft Auto 6's Brian: 'It's lots and lots of different scenarios'",
-   "summary": "\"You can actually call yourself on the phone. It’s very weird.\"",
-   "content": "<p>Rick has been fascinated by PC gaming since he was seven years old, when he used to sneak into his dad's home office for covert sessions of Doom. He grew up on a diet of similarly unsuitable games, with favourites including Quake, Thief, Half-Life and Deus Ex. Between 2013 and 2022, Rick was games editor of Custom PC magazine and associated website <a href=\"http://bit-tech.net/\" target=\"_blank\">bit-tech.net</a>. But he's always kept one foot in freelance games journalism, writing for publications like Edge, Eurogamer, the Guardian and, naturally, PC Gamer. While he'll play anything that can be controlled with a keyboard and mouse, he has a particular passion for first-person shooters and immersive sims.</p> IGN I've just finished Chapter 1 of Grand Theft Auto 6 , and one of my favourite things about it was the regular appearance of Stephen Root, the Emmy award-winning actor seen in shows like Barry and Widow's Bay. In GTA 6, Root plays Brian Heder, Jason's boss and landlord who keeps him supplied with drug runs and other petty crime jobs during the game's opening act. Brian features heavily in the main storyline, but players can also have a lot of incidental interactions with him in bars and on the phone as well as during missions. To make all this possible, Root says that he recorded thousands of lines of ADR—Additional Dialogue Replacement—for these alternative and optional scenarios. In an interview on The Today Show (via IGN ) Root was asked by one of the hosts \"Knowing how this game works, there are a thousand different ways a storyline can play out. How do you account for that?\" To this, Root quickly responded \"15,000 lines of ADR.\" Going into slightly more detail, Root said, \"it's lots and lots of different scenarios. You can walk up to me and have a drink with me at the bar, or you can walk up to me and say, 'Nah, I don't wanna see you today, I'll see you tomorrow'. And you have to have different iterations for all that stuff.\" Given Root specifically mentions ADR, this number presumably doesn't include his main voice lines for the actual story. Root also mentions that he hasn't played GTA 6 himself yet, though he plans to jump in with his son once his current media tour is over. He also cracks a joke about speaking to himself over the phone in-game. \"I would talk to myself. You can actually call yourself on the phone. It’s very weird.\" Recording thousands of lines of ADR is just one of many ways GTA 6 adds a stupendous amount of detail into its world. Rockstar's animation director recently revealed the studio spent months working on animations for different ways to hold objects in the game, while players can enter more than one thousand of the buildings scattered across the massive world of Leonida. 2026 games : All the upcoming games Best PC games : Our all-time favorites Free PC games : Freebie fest Best FPS games : Finest gunplay Best RPGs : Grand adventures Best co-op games : Better together",
-   "image": "https://cdn.mos.cms.futurecdn.net/KAVCkMQ6m9p7Ayo6NQ3BdD-1920-80.jpg",
-   "ts": 1796558917.0823734,
-   "msg": 1072
-  },
-  "4566ea2c4e37": {
-   "url": "https://www.gamesradar.com/games/the-elder-scrolls/bethesda-flew-a-terminally-ill-fan-out-to-play-the-elder-scrolls-6-sentinel-unbelievable-people-that-deeply-care-about-the-game-theyre-making/",
-   "source": "GamesRadar",
-   "title": "Bethesda flew a terminally ill fan out to play The Elder Scrolls 6: Sentinel for the first time",
-   "summary": "\"It was an amazing experience\"",
-   "content": "<p>Kaan freelances for various websites including Rock Paper Shotgun, Eurogamer, and this one, Gamesradar. He particularly enjoys writing about spooky indies, throwback RPGs, and anything that's vaguely silly. Also has an English Literature and Film Studies degree that he'll soon forget.</p> Bethesda Game Studios seemingly reached out to a fan suffering from a rare strain of cancer and made their \"dream come true\" by letting them play The Elder Scrolls 6: Sentinel early. Last month, Redditor Kingvince1512 shared that they were \"scared\" they wouldn't live long enough to eventually play the next mainline Elder Scrolls game - more than a decade after Skyrim's first release. \"I have cancer. Ewing sarcoma. I don't know how much longer I have to live, but through all the pain and suffering I have been through over the years, since I was 15 because of this, the Elder Scrolls had become my coping mechanism,\" they wrote in their first post. It didn't take long for Bethesda to take notice and organize a trip for the Elder Scrolls fan. \"To anyone keeping up with this, I'm officially going to Maryland, playing a very early version of the game and touring the studio,\" they said in an update. \"Thank you to everyone and thank you to Bethesda for being so unbelievably amazing for doing this.\" It worked out guys, I went to Bethesda from r/skyrim This past weekend, Kingvince1512 then posted a picture (above) with head honcho and game director Todd Howard, seemingly inside Bethesda Game Studios' main office. \"I got to not only meet Todd Howard, but playtest an early version of Elder Scrolls 6. It was amazing and I had such a good time. I know a lot of the complaints have been that 'Maybe they don't care about the game,' but this team of people really take pride in and love the stuff they're making,\" their most recent post on the series subreddit reads. \"The fact they flew me out and let me play test an early build of the game is a dream come true. I teared up when I had to leave for one of the first times over a vacation like this. It was an amazing experience, and thank you to Bethesda again,\" they continued. \"Bethesda was completely gracious and let me tour their studio and much much more. One of the greatest experiences of my life. I won't ever forget it. Unbelievable people that deeply care about the game they're making.\" Sentinel doesn't sound like it's very close to launching at all, so it's heart warming to see the studio let a long-time series fan behind the curtain of game development this early. The Elder Scrolls 6: Sentinel is progressing \"at a really good clip,\" Todd Howard says: \"We've known for a very, very, very long time that it's Hammerfell\"",
-   "image": "https://cdn.mos.cms.futurecdn.net/HnjzxkWV9n6AANqfi3PUn3-1920-80.jpg",
-   "ts": 1796558918.8778338,
-   "msg": 1073
-  },
-  "4f4c4e89e674": {
-   "url": "https://www.eurogamer.net/rockstars-past-gta-6-present-message-on-america",
-   "source": "Eurogamer",
-   "title": "Rockstar's past is key to understanding GTA 6's present: its message on America is more clear than ever",
-   "summary": "For the last 10 years, it's been my job to watch what Rockstar has been saying about America. As someone who researches historical video games and their marketing, I'm professionally fascinated with its brand, the way the studio speaks (and until recently, very much doesn't speak) about its games, and how it's been engaging with American culture, past and present, in the process. Read more",
-   "content": "",
-   "image": "https://assetsio.gnwcdn.com/rockstar-history-1.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "ts": 1796562231.0536153,
-   "msg": 1074
-  },
-  "d6e4cf52a8d0": {
-   "url": "https://www.pcgamer.com/gaming-industry/game-development/tabletop-simulator-creator-declares-the-game-uses-zero-ai-assets-after-its-massive-2-0-update-arouses-suspicion-from-the-community/",
-   "source": "PC Gamer",
-   "title": "Tabletop Simulator creator declares the game uses 'zero AI assets', after its massive 2.0 update arouses suspicion from the community",
-   "summary": "\"Everything you see, touch and play was made by talented human hands.\"",
-   "content": "<p>Rick has been fascinated by PC gaming since he was seven years old, when he used to sneak into his dad's home office for covert sessions of Doom. He grew up on a diet of similarly unsuitable games, with favourites including Quake, Thief, Half-Life and Deus Ex. Between 2013 and 2022, Rick was games editor of Custom PC magazine and associated website <a href=\"http://bit-tech.net/\" target=\"_blank\">bit-tech.net</a>. But he's always kept one foot in freelance games journalism, writing for publications like Edge, Eurogamer, the Guardian and, naturally, PC Gamer. While he'll play anything that can be controlled with a keyboard and mouse, he has a particular passion for first-person shooters and immersive sims.</p> Back in January, Berserk Games announced a massive update for its digital boardgame platform Tabletop Simulator, one that overhauls the game with a massive array of new features. Dubbed Tabletop Simulator 2.0, the update completely replaces the interface with more modern, customisable menus, adds a new object editor, introduces support for 16 players, improves support for VR, refreshes the physics engine, and does significantly more. Last week, that update was finally released into public beta. But the response from the community has not been as wildly enthusiastic as you might expect. The Steam discussions for the 2.0 update's announcement post are riddled with accusations that the update has been created using AI. \"I have a lot of concerns with the new UI and potential undisclosed AI usage,\" writes one user. \"Don't force your AI slop down everyone's throats,\" writes another. Yesterday, Tabletop Simulator's creator took to Reddit to address the community's suspicions, refuting categorically the notion that Tabletop Simulator features AI assets. \"Tabletop simulator has zero AI assets in the game or outside it,\" wrote Jason Henry, who goes by the online handle Knils. \"That's why you won't see an AI disclosure on our Steam store page. Everything you see, touch and play with was made by talented human hands.\" As explained in Berserk Games' Steam post, Tabletop Simulator's 2.0 update does facilitate \"AI-powered modding,\" which may be where some of these accusations have stemmed from. Through CLI (command-line interface) and MCP (model context protocol) integration, the 2.0 update lets users \"connect your own AI assistant to the game, allowing it to help you find and use tools you might have previously overlooked, automate tedious tasks and assist you in building the perfect mods and creations.\" (Image credit: Berserk Games) To be clear, this is not the same thing as Tabletop Simulator integrating or being made with AI itself. That said, it's interesting to note that Knils refers specifically to \"AI assets\" rather than AI more broadly, thus leaving open the possibility that AI coding tools were used in the production of Tabletop Simulator's 2.0 update. Numerous comments in the Steam discussions refer to the update as \"vibecoded slop\" or \"LLM slop\", suggesting that the UI looks like something an LLM would come up with. Again, though, this could be a misguided extrapolation based on the 2.0 update's support for third-party AI assistance. It's another example of how, whether justified or not, the mere existence of AI has sowed suspicion into so many of our interactions with everyday software. I've reached out to Berserk Games regarding the studio's stance on AI coding tools and will update this story if I receive a response. There's no final release date for Tabletop Simulator's 2.0 update yet, but if you want to take a look at it for yourself, you can do so by enabling the public beta branch via the 'Game Version & Betas' tab in the game's Properties menu on Steam. 2026 games : All the upcoming games Best PC games : Our all-time favorites Free PC games : Freebie fest Best FPS games : Finest gunplay Best RPGs : Grand adventures Best co-op games : Better together",
-   "image": "https://cdn.mos.cms.futurecdn.net/7BKKib2p2SM8ETKW58K4RX-1920-80.jpg",
-   "ts": 1796565956.3315005,
-   "msg": 1082
-  },
-  "59aebe5b033c": {
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-is-still-meant-to-be-a-power-fantasy-but-rockstar-also-wanted-to-give-players-an-objective-that-is-larger-than-yourself/",
-   "source": "GamesRadar",
-   "title": "GTA 6 is still a \"power fantasy,\" but Rockstar also asked \"what if there's something else?\"",
-   "summary": "Lucia and Jason have something else on their mind",
-   "content": "<p>Kaan freelances for various websites including Rock Paper Shotgun, Eurogamer, and this one, Gamesradar. He particularly enjoys writing about spooky indies, throwback RPGs, and anything that's vaguely silly. Also has an English Literature and Film Studies degree that he'll soon forget.</p> Rockstar Games still views GTA 6 as a \"power fantasy,\" much like the other crime-ridden romps in the series, but the developer also wanted players to step outside of themselves and think about more than just acquiring progressively fancier sports cars or more capable guns. \"What is a GTA, how can we make it different?\" Rockstar North studio head and development co-lead Rob Nelson says in an interview with The Washington Post . \"I think if we can give players an objective that is larger than yourself, then you have this friction within yourself as a player. The notion that GTA is an acquisitive power fantasy, it absolutely still is that, but what if there's something else? How much do you want to sacrifice for your characters, and what they want?\" The game itself is very deliberate about this push and pull. In any other Grand Theft Auto game, players are almost encouraged to drop any surplus cash on guns and cars and properties. Here, Jason and Lucia have a bigger priority - giving their son a better life. Do you, as a player, give into the joys of excess or fulfill the main duo's real desires by putting money into a savings account? \"Grand Theft Auto 6 is still very much GTA, but we also really focused on creating persistent, palpable stakes to ground the narrative, to create buy-in and connect you to the characters,\" writer Elizabeth Gauvery-Kern adds. \"The story takes some pretty heavy turns, but Jason and Lucia's goal remains consistent. So sharing their sense of determination … through all the highs and lows, that's what I hope people feel more than anything. You really want them to make it.\" GTA 6 development archives will be preserved at the National Library of France alongside historic artifacts from the most famous artists of all time",
-   "image": "https://cdn.mos.cms.futurecdn.net/LknmDHFCtA4v9eTgEcjHcG-1920-80.jpg",
-   "ts": 1796565958.0397696,
-   "msg": 1083
-  },
-  "e832da779592": {
-   "url": "https://www.gematsu.com/2026/12/fareidolia-agf-2026-developer-commentary-demo-gameplay",
-   "source": "Gematsu",
-   "title": "Fareidolia AGF 2026 developer commentary demo gameplay",
-   "summary": "Publisher Nexon and developer IO DIVISION have released a 20-minute demo gameplay video of Fareidolia, …",
-   "content": "Publisher Nexon and developer IO DIVISION have released a 20-minute demo gameplay video of Fareidolia… Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Fareidolia-Gameplay_12-06-26.jpg",
-   "ts": 1796568965.676385,
-   "msg": 1084
-  },
-  "941843dc285c": {
-   "url": "https://www.pcgamer.com/games/puzzle/not-all-puzzle-games-have-to-be-mind-bending-migraines-some-can-just-be-straightforward-fun-like-woodo/",
-   "source": "PC Gamer",
-   "title": "Not all puzzle games have to be mind-bending migraines, some can just be straightforward fun like Woodo",
-   "summary": "Those geese are going to be the death of me.",
-   "content": "<p>Elie is a news writer with an unhealthy love of horror games—even though their greatest fear is being chased. When they're not screaming or hiding, there's a good chance you'll find them testing their metal in metroidvanias or just admiring their Pokemon TCG collection. Elie has previously worked at TechRadar Gaming as a staff writer and studied at JOMEC in International Journalism and Documentaries – spending their free time filming short docs about Smash Bros. or any indie game that crossed their path.</p> As a kid, I could never understand the appeal of mindfulness. Sitting in one place meditating or colouring something in for hours on end—I think I'll pass. But as I've gotten older, I've begun to appreciate the power of a colouring book. Perhaps it's an ache for simpler times, but finding meditative ways to relax sounds pretty good to me now. In comes Woodo , which is essentially the mindfulness colouring book of puzzle games. It follows some simple stories like that of a little fox who moves to the countryside to take a break from all the buzz of the city and the relentless grip of the internet. As the story progresses you fill in the gaps by piecing together each diorama. Daedalic Entertainment Daedalic Entertainment Daedalic Entertainment All you have to do is drag objects to the spot where they should fit, bringing colour and life to the story as you go. It's not a particularly hard puzzle game, but it's still very rewarding. There are farm animals like geese and bulls that are hellbent on causing mischief, like chasing you around and trying to steal your backpack. Once you complete their model, you can actually see them act out their schemes. There's also enough going on in each scene that, on occasion, I'd really have to search for where the last piece goes. I spent an embarrassing amount of time trying to find where to place a little fly. After practically turning the puzzle on its head, I ended up finding its spot on top of one of the window shutters. Woodo is simple, sweet, and calming. It's a nice break from my piles of mind-boggling word puzzles or detective games like my beloved Return of the Obra Dinn , because sometimes all you need in your life is a colour puzzle about a little fox and some mischievous geese. Steam sale dates : When's the next event? Epic Store free games : What's free right now? Free PC games : The best freebies you can grab 2026 games : This year's upcoming releases Free Steam games : No purchase necessary",
-   "image": "https://cdn.mos.cms.futurecdn.net/ecXkvunAJfmm43CS2cangi-1920-80.jpg",
-   "ts": 1796571470.8609228,
-   "msg": 1085
-  },
-  "e4ecdabe2a3c": {
-   "url": "https://www.polygon.com/final-fantasy-1-leaving-xbox-game-pass-december-2026/",
-   "source": "Polygon",
-   "title": "Say Goodbye to the JRPG That Changed Everything Before It Leaves Xbox Game Pass",
-   "summary": "Square Enix’s Pixel Remaster version of the original Final Fantasy will leave Microsoft’s subscription service at the end of December.",
-   "content": "The early Final Fantasy games have an exasperating habit of hopping on and off subscription services. One month they’re here, the next month they’re gone. The great-grandaddy of modern role-playing games, the original Final Fantasy , will be leaving Xbox Game Pass on Dec. 31. It’s the 2022 Pixel Remaster version, the most pleasant way to experience this enormously influential game.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/screenshot-2026-12-02-at-2-30-19-pm.jpg",
-   "ts": 1796571472.5502963,
-   "msg": 1086
-  },
-  "0df2ed3cff75": {
-   "url": "https://www.pcgamer.com/games/sim/thief-the-dark-project-remastered-benefited-hugely-from-nightdives-previous-work-on-system-shock-2-using-the-same-team-definitely-made-things-quicker-this-time-around/",
-   "source": "PC Gamer",
-   "title": "Thief: The Dark Project Remastered benefited hugely from Nightdive's previous work on System Shock 2: 'Using the same team definitely made things quicker this time around'",
-   "summary": "\"We learned a lot about the fundamentals of the engine from System Shock 2.\"",
-   "content": "<p>Rick has been fascinated by PC gaming since he was seven years old, when he used to sneak into his dad's home office for covert sessions of Doom. He grew up on a diet of similarly unsuitable games, with favourites including Quake, Thief, Half-Life and Deus Ex. Between 2013 and 2022, Rick was games editor of Custom PC magazine and associated website <a href=\"http://bit-tech.net/\" target=\"_blank\">bit-tech.net</a>. But he's always kept one foot in freelance games journalism, writing for publications like Edge, Eurogamer, the Guardian and, naturally, PC Gamer. While he'll play anything that can be controlled with a keyboard and mouse, he has a particular passion for first-person shooters and immersive sims.</p> Thief: The Dark Project Remastered is probably the best overhaul Nightdive Studios has produced. But the excellent redux of Looking Glass' classic stealth game didn't arrive from nowhere. Alongside the general experience Nightdive has built up over the last fourteen years, Thief's remaster was more specifically aided by Nightdive's work on last year's redux of System Shock 2 . In a chat over email with PC Gamer's Ted Litchfield, Thief's Remastered's co-producers Daniel Grayshon and Grover Wimberly IV explained how working on Looking Glass' sci-fi horror game helped prepare them for the Thief project. \"A high priority for us was to keep as much of the System Shock 2: 25 th Anniversary Remaster team intact for Thief: The Dark Project Remastered,\" Wimberly explained. Wimberly emphasised how retaining the team's institutional knowledge contributed to the success of the latter project. \"Adapting and fixing the Dark Engine during the development of SS2 25 th made development of Thief TDP Remastered a lot easier for us. Keeping those learnings from title to title with games using the same engine and using the same team definitely made things quicker and more efficient this time around.\" Grayshon echoes Wimberly's point regarding understanding System Shock 2's tech. \"We learnt a lot about the fundamentals of the engine from System Shock 2, and we've been able to establish a rock-solid base in our Kex Engine.\" This doesn't mean remastering Thief was easy, however. Grayshon cites an example where the project posed an unexpected challenge: \"As we dug through the code we had, we found that the original Thief script files were missing from the assets. Shock 2's mission structure isn't at all life Thief, so we had to start almost from scratch, working out, reverse engineering what we could, and getting some valuable help from some community members along the way,\" he explains. \"Without that input, we would have struggled even more than we did!\" It might seem obvious that keeping your development team together results in better games, but as has been demonstrated repeatedly by the enormous number of layoffs over the last few years, it's a lesson the games industry seems determined not to learn. This is equally true for big teams as well as smaller ones like Nightdive. At Rockstar Games, for example, 21% of its employees have been at the studio for more than ten years, which undoubtedly had factored into the quality of Grand Theft Auto 6 . It will be interesting to see if and how Nightdive carries this momentum forward, not least because there's one last Dark Engine game yet to be remastered by Nightdive or anyone else— Thief 2: The Metal Age . Back in September, Ted argued that any Thief 2 remaster ought to resurrect the planned, but never realised Thief 2: Gold levels, which would certainly be fascinating. But based on the overall quality of Thief Remastered and its expansion The Tarnished Mirror, built by The Black Parade creators Feuillade Industries, I would happily guzzle down any extra Thief that might be produced by this excellent team. 2026 games : All the upcoming games Best PC games : Our all-time favorites Free PC games : Freebie fest Best FPS games : Finest gunplay Best RPGs : Grand adventures Best co-op games : Better toge",
-   "image": "https://cdn.mos.cms.futurecdn.net/GyqhHc3rSUKcQ5ZKZkVHiJ-1920-80.jpg",
-   "ts": 1796571474.306103,
-   "msg": 1087
-  },
   "54113899b3f8": {
    "url": "https://www.polygon.com/crusader-kings-3-ai-controversy/",
    "source": "Polygon",
@@ -10832,7 +10728,117 @@
    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/skull-and-bones-steam-screenshot.jpg",
    "ts": 1796921274.7182481,
    "msg": 1396
+  },
+  "a061a8c82945": {
+   "url": "https://www.videogameschronicle.com/features/housemarque-explains-why-saros-didnt-get-co-op-we-wanted-to-create-something-new/",
+   "source": "VGC",
+   "title": "Housemarque explains why Saros didn’t get co-op: ‘We wanted to create something new’",
+   "summary": "Creative director Gregory Louden reflects on Saros and what's next for the studio",
+   "content": "Creative director Gregory Louden reflects on Saros and what's next for the studio… Source",
+   "image": "https://www.videogameschronicle.com/files/2026/12/saros-thumn.jpg",
+   "ts": 1796926608.3878555,
+   "msg": 1404
+  },
+  "efa259c97c67": {
+   "url": "https://www.polygon.com/forza-horizon-6-fh6-treasure-hunt-location/",
+   "source": "Polygon",
+   "title": "Autumn Takashiro region treasure hunt location in Forza Horizon 6",
+   "summary": "The autumn treasure hunt is located in the Takashiro region of Forza Horizon 6. Here's its exact location and how to reach it.",
+   "content": "The autumn Takashiro region treasure hunt is one of the weekly activities in Forza Horizon 6 Series 8, \"Horizon Holidays.\" Whenever a new hunt begins, a box appears somewhere on the map and, to locate it, the only hints you have are the region's name and a picture. Completing this challenge helps you get closer to claiming the weekly and the Series cars.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/fh6_guide_series8_autumn_lead.jpg",
+   "ts": 1796926610.294336,
+   "msg": 1405
+  },
+  "908c17083488": {
+   "url": "https://insider-gaming.com/riot-games-bans-lol-and-valorant-pros-from-prediction-markets/",
+   "source": "Insider Gaming",
+   "title": "Riot Games Bans LoL and Valorant Pros From Prediction Markets",
+   "summary": "Riot Games has updated its Esports Global Code of Conduct for 2027 to address competitive integrity concerns surrounding prediction markets The post Riot Games Bans LoL and Valorant Pros From Prediction Markets appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1796926612.164565,
+   "msg": 1406
+  },
+  "e380dc381217": {
+   "url": "https://www.pcgamer.com/games/grand-theft-auto/rockstar-chose-gta-6s-location-because-florida-is-a-good-place-to-give-you-a-wide-range-of-craziness/",
+   "source": "PC Gamer",
+   "title": "Rockstar chose GTA 6's location because 'Florida is a good place to give you a wide range of craziness'",
+   "summary": "Leonida is certainly a wild ride.",
+   "content": "<p>Elie is a news writer with an unhealthy love of horror games—even though their greatest fear is being chased. When they're not screaming or hiding, there's a good chance you'll find them testing their metal in metroidvanias or just admiring their Pokemon TCG collection. Elie has previously worked at TechRadar Gaming as a staff writer and studied at JOMEC in International Journalism and Documentaries – spending their free time filming short docs about Smash Bros. or any indie game that crossed their path.</p> Grand Theft Auto 6's map is just as monumental as we were promised. It's almost as big as Rockstar's last three games combined, and it contains \"an order of magnitude more interiors\" than what the studio has created before. The scale is certainly impressive, but I'm more interested in the unhinged satirical nonsense that the state of Leonida provides. Rob Nelson, the co-studio head of Rockstar North, recently explained in an interview with Eurogamer that settling on Florida as the inspiration for GTA 6's location happened \"fairly quick.\" (Image credit: Rockstar) \"We've had three major cities established; this was the one that we hadn't been back to recently,\" Nelson explains. \"If you want to sort of reflect something about contemporary America, Florida is a pretty good place to give you a wide range of craziness.\" There's a wide range, alright. The wildlife is just as unhinged as the residents. I never know if I'm going to be jumped by an alligator or an old lady on a scooter, although the latter seems to be more likely. For a series that loves to satirise the odd ecosystems (both natural and societal) found in the US, I don't think you could really pick a better place. Leonida is so unbelievably fun to traverse, and that's all thanks to the dedication of Rockstar's devs, who decided that they needed to live and breathe the chaos before making the game. Trips to Miami started around 2015/ 2016, when the team was \"fully on Red Dead Redemption 2\". During this time, small teams would go to \"feel it out and go all over the place, soak in as much variety as we can, and just start to come up with rough ideas and I guess vibes, people, places. Aspects of culture that we want to include, and it's just very loose.\" What a wild work trip. But it all worked out in the end, because from years of studying the life of Floridians came one of the best action games I've ever played. Now, if someone asks whether I've been to Florida, I can say that I actually have in spirit. Grand Theft Auto 6 GTA 6 guide : One-stop info shop GTA 6 PC release : When's it happening? GTA 6 online : Is it happening? GTA 6 characters : Characters and cast GTA 6 achievements : How to check off the list",
+   "image": "https://cdn.mos.cms.futurecdn.net/eBurYDmZJPjA4ekxZTarPV-1920-80.jpg",
+   "ts": 1796926613.986565,
+   "msg": 1407
+  },
+  "98d1131a386b": {
+   "url": "https://insider-gaming.com/scooby-doo-skins-come-to-dead-by-daylight/",
+   "source": "Insider Gaming",
+   "title": "Scooby-Doo! Skins Come to Dead by Daylight",
+   "summary": "The whole Scooby-Doo gang makes their way to Dead by Daylight with new survivor skins, available for purchase now. The post Scooby-Doo! Skins Come to Dead by Daylight appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1796926615.8228667,
+   "msg": 1408
+  },
+  "dcfb53ad4ff6": {
+   "url": "https://www.pcgamer.com/games/action/control-resonant-gets-a-free-demo-on-steam-plus-a-major-update-that-adds-photo-mode-and-story-mode-difficulty/",
+   "source": "PC Gamer",
+   "title": "Control Resonant gets a free demo on Steam, plus a major update that adds photo mode and 'Story mode' difficulty",
+   "summary": "If you're not sure whether Control Resonant is the sequel you really wanted, here's your opportunity to find out.",
+   "content": "null I liked Control an awful lot, so when Remedy revealed the sequel, Control Resonant , as a melee-focused action game starring Jesse Faden's weird brother, I had questions. Doubts, even. And in fact I still haven't played it: Our 76% review was largely positive but there's no getting around the game's very big changes, which include not only ditching the Service Weapon for Dylan's mutable Mjolnir, but swapping the confines of the Oldest House for the streets of New York. Anyway, if you are like me and have not yet committed because you're just not sure , I have good news: Remedy has made a Control Resonant demo available on Steam , so you can sample the goods without opening your wallet. The demo includes the game's first main story mission, 'Wake Up,' as well as a training area where you can play with builds, enemies, and powers that normally wouldn't be available until later in the game, and the \"fan-favorite\" Into the Sinkhole story mission. Remedy also shared a Control Resonant yule log for everyone to enjoy. The studio said it's perfectly safe and there's nothing to worry about. The demo also offers two difficulty modes: Story mode, for those who want to enjoy the Control Resonant narrative without worrying too much about getting their ass beat, and the default Normal mode, for those who like a little ass-beating in their lives. And yes, if you dig the demo and decide to lay out the funds for the whole experience, your progress from the \"Wake Up\" mission will carry over so you don't have to do it again. (The other two will not, however, I guess because the training area isn't really part of the story and Into the Sinkhole is further along.) For those who already own Control Resonant, Remedy also dropped the big 1.5 update today, which adds that Story mode option to the main game as well as a photo mode, something very useful in a game like this. There's also a bunch of new outfits, various quality of life improvements, and the usual array of adjustments and fixes. The Control Resonant 1.5 update is live now, the full patch notes are below. New Features & Content Most important details first. FASHION! New outfits and cosmetic items are available for Dylan. Dress Dylan up in the following new threads with names that give nothing away, found at various vendors: Patterned Couture and Patterned Couture Glasses Aketon Plate Carrier M2 Knight Errant Sallet Combat Training Uniform Royale Goatee (does it come with cheese?) Experimental Combat Sigils Carbon-Coated Field Jacket Cold Weather Hat Added the K9 Frequency Receiver cosmetic to the game. Woof! Everyone who has to this date finished the New Game++ mode will be granted this pawesome cosmetic. Everyone who completes New Game++ for the first time from Update 1.5 onward will also be granted the K9 Frequency Receiver. Added Photo Mode. Added Story Mode as an option when starting a new game, as well as a preset in Assist Mode. If you want to experience and focus on the story without any friction or major challenges from combat encounters, then the Story Mode is for you. (Also helps you get back to GTAVI faster once you have done all the Achievements / Trophies in CONTROL Resonant!) Added Recommended Build Power information to the Quest Log to help players assess whether they're ready (or not, here I come, you can't hide) for story missions Added a new upscaling option (QSSR), available by default on base PlayStation 5. Added a new artifact (Prayer Wheel) that helps detect lore collectibles using the mini map, available from vendors. Lore hounds can now more easily sniff out every little tidbit of story hidden away in all the nooks and crannies of the game. Revised the Loadout UI to be more intuitive and added a Tutorial for it. You can now go through all available discussions with Pope and Zoe without having to exit the conversation, travel somewhere, come back and hope they were in the mood to chat again. Implemented various performance optimizations across all platforms. [PC",
+   "image": "https://cdn.mos.cms.futurecdn.net/CXGp73XHJmyU6RY9MzfGzM-1920-80.jpg",
+   "ts": 1796926621.1779943,
+   "msg": 1409
+  },
+  "eac4ff582fa2": {
+   "url": "https://insider-gaming.com/wardogs-to-add-new-map-and-night-mode-in-2027/",
+   "source": "Insider Gaming",
+   "title": "Wardogs To Add New Map and Night Mode in 2027",
+   "summary": "Bulkhead has big plans for 2027 updates in Wardogs, the early access FPS. Night mode and a new map are among the coming changes. The post Wardogs To Add New Map and Night Mode in 2027 appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1796926623.059496,
+   "msg": 1410
+  },
+  "3e87ee6204e5": {
+   "url": "https://www.polygon.com/video/liam-mcintyre-on-doing-what-in-mocap/",
+   "source": "Polygon",
+   "title": "Liam McIntyre on doing WHAT in mocap?!",
+   "summary": "How DOES Wolverine kiss in mocap? Voice actor Liam McIntyre gave Polygon the rundown ahead of The Game Awards 2026.",
+   "content": "How DOES Wolverine kiss in mocap? Voice actor Liam McIntyre gave Polygon the rundown ahead of The Game Awards 2026.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/liam-mcintyre-on-doing-what-in-mocap.png",
+   "ts": 1796926624.8000877,
+   "msg": 1411
+  },
+  "a38bcf2cab1e": {
+   "url": "https://insider-gaming.com/head-of-lol-esports-denies-plans-to-merge-lcs-cblol/",
+   "source": "Insider Gaming",
+   "title": "Head of LoL Esports Denies Plans to Merge LCS and CBLOL",
+   "summary": "Head of LoL esports Chris Greeley has denied Estral Esports claims that Riot wants to merge the LCS and CBLOL in the next two years The post Head of LoL Esports Denies Plans to Merge LCS and CBLOL appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1796926768.7990131,
+   "msg": 1412
+  },
+  "d43b26e69792": {
+   "url": "https://www.gamesradar.com/games/fallout/quote-of-the-day-from-rpg-legend-josh-sawyer-not-everyone-needs-to-be-awesome/",
+   "source": "GamesRadar",
+   "title": "Quote of the Day from RPG legend Josh Sawyer: \"Not everyone needs to be awesome\"",
+   "summary": "The Fallout: New Vegas director weighs in on character progression",
+   "content": "null This is Quote of the Day, a daily column exclusive to GamesRadar+ members, highlighting the biggest talking points from major industry trends and our extensive magazine archive. There are two people who I could listen to talk about RPG design for a long time. On that front, I'm very lucky. That's because one of them is Tim Cain, who's been busy putting out videos on his specialist subject between his role at Obsidian for the last few years. The other is Tim's colleague, Josh Sawyer - best known as the director of Fallout: New Vegas - who's put out fewer, longer videos, the most recent of which has just dropped. Sawyer talks about an awful lot in his 65-minute deep-dive on character progression, but the line that jumped out at me came in response to a question about how you make sure that late-game characters feel true to their archetypes, without having to rely on toolsets from other classes to feel powerful. His answer: to start thinking about that from the very beginning of building your system. \"You gotta think about it when you're designing the system, and say 'when someone gets a character up to this level, are they going to feel like a chracter is good and awesome, or are they going to feel like this character is boring?'\" An example he gives is the idea of a thief/rogue archetype, who gets to a high level expecting to jump out of the shadows and one-shot everyone with their sneak attacks, only to find that late-game enemies are immune to that; \"it's like, ok, this is not a fun character, how would I have known when I started making the character, especially if I'm not familiar with the system, that this was going to be the outcome?'\" An answer to that, he says, is that especially in pasrty-based RPGs where bases get covered by virtue of a wide variety of characters and abilities, is that \"not everybody needs to be awesome,\" and that you can go too far the other way and \"overtune things.\" But really, the answer is to think long-term, and ask \"when someone gets to high level and they're building a character, are they still going to feel like the core fantasy of this character is there, and that they have a place, and they feel important?\" Pointing to an old tabletop character of his, a D&D 4E Warden that Sawyer played for more than two years, he pointed out that the fantasy of that character was about defense and control. They don't need to be able to hand out huge damage, or fling around fireballs in order \"to feel cool in their role, and distinct.\" Instead, Sawyer says, the player should simply \"feel happy that I made this character and they're enjoyable to play.\" That's a philosophy that I definitely agree with in tabletop, where to some extent, the player is the character, and the roleplaying is as freeform as your imagination in campaigns and arcs that can run for years. In video games, I think it's trickier, as so many players want to optimize, and find the exact correct stats that do mean that every version of their character gets to be awesome all of the time. But I like the friction that Sawyer wants to skirt around. I didn't need much excuse to be excited about his next projects, but I'm looking forward to seeing how these ideas manifest in future games.",
+   "image": "https://cdn.mos.cms.futurecdn.net/KR2oaYquqjPofPDQNw6mwG-1920-80.jpg",
+   "ts": 1796926770.5546482,
+   "msg": 1413
+  },
+  "cda22993d880": {
+   "url": "https://www.gamesradar.com/games/survival-horror/state-of-decay-3-lead-calls-microsoft-split-a-challenge-but-our-friends-who-have-moved-on-helped-get-us-to-the-position-we-are-in/",
+   "source": "GamesRadar",
+   "title": "State of Decay 3 lead calls Microsoft split \"a challenge,\" but credits former devs for the game now",
+   "summary": "The sequel is now managed by Secret Mode",
+   "content": "<p>Anthony is an Irish entertainment and games journalist, now based in Glasgow. He previously served as Senior Anime Writer at Dexerto and News Editor at The Digital Fix, on top of providing work for Variety, IGN, Den of Geek, PC Gamer, and many more. Besides Studio Ghibli, horror movies, and The Muppets, he enjoys action-RPGs, heavy metal, and pro-wrestling. He interviewed Animal once, not that he won’t stop going on about it or anything.</p> You can't keep a good zombie game down, and so it is that State of Decay 3 is shambling forward into early access next year. This installment has survived a publisher change up, after becoming a casualty of Microsoft 's recent changes within Xbox, and though it's been difficult, the team remains undaunted. Brant Fitzgerald, co-creator of the State of Decay series and art director at developer Undead Labs, explains his feelings in a Reddit AMA . \"The loss of so many of our colleagues after the separation from MS was of course a challenge,\" he starts. \"But we never stopped our enthusiasm and belief in this franchise,\" he continues. \"Our friends who have moved on helped get us to the position we are in and those of us who remain have redoubled our efforts to bring this thing across the line, at quality and without sacrificing the soul of the game.\" What he's saying lines up with the first trailer. State of Decay 3 looks like a bigger, better version of what we saw in the second entry, building on the chaotic multiplayer rigamarole that defines these games. For this outing, there's now a shared world players can inhabit, akin to servers in Minecraft or what have you. It's an ambitious way to evolve the concept, and one that truly relies on you knowing who you're playing with. Are they in for the long haul? Can you trust them when things get desperate? Pick your co-habitants wisely. Fitzgerald goes to talk about how Undead Labs has always found making State of Decay to be an uphill battle, and in that sense, not much has changed. \"We've always punched above our weight class with the staff we had, this time we are delivering our most ambitious game yet and at a higher fidelity than ever before,\" he writes. \"I am very proud of the whole team for leaning into the challenges we've seen and still delivering a really fun game.\" We'll be able to see what they've been working on come March 2, 2027. Secret Mode is now the publisher, and it seems like there's plenty of life in this corpse yet, peeling flesh and all. CD Projekt Red embraces AI for efficiency, but The Witcher 4 and Cyberpunk 2 are made \"by people\" for \"everything the player sees and experiences.\"",
+   "image": "https://cdn.mos.cms.futurecdn.net/oKzF4yie3Ee8yrxSTPcjoi-1920-80.jpg",
+   "ts": 1796926772.32846,
+   "msg": 1414
   }
  },
- "updated_at": "2026-12-10T16:51:52Z"
+ "updated_at": "2026-12-10T18:23:28Z"
 }
