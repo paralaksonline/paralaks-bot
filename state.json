@@ -1,11 +1,6 @@
 {
  "telegram_offset": 990434162,
  "seen": {
-  "41a4868bd4a5": 1795689827.2857482,
-  "49b9da034e2f": 1795693272.3072388,
-  "6ab5dc6e0c29": 1795693405.6699805,
-  "4344ab89d4a2": 1795693407.2520347,
-  "1565fff72504": 1795693407.2521257,
   "d530b8818326": 1795697531.5873685,
   "768e5600b73c": 1795697531.5874004,
   "6a761dfe8ca1": 1795697533.1659493,
@@ -1528,27 +1523,30 @@
   "7d207f9cd05f": 1796896835.054055,
   "9b1b0ade5306": 1796896836.8583245,
   "9add0b48e8e6": 1796896836.8583884,
-  "cf6d46acc85b": 1796896838.614062
+  "cf6d46acc85b": 1796896838.614062,
+  "811eacb261c9": 1796902869.9109266,
+  "fe6b4673a724": 1796902869.9109266,
+  "af5cc27d2b09": 1796902869.9109266,
+  "b55ba82259c6": 1796902869.9109266,
+  "054fbc478aa2": 1796902869.9109266,
+  "74e61ff802bc": 1796902882.8007233,
+  "17e37721398b": 1796902884.5635011,
+  "457172320d1a": 1796902884.5635216,
+  "9780fb88b6ad": 1796902884.563526,
+  "91d1e1103863": 1796902884.5635295,
+  "e13faef88cd1": 1796902884.5635328,
+  "0da9bc6e8a2b": 1796902886.2272074,
+  "91b1fa51adb6": 1796902887.841155,
+  "924998d86bde": 1796902899.06963,
+  "14d666e4d273": 1796902899.0696564,
+  "84875b5775c9": 1796902899.0696626,
+  "8b8940dc1d45": 1796902899.0696676,
+  "9658f77bdb9e": 1796902900.6935225,
+  "ecb3490a8ea4": 1796902900.693552,
+  "73095439cf5c": 1796902900.6935585,
+  "a3de979ab74f": 1796902900.6935625
  },
  "sent": [
-  {
-   "id": "6ab5dc6e0c29",
-   "ts": 1795693406.0519109,
-   "source": "Eurogamer",
-   "title": "Blizzard adjusts popular World of Warcraft: Forever Battleground to stop players power-grinding rewards",
-   "game": "World of Warcraft: Forever",
-   "event": "blizzard adjusts battleground to stop power grinding",
-   "msg": 615
-  },
-  {
-   "id": "1565fff72504",
-   "ts": 1795693407.6246097,
-   "source": "VGC",
-   "title": "PlayStation father Ken Kutaragi claims he ‘secretly intended’ to convince Microsoft to make Xbox",
-   "game": "",
-   "event": "ken kutaragi intended to convince microsoft to make xbox",
-   "msg": 616
-  },
   {
    "id": "768e5600b73c",
    "ts": 1795697531.9658375,
@@ -7776,49 +7774,45 @@
    "game": "Grand Theft Auto VI",
    "event": "gta 6 online reportedly still months away",
    "msg": 1368
+  },
+  {
+   "id": "74e61ff802bc",
+   "ts": 1796902883.3634188,
+   "source": "Insider Gaming",
+   "title": "Simpsons Hit & Run Remake Trailer Registered Online",
+   "game": "The Simpsons Hit & Run",
+   "event": "simpsons hit and run remake trailer registered",
+   "msg": 1369
+  },
+  {
+   "id": "e13faef88cd1",
+   "ts": 1796902885.027127,
+   "source": "Polygon",
+   "title": "Of course Critical Role is making a video game",
+   "game": "ROCKBEASTS",
+   "event": "critical role making video game rockbeasts",
+   "msg": 1370
+  },
+  {
+   "id": "0da9bc6e8a2b",
+   "ts": 1796902886.6410773,
+   "source": "GamesRadar",
+   "title": "GTA 6 fans discover new stash bag money glitch just 2 days after Rockstar killed the last one",
+   "game": "Grand Theft Auto VI",
+   "event": "gta 6 fans discover new money glitch",
+   "msg": 1371
+  },
+  {
+   "id": "8b8940dc1d45",
+   "ts": 1796902899.493439,
+   "source": "GamesRadar",
+   "title": "Sony's new PlayStation Portal has 128GB of internal storage, these are the top theories as to why",
+   "game": "",
+   "event": "playstation portal 128gb internal storage model launched",
+   "msg": 1372
   }
  ],
  "pending": {
-  "85a9326fc282": {
-   "url": "https://www.polygon.com/free-star-wars-galactic-racer-update/",
-   "source": "Polygon",
-   "title": "Star Wars Galactic Racer Update Officially Brings Iconic Legends to The Game",
-   "summary": "If you needed an excuse to jump back into Star Wars: Galactic Racer, Fuse Games is happy to oblige with the new update, Speed Legends.",
-   "content": "Though Star Wars hasn’t had a particularly strong year on TV or in movies, gamers who love a galaxy far, far away have been eating well. That’s especially true for racing fans: Fuse Games’ roguelite arcade racer, Star Wars: Galactic Racer , shows just how fun it is to hop into a battered landspeeder and race against the biggest names in Star Wars racing history.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/star-wars_-galactic-racer-launch-screenshot-2.png",
-   "ts": 1796410434.6849446,
-   "msg": 1035
-  },
-  "1d1ab668cd6a": {
-   "url": "https://www.eurogamer.net/gta-6-liberty-city-zombie-minigame",
-   "source": "Eurogamer",
-   "title": "GTA 6 players manage to boundary break into the zombie minigame, and some fans reckon it looks a lot like Liberty City",
-   "summary": "GTA 6 players have managed to break into a map housing the crime fest's playable zombie minigame, and what they've found is an area that seems almost too detailed and too similar to Liberty City for a simple, fleeting side activity. Read more",
-   "content": "",
-   "image": "https://assetsio.gnwcdn.com/GTA-6-Lucia_bnyTxLW.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "ts": 1796414434.6286492,
-   "msg": 1036
-  },
-  "f574860cb367": {
-   "url": "https://www.polygon.com/gta-6-locked-casino-reason/",
-   "source": "Polygon",
-   "title": "GTA 6's Locked Casinos Are Frustrating Fans, but There's a Simple Explanation",
-   "summary": "There are many ways to be irresponsible in GTA 6, but gambling isn't one of them. For now, anyway.",
-   "content": "There are many ways to be irresponsible in Grand Theft Auto 6 , but gambling isn't one of them. Even though there are two large casinos in Leonida, Merlin's Palace and the swankier Vice City Casino, neither Jason nor Lucia is able to get inside either building. While these gambling dens look enticing from the outside, the team at Rockstar Games has a pretty compelling reason for keeping players out — for the time being, anyway.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/5c93d77d-78b4-4b61-8eca-2f6083e8f1cf.png",
-   "ts": 1796417443.7937112,
-   "msg": 1037
-  },
-  "3fc28949225e": {
-   "url": "https://www.eurogamer.net/crusader-kings-3-director-ai-new-scenes",
-   "source": "Eurogamer",
-   "title": "Crusader Kings 3 game director admits he used AI to help write new scenes that \"did not meet our quality standards\"",
-   "summary": "Crusader Kings 3 's Silk and Silver update recently went live with some events that were written using AI, which sparked backlash from the acclaimed strategy game's playerbase. Game director Alexander Oltner has now said the scenes in question were handled by him, they're being removed, and the studio is making sure future updates are reviewed by several developers. Read more",
-   "content": "",
-   "image": "https://assetsio.gnwcdn.com/Crusader-Kings-3.png?width=690&quality=85&format=jpg&auto=webp",
-   "ts": 1796417445.3947296,
-   "msg": 1038
-  },
   "a0455ea7390e": {
    "url": "https://www.polygon.com/gta-6-audacity-papa-stock-location-how-to-start/",
    "source": "Polygon",
@@ -10778,7 +10772,47 @@
    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/jason_and_lucia_02.jpg",
    "ts": 1796896839.0977418,
    "msg": 1368
+  },
+  "74e61ff802bc": {
+   "url": "https://insider-gaming.com/simpsons-hit-run-remake-trailer-registered-online/",
+   "source": "Insider Gaming",
+   "title": "Simpsons Hit & Run Remake Trailer Registered Online",
+   "summary": "Despite rumors of its cancellation, a Simpsons Hit & Run trailer has been registered online ahead of The Game Awards 2026. The post Simpsons Hit & Run Remake Trailer Registered Online appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1796902883.3634214,
+   "msg": 1369
+  },
+  "e13faef88cd1": {
+   "url": "https://www.polygon.com/video/of-course-critical-role-is-making-a-video-game/",
+   "source": "Polygon",
+   "title": "Of course Critical Role is making a video game",
+   "summary": "Travis Willingham and Micah McFarland, narrative designer for ROCKBEASTS, stopped by Polygon's The Game Awards interview suite to talk about why a Critical Role game was such a natural move.#TGA #CriticalRole #VideoGameNews",
+   "content": "Travis Willingham and Micah McFarland, narrative designer for ROCKBEASTS, stopped by Polygon's The Game Awards interview suite to talk about why a Critical Role game was such a natural move.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/of-course-critical-role-is-making-a-video-game.png",
+   "ts": 1796902885.0271294,
+   "msg": 1370
+  },
+  "0da9bc6e8a2b": {
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-fans-discover-new-stash-bag-money-glitch-just-2-days-after-rockstar-killed-the-last-one-ive-tried-it-but-its-harder-to-pull-off/",
+   "source": "GamesRadar",
+   "title": "GTA 6 fans discover new stash bag money glitch just 2 days after Rockstar killed the last one",
+   "summary": "I mean, it's not impossible, but the convenience of just dropping a bag is gone",
+   "content": "null Despite Rockstar killing the existing GTA 6 money glitch in the newest patch, the community has already found a way to cheat the system once again. GTA 6 is all about breaking the law and getting money illicitly, and, in an almost metanarrative way, players have done that with a glitch that lets Jason or Lucia double the value of their stolen goods by simply dropping them. Like the long arm of the law coming down on the duo of protagonists, Rockstar released a new GTA 6 patch and the evil glitch was dead . But like Rocky going the distance with Apollo Creed, the indomitable human spirit has emerged, and would-be criminals have found another way to double their money with little effort. As pointed out by YouTube user Leonida Mojo , a new in-game glitch has emerged after Rockstar killed the last one. The good news is, the new GTA 6 money glitch works pretty well, but this time around it's not quite as simple as dropping a bag and picking it back up. To do the new money glitch, you need to have Jason and Lucia together, have a stash bag (obviously), and a wall you can press up against. This time around, you need to use the command to hand over the stash bag (D-Pad right and Circle/B), immediately go forward into cover (R1/RB), and before the stash bag is handed over, input the hand over stash bag command again. If done correctly, your bag's value should be doubled when you switch to your partner. Having tested it myself, I can confirm the timing is a little awkward, but it does work. Of course, now that the info is out there, it's only a matter of time until Rockstar kills this glitch too. So if you want to break the game to meet savings goals or pay off a lawyer, I'd be quick about it. Playing Rockstar's new game? Be sure to read through our GTA 6 review and look through our GTA 6 guides for more knowledge on the 2026 behemoth.",
+   "image": "https://cdn.mos.cms.futurecdn.net/sxWdBUBimAc5dB53dcoBxh-1920-80.jpg",
+   "ts": 1796902886.6410792,
+   "msg": 1371
+  },
+  "8b8940dc1d45": {
+   "url": "https://www.gamesradar.com/hardware/handhelds/sonys-new-playstation-portal-has-128gb-of-internal-storage-these-are-the-top-theories-as-to-why/",
+   "source": "GamesRadar",
+   "title": "Sony's new PlayStation Portal has 128GB of internal storage, these are the top theories as to why",
+   "summary": "Sony launches its revised PlayStation Portal in Japan today, with 128GB of internal storage, but without any further details, fans are left to guess what that upgrade is for.",
+   "content": "null Last month, Sony announced it would be releasing a new version of the PlayStation Portal for Japan only, at the same price and with the same Midnight Black colorway that's been available across other parts of the world for some time. There's just one major change; the newer handheld version includes 128GB of internal storage. At the time, the brand didn't explain what that space was going to be used for and, on the day of its release, we still don't know. The new PlayStation Portal is due to drop in Japan today, December 10, about dead-on a month since Sony promised more information was to follow. More details have come our way, but only in the form of that 128GB figure, and only from Famitsu 's hands-on with the new device. Sony initially stated the upgrade was designed to support \"future functionality,\" - a super helpful snippet of vagueness. We've been patient enough, so let's start guessing. The first and most obvious answer is that the upgrade will allow for games to be locally stored and played on the handheld. 128GB is a notable upgrade, but it's certainly not enough to support a PS5 library. Besides, the system's weaker Snapdragon processor won't be able to keep those titles chugging along in competition with the best gaming handhelds on the market. Could current component shortages have hampered Sony's big Portal plans? Potentially, but half-baking with 128GB isn't really serving anyone. It's unlikely we're looking at a full handheld upgrade here. The next theory hits streaming services. On the road with your Portal but lose internet access? That 128GB could be reserved for shiny new streaming apps (not currently available on the device) to download and store content to continue offline functionality. Sony's device hasn't supported streaming or native web browsing since its launch. (Image credit: Future / Phil Hayton) The final, and potentially the most unrealistic, theory comes from Sony's recent movements to make the Portal more child-friendly. A new update just a couple of days ago added the cloud streaming feature on child accounts and enabled parental controls in one fell swoop. If Sony is looking to bring its Portal to the Switch fight, that additional storage could support more offline child-friendly features and content. Sony has promised its plans will be announced in due course, though many expected those details to come alongside the revised Japanese handheld. As it stands now, we're none the wiser as to how that storage will be used, though don't get too smart about trying to see for yourself. This device is limited to Japan-only accounts with some heavy restrictions on who can actually use it. Until Sony's done testing whatever it's got cooking, we'll have to wait to see where the PlayStation Portal is heading next. PlayStation Portal | $249.99 at Amazon We're rounding up plenty more of the best PS5 accessories and taking a look at the best retro handhelds for something a little more old-school.",
+   "image": "https://cdn.mos.cms.futurecdn.net/3o6FCEpyAhMo9XZGUFBAi9-1920-80.jpg",
+   "ts": 1796902899.4934413,
+   "msg": 1372
   }
  },
- "updated_at": "2026-12-10T10:04:35Z"
+ "updated_at": "2026-12-10T11:45:35Z"
 }
