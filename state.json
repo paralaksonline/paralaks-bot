@@ -1,8 +1,6 @@
 {
  "telegram_offset": 990434163,
  "seen": {
-  "0967be1d254d": 1795733156.4964404,
-  "604f844ede6b": 1795736342.559818,
   "bc322ad47a5a": 1795739830.9770467,
   "006357569dca": 1795747926.1716702,
   "17049eb0bec2": 1795751411.3705037,
@@ -1581,18 +1579,20 @@
   "9094985cdbaa": 1796940657.0349343,
   "db1ecdf02b60": 1796940684.076604,
   "d3712be021f3": 1796940685.622164,
-  "b8f6beba3717": 1796940685.6222558
+  "b8f6beba3717": 1796940685.6222558,
+  "f22f3eff331b": 1796945963.5297492,
+  "b8cce4200188": 1796945963.5297492,
+  "e5e8958c4540": 1796945963.5297492,
+  "de8035fdd7cf": 1796945989.2207754,
+  "1d8beb22ea5b": 1796945991.0331151,
+  "faf60e82e21c": 1796945992.7513738,
+  "ad4e4a8484e2": 1796945992.7514536,
+  "6ae7cd1883c1": 1796945996.1841502,
+  "dcecfe48ea1a": 1796945996.1842413,
+  "710d5547c027": 1796945996.1842482,
+  "49244368235a": 1796945996.1842537
  },
  "sent": [
-  {
-   "id": "0967be1d254d",
-   "ts": 1795733156.8965209,
-   "source": "VGC",
-   "title": "Rare co-founder reveals footage of cancelled Conker 64",
-   "game": "Conker 64",
-   "event": "cancelled conker 64 footage revealed",
-   "msg": 666
-  },
   {
    "id": "bc322ad47a5a",
    "ts": 1795739831.450784,
@@ -7883,39 +7883,36 @@
    "game": "World of Warcraft",
    "event": "wow forever raid difficulty nerfs coming soon",
    "msg": 1427
+  },
+  {
+   "id": "de8035fdd7cf",
+   "ts": 1796945989.833001,
+   "source": "Gematsu",
+   "title": "Ghost Haunting launches March 10, 2027",
+   "game": "Ghost Haunting",
+   "event": "ghost haunting release date announced",
+   "msg": 1428
+  },
+  {
+   "id": "1d8beb22ea5b",
+   "ts": 1796945991.5512657,
+   "source": "GamesRadar",
+   "title": "Destiny 2 preservation projects shut down after meeting with Bungie: \"The best possible outcome\"",
+   "game": "Destiny 2",
+   "event": "destiny 2 fan preservation projects shut down",
+   "msg": 1429
+  },
+  {
+   "id": "ad4e4a8484e2",
+   "ts": 1796945994.984021,
+   "source": "Steam",
+   "title": "Team Fortress 2 Update Released",
+   "game": "Team Fortress 2",
+   "event": "team fortress 2 update released",
+   "msg": 1430
   }
  ],
  "pending": {
-  "8769c60b9de3": {
-   "url": "https://www.gematsu.com/2026/12/fire-emblem-fortunes-weave-dlc-expansion-pass-wave-2-godly-aid-launches-december-16",
-   "source": "Gematsu",
-   "title": "Fire Emblem: Fortune’s Weave DLC ‘Expansion Pass Wave 2: Godly Aid’ launches December 16",
-   "summary": "Fire Emblem: Fortune’s Weave downloadable content “Expansion Pass Wave 2: Godly Aid” will launch on …",
-   "content": "Fire Emblem: Fortune’s Weave downloadable content “Expansion Pass Wave 2: Godly Aid” will launch on … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Fire-Emblem-FW-DLC_12-06-26.jpg",
-   "ts": 1796608680.6046274,
-   "msg": 1101
-  },
-  "cd5a202ac227": {
-   "url": "https://www.pcgamer.com/games/card-games/co-op-card-game-arkham-horror-is-getting-a-digital-edition-that-fully-implements-the-award-winning-tabletop-game-card-for-card-and-ruling-for-ruling/",
-   "source": "PC Gamer",
-   "title": "Co-op card game Arkham Horror is getting a digital edition that 'fully implements the award-winning tabletop game, card for card and ruling for ruling'",
-   "summary": "Yep, you can play it solo too.",
-   "content": "<p>Jody's first computer was a Commodore 64, so he remembers having to use a code wheel to play Pool of Radiance. A former music journalist who interviewed everyone from Giorgio Moroder to Trent Reznor, Jody also co-hosted Australia's first radio show about videogames, <a href=\"https://zedgamesau.net/tag/jody-macgregor\" target=\"_blank\">Zed Games</a>. He's written for <a href=\"https://www.rockpapershotgun.com/authors/jody-macgregor\" target=\"_blank\">Rock Paper Shotgun</a>, The Big Issue, <a href=\"https://www.gamesradar.com/author/jody-macgregor/\" target=\"_blank\">GamesRadar</a>, <a href=\"http://www.zam.com/author/jody-macgregor\" target=\"_blank\">Zam</a>, <a href=\"https://web.archive.org/web/20170606042647/http://www.glixel.com/contributor/jody-macgregor\" target=\"_blank\">Glixel</a>, <a href=\"https://fiveoutoftenmagazine.com/downloads/issue-16-identity/\" target=\"_blank\">Five Out of Ten Magazine</a>, and <a href=\"https://web.archive.org/web/20171009125722/https://www.playboy.com/authors/jody-macgregor\" target=\"_blank\">Playboy.com</a>, whose cheques with the bunny logo made for fun conversations at the bank. Jody's first article for PC Gamer was about the <a href=\"https://www.pcgamer.com/the-audio-of-alien-isolation/\">audio of Alien Isolation</a>, published in 2015, and since then he's written about <a href=\"https://www.pcgamer.com/why-silent-hill-belongs-on-pc/\">why Silent Hill belongs on PC</a>, <a href=\"https://www.pcgamer.com/10-years-on-recettear-an-item-shops-tale-is-still-the-best-fantasy-shopkeeper-tycoon-game/\">why Recettear: An Item Shop's Tale is the best fantasy shopkeeper tycoon game</a>, and <a href=\"https://www.pcgamer.com/there-is-so-so-much-weird-shit-in-lost-ark/\">how weird Lost Ark can get</a>. Jody edited PC Gamer Indie from 2017 to 2018, and he eventually lived up to his promise to play every Warhammer videogame.</p> Arkham Horror: The Card Game is a well-loved and highly recommended beast—it even made our list of the best co-op board games —but it can be a hard game to get to the table. There's a lot of setup, and even though it's not the kind of collectible board game with booster packs, each player does have to construct a deck representing their doomed Lovecraftian investigator from the available cards in the base set and whatever expansions you own. Which is why I've only played it once or twice, and why the board game internet is full of posts where players commiserate with each other about having trouble getting their friends into it. Here to potentially save the day is the newly announced digital edition, which promises to be a faithful adaptation that, according to its press release, \"fully implements the award-winning tabletop game, card for card and ruling for ruling, while optimizing interactions and rules for online play.\" Sounds nice. Each of the one-to-four players will choose from 15 investigators to build a deck around, then pit them against a sequence of scenarios representing whatever eldritch and arcane and quite possibly squamous monstrosity they're unearthing, at risk to their health and sanity points. At launch the digital edition will include all of the tabletop version's Revised Core Set and Dunwich Legacy expansion, with years worth of future expansions to potentially come as DLC. (I hear the Carcosa one is particularly good thanks to its twisty story.) Hopefully players will be able to join a game even if they don't all own the same DLC, though. \"I've been a dedicated Arkham Horror player for almost as long as I've been building video games,\" said Chris Fortier, founder of developer Tree Fort Games. \"Partnering with Fantasy Flight Games to create an enhanced, digital edition for fellow fans is a literal dream come true. We're building the game to be an authentic experience that brings core set–nostalgia to long-time Arkham Horror fans like me, while also welcoming a whole new group of gamers into this beloved experience.\" Arkham Horror: The Card Game – Digital Edition is scheduled for a ",
-   "image": "https://cdn.mos.cms.futurecdn.net/4KwAaLtU2NfV6UySFU8eLf-1920-80.jpg",
-   "ts": 1796608682.139555,
-   "msg": 1102
-  },
-  "641a57a52abe": {
-   "url": "https://www.gematsu.com/2026/12/grasshopper-manufacture-trademarks-remote-control-dandy-in-japan",
-   "source": "Gematsu",
-   "title": "Grasshopper Manufacture trademarks Remote Control Dandy in Japan",
-   "summary": "Grasshopper Manufacture filed a trademark for “Remote Control Dandy” on November 26 in Japan, which …",
-   "content": "Grasshopper Manufacture filed a trademark for “Remote Control Dandy” on November 26 in Japan, which … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/RCD-Trademark_12-06-26.jpg",
-   "ts": 1796615902.8982286,
-   "msg": 1103
-  },
   "f32a4899ab36": {
    "url": "https://www.polygon.com/final-fantasy-7-revelation-midgar-2027/",
    "source": "Polygon",
@@ -10885,7 +10882,37 @@
    "image": "https://cdn.mos.cms.futurecdn.net/TJXTnMEBeZGYSwDNJNZ4k5-1920-80.jpg",
    "ts": 1796940685.9597292,
    "msg": 1427
+  },
+  "de8035fdd7cf": {
+   "url": "https://www.gematsu.com/2026/12/ghost-haunting-launches-march-10-2027",
+   "source": "Gematsu",
+   "title": "Ghost Haunting launches March 10, 2027",
+   "summary": "Pixel art point-and-click adventure game Ghost Haunting will launch for PlayStation 5, Xbox Series, Switch …",
+   "content": "Pixel art point-and-click adventure game Ghost Haunting will launch for PlayStation 5, Xbox Series, Switch … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Ghost-Haunting-Date_12-10-26.jpg",
+   "ts": 1796945989.8330054,
+   "msg": 1428
+  },
+  "1d8beb22ea5b": {
+   "url": "https://www.gamesradar.com/games/destiny/destiny-2-preservation-projects-shut-down-after-meeting-with-bungie-this-is-actually-the-best-possible-outcome/",
+   "source": "GamesRadar",
+   "title": "Destiny 2 preservation projects shut down after meeting with Bungie: \"The best possible outcome\"",
+   "summary": "Project Dawn, Project Sunrise, and Project Golden Age bow out after being \"flown out to meet with Bungie\"",
+   "content": "null Multiple Destiny and Destiny 2 preservation and modding projects have shut down after their developers met with Bungie leaders at the studio's Seattle headquarters, though the heads of these projects say the shutdown was voluntary, not mandated by Bungie or corporate parent Sony. Project Golden Age, Project Sunrise, and Project Dawn were all, in some form or other, looking to restore, archive, or build on old Destiny and Destiny 2 content. Now, all of them have stopped work immediately to give Bungie the uncontested floor as it pursues its own restoration. Project Golden Age was essentially a PC port of the original Destiny. Footage of the project in action caught the attention of Bungie product head Josh Deane earlier this year. Sunrise was shaping up to be a seasonal content archive, or a \"way to play content that was gone,\" but pivoted to custom content in September. Dawn was in a similar spot, billed as a \"fan made Destiny 2 Classic project bringing the original Red War campaign back to life on our own server.\" A statement from the Dawn dev team has gotten the most traction, and corroborates posts from other project leads. \"The Dawn Team was recently flown out to meet with Bungie, alongside the Sunrise and Project Golden Age teams,\" it reads. \"We spoke about unvaulting and the future of Destiny, and we are happy to say it is looking incredibly bright!\" (Image credit: Bungie) In September, Bungie committed to a great unvaulting that would see deleted Destiny 2 content restored. Deane called this vaulted content, which people did pay for, \"what's rightfully yours,\" and assured fans \"we are not done with Destiny.\" This intent from Bungie, which was seemingly elaborated on at this studio meeting, looks to have given all these restoration projects pause. \"That said, we will be ceasing all of our work on Dawn and related projects effective immediately,\" the Dawn devs continue. \"This is something we have chosen to do out of our own volition and respect for Bungie's IP.\" A statement from the Sunrise team says roughly the same thing. They met with Bungie, talked about \"the state and future of Destiny,\" and \"came to the realization that what we are doing may be hurting the game and its developers more than I ever thought.\" \"We are stopping development of Sunrise, and this is actually the best possible outcome,\" the team says. \"To be clear, nobody asked us to stop the project. This was our own decision.\" Project Golden Age lead aknumbers also had news to share in a Bluesky post : \"Recently I visited Bungie with members of the Dawn and Sunrise teams. We had an amicable conversation. Alongside those teams, I will be stopping work on Project Golden Age, Destiny 1, and the franchise in general. This decision was not forced by Bungie or Sony - it is of my own accord.\" In October, Bungie doubled down on plans to continue Destiny even after ending active development on Destiny 2. The studio's fractal roadmaps point to a \"new forever Destiny\" and a \"Destiny 'Legacy'\" project that may not materialize, well, ever, but at least well into 2028 to start. Bungie certainly seems to be cooking something – enough for all of the major fan-run Destiny preservation and restoration projects to willfully bow out and bet on Bungie's (space) horse. The Sunrise devs put it this way: \"The future for Destiny (and Marathon) is looking bright, and I can’t wait. ... We are stopping Sunrise because we do not want to take away from what Bungie is doing. Please do not continue the project.\" Longtime Destiny community lead and comms manager Dylan \"dmg04\" Gafner responded to the Dawn team's post. \"Had a fantastic time meeting a bunch of y'all and chatting about our shared love of the community,\" he says. \"Looking forward to the future.\" Bungie chief says \"when Destiny 2 went end of service, I will say it was a life mission to try to restore it\"",
+   "image": "https://cdn.mos.cms.futurecdn.net/H2iMzCRCe9KpwgV8DvaiH3-1920-80.jpg",
+   "ts": 1796945991.5512707,
+   "msg": 1429
+  },
+  "ad4e4a8484e2": {
+   "url": "https://store.steampowered.com/news/298588/",
+   "source": "Steam",
+   "title": "Team Fortress 2 Update Released",
+   "summary": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include: Fixed the Adjust Unusual slider also affecting the smoke effect for cosmetics Fixed Festivizer weapons appearing RED for BLU team in class select, player hud, and other areas (community fix from Piogre) Updated the Patriots Legacy Adjusted phong setting Updated backpack icon Updated the Bomber Commander Fixed issues with textues Upated rigging and LODs Updated backpack icon Updated pd_nutcracker Nutcracker's Voicelines start a few seconds later to avoid getting cut off by the announcer Fixed an area portal window fading out at a short distance to stop players hiding behind it Improved clipping Updated pl_permafrost Fixed an exploit allowing E",
+   "content": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include: Fixed the Adjust Unusual slider also affecting the smoke effect for cosmetics Fixed Festivizer weapons appearing RED for BLU team in class select, player hud, and other areas (community fix from Piogre) Updated the Patriots Legacy Adjusted phong setting Updated backpack icon Updated the Bomber Commander Fixed issues with textues Upated rigging and LODs Updated backpack icon Updated pd_nutcracker Nutcracker's Voicelines start a few seconds later to avoid getting cut off by the announcer Fixed an area portal window fading out at a short distance to stop players hiding behind it Improved clipping Updated pl_permafrost Fixed an exploit allowing Engineers to build out of bounds near Point B and in a few other spots Increased fade distances on several tree and payload track models to prevent them from disappearing prematurely Balanced respawn wave times for both teams Added a missing func_respawnroomvisualizer to BLU's second spawn Adjusted sunlight and ambient shadow lighting to reduce the yellow tint Removed unnecessary cover on the stairs inside the small wooden building near Point B Minor lighting adjustments in several areas Updated pl_sawtooth Fixed tree models using an outdated version Fixed a spot the cart could get players stuck in around the D underground area Fixed a spot in BLU's last spawn where players could build Added door that unlocks after C capture, that prevents RED Snipers from standing in the dumping shack 3d skybox improvements Clipping, detailing and level geometry improvements Updated koth_fjord Engineers can no longer build inside the spawn Adjusted respawn waves Blocked certain sightlines Minor visual changes",
+   "image": null,
+   "ts": 1796945994.9840248,
+   "msg": 1430
   }
  },
- "updated_at": "2026-12-10T22:15:21Z"
+ "updated_at": "2026-12-10T23:43:51Z"
 }
