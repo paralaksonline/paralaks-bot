@@ -1,7 +1,6 @@
 {
  "telegram_offset": 990434161,
  "seen": {
-  "a1ad1410ab20": 1795652225.113143,
   "99e215e677f9": 1795657480.3025835,
   "4271e6207dc9": 1795657482.1152062,
   "8170b182a863": 1795660937.4594264,
@@ -1516,7 +1515,14 @@
   "7b6c7c7e5df0": 1796859543.9029913,
   "b3bd3501022d": 1796859545.4485047,
   "be36b1c8ec31": 1796859546.991613,
-  "f9e63c23fbbd": 1796859548.525112
+  "f9e63c23fbbd": 1796859548.525112,
+  "9d1054753b7d": 1796863501.3562975,
+  "7fee493cbd1c": 1796863501.3562975,
+  "571f10a7ae6a": 1796863501.3562975,
+  "467077bf7bd0": 1796863629.0824656,
+  "f95f28162ec1": 1796863630.7653747,
+  "e3b8df4e644a": 1796863632.4802704,
+  "932db7a3046c": 1796863634.147854
  },
  "sent": [
   {
@@ -7674,49 +7680,45 @@
    "game": "Street Fighter 6",
    "event": "street fighter 6 sales surpass 8 million",
    "msg": 1346
+  },
+  {
+   "id": "467077bf7bd0",
+   "ts": 1796863629.5652502,
+   "source": "IGN",
+   "title": "The Elder Scrolls 3: Morrowind Joins Several Other Original Xbox Games in Getting Achievements",
+   "game": "The Elder Scrolls III: Morrowind",
+   "event": "morrowind original xbox games get achievements",
+   "msg": 1347
+  },
+  {
+   "id": "f95f28162ec1",
+   "ts": 1796863631.2801526,
+   "source": "Gematsu",
+   "title": "Hand-drawn polar action adventure game Kohana: The Northern Cry announced for PC",
+   "game": "Kohana: The Northern Cry",
+   "event": "kohana the northern cry announced pc",
+   "msg": 1348
+  },
+  {
+   "id": "e3b8df4e644a",
+   "ts": 1796863632.9477394,
+   "source": "Gematsu",
+   "title": "Lost & Found: A This Bed We Made Story now available for PS5",
+   "game": "Lost & Found: A This Bed We Made Story",
+   "event": "lost and found ps5 version released",
+   "msg": 1349
+  },
+  {
+   "id": "932db7a3046c",
+   "ts": 1796863634.6084206,
+   "source": "Gematsu",
+   "title": "‘Playful colony builder’ Alien Architects announced for PC",
+   "game": "Alien Architects",
+   "event": "alien architects announced for pc",
+   "msg": 1350
   }
  ],
  "pending": {
-  "6a72d1261c58": {
-   "url": "https://www.ign.com/articles/rockstars-rob-nelson-on-how-gta-6-makes-money-matter-more-than-gta-5-and-red-dead-redemption-2-ever-did",
-   "source": "IGN",
-   "title": "Rockstar's Rob Nelson on How GTA 6 Makes Money Matter More Than GTA 5 And Red Dead Redemption 2 Ever Did",
-   "summary": "GTA 6 head of development Rob Nelson has explained how the decision to bake the need to accumulate money directly into the game's narrative stemmed from a realisation neither GTA 5 or Red Dead Redemption 2 nailed their approach to its players’ in-game fortunes.",
-   "content": "GTA 6 head of development Rob Nelson has explained how the decision to bake the need to accumulate money directly into the game's narrative stemmed from a realisation neither GTA 5 or Red Dead Redemption 2 nailed their approach to its players’ in-game fortunes. Speaking with The Washington Post , Nelson said GTA 5 ultimately left players in “a sort of purgatory” after finishing the story, with enormous fortunes and very little to actually ever spend it on. Indeed, if you played GTA 5’s in-game stock market efficiently, money effectively became meaningless. Nelson believes RDR 2’s donation system was also lacking. “The ideas of selfishness and selflessness have been percolating for a while,” said Nelson. “The issue is that we didn’t balance it appropriately. We never made you go out and get money to advance the narrative. It was there, but we didn’t commit to it as fully as we could have.” Resultingly, GTA 6 is Rockstar’s attempt to actually make money matter more than ever before. That is, you’re not just scraping together cash to purchase guns, cars, customisation, clothes, and consumables — you’re saving to make the future Jason and Lucia are seeking to escape to a reality. “What is a GTA, how can we make it different?” said Nelson. “I think if we can give players an objective that is larger than yourself, then you have this friction within yourself as a player. The notion that GTA is an acquisitive power fantasy, it absolutely still is that, but what if there’s something else? How much do you want to sacrifice for your characters, and what they want?” While Jason and Lucia ultimately find themselves living the high life in the lead up to GTA 6’s closing stanza, Nelson notes their ultimate goal of running away hasn’t changed. It for this reason the idea of Jason and Lucia acquiring real estate and setting up a full-scale criminal empire within Vice City, a GTA Online-inspired philosophy some players are lamenting the lack of in GTA 6, wouldn’t make sense in this particular story. “That is what we call your endless summer,” said Nelson. “You can have as much stuff as you want, but your characters aren’t free, and they can’t have what they ultimately set out wanting. To finish, you have to set them free one way or another.” We’ve got the Official GTA 6 guide here on IGN, complete with comprehensive walkthroughs for every chapter and mission. No matter where you are in the story, you’ll want to check our guides to Chapter 1 Missables , Chapter 2 Missables , Chapter 3 Missables , and Chapter 4 Missables before moving on. Our guides and interactive map can also help you track down Standout Vehicles and Unique Weapon Variants , plus collectibles like Discovered Styles and much more.",
-   "image": "https://assets-prd.ignimgs.com/2026/11/19/early-weapons1-1795092418085.jpg",
-   "ts": 1796399869.140443,
-   "msg": 1019
-  },
-  "f48dfb7f14bb": {
-   "url": "https://www.ign.com/articles/path-of-exile-2-first-impressions-of-the-big-10-release",
-   "source": "IGN",
-   "title": "Path of Exile 2: First Impressions of the Big 1.0 Release",
-   "summary": "Playing these two new classes back-to-back in the same section of Act 5 really did a great job of highlighting just how different Path of Exile 2 plays depending on the character you choose to play as – the fact that they’ll be added to an already impressive roster of classes that offer entirely different experiences is downright impressive. Combined with some of the better levels and bosses Path of Exile 2 has offered so far, this 1.0 is shaping up to be everything I’d hoped it’d become ever since I first started playing early access in 2024.",
-   "content": "Key Preview Takeways: It's been fun to return to Oriath and see what it looks like in the wake of the events of Path of Exile 1. The Shadow class is not easy to pick up and play but their stealth capabilities make them very intriguing. The Duelist has a unique parry mechanic and an even more unique squire who follows you around and carries your extra stuff. I’ve already put hundreds of hours into Path of Exile 2’s Early Access version, and even with an incomplete story, an endgame that could use some iteration, and boss fights that tended to drag on a bit too long, it’s already just about the best ARPG you can play right now. But after over six hours playing Act 5 of Path of Exile’s campaign using the extremely badass Duelist and Shadow classes, I’m more confident than ever that this unbelievably complex ARPG is on track to fulfill its true potential when it gets its 1.0 launch next week. The new areas are super creative, filled with optional stuff to find, and have some of my favorite boss fights to-date, and both of the new classes add completely fresh ways to play in a game that’s already got an insane amount of replayability and build diversity. Obviously, I’ve got a couple hundred hours more to play before I can tell how well it stands the test of playtime, but based on this sizable tour of some of its new content, I’m already pretty blown away by how far this game has come. As a big fan of Oriath’s Ancient Rome-inspired aesthetic and its central role in the first Path of Exile game, one of the most exciting parts of my time playing the new content in Path of Exile 2 is returning to this iconic setting. Now in complete ruins after the events of the first game, Oriath now looks a lot closer to what its inspiration looks like today, and its pristine columns and beautiful statues are broken, corrupted, and sometimes literally come alive to try and murder you and your friends. Plus, it's filled with plenty of callbacks to its original manifestation, like one part where I returned to the Grand Arena (which now is looking much worse for wear) to battle its maniac gladiatorial champion. But it's not just the aesthetics and lore that made this new act land as well as it did – it’s also just how much better this act feels overall when compared to the the four we’ve gotten so far. Developer Grinding Gear has clearly leveled up its game when it comes to level design, particularly when it comes to optional activities to find, like puzzles hidden about that dish out some loot when solved, or completely missable bosses that feel much closer to the major mandatory fights in terms of quality and difficulty. Especially in circumstances where I only have a limited time to play, I’m typically the type to make a beeline for the main content since it’s usually the best stuff anyway, but Act 5 made that much harder to do, and I found myself doubling back to check out every nook and cranny a whole lot more than I usually do in ARPGs. Developer Grinding Gear has clearly leveled up its game when it comes to level design, particularly when it comes to optional activities to find. It certainly helped to keep my attention that I was doing so while playing the two new classes that are being added to PoE 2 as part of its 1.0 debut: the Duelist and the Shadow. How differently each of Path of Exile’s classes play has always been an enormous draw to this ARPG, and these two are certainly no exception. I started out playing as the new rogue/stealth-based class called the Shadow, which had me evading the enemy’s attention, deploying a bevy of traps, and dashing around the map like a ninja. I was skeptical about how stealth mechanics would shake out in an ARPG, but my initial impression at least is that this high-skill class works a whole lot better than I imagined. Diving into stealth to heal up, reposition yourself, and lay down traps before diving back into the fray is not only a whole lot of fun, but incredibly deadly if you plan your trap combinations ",
-   "image": "https://assets-prd.ignimgs.com/2026/12/04/path-of-exile-2-1point0-blogroll-02-1796342605082.jpg",
-   "ts": 1796399870.928986,
-   "msg": 1020
-  },
-  "ade9ae3a1579": {
-   "url": "https://www.polygon.com/the-talos-principle-3-release-date/",
-   "source": "Polygon",
-   "title": "One of Gaming's Best Trilogies Officially Ends Next Year",
-   "summary": "The Talos Principle 3 will launch next spring, bringing Croteam's acclaimed puzzle series to a close.",
-   "content": "The Talos Principle 3 , the final installment of Croteam's critically acclaimed puzzle series, finally has a release date. It's set to launch on March 11, 2027 for PlayStation 5, Windows PC, and Xbox Series X.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/07/talos-principle-3-puzzles.png",
-   "ts": 1796399872.6558807,
-   "msg": 1021
-  },
-  "6d6d1bc1a2a9": {
-   "url": "https://www.eurogamer.net/brendan-greene-playerunknown-productions-brankruptcy",
-   "source": "Eurogamer",
-   "title": "PUBG creator Brendan Greene's studio PlayerUnknown Productions has filed for bankruptcy",
-   "summary": "The dream of remaking the internet appears to be over: PUBG creator Brendan Greene's studio PlayerUnknown Productions has declared bankruptcy. Read more",
-   "content": "",
-   "image": "https://assetsio.gnwcdn.com/brendan-greene-pubg.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "ts": 1796399883.7406778,
-   "msg": 1022
-  },
   "e072ee41250c": {
    "url": "https://www.polygon.com/petit-planet-codes-list-redeem-how-to/",
    "source": "Polygon",
@@ -10676,7 +10678,47 @@
    "image": "https://www.gematsu.com/wp-content/uploads/2026/12/SF6-Sales_12-09-26.jpg",
    "ts": 1796859548.867812,
    "msg": 1346
+  },
+  "467077bf7bd0": {
+   "url": "https://www.ign.com/articles/the-elder-scrolls-3-morrowind-joins-several-other-original-xbox-games-in-getting-achievements",
+   "source": "IGN",
+   "title": "The Elder Scrolls 3: Morrowind Joins Several Other Original Xbox Games in Getting Achievements",
+   "summary": "The Elder Scrolls 3: Morrowind has joined a handful of other original Xbox games in getting achievements.",
+   "content": "The Elder Scrolls 3: Morrowind has joined a handful of other original Xbox games in getting achievements. Fans spotted an expansive achievements list for Morrowind on Xbox earlier today, just weeks after games like Star Wars: Knights of the Old Republic got the same treatment. The list is what you'd expect for an Elder Scrolls game, giving you Gamerscore for leveling up, completing certain quests, and other miscellaneous tasks. There's nothing in here that's terribly crazy or challenging, so long as you have a lot of time to invest in the RPG, but it's still a nice touch. Xbox's efforts preserving and supporting its entire library of titles, across every generation, can't be understated; it's is one of the only consol brands that lets playres experience games natively from each generation, and now earn achievements on games that didn't previously support them. Xbox also began making select original Xbox titles available on PC earlier this year, making them more accessible than ever before. It'll be interesting to see if Xbox continues to expand game accessibility and preservation, especially with its new console on the horizon. The next Xbox was once rumored to be a hybrid of a console and a PC. That appears to still be at least part of the vision , but it may not feature other storefronts like Steam, as was originally reported. Xbox CEO Asha Sharma has been making sweeping changes to the company since coming aboard in the spring, and the direction of the next-generation Xbox will be crucial in determining the brand's future. The new console, which is codenamed Project Helix, is reportedly slated to release in 2028 , with a handheld preceding it in 2027. Microsoft hasn't outlined any concrete details regarding these machines, but presumably, they will continue the trend of allowing you to take your existing library forward.",
+   "image": "https://assets-prd.ignimgs.com/2026/12/09/elderscrollsmorrowind-1796858398207.webp",
+   "ts": 1796863629.5652611,
+   "msg": 1347
+  },
+  "f95f28162ec1": {
+   "url": "https://www.gematsu.com/2026/12/hand-drawn-polar-action-adventure-game-kohana-the-northern-cry-announced-for-pc",
+   "source": "Gematsu",
+   "title": "Hand-drawn polar action adventure game Kohana: The Northern Cry announced for PC",
+   "summary": "French studio Souris-Lab has announced Kohana: The Northern Cry, a hand-drawn polar action adventure game …",
+   "content": "French studio Souris-Lab has announced Kohana: The Northern Cry, a hand-drawn polar action adventure game … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Kohana-Ann_12-09-26.jpg",
+   "ts": 1796863631.280157,
+   "msg": 1348
+  },
+  "e3b8df4e644a": {
+   "url": "https://www.gematsu.com/2026/12/lost-found-a-this-bed-we-made-story-now-available-for-ps5",
+   "source": "Gematsu",
+   "title": "Lost & Found: A This Bed We Made Story now available for PS5",
+   "summary": "A PlayStation 5 version of Lost & Found: A This Bed We Made Story, a …",
+   "content": "A PlayStation 5 version of Lost & Found: A This Bed We Made Story, a … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/This-Bed-We-Made-Story-PS5_12-09-26.jpg",
+   "ts": 1796863632.9477432,
+   "msg": 1349
+  },
+  "932db7a3046c": {
+   "url": "https://www.gematsu.com/2026/12/playful-colony-builder-alien-architects-announced-for-pc",
+   "source": "Gematsu",
+   "title": "‘Playful colony builder’ Alien Architects announced for PC",
+   "summary": "Publisher Blue Brain Games and developer Bitmap Galaxy have announced playful colony builder Alien Architects. …",
+   "content": "Publisher Blue Brain Games and developer Bitmap Galaxy have announced playful colony builder Alien Architects. Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Alien-Architects-Ann_12-09-26.jpg",
+   "ts": 1796863634.608426,
+   "msg": 1350
   }
  },
- "updated_at": "2026-12-09T23:43:04Z"
+ "updated_at": "2026-12-10T00:51:10Z"
 }
