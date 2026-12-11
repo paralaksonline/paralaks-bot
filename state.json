@@ -1,8 +1,6 @@
 {
  "telegram_offset": 990434163,
  "seen": {
-  "b7e598102ad4": 1795755116.848695,
-  "26b59aaac5f3": 1795758798.2633283,
   "04d0ef7bf410": 1795772484.4811907,
   "10bb0f9a1d19": 1795775894.0162241,
   "e48f561ad19a": 1795779095.5711055,
@@ -1782,7 +1780,34 @@
   "8832d163ccda": 1796962599.2694867,
   "4adab6b88f1d": 1796962599.2694957,
   "711dcf1bff5e": 1796962606.550608,
-  "762105ee9e00": 1796962606.5506806
+  "762105ee9e00": 1796962606.5506806,
+  "915f48cbfda6": 1796968594.131965,
+  "862b9a7643b0": 1796968594.131965,
+  "170ef7682961": 1796968594.131965,
+  "f84f54e518d6": 1796968594.131965,
+  "d0e3a782fe49": 1796968594.131965,
+  "d6fa7c69639f": 1796968594.131965,
+  "0102db4caf31": 1796968594.131965,
+  "1ff076c2e018": 1796968594.131965,
+  "2ea467af4937": 1796968594.131965,
+  "884f0c888b7a": 1796968594.131965,
+  "e612471a6368": 1796968594.131965,
+  "a32c78773951": 1796968609.5543728,
+  "9ce7cfe522e9": 1796968611.2308128,
+  "6f327b9b66ba": 1796968611.2309196,
+  "df85d9e1b0fb": 1796968611.230931,
+  "131f141500fd": 1796968612.9032369,
+  "da2172f12719": 1796968614.568855,
+  "beb5e282d7e6": 1796968616.2592208,
+  "e6580d00be41": 1796968616.2592847,
+  "be2214318421": 1796968636.0983047,
+  "83f6b6592e1d": 1796968636.0983357,
+  "c19ef7c5e031": 1796968636.0983422,
+  "09bfb1108cf5": 1796968636.0986903,
+  "860115152740": 1796968636.0986955,
+  "7ce01c9ef34f": 1796968637.763615,
+  "1e7aa8822a5a": 1796968637.763684,
+  "cffd102123e2": 1796968639.429564
  },
  "sent": [
   {
@@ -8300,89 +8325,81 @@
    "game": "Resident Evil Code: Veronica",
    "event": "resident evil veronica trailer game awards",
    "msg": 1454
+  },
+  {
+   "id": "a32c78773951",
+   "ts": 1796968610.0306482,
+   "source": "VGC",
+   "title": "A new Phoenix Wright game is in development, Capcom has confirmed",
+   "game": "Ace Attorney",
+   "event": "new phoenix wright game announced",
+   "msg": 1455
+  },
+  {
+   "id": "df85d9e1b0fb",
+   "ts": 1796968611.7030995,
+   "source": "GamesRadar",
+   "title": "BioWare is dead, but it had a huge presence at The Game Awards' best RPG category",
+   "game": "",
+   "event": "bioware legacy highlighted at the game awards",
+   "msg": 1456
+  },
+  {
+   "id": "131f141500fd",
+   "ts": 1796968613.36872,
+   "source": "Gematsu",
+   "title": "Mega Man Anniversary Special broadcast set for December 16",
+   "game": "Mega Man",
+   "event": "mega man anniversary broadcast announced",
+   "msg": 1457
+  },
+  {
+   "id": "da2172f12719",
+   "ts": 1796968615.0590456,
+   "source": "VGC",
+   "title": "Activision confirms The Simpsons: Hit & Run remake developer and shares before-and-after screenshots",
+   "game": "The Simpsons: Hit & Run",
+   "event": "the simpsons hit and run remake developer announced",
+   "msg": 1458
+  },
+  {
+   "id": "e6580d00be41",
+   "ts": 1796968616.7224686,
+   "source": "VGC",
+   "title": "Clair Obscur: Expedition 33 tour finale will be the ‘largest ever video game concert’",
+   "game": "Clair Obscur: Expedition 33",
+   "event": "clair obscur expedition 33 finale concert announced",
+   "msg": 1459
+  },
+  {
+   "id": "860115152740",
+   "ts": 1796968636.5634904,
+   "source": "GamesRadar",
+   "title": "Judas, the next game from BioShock mastermind Ken Levine, is coming in 2027",
+   "game": "Judas",
+   "event": "judas release window set for 2027",
+   "msg": 1460
+  },
+  {
+   "id": "1e7aa8822a5a",
+   "ts": 1796968638.2294421,
+   "source": "GamesRadar",
+   "title": "GTA 6 boss says players still want \"single-player experiences of all shapes and sizes\"",
+   "game": "Grand Theft Auto VI",
+   "event": "rockstar boss on singleplayer games importance",
+   "msg": 1461
+  },
+  {
+   "id": "cffd102123e2",
+   "ts": 1796968639.946351,
+   "source": "Polygon",
+   "title": "TGA Making Doja Cat Announce a 'GTA 6' Award Was Kinda Cruel",
+   "game": "Grand Theft Auto VI",
+   "event": "doja cat presents gta 6 award",
+   "msg": 1462
   }
  ],
  "pending": {
-  "b9c3db31c262": {
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/rockstar-boss-says-gta-6-npcs-are-so-angry-because-theyre-a-funny-version-of-the-world-that-we-all-live-in-today/",
-   "source": "GamesRadar",
-   "title": "Rockstar boss says GTA 6 NPCs are so angry because they're a \"funny version of the world that we all live in today\"",
-   "summary": "The science goes back to Red Dead Redemption 2",
-   "content": "<p>Anthony is an Irish entertainment and games journalist, now based in Glasgow. He previously served as Senior Anime Writer at Dexerto and News Editor at The Digital Fix, on top of providing work for Variety, IGN, Den of Geek, PC Gamer, and many more. Besides Studio Ghibli, horror movies, and The Muppets, he enjoys action-RPGs, heavy metal, and pro-wrestling. He interviewed Animal once, not that he won’t stop going on about it or anything.</p> There are lots of angry or annoyed people in the world. You'll find many of them in your day-to-day life, and that's why Rockstar wanted to make sure you see plenty while roaming the streets of Leonida in GTA 6 . In a conversation with GamesBeat , Rob Nelson, head of development and co-studio head at Rockstar, explains why the NPCs can be standoffish, to say the least. \"It was really about trying to recreate a funny version of the world that we all live in today,\" he explains. \"Where everyone is quick to anger, quick to be exasperated or infuriated with their fellow human,\" he adds. You certainly don't need to go far to find people launching into each other over just about anything. Social media is rife with arguments over practically anything, and road rage and bile directed towards public-facing employees are commonplace. Play GTA 6 enough, you'll encounter these phenomena yourself. In some cases, they'll be aimed at you, if you cut someone off driving or just act suspiciously or inconvenience a person somehow. The playable characters have genuine personalities that you can witness without trying too hard. Nelson explains that the technology stems back to the work done in Red Dead Redemption 2 to make the old west seem particularly vibrant. \"We build it out together systemically, and then we start to [ask], what dialogue do we need. And you come up with the template of all the huge possibilities of things these people can say,\" he says. \"Then we have a whole team of writers from various wide array of backgrounds, mainly in the US, bringing their own lived experience to these crazy characters that they write.\" A fundamental idea is that all of these characters are the centre of their universe, just like in real life, and you're merely intersecting with them, however which way that happens. \"Every one of these NPCs is the main character in their own story, and then it’s just iteration and making it work,\" Nelson adds. \"It’s a real collaborative effort across all of these disciplines to bring this illusion of intelligence to the world.\" Try to keep that in mind the next time someone annoys you in GTA 6, and choose empathy for Jason and Lucia. Or not - whatever, man, it's a video game, you decide how to go about things. GTA 6 is still meant to be a \"power fantasy,\" but Rockstar also wanted to \"give players an objective that is larger than yourself\"",
-   "image": "https://cdn.mos.cms.futurecdn.net/LYy5s8t5ZGbsasdySVPchD-1920-80.jpg",
-   "ts": 1796657192.776675,
-   "msg": 1128
-  },
-  "9338ef447794": {
-   "url": "https://www.polygon.com/wow-forever-balance-changes-hunter-nerf-rogue-buff/",
-   "source": "Polygon",
-   "title": "WoW: Forever’s First Big Balancing Pass Hugely Nerfs One Class and Buffs Another",
-   "summary": "Blizzard is making big class changes to World of Warcraft: Forever, especially to Hunters and Rogues",
-   "content": "Blizzard has been promising (or threatening?) it since before World of Warcraft: Forever launched in November, and now the time has come: the first set of major class balance changes is here.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/wow_forever_skyborne_launchart.png",
-   "ts": 1796657194.3255572,
-   "msg": 1129
-  },
-  "019fba21d46b": {
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/rockstar-revealed-gta-6s-big-early-game-plot-twist-months-ago-but-almost-nobody-noticed-how-did-we-miss-this/",
-   "source": "GamesRadar",
-   "title": "Rockstar revealed GTA 6's big early game plot twist months ago, but almost nobody noticed",
-   "summary": "Hidden in plain sight",
-   "content": "<p>I'm GamesRadar+'s Deputy News Editor, working alongside the rest of the news team to deliver cool gaming stories that we love. After spending more hours than I can count filling The University of Sheffield's student newspaper with Pokemon and indie game content, and picking up a degree in Journalism Studies, I started my career at GAMINGbible where I worked as a journalist for over a year and a half. I then became TechRadar Gaming's news writer, where I sourced stories and wrote about all sorts of intriguing topics. In my spare time, you're sure to find me on my Nintendo Switch or PS5 playing through story-driven RPGs like Xenoblade Chronicles and Persona 5 Royal, nuzlocking old Pokemon games, or going for a Victory Royale in Fortnite.</p> One of GTA 6 's major plot points, revealed during the game's prologue, was kept a total secret in all pre-launch marketing… or so we thought. It turns out it was actually hidden in plain sight months ago, and fans can't believe they missed it. Obviously, we're about to discuss some spoilers for the prologue of GTA 6 – you'll already know what this is about if you've played the first hour of the game, but if you've not and you want to remain unspoiled, feel free to bookmark this for later. (Image credit: Rockstar Games) The big plot twist is, of course, the fact that protagonists Jason and Lucia have a son together, Tomás. Getting him back in their lives and building a good future for him is a massive driving force of the story, but Rockstar didn't reveal any of that in any of the game's trailers or pre-release footage. It was always meant to be a surprise, Rockstar North co-studio head Rob Nelson previously said – he was \"praying\" it'd \"stay under wraps\" given all the leaks the game faced – and miraculously, it did. But it turns out that Rockstar wasn't quite as tight-lipped as it first appeared. In fact, in a couple of screenshots released in late August following the big Extended Look which premiered on Netflix, Lucia can be seen wearing her gold necklace with Tomás's name on it. It's tiny, of course, but perfectly readable when zoomed in – yet it wasn't a major point of discussion prior to launch, or at the very least, one which amounted to anything accurate. To be fair, hindsight is a wonderful thing – a thread on Twitter discussing what the necklace says back in October shows some people struggling with the slightly blurry letters. \"It looks like 'familia' to me, if it is, then it makes sense because her official description focused on her family a lot, even her personal goals are related to them,\" one speculated at the time. \"Could it be 'jamás'? Meaning never or ever,\" another pondered . I know we’ve discussed this on TikTok already but it’s bothering me so bad what this necklace says, mysterious necklace you WILL be investigated on release day! https://t.co/GQScZmX3sg October 23, 2026 Another eagle-eyed fan actually got it right – but didn't quite stick the landing. \"Tomás, her brother's name,\" they declared . So close, yet so far. Ironically, one person in the thread who suggested it could be the name of a potential child got completely shot down. Needless to say, looking back now, fans are shocked that what feels like such an obvious hint went (almost) completely unnoticed. \"HOW DID WE MISS THIS ALL THIS TIME?\" one questions , as another says : \"10 years ago this would've been in a huge red circle on multiple thumbnails for 20+ minute video breakdowns.\" But hey, perhaps it's a good thing that the theorycrafting here didn't end up gaining much traction. After all, it made the plot twist even more of a surprise. For our thoughts on Rockstar's latest game, be sure to read our GTA 6 review . You can also check out our GTA 6 guide for some helpful tips.",
-   "image": "https://cdn.mos.cms.futurecdn.net/kWw9FEwneArzWxypW9xKMh-1920-80.jpg",
-   "ts": 1796657195.8552964,
-   "msg": 1130
-  },
-  "80d147aabad4": {
-   "url": "https://insider-gaming.com/pgl-singapore-major-2026-playoffs-pickems-predictions/",
-   "source": "Insider Gaming",
-   "title": "PGL Singapore Major 2026 Playoffs Pick’Ems Predictions",
-   "summary": "Insider Gaming has a look at all four quarter-finals for the PGL Singapore Major 2026 to see who's in form to lift the title. The post PGL Singapore Major 2026 Playoffs Pick’Ems Predictions appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1796661210.323927,
-   "msg": 1138
-  },
-  "7065aaf0e333": {
-   "url": "https://www.gematsu.com/2026/12/stranger-than-heaven-act-4-atami-act-5-shinjuku-story-trailer",
-   "source": "Gematsu",
-   "title": "STRANGER THAN HEAVEN ‘Act 4: Atami / Act 5: Shinjuku’ story trailer",
-   "summary": "Publisher SEGA and developer RGG Studio have released the “Act 4: Atami / Act 5: …",
-   "content": "Publisher SEGA and developer RGG Studio have released the “Act 4: Atami / Act 5… Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/STRANGER-THAN-HEAVEN_12-07-26.jpg",
-   "ts": 1796661212.043509,
-   "msg": 1139
-  },
-  "b45527278f08": {
-   "url": "https://www.pcgamer.com/games/fps/hell-let-loose-vietnam-gets-a-2-0-update-with-new-guns-a-new-map-and-new-weather-to-make-its-large-scale-warfare-harder-than-ever-before/",
-   "source": "PC Gamer",
-   "title": "Hell Let Loose: Vietnam gets a 2.0 update with new guns, a new map and new weather to make its large-scale warfare harder than ever before",
-   "summary": "Contrary to widespread claims, life is not necessarily better when wetter.",
-   "content": "<p><br></p> Somebody call John Rambo, because the Vietnam War has been patched. Significantly patched, too: this is no piddling point-increment, but a whole 2.0 update for Hell Let Loose: Vietnam . No, John, it still doesn't mean you get to win this time. Expression Games promises \"a barrage of performance, graphical, weapon and feature updates\" as a result of the 2.0 update, and says many of the tweaks come as a direct result of listening to requests made by the community. A couple in particular—the only changes that get their own distinct shoutout—really have the feel of 'a drum the subreddit has been banging for a bit': medics can now revive people while dragging the wounded, and everyone can now bandage while walking or in vehicles. Gonna be honest, I feel like I would actually struggle to bandage a bullet wound while walking even if I weren't in the middle of literally the Vietnam War, but I guess that's why I've never been drafted. It's not all about medical self-treatment though. Hell Let Loose: Vietnam's 2.0 update also brings a new map: Khe Sanh. It's based on the real-life Siege of Khe Sanh , \"the American airfield base… which withstood 77 days of attack by [North Vietnamese Army] forces in 1968\". It sounds chaotic, disorienting, and wet. You aren't just fighting enemy troops, you're also dealing with the weather, as monsoons lash you and your comrades even as the bullets whizz overhead. With Hell Let Loose's big-huge combat engagements already taxing your ability to keep track of, you know, the war, I suspect the addition of bewildering weather will really test your ability not to get utterly lost and die. On top of it all, the 2.0 patch also adds in new weapons and rebalances the US and Vietnamese forces with the addition of \"new Commanders Orders and changes to tunnels\". The Joint Chiefs wished it were so easy. 2026 games : All the upcoming games Best PC games : Our all-time favorites Free PC games : Freebie fest Best FPS games : Finest gunplay Best RPGs : Grand adventures Best co-op games : Better together",
-   "image": "https://cdn.mos.cms.futurecdn.net/omHM7Ht69puvQyB7gQSY27-1920-80.jpg",
-   "ts": 1796661213.780619,
-   "msg": 1140
-  },
-  "4f3666ca4b61": {
-   "url": "https://www.pcgamer.com/games/fps/guns-of-eschaton-review/",
-   "source": "PC Gamer",
-   "title": "Guns Of Eschaton review: A game world whose systems keep stacking, and whose intrigue keeps growing",
-   "summary": "Impossible at first glance, but reveals hidden depths along the way.",
-   "content": "<p>Phil 'the face' Iwaniuk used to work in magazines. Now he wanders the earth, stopping passers-by to tell them about PC games he remembers from 1998 until their polite smiles turn cold. He also makes ads. Veteran hardware smasher and game botherer of PC Format, Official PlayStation Magazine, PCGamesN, Guardian, Eurogamer, IGN, VG247, and What Gramophone? He won an award once, but he doesn't like to go on about it.</p> <p><br></p> <p>You can get rid of 'the face' bit if you like.</p> <p><br></p> <p><em>No -Ed.</em></p> Need to Know What is it? A soulslike FPS set in Viktor Antonov’s vision of the Wild West. Release date December 8, 2026 Expect to pay $50/£40 Developer Eschatology Entertainment Publisher 4Divinity Reviewed on Ryzen 7 9800X3D, Radeon RX 9070XT, 16GB RAM Steam Deck TBA Link Official site What a terrible idea. Punishing Soulslike combat mechanics in a first-person shooter, where the threat of being one-shotted by an unseen enemy is constant. A critical hit system that has you shooting enemies’ body parts in prescribed sequences, while holding up a book that informs you what those sequences are. Gunplay that forces you to manually cock the hammer before every shot, where reloading itself is a depletable resource, and seems to take years to perform. Guns of Eschaton must be one of the least bankroll-able concepts in recent history, so it’s all the more gratifying that it turns out to be such a blast. It has no right trying to throw in so many concepts that seem utterly incompatible, to punish you so ruthlessly while you try to learn them, and then to leave you feeling like, yes, of course a Soulslike FPS with manual shooting in the supernatural Wild West is a totally cohesive experience. Your first eight hours with it will be almost entirely spent reading the words ‘No Rest. No Peace’ and respawning at a campfire (and if they’re not please don’t tell me otherwise because mine absolutely were). But once its myriad strange systems start to click, the next hours are a real joy. (Image credit: 4Divinity) Perhaps that shouldn’t be a total surprise, given the late great Viktor Antonov’s involvement in the project. Before he passed in 2025, the visual designer who helped build Half-Life 2 and Dishonored’s unforgettable worlds served as visual director on this game, and you really do get a sense of that everywhere in Eschaton. It’s in the specificity of its melancholy frontier landscape, neither supernatural nor sci-fi but somehow both, and yet still tethered to late 1800s period-authentic detail, despite the undead miners and giant floating eyes who occupy it. There’s a painterly look and feel to this world that nods to City 17 and Dunwall, even if what you’re doing here couldn’t be farther removed from the exploits of Messrs Freeman or Atano. And what you’re doing is simply different than what other shooters or other soulslikes have asked of you before. As an amnesiac Gunslinger in this Old West hinterland, you’re armed initially with just a six-shooter with which to defend yourself against a world of foes who can take you down in just a couple of hits. Kill enemies to gain memories, this game’s XP. Bank them at a campfire to upgrade your attributes, or get killed and lose them all. To make it to that next campfire, you need to shelve any ideas of playing this like an FPS and sync up with its slow, deliberate rhythm. Firing a gun in this game feels like playing a racer with manual gears on and all the assists off—clumsy at first, but with real weight and payoff once you find your groove. That six shooter sounds like it could drop an elephant when it goes off, and as you progress and find new weapons and mod kits that modify them, they start to feel positively overpowered in a world where you spent so long feeling hopelessly underpowered. (Image credit: 4Divinity) It does very little to smooth the initial learning curve. There just seem to be so many ways to trip over its mechanics. Oh whoops, you forgot to left-click to ",
-   "image": "https://cdn.mos.cms.futurecdn.net/ZPxPSasy5cx6q5LNLuXFYa-1920-80.jpg",
-   "ts": 1796664954.4432993,
-   "msg": 1141
-  },
-  "a2e7198a9eb9": {
-   "url": "https://insider-gaming.com/fable-to-have-a-playtime-of-15-20-hours/",
-   "source": "Insider Gaming",
-   "title": "Fable’s Story Will Take 15-20 Hours to Complete",
-   "summary": "Fable will release in February. Here's what you can expect when it comes to the timing of the main and side stories, and more. The post Fable’s Story Will Take 15-20 Hours to Complete appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1796664956.1305923,
-   "msg": 1142
-  },
   "cca6b1aa4abf": {
    "url": "https://www.gamesradar.com/games/action-rpg/free-of-baldurs-gate-3s-d-and-d-rules-divinity-promises-more-elemental-interactions-in-a-zelda-breath-of-the-wild-esque-sandbox/",
    "source": "GamesRadar",
@@ -11302,7 +11319,87 @@
    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/06/resident_evil_veronica_-_screenshot_10.png",
    "ts": 1796962605.3504977,
    "msg": 1454
+  },
+  "a32c78773951": {
+   "url": "https://www.videogameschronicle.com/news/a-new-phoenix-wright-game-is-in-development-capcom-has-confirmed/",
+   "source": "VGC",
+   "title": "A new Phoenix Wright game is in development, Capcom has confirmed",
+   "summary": "Series creator Shu Takumi is working on the next instalment in the series",
+   "content": "Series creator Shu Takumi is working on the next instalment in the series… Source",
+   "image": "https://www.videogameschronicle.com/files/2026/12/phoenix-wright.jpg",
+   "ts": 1796968610.0306537,
+   "msg": 1455
+  },
+  "df85d9e1b0fb": {
+   "url": "https://www.gamesradar.com/games/mass-effect/bioware-is-dead-but-it-had-a-huge-presence-at-the-game-awards-best-rpg-category-thanks-to-multiple-tributes-their-games-were-milestones-in-the-genre/",
+   "source": "GamesRadar",
+   "title": "BioWare is dead, but it had a huge presence at The Game Awards' best RPG category",
+   "summary": "Everybody is still mad at EA",
+   "content": "null The Game Awards Best RPG category felt especially somber this year, as the genre recently lost one of its most influential studios: BioWare. The developer behind Dragon and Mass Effect was shuttered by EA in October, with the next game in its sci-fi series also cancelled. Former Mass Effect and BioWare head Casey Hudson presented the award, but took a chance to share some choice words first. In his preamble before announcing the Best RPG winner, Hudson says it has been \"humbling to see fans come together in a campaign to save Mass Effect .\" This is a not so subtle reference to the growing push from the community to rescue the series from death. Fans even put together a billboard truck that reads \"Geoff, help us Save Mass Effect,\" in front of the Peacock Theater, where The Game Awards took place. Hudson said that he didn't have any announcements to share but felt that the continued love for Mass Effect is a testament to the power of the RPG genre. The Blood of Dawnwalker won the category, with game director Konrad Tomaszkiewicz accepting the award from Hudson. Tomaszkiewicz kept the BioWare love going in his speech, thanking the studio and saying \"their games were milestones in the genre.\" He added that he, and The Blood of Dawnwalker, likely wouldn't be at The Game Awards if it weren't for the work of BioWare. BioWare's presence continued through the rest of the show, with the Knights of the Old Republic remake appearing with a new trailer. The original Knights of the Old Republic, which was released in 2003, was Hudson's first game as director. While neither he nor BioWare are involved with the remake, Hudson is working on something not so far, far away. During last year's Game Awards, it was revealed that Hudson is developing Star Wars: Fate of the Old Republic , which is billed as a spiritual successor to the original game. The game is described as \"a narrative-driven single-player action RPG where you step into the role of a Force user on a journey through a galaxy on the edge of rebirth.” As for the future of BioWare and Mass Effect, right now there is nothing much to go on but hope. EA still owns the intellectual property and would need to sell it or allow another developer to make a game with the IP, something it doesn't seem keen to do at the moment. There is also a live-action TV adaptation in the works at Prime Video that is still seemingly alive. CD Projekt Red \"would be a great home\" for Mass Effect, BioWare co-founder says, and shows \"what could have been\" for the RPG studio EA closed",
+   "image": "https://cdn.mos.cms.futurecdn.net/fEdmdSWuCDdYumTt6ikdwi-1920-80.jpg",
+   "ts": 1796968611.703123,
+   "msg": 1456
+  },
+  "131f141500fd": {
+   "url": "https://www.gematsu.com/2026/12/mega-man-anniversary-special-broadcast-set-for-december-16",
+   "source": "Gematsu",
+   "title": "Mega Man Anniversary Special broadcast set for December 16",
+   "summary": "Capcom will host a Mega Man Anniversary Special broadcast celebrating Mega Man‘s 39th anniversary on …",
+   "content": "Capcom will host a Mega Man Anniversary Special broadcast celebrating Mega Man‘s 39th anniversary on … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Mega-Man-Anniversay_12-10-26.jpg",
+   "ts": 1796968613.3687263,
+   "msg": 1457
+  },
+  "da2172f12719": {
+   "url": "https://www.videogameschronicle.com/news/activision-confirms-the-simpsons-hit-run-remake-developer-and-shares-before-and-after-screenshots/",
+   "source": "VGC",
+   "title": "Activision confirms The Simpsons: Hit & Run remake developer and shares before-and-after screenshots",
+   "summary": "The game is set for release on PC and consoles in Summer 2027",
+   "content": "The game is set for release on PC and consoles in Summer 2027… Source",
+   "image": "https://www.videogameschronicle.com/files/2026/12/simps-side.jpg",
+   "ts": 1796968615.05905,
+   "msg": 1458
+  },
+  "e6580d00be41": {
+   "url": "https://www.videogameschronicle.com/news/clair-obscur-expedition-33-tour-finale-will-be-the-largest-ever-video-game-concert/",
+   "source": "VGC",
+   "title": "Clair Obscur: Expedition 33 tour finale will be the ‘largest ever video game concert’",
+   "summary": "The Clair Obscur: Expedition 33 orchestra is coming to a close in France",
+   "content": "The Clair Obscur: Expedition 33 orchestra is coming to a close in France… Source",
+   "image": "https://www.videogameschronicle.com/files/2026/09/clair-obscur-concert.jpg",
+   "ts": 1796968616.7224731,
+   "msg": 1459
+  },
+  "860115152740": {
+   "url": "https://www.gamesradar.com/games/fps/judas-the-next-game-from-bioshock-mastermind-ken-levine-is-coming-in-2027-and-has-a-new-trailer-after-nearly-3-quiet-years/",
+   "source": "GamesRadar",
+   "title": "Judas, the next game from BioShock mastermind Ken Levine, is coming in 2027",
+   "summary": "Judas is, by some miracle, almost here",
+   "content": "null Judas, the long-awaited game from Ghost Story, new home of original BioShock creative lead Ken Levine, is still happening. A new trailer for the distinctly BioShock-esque game dropped at The Game Awards 2026 , nearly three years since its previous trailer. The headliner? It's coming in 2027. Thank goodness. To put this into perspective, Judas trailer two arrived in January 2024. In the wait for trailer three, countless games began and finished development. Heck, GTA 6 was released during that time. But hey, Judas still looks pretty good. The new trailer opens with a proud \"from the creator of BioShock,\" and your apparent reemergence from a bioprinter that's seemingly brought you back to life. At least you've still got a magnum revolver. Soon, a choice between two characters, Tom and Hope, shows different rewards and opportunities tied to the resulting path, reflecting the character-driven nature of the game's experimental narrative. Familiar, left-hand abilities manipulate the environment and control enemies. A shot of green energy commands a robot to open a door. Meanwhile, your right-hand guns manipulate enemies by putting bullets in them. \"You pick your friends. Your enemies pick you,\" the trailer reminds us. Judas is still, somehow, a bit of an enigma, but a charismatic one: a first-person shooter with a lot of bizarre technology and fickle characters . Levine has spent years talking up its reactive nature and emergent gameplay, giving off some delicious immersive sim energy. It's a miracle it's still in development. Here's hoping it's worth the wait. Judas lets you \"truly inhabit a character\" in a way BioShock didn't, and Ken Levine says the game \"spent 5 years in just R&D\" to make sure NPCs respond to every choice",
+   "image": "https://cdn.mos.cms.futurecdn.net/MN3hFtBpD5J6P89JuJRgqj-1920-80.jpg",
+   "ts": 1796968636.5634944,
+   "msg": 1460
+  },
+  "1e7aa8822a5a": {
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-boss-says-players-still-want-single-player-experiences-of-all-shapes-and-sizes-as-rockstar-steamrolls-the-game-awards-and-bags-goty/",
+   "source": "GamesRadar",
+   "title": "GTA 6 boss says players still want \"single-player experiences of all shapes and sizes\"",
+   "summary": "Rockstar all but sweeped the evening",
+   "content": "null Shocking no one, Grand Theft Auto 6 was the big winner during tonight's Game Awards. Among other prizes, Rockstar's latest took home Game of the Year. During his speech for the evening's biggest honor, Rockstar North boss Rob Nelson waxed poetic about the ongoing desire for single-player games. In what was not his first speech of the night, Nelson congratulated Rockstar's fellow nominees saying that \"If there's one thing that all of the games nominated in this category tonight share, it's that people still want great single-player experiences of all shapes and sizes.\" He added that developers need the time, space, and resources it takes to create those. Notably, no other game in history has really had the same amount of time, space, and resources behind it as GTA 6. Rockstar's open-world title was the most nominated game of the night, appearing in nine categories and winning all but one of those. We crown our final winner of the night, Grand Theft Auto VI wins Game of the Year! @rockstargames #TheGameAwards pic.twitter.com/RWhXxBSVQj December 11, 2026 It's also worth pointing out that the Game of the Year category did not include an independent game. So perhaps Nelson wasn't exactly on the money when he spoke about experiences of all shapes and sizes, with smaller independent games still being relegated to their own dedicated categories during The Game Awards. Still, Nelson isn't completely off base. Over the past decade the industry's infatuation with multiplayer and live-service titles has seemed to rise and fall. Nowadays you hear quite often about a new live-service game getting shuttered days or weeks after its launch. Take Highguard for example, whose announcement closed out last year's Game Awards. The game launched a few weeks later in January 2025 before being permanently shut down just a few weeks after that in March. Highguard is by no means an anomaly. Just this week, Bonfire Studios announced its plan to close and shut down its game Arkheron . Rob Nelson may be right that players want great single-player games, but GTA 6 is an anomaly that no other game may ever measure up to. And while indie releases this year, such as Mina the Hollower , deserve your attention as well, it is worth starting by checking out the other Game of the Year nominees if you haven't already. I mean, you'll have to play something after you finish GTA 6 eventually. \"We don't consider ourselves to be the masters of anything\": GTA 6's Rob Nelson on building lived-in open worlds",
+   "image": "https://cdn.mos.cms.futurecdn.net/LknmDHFCtA4v9eTgEcjHcG-1920-80.jpg",
+   "ts": 1796968638.2294462,
+   "msg": 1461
+  },
+  "cffd102123e2": {
+   "url": "https://www.polygon.com/doja-cat-the-game-awards-gta-6/",
+   "source": "Polygon",
+   "title": "TGA Making Doja Cat Announce a 'GTA 6' Award Was Kinda Cruel",
+   "summary": "Doja Cat had to give Rockstar props for its musical decisions in GTA 6, which is awkward for an unexpected reason",
+   "content": "Officially, rap star Doja Cat came to The Game Awards to promote her involvement in the James Bond game 007 First Light. The singer will take the role of NeeNee, an enforcer and advisor to Lenny Kravitz's character , Bawma. Shortly after giving the audience her spiel about the game, Doja Cat proceeded to announce the contenders for The Game Awards Best Score and Music. The winner, she revealed, was Grand Theft Auto 6 .",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/dojacat4.JPG",
+   "ts": 1796968639.946355,
+   "msg": 1462
   }
  },
- "updated_at": "2026-12-11T04:20:41Z"
+ "updated_at": "2026-12-11T06:01:16Z"
 }
