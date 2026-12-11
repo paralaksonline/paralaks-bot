@@ -1,17 +1,6 @@
 {
  "telegram_offset": 990434163,
  "seen": {
-  "e48f561ad19a": 1795779095.5711055,
-  "6ba6cfbe5329": 1795779095.5711055,
-  "aadc52925da3": 1795779113.5007105,
-  "1566069872fe": 1795779115.1953962,
-  "74205f5337c4": 1795779115.1954632,
-  "711221d73ade": 1795782986.1239674,
-  "436c45c76be1": 1795783002.014522,
-  "18867592a453": 1795783002.0145528,
-  "41f8cd4ddd55": 1795783002.0145593,
-  "87d4ad0d7b0d": 1795783002.0145643,
-  "ea5be13a4f83": 1795783003.7537386,
   "1f0dd337b0f1": 1795787720.7392952,
   "a41ab977022a": 1795787720.7392952,
   "dcdd7b402a78": 1795787728.7558718,
@@ -1841,45 +1830,26 @@
   "36fae2abb8e5": 1796987273.476158,
   "8a580fdab506": 1796987275.0856626,
   "5a2a1486c0bd": 1796987276.765045,
-  "0617266cf7ae": 1796987276.7651289
+  "0617266cf7ae": 1796987276.7651289,
+  "7696761dafb7": 1796992311.0875044,
+  "50053e5d9e75": 1796992311.0875044,
+  "78217b8216a3": 1796992311.0875044,
+  "60777ad3e570": 1796992324.0117574,
+  "008a4e32175d": 1796992325.6657195,
+  "8a8d7979bcb9": 1796992328.4235551,
+  "29c22deff640": 1796992330.0922854,
+  "9b6c57c530e6": 1796992331.9349546,
+  "2569abbdaf29": 1796992333.8185036,
+  "143dac8bd7f9": 1796992335.4438195,
+  "48272bd9fbcd": 1796992337.0848489,
+  "9c12c1d97326": 1796992365.4254298,
+  "04b6b34f84da": 1796992367.0932915,
+  "e65c421cf2d1": 1796992367.0934055,
+  "9101c4836199": 1796992367.093418,
+  "6c11fc93b41b": 1796992368.730597,
+  "16986bcb0355": 1796992370.5376632
  },
  "sent": [
-  {
-   "id": "aadc52925da3",
-   "ts": 1795779113.9952657,
-   "source": "IGN",
-   "title": "Rockstar North Boss Knew Some GTA 6 Players Would 'Reject' New Systems Like Criminal Profiles, but Insists 'You Can Still Do Whatever You Wanted to Do Before'",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 criminal profiles system details",
-   "msg": 670
-  },
-  {
-   "id": "74205f5337c4",
-   "ts": 1795779115.657716,
-   "source": "Eurogamer",
-   "title": "Rockstar boss \"so grateful\" to have kept GTA 6's big prologue twist a secret - and reveals Tomás' story could have been very different",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 prologue twist secrets revealed",
-   "msg": 671
-  },
-  {
-   "id": "87d4ad0d7b0d",
-   "ts": 1795783002.5536213,
-   "source": "Eurogamer",
-   "title": "Are you a warlock tired of being summon-kicked in World of Warcraft: Forever? There's now a mod to fight back with",
-   "game": "World of Warcraft",
-   "event": "world of warcraft warlock summoning mod created",
-   "msg": 672
-  },
-  {
-   "id": "ea5be13a4f83",
-   "ts": 1795783004.3077133,
-   "source": "Eurogamer",
-   "title": "At last, I've finally played Faraway, an enigma I've been waiting 16 years to see",
-   "game": "Faraway",
-   "event": "faraway game played after 16 years",
-   "msg": 673
-  },
   {
    "id": "dcdd7b402a78",
    "ts": 1795787729.233671,
@@ -8539,109 +8509,99 @@
    "game": "Counter-Strike",
    "event": "team falcons benches kyousuke and karrigan",
    "msg": 1475
+  },
+  {
+   "id": "60777ad3e570",
+   "ts": 1796992324.465584,
+   "source": "IGN",
+   "title": "Why GTA 6 Fans Think an Easter Egg Hints at a GTA 4 Remaster or Liberty City Expansion",
+   "game": "Grand Theft Auto VI",
+   "event": "gta 6 easter egg hints gta 4 remaster",
+   "msg": 1476
+  },
+  {
+   "id": "008a4e32175d",
+   "ts": 1796992327.223416,
+   "source": "IGN",
+   "title": "Ready or Not Spinoff Warrants Does What GTA 6 Did So Well but on a Much More Focused Scale",
+   "game": "Warrants",
+   "event": "ready or not spinoff warrants announced",
+   "msg": 1477
+  },
+  {
+   "id": "8a8d7979bcb9",
+   "ts": 1796992328.8921533,
+   "source": "GamesRadar",
+   "title": "Clair Obscur: Expedition 33 director asks Capcom an important question – \"Still no Devil May Cry 6?\"",
+   "game": "Devil May Cry 6",
+   "event": "expedition 33 director asks capcom about devil may cry 6",
+   "msg": 1478
+  },
+  {
+   "id": "29c22deff640",
+   "ts": 1796992330.7348342,
+   "source": "Insider Gaming",
+   "title": "Final Fantasy 7 Revelation PC Specs Revealed",
+   "game": "Final Fantasy VII Revelation",
+   "event": "final fantasy 7 revelation pc system requirements revealed",
+   "msg": 1479
+  },
+  {
+   "id": "9b6c57c530e6",
+   "ts": 1796992332.6183844,
+   "source": "IGN",
+   "title": "Microsoft Issues Statement in Response to Big Walk Dev's Xbox Boycott Speech at The Game Awards",
+   "game": "Big Walk",
+   "event": "microsoft responds to xbox boycott speech at tga",
+   "msg": 1480
+  },
+  {
+   "id": "2569abbdaf29",
+   "ts": 1796992334.2437007,
+   "source": "GamesRadar",
+   "title": "Fittingly, Star Wars: KOTOR Remake calls on a Mass Effect and Dragon Age actor to voice its protagonist",
+   "game": "Star Wars: Knights of the Old Republic Remake",
+   "event": "kotor remake voice actors revealed",
+   "msg": 1481
+  },
+  {
+   "id": "143dac8bd7f9",
+   "ts": 1796992335.88472,
+   "source": "IGN",
+   "title": "BioShock Memento Mori: Five Major Details From the Trailer Explained",
+   "game": "BioShock: Memento Mori",
+   "event": "bioshock memento mori trailer breakdown",
+   "msg": 1482
+  },
+  {
+   "id": "9c12c1d97326",
+   "ts": 1796992365.8931668,
+   "source": "GamesRadar",
+   "title": "GTA 6 fans furious as The Game Awards casually spoil one of Rockstar's final missions with 0 warning",
+   "game": "Grand Theft Auto VI",
+   "event": "gta 6 fans furious over game awards spoilers",
+   "msg": 1483
+  },
+  {
+   "id": "9101c4836199",
+   "ts": 1796992367.5304868,
+   "source": "PC Gamer",
+   "title": "WoW: Forever nerfs its first raids' melee damage by 25%: 'Raid encounters should generally be approachable'",
+   "game": "World of Warcraft",
+   "event": "world of warcraft forever nerfs raid melee damage",
+   "msg": 1484
+  },
+  {
+   "id": "6c11fc93b41b",
+   "ts": 1796992369.337528,
+   "source": "Insider Gaming",
+   "title": "You ‘Have To Play’ Witcher 3 Before Witcher 4, Official Account Says",
+   "game": "The Witcher 4",
+   "event": "cd projekt recommends playing witcher 3 before witcher 4",
+   "msg": 1485
   }
  ],
  "pending": {
-  "0a0e3476e77f": {
-   "url": "https://www.polygon.com/baldurs-gate-3-perfect-dnd-replacement-wizards-of-the-coast/",
-   "source": "Polygon",
-   "title": "Wizard of the Coast Officially Have the Wrong Idea About Baldur's Gate 3, and Here's Why",
-   "summary": "'Baldur's Gate 3' is a fantastic game, but the perfect Dungeons & Dragons experience it is not.",
-   "content": "In a recent interview with IGN , Wizards of the Coast president Dan Ayoud expressed a rather controversial opinion.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/screenshot-of-shadowheart-from-baldur-s-gate-3.jpg",
-   "ts": 1796668589.7217503,
-   "msg": 1157
-  },
-  "76a92287a016": {
-   "url": "https://www.ign.com/articles/valorant-short-film-revealed-with-teaser-featuring-animation-work-from-studio-behind-arcane",
-   "source": "IGN",
-   "title": "Valorant Short Film Revealed With Teaser Featuring Animation Work From Studio Behind Arcane",
-   "summary": "Riot Games has revealed it's teamed up with Arcane animation studio Fortiche to develop a Valorant short film, and the first teaser is out now.",
-   "content": "Riot Games has revealed another team-up with Arcane animation studio Fortiche to develop a Valorant short film, and the first teaser is out now. A 16-second clip for the project was released online today, revealing a first look at what seems to be the game's Agent, Fade, taking off her helmet on the back of a motorcycle. There's not too much to see here in terms of story content, but after Fortiche managed to show the possibilities of the League of Legends universe with Arcane, fans already have high expectations for what it can do with Valorant. Riot has yet to reveal even a summary of what the currently nameless short film will cover, but we do know at least a little bit about what we can expect. The studio has told fans to look forward to a 24-minute featurette that's due out in January 2027. No specific date was given, but we do know that its trailer is set to drop in just three days. Considering The Game Awards will air that same day, we're guessing Riot will have more to share there. Face your fears. Defy your darkness. VALORANT’s 24-minute short film developed with animation studio Fortiche arrives in January 2027. Trailer drops in 3 days. https://t.co/y1puWggWOH — VALORANT (@VALORANT) December 7, 2026 Valorant is Riot's 2020 tactical hero shooter, and for the last six years, it's been the go-to competitive shooter for millions. IGN gave it a 9/10 review , calling it a \"clever tactical hero shooter that's plenty deep, and a lot of fun to master.\" Arcane, meanwhile, is an animated Netflix show that ended its two-season run with rave reviews. For those who haven't played League of Legends, it opened the door for audiences to explore Runeterra through the eyes of Champions like Jinx, Vi, Viktor, Jayce, and more. How that translated into any additional interest in the game or not isn't totally clear, but we here at IGN loved the show. We gave Arcane Season 1 a 10/10 review when it released in 2021. Season 2 Acts 1 and 2, meanwhile, returned a 9/10 , and we gave Act 3 a softer 7/10 . Although League of Legends and Valorant aren't officially connected, Riot re-teaming with Fortiche to tell an all-new story promises that something special is in store. We'll have to wait to see how the Valorant short film will pan out. In the meantime, you can read about the bride who challenged her groom to beat her at the game before marrying her . You can also check out showrunner Christian Linke's thoughts on the ending of Arcane Season 2 .",
-   "image": "https://assets-prd.ignimgs.com/2026/12/07/valorant-arcane-short-film-1796668045200.png",
-   "ts": 1796673905.295098,
-   "msg": 1163
-  },
-  "eb6a20dbc328": {
-   "url": "https://www.polygon.com/nintendo-switch-2-sports-resort-bundle/",
-   "source": "Polygon",
-   "title": "Nintendo Officially Reveals Major Switch 2 Holiday Sale",
-   "summary": "Nintendo just revealed a discount on the Switch 2 Sports Resort bundle as well as a rare sale on its first-party games.",
-   "content": "Nintendo isn’t exactly known for offering deals on its first-party output, but it seems the company is getting in the holiday spirit. On Dec. 7, it announced that the Nintendo Switch 2 + Nintendo Switch Sports Resort Bundle will be $30 off for a limited time .",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/02/switch-2-third-party-partner-games-february-direct.jpg",
-   "ts": 1796673907.0071774,
-   "msg": 1164
-  },
-  "fae5af9072d8": {
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-boss-denies-rockstar-had-unlimited-money-to-burn-agrees-with-the-odyssey-director-christopher-nolan-on-budgets-very-few-people-have-access-to/",
-   "source": "GamesRadar",
-   "title": "GTA 6 boss denies Rockstar had \"unlimited money\" to burn, agrees with Christopher Nolan on budgets",
-   "summary": "Grand Theft Auto 6's development budget is expected to be above $1 billion",
-   "content": "null GTA 6 sits alongside Christopher Nolan's The Odyssey as a work of art that extremely few people could've feasibly made, reckons Rockstar North co-studio head Rob Nelson. Speaking with GamesRadar+ in a new GTA 6 interview , Nelson examines the fortunate position Rockstar found itself in with the new Grand Theft Auto. He thanks parent Take-Two for the \"trust\" put in the studio, especially as GTA 6 demanded delay after delay amid leak after leak. Nelson pushes back on the idea that Rockstar had a blank check. \"There are these comments saying 'oh, they have unlimited money' but there is no such thing as that,\" he says. Rockstar and Take-Two haven't confirmed the total development budget (let alone marketing costs) for GTA 6, but the 4,700-odd people and eight years behind it put the napkin math north of a $1 billion production. GTA 6 sold 32.5 million copies before it was even released and had earned $3.79 billion on launch day, so you could say the gamble paid off. In this sense, Nelson suggests GTA 6 sits alongside the likes of The Odyssey. He tips his hat to Nolan, who discussed the privilege of being able to assemble the time, money, and people necessary to produce media like this. (Image credit: Rockstar Games) \"Nolan said that he loves small films, appreciates and respects them, but feels a sort of responsibility because he's able to marshall resources that very few people are able to do right now. That definitely resonated with me and with others on our team,\" Nelson agrees. \"We know how fortunate we are to be in this position. We have a senior team that's been together for decades now – pursuing the same sorts of goals. And our team has grown, it's very large. But we feel the pressure of development just like any other team would. We're working through the same problems as other teams, just at different scales. We're very lucky to be doing what we're doing.\" One of the reasons GTA 6 is as good and successful as it is lies in that senior team. Rockstar's confirmed that about 1,000 of its staff have been with the company for over 10 years, and many veterans have at least another decade under their belt. Time and money are their own equation, but you can't even start to make a game like GTA 6 without the right people – a lesson that the broader games industry, hemorrhaging institutional knowledge via widespread layoffs , hasn't fully absorbed. Last month, Nolan said he's \"mulling\" over his next movie following The Odyssey's enormous success. The film swiftly passed $1.6 billion at the box office , tracking as Universal's highest-grossing movie ever. The 25 Best Games of 2026",
-   "image": "https://cdn.mos.cms.futurecdn.net/WXcVqu7yt4KSLhe4AgGHGA-1920-80.jpg",
-   "ts": 1796673908.5466921,
-   "msg": 1165
-  },
-  "4a6307ceac32": {
-   "url": "https://www.pcgamer.com/games/sim/you-want-to-show-off-maps-that-even-newdark-struggles-with-thief-the-tarnished-mirror-almost-went-old-school-but-the-devs-wanted-to-show-what-the-remaster-could-do/",
-   "source": "PC Gamer",
-   "title": "'You want to show off maps that even NewDark struggles with': Thief: The Tarnished Mirror almost went old-school, but the devs wanted to show what the remaster could do",
-   "summary": "\"We want to recapture the unique sense of awe and discovery that the original games gave.\"",
-   "content": "<p><br></p> When you're appraising a game that's old and crusty (or finely aged, depending on your point of view) it can be hard to pick out what's there solely because of technological limitations and what's there because of yesteryear's old-but-gold design principles. With the newest Thief campaign, The Tarnished Mirror, its co-directors wanted to strike a balance that felt authentic: recognizably Thief, but with some new tricks up its sleeve made possible by the new remaster. As one co-director, DirkBogan, told PC Gamer associate editor Ted Litchfield: \"We did consider doing an ‘old-school’ style expansion, with simpler geometry and flatter layouts. I can see the merits of being ‘authentic’ to match the original levels… but it wouldn’t have sold the advantages of Nightdive’s remaster. You want to show off maps that even [fanmade engine upgrade] NewDark struggles with, cruising at triple-digit framerates!\" Dirk noted that the team was called on for \"a Black Parade-style experience,\" the 2023 unofficial expansion worked on by Dirk and fellow co-director Romain Barrilliot⁠—that project turned the heads of taffers the world over. Dirk, Barrilliot, and their collaborators wanted to deliver on the \"unique sense of awe and discovery\" offered by the original Thief rather than merely replicating every aspect of '90s stealth gaming. Though unlike the tough-as-nails Black Parade, it also meant making levels that could be approached by veterans and newbies in equal measure. \"[With the Black Parade], it was mostly expected of players to know the game’s quirks and to be somewhat familiar with 20 years of fan missions,\" said Barrilliot. \"For The Tarnished Mirror, we designed missions with the reality that both veterans and first-time players will play this, so we struck a balance between accessibility and our trademark style of very complex and dense levels. \"We didn’t compromise on what made The Black Parade’s levels so loved by people, but I think that the missions in The Tarnished Mirror are generally less hostile. Like the original campaigns, they feature automaps, for starters, which show you where you are. This is something we did not do in The Black Parade, for instance.\" A tightrope walk like that is liable to trip up anyone, though it seems like the team's effort is paying off: in his review , Ted called the new campaign \"the best official addition to the Thief series in 24 years.\" 2026 games : All the upcoming games Best PC games : Our all-time favorites Free PC games : Freebie fest Best FPS games : Finest gunplay Best RPGs : Grand adventures Best co-op games : Better together",
-   "image": "https://cdn.mos.cms.futurecdn.net/eZ69WpBNhLFmTUtDaEafA3-1920-80.jpg",
-   "ts": 1796673910.0843859,
-   "msg": 1166
-  },
-  "9abe07416f29": {
-   "url": "https://www.eurogamer.net/halo-creator-master-chief-activision-new-studio",
-   "source": "Eurogamer",
-   "title": "Halo co-creator and 'Father of Master Chief' Marcus Lehto is interested in talking to Activision's new studio",
-   "summary": "Original Halo co-creator and art director Marcus Lehto - often cited as the father of Master Chief thanks to his work designing and re-designing the sci-fi mascot - is down to chat with the series' new stewards. Read more",
-   "content": "",
-   "image": "https://assetsio.gnwcdn.com/digitalfoundry-2021-halo-combat-evolved-season-7-master-chief-collection-1622735120728.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "ts": 1796673911.6269038,
-   "msg": 1167
-  },
-  "8cc06b924c63": {
-   "url": "https://www.gamesradar.com/games/assassin-s-creed/assassins-creed-black-flag-resynced-is-getting-one-last-update-and-its-full-of-bug-fixes/",
-   "source": "GamesRadar",
-   "title": "Assassin's Creed Black Flag Resynced is getting \"one last\" update, and it's full of bug fixes",
-   "summary": "The update weighs in at 15.6 GB on Xbox",
-   "content": "null The incredibly powerful combination of the Zelda: Ocarina of Time remake and GTA 6 releasing within a couple of weeks from each other has had the unexpected effect of making every other game that launched in 2026 feel absolutely ancient – not from a technical standpoint, only by way of my recently warped perception of time and space – and this year's Assassin's Creed Black Flag Resynced is no exception. Ubisoft's excellent remake came out only a few months ago, and yet it's getting its final update this week, the studio says. Ubisoft took to Reddit to share the announcement of the new update as well as the patch notes, writing, \"Tomorrow, December 8 th we will be releasing one last bug fix update for Assassin’s Creed Black Flag Resynced, available @ 14:00 UTC / 9:00 AM ET / 6:00 AM PT on all platforms.\" Title update 1.0.9 weighs in at 15.6 GB on Xbox Series X/S, 3.91 GB on PS5, 4.49 GB on PC via Ubisoft Connect, and 1.3 GB on Steam. For that you get a huge list of general bug fixes as well as changes to New Game Plus, gameplay, UI, options and settings, visuals, localization, accessibility, the in-game store, the photo mode, and quests. Assassin’s Creed Black Flag Resynced Title Update 1.0.9 - Release Notes from r/assassinscreed You can read through the full list of changes in the above embedded patch notes, and frankly it's hard to even narrow down the highlights because the changes are all pretty miniscule compared to the ones that were deployed closer to the game's launch. For example, Ubisoft says it \"Fixed excessive keys issue in Warehouse activity where Edward could keep looting duplicate warehouse keys.\" Excessive keys? Literally unplayable. Anyway, it sounds like that puts the kibosh on Assassin's Creed Black Flag Resynced. Ubisoft said in October that it was done getting any \"major\" updates , and now it sounds like that's it for small updates as well, which makes sense considering it's a remake and not an entirely brand-new entry in the series. Ubisoft says it's done with Assassin's Creed remakes for now after Black Flag Resynced, and Assassin's Creed Hexe is \"making steady progress\" toward 2027 update",
-   "image": "https://cdn.mos.cms.futurecdn.net/vRavbZZwn4ZDyQAShun7NS-1920-80.jpg",
-   "ts": 1796673955.6726327,
-   "msg": 1168
-  },
-  "0e028125df41": {
-   "url": "https://www.polygon.com/overwatch-season-6-skins-battle-pass-mythics/",
-   "source": "Polygon",
-   "title": "Overwatch Season 6 Skins, Mythics, and Battle Pass Officially Revealed",
-   "summary": "Overwatch season 6 skins include a variety of holiday themed outfits, along with a new Mythic for Ashe and Zarya's Mythic weapon",
-   "content": "Overwatch season 6 goes live Tuesday, Dec. 8, and Blizzard has a lot planned for the final season of the year. New damage hero Hudson, the detective Omnic , joins the roster, and Blizzard's experimenting with a mini-season for competitive 6v6 role queue . A few familiar events make their return as well, and it wouldn't be an Overwatch season without a bunch of new skins. Season 6's skin selection mixes winter-themed jollity with stylish elegance, and as usual, the season goes live with two new Mythic skins — a character skin and a weapon skin.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/ow_s6_mythic_ashe_1.jpg",
-   "ts": 1796673957.2116477,
-   "msg": 1169
-  },
-  "aeb3f3f23342": {
-   "url": "https://www.polygon.com/overwatch-fallout-crossover-teaser/",
-   "source": "Polygon",
-   "title": "Overwatch Teases Official Fallout Crossover",
-   "summary": "Blizzard Entertainment and Bethesda Softworks are teaming up to bring Fallout to Overwatch with a new crossover coming in season 6.",
-   "content": "Blizzard Entertainment's hero shooter Overwatch has had its fair share of collaborations with other properties over the past decade, including One-Punch Man, Transformers, and Hello Kitty and Friends. Overwatch has even collabed with other video game franchises, such as Street Fighter, Persona, and Nier. Now, it appears that we're getting another major crossover with Fallout , based on a teaser released by Blizzard on Monday.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/23627198/fallout_3.jpg",
-   "ts": 1796673958.7387235,
-   "msg": 1170
-  },
-  "473325a7d564": {
-   "url": "https://www.gamesradar.com/games/platformer/valve-disables-portal-2-co-op-matchmaking-amid-source-engine-hacking-scare/",
-   "source": "GamesRadar",
-   "title": "Valve disables Portal 2 co-op matchmaking amid Source engine hacking scare",
-   "summary": "Better safe than sorry",
-   "content": "null The source code for several Valve games leaked in recent months, but most relevant to this story is the entire Portal 2 source code. Today, Valve deployed a Portal 2 update for the Steam version with \"security fixes and improvements.\" More specifically, it disabled 'Find a Partner Online' functionality, which is the game's online matchmaking system that pairs you up with random players. Valve has yet to confirm that the update is related to the ongoing security concerns it's seemingly navigating, but the timing is certainly suggestive. Community moderators on Discord have been cautioning players against using Portal's online matchmaking system due to fears that hackers have identified a remote code execution (RCE) exploit in the recent Source 1 engine leaks to potentially install malware onto your PC. Again, it isn't yet confirmed whether this is actually happening, but it seems to have become enough of a threat to warrant action on Valve's part with this new Portal 2 update on Steam . Right now, there's no reason to think the Nintendo Switch version of the game is vulnerable to the same potential exploit, and so far guidance has been to avoid Portal 2 online matchmaking specifically on PC, but there's also no way to guarantee there isn't a Source engine backdoor for malware on other platforms as well. Likewise, the old PlayStation and Xbox versions of the game don't support the same online matchmaking because they haven't been officially ported to PS5 and Xbox Series X, so this seems like a Steam-specific issue right now. Portal could've had \"a bunch of gore and dead bodies\" if one dev had his way, says Valve veteran, but Gabe Newell considered it \"the stupidest question ever\"",
-   "image": "https://cdn.mos.cms.futurecdn.net/rtEXSTFGZzEkLC9GYTpUUW-1920-80.jpg",
-   "ts": 1796680666.1682348,
-   "msg": 1171
-  },
   "fb4ee2a72c93": {
    "url": "https://www.gamesradar.com/games/destiny/bungie-chief-says-when-destiny-2-went-end-of-service-i-will-say-it-was-a-life-mission-to-try-to-restore-it/",
    "source": "GamesRadar",
@@ -11541,7 +11501,107 @@
    "image": null,
    "ts": 1796987275.564944,
    "msg": 1475
+  },
+  "60777ad3e570": {
+   "url": "https://www.ign.com/articles/why-gta-6-fans-think-an-easter-egg-hints-at-a-gta-4-remaster-or-liberty-city-expansion",
+   "source": "IGN",
+   "title": "Why GTA 6 Fans Think an Easter Egg Hints at a GTA 4 Remaster or Liberty City Expansion",
+   "summary": "There's a pretty significant GTA 4 Easter egg in GTA 6, and some fans believe it may hint at a remaster or Liberty City expansion in the not-so-distant future.",
+   "content": "There's a pretty significant GTA 4 Easter egg in GTA 6 , and some fans believe it may hint at a remaster or Liberty City expansion in the not-so-distant future. Warning! Spoilers for GTA 6 follow. At the beginning of GTA 4, protagonist Niko Bellic arrives in Liberty City on a boat known as the Platypus. The boat itself doesn't have much of a role in the story outside of the intro, but that opening cutscene made a strong, lasting impression on players. For years, fans have debated what the best GTA game is, and GTA 4 has always remained one of the top picks, thanks to its gritty story and hefty driving mechanics. Rockstar even looked back at GTA 4 for inspiration when making GTA 6. It's clearly a game that has stood the test of time for many, though some would like it to be remastered with a fresh coat of paint and quality-of-life improvements. Could Rockstar have actually teased a GTA 4 remaster is a reality? In GTA 6, players can find the Platypus IV, AKA the ship from the start of GTA 4. It's docked at Milport, and the boat also has the words \"Liberty City\" stamped on it alongside a series of numbers: 290428. GTA 4 was released on April 29 (04/29) in 2008. Found the Platypus from GTA IV in GTA VI by u/Mindtravelller in GTA The reason fans are assuming that this is a tease for a remaster is due to the fact that Rockstar used the number \"28\" instead of \"08.\" Obviously, that'll be the game's 20th anniversary, but specifically calling out a future date, if that is indeed what this is, seems noteworthy. So, is a GTA 4 remaster coming out on April 29, 2028? It seems unlikely it'll be that specific date, as it falls on a Saturday and games are usually released during the week, but it's not unreasonable to see this and assume that Rockstar is teasing something for the future. Rockstar also reportedly considered remastering GTA 4 following Red Dead Redemption 2 , but opted to prioritize the development of GTA 6. As a result, it's possible that Rockstar has circled back to the project now that it has cleared its plate. Or, this could also be hinting at a Liberty City expansion for GTA 6. After all, the game does have a variety of connections to Liberty City (we'll come back to that). That also seems possible, especially after GTA 5 reportedly canceled a Liberty City map expansion sometime in the 2010s. Warning! Major spoilers for GTA 6 Chapter 5 follow . There are a bunch of other references to Liberty City and GTA 4 in GTA 6. If players return to the motel from Chapter 2 and enter Linda's office, they can find a colorful Liberty City postcard in a cubby. It stands out due to it being prominently positioned and highly detailed, particularly in a room that is abandoned. Given the motel has been turned into a warzone, it seems odd that this appears largely untouched. And of course, the most significant link to GTA 4 is that Niko Bellic returns in Chapter 5 . He appears in two missions and, before his exit, he notes that it's time to go back home, though he was starting to like it in Vice City. It could suggest he will return in a future expansion or GTA 6 Online, whenever it's released. It seems like Rockstar is itching to revisit Liberty City. Will it make us wait years for GTA 7 to go back, or will it find another way? We'll just have to wait and find out. We’ve got the Official Grand Theft Auto 6 guide here on IGN, complete with comprehensive walkthroughs for every chapter and mission. No matter where you are in the story, you’ll want to check our guides to Chapter 1 Missables , Chapter 2 Missables , Chapter 3 Missables , and Chapter 4 Missables before moving on. Our guides and interactive map can also help you track down Standout Vehicles and Unique Weapon Variants , plus animals for Fishing and Hunting , collectibles like Discovered Styles , 1010 Murals , WAiNK Locations , and much more.",
+   "image": "https://assets-prd.ignimgs.com/2026/12/10/gta-4-1796945751678.jpg",
+   "ts": 1796992324.4655898,
+   "msg": 1476
+  },
+  "008a4e32175d": {
+   "url": "https://www.ign.com/articles/ready-or-not-spinoff-warrants-interview-gta-6",
+   "source": "IGN",
+   "title": "Ready or Not Spinoff Warrants Does What GTA 6 Did So Well but on a Much More Focused Scale",
+   "summary": "Warrants takes you to Ready or Not’s fictionalized L.A., Los Sueños, casting you as a lone warrants officer in a dystopian, underfunded police force to find out what happens before SWAT arrives on the scene and bumbles over a tripwire. The game’s tagline is: “No backup. No warning. No clean hands.”",
+   "content": "GTA 6 ’s secret sauce is its motion capture-first approach, which makes its world feel chaotic, alive, and unpredictable. Almost every single action non-player characters can do was acted out by someone in a mocap studio, and these actions blend together logically based on what’s happening around them. This design ethos makes it feel like almost anything can happen because the normal rules for an NPC no longer apply — there are dozens of ways they can react to the player, who can even interrupt scenes to branch characters off into something else. It’s like being in a playable cutscene. Jeff Swenty, the creative director at FreeRange games, knows ball. He’s a pioneer in the field, having first applied it to a mission in the Call of Duty: Modern Warfare reboot called Clean House. While more tightly scripted and linear than GTA 6, it broke the same rules, giving us a level made to real-world scale that your team of soldiers had to clear, working their way up tight staircases and peeking doors in claustrophobic corridors, all mocapped. Usually, video game playspaces are stretched out to give players freedom of movement, but this was a 1:1 replica of a real building. Inside there could be non-combatants, enemies pretending to be civilians, aggressors, or anything in-between — sometimes even hiding in places you wouldn’t expect an NPC to be, like under a bed, or peeking from a closet. Now Swenty is working with Void Interactive to bring that same approach to its tactical shooter series, with a new game set in the Ready or Not universe called Warrants: A Ready or Not Story. A Telltale game this ain’t, though. Warrants takes you to Ready or Not’s fictionalized L.A., Los Sueños, casting you as a lone warrants officer in a dystopian, underfunded police force to find out what happens before SWAT arrives on the scene and bumbles over a tripwire. The game’s tagline is: “No backup. No warning. No clean hands.” It’s just you and your service weapon, no tactical gear, responding to callouts across Los Sueños. Warrants features a time-of-day system, allowing you to take on the same missions at different times to slowly uncover the full story behind each callout. The trailer showed the protagonist arrive at a grimy house in a low-income area to investigate a man called Daryl with an outstanding warrant on his head. Talk to their spouse, Sheila, and they might tell you Daryl is hiding in the closet. Deal with them at the door, and it’ll play out differently. Sheila might turn up panicked, telling you her partner is overdosing. They could be waiting to ambush you when you arrive, or you could catch them in the act of committing a crime. All of this can change based on a variety of factors, time of day just one of them. These scenarios not only uncover more of the story, but can change depending on your reaction to them. People hesitate, panic, and fold under pressure. You’re not here to shoot first, you’re here to make the arrest. “We don’t even know what’s gonna happen each time you play it,” Swenty explained. “Every suspect is played by a real actor, and we capture those performances on a stage built to the size of the actual rooms. The AI decides which of those performances plays, and when. From any point in a space there are several branches it can take, and it chooses between them as you play, so there's no hardcoded linear path through a level. That's why even we can't predict exactly how a run will go. For instance, we never built a specific behaviour where Daryl, after being wounded, flees out the back and tries to steal a car. Depending on how the branches fall, that could happen in most scenarios, depending on how you play. The variety comes from a combination of interconnected scenes. Each level features multiple opening setups that establish the initial scenario, while individual rooms contain their own unique scenario variations. As these encounters unfold, character behaviours branch dynamically, creating multiple layers of unpredic",
+   "image": "https://assets-prd.ignimgs.com/2026/12/11/warrants-screenshot-04-1796985435851.png",
+   "ts": 1796992327.223425,
+   "msg": 1477
+  },
+  "8a8d7979bcb9": {
+   "url": "https://www.gamesradar.com/games/devil-may-cry/clair-obscur-expedition-33-director-asks-capcom-what-weve-all-been-thinking-still-no-devil-may-cry-6/",
+   "source": "GamesRadar",
+   "title": "Clair Obscur: Expedition 33 director asks Capcom an important question – \"Still no Devil May Cry 6?\"",
+   "summary": "Devil May Cry's influence on the award-winning RPG was blatantly obvious",
+   "content": "null Clair Obscur: Expedition 33 director Guillaume Broche used his spot presenting Game of the Year at The Game Awards to call on Capcom to finally announce Devil May Cry 6. Just like Okami 2 in 2024 and Mega Man Dual Override in 2025, The Game Awards once again had one of its final announcements be the revival of a Capcom series. Ace Attorney: Next Chapter closed the show, bringing the adventure game series back after a decade-long wait since Spirit of Justice. Capcom also confirmed the return of Dead Rising alongside the reveal of the Resident Evil Requiem DLC and a new look at Resident Evil Veronica , however there was one Capcom series I – and clearly someone else – wanted to see the return of. Taking the stage to present the award for Game of the Year following the Ace Attorney trailer, Broche – the director of last year's winner – opened saying \"lots of very cool announcements tonight,\" before following up with, \"And still no Devil May Cry 6? C'mon Capcom, please?\" Broche is a well-known fan of the series, which was extremely evident throughout Clair Obscur from Verso's gimmick being a style meter and pretty much all of his special attacks being ripped straight from Vergil, and not to mention multiple songs bringing in Victor Borba – singer of Vergil's Devil May Cry 5 theme 'Bury the Light' – for guest vocals. But shortly after the game launched, players found Broche's YouTube channel which is filled with his incredible no-damage boss runs in Devil May Cry 5 . Frankly, it's kind of wild that Capcom hasn't done anything with Devil May Cry in this long. Obviously the hiatus between 4 and 5 was substantial, but after the 11-year wait, Devil May Cry 5 released to critical acclaim, and was one of the most successful games in the series at launch. On top of that, it has been selling incredibly well in the time since, becoming one of Capcom's best-selling games ever, with last year being its most successful year in terms of sales . But we have nothing to show for it outside of a really bad Netflix show. Obviously several key members of the team have left Capcom since its release , with a number of them developing Dragon's Dogma 2 in the meantime, which does explain the absence. Capcom did say last year that it wanted three series to become \"core\" IP alongside its big three of Street Fighter, Monster Hunter, and Resident Evil, and those were Mega Man, Ace Attorney, and Devil May Cry, so I'm sure something is happening, but I want it now! GTA 6 boss says players still want \"single-player experiences of all shapes and sizes\" as Rockstar steamrolls The Game Awards and bags GOTY.",
+   "image": "https://cdn.mos.cms.futurecdn.net/SCbfvwmegS4Y5fg5yo9T85-1920-80.jpg",
+   "ts": 1796992328.8921592,
+   "msg": 1478
+  },
+  "29c22deff640": {
+   "url": "https://insider-gaming.com/final-fantasy-7-revelation-pc-specs-revealed/",
+   "source": "Insider Gaming",
+   "title": "Final Fantasy 7 Revelation PC Specs Revealed",
+   "summary": "The minimum, recommended, and ultra PC specs for Final Fantasy 7 Revelation has been revealed ahead of its April launch. The post Final Fantasy 7 Revelation PC Specs Revealed appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1796992330.73484,
+   "msg": 1479
+  },
+  "9b6c57c530e6": {
+   "url": "https://www.ign.com/articles/microsoft-issues-statement-in-response-to-big-walk-devs-xbox-boycott-speech-at-the-game-awards",
+   "source": "IGN",
+   "title": "Microsoft Issues Statement in Response to Big Walk Dev's Xbox Boycott Speech at The Game Awards",
+   "summary": "Microsoft has issued a statement in response to a developer’s call to boycott Xbox during an acceptance speech at The Game Awards.",
+   "content": "Microsoft has issued a statement in response to a developer’s call to boycott Xbox during an acceptance speech at The Game Awards. After an introduction from Hollywood actor Giancarlo Esposito, Big Walk developer Jake Strasser appeared to blindside The Game Awards by declaring “free Palestine” and telling the audience to cancel their Xbox Game Pass subscriptions accepting the Games for Impact award. Strasser, co-founder of Melbourne-based indie studio House House, said: “I couldn’t stand up here talking about the impact we have on each other and the world without saying this: free Palestine.” That sparked significant applause in the audience. He continued: “There are things we can do together to try an end this genocide: cancel your Game Pass subscription, boycott Xbox games, free Palestine.” Giancarlo Esposito (@quiethandfilms) presents Big Walk with the Games for Impact award. @house_house_ #TheGameAwards https://t.co/5TDm2RYdrI — The Game Awards (@thegameawards) December 11, 2026 Now, Microsoft has issued a statement in response to Variety : “We respect the right of creators and players to express their views. We take human rights seriously, including how our technology is used around the world. Following an investigation into the use of Microsoft technology by the Israeli Ministry of Defense, Microsoft discontinued certain cloud storage and AI services to the Ministry and has strengthened its oversight and safeguards. The findings and actions Microsoft is taking are available at https://aka.ms/2025InvestigationSummary.” House House released clever co-op puzzle adventure Big Walk earlier this year on PC, PlayStation 5, and Nintendo Switch 2, leaving Xbox Series X and S out in the cold. Big Walk was critically acclaimed upon release, earning a 91 rating on Metacritic and multiple appearances on Game of the Year contender lists. Since then, fans had wondered why the game failed to come out on Xbox. In a statement published to its website , House House said it made the decision as part of its support for campaign group Boycott, Divestment, Sanctions (BDS), which describes itself as a “Palestinian-led movement for freedom, justice and equality.” BDS lists Xbox as a “priority” target, and has launched a campaign calling on gamers, streamers, and developers to boycott Microsoft’s gaming efforts. As reported by the BBC , Microsoft's work with the Israeli government has been a controversial issue, including within the company itself, prompting protests by some employees. House House indicated that it won't release Big Walk on Xbox \"until Microsoft and/or Xbox have been removed as BDS boycott targets.\" House House’s statement, issued in October, is republished in full below: Regarding Xbox In June 2026 we announced that the release of Big Walk would be limited to computers, Switch 2 and PS5. Since then, we have received many messages and comments, asking about a future Xbox release. We would like to address those questions here: We have made the decision not to release Big Walk on Xbox, in accordance with the Palestinian-led BDS (Boycott, Divestment, Sanctions) movement’s call to boycott Microsoft, and their designation of Microsoft Games (and Xbox) as a priority boycott target. If you need help understanding our motives, we would recommend reading about why Microsoft is a BDS priority target, the successes this kind of pressure has already had on Microsoft, and especially, watching this great introductory piece by People Make Games. It has always been our intention for Big Walk to be played by groups of friends, and we know that keeping the game off Xbox runs counter to those intentions. This decision means that some people will miss out on playing Big Walk with their friends, and we understand the disappointment we’re causing. We are disappointed too. We would love for people to be able to play the game on Xbox, but not until Microsoft and/or Xbox have been removed as BDS boycott targets. We’ve made this decision with the belief t",
+   "image": "https://assets-prd.ignimgs.com/2026/12/11/gettyimages-2309319562-1796987283507.jpg",
+   "ts": 1796992332.6183925,
+   "msg": 1480
+  },
+  "2569abbdaf29": {
+   "url": "https://www.gamesradar.com/games/rpg/fittingly-star-wars-knights-of-the-old-republic-remake-calls-on-a-mass-effect-and-dragon-age-veteran-to-bring-the-iconic-bioware-rpgs-protagonist-to-life/",
+   "source": "GamesRadar",
+   "title": "Fittingly, Star Wars: KOTOR Remake calls on a Mass Effect and Dragon Age actor to voice its protagonist",
+   "summary": "The male protagonist isn't half bad either, voiced by Final Fantasy and Clair Obscur: Expedition 33 actor Ben Starr",
+   "content": "<p>I joined GamesRadar+ in May 2022 following stints at PCGamesN and PocketGamer.Biz, with some freelance for Kotaku UK, RockPaperShotgun, and VG24/7 thrown in for good measure. When I'm not running the news team on the games side, you'll find me putting News Editor duties to one side to play the hottest JRPG of 20 years ago or pillaging the depths of Final Fantasy 14 for a swanky new cloak – the more colourful, the better.</p> The Star Wars: Knights of the Old Republic remake has resurfaced, and this time we actually have some exciting details to chew over. Namely, who is bringing the RPG's beloved characters to life. When it comes to our protagonists, you'll hear the voice of Final Fantasy 16 and Clair Obscur: Expedition 33 star Ben Starr if you decide to create a male lead. If you go with the female option, you'll hear BioWare veteran Alix Wilton Regan, who has appeared as both Dragon Age Inquisition's Inquisitor and Mass Effect's Sam Traynor. \"I'm beyond excited to reveal that I play the legendary protagonist of Star Wars: Knights of the Old Republic Remake,\" Starr says online . \"Alongside Alix Wilton-Regan. We're doing something special here. See you in a galaxy far, far away… Meatbags.\" (Image credit: Saber Interactive) The BioWare connections don't stop there either. Jennifer Hale returns to voice Bastila Shan, a Jedi who mentors your character. It looks like she's not the only returning character, either. Game director Ivan Zorkic explains to the official Star Wars website that the majority of the original cast is returning to provide fresh voice work for the OG RPG's companions. \"For fans of the original, our goal is to recapture the experience and the magic of playing it for the first time. We don't want to change the essence of the story,\" Zorkic says. \"We're staying true to who these beloved characters are and we're really honored to have the original voice actors for our companion characters return to their roles, with the sole exception of John Cygan, who sadly passed away.\" It's been an interesting ride for the KOTOR remake so far. We first saw it back in 2021, though reports point to a troubled development. We still don't have a release date, though the latest trailer at least offers some hope that we're back on track and the wait won't be too long. As ever, we need only wait and see. BioWare is dead, but it had a huge presence at The Game Awards' best RPG category thanks to multiple tributes: \"Their games were milestones in the genre.\"",
+   "image": "https://cdn.mos.cms.futurecdn.net/GtHSCeqZQ34EDfa9i3sM8C-1920-80.jpg",
+   "ts": 1796992334.2437057,
+   "msg": 1481
+  },
+  "143dac8bd7f9": {
+   "url": "https://www.ign.com/articles/bioshock-memento-mori-five-major-details-from-the-trailer-explained",
+   "source": "IGN",
+   "title": "BioShock Memento Mori: Five Major Details From the Trailer Explained",
+   "summary": "BioShock is back with the newly revealed trailer for Memento Mori, but what is happening in this cryptic cinematic? We break it down.",
+   "content": "It’s been a long, long wait, but we finally have our first look at the next BioShock game . Revealed at The Game Awards 2026, BioShock Memento Mori is the next installment in the distinctive shooter series, and its debut cinematic trailer is as mysterious as it is exciting. But while it provides many more questions than answers, this first look has plenty to dig into. We’ve studied every shot to try and decipher exactly what developer Lightkeeper is communicating, and it looks like once again we can expect BioShock to tell a story about human obsession and failure. Here’s everything we think the BioShock Memento Mori trailer reveals. The Man During the final act of 2013’s BioShock Infinite , it’s revealed that the series takes place in a multiverse. This allows for completely different worlds and stories within each game, but all of them are linked by three things. As Elizabeth explains: “There's always a lighthouse. There's always a man. There's always a city.” So let's start with the man. The cinematic begins with an explorer suddenly awakening. We’ll address where he is in a moment, but the important thing this unnamed gentleman addresses is the when . His large sideburns are distinctly the facial hair fashion of the 1960s and ‘70s. As he regains consciousness, he pulls out a photograph of a man whose hairstyle, turtleneck sweater, and large sunglasses also point to the era. And, finally, the music that plays as the logo is revealed – Everybody’s Gotta Live, by the LA-based rock band Love – was released in 1974. All signs point to the 1970s as our era. But what is this man doing in what appears to be a completely inhospitable frozen wasteland? The answer may be on the back of that photograph of the man in sunglasses: the word “unkillable.” Is our protagonist attempting to discover a way to kill the man in the photo? Or does he want to acquire his powers of immortality? This is where the game’s title becomes important: memento mori is a Latin phrase that translates to “remember that you must die.” It’s clear that the next BioShock will explore themes of mortality. And there’s more to dig into as the trailer progresses. The Lighthouse As the rules dictate, we also have a lighthouse. This one is located in the middle of a snowy tundra, and unless the ground is actually frozen ocean, this is quite an unusual place for a lighthouse to be. That’s far from the strangest thing about it, though: the building is tilted, seemingly wrestled sideways by a great number of frozen hands. From the little we see, it’s impossible to tell if this is an intentional sculpture or the result of some kind of Plasmid-like phenomenon, but both would be in-keeping with BioShock’s past. The city of Rapture from the original two games was obsessed with the idea of strength and man’s will to seize his own destiny. And in Atlas, the first game’s shadowy guide, there was of course the reference to not just Ayn Rand’s Atlas Shrugged, but the mythological figure of Atlas himself, who is typically depicted with the strength to hold up the heavens. Perhaps these hands represent the strength to re-shape the world, tearing down ideas that are an affront to humanity? One could argue that there’s no bigger insult to our lives than death, and as the trailer’s events show, this lighthouse is directly linked to death. The steps leading to it are scattered with corpses, and its door sports an unusual red symbol… a symbol matched by another printed onto the bullet that the man uses to blow out his own brains. But rather than kill him, this act of suicide transports the man to a whole new place – seemingly a sunny beach lined with palm trees. As in the previous BioShock games, the lighthouse is a gateway to another world. But where the original lighthouse plunged us into the ocean’s depths and Infinite’s fired us high into the clouds, it seems like Memento Mori’s lighthouse demands a heavy sacrifice to take you to its destination. It demands death. The Symbol Let’s take",
+   "image": "https://assets-prd.ignimgs.com/2026/12/11/bioshock-thumb-blogroll-1796965487721-1796987492116.jpg",
+   "ts": 1796992335.8847275,
+   "msg": 1482
+  },
+  "9c12c1d97326": {
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-fans-furious-as-the-game-awards-casually-spoil-one-of-rockstars-final-missions-with-no-warning-i-genuinely-cant-believe-they-did-that/",
+   "source": "GamesRadar",
+   "title": "GTA 6 fans furious as The Game Awards casually spoil one of Rockstar's final missions with 0 warning",
+   "summary": "\"Who greenlit this?\"",
+   "content": "<p><br></p> The Game Awards brought many an exciting announcement last night, shedding light on new games of all genres – all preceded by a GTA 6 performance and accompanying footage that… well, casually spoils the final chapter of Rockstar's behemoth. Warning – this article may contain very light spoilers for the fifth chapter of Grand Theft Auto 6. Don't worry, though, we've not included any description of what happens or what was shown. Although Grand Theft Auto 6 has officially been out in the wild for three weeks now, many players haven't had the opportunity to finish the game in its entirety. After all, we're talking about an open-world so big its map rivals GTA 4, GTA 5, and Red Dead Redemption 2's combined . Heck, even Rockstar itself admitted developers were discovering places they've never seen. There's a lot to do, and most folks won't rush through the main story. That's why The Game Awards' opening act yesterday – a stellar performance from Michael MacDonald and The Weeknd following some, uh, very spoiler-y gameplay – has fans a tad bit upset… understandably, so. It shows where Jason and Lucia are at in Chapter 5 (depending on players' choices, of course), the last chapter of GTA 6. I won't get into too many details here, obviously, as it's spoiler-y with a capital S, but you get the point. People have been questioning The Game Awards' decision to show the late-game chapter on forums like Reddit , with one shocked fan exclaiming, \"I genuinely can't believe they did that.\" Another asks, \"That was a crazy decision, who greenlit this?\" The Game Awards just casually spoiling a later part of the game lmao from r/GTA6 Some argue that the spoiler isn't too bad, however, as \"you don't know what's going to happen from that clip\" – but others disagree, dubbing it a bad decision on the event's part. A separate thread on the platform raises similar complaints, asking, \"Why did they spoil the endgame story of GTA 6 literally at the start of the main event show of The Game Awards 2026?\" They've got a point – it really was the start of the showcase, meaning most viewers saw it. But, again, a few fans don't see it as such a big deal, saying, \"It's a 'if you know, you know,' otherwise you're none the wiser.\" Honestly, I'd say that – regardless of opinion – Rockstar and The Game Awards probably should've opted for some different footage… but, hey, the performance itself was spectacular and the game walked away as Game of the Year (with many other awards to boot). Read our GTA 6 review to see how we feel about the GOTY, or check out our GTA 6 guide for more on Rockstar's ground-breaking release.",
+   "image": "https://cdn.mos.cms.futurecdn.net/ruB3Hrjv4rqSN9d38kkzEV-1920-80.jpg",
+   "ts": 1796992365.8931723,
+   "msg": 1483
+  },
+  "9101c4836199": {
+   "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-nerfs-its-first-raids-melee-damage-by-25-percent-raid-encounters-should-generally-be-approachable/",
+   "source": "PC Gamer",
+   "title": "WoW: Forever nerfs its first raids' melee damage by 25%: 'Raid encounters should generally be approachable'",
+   "summary": "The damage was too Hyjal.",
+   "content": "<p><br></p> Best MMOs : Most massive Best strategy games : Number crunching Best open world games : Unlimited exploration Best survival games : Live craft love Best horror games : Fight or flight",
+   "image": "https://cdn.mos.cms.futurecdn.net/MZFtBqATCrmK4emph47sxC-1920-80.png",
+   "ts": 1796992367.5304916,
+   "msg": 1484
+  },
+  "6c11fc93b41b": {
+   "url": "https://insider-gaming.com/you-have-to-play-witcher-3-before-witcher-4-official-account-says/",
+   "source": "Insider Gaming",
+   "title": "You ‘Have To Play’ Witcher 3 Before Witcher 4, Official Account Says",
+   "summary": "With a new look at The Witcher 4 stealing headlines, the game's social media account suggests you \"have to play\" The Witcher 3 first. The post You ‘Have To Play’ Witcher 3 Before Witcher 4, Official Account Says appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1796992369.3375332,
+   "msg": 1485
   }
  },
- "updated_at": "2026-12-11T11:11:51Z"
+ "updated_at": "2026-12-11T12:36:45Z"
 }
