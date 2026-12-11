@@ -1,9 +1,6 @@
 {
  "telegram_offset": 990434163,
  "seen": {
-  "5c24e0b6637c": 1795808347.204076,
-  "71ca0ee7448c": 1795808349.0527987,
-  "66c0798aedc8": 1795808350.8087013,
   "748c601c041c": 1795811523.2605934,
   "8bbb11e73a4d": 1795811523.2605934,
   "95127b02b5b5": 1795811523.2605934,
@@ -1875,27 +1872,23 @@
   "df31fd7b9387": 1797014578.8298376,
   "fac1ce9ca09d": 1797014578.8298466,
   "d94ce7dda326": 1797014578.8298562,
-  "9a40fef12ea2": 1797014580.5034764
+  "9a40fef12ea2": 1797014580.5034764,
+  "469e8b9dab7a": 1797019333.2459059,
+  "808cffd0c951": 1797019333.2459059,
+  "5dd2af0f8e6e": 1797019341.6431336,
+  "9491a4956791": 1797019343.2226508,
+  "7a25f6133a74": 1797019343.2227473,
+  "93cb05f9ead9": 1797019343.2227638,
+  "e482c0a5c142": 1797019345.0151224,
+  "6db647338427": 1797019347.860328,
+  "c65415ae1adc": 1797019347.8604143,
+  "2ec78a067613": 1797019349.417832,
+  "d27971a65e4f": 1797019360.7880557,
+  "bb2d075d5992": 1797019362.5689235,
+  "226903097abe": 1797019364.1938503,
+  "400d4527f9d8": 1797019364.1939135
  },
  "sent": [
-  {
-   "id": "5c24e0b6637c",
-   "ts": 1795808347.8526814,
-   "source": "Polygon",
-   "title": "GTA 6 Officially Passes a Massive Sales Milestone Just 1 Week In",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 sales reach 53 million copies",
-   "msg": 705
-  },
-  {
-   "id": "71ca0ee7448c",
-   "ts": 1795808349.608578,
-   "source": "Eurogamer",
-   "title": "Yooka-Laylee studio explains upcoming Definitive Edition's absence on Xbox to 'frustrated' fans",
-   "game": "Yooka-Laylee and the Impossible Lair",
-   "event": "yooka laylee definitive edition skips xbox",
-   "msg": 706
-  },
   {
    "id": "330e786c048a",
    "ts": 1795811554.6827397,
@@ -8762,79 +8755,72 @@
    "game": "Exodus",
    "event": "exodus hands on preview and impressions",
    "msg": 1524
+  },
+  {
+   "id": "5dd2af0f8e6e",
+   "ts": 1797019342.0225084,
+   "source": "IGN",
+   "title": "Path of Exile 2 Servers Aren't Even Up Yet, But It Already Has Over 200,000 Concurrent Players",
+   "game": "Path of Exile 2",
+   "event": "path of exile 2 reaches 200k concurrent players before launch",
+   "msg": 1525
+  },
+  {
+   "id": "93cb05f9ead9",
+   "ts": 1797019343.8147748,
+   "source": "Insider Gaming",
+   "title": "Phasmophobia Double XP Weekends Start December 11",
+   "game": "Phasmophobia",
+   "event": "phasmophobia double xp weekend announced",
+   "msg": 1526
+  },
+  {
+   "id": "e482c0a5c142",
+   "ts": 1797019346.660195,
+   "source": "Polygon",
+   "title": "The Game Awards Reveals Traded an Exciting Future for a Glorious Past",
+   "game": "",
+   "event": "tga 2026 announcements focused on remakes",
+   "msg": 1527
+  },
+  {
+   "id": "c65415ae1adc",
+   "ts": 1797019348.217717,
+   "source": "GamesRadar",
+   "title": "BioShock remake includes new areas, enemies, and choices with \"greater weight\"",
+   "game": "BioShock",
+   "event": "bioshock remake features new areas and enemies",
+   "msg": 1528
+  },
+  {
+   "id": "d27971a65e4f",
+   "ts": 1797019361.3688095,
+   "source": "Insider Gaming",
+   "title": "Rocket League Esports Hall of Fame Announced",
+   "game": "Rocket League",
+   "event": "rocket league esports hall of fame announced",
+   "msg": 1529
+  },
+  {
+   "id": "bb2d075d5992",
+   "ts": 1797019362.9937296,
+   "source": "GamesRadar",
+   "title": "God of War lead calls GTA 6 a \"masterpiece that didn’t have to be\"",
+   "game": "Grand Theft Auto VI",
+   "event": "god of war lead comments on gta 6",
+   "msg": 1530
+  },
+  {
+   "id": "400d4527f9d8",
+   "ts": 1797019376.4571037,
+   "source": "Polygon",
+   "title": "GTA 6 Players Can Officially Get a DSLR Camera In-Game, Here's How",
+   "game": "Grand Theft Auto VI",
+   "event": "gta 6 dslr camera in game detail",
+   "msg": 1531
   }
  ],
  "pending": {
-  "726b9103e82e": {
-   "url": "https://www.gematsu.com/2026/12/imperium-romanum-ii-announced-for-ps5-xbox-series-and-pc",
-   "source": "Gematsu",
-   "title": "Imperium Romanum II announced for PS5, Xbox Series, and PC",
-   "summary": "Publisher Kalypso Media and developer Glinda Games have announced Imperium Romanum II, a sequel to …",
-   "content": "Publisher Kalypso Media and developer Glinda Games have announced Imperium Romanum II, a sequel to … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Imperium-Romanum-2-Ann_12-08-26.jpg",
-   "ts": 1796743687.891222,
-   "msg": 1211
-  },
-  "f3bc9269bf16": {
-   "url": "https://www.videogameschronicle.com/guide/gta-6-pfister-growler-vehicle-location/",
-   "source": "VGC",
-   "title": "GTA 6: Pfister Growler vehicle location",
-   "summary": "Where to find a Pfister Growler for free in Grand Theft Auto 6",
-   "content": "Where to find a Pfister Growler for free in Grand Theft Auto 6… Source",
-   "image": "https://www.videogameschronicle.com/files/2026/11/GTA-6-All-Randys-Wish-List-car-locations-14.jpg",
-   "ts": 1796743689.5044007,
-   "msg": 1212
-  },
-  "35c7e212e004": {
-   "url": "https://www.pcgamer.com/games/action/ex-blizzard-ccos-studio-shuts-down-after-its-first-games-early-access-were-clearly-much-better-at-making-games-than-we-are-at-marketing-them/",
-   "source": "PC Gamer",
-   "title": "Ex-Blizzard CCO's studio shuts down after its first game's early access: 'We're clearly much better at making games than we are at marketing them'",
-   "summary": "\"The Arkheron servers will shut down on December 31.\"",
-   "content": "<p><br></p> Rob Pardo, a former CCO at Blizzard Entertainment who left the company in 2014, has just announced that his studio will be shutting down. The news came via a farewell letter on the Arkheron website : \"We made a game we love. Unfortunately, our Early Access launch fell well short of the player population and revenue we needed to sustain Arkheron and Bonfire Studios. We've reached the end of our funding and exhausted our options to keep the game and team together. Sadly, we will be closing Bonfire Studios, and the Arkheron servers will shut down on December 31.\" Bonfire Studios opened in 2016 and had been working on the game since 2018—nearly a decade. It went through a few rounds of playtesting this year, but it just didn't pull in the numbers it needed for prolonged success. Pardo said, speaking to PC Gamer back in September , that Arkheron was at least regarded well by the playerbase it did have: \"But when we did the alpha test last year, it was the first time we put the game out for people, and it was really validating for a lot of the developers who had spent five to six years working quietly on Arkheron. It was just across the board really positive.\" The farewell letter continues: \"One of the most rewarding parts of this past year has been finding a community of players who love Arkheron for many of the same reasons we do. It's been gratifying to read your Steam reviews, see the positive reception from the games press, and watch players discover the depth of the game. \"Perhaps the most frustrating thing about our launch has been hearing from players who discovered Arkheron, loved the game, and wondered why they'd never heard of it before. We're clearly much better at making games than we are at marketing them.\" It's a shame—especially since the cut-off has been so brutally fast, owing to funding simply running out. Arkheron only entered early access November 27, just 11 days before I'm sitting here writing this article. And while Pardo does say his team was slicing the budget thin, it still seems unfair that our current industry climate couldn't afford Arkheron more than two weeks to prove itself. Pardo finishes his farewell letter on a somber note: \"There are many decisions I wish I'd made differently over the years. I take responsibility for where we've ended up, and I'll always wish I could have given this team and Arkheron a better future … I know Arkheron will always have a special place in my heart, and I hope it will in yours too. Thank you for being part of the Arkheron community.\" Bonfire Games will be offering full refunds for \"all purchases of Arkheron and its additional content,\" and the game itself will be free to play until the servers shut down come December 31. 2026 games : All the upcoming games Best PC games : Our all-time favorites Free PC games : Freebie fest Best FPS games : Finest gunplay Best RPGs : Grand adventures Best co-op games : Better together",
-   "image": "https://cdn.mos.cms.futurecdn.net/oLrVTyJmcbJF6e84fPKViX-1920-80.png",
-   "ts": 1796743709.5912716,
-   "msg": 1213
-  },
-  "733a52e1c29b": {
-   "url": "https://www.pcgamer.com/games/third-person-shooter/warframes-creative-director-is-going-to-keep-going-sicko-mode-being-decisive-can-sometimes-be-more-important-than-making-a-perfect-choice/",
-   "source": "PC Gamer",
-   "title": "Warframe's creative director is going to keep going sicko mode: 'Being decisive can sometimes be more important than making a perfect choice'",
-   "summary": "As Warframe kicks off its new era, it's staying unapologetically weird.",
-   "content": "null Warframe is on the eve of one of its most transformative updates to date: Launching tomorrow, Warframe: Tau is bringing an interstellar climax to over a decade of storytelling, introducing a second solar system with its own gameplay, lore, and cast of characters and cultures. The Tau system is where so much of Warframe's millennia-spanning trauma and conflict began—and now the Tenno are going back. But while players have been anticipating their trip to Tau for almost 13 years, they'll be greeted by something unexpected: A noir story, complete with machine-life mafiosos and a trenchcoated, internal-monologuing Warframe detective named after Law and Order's Lenny Briscoe. I recently interviewed Warframe creative director Rebecca Ford, who told me that the latest in Warframe's long line of wild story swings is informed by a core philosophy at Digital Extremes: Things often turn out best when you're willing to go sicko mode. \"One thing we've learned is that being decisive can sometimes be more important than making a perfect choice,\" Ford said. (Image credit: Digital Extremes) In recent years, Digital Extremes has spun stories involving Warframe pregnancies and full Y2K-themed throwback expansions . Those creative calls might not always be the safest ones, but Ford says in pursuing them, the studio is sparing itself from the \"horror stories\" of game development projects that suffer from \"meetings that go on for weeks with 10 people in chains of command trying to get a direction and then changing that direction six months later.\" If you need proof of the damage caused by design-by-committee mayhem, the wreckage of BioWare offers some of the clearest, particularly in the compulsive directional reworks that stifled the developments of Dragon Age: The Veilguard and Anthem . Warframe, meanwhile, has been buoyed by its developer's faith in that committing to a creative vision is ultimately to the game's benefit. \"We have a very good temperament with being decisive and then dealing with the consequences of those decisions with a creative license,\" Ford said. (Image credit: Digital Extremes) In Warframe: Tau, players will be reentering a distant star system after a brutal war and civilizational collapse kept it out of reach for generations. When they reappear in Tau after centuries of isolation, they'll find that its Sentients—the machine life the Tenno once warred against—are now living on the ringworld of Fornax, under the criminal rule of gang syndicates who control the supply of Bloom, a plant that's both crucial and narcotically addictive when overused. Ford said those elements—mafia crimelords, drug addiction—were something the Warframe team wanted to explore for Tau \"for quite a long time,\" providing an initial \"creative layer\" that was \"formative before we even had a single sketch on paper.\" With that direction in place, the devs dove into their creative process—which in this case, involved \"a very strong binge session with a lot of crime TV,\" including shows like The Sopranos and Boardwalk Empire, plus movies like the Maltese Falcon. Ford explained to me that, by committing to that vision, the necessary pieces of the expansion fell into place. As the noir theme solidified, it solved two problems: A good noir story needs a detective, and the creation of Brysko—the update's leading detective-themed Warframe—naturally provided a framing structure for introducing players to the state and society of Tau through his investigation. The theme and aesthetic, meanwhile, helped crack what's traditionally been one of Warframe's trickiest creative problems. (Image credit: Digital Extremes) \"It's very difficult to do Sentient art and Sentient worldbuilding already. Everybody on the team agrees it's the hardest thing to approach,\" Ford said. \"But the noir layer gave everything an edge to be just weird enough that it still felt like Warframe.\" Fictionally, the Sentient machinefolk are adaptable to the point of inscrutability, able to evolve",
-   "image": "https://cdn.mos.cms.futurecdn.net/qbTrR7fMHdaxL7xfRUsk83-1920-80.jpg",
-   "ts": 1796743711.2355044,
-   "msg": 1214
-  },
-  "48f65e61a2cc": {
-   "url": "https://insider-gaming.com/vct-2027-emea-season-structure-explainer/",
-   "source": "Insider Gaming",
-   "title": "VCT 2027 EMEA Season Structure Explainer",
-   "summary": "Insider Gaming has all the info you need to understand the VCT 2027 EMEA season structure for Tier 1 events. The post VCT 2027 EMEA Season Structure Explainer appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1796743713.7945511,
-   "msg": 1215
-  },
-  "5c0d76d222be": {
-   "url": "https://www.polygon.com/daft-punk-rayman-legends-retold-gta-6-one-more-time/",
-   "source": "Polygon",
-   "title": "Daft Punk Reportedly Turned Down GTA 6, but They Did Do Rayman",
-   "summary": "Rayman Legends Retold features a level built around 'One More Time,' alongside other classics like 'Macarena' and 'U Can't Touch This'",
-   "content": "Back in October, a month ahead of the release of Grand Theft Auto 6 , a rumor surfaced that Daft Punk had turned down an \"essentially unlimited budget\" to reform and compose the soundtrack for the game. Fellow French electronic duo Justice, who got the gig, was reportedly Rockstar Games' second choice.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/11/fortnite-daft-punk.jpg",
-   "ts": 1796743715.4068112,
-   "msg": 1216
-  },
-  "12255ed4f9bd": {
-   "url": "https://www.pcgamer.com/games/action/onimusha-way-of-the-sword-has-sold-2-million-copies-within-just-3-months-and-the-devs-are-astounded-that-so-many-of-you-are-still-playing/",
-   "source": "PC Gamer",
-   "title": "Onimusha: Way of the Sword has sold 2 million copies within just 3 months, and the devs are astounded that 'so many of you are still playing'",
-   "summary": "Hopefully, we'll see some more wins this Thursday at The Game Awards.",
-   "content": "<p>Elie is a news writer with an unhealthy love of horror games—even though their greatest fear is being chased. When they're not screaming or hiding, there's a good chance you'll find them testing their metal in metroidvanias or just admiring their Pokemon TCG collection. Elie has previously worked at TechRadar Gaming as a staff writer and studied at JOMEC in International Journalism and Documentaries – spending their free time filming short docs about Smash Bros. or any indie game that crossed their path.</p> Onimusha: Way of the Sword is the most fun I've had in an action game for a very long time. I don't think any game excels at sword fights in the same way it managed to do. But I'm not the only one who fell in love with Musashi, as Capcom recently celebrated a huge sales milestone. \"Congratulations, Onimusha: Way of the Sword has surpassed 2 million copies sold,\" Capcom says in a social media post. \"Thank you all so much for playing our game. Even now, three months after its release, so many of you are still playing, and we're thrilled.\" 🎉祝！『鬼武者 Way of the Sword』【200万本突破】🎉皆様、本作をプレイしていただき、本当にありがとうございます！✨発売から3ヶ月経った今でも、多くの方々に本作をプレイいただけており、嬉しい限りです！⚔これからも #鬼武者WS をよろしくお願いいたします！#鬼武者 https://t.co/6J9l4cFB8L December 8, 2026 As you're all probably aware, there are a hell of a lot of games out there. Because of this, I rarely try to 100% a game. Usually, by the time I've finished the main story, it's time to move on to the next release, but Onimusha had me hooked for almost 50 hours. I set out to 100% almost immediately, and miraculously, it wasn't a chore (except for getting all those chain issens). Onimusha makes even the most miscellaneous tasks fun, so it's really no surprise that it's been such a success with so many players. But there's still room for more success, at least before the week runs out. Onimusha: Way of the Sword has been nominated for best action game at The Game Awards, competing against Ace Combat 8: Wings of Theve, Gears of War: E-Day, Phantom Blade Zero, and Saros. I think Onimusha easily clears the other nominations for best action game, but we'll have to wait and see if that's really the case. Even if it doesn't manage to walk away with a win, Onimusha: Way of the Sword is still the best action game I've played in years. It may even entice me back in for my first 200% playthrough, or perhaps that's excessive. 2026 games : All the upcoming games Best PC games : Our all-time favorites Free PC games : Freebie fest Best FPS games : Finest gunplay Best RPGs : Grand adventures Best co-op games : Better together",
-   "image": "https://cdn.mos.cms.futurecdn.net/qxoUYt4GHnwx8CxMxugyb4-1920-80.jpg",
-   "ts": 1796747664.2491937,
-   "msg": 1217
-  },
   "fc78d371416b": {
    "url": "https://www.gamesradar.com/games/cyberpunk/new-cyberpunk-2077-patch-inexplicably-nerfs-dual-wielding-which-players-called-remarkably-awful-already/",
    "source": "GamesRadar",
@@ -11764,7 +11750,77 @@
    "image": "https://cdn.mos.cms.futurecdn.net/uQ3bqNsxMaQ5PwRyf8DC7C-1920-80.jpg",
    "ts": 1797014579.3033664,
    "msg": 1524
+  },
+  "5dd2af0f8e6e": {
+   "url": "https://www.ign.com/articles/path-of-exile-2-servers-arent-even-up-yet-but-it-already-has-over-200000-concurrent-players",
+   "source": "IGN",
+   "title": "Path of Exile 2 Servers Aren't Even Up Yet, But It Already Has Over 200,000 Concurrent Players",
+   "summary": "Path of Exile 2's full launch happens in just over half an hour, but there are already hundreds of thousands of players queued up to log in when the game goes live.",
+   "content": "Path of Exile 2 's full launch happens in just under half an hour, but there are already hundreds of thousands of players queued up to log in when the game goes live. According to SteamDB , there are currently around 200,946 players playing Path of Exile 2 right now, and the only thing you can really do in the game is sit in login screen and change your language settings. I've been sitting in the login queue myself for about an hour, and even though I got in pretty early, there are still around 23,000 people in front of me in line. It's not that surprising that people are quite literally lining up to play this new version of Path of Exile 2, either. While the game originally launched in early access back in December 2024, this full 1.0 release adds two new story acts, along with two new classes and a whole host of balancing changes that should completely change up the meta. It also helps that this will be the first Path of Exile 2 league where the game is completely free to play, where early access players had to buy a $30 bundle to join in on the action. Even when the game was still in its infancy, with just three acts two years ago, Path of Exile 2 was already one of the best ARPGs on the market. In IGN's early access review, we gave it an 8, with reviewer Travis Northup saying \"Path of Exile 2’s redefined action and surprisingly fleshed-out endgame have gotten this sequel off to an exciting start, even in its predictably rocky early access state.\" Travis has since been able to get his hands on the 1.0 build of the game at an event, and in his first look of the game , he says \"Developer Grinding Gear has clearly leveled up its game when it comes to level design, particularly when it comes to optional activities to find.\" But, keep in mind that Path of Exile 2 is a massive game, and it's going to take a lot of time for anyone to fully wrap their heads around. But, if there are already this many people just waiting to log in when the servers go live, there's a very real chance that they're going to buckle under the weight of it. Luckily, even in early access, Path of Exile 2 had some pretty heavy League starts, so hopefully developer Grinding Gear Games is ready for the increased load on the servers.",
+   "image": "https://assets-prd.ignimgs.com/2026/11/06/paththumb-1794004255776.png",
+   "ts": 1797019342.0225134,
+   "msg": 1525
+  },
+  "93cb05f9ead9": {
+   "url": "https://insider-gaming.com/phasmophobia-double-xp-weekends-start-december-11/",
+   "source": "Insider Gaming",
+   "title": "Phasmophobia Double XP Weekends Start December 11",
+   "summary": "Jump in on Winter's Jest and a Double XP weekend starting on December 11 in the ghost hunting game, Phasmophobia. The post Phasmophobia Double XP Weekends Start December 11 appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1797019343.81478,
+   "msg": 1526
+  },
+  "e482c0a5c142": {
+   "url": "https://www.polygon.com/patch-notes-game-awards-2026-reveals-nostalgia/",
+   "source": "Polygon",
+   "title": "The Game Awards Reveals Traded an Exciting Future for a Glorious Past",
+   "summary": "At TGA 2026, trailers and announcements focused on remakes and revivals including BioShock, KOTOR, Tomb Raider, and more",
+   "content": "Patch Notes is a weekly newsletter bringing you the best of Polygon, sent on Fridays and published on the site on Sundays. You can subscribe here .",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/training_logo.png",
+   "ts": 1797019346.660199,
+   "msg": 1527
+  },
+  "c65415ae1adc": {
+   "url": "https://www.gamesradar.com/games/fps/bioshock-remake-includes-new-areas-enemies-and-choices-with-greater-weight-that-the-original-game-couldnt-handle-there-were-so-many-places-where-we-scaled-back-our-ambitions/",
+   "source": "GamesRadar",
+   "title": "BioShock remake includes new areas, enemies, and choices with \"greater weight\"",
+   "summary": "\"BioShock is the reason we exist\"",
+   "content": "null BioShock: Memento Mori has taken up the mantle of BioShock 4, the original BioShock is getting a full-fat remake , and the existing trilogy just got a fancy new collection . The Game Awards 2026 was a pretty good time for the series after years in hibernation, and that's largely thanks to some of the people who helped build the original BioShock nearly 20 years ago, who are now part of dedicated caretaker studio Lightkeeper. Rod Fergusson, former Diablo boss and executive VP of development on BioShock Infinite, is now studio head at Lightkeeper, and he kicks off a new \"message to BioShock fans\" in a recent video from owner 2K. \"I'm excited to return to BioShock and help lead it into its next era alongside a team whose credits span the entire series, from the original BioShock through BioShock 2 and Infinite,\" he says. \"Lightkeeper is a studio built for one purpose: to carry BioShock forward. Our focus is singular. BioShock is the reason we exist, and the name means something to us ... We're the keepers of that light now, the standard bearers for everything this franchise means, and we don't take that job lightly.\" Lightkeeper creative director Jono Pelling has worked on all three existing BioShock games. \"It's now been more than 20 years since I first started blocking out levels for the original game, and back then, none of us could predict the impact the series would have on the industry and for players around the world,\" Pelling says. It's encouraging to see the people who laid the foundations now steering the ship. Even at BioShock remake partner Certain Affinity, veterans are at the helm. Art director Laura Davila worked on BioShock and Infinite. \"Back then, there were so many places where we scaled back our ambitions to fit what the technology could handle,\" she says of the first game. \"And now, we can bring that vision fully to life.\" The BioShock remake promises \"the sheer grandeur of the city and the story of its collapse,\" with \"a Rapture that looks the way you remember it, even if it never quite did.\" Additionally, Davila says \"it's also our chance to update the gameplay for today's players with modernized combat. Dual wielding with weapons in one hand and Plasmids in the other. Smarter enemies. More freedom in how you fight them.\" She also expands on some brief teasers from the remake's Steam page, which mentions new discoveries unique to the remake. Davila says \"this is more than just a one-to-one recreation,\" as you'll also \"explore expanded areas of Rapture and face enemies the original never showed you.\" The narrative has gotten a similar update, it seems, ensuring \"the choices you make carry even greater weight.\" The ultimate challenge may be improving BioShock's ending, widely regarded as the weakest part of the experience – certainly on a gameplay level, and arguably in narrative as well. This might be a rare case where fans won't complain about a new ending to an old favorite. Meanwhile, the next game from BioShock mastermind Ken Levine, Judas, is finally nearing release after a GTA 6 -rivaling wait. Everything announced at The Game Awards 2026",
+   "image": "https://cdn.mos.cms.futurecdn.net/nsBqws2x7HnKkRo9Uj7T65-1920-80.jpg",
+   "ts": 1797019348.2177205,
+   "msg": 1528
+  },
+  "d27971a65e4f": {
+   "url": "https://insider-gaming.com/rocket-league-esports-hall-of-fame-announced/",
+   "source": "Insider Gaming",
+   "title": "Rocket League Esports Hall of Fame Announced",
+   "summary": "Psyonix has announced the creation of a Rocket League hall of fame to celebrate esports pros and other community members The post Rocket League Esports Hall of Fame Announced appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1797019361.3688133,
+   "msg": 1529
+  },
+  "bb2d075d5992": {
+   "url": "https://www.gamesradar.com/games/open-world/god-of-war-lead-says-gta-6-is-a-masterpiece-that-didnt-have-to-be-and-you-almost-wonder-how-it-was-achievable/",
+   "source": "GamesRadar",
+   "title": "God of War lead calls GTA 6 a \"masterpiece that didn’t have to be\"",
+   "summary": "Well when you put it like that, I understand all the hype",
+   "content": "null As GTA 6 continues racking up accolades, including our own GOTY 2026 list, other developers who are constantly stunned by the game are continuing to sing its praises where they can. In an article for GQ , numerous developers were asked for their thoughts Rockstar Games' latest and greatest crime epic, which follows Jason and Lucia – a Bonnie-and-Clyde-like couple – as they try and hit big and maybe even lead a normal life. Of course, there's much more to GTA 6, which accurately simulates seemingly hundreds of small details to make the newest incarnation of Vice City feel like the most well crafted world in the medium of video games. Jason MacDonald, a Studio Design Director at Sony Santa Monica working on the God of War series, perhaps captures the awe that GTA 6 inspires best, calling it a \"masterpiece that didn't have to be\" when speaking to GQ. MacDonald continues, \"Rockstar pushed the quality in every category and has created a landmark title. There are moments where the combination of creativity and systems on display is just staggering. As a game developer, you almost wonder how it was achievable.\" Pretty high praise from someone who has worked on another of the most critically lauded franchises of the last twenty years, especially since the 2018 installment of the God of War series. Developers far and wide have chimed in on the many successes of GTA 6 since its long-awaited release just last month. From its subtlest animations to its numerous systems which seem to work in concert with far more ease than other developers and teams are used, devs and fans alike have been studying every last detail about the game since launch and come away stunned at the craftsmanship on display across many disciplines. Of course, not everyone has the luxury of the time and money that Rockstar Games has historically had at its disposal, which the team has argued was integral to the success of the game. But it's good that the team frequently calls that fact out as people continue look to Rockstar and GTA 6 for inspiration and motivation at such a turbulent time in the games industry. GTA 6 boss says players still want \"single-player experiences of all shapes and sizes\" as Rockstar steamrolls The Game Awards and bags GOTY",
+   "image": "https://cdn.mos.cms.futurecdn.net/LYy5s8t5ZGbsasdySVPchD-1920-80.jpg",
+   "ts": 1797019362.9937332,
+   "msg": 1530
+  },
+  "400d4527f9d8": {
+   "url": "https://www.polygon.com/gta-6-dslr-camera-how-to-get-grand-theft-auto/",
+   "source": "Polygon",
+   "title": "GTA 6 Players Can Officially Get a DSLR Camera In-Game, Here's How",
+   "summary": "You can steal a DSLR camera in GTA 6 from a tourist, but it's missing one key feature: the ability to take photos.",
+   "content": "In Grand Theft Auto 6 , you start the game with a camera on your phone. You can take photos with it as you'd expect, use a variety of filters, take selfies, and zoom in up to five times. But did you know it's possible to get a DSLR camera too?",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta-6-dslr-camera-zoom.jpg",
+   "ts": 1797019376.4571083,
+   "msg": 1531
   }
  },
- "updated_at": "2026-12-11T18:46:55Z"
+ "updated_at": "2026-12-11T20:06:52Z"
 }
