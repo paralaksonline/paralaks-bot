@@ -1807,7 +1807,23 @@
   "860115152740": 1796968636.0986955,
   "7ce01c9ef34f": 1796968637.763615,
   "1e7aa8822a5a": 1796968637.763684,
-  "cffd102123e2": 1796968639.429564
+  "cffd102123e2": 1796968639.429564,
+  "ae92970bc556": 1796974374.0264752,
+  "e3a14fe69997": 1796974374.0264752,
+  "225f8eca130b": 1796974444.233565,
+  "0ab18096434f": 1796974445.9868853,
+  "5ef8c71f5a39": 1796974445.9873035,
+  "0c6795d91f6a": 1796974447.7509959,
+  "3b7e39cc710e": 1796974447.7511084,
+  "53374ba3f33c": 1796974447.7511199,
+  "e2598ebe2bcc": 1796974449.493067,
+  "2cbd78d6e1dd": 1796974449.4931786,
+  "147a2f759ef2": 1796974537.8350112,
+  "1adb76f77afe": 1796974537.835042,
+  "6098d2f78c84": 1796974539.6234477,
+  "bc0287263092": 1796974539.6235213,
+  "63cf3d6bc823": 1796974539.6235292,
+  "9d63d3e1884e": 1796974539.6236331
  },
  "sent": [
   {
@@ -8397,59 +8413,54 @@
    "game": "Grand Theft Auto VI",
    "event": "doja cat presents gta 6 award",
    "msg": 1462
+  },
+  {
+   "id": "225f8eca130b",
+   "ts": 1796974444.7867236,
+   "source": "Gematsu",
+   "title": "Lords of the Fallen II launches April 29, 2027",
+   "game": "Lords of the Fallen II",
+   "event": "lords of the fallen ii release date announced",
+   "msg": 1463
+  },
+  {
+   "id": "5ef8c71f5a39",
+   "ts": 1796974446.550751,
+   "source": "Gematsu",
+   "title": "Honkai: Star Rail x Final Fantasy VII Remake series collaboration announced",
+   "game": "Honkai: Star Rail",
+   "event": "honkai star rail x final fantasy vii remake collaboration announced",
+   "msg": 1464
+  },
+  {
+   "id": "53374ba3f33c",
+   "ts": 1796974448.2929485,
+   "source": "IGN",
+   "title": "GTA 6 Wins Best Game Direction at The Game Awards 2026",
+   "game": "Grand Theft Auto VI",
+   "event": "gta 6 wins best game direction at tga 2026",
+   "msg": 1465
+  },
+  {
+   "id": "1adb76f77afe",
+   "ts": 1796974538.4232717,
+   "source": "IGN",
+   "title": "Exclusive: Nakwon: Last Paradise Executive Producer Reveals More About the PvPvE Extraction Survival Game, Its Beta, and Release Window",
+   "game": "Nakwon: Last Paradise",
+   "event": "nakwon last paradise beta and release window revealed",
+   "msg": 1466
+  },
+  {
+   "id": "9d63d3e1884e",
+   "ts": 1796974540.2508667,
+   "source": "Insider Gaming",
+   "title": "When Will Marvel Rivals Servers Be Back Up? Marvel Rivals Season 11.5 December 11 Downtime",
+   "game": "Marvel Rivals",
+   "event": "marvel rivals season 11.5 downtime details",
+   "msg": 1467
   }
  ],
  "pending": {
-  "cca6b1aa4abf": {
-   "url": "https://www.gamesradar.com/games/action-rpg/free-of-baldurs-gate-3s-d-and-d-rules-divinity-promises-more-elemental-interactions-in-a-zelda-breath-of-the-wild-esque-sandbox/",
-   "source": "GamesRadar",
-   "title": "Free of D&D rules, Divinity promises more Zelda: Breath of the Wild-esque \"elemental interactions\"",
-   "summary": "Larian is focused on the environment for this RPG",
-   "content": "<p>Anthony is an Irish entertainment and games journalist, now based in Glasgow. He previously served as Senior Anime Writer at Dexerto and News Editor at The Digital Fix, on top of providing work for Variety, IGN, Den of Geek, PC Gamer, and many more. Besides Studio Ghibli, horror movies, and The Muppets, he enjoys action-RPGs, heavy metal, and pro-wrestling. He interviewed Animal once, not that he won’t stop going on about it or anything.</p> Coming off Baldur's Gate 3 , Larian Studios has learned a lot about implementing combat and exploration in an action-RPG. The upcoming Divinity will be a contrast to previous games, however, thanks to some added emphasis on how the elements work in-universe. As part of a showcase in this year's PC Gaming Show , Larian's head of design, Nick Pechenin, explains the team's aspirations for exploration and combat. \"During Baldur's Gate 3 development, a lot of focus went on the class fantasy and on the Dungeons and Dragons rules, but systemics, world interactions, and elements had really taken a backseat,\" he starts. \"The big thing that's coming back is the elemental interactions with the world,\" he says, of Divinity. \"We finally can tell where the water is. Puddles and lakes and streams, if you see any, the engine knows it's made of water, and you can properly electrify it.\" This makes the gameplay sound more akin to The Legend of Zelda: Breath of the Wild than the rigid stats-based approach of Baldur's Gate 3 and its action-RPG brethren. Lightning from thunderstorms is actively attracted to metal, you can traverse Hyrule using a paraglider thanks to the wind, and so on and so forth. Divinity is building upon similar foundations. \"Imagine what else you can do, given that you have a bunch of elements, and we are actually going to look at every piece of scenery and mark, what is it made of, and what do you expect to happen when you start throwing fireballs at it and stuff,\" Pechenin adds. Given the size of Rivellon we've already seen in prior Divinity games, the possibilities are plentiful. I'm curious how this might go down with the audience, since there'll likely be a healthy contingent of genre purists who prefer mechanics to be an extension of pen-and-paper tabletop gameplay. Regardless, I'm intrigued. And I bet there'll be plenty to do with fire when Divinity comes around. Baldur's Gate 3 boss says \"we'll do our utter best\" to make Larian's next RPG Divinity \"something special\"",
-   "image": "https://cdn.mos.cms.futurecdn.net/MWa3HiyvJY9rZsEweWDzk7-1920-80.jpg",
-   "ts": 1796664957.6608086,
-   "msg": 1143
-  },
-  "74640a4929cb": {
-   "url": "https://insider-gaming.com/grabbz-departs-fnatic-without-lec-team/",
-   "source": "Insider Gaming",
-   "title": "Grabbz Departs Fnatic And Is Without an LEC Team",
-   "summary": "Fnatic has officially parted ways with League of Legends coach Grabbz who is now without an LEC team for 2027 The post Grabbz Departs Fnatic And Is Without an LEC Team appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1796664959.3179128,
-   "msg": 1144
-  },
-  "6b1a845057e7": {
-   "url": "https://insider-gaming.com/final-5-players-voice-nominees-for-the-game-awards-announced/",
-   "source": "Insider Gaming",
-   "title": "Final 5 Players’ Voice Nominees for The Game Awards Announced",
-   "summary": "The Game Awards has announced the final 5 for the Players' Voice award. Round 3 of voting is open now until December 9. The post Final 5 Players’ Voice Nominees for The Game Awards Announced appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1796664961.1100256,
-   "msg": 1145
-  },
-  "8e974f6daf51": {
-   "url": "https://www.gematsu.com/2026/12/nitro-kid-coming-to-ps5-xbox-series-and-switch-on-january-19-2027",
-   "source": "Gematsu",
-   "title": "Nitro Kid coming to PS5, Xbox Series, and Switch on January 19, 2027",
-   "summary": "Publisher tinyBuild and developer Wildboy Studios will release roguelike deckbuilder Nitro Kid for PlayStation 5, …",
-   "content": "Publisher tinyBuild and developer Wildboy Studios will release roguelike deckbuilder Nitro Kid for PlayStation 5… Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/11/Nitro-Kid-Ann_12-07-26.jpg",
-   "ts": 1796668482.6637623,
-   "msg": 1146
-  },
-  "b85bbad9bf39": {
-   "url": "https://www.gamesradar.com/games/jrpg/square-enixs-latest-dragon-quest-spin-off-hits-the-series-second-highest-steam-player-peak-but-struggles-with-mixed-reviews-over-greedy-dlc-and-short-content/",
-   "source": "GamesRadar",
-   "title": "Square Enix's latest Dragon Quest spin-off hits the series' second-highest Steam player peak",
-   "summary": "Dragon Quest Monsters: The Withered World is proving popular, but it's not universally loved",
-   "content": "<p>I'm GamesRadar+'s Deputy News Editor, working alongside the rest of the news team to deliver cool gaming stories that we love. After spending more hours than I can count filling The University of Sheffield's student newspaper with Pokemon and indie game content, and picking up a degree in Journalism Studies, I started my career at GAMINGbible where I worked as a journalist for over a year and a half. I then became TechRadar Gaming's news writer, where I sourced stories and wrote about all sorts of intriguing topics. In my spare time, you're sure to find me on my Nintendo Switch or PS5 playing through story-driven RPGs like Xenoblade Chronicles and Persona 5 Royal, nuzlocking old Pokemon games, or going for a Victory Royale in Fortnite.</p> Square Enix's latest Dragon Quest spin-off, Dragon Quest Monsters: The Withered World, has gotten off to a strong start on Steam, though high player numbers are being dampened by reviews complaining about pricey DLC and a lack of content. The latest entry in Square Enix's creature-collecting spin-off series launched last week across PC and consoles, and as is usually the case with new games, it reached its concurrent player peak over the weekend. Yesterday, per SteamDB , it hit 32,799 concurrent players on the platform – not the highest ever numbers for a Square Enix game, but still a solid figure that gives it the Dragon Quest series' second-highest peak on the platform. For reference, it's second to Dragon Quest 3 HD-2D Remake, which hit 45,357 concurrent players at launch . Those strong figures aren't exactly matched by the game's currently middling reviews, though. At the time of writing, 70% of the creature-collector's 458 reviews on Steam are positive, barely scraping a \"Mostly Positive\" rating. Many of the negative reviews complain about its DLC – for reference, there are already four DLC packs, which can also be bought together in a slightly cheaper $35 bundle. However, even discounted, that's a significant cost when the game itself is $60, and people aren't happy when certain quality-of-life features and extras are locked behind these packs. For example, the DLC gives you the Metallic Ring item, which can be used to \"turn all the enemies in the area into metal monsters or hunter mechs.\" This is an enormous boon for fast EXP grinding. Meanwhile, the Mega Mole Hole DLC adds special dungeons which make it easier to befriend specific monsters you've already obtained before, but might have trouble getting duplicates of. \"You select the ranks and families of the monsters that appear in the dungeon to increase your chances of meeting the exact ones you want,\" it's explained. As such, people aren't thrilled. \"Placing QOL behind a dlc half the price of the base game is scummy. Good game in spite of that,\" one negative review reads . \"All pay 2 win, even in casual play you will get hit by greedy transactions,\" says another . DLC complaints probably aren't helped by the fact that others are also complaining about the limited amount of content in the base game. \"Game is a bit over priced for the amount of content. No post game, it's still fun to complete the dex but I would not recommend it for 60 dollars..and i certainly would not recommend it for 95,\" one review states . In our Dragon Quest Monsters: The Withered World review , we gave the game three stars out of five, praising its charming monsters, but criticizing its grinding and \"borderline hands-off approach to battles.\" Square Enix should \"retire the Dragon Quest series\" following Dragon Ball creator Akira Toriyama's death, Chrono Trigger composer says as new mobile RPG sparks backlash.",
-   "image": "https://cdn.mos.cms.futurecdn.net/dyaLSj5oafdU6coh3c9izb-1920-80.jpg",
-   "ts": 1796668484.3510044,
-   "msg": 1147
-  },
   "acb3e9853b5e": {
    "url": "https://www.gamesradar.com/games/action/marvels-iron-man-steam-ai-disclosure-suggests-ea-doesnt-know-if-or-where-it-used-ai-generative-ai-may-have-been-used/",
    "source": "GamesRadar",
@@ -11399,7 +11410,57 @@
    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/dojacat4.JPG",
    "ts": 1796968639.946355,
    "msg": 1462
+  },
+  "225f8eca130b": {
+   "url": "https://www.gematsu.com/2026/12/lords-of-the-fallen-ii-launches-april-29-2027",
+   "source": "Gematsu",
+   "title": "Lords of the Fallen II launches April 29, 2027",
+   "summary": "Soulslike action RPG Lords of the Fallen II will launch for PlayStation 5, Xbox Series, Switch …",
+   "content": "Soulslike action RPG Lords of the Fallen II will launch for PlayStation 5, Xbox Series, Switch … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Lords-of-the-Fallen-II_2026_12-10-26_002.jpg",
+   "ts": 1796974444.7867303,
+   "msg": 1463
+  },
+  "5ef8c71f5a39": {
+   "url": "https://www.gematsu.com/2026/12/honkai-star-rail-x-final-fantasy-vii-remake-series-collaboration-announced",
+   "source": "Gematsu",
+   "title": "Honkai: Star Rail x Final Fantasy VII Remake series collaboration announced",
+   "summary": "miHoYo has announced a collaboration with Square Enix’s Final Fantasy VII Remake series for free-to-play …",
+   "content": "miHoYo has announced a collaboration with Square Enix’s Final Fantasy VII Remake series for free-to-play … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Honkai-FF7_12-10-26.jpg",
+   "ts": 1796974446.5507576,
+   "msg": 1464
+  },
+  "53374ba3f33c": {
+   "url": "https://www.ign.com/articles/gta-6-wins-best-game-direction-at-the-game-awards-2026",
+   "source": "IGN",
+   "title": "GTA 6 Wins Best Game Direction at The Game Awards 2026",
+   "summary": "Rockstar North head of development Rob Nelson thanked the entire Grand Theft Auto community.",
+   "content": "GTA 6 has been awarded Best Game Direction at The Game Awards 2026. Rockstar North head of development Rob Nelson accepted the award, thanking the crowd for this “incredible honour” and quipping, “I think Lucia will appreciate this.” “Direction is pretty meaningless unless you have a team that has the ability, but more importantly the desire and the will to pull together to realise a shared vision, and I want to thank our entire team for doing exactly that,” said Nelson. “For persevering through so many challenges over so many years to will this game into existence, thank you. A huge thank you also to our incredibly talented, dedicated, and resilient senior team. This game simply wouldn’t have been possible without all of you and the way you work together. We’re so fortunate in that many of us have been working together for decades, with each game that we make building on the lessons and experiences of the games that came before them. It’s a set up that is unfortunately too rare in our industry today; we know how fortunate we are to have it, and to have each other.” Nelson followed up by extending his thanks to Rockstar founder Sam Houser. “For envisioning what games could become, for inspiring so many of us, and for pushing us and believing in us to deliver something with this game that hopefully gets a little bit closer to that original vision of his many years ago, so we’re all here thanks to you; thank you Sam,” continued Nelson. Nelson concluded by thanking GTA players everywhere. “And finally to the Grand Theft Auto community,” said Nelson. “Everybody who took a chance on this game, embraced it, enjoyed it; thank you for your time, thank you for your enthusiasm, thank you for your support. It’s been absolutely wonderful to see people connecting with this game and having fun with it in the same ways we did when we were making it. We are so fortunate to be able to make these games and share them with the world; for making that possible and for allowing us the opportunity to keep going, thank you so much.” The award is one of several GTA 6 has won so far at The Game Awards 2026, which began with Lucia star Manni L. Perez’s award for Best Performance. To catch up on all the awards and announcements from the event, check out The Game Awards 2026 Winners: The Full List , and The Game Awards 2026: Everything Announced .",
+   "image": "https://assets-prd.ignimgs.com/2026/12/04/gta-6-beer-open-1796359576358.png",
+   "ts": 1796974448.2929542,
+   "msg": 1465
+  },
+  "1adb76f77afe": {
+   "url": "https://www.ign.com/articles/exclusive-nakwon-last-paradise-executive-producer-reveals-more-about-the-pvpve-extraction-survival-game-its-beta-and-release-window",
+   "source": "IGN",
+   "title": "Exclusive: Nakwon: Last Paradise Executive Producer Reveals More About the PvPvE Extraction Survival Game, Its Beta, and Release Window",
+   "summary": "Nakwon: Last Paradise is an upcoming PvPvE extraction survival game that sets players loose in Seoul, Korea, during a zombie apocalypse. It was just revealed during The Game Awards that it will be getting a beta test on March 10, 2027, and we were able to exclusively interview executive producer Kyunghan Jang to learn more about what it will feature, what the game loop is all about, and when we can expect Nakwon: Last Paradise to officially be released.",
+   "content": "Nakwon: Last Paradise is an upcoming PvPvE extraction survival game that sets players loose in Seoul, Korea, during a zombie apocalypse. It was just revealed during The Game Awards that it will be getting a beta test on March 10, 2027, and we were able to exclusively interview executive producer Kyunghan Jang to learn more about what it will feature, what the game loop is all about, and when we can expect Nakwon: Last Paradise to officially be released. In Nakwon: Last Paradise, players will be able to create their own character and customize them to their liking before venturing out into a dangerous map filled with up to 16 other players. Fear not, however, as you may be able to make some friends along the way. \"You'll definitely be able to cooperate with other players,\" Jang said. \"It will be very similar in terms of Arc Raiders. You'll be able to meet other players and choose to either fight them or team up for the adventure ahead.\" As for what this adventure entails, Nakwon: Last Paradise tasks players with venturing into the city to scavenge for resources for their survival, all while watching out for zombies and other players who may want to take their loot for themselves. Unlike Arc Raiders, however, there will be much less of a focus on guns in this apocalypse. \"Guns are very hard to access in Nakwon: Last Paradise as our game system is more based on melee combat, much like Chivalry or Mordhau,\" Jang said. With that focus in mind, the team at MintRocket worked hard to make sure the weapons are still full of character and inventivness, including a shovel with spikes on it, a street sign players can use as as shield, and even a cardboard box players can hide in. Yes, stealth will also be a big part of Nakwon: Last Paradise for those who want to engage in it. \"Our play style is survival,\" Jang said. \"So players can choose to stand and fight, hide, run away, or distract opponents in each situation. We really put in a lot of effort to create a skill system where players can utilize the the different play styles as they see fit.\" Considering this is a survival game, there will be even more to worry about that other players or zombies. Hunger and Morale are two of the main stats in the game, and they can make the difference between life and death in this brutal world. \"In terms of hunger, when every day passes in Nakwon: Last Paradise, the stats will decrease,\" Jang said. \"As the stats decrease, there are going to be negative effects all around. For example, the amount of inventory you can carry might decrease. Naturally, you'll have to find and scavenge for food inside the game in order to bring those stats back up. \"The other major stat is Stress, which decreases when you are bitten by zombies or when you encounter certain events within the game. The amount of Stress you lose will also depend on what kind of choices you make along the way.\" As for the beta, it will begin on March 10 and will run for five days. Jang tells us it will let players test out the \"entire structure of the gaming system, how the systems work in tandem with each other, and for the devs to see how the global response is to the game they're creating.\" The Beta will include everything featured in the most recent Alpha Test, and it will add at least five more skill trees, new housing benefits, and a new alignment system that is \"very similar to the RPG system in Dungeons & Dragons\" and will allow players to forge their own unique identity. \"In addition to everything else announced, there's also a new map coming soon that is currently in development,\" Jang continued. \"It's called Central Plaza and it's set in a large shopping mall that lets players explore tons of stores with interconnected areas for a unique experience that sets itself apart from existing maps. Central Plaza will also the include the 'Tank,' a special infected that's exclusive to the new map.\" There's still no word on exactly when the game will officially be released, but Jang told us th",
+   "image": "https://assets-prd.ignimgs.com/2026/12/11/nakwonlastparadise-blogroll-1796962500763.jpg",
+   "ts": 1796974538.4232829,
+   "msg": 1466
+  },
+  "9d63d3e1884e": {
+   "url": "https://insider-gaming.com/marvel-rivals-servers-season-11-5-december-11-downtime/",
+   "source": "Insider Gaming",
+   "title": "When Will Marvel Rivals Servers Be Back Up? Marvel Rivals Season 11.5 December 11 Downtime",
+   "summary": "All the details on the Marvel Rivals server downtime on December 11, including all you need to know about Season 11.5. The post When Will Marvel Rivals Servers Be Back Up? Marvel Rivals Season 11.5 December 11 Downtime appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1796974540.2508717,
+   "msg": 1467
   }
  },
- "updated_at": "2026-12-11T06:01:16Z"
+ "updated_at": "2026-12-11T07:39:36Z"
 }
