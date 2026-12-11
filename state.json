@@ -1,14 +1,6 @@
 {
  "telegram_offset": 990434163,
  "seen": {
-  "748c601c041c": 1795811523.2605934,
-  "8bbb11e73a4d": 1795811523.2605934,
-  "95127b02b5b5": 1795811523.2605934,
-  "a627e9d971b0": 1795811523.2605934,
-  "75fd53812e18": 1795811554.2588162,
-  "330e786c048a": 1795811554.2588513,
-  "ebaae9508d60": 1795811555.8828452,
-  "4efffa2eb800": 1795811555.8829238,
   "99d4eb998b7b": 1795815107.2438245,
   "31f9177e865a": 1795815107.2438245,
   "57b8165767f9": 1795815107.2438245,
@@ -1886,27 +1878,27 @@
   "d27971a65e4f": 1797019360.7880557,
   "bb2d075d5992": 1797019362.5689235,
   "226903097abe": 1797019364.1938503,
-  "400d4527f9d8": 1797019364.1939135
+  "400d4527f9d8": 1797019364.1939135,
+  "ad76c47b9b81": 1797023593.3810718,
+  "6b8077e0b9b9": 1797023593.3810718,
+  "ab9654d6a43c": 1797023603.3885796,
+  "8fbd71fd0cdf": 1797023603.388618,
+  "2cd2c9d70cac": 1797023605.041561,
+  "ad6d1193c745": 1797023605.0416417,
+  "c1dfb1d0cde2": 1797023606.7734516,
+  "ced8cfa915b6": 1797023608.3923316,
+  "b6edc0f02b18": 1797023610.0047185,
+  "77bfb614e26a": 1797023611.6897066,
+  "ee192afd8df9": 1797023628.7757552,
+  "0223e2f7defa": 1797023630.3779757,
+  "52ca5fee4d4c": 1797023630.3790662,
+  "a067b363a496": 1797023632.131655,
+  "e19530b7905b": 1797023633.7288194,
+  "3858e02a65b5": 1797023633.72889,
+  "33d02980f4f6": 1797023633.7288995,
+  "0b66b75fe4b2": 1797023635.3463607
  },
  "sent": [
-  {
-   "id": "330e786c048a",
-   "ts": 1795811554.6827397,
-   "source": "Eurogamer",
-   "title": "Digital Extremes says Warframe's imminent Tau update is practically big enough to be a sequel as it reveals new details, including dog walking",
-   "game": "Warframe",
-   "event": "warframe tau update details revealed",
-   "msg": 707
-  },
-  {
-   "id": "4efffa2eb800",
-   "ts": 1795811556.3246238,
-   "source": "Eurogamer",
-   "title": "Marvel's Iron Man might be planning to rear its head at The Game Awards, if EA Motive's updated website is any indication",
-   "game": "Marvel's Iron Man",
-   "event": "marvels iron man game awards appearance teased",
-   "msg": 708
-  },
   {
    "id": "bf7dc627c538",
    "ts": 1795836835.1710258,
@@ -8818,119 +8810,108 @@
    "game": "Grand Theft Auto VI",
    "event": "gta 6 dslr camera in game detail",
    "msg": 1531
+  },
+  {
+   "id": "8fbd71fd0cdf",
+   "ts": 1797023603.8414295,
+   "source": "IGN",
+   "title": "Until Dawn 2 Is Coming to PS5 in January – Here’s Where You Can Preorder It",
+   "game": "Until Dawn 2",
+   "event": "until dawn 2 ps5 release date preorders live",
+   "msg": 1532
+  },
+  {
+   "id": "ad6d1193c745",
+   "ts": 1797023605.5733366,
+   "source": "Insider Gaming",
+   "title": "Fnatic Confirms Personal Data Stolen During Recent Cyber Attack",
+   "game": "",
+   "event": "fnatic confirms personal data stolen in cyber attack",
+   "msg": 1533
+  },
+  {
+   "id": "c1dfb1d0cde2",
+   "ts": 1797023607.192221,
+   "source": "PC Gamer",
+   "title": "GOG's Winter Sale has more than 600 games on sale for less than $2",
+   "game": "",
+   "event": "gog winter sale 600 games under 2 dollars",
+   "msg": 1534
+  },
+  {
+   "id": "ced8cfa915b6",
+   "ts": 1797023608.8045762,
+   "source": "GamesRadar",
+   "title": "Lords of the Fallen 2 boss says \"a boxed copy pays a studio about half of what a digital one does\"",
+   "game": "Lords of the Fallen 2",
+   "event": "lords of the fallen 2 boss on physical copy revenue",
+   "msg": 1535
+  },
+  {
+   "id": "b6edc0f02b18",
+   "ts": 1797023610.4895542,
+   "source": "PC Gamer",
+   "title": "The 6 biggest no-shows of The Game Awards",
+   "game": "",
+   "event": "biggest missing games at the game awards",
+   "msg": 1536
+  },
+  {
+   "id": "77bfb614e26a",
+   "ts": 1797023612.27145,
+   "source": "Insider Gaming",
+   "title": "Ali-A’s Infinite Token ‘Scam’ Video Taken Down by Fortnite’s Devs",
+   "game": "Fortnite",
+   "event": "epic games takes down ali-a fortnite video",
+   "msg": 1537
+  },
+  {
+   "id": "ee192afd8df9",
+   "ts": 1797023629.1778386,
+   "source": "GamesRadar",
+   "title": "Slay the Spire 2's new class was also the worst class, but it might be the best class now",
+   "game": "Slay the Spire 2",
+   "event": "slay the spire 2 patch buffs fool class",
+   "msg": 1538
+  },
+  {
+   "id": "52ca5fee4d4c",
+   "ts": 1797023630.9315336,
+   "source": "Insider Gaming",
+   "title": "Dplus KIA and JD Gaming Top PMGC and PGC Standings After Day 1",
+   "game": "PUBG Mobile",
+   "event": "pmgc 2026 day 1 standings announced",
+   "msg": 1539
+  },
+  {
+   "id": "a067b363a496",
+   "ts": 1797023632.5287023,
+   "source": "PC Gamer",
+   "title": "Sea of Sorrow sends Silksong back up the Steam charts with over 250,000 concurrent patch day players",
+   "game": "Hollow Knight: Silksong",
+   "event": "silksong sea of sorrow update boosts player count",
+   "msg": 1540
+  },
+  {
+   "id": "33d02980f4f6",
+   "ts": 1797023634.146274,
+   "source": "Polygon",
+   "title": "Brilliant 'Pokémon With Guns' Game Is Completely Free to Play for a Limited Time",
+   "game": "Palworld",
+   "event": "palworld free weekend on steam",
+   "msg": 1541
+  },
+  {
+   "id": "0b66b75fe4b2",
+   "ts": 1797023635.9128997,
+   "source": "Insider Gaming",
+   "title": "Vejrgang Deducted All Points in FC Pro Open 27 Group Stages",
+   "game": "EA Sports FC 27",
+   "event": "vejrgang points deducted in fc pro open 27",
+   "msg": 1542
   }
  ],
  "pending": {
-  "fc78d371416b": {
-   "url": "https://www.gamesradar.com/games/cyberpunk/new-cyberpunk-2077-patch-inexplicably-nerfs-dual-wielding-which-players-called-remarkably-awful-already/",
-   "source": "GamesRadar",
-   "title": "New Cyberpunk 2077 patch nerfs dual-wielding, which players called \"remarkably awful already\"",
-   "summary": "CD Projekt Red has improved mod support on consoles too",
-   "content": "<p>Anthony is an Irish entertainment and games journalist, now based in Glasgow. He previously served as Senior Anime Writer at Dexerto and News Editor at The Digital Fix, on top of providing work for Variety, IGN, Den of Geek, PC Gamer, and many more. Besides Studio Ghibli, horror movies, and The Muppets, he enjoys action-RPGs, heavy metal, and pro-wrestling. He interviewed Animal once, not that he won’t stop going on about it or anything.</p> Change is afoot in Night City, as the latest Cyberpunk 2077 update has arrived. There's a pretty long list of changes across combat, mods and more, though not all for the better as far as players are concerned. At the top , you have the Boar Carver Knife getting upgraded to iconic status, with a unique effect to boot. This means there's now a dedicated space for it in your apartment in the dystopian metropolis, and anyone who already got rid of the blade will now be given a replacement. That's rather nice of CD Projekt Red . The option to clear mod data's been added to other platforms outside of the Switch 2, in case you've ever wanted to do a clean sweep of the mods you've activated on console. All downloaded mods will now be fully turned off if you deactivated user-generated additions, and a rare glitch where saves on an unmodded file would be marked as modded has been remedied. This is all well and good, but the lightning rod of the whole patch lays in a couple of changes to weapon-wielding. Dual-wielding now gives weapons a slower rate of fire, and the Heywood Hurricane part of the Double Trouble perk now has a cooldown. Some players who believe dual-wielding is already a weaker way to approach the sci-fi RPG are a little shocked CD Projekt Red has seemingly made it worse. \"They NERFED dual wielding? But it was remarkably awful already,\" reads the title of a Reddit thread . \"The limited fire rate hurts more than people think, from testing it seems to limit the fire rate of pretty much every weapon when dual wielded,\" another Redditor observes. \"Headshot chaining was pretty fun but Heywood Hurricane was borderline useless already and the reduced fire-rate just makes dual wield worse,\" a third player adds. Getting things right in a massive role-playing game is always a tricky process, and it seems the devs may have mistepped here. We'll see if anything is rolled back in upcoming patches. Cyberpunk 2077 lead says Phantom Liberty's scariest mission was \"an intentional and targeted change of the genre\" for the RPG \"to strengthen its impact.\"",
-   "image": "https://cdn.mos.cms.futurecdn.net/TkoGsTQHLWzDaToA5fKE66-1920-80.jpg",
-   "ts": 1796747665.966176,
-   "msg": 1218
-  },
-  "ac2e77ff6a25": {
-   "url": "https://www.gamesradar.com/games/fps/arc-raiders-and-marathon-are-both-adding-pve-today-if-youre-wondering-how-extraction-shooters-are-doing/",
-   "source": "GamesRadar",
-   "title": "Arc Raiders and Marathon both add PvE today, if you're wondering how extraction shooters are doing",
-   "summary": "Arc Raiders Ceasefire and Marathon Symbiosis are both out December 8",
-   "content": "null In December 8 updates, Arc Raiders and Marathon are both adding PvE modes. Embark Studios' extraction shooter has a new friendly map condition called Ceasefire, and Bungie's adding a whole new roguelite mode called Expedition . The PvPvE extraction shooter gold rush seems to be over, with Call of Duty's DMZ also adding a pure PvE mode this month – in the form of a Neutral playlist toggle – in what seems like a shared effort to expand the audience of a genre which turned out to be a lot smaller than some people thought when they greenlit development on their own extraction contender several years ago. The backdrop to this is a rise in co-operative play across the industry, with a new fun-with-friends game reaching meteoric highs what seems like every month. Escape from Tarkov, grandfather of modern extraction shooters, has remained the genre's premier PvP merchant through sheer consistency and the power of doing it first. That is a game made by sickos, for sickos – a proud purveyor of pain and suffering. Marathon seems to have had similarly exacting ideas, but despite truly stellar gunplay, music, world building, and heart-pounding highs, Bungie's latest release struggled to find and maintain the same sort of audience. There has been a small but devoted group of players logging into Marathon every day or week, but that group is too small to sustain a game with these production costs. We've not gotten an exact budget figure from Bungie or the owner, Sony, but the length of Marathon's development and the peak size of its team give us a reasonable estimate. Suffice it to say, Bungie and Sony were hoping more people would turn up. (Image credit: Embark Studios) Arc Raiders is in a very different position. It was a humongous success and remains popular, but a kinder-than-expected player base cultivated an appetite for friendlier play styles including PvE. Embark tried a slapdash PvE mode earlier this year as an experiment, and it hit raiders like Spam hit Hawaiians . The people wanted more, so despite repeated concerns regarding the tone and tension of the game, Embark got to work on a permanent PvE mode that can, hopefully, satisfy everyone. The irony, of course, is that Arc Raiders started as a PvE game but pivoted to extraction PvPvE late in a very troubled development cycle, and that decision proved a stroke of genius. Marathon, meanwhile, was initially positioned as a PvP-first option that would sit alongside the PvE-powered Destiny 2 – before Destiny 2 declared end of service, that is. That brings us to today. Arc Raiders is rolling out update 2.9.0, with the headliner being the new Ceasefire map condition, which basically disables PvP, adjusts loot rarity distribution, and considerably beefs up Arc presence. At least one map will always have Ceasefire active, meaning PvE will always be available in some form even if your desired map may not always support it. Marathon's Expedition, meanwhile, is kind of like a Lost Sector or Strike from Destiny – a more curated and dedicated queue with its own unique reward and progression systems. \"Each session will consist of three runs of escalating difficulty called a Run Series. Build up your shell, complete your series, push your limits and profits that would even make Traxus proud,\" Bungie explains, lining up armies of robots and beefed-up Ticks to slay. Marathon's spiffy new trailer is all about the Tick Queen, a major boss battle coming to the game as part of the reworked Perimeter map. Embark says Ceasefire will continue to evolve in the future based on feedback, and Bungie says the Symbiosis update is partly a stepping stone toward a bigger overhaul coming in March. Like all live service games, they remain in flux, but Arc Raiders and Marathon have both decided that PvE is a valuable and important part of their path forward. I've got about 500 hours between these two games, so today I find myself facing one of life's heaviest burdens: two cakes. Bungie chief says \"when Destiny",
-   "image": "https://cdn.mos.cms.futurecdn.net/64LbJdiSjPgsfHVnHWr6yK-1920-80.jpg",
-   "ts": 1796747667.6580243,
-   "msg": 1219
-  },
-  "798ff457cbc0": {
-   "url": "https://insider-gaming.com/playstation-wrap-up-2026/",
-   "source": "Insider Gaming",
-   "title": "PlayStation Wrap-Up 2026 Goes Live This Week",
-   "summary": "A new announcement reveals that PlayStation Wrap-Up 2026 goes live later this week for all regions. Here are more details. The post PlayStation Wrap-Up 2026 Goes Live This Week appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1796747818.215336,
-   "msg": 1220
-  },
-  "627cbfb24121": {
-   "url": "https://insider-gaming.com/marvel-rivals-promises-major-overhaul-to-competitive-mode/",
-   "source": "Insider Gaming",
-   "title": "Marvel Rivals Promises ‘Major Overhaul’ To Competitive Mode",
-   "summary": "In the latest Dev Vision from Marvel Rivals, a \"major overhaul\" has been promised for the hero shooter's competitive mode. The post Marvel Rivals Promises ‘Major Overhaul’ To Competitive Mode appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1796747820.168203,
-   "msg": 1221
-  },
-  "9ca88163652e": {
-   "url": "https://www.gematsu.com/2026/12/cairn-coming-to-xbox-series-in-spring-2027",
-   "source": "Gematsu",
-   "title": "Cairn coming to Xbox Series in spring 2027",
-   "summary": "The Game Bakers will release survival climbing adventure game Cairn for Xbox Series and PC …",
-   "content": "The Game Bakers will release survival climbing adventure game Cairn for Xbox Series and PC … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Cairn-Xbox_12-08-26.jpg",
-   "ts": 1796747821.7986553,
-   "msg": 1222
-  },
-  "f98cd77e169a": {
-   "url": "https://www.polygon.com/bugsnax-young-horses-next-game/",
-   "source": "Polygon",
-   "title": "Bugsnax Devs Teases That Its Next Game Is Something 'Entirely New'",
-   "summary": "After it brings Bugsnax Plus to Apple Arcade in January, Young Horses confirmed it’ll work on an ‘entirely new’ indie game",
-   "content": "Over six years after Bugsnax's release , Young Horses is finally teasing what's next for the studio. First, we can expect Bugsnax to hit a new gaming subscription service next month. After that, we should expect something entirely different from the studio.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/22024970/Bugsnax_guide___How_to_find_Lizbert.png",
-   "ts": 1796747823.4398878,
-   "msg": 1223
-  },
-  "53780d353d6b": {
-   "url": "https://www.pcgamer.com/games/mmo/you-can-start-earning-guild-wars-3-goodies-by-playing-guild-wars-2-now/",
-   "source": "PC Gamer",
-   "title": "You can start earning Guild Wars 3 goodies by playing Guild Wars 2 now",
-   "summary": "Complete achievements to earn rewards in both games.",
-   "content": "null Ever since I saw Guild Wars 3 in action back at Gamescom, I've been simultaneously buzzing with excitement and extremely frustrated with the slow passage of time. What am I going to do with myself between now and autumn 2027, when the beta kicks off? Thankfully, Arenanet has a solution. The Hall of Monuments is back. The OG system launched back in 2007 to allow Guild Wars players to prepare for the sequel by linking their accomplishments in the original game to the follow-up. As of today, you'll be able to do the same for Guild Wars 2 and 3. Here's how it works: Guild Wars 2 now features a Hall of Monuments panel in the top menu bar which will list objectives and accomplishments that will net you rewards in both games. Arenanet will be expanding this list over the next year, but as of today the achievements are focused on \"core game experiences\"—specifically, fundamentals, PvP and WvW. You may have already completed a few of these achievements already, as some are retroactive, like earning 1,000 achievement points or unlocking 200 waypoints with a single character. Others can only be earned after the system has gone live, like killing 300 enemy caravans in WvW. Working through your objectives will net you rewards you can use straight away, in Guild Wars 2, including a Monument weapon set, which you can customise with Monument Sparks earned by completing enough achievements. These sparks will let you mix and match various magical effects. Three sparks will be available today, with more coming. You'll also be able to get your hands on a pair of variant weapon sets by completing PvP and WvW achievements. Completing two meta-achievements will also net you a bunch of rewards at set milestones, and at the end of them you'll get a new legendary backpack and a title. These meta-achievements will require you to complete most non-retroactive objectives, however, including ones that aren't yet live. Diligent achievement hunters will also earn a Prismatic armour set to use in both GW2 and 3. And that's not the only bit of future loot you'll be able to enjoy once GW3 launches. A bunch of cosmetic armour skins will be available, along with various prestige dyes. The Hall of Monuments is a permanent addition to GW2, so it's not feeding on FOMO. That said, I'm absolutely going to be getting my ass back to Tyria to start earning these goodies. Arenanet is also bringing a bunch of quality-of-life improvements with this returning system. When Central Tyria achievements are added in February, for instance, the update will include a rework of the boss fight at the end of Victory or Death at the conclusion of the base game's story. The launch of the Hall of Monuments, meanwhile, brings with it an update to the Eye of the North, which has been refurbished and now contains a bunch of new services. You'll be able to display banners showing off your achievements on a new floor, and the banners can also be used in your homestead and guild hall, along with some other Hall of Monuments decor. Arenanet hit pause on GW2's expansions a wee while ago so it could prepare for GW3, but clearly the current game is still getting plenty of attention, not just with the Hall of Monuments, but also with QoL and modernisation updates. Arenanet also plans to continue supporting and expanding GW2 after the sequel launches—much like it has been with the original game. 2026 games : All the upcoming games Best PC games : Our all-time favorites Free PC games : Freebie fest Best FPS games : Finest gunplay Best RPGs : Grand adventures Best co-op games : Better together",
-   "image": "https://cdn.mos.cms.futurecdn.net/9iU3Q8cggPVZjhpxu34Nz4-1920-80.jpg",
-   "ts": 1796751317.7317865,
-   "msg": 1224
-  },
-  "5951ae5b7af4": {
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/it-took-19-days-but-rockstar-has-finally-killed-gta-6s-stash-bag-money-exploit/",
-   "source": "GamesRadar",
-   "title": "It took 19 days, but Rockstar has finally killed GTA 6's stash bag money exploit",
-   "summary": "Back to making an honest living",
-   "content": "null Rest in peace, GTA 6 money glitch – Rockstar has finally patched you. Yes, the ludicrously easy stash bag exploit is gone as of the latest update, so you're gonna have to find more honest ways of making cash in GTA 6 , like robbing banks and stealing cars. The latest GTA 6 patch notes make no mention of the exploit being fixed, yet multiple reports are coming in from players that it no longer works. I've tested it on my PS5 copy of the game and can confirm it no longer functions. Previously, you could simply drop a stash bag filled with jewels, drugs, or marked bills on the ground, look down at it, and pick it back up again. Whatever you had in that bag would then dramatically increase in value. It was trivially easy to pull off, and could quickly make you millions in a handful of minutes. The real surprise is that it's taken this long – nearly three weeks since launch – to patch the exploit, though I suppose it may not have been a pressing concern for Rockstar compared with the more serious progression-blocking bugs . After all, who really cares if you're exploiting to get extra cash in a single-player game? You can consider the end of this exploit an opportunity to roleplay as a Rockstar developer. After all, co-studio head Rob Nelson insists that Rockstar did not have \"unlimited money\" to burn , even if it did have enough cash to have several dozen Jasons and Lucias set for life. Check out our GTA 6 review for our full thoughts on Rockstar's underworld epic, or dig into all our GTA 6 guides if you need help surviving Leonida",
-   "image": "https://cdn.mos.cms.futurecdn.net/LYy5s8t5ZGbsasdySVPchD-1920-80.jpg",
-   "ts": 1796751319.3745487,
-   "msg": 1225
-  },
-  "c0d69f1d0b8f": {
-   "url": "https://www.videogameschronicle.com/review/stage-tour-review/",
-   "source": "VGC",
-   "title": "Stage Tour review: Guitar Hero veterans get the Rock Band back together for a triumphant comeback",
-   "summary": "The newly reformed RedOctane ensures plastic instrument fans are 'reunited, and it feels so good'",
-   "content": "The newly reformed RedOctane ensures plastic instrument fans are 'reunited, and it feels so good' Source",
-   "image": "https://www.videogameschronicle.com/files/2026/11/Stage-Tour_Screenshot_03.jpg",
-   "ts": 1796751320.9767983,
-   "msg": 1226
-  },
-  "193a658823c4": {
-   "url": "https://insider-gaming.com/until-dawn-2-gameplay-reveal-will-be-at-alamo-drafthouse-on-december-11/",
-   "source": "Insider Gaming",
-   "title": "Until Dawn 2 Gameplay Reveal Will Be At Alamo Drafthouse On December 11",
-   "summary": "The Until Dawn 2 showcase will not only be live on YouTube, but will also stream to Alamo Drafthouse for a dine-in theater experience. The post Until Dawn 2 Gameplay Reveal Will Be At Alamo Drafthouse On December 11 appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1796751322.7623928,
-   "msg": 1227
-  },
-  "2736e7e002c7": {
-   "url": "https://www.videogameschronicle.com/news/gta-6-leads-bafta-games-awards-2027-longlist-with-12-nominations/",
-   "source": "VGC",
-   "title": "GTA 6 leads BAFTA Games Awards 2027 longlist with 12 nominations",
-   "summary": "The winners will be announced in April",
-   "content": "The winners will be announced in April… Source",
-   "image": "https://www.videogameschronicle.com/files/2026/11/gta-grand-theft-auto-6-pic09.jpg",
-   "ts": 1796751324.3482826,
-   "msg": 1228
-  },
   "2040e038cc19": {
    "url": "https://www.videogameschronicle.com/news/bafta-awards-says-games-that-use-ai-wont-be-banned-but-the-emphasis-really-is-on-the-human-contribution/",
    "source": "VGC",
@@ -11820,7 +11801,117 @@
    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta-6-dslr-camera-zoom.jpg",
    "ts": 1797019376.4571083,
    "msg": 1531
+  },
+  "8fbd71fd0cdf": {
+   "url": "https://www.ign.com/articles/until-dawn-2-ps5-where-to-buy",
+   "source": "IGN",
+   "title": "Until Dawn 2 Is Coming to PS5 in January – Here’s Where You Can Preorder It",
+   "summary": "Preorders are live for Until Dawn 2, which is coming to PS5 on January 28. Here's where it's available to preorder right now and what comes in each edition.",
+   "content": "Until Dawn 2 got a brand new trailer at The Game Awards , and if it sold you on this spooky sequel, preorders are live for both its physical and digital editions so you can secure a copy. Releasing on PS5, the standard edition is currently listed for $49.99 across a few different retailers, while the Digital Deluxe Edition at PlayStation costs $59.99 (and comes with a couple of bonus in-game items). With its release date coming up in the new year on January 28, now is a great time to buy your preferred version of the game to have ready to boot up on launch day. Below, you can learn more about where each edition is available to preorder right now, alongside what bonuses you'll get for ordering early. Preorder Until Dawn 2 (PS5) Physical See at Amazon - $49.99 See at Best Buy - $49.99 See at Walmart - $49.99 See at GameStop - $49.99 Digital See at PlayStation Store - $49.99 Priced at $49.99, Until Dawn 2's standard edition is the only version of the game getting a physical release. If you decide to preorder it before it's out in January, you'll get some fun in-game collectibles as a bonus alongside the base game, too. Until Dawn 2 Preorder Bonus No matter if you preorder the standard or Digital Deluxe Edition of Until Dawn 2, you'll get exclusive outfits and collectibles for Dr. Hill: Until Dawn classic outfit Akishima Island holiday outfit Dr. Hill in-game bobblehead collectibles Preorder Until Dawn 2 Digital Deluxe Edition See here at PlayStation Store - $59.99 If you want to splash out on the Digital Deluxe Edition - which costs $10 more at $59.99 - you'll get even more goodies for your characters and playthrough alongside the preorder bonus above: Y2K Neon Vibes Pack – Themed costumes for all eight playable characters Dioramas of Death – A gallery to view each death in gruesome detail What Is Until Dawn 2? Revealed back in June of this year and developed by Firesprite, Until Dawn 2 is a standalone sequel to 2015's Until Dawn from Supermassive Games. According to a PlayStation Blog post from when it was first announced, Firesprite's Creative Director, Stu Tilley, said the game follows a group of ghost hunters who are \"the faces behind the wildly popular paranormal channel, Dead True .\" However, this crew has \"never actually seen anything supernatural. The scares they are known for are, let’s say, a little staged.\" This all changes when they sign \"a deal with a big TV network,\" and get \"shipped off to an abandoned tropical island for their first fully funded episode.\" That's when the real trouble begins. In true Until Dawn fashion, the game is full of big choices to make that will affect you and the characters you're with. If you're excited to jump in, make sure to get a preorder in today before it's out on January 28. More Preorder Guides",
+   "image": "https://assets-prd.ignimgs.com/2026/12/11/until-dawn-2-preorder-1797000587509.jpg",
+   "ts": 1797023603.841438,
+   "msg": 1532
+  },
+  "ad6d1193c745": {
+   "url": "https://insider-gaming.com/fnatic-cyberattack-data-stolen-users/",
+   "source": "Insider Gaming",
+   "title": "Fnatic Confirms Personal Data Stolen During Recent Cyber Attack",
+   "summary": "Fnatic has reached out on social media to confirm that fans' data was accessed and stolen during a recent cyber attack on the organization. The post Fnatic Confirms Personal Data Stolen During Recent Cyber Attack appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1797023605.573343,
+   "msg": 1533
+  },
+  "c1dfb1d0cde2": {
+   "url": "https://www.pcgamer.com/games/gogs-winter-sale-has-more-than-600-games-on-sale-for-less-than-usd2/",
+   "source": "PC Gamer",
+   "title": "GOG's Winter Sale has more than 600 games on sale for less than $2",
+   "summary": "You might be surprised by what you can get for a toonie. You know what a toonie is, right?",
+   "content": "null If you ever hear a Canadian mention a \" toonie ,\" they're talking about our $2 coin, a common piece of currency that's so named for two reasons: First, because it's a two dollar coin, and second, because it followed the loonie, which is what we call our $1 coin. We're clever with the wordplay around these parts, eh. I tell you all this because GOG's Winter Sale kicked off today, and I've always enjoyed GOG's sales for their impressive selection of really cheap games they put up. Maybe it's perception more than reality, but if I've got five bucks and I want to squeeze as many games out of it as I can, a GOG sale is always my first destination. So with the GOG Winter Sale underway, I asked myself: What can I get for a toonie? GOG says it has 1,709 games for less than $2—and remember, that's $2 Canadian, so the list is going to be even longer if you're using US currency. That includes DLC, soundtracks, skins, and other sorts of non-game content, but it's a big pile of games too, and some good ones. Obviously your mileage will vary, but if I was recommending videogames that you can score for less than two bucks, these would be on the list: Far: Lone Sails Darkwood Freedom Fighters (worth it for the soundtrack alone, really) Battlefleet Gothic: Armada A Golden Wake The Council The Long Journey Home Escape Goat X2: The Threat This is really just a list of cheap games I like , fair enough, but there are hundreds more just like them, and the point is that if you want a new game and have a budget that's approximately 'one big bag of Doritos,' you should be able to score at least a couple here. And if you can push that allowable expenditure to a fiver, it's going to be like the gates of Heaven opening unto you. The gates of cheap videogame Heaven, anyway. GOG's Winter Sale is live now and runs until January 1, 2027. Grand Theft Auto 6 GTA 6 guide : One-stop info shop GTA 6 cars : The fastest and flashest GTA 6 unique weapons : The best to grab early Criminal profiles : GTA 6's honor system How to steal cars : All the ways to boost a ride",
+   "image": "https://cdn.mos.cms.futurecdn.net/5ksqqteshZoFah4KsLm8Vo-1920-80.jpg",
+   "ts": 1797023607.1922255,
+   "msg": 1534
+  },
+  "ced8cfa915b6": {
+   "url": "https://www.gamesradar.com/games/action-rpg/lords-of-the-fallen-2-boss-says-a-boxed-copy-pays-a-studio-about-half-of-what-a-digital-one-does-but-we-ship-the-disc-anyway/",
+   "source": "GamesRadar",
+   "title": "Lords of the Fallen 2 boss says \"a boxed copy pays a studio about half of what a digital one does\"",
+   "summary": "How generous of him",
+   "content": "null As generative AI threatens to upend the entire industry, and as exorbitant hardware prices show no signs of dropping, and as layoffs continue, some folks just want to be able to keep their games on the shelf with physical discs. It's certainly not the industry's most existential crisis, but the seemingly inevitable trend toward digital-only games does carry some concerning implications for game preservation and what it means to actually own a video game. That's why it's always important to listen carefully when a prominent game developer talks about digital versus physical releases, even though in this case it isn't easy to hear. Over on Twitter, Marek Tyminski, CEO of Lords of the Fallen 2 studio CI Games, shares his insights into the financial reality of releasing a game via the hybrid model of disc and digital compared to strictly digital. Unfortunately, he points out the unsurprising fact that digital-only releases are much easier on the wallet for developers and publishers, presumably because they eliminate physical manufacturing, production, and distribution costs. Tyminski says Lords of the Fallen 2 is getting a few retail editions: \"Physical: Standard Edition only. Disc in the box,\" with pre-orders opening \"store by store,\" and of course, the digital variant, which will include \"Standard, Deluxe, and Ultimate\" versions. \"No Collector's Edition at launch,\" he adds. \"Maybe something we look at later next year.\" \"The reality,\" he says, is that \"a boxed copy pays a studio about half of what a digital one does,\" and, \"An industry living mostly on physical sales could not fund today's games.\" Regardless, \"We ship the disc anyway,\" Tyminski says. Lords of the Fallen II editions:Physical: Standard Edition only. Disc in the box. Retail pre-orders are opening store by store. Not everywhere yet, more shortly.Digital: Standard, Deluxe and Ultimate.No Collector's Edition at launch. Maybe something we look at later next year.The reality: a boxed copy pays a studio about half of what a digital one does. An industry living mostly on physical sales could not fund today's games. We ship the disc anyway. December 11, 2026 Lords of the Fallen 2 had a big showing at this year's Game Awards , revealing an April 29, 2027 release date alongside a wickedly gruesome, but nonetheless stunning, gameplay trailer highlighting the Soulslike's aggressive combat, grapple mechanics, and brutal executions. As a known Soulslike hater , I'm not sure it's enough to convince me to pay money for one, but the fact that CI Games is continuing with physical releases despite the financial headwinds is certainly a point in its favor. Lords of the Fallen 2 lead says \"we're not FromSoftware\" as fans make Dark Souls comparisons: \"Love them but we're making our own thing\"",
+   "image": "https://cdn.mos.cms.futurecdn.net/tGYEmBPtYwPiW5J7rGY7rQ-1920-80.jpg",
+   "ts": 1797023608.8045812,
+   "msg": 1535
+  },
+  "b6edc0f02b18": {
+   "url": "https://www.pcgamer.com/games/the-6-biggest-no-shows-of-the-game-awards/",
+   "source": "PC Gamer",
+   "title": "The 6 biggest no-shows of The Game Awards",
+   "summary": "Somehow Gabe didn't ride a superyacht through the back wall of the theater to announce Half-Life 3.",
+   "content": "null The Game Awards have come and gone and once again felt completely overstuffed with announcements and reveals . The Witcher 4 starring Lady Gaga ! The biggest Armored Core game ever! A new BioShock game! An old BioShock game ! A new Ken Levine game I guess we're supposed to pretend isn't also a new BioShock game ! Keanu Reeves was there, The Simpsons were there, and The Weeknd had his own reaction cam. Who could ask for more? Me. I could. And I'm about to. Forget everything that was at the show, what about all the stuff that wasn't at the show? Here are six of the biggest omissions from The Game Awards 2026. Let's try to do better next year, huh? Half-Life 3 remains unconfirmed (Image credit: Valve) I didn't sense as much Half-Life 3 hopium leading up to The Game Awards this year as we've seen in the past, which on the plus side means there's a need for far less copium the morning after. But yet again, the lights did not dim, the raspy voice of G-Man was not heard saying \"Rise and shine,\" and Gabe Newell did not ride a superyacht through the back wall of the theater to announce Half-Life 3. There was a tiny bit of a reason to think something might be up: an unlisted version of Valve's The Orange Box got its first update in 13 years on Steam the day before the show. Alas, like mysterious SteamDB-tracked updates always seems to prove, it wasn't a portent of things to come. No G-Man, No Gabe, and no HL3. It would have been really funny if Gabe had gone on stage and announced Deadlock, but nope. Not even that. The Force wasn't with Star Wars Jedi 3 (Image credit: Respawn Entertainment) With so many Star Wars projects in the works, there were expectations that multiple Star Wars games would receive announcements last night, like EA's Star Wars Jedi 3 and Arcanaut Studios' Fate of the Old Republic (which was teased at last year's show). But only one Star Wars jam actually showed up, the KOTOR remake—which actually leaked ahead of the show . And despite Jason Schreier's prediction that we'd see \" one other big game announcement \" from Electronic Arts at The Game Awards, not only did Jedi 3 not get announced, EA didn't announce anything at all. Maybe some plans changed at the last minute? A new Kingdom Come didn't come (Image credit: Warhorse Studios) Kingdom Come: Deliverance 2 only arrived in 2025, so we weren't expecting a launch date for KCD 3 or anything. But we know a new Kingdom Come game is in the works—confirmed by Warhorse Studios back in May—so a teaser for the next chapter of Henry's adventure wouldn't be out of the question, even if the game itself is still a while off. Heck, there's been a Kingdom Come movie in the works for years, too, but we didn't get a trailer for that last night either. Henry fans are gonna have to wait a bit longer. Blade stays in the dark (Image credit: Arkane) On December 2, we reported on rumors that Microsoft secured a buyer for Arkane , nabbing the studio at least enough breathing room to finish its videogame adaptation of Marvel's Blade. At the time of writing, the identity of the studio's buyer and its fate under that management have not been officially confirmed. Eight days wouldn't have been enough time to secure a fresh TGA slot from a full stop, but what if plans for a Blade showing had already been in motion before the acquisition? The Game Awards would have been the perfect venue to reintroduce Blade and Arkane, now under new management. The next time we might hear something: Microsoft typically has a year opener digital showcase in January, and it may want to handle such an announcement on its own terms. I'm rooting for Arkane and Blade, but it's been a long time since we've heard any new details. God willing, it finally releases sometime in 2027. 2028 or beyond, though? I would really start to worry about how things are going on this project, beyond the immense external pressures we already know about. No GTA 6 PC date announcement (Image credit: Rockstar Games) There wasn't any ",
+   "image": "https://cdn.mos.cms.futurecdn.net/kLNkWd5GCVDL2dcwnXzeSP-1920-80.jpg",
+   "ts": 1797023610.4895606,
+   "msg": 1536
+  },
+  "77bfb614e26a": {
+   "url": "https://insider-gaming.com/ali-a-fortnite-infinite-token-scam-taken-down-epic/",
+   "source": "Insider Gaming",
+   "title": "Ali-A’s Infinite Token ‘Scam’ Video Taken Down by Fortnite’s Devs",
+   "summary": "Epic Games seems to have ordered Ali-A to take down a recent post attempting to 'scam' Fortnite players with an Infinite Token claim. The post Ali-A’s Infinite Token ‘Scam’ Video Taken Down by Fortnite’s Devs appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1797023612.2714546,
+   "msg": 1537
+  },
+  "ee192afd8df9": {
+   "url": "https://www.gamesradar.com/games/roguelike/slay-the-spire-2s-new-class-was-also-the-worst-class-but-it-might-be-the-best-class-after-the-biggest-buffs-i-think-weve-ever-seen/",
+   "source": "GamesRadar",
+   "title": "Slay the Spire 2's new class was also the worst class, but it might be the best class now",
+   "summary": "The last Slay the Spire 2 patch of the year is a Fool mega buff",
+   "content": "null Developer Mega Crit has released the last planned Slay the Spire 2 patch of 2026, and it's so weighted toward buffs for the new Fool class that we've practically gotten a new class all over again. The Fool launched in a clunky yet overpowered state , with a few absurd cards carrying the class despite a card pool filled with duds. Mega Crit was quick to nerf the bazillion damage combos and one-card problem solvers, but the pendulum ended up swinging too far. After the previous balance pass, the Fool was comfortably regarded as the worst class in the game by many players, especially in the new and demanding Dread mode difficulty which harshly punishes inconsistency. Following this update, the Fool could well shoot straight to the top, or at least the upper echelons. With 21 buffs, three reworks, and one nerf that amounts to exactly one base damage to a single attack, the Fool is living large. A few standouts from the full patch notes : Dislike You now makes your next shot deal 50% (75% upgraded) more damage to an enemy. This debuff is no longer limited to the current turn, making it easy to set up huge hits. Ki Verse, which doubles the effects of one Wah or Cho melody card (or two), now also persists across turns, letting you store those bonus block or draw effects. The same goes for Show Off, a skill that grants aim. It now gains a permanent aim increase when your next shot kills an enemy, not if an enemy dies this turn. It also gains more aim from this effect. Cho Chorus now costs two energy (and grants less block to compensate), making it much more playable with other melody or block cards. Locked In, which can pull a shot card out of your deck, now costs zero energy at base and can be upgraded to lose exhaust. Steady Cadence now consumes melodies and lets you draw cards for each, and at zero cost, this makes it a powerful draw tool as well as a way to re-trigger melody effects in the same turn, even with exhaust (which goes away when upgraded). (Image credit: Mega Crit) The Fool had problems with consistency more than anything – hitting the few boss-killing power cards and then drawing your combo pieces at the right time. So, changes that make it easier to assemble those combos across multiple turns are a godsend. Combined with small but numerous damage and block buffs, The Fool ought to feel much better, even if it doesn't have the easy 'deal 400 damage for one energy' spikes that it did on day one. The rest of the patch notes are mostly bug fixes, performance optimizations, modding updates (like expanded read-only access), and minor production details. Necrobinder did receive a few small but meaningful buffs of its own, though: Fear is now a skill and applies more vulnerable, and Death March is a zero-cost attack with slightly lower base damage. Sow, the AoE attack card, was also increased to two energy but given more damage to offset this. As we head into the holiday break, we have six proper classes in Slay the Spire 2, which feels good. As Slay the Spire 2's new character dominates, Mega Crit admits that they need to be \"tested and polished up quite a bit more\" before they escape the roguelike's beta branch",
+   "image": "https://cdn.mos.cms.futurecdn.net/dbwXY4rU5fcyhE375gAEY9-1920-80.jpg",
+   "ts": 1797023629.177843,
+   "msg": 1538
+  },
+  "52ca5fee4d4c": {
+   "url": "https://insider-gaming.com/dplus-kia-and-jd-gaming-top-pmgc-and-pgc-standings-after-day-1/",
+   "source": "Insider Gaming",
+   "title": "Dplus KIA and JD Gaming Top PMGC and PGC Standings After Day 1",
+   "summary": "Insider Gaming has the full rundown of Day 1 results at the PUBG Mobile Global Championship and PGC Grand Finals in Istanbul, Türkiye. The post Dplus KIA and JD Gaming Top PMGC and PGC Standings After Day 1 appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1797023630.9315374,
+   "msg": 1539
+  },
+  "a067b363a496": {
+   "url": "https://www.pcgamer.com/games/action/sea-of-sorrow-sends-silksong-back-up-the-steam-charts-with-over-250-000-concurrent-patch-day-players/",
+   "source": "PC Gamer",
+   "title": "Sea of Sorrow sends Silksong back up the Steam charts with over 250,000 concurrent patch day players",
+   "summary": "The only thing better than bugs is bugs at sea—especially when they're free.",
+   "content": "null The blistering pace of our media information ecosystem has a way of making games from as recent as last year feel like distant history. But if Hollow Knight: Silksong has already slid into your rearview, Team Cherry's here to bring you back into your bygone bug era. The studio just released Sea of Sorrow, a free update sending Hornet on a nautical adventure across the Pharloom tides. And from the looks of it, there was no shortage of players waiting for an excuse to dive back in. According to SteamDB, there were over 250,000 Steam users playing Silksong shortly after the Sea of Sorrow update went live. (Image credit: SteamDB) That's nearly half of Silksong's launch day peak player count of 587,000, returning the game to a top 10 seat in Steam's Most Played ranking over a year after its release. According to Team Cherry's description, Sea of Sorrow is a hefty addition, adding \"a new crest, new tools, new quests, new friends, new foes, and new secrets,\" and even more. And we all know that piratical theming counts extra, so that makes it double hefty. I think the math is pretty clear. As you might expect, the posters who long ago succumbed to terminal Silksanity have been celebrating the update by flooding the Silksong subreddit with a tidal wave of shitposting. Mostly they seem invested in cyberbullying a particular seabug. We all rejoice in our own ways, I suppose. I knew I had to make this when I saw him from r/Silksong Sean Martin, our guidewriter extraordinaire, has already been dutifully digging into the update and presenting his findings in an easily digestible format. If you plan on jumping in yourself and need to know how to start Sea of Sorrow , we've got the guide for you—and plenty more besides for all your Silksong needs. Give the bugs my regards. How to start Sea of Sorrow : Set sail Groll Egg locations : Collect the clutch Squib Jig locations : Gather ye bugs How to reach Gamorga : Really set sail",
+   "image": "https://cdn.mos.cms.futurecdn.net/inSHUPok7bizf6z55GfDGW-1920-80.jpg",
+   "ts": 1797023632.528706,
+   "msg": 1540
+  },
+  "33d02980f4f6": {
+   "url": "https://www.polygon.com/palworld-free-weekend-steam-december-2026/",
+   "source": "Polygon",
+   "title": "Brilliant 'Pokémon With Guns' Game Is Completely Free to Play for a Limited Time",
+   "summary": "Palworld is free to play on Steam this weekend. Here’s how to claim it, what the game is about, and how your save carries over.",
+   "content": "Imagine catching a cuddly monster, putting it to work on your assembly line, and then handing it a rocket launcher when raiders show up. That's the pitch for Palworld , Pocketpair's chaotic mix of creature collecting, base building, and survival, and it's free to play on Steam this weekend . The free weekend gives anyone who hasn't tried the game a chance to jump in ahead of its next major update releasing next week.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/07/panthalus.JPG",
+   "ts": 1797023634.1462781,
+   "msg": 1541
+  },
+  "0b66b75fe4b2": {
+   "url": "https://insider-gaming.com/vejrgang-deducted-all-points-in-fc-pro-open-27-group-stages/",
+   "source": "Insider Gaming",
+   "title": "Vejrgang Deducted All Points in FC Pro Open 27 Group Stages",
+   "summary": "EA Sports has deducted all of Vejrgang's points from the first round of the FC Pro Open Group Stages for violating official rules The post Vejrgang Deducted All Points in FC Pro Open 27 Group Stages appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1797023635.912904,
+   "msg": 1542
   }
  },
- "updated_at": "2026-12-11T20:06:52Z"
+ "updated_at": "2026-12-11T21:17:51Z"
 }
