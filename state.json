@@ -1,16 +1,6 @@
 {
  "telegram_offset": 990434163,
  "seen": {
-  "4518576c6ee8": 1795798228.3978431,
-  "6ffafc2ef935": 1795798228.3978431,
-  "bc1035f93ea1": 1795798228.3978431,
-  "684310f7c31b": 1795798271.6603034,
-  "488d6b01e9d1": 1795798273.3277404,
-  "b76290a7b131": 1795798273.3279269,
-  "7d4018a1d348": 1795798274.9218502,
-  "f031ac9e4cf9": 1795798274.9219205,
-  "20c5c0ef355e": 1795798276.557667,
-  "fa7684762364": 1795798278.147809,
   "620b0884d5d5": 1795801593.5806646,
   "98ef1fd1bc60": 1795801807.3461459,
   "ba3bbab9637a": 1795801807.3461752,
@@ -1853,54 +1843,28 @@
   "1a62258cbaf2": 1797004805.796742,
   "cc1b9d59d08e": 1797004817.9128592,
   "5b9b93f6a234": 1797004819.7781744,
-  "7f9521056eb7": 1797004823.9094384
+  "7f9521056eb7": 1797004823.9094384,
+  "987faf69a202": 1797009328.048913,
+  "a556aeb2126e": 1797009328.048913,
+  "8de6d648327d": 1797009328.048913,
+  "b0f84ec0665a": 1797009328.048913,
+  "052ad03040de": 1797009368.0685828,
+  "f7a91e91ec78": 1797009369.8817327,
+  "e69bebac4277": 1797009371.6545482,
+  "e0b913620ca6": 1797009373.4241385,
+  "ecd17a92682d": 1797009373.4242032,
+  "144a45cfa4a0": 1797009375.4392753,
+  "97d06e206c54": 1797009375.4393451,
+  "ec1759568ed8": 1797009377.3709624,
+  "a3afaa675912": 1797009409.0792782,
+  "b317252176e3": 1797009409.0793066,
+  "ba74989fbcd0": 1797009409.0793147,
+  "077da62608d1": 1797009414.6181064,
+  "a35a567fecb5": 1797009419.855211,
+  "1ccd15da1039": 1797009421.6042192,
+  "27d15d71a166": 1797009423.3534052
  },
  "sent": [
-  {
-   "id": "684310f7c31b",
-   "ts": 1795798272.1275566,
-   "source": "IGN",
-   "title": "PS5 Hit Ghost of Yotei Drops to an All-Time Low In PlayStation’s Black Friday Sale",
-   "game": "Ghost of Yotei",
-   "event": "ghost of yotei ps5 black friday discount",
-   "msg": 687
-  },
-  {
-   "id": "b76290a7b131",
-   "ts": 1795798273.7217312,
-   "source": "IGN",
-   "title": "I Tried to Get Six Stars in GTA 6 With Just One Bullet and Broke the Game",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 six stars one bullet experiment",
-   "msg": 688
-  },
-  {
-   "id": "f031ac9e4cf9",
-   "ts": 1795798275.3575525,
-   "source": "VGC",
-   "title": "Fanatical is celebrating Black Friday with 20 flash deals for one day only, offering up to 96% off",
-   "game": "",
-   "event": "fanatical black friday sale flash deals",
-   "msg": 689
-  },
-  {
-   "id": "20c5c0ef355e",
-   "ts": 1795798276.9477026,
-   "source": "Polygon",
-   "title": "All Randy's wish list car locations in GTA 6",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 randy wish list car locations guide",
-   "msg": 690
-  },
-  {
-   "id": "fa7684762364",
-   "ts": 1795798278.5595455,
-   "source": "Eurogamer",
-   "title": "Don't expect a GTA set outside the USA anytime soon, as Rockstar has \"not had a lot of conversations over doing it anywhere else\"",
-   "game": "Grand Theft Auto",
-   "event": "rockstar no future gta set outside usa",
-   "msg": 691
-  },
   {
    "id": "ba3bbab9637a",
    "ts": 1795801808.0405738,
@@ -8668,99 +8632,90 @@
    "game": "The Witcher 4",
    "event": "the witcher 4 lady gaga reveal response",
    "msg": 1505
+  },
+  {
+   "id": "052ad03040de",
+   "ts": 1797009368.6815908,
+   "source": "Gematsu",
+   "title": "Honkai: Star Rail version 4.8 update ‘Traveler from the Film Reel’ launches December 23",
+   "game": "Honkai: Star Rail",
+   "event": "honkai star rail version 4 8 release date announced",
+   "msg": 1506
+  },
+  {
+   "id": "f7a91e91ec78",
+   "ts": 1797009370.45444,
+   "source": "Gematsu",
+   "title": "Wuthering Waves version 4.0 update ‘Embers of the Everbright’ launches December 22",
+   "game": "Wuthering Waves",
+   "event": "wuthering waves version 4 0 release date announced",
+   "msg": 1507
+  },
+  {
+   "id": "e69bebac4277",
+   "ts": 1797009372.2240329,
+   "source": "GamesRadar",
+   "title": "Final Fantasy 7 Revelation file size even bigger than Square Enix warned, calling for some 250 GB",
+   "game": "Final Fantasy VII Revelation",
+   "event": "final fantasy 7 revelation file size is 250 gb",
+   "msg": 1508
+  },
+  {
+   "id": "ecd17a92682d",
+   "ts": 1797009374.2391496,
+   "source": "Insider Gaming",
+   "title": "Developers Confirm The Witcher 4 Trailer Was Made In-Game",
+   "game": "The Witcher 4",
+   "event": "the witcher 4 trailer confirmed rendered in game",
+   "msg": 1509
+  },
+  {
+   "id": "97d06e206c54",
+   "ts": 1797009376.170877,
+   "source": "PC Gamer",
+   "title": "I grew up with Spyro, and I'm actually glad the new game'll be trying something new",
+   "game": "Spyro: A Realm Beyond",
+   "event": "spyro a realm beyond opinion on new direction",
+   "msg": 1510
+  },
+  {
+   "id": "ba74989fbcd0",
+   "ts": 1797009413.4180012,
+   "source": "Insider Gaming",
+   "title": "League of Legends Crowned Best Esport at Game Awards 2026",
+   "game": "League of Legends",
+   "event": "league of legends wins best esports game tga",
+   "msg": 1511
+  },
+  {
+   "id": "077da62608d1",
+   "ts": 1797009418.6550615,
+   "source": "GamesRadar",
+   "title": "Actually, GTA 6 did beat Clair Obscur: Expedition 33's Game Awards record, just not in 1 night",
+   "game": "Grand Theft Auto VI",
+   "event": "gta 6 beats expedition 33 award record",
+   "msg": 1512
+  },
+  {
+   "id": "a35a567fecb5",
+   "ts": 1797009420.404053,
+   "source": "GamesRadar",
+   "title": "Looks like The Game Awards' finale plans were messed up by Xbox leaking Star Wars: Knights of the Old Republic Remake",
+   "game": "Star Wars: Knights of the Old Republic Remake",
+   "event": "tga finale disrupted by xbox kotor leak",
+   "msg": 1513
+  },
+  {
+   "id": "1ccd15da1039",
+   "ts": 1797009422.15326,
+   "source": "PC Gamer",
+   "title": "All Silksong Groll Egg locations: How to complete Egg Gathering",
+   "game": "Hollow Knight: Silksong",
+   "event": "hollow knight silksong groll egg location guide",
+   "msg": 1514
   }
  ],
  "pending": {
-  "534c10a6a052": {
-   "url": "https://www.gamesradar.com/games/action-rpg/path-of-exile-2s-1-0-patch-notes-are-over-35-000-words-long-introducing-the-last-2-acts-in-the-story-couch-co-op-and-more-for-the-action-rpg/",
-   "source": "GamesRadar",
-   "title": "Path of Exile 2 1.0 patch notes are over 35,000 words long, introducing the last 2 acts and more",
-   "summary": "Change is afoot for the Diablo-like",
-   "content": "<p>Anthony is an Irish entertainment and games journalist, now based in Glasgow. He previously served as Senior Anime Writer at Dexerto and News Editor at The Digital Fix, on top of providing work for Variety, IGN, Den of Geek, PC Gamer, and many more. Besides Studio Ghibli, horror movies, and The Muppets, he enjoys action-RPGs, heavy metal, and pro-wrestling. He interviewed Animal once, not that he won’t stop going on about it or anything.</p> Charlie and the Chocolate Factory by Roald Dahl, the famous children's book, is 30,644 words long. The patch notes for the Path of Exile 2 1.0 update are longer, offering a large number of changes for players to sift through. Over 35,000 words worth, in fact. Yes, really - Grinding Gear Games has published a novella's worth of a changelog for Path of Exile 2's full launch. Given this is an action-RPG to rival the Diablo series, would you expect anything less? The early access league is now finished, for obvious reasons. All characters created in this period can still be used, though. The last two acts of the main narrative have been added. \"Return to an Oriath ravaged by countless disasters, make your way through the horrors that await and put an end to the Twilight Order and the Beast once and for all!\" read the notes. You have 24 new areas to explore across these acts, and 18 new bosses and over 20 new Champion encounters. Almost more impressive, to me at least, is the amount of fresh item types, at over 120. That's a lot of fresh inventory! Interludes are gone; the existing ones have been shuffled around through the game. More mechanical changes include now having to spend mana on Totems, better support for changing between a controller and your mouse and keyboard in-game, and the death recap option. This lets you see exactly how you last died and provides info on how you might be able to improve in future. Very handy. There's now couch co-op as well, if you have separate Path of Exile 2 accounts. Wonderful, honestly. Grinding Gear Games has truly gone for it for the 1.0 version, and you can check it out fully on December 11. \"Blizzard, I'm looking at you\" - Path of Exile 2 boss calls out AAA studios' lackluster game announcements, implores devs to stop trying to have a \"'one more thing' moment\"",
-   "image": "https://cdn.mos.cms.futurecdn.net/roqCkW6y6ZNKt2kL2dfpei-1920-80.jpg",
-   "ts": 1796730761.4330542,
-   "msg": 1192
-  },
-  "d63dc632be02": {
-   "url": "https://insider-gaming.com/gta-6-update-today-features-rockstar-game/",
-   "source": "Insider Gaming",
-   "title": "New GTA 6 Update Today Features Several Key Mission and Autosave Fixes",
-   "summary": "Rockstar Games has published a fresh GTA 6 update, pulling more optimizations and improvements into the game a week after the last one. The post New GTA 6 Update Today Features Several Key Mission and Autosave Fixes appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1796730765.591852,
-   "msg": 1193
-  },
-  "af2abf9bfe07": {
-   "url": "https://www.gamesradar.com/games/world-of-warcraft/world-of-warcraft-forever-patch-buffs-rogues-and-brings-various-other-class-changes-but-still-leaves-warriors-in-the-dust/",
-   "source": "GamesRadar",
-   "title": "WoW: Forever patch buffs Rogues and brings various other class changes – but leaves Warriors in dust",
-   "summary": "They just want a crumb of acknowledgement from Blizzard",
-   "content": "<p><br></p> World of Warcraft: Forever just got a new patch featuring a plethora of class changes – but, as fans declare, Blizzard's evidently missed the mark for some of the MMO's players. Overall, it's a hefty hotfix. You can find the accompanying World of Warcraft: Forever patch notes on Blizzard's official news page , along with a message from the developers outlining their reasoning behind the changes. \"Over the last couple of weeks, we've seen an increasing number of WoW: Forever players completing their leveling journey to 60,\" the studio's message begins – and, along this journey, fans have shared plenty of thoughts. \"We've gotten a great deal of data about how the classes are faring, in addition to feedback directly from players that lines up with the data,\" as Blizzard says. \"We've come to the conclusion that a round of class tuning is in order, to bring those that are under- and over-performing closer together.\" Hence the new WoW: Forever changes, which primarily affect Druids, Paladins, Priests, Shamans, and Rogues. The most notable tweaks – I'd say, anyway – are those targeting the Rogue. We're talking some serious buffs: \"Eviscerate damage increased by 11%. Deadly Poison damage increased by 35%. Instant Poison damage increased by 20%. Garrote damage increased by 18%. Rupture damage increased by 18%.\" There's more, too – and, yes, it's all increases, pretty much. It's a lot, and folks on forums like Reddit have certainly noticed. WoW: Forever Hotfixes - December 7, 2026 from r/classicwow As one commenter puts it, \"They love Rogues right now.\" Another adds, \"Laughs in Rogue.\" Further down, disgruntled fans call for Blizzard to \"nerf Rogue\" – not even 24 hours after the studio buffed them, amusingly enough. Sadly, though, not every class is receiving that \"love\" from Blizzard. The Warrior has, once again, been left in the dust… and players aren't too thrilled about devs forgetting the melee class this time around. One such player asks, \"Warrior changes, when?\" Another disappointedly writes, \"I wish they just mentioned Warrior just to know they know we exist at this point.\" Fans go as far as declaring that devs \"hate\" Warriors – heck, it's even drawing sympathy from fans of other classes: \"I'm sorry, Warriors.\" Thankfully, however, there's more to the hotfix than only class changes (a breath of fresh air for dampened Warriors' spirits). \"Bind-on-Pickup rewards from encounters are now restricted to players that were present when the boss was defeated,\" as per Blizzard's notes – and, yep, \"this includes the Tribute chest at the end of Dire Maul.\" There are also a couple of bug fixes and the like, but nothing else that's too major. Patches are quite frequent, though, which means we might see more soon… hopefully with Warrior adjustments in tow. BlizzCon 2028 dates confirmed as Blizzard sets the stage for more Diablo 5 and World of Warcraft news",
-   "image": "https://cdn.mos.cms.futurecdn.net/QJ7WdCAewE9Hz9wXpm9ssY-1920-80.jpg",
-   "ts": 1796730786.5288632,
-   "msg": 1194
-  },
-  "221c4ef28e98": {
-   "url": "https://www.pcgamer.com/games/world-of-warcraft/blizzard-will-need-to-reset-everyones-wow-ui-after-midnights-latest-update-which-deleted-macros-keybindings-and-more-for-some-players/",
-   "source": "PC Gamer",
-   "title": "Blizzard will need to reset everyone's WoW UI after Midnight's latest update, which deleted macros, keybindings, and more for some players",
-   "summary": "UIs will be reset to their December 1 state.",
-   "content": "<p><br></p> World of Warcraft: Midnight's retail version has had a big problem over the past week, in that keybinds, macros, and UI settings—some of which players have been enjoying for years—were randomly getting wiped clean and reset. The bug had something to do with retail's new Talebound roguelike mode, a limited-time event similar to Plunderstorm. The good news is that Blizzard's pretty sure it's fixed the problem: \"Thank you so much for your patience while we looked for a way to recover these settings,\" writes community manager Linxy on the game's forums. \"We know how much time goes into getting your settings just right, and we know what a pain it is to lose them.\" The bad news—insofar that if you made any changes after the patch—is that everyone's UI needs to be rolled back: \"While the underlying issue has been fixed, restoring the affected data requires us to roll back everyone’s keybindings, macros, Edit Mode settings, and CVars to our most recent backup taken before the Midnight: Echoes of the Worldcore update. \"This restoration will take place during a short downtime period on Wednesday, December 9 (Thursday, December 10 in EU, KR, and TW).\" As Linxy points out, players who did make changes after the update, which released December 1/2 (depending on your time zone), will need to back up their current UIs through a process that's a bit of a pain. You've gotta save a backup of your WTF folder (which stores all this info) to your PC before the hotfix, launch the game to let it re-download your recovered settings, wait for the hotfix to go live, then go to your backup, select what you actually want to replace, and copy it all back over. Granted, I think a rollback is probably fine. The amount of people who will have made major, game-altering changes to their UI in the span of a week, as opposed to folks who'd lost macros they might've built up over years of play, is teeny-tiny by comparison. But it's still frustrating that this happened in the first place. Retail WoW has been plagued by buggy patches like this since Midnight's release, marring an otherwise promising expansion with issues. And it continues to beg the question— is Blizzard simply moving too fast for its current ability to handle QA issues and bugs? If you're accidentally deleting players' UI settings, then the answer to that might genuinely be 'yes'. Best MMOs : Most massive Best strategy games : Number crunching Best open world games : Unlimited exploration Best survival games : Live craft love Best horror games : Fight or flight",
-   "image": "https://cdn.mos.cms.futurecdn.net/NMkcWYnUiW6Fr8h3UReQXR-1920-80.png",
-   "ts": 1796730788.0755737,
-   "msg": 1195
-  },
-  "778722c08aa3": {
-   "url": "https://www.eurogamer.net/kotor-remake-screenshots-star-wars-rpg-saber-aspyr",
-   "source": "Eurogamer",
-   "title": "Leaked Star Wars KOTOR remake screenshots appear ahead of rumoured Game Awards reveal",
-   "summary": "Screenshots allegedly from the Star Wars: Knights of the Old Republic remake have appeared online ahead of the game's rumoured re-reveal at The Game Awards later this week. Read more",
-   "content": "",
-   "image": "https://assetsio.gnwcdn.com/kotor-remake-trailer-revan.png?width=690&quality=85&format=jpg&auto=webp",
-   "ts": 1796734976.402705,
-   "msg": 1196
-  },
-  "718008168221": {
-   "url": "https://insider-gaming.com/nrg-to-miss-red-bull-home-ground-with-visa-issues/",
-   "source": "Insider Gaming",
-   "title": "NRG to Miss Red Bull Home Ground with Visa Issues",
-   "summary": "NRG's Valorant roster will miss Red Bull Home Ground 2026 due to Visa Issues, the North American org has revealed. The post NRG to Miss Red Bull Home Ground with Visa Issues appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1796734978.0969944,
-   "msg": 1197
-  },
-  "9d0726516a82": {
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/anime-grand-theft-auto-game-ananta-shows-off-martial-arts-combat-and-spider-man-swinging-in-new-trailer-reveals-it-will-be-a-ps5-console-exclusive-for-at-least-6-months/",
-   "source": "GamesRadar",
-   "title": "\"Anime Grand Theft Auto\" shows off martial arts combat and Spider-Man swinging in new trailer",
-   "summary": "Truly, the GTA-like we've been searching for",
-   "content": "<p>Anthony is an Irish entertainment and games journalist, now based in Glasgow. He previously served as Senior Anime Writer at Dexerto and News Editor at The Digital Fix, on top of providing work for Variety, IGN, Den of Geek, PC Gamer, and many more. Besides Studio Ghibli, horror movies, and The Muppets, he enjoys action-RPGs, heavy metal, and pro-wrestling. He interviewed Animal once, not that he won’t stop going on about it or anything.</p> If you'd prefer GTA 6 was more anime, luckily the game for you is coming out in January. Ananta is essentially Rockstar 's epic crime sandbox, but chock-full of tropes from the world of Japanese animation, including superpowers and martial arts-based combat. This one's a lot wackier than Grand Theft Auto 6. You literally play as someone whose job it is to investigate and wrangle incredible phenomena, including possessed lavatories and sound-emitting graffiti. Your playground is Nova City, where you're a captain of the anti-chaos directorate, an ironic-sounding job given the mischief you can cause. In between working in the line of duty, you can go bowling, hang out at a nightclub, or peruse in-game social media, because we all need timesinks within our timesinks. We just got a new, eight-minute trailer for the release, demonstrating many of the facets and mechanics. \"During missions, collaboration is key - you can swap between different characters to unlock new paths forward,\" writes Kun Lin, the global publishing lead for developer Naked Rain Studio, in a Sony blog . \"Outside of missions, you’re free to experience any job you want!\" Although GTA is an obvious comparison - and a fair one - Marvel's Spider-Man is another definite calling card. All the swinging about and rhythmic combat, Insomniac through and through. It looks less weighty than what Jason and Lucia get up to in Leonida, which is fair considering they're career criminals, and here you are, well, not. Pre-orders for Ananta are now open, and it'll be exclusive to PS5 for the first six months. I've always said the PlayStation 5 is for the anime fans. New GTA 6 update fixes progression blockers – but it remains to be seen if Rockstar is leaving a popular money-making exploit alone",
-   "image": "https://cdn.mos.cms.futurecdn.net/yzppMSYLiPuK9PUWbJEbrW-1920-80.jpg",
-   "ts": 1796734979.703479,
-   "msg": 1198
-  },
-  "cd310ccfc046": {
-   "url": "https://www.gematsu.com/2026/12/winning-post-dreams-announced-for-ps5-switch-2-switch-and-pc",
-   "source": "Gematsu",
-   "title": "Winning Post DREAMS announced for PS5, Switch 2, Switch, and PC",
-   "summary": "Koei Tecmo has announced horse racing simulation game Winning Post DREAMS for PlayStation 5, Switch …",
-   "content": "Koei Tecmo has announced horse racing simulation game Winning Post DREAMS for PlayStation 5, Switch … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Winning-Post-DREAMS-Ann_12-08-26.jpg",
-   "ts": 1796739599.0942001,
-   "msg": 1199
-  },
-  "4c83180ce50b": {
-   "url": "https://www.gematsu.com/2026/12/cozy-camping-simulation-game-nickelodeon-cozy-adventures-announced-for-ps5-xbox-series-switch-2-switch-and-pc",
-   "source": "Gematsu",
-   "title": "Cozy camping simulation game Nickelodeon Cozy Adventures announced for PS5, Xbox Series, Switch 2, Switch, and PC",
-   "summary": "Publisher Trailmark Games and developer Fair Play Labs have announced Nickelodeon Cozy Adventures, a cozy …",
-   "content": "Publisher Trailmark Games and developer Fair Play Labs have announced Nickelodeon Cozy Adventures, a cozy … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Nick-Cozy-Adv-Ann_12-08-26.jpg",
-   "ts": 1796739600.6368144,
-   "msg": 1200
-  },
   "260a6bd8611c": {
    "url": "https://www.eurogamer.net/persona-4-revival-switch-2-late-port-unreal",
    "source": "Eurogamer",
@@ -11670,7 +11625,97 @@
    "image": "https://cdn.mos.cms.futurecdn.net/85yjcAbidzNhCR6DyMQQMZ-1920-80.jpg",
    "ts": 1797004822.7093217,
    "msg": 1505
+  },
+  "052ad03040de": {
+   "url": "https://www.gematsu.com/2026/12/honkai-star-rail-version-4-8-update-traveler-from-the-film-reel-launches-december-23",
+   "source": "Gematsu",
+   "title": "Honkai: Star Rail version 4.8 update ‘Traveler from the Film Reel’ launches December 23",
+   "summary": "The version 4.8 update for Honkai: Star Rail, dubbed “Traveler from the Film Reel,” will …",
+   "content": "The version 4.8 update for Honkai: Star Rail, dubbed “Traveler from the Film Reel,” will … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Honkai-Star-Rail_2026_12-11-26_009.jpg",
+   "ts": 1797009368.681602,
+   "msg": 1506
+  },
+  "f7a91e91ec78": {
+   "url": "https://www.gematsu.com/2026/12/wuthering-waves-version-4-0-update-embers-of-the-everbright-launches-december-22",
+   "source": "Gematsu",
+   "title": "Wuthering Waves version 4.0 update ‘Embers of the Everbright’ launches December 22",
+   "summary": "Kuro Games will release the version 4.0 update for free-to-play open-world action RPG Wuthering Waves, …",
+   "content": "Kuro Games will release the version 4.0 update for free-to-play open-world action RPG Wuthering Waves… Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Wuthering-Waves-Update_12-11-26.jpg",
+   "ts": 1797009370.4544456,
+   "msg": 1507
+  },
+  "e69bebac4277": {
+   "url": "https://www.gamesradar.com/games/final-fantasy/final-fantasy-7-revelation-file-size-even-bigger-than-square-enix-warned-calling-for-at-least-250-gb-for-the-new-jrpg-even-more-than-gta-6/",
+   "source": "GamesRadar",
+   "title": "Final Fantasy 7 Revelation file size even bigger than Square Enix warned, calling for some 250 GB",
+   "summary": "Prepare your SSD",
+   "content": "<p><br></p> Final Fantasy 7 Revelation got a brand-new trailer during The Game Awards showcase last night, followed by a chart outlining the JRPG's hardware requirements from Square Enix – a chart that might leave you shocked. We knew the threequel would be big. Developers previously warned fans it's \"probably going to be around 200 GB of game\" – which is a lot, to say the least. The thing is, though, Final Fantasy 7 Revelation won't need 200 GB. It'll need more than that, actually… a good bit more. Square Enix reveals as much in a new post on Twitter , going over the long-awaited third part to its Final Fantasy 7 remake trilogy's hardware requirements on PC. These requirements note that players will need to have at least 250 GB of free SSD space to download Final Fantasy 7 Revelation. That's a whole 50 GB more than Square Enix said we could expect in the past, and somehow more than GTA 6 itself calls for on consoles (212 GB, so a solid 38 GB under Revelation's mind-boggling figure). Unsurprisingly, folks are in disbelief – and they're not afraid to voice said disbelief, judging by the comments. Revealing the Final Fantasy VII Revelation PC specs. https://t.co/WetZZ16o3o December 11, 2026 One disgruntled fan exclaims, \"OPTIMIZED YOUR GOD DAMN GAME! Holy fucking shit, COMPRESSION IS A LOST ART!\" Indeed, it is, anon. Indeed, it is. Long gone are the days of games asking for just a few mere spare GB. Another person adds, \"That says how many gigs?\" And, of course, further down, somebody makes the GTA 6 comparison: \"Damn, this game is about to be bigger than GTA 6.\" In file size, at least, it certainly is. I suppose it does make sense, however. The devs did declare that they don't believe \"a game will ever compare in terms of scale across three titles ever again\" – and it's not difficult to see why. Final Fantasy 7 Revelation appears to be graphically and technically impressive, too, calling for an RTX 3060 for medium visual settings and a 5070 Ti for high. So, it's not just a clean SSD you'll need if you're interested in playing. Here's hoping that, come its April 8 release date next year, Final Fantasy 7 Revelation delivers and then some – I don't want to be clearing out all my installed games (and mods, rest in peace) for nothing, after all. OG Final Fantasy 7 director wanted more drastic changes for the JRPG remake – but younger staff wanted to keep it faithful.",
+   "image": "https://cdn.mos.cms.futurecdn.net/FQ5khEHb3JStvARrDTxd8Q-1920-80.jpg",
+   "ts": 1797009372.2240365,
+   "msg": 1508
+  },
+  "ecd17a92682d": {
+   "url": "https://insider-gaming.com/developers-confirm-the-witcher-4-trailer-was-made-in-game/",
+   "source": "Insider Gaming",
+   "title": "Developers Confirm The Witcher 4 Trailer Was Made In-Game",
+   "summary": "In an interview released after The Game Awards, CD Projekt Red shared that the trailer that was displayed was made in-game. The post Developers Confirm The Witcher 4 Trailer Was Made In-Game appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1797009374.2391534,
+   "msg": 1509
+  },
+  "97d06e206c54": {
+   "url": "https://www.pcgamer.com/games/action/i-grew-up-with-spyro-and-im-actually-glad-the-new-gamell-be-trying-something-new/",
+   "source": "PC Gamer",
+   "title": "I grew up with Spyro, and I'm actually glad the new game'll be trying something new",
+   "summary": "Old designs shouldn't dragon.",
+   "content": "<p><br></p> We're getting a new Spyro game soon—not a remake, not a collectable toys game, an honest-to-Sparx, bonafide, new Spyro the Dragon game with fresh ideas and concepts. A new gameplay trailer dropped at The Game Awards and I have noticed some, uh… dissenting opinions in both the comments of the trailer itself and other fan communities . I won't laboriously quote said opinions, but the general gist is that people are upset that Spyro has a timed dodge, something that smacks a lot more of the Legend of Spyro series of games than the original trilogy. Y'know, the one where Elijah Wood voiced Spyro, for some reason. These games played more like action adventures than the normal Spyro games, which treated enemies as more of a platforming obstacle. Normal enemies that could be taken out with either your fire or your charge, metal enemies that needed to be charged, and big enemies that needed to be hit with fire instead. A perfectly-balanced triad. None of this Arkham Asylum-esque nonsense! Real gaming! And I'm not going to walk out here and say that these Legend games were good, but—come on. I grew up on the Spyro games, they were some of my first experiences with a controller, and I thoroughly enjoyed Toys for Bob's Reignited trilogy when it came out as both a trip down nostalgia lane and a reminder that this old system still holds up. So believe me, I get it. Folks want a new Spyro, not something newfangled that's gonna rock the boat. However, have we considered that a series should not be beholden to design choices that were made—and god, I am sorry for this —28 years ago? I don't think old design decisions are inherently outdated, mind. I adored World of Warcraft: Forever , for instance, because I think the classic design of old-school MMOs still holds up. But, also, I think it's totally fine for Toys for Bob to take big swings on seeing how they can expand on that old formula. As much as I think old tricks still make for a damned fine dog, this is the studio that meticulously recreated three entire videogames in that old design. And I think it's personally very exciting that they're trying to mix it up—and there's nothing to say that this new version of Spyro will be going full Elijah, either. I still saw plenty of the old Spyro in there, too, collect-a-thon platforming and all. Our boy even still charges people. It's gonna be fine. And at the very least, we should see how it pans out first before passing judgement or letting our excitement be killed by something being slightly different! Particularly in an industry that has, let's face it, been drowning in nostalgia fixes. If you wanna go back to the old days, the Reignited trilogy is right there. I, for one, wanna see what Spyro can do with the new. 2026 games : All the upcoming games Best PC games : Our all-time favorites Free PC games : Freebie fest Best FPS games : Finest gunplay Best RPGs : Grand adventures Best co-op games : Better together",
+   "image": "https://cdn.mos.cms.futurecdn.net/ULY3NxAQpGoPKYYmeH4wfA-1920-80.png",
+   "ts": 1797009376.1708806,
+   "msg": 1510
+  },
+  "ba74989fbcd0": {
+   "url": "https://insider-gaming.com/league-of-legends-best-esports-game-awards-2026/",
+   "source": "Insider Gaming",
+   "title": "League of Legends Crowned Best Esport at Game Awards 2026",
+   "summary": "Riot Games' MOBA League of Legends was named Best Esports Game of the Year for the sixth time at The Game Awards 2026 The post League of Legends Crowned Best Esport at Game Awards 2026 appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1797009413.418005,
+   "msg": 1511
+  },
+  "077da62608d1": {
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/actually-gta-6-did-beat-clair-obscur-expedition-33s-game-awards-record-it-just-didnt-do-it-all-in-1-night/",
+   "source": "GamesRadar",
+   "title": "Actually, GTA 6 did beat Clair Obscur: Expedition 33's Game Awards record, just not in 1 night",
+   "summary": "Rockstar had two statues going in",
+   "content": "<p>Anthony is an Irish entertainment and games journalist, now based in Glasgow. He previously served as Senior Anime Writer at Dexerto and News Editor at The Digital Fix, on top of providing work for Variety, IGN, Den of Geek, PC Gamer, and many more. Besides Studio Ghibli, horror movies, and The Muppets, he enjoys action-RPGs, heavy metal, and pro-wrestling. He interviewed Animal once, not that he won’t stop going on about it or anything.</p> The undisputed favorite going into last night's The Game Awards was GTA 6 . Rockstar 's blockbuster follow-up managed the most nominations of any game in the show, at nine, and it swept almost all of them, coming home with eight. That still places it second to Clair Obscur: Expedition 33 's huge sweep from last year, but technically, Jason and Lucia actually have more statues overall. The simple fact is Grand Theft Auto 6 was always going to come up to short against Clair Obscur on the night simply because it was eligible for less categories. In this case, Best Debut Indie Game was the dividing line, an award completely closed off to Rockstar's behemoth of a sequel. Thus, while the crime sandbox took home the awards for almost all the categories it got a nod in, it couldn't ever surpass the nine that Sandfall Interactive managed. However, it mustn't be forgotten that GTA 6 already had two The Game Awards wins under its belt thanks to the Most Anticipated Game category. Over a decade of gradual buzz surrounding the mysterious new entry in the iconic series had generated quite a lot of excitement among players. GTA 6 got the Most Anticipated nod for 2024 and 2025, placing the overall amount at – you counted right – ten. Finally, a big victory for those rowdy upstarts at Rockstar. The company's really needed a win, what with all that money it's made over the last decade thanks to GTA 5, Red Dead Redemption 2, and now GTA 6. In all seriousness, it's interesting to keep track of these stats to see what they say about the preferences of the awarding bodies. The Game Awards has a penchant for big sweeps in recent years – Baldur's Gate 3 enjoyed another in 2023 . And sometimes those sweeps line up with the wider zeitgeist in a predictable manner, such as now, where the biggest game is now the most awarded. Personally, I prefer to give the edge here to Clair Obscur, because nine wins in one night for a new studio was just momentous. What can I say, I like seeing the underdog prevail. GTA 6 fans furious as The Game Awards casually spoil one of Rockstar's final missions with no warning: \"I genuinely can't believe they did that.\"",
+   "image": "https://cdn.mos.cms.futurecdn.net/CG3GQCJ9xpUCooLVxwVPSo-1920-80.jpg",
+   "ts": 1797009418.6550653,
+   "msg": 1512
+  },
+  "a35a567fecb5": {
+   "url": "https://www.gamesradar.com/games/rpg/looks-like-the-game-awards-finale-plans-were-messed-up-by-xbox-leaking-star-wars-knights-of-the-old-republic-remake-trailer/",
+   "source": "GamesRadar",
+   "title": "Looks like The Game Awards' finale plans were messed up by Xbox leaking Star Wars: Knights of the Old Republic Remake",
+   "summary": "Ace Attorney fans stay winning though",
+   "content": "null It looks like the Star Wars: Knights of the Old Republic remake was originally set to close the show at The Game Awards before it leaked, according to a now-deleted post. The Microsoft Store launched a page for the remake of the classic BioWare RPG in the early hours of yesterday, ahead of The Game Awards 2026 . Naturally, everyone realised that the troubled remake was set for a big re-reveal that night, and given that the trailer itself also made its way onto the web thanks to the Xbox storefront , the cat was well and truly out of the bag. As the night went on, the trailer was nowhere to be seen, before it finally arrived as the penultimate showcase of the night, with Jennifer Hale introducing Dragon Age's Alix Wilton Regan and Clair Obscur: Expedition 33's Ben Starr as the voices for the previously silent protagonist . The final announcement of the show on the other hand was Capcom's Ace Attorney: Next Chapter, bringing back the iconic adventure game series after 10 years. And while this was a show-closing event for the real ones out there, it certainly doesn't fit the traditional Keighley-show-closer mold. That's not to mention that the previous two years of The Game Awards have featured a trailer for a Capcom series revival – Okami and Mega Man – before something else closes the show. As far as actual evidence goes, users on ResetEra noticed a now-deleted tweet from The Game Awards account, which reads, \"Let's turn the clock back two decades for our FINAL announcement of the night. Check out Star Wars: Knights of the Old Republic,\" with the presumably-scheduled tweet going out before being deleted. That being said, Okami 2 and Mega Man Dual Override were way better announcements than the games that followed them, and with Star Wars being leaked, it probably would've been a bit of a limp ending. And really, there's not many fanbases as passionate as the Ace Attorney one out there, they deserve a big win. After a year of non-stop hits for Capcom, the publisher went home empty-handed at The Game Awards despite 13 nominations between Resident Evil Requiem, Pragmata, and more.",
+   "image": "https://cdn.mos.cms.futurecdn.net/ry9g4hLozatCaKLQmBYK5n-1920-80.jpg",
+   "ts": 1797009420.4040992,
+   "msg": 1513
+  },
+  "1ccd15da1039": {
+   "url": "https://www.pcgamer.com/games/action/silksong-groll-egg-locations-egg-gathering/",
+   "source": "PC Gamer",
+   "title": "All Silksong Groll Egg locations: How to complete Egg Gathering",
+   "summary": "Finish this request on the Pharloom Bay wish wall.",
+   "content": "null One of the first wishes you'll encounter after you start Silksong's Sea of Sorrow DLC is the Egg Gathering quest in Pharloom Bay. There are six eggs to gather in the Groll-infested area above the bay, which you can easily reach via the platforms just to the left of the town. Here are the six egg locations, though since there are two eggs in one spot, there are only five places to find overall. It's currently unclear whether you can reach Sea of Sorrow before you have all the movement abilities, but you'll need them here. I've also placed these in the most optimal order. First Groll Egg location (Image credit: Team Cherry) Just to the right on the ledge with two Groll enemies, as you come up into the cliff area above the town. These guys will call for support if you don't kill them quickly. Second Groll Egg location (Image credit: Team Cherry) Continue climbing up the area and then head right across some platforms to find a big Groll on a nest with some rosaries in front of it. This one always turned abyssal for me in Act 3 so be careful if you're at that point. Third Groll Egg location (Image credit: Team Cherry) In the top upper left corner of the area, not even marked on the map for some reason. Hug the left hand wall and keep jumping up it to reach this little cave with a squid enemy. Fourth Groll Egg location (Image credit: Team Cherry) From the previous egg, head right across the platforms to where you can drop down onto a tiny spike-bottomed platform with a single Groll guarding it. Fifth and sixth Groll Egg location (Image credit: Team Cherry) This nest contains the final two eggs. Head right as far as you can go on the upper platforms, then jump right over to the broken pillar and wall jump up to find a little cave nest on the left side with a big Groll. It's quite a tight area, so be ready to kill it quickly. Deposit all the Groll Eggs back at the wish wall in Pharloom Bay to get a heavy rosary necklace. Silksong guide : Home of all our bug-battling tips Silksong flea locations : Gather the lost fleas Silksong simple key locations : Where to use it Silksong Hokers location : Support the Seamstress Hunter's March bench : Yes there is one",
+   "image": "https://cdn.mos.cms.futurecdn.net/PoQ9McwWSvEpsirxXedNuR-1920-80.png",
+   "ts": 1797009422.1532633,
+   "msg": 1514
   }
  },
- "updated_at": "2026-12-11T16:04:29Z"
+ "updated_at": "2026-12-11T17:20:57Z"
 }
