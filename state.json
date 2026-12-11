@@ -1,26 +1,6 @@
 {
  "telegram_offset": 990434163,
  "seen": {
-  "eaafd3ea1c9d": 1795790694.2301364,
-  "162325a40f4c": 1795790702.0700169,
-  "92c0501f5b7a": 1795790703.74229,
-  "e47142d7fc82": 1795790703.742383,
-  "b7b063e696eb": 1795794189.7321818,
-  "da7a52bd2edd": 1795794189.7321818,
-  "cbbb3bec7c96": 1795794189.7321818,
-  "f1d808364c0d": 1795794189.7321818,
-  "c73756746d47": 1795794270.741218,
-  "2d7ff776f070": 1795794272.279812,
-  "80ec11885065": 1795794273.837143,
-  "098ca97dc6f0": 1795794273.8372474,
-  "215b6d9817ec": 1795794273.8372598,
-  "41c3c5aec90b": 1795794275.3605223,
-  "97faffc4a458": 1795794276.9269927,
-  "c8aa4b504432": 1795794278.4540558,
-  "1b79c91f5669": 1795794344.8040006,
-  "426c288e969a": 1795794344.8040304,
-  "ad543304b8b0": 1795794344.8040357,
-  "273d7dc9ef5f": 1795794344.804039,
   "4518576c6ee8": 1795798228.3978431,
   "6ffafc2ef935": 1795798228.3978431,
   "bc1035f93ea1": 1795798228.3978431,
@@ -1855,81 +1835,27 @@
   "1bc71ead3ebd": 1796999048.782636,
   "af570c143b56": 1796999095.7192273,
   "bdaef940811e": 1796999095.7192564,
-  "17870af9f69f": 1796999095.7192624
+  "17870af9f69f": 1796999095.7192624,
+  "ee5c9751fcc1": 1797004591.2861927,
+  "9cf7e62e8f75": 1797004591.2861927,
+  "039a297ae1ab": 1797004749.8003461,
+  "089d501cf2e9": 1797004751.481031,
+  "eddcdeb8eadb": 1797004753.1776242,
+  "c980ae616198": 1797004755.9346333,
+  "7b90db933237": 1797004758.4533296,
+  "d1c5bcaf5c7e": 1797004761.2549179,
+  "3ceda760b9ed": 1797004761.2549946,
+  "a9cad77cf82b": 1797004762.853046,
+  "cec885ae58ac": 1797004802.5482023,
+  "a31e1fff60c4": 1797004804.166086,
+  "97be891b7bde": 1797004804.166485,
+  "02083ee0b2d1": 1797004805.7966466,
+  "1a62258cbaf2": 1797004805.796742,
+  "cc1b9d59d08e": 1797004817.9128592,
+  "5b9b93f6a234": 1797004819.7781744,
+  "7f9521056eb7": 1797004823.9094384
  },
  "sent": [
-  {
-   "id": "162325a40f4c",
-   "ts": 1795790702.54217,
-   "source": "Gematsu",
-   "title": "The Streamer’s Alt Account Labyrinth launches January 29, 2027 for PC, later for Switch",
-   "game": "The Streamer’s Alt Account Labyrinth",
-   "event": "the streamers alt account labyrinth release date announced",
-   "msg": 679
-  },
-  {
-   "id": "c73756746d47",
-   "ts": 1795794271.0796504,
-   "source": "IGN",
-   "title": "BioWare Fans Hit Out at EA for Selling New Dragon Age Merch After Killing the Studio",
-   "game": "Dragon Age",
-   "event": "bioware fans criticise ea dragon age merch",
-   "msg": 680
-  },
-  {
-   "id": "2d7ff776f070",
-   "ts": 1795794272.6370325,
-   "source": "IGN",
-   "title": "Hollow Knight: Silksong Cherry Time! Special Presentation Reveals Expansion Release Date",
-   "game": "Hollow Knight: Silksong",
-   "event": "hollow knight silksong expansion release date revealed",
-   "msg": 681
-  },
-  {
-   "id": "215b6d9817ec",
-   "ts": 1795794274.1603444,
-   "source": "IGN",
-   "title": "On Top of Everything Else, GTA 6 Is a Solid Stealth Sandbox",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 stealth sandbox gameplay details",
-   "msg": 682
-  },
-  {
-   "id": "41c3c5aec90b",
-   "ts": 1795794275.7268884,
-   "source": "Gematsu",
-   "title": "Team Cherry Presents and Rohan Fraser announce mystery puzzle adventure game Blokkan: Secret of the Walking City for PC",
-   "game": "Blokkan: Secret of the Walking City",
-   "event": "blokkan secret of the walking city announced",
-   "msg": 683
-  },
-  {
-   "id": "97faffc4a458",
-   "ts": 1795794277.2539103,
-   "source": "Gematsu",
-   "title": "Team Cherry Presents and Studio Stobie announce moody platform adventure game Radio Rain for PC",
-   "game": "Radio Rain",
-   "event": "radio rain announced for pc",
-   "msg": 684
-  },
-  {
-   "id": "c8aa4b504432",
-   "ts": 1795794278.774363,
-   "source": "Gematsu",
-   "title": "Team Cherry Presents and Makoto Koji announce plant mystery adventure game The Botanist and the Translator for PC",
-   "game": "The Botanist and the Translator",
-   "event": "the botanist and the translator announced for pc",
-   "msg": 685
-  },
-  {
-   "id": "273d7dc9ef5f",
-   "ts": 1795794385.8835742,
-   "source": "Polygon",
-   "title": "The Witcher 3 Remastered’s Mod Library Just Got a Massive Update",
-   "game": "The Witcher 3: Wild Hunt",
-   "event": "the witcher 3 mod library update",
-   "msg": 686
-  },
   {
    "id": "684310f7c31b",
    "ts": 1795798272.1275566,
@@ -8634,129 +8560,117 @@
    "game": "Injustice 3",
    "event": "injustice 3 roster details",
    "msg": 1493
+  },
+  {
+   "id": "039a297ae1ab",
+   "ts": 1797004750.2808478,
+   "source": "IGN",
+   "title": "CD Projekt Red on Making The Witcher 4’s Ciri Distinct From Geralt: ‘She Has the Capacity to Sometimes Be a Little Bit Cruel’",
+   "game": "The Witcher 4",
+   "event": "cd projekt red details ciri in witcher 4",
+   "msg": 1494
+  },
+  {
+   "id": "089d501cf2e9",
+   "ts": 1797004751.9774907,
+   "source": "IGN",
+   "title": "Fans React to Persona 6 Character Tease and Debate Whether We Saw the Velvet Room",
+   "game": "Persona 6",
+   "event": "persona 6 teaser fan reactions velvet room",
+   "msg": 1495
+  },
+  {
+   "id": "eddcdeb8eadb",
+   "ts": 1797004754.7345293,
+   "source": "IGN",
+   "title": "Where Is The Witcher 4 Set? Everything We Know About the Map and World",
+   "game": "The Witcher 4",
+   "event": "the witcher 4 map and setting details",
+   "msg": 1496
+  },
+  {
+   "id": "c980ae616198",
+   "ts": 1797004757.2532027,
+   "source": "IGN",
+   "title": "Armored Core: Prisoner’s Vigil – Everything FromSoftware Told Us About Its Biggest Mech Game Yet, Including New Lore, Weapons, and Co-Op Multiplayer",
+   "game": "Armored Core: Prisoner’s Vigil",
+   "event": "armored core prisoners vigil details and interview",
+   "msg": 1497
+  },
+  {
+   "id": "7b90db933237",
+   "ts": 1797004760.0547996,
+   "source": "IGN",
+   "title": "Every Difference and Similarity We Spotted in Star Wars: Knights of the Old Remake So Far",
+   "game": "Star Wars: Knights of the Old Republic Remake",
+   "event": "kotor remake differences and similarities breakdown",
+   "msg": 1498
+  },
+  {
+   "id": "3ceda760b9ed",
+   "ts": 1797004761.6529167,
+   "source": "Polygon",
+   "title": "Honkai Star Rail version 4.8 livestream codes",
+   "game": "Honkai: Star Rail",
+   "event": "honkai star rail version 4 8 livestream codes",
+   "msg": 1499
+  },
+  {
+   "id": "a9cad77cf82b",
+   "ts": 1797004763.2720554,
+   "source": "IGN",
+   "title": "The Witcher 4’s Game Director on a GTA 5 to GTA 6-Style Generation Leap: ‘For Sure the Scale, the Fidelity’",
+   "game": "The Witcher 4",
+   "event": "witcher 4 director promises generational leap",
+   "msg": 1500
+  },
+  {
+   "id": "cec885ae58ac",
+   "ts": 1797004802.9659903,
+   "source": "GamesRadar",
+   "title": "Spyro: A Realm Beyond pre-orders are live, with 10 exclusive skins up for grabs",
+   "game": "Spyro: A Realm Beyond",
+   "event": "spyro a realm beyond pre-orders live",
+   "msg": 1501
+  },
+  {
+   "id": "97be891b7bde",
+   "ts": 1797004804.5965307,
+   "source": "Polygon",
+   "title": "Denshattack! team teases no Denshattack! 2...",
+   "game": "Denshattack!",
+   "event": "denshattack dev working on something big",
+   "msg": 1502
+  },
+  {
+   "id": "1a62258cbaf2",
+   "ts": 1797004816.7127678,
+   "source": "VGC",
+   "title": "Fanatical’s Winter Sale has started, including big discounts on the entire Ace Attorney series",
+   "game": "",
+   "event": "fanatical winter sale ace attorney discounts",
+   "msg": 1503
+  },
+  {
+   "id": "cc1b9d59d08e",
+   "ts": 1797004818.5780444,
+   "source": "Insider Gaming",
+   "title": "New Details on The Lord of the Rings: Legolas Revealed",
+   "game": "The Lord of the Rings: Legolas",
+   "event": "the lord of the rings legolas new details revealed",
+   "msg": 1504
+  },
+  {
+   "id": "5b9b93f6a234",
+   "ts": 1797004822.7093163,
+   "source": "GamesRadar",
+   "title": "CD Projekt Red responds to fan request from 6 years ago with The Witcher 4's Lady Gaga reveal",
+   "game": "The Witcher 4",
+   "event": "the witcher 4 lady gaga reveal response",
+   "msg": 1505
   }
  ],
  "pending": {
-  "06104f994844": {
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/rockstar-wanted-gta-6-to-feel-timeless-tonally-which-is-why-it-passed-on-6-7-memes-in-favor-of-classics-from-the-60s-and-70s/",
-   "source": "GamesRadar",
-   "title": "Rockstar wanted GTA 6 to feel \"timeless, tonally,\" which is why it passed on \"'6-7' memes\"",
-   "summary": "\"The trickiest stuff to play with is the most modern stuff that may age poorly, but Michael Mann? Always.\"",
-   "content": "null GTA 6 feels like a deliberately current, topical video game from its unparalleled photorealism to its examination of modern-day life in coastal Florida, but in terms of its in-game references and inspirations, Rockstar was careful not to draw from any sources that might not stand the test of time. Thank goodness for that, I say. I'm loving GTA 6, but if I stumbled across a reference to Skibidi Toilet, Taylor Swift's marriage to Travis Kelce, or anything with the -maxxing suffix, I'd probably put it down and never pick it back up again. GTA games have a certain pedigree to them, and although they're never afraid to tackle current issues, they tend to stick to ones that actually have lasting cultural influence. That is very much by design, according to Rockstar North co-studio head Rob Nelson. \"Classic is classic, and like the satire, we didn’t want to focus too hard on right now, on what might be forgotten in six months,\" he tells Slate . \"We didn’t want to do ‘6-7’ memes, for example. We chose to be careful, but hopefully consistent, timeless, tonally. \"We looked at The Getaway. Peckinpah was inspirational, obviously Bonnie and Clyde. Lots from the ’60s and ’70s. The trickiest stuff to play with is the most modern stuff that may age poorly, but Michael Mann? Always.\" One of the great things about a new GTA game is the way it reflects a very specific time in US culture. GTA 6 will always feel distinctly 2026, a time when you're more likely to huff vape clouds than plug-in air fresheners, when citizens are on edge about hyper-surveillance via Flock-style traffic cameras, and when everything you say and do could be captured by a stray influencer's mobile phone. At the same time, we're always living at the blossoms of roots laid down by our forebearers, and it's lovely that Rockstar would rather pay tribute to those roots than passing dalliances like, oh god , that damn 6-7 nonsense... Am I officially old? \"We don't consider ourselves to be the masters of anything\": GTA 6's Rob Nelson on building lived-in open worlds",
-   "image": "https://cdn.mos.cms.futurecdn.net/9fst5TAM4PncQmLQFGsT7Y-1920-80.jpg",
-   "ts": 1796695688.3428867,
-   "msg": 1180
-  },
-  "6ea3e8fcb563": {
-   "url": "https://insider-gaming.com/arkheron-shutting-down-bonfire-studios-closes/",
-   "source": "Insider Gaming",
-   "title": "Arkheron Shuts Down December 31 as Bonfire Studios Closes",
-   "summary": "Rob Pardo says Bonfire Studios will close after funding ran out, and Arkheron servers shut down on December 31. Refunds are planned. The post Arkheron Shuts Down December 31 as Bonfire Studios Closes appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1796695690.1688604,
-   "msg": 1181
-  },
-  "a7a0c1f463cb": {
-   "url": "https://www.gematsu.com/2026/12/time-loop-rpg-rewinding-cadence-first-loop-closed-beta-test-sign-ups-now-available",
-   "source": "Gematsu",
-   "title": "Time-loop RPG Rewinding Cadence ‘First Loop Closed Beta Test’ sign-ups now available",
-   "summary": "Sign-ups for the “First Loop Closed Beta Test” for Rewinding Cadence, a “time-loop RPG where …",
-   "content": "Sign-ups for the “First Loop Closed Beta Test” for Rewinding Cadence, a “time-loop RPG where … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Rewinding-Cadence-PV_12-07-26.jpg",
-   "ts": 1796699068.8748085,
-   "msg": 1182
-  },
-  "11840b94164f": {
-   "url": "https://www.gematsu.com/2026/12/ananta-game-overview-trailer-ps5-pre-orders-now-available",
-   "source": "Gematsu",
-   "title": "ANANTA ‘Game Overview’ trailer, PS5 pre-orders now available",
-   "summary": "Publisher NetEase Games and developer Naked Rain have released an eight-minute overview trailer for free-to-play …",
-   "content": "Publisher NetEase Games and developer Naked Rain have released an eight-minute overview trailer for free-to-play … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/ANANTA-PS5-Pre-Order_12-07-26.jpg",
-   "ts": 1796699070.63939,
-   "msg": 1183
-  },
-  "6bef66cf2f56": {
-   "url": "https://www.gematsu.com/2026/12/playstation-portal-system-update-now-available-adds-cloud-streaming-for-child-accounts-redesigned-quick-menu-and-more",
-   "source": "Gematsu",
-   "title": "PlayStation Portal system update now available, adds cloud streaming for child accounts, redesigned quick menu, and more",
-   "summary": "Sony Interactive Entertainment have released a new system software update for PlayStation Portal, which adds …",
-   "content": "Sony Interactive Entertainment have released a new system software update for PlayStation Portal, which adds … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/PS-Portal_12-07-26.jpg",
-   "ts": 1796702980.7887974,
-   "msg": 1184
-  },
-  "8ab5bc07565a": {
-   "url": "https://www.gematsu.com/2026/12/onimusha-way-of-the-sword-sales-top-two-million",
-   "source": "Gematsu",
-   "title": "Onimusha: Way of the Sword sales top two million",
-   "summary": "Total sales for swordplay action game Onimusha: Way of the Sword have surpassed two million …",
-   "content": "Total sales for swordplay action game Onimusha: Way of the Sword have surpassed two million … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Onimusha-WotS_12-07-26.jpg",
-   "ts": 1796702982.3082435,
-   "msg": 1185
-  },
-  "88b35cb14ddb": {
-   "url": "https://www.gematsu.com/2026/12/back-4-blood-2-closed-beta-test-appears-on-steamdb",
-   "source": "Gematsu",
-   "title": "Back 4 Blood 2 Closed Beta Test appears on SteamDB",
-   "summary": "A SteamDB page for a “Back 4 Blood 2 Closed Beta Test” has been registered. …",
-   "content": "A SteamDB page for a “Back 4 Blood 2 Closed Beta Test” has been registered. Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/B4B2-CBT-Listing_12-08-26.jpg",
-   "ts": 1796710757.573736,
-   "msg": 1186
-  },
-  "064a7474b1c1": {
-   "url": "https://www.gematsu.com/2026/12/lenin-street-geek-shop-launches-january-22-2027",
-   "source": "Gematsu",
-   "title": "Lenin Street Geek Shop launches January 22, 2027",
-   "summary": "Geek store shopkeeper simulation game Lenin Street Geek Shop, formerly known as Snow Town Geek …",
-   "content": "Geek store shopkeeper simulation game Lenin Street Geek Shop, formerly known as Snow Town Geek … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Lenin-Street-Geek-Shop_12-08-26.jpg",
-   "ts": 1796724256.6069746,
-   "msg": 1187
-  },
-  "e35ccec516ad": {
-   "url": "https://www.eurogamer.net/portal-2-co-op-disabled-source-engine-hacking-rce-exploit",
-   "source": "Eurogamer",
-   "title": "Portal 2 co-op has been disabled in new update, and people seem to think it's because of a dangerous new hack",
-   "summary": "Valve has disabled Portal 2 's Find a Partner Online, the game's online co-op feature. Co-op was disabled in a small patch released Monday, though Valve didn't say why the feature was removed. Read more",
-   "content": "",
-   "image": "https://assetsio.gnwcdn.com/portal-2-header_CfZGr99.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "ts": 1796724258.354715,
-   "msg": 1188
-  },
-  "123eaf69a866": {
-   "url": "https://insider-gaming.com/vct-outlines-new-valorant-championship-points-structure/",
-   "source": "Insider Gaming",
-   "title": "VCT Outlines New Valorant Championship Points Structure",
-   "summary": "The Valorant Champions Tour (VCT) has unveiled the Valorant Championship Points structure for the VCT 2027 season. The post VCT Outlines New Valorant Championship Points Structure appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1796727349.1873055,
-   "msg": 1189
-  },
-  "859edde398af": {
-   "url": "https://insider-gaming.com/arc-raiders-update-adds-pve-minor-mention/",
-   "source": "Insider Gaming",
-   "title": "ARC Raiders Update 2.9.0 Adds PvE Content with Minor Mention",
-   "summary": "ARC Raiders has finally received a PvE map condition in the latest update, but it's an afterthought at best from Embark Studios. The post ARC Raiders Update 2.9.0 Adds PvE Content with Minor Mention appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1796727352.6079888,
-   "msg": 1190
-  },
-  "a5df28c9c1e2": {
-   "url": "https://www.polygon.com/fortnite-infinite-ai-backlash-epic-games-response/",
-   "source": "Polygon",
-   "title": "Epic Games Boss Shuts Down Talk of Halting AI Use After Fortnite Infinite Backlash",
-   "summary": "Fan backlash following the launch of Fortnite Infinite was not enough to dissuade Epic Games from stopping its use of AI.",
-   "content": "Fortnite Infinite began this Saturday, marking a new chapter in Fortnite history. The new season began after the final Treasure Hours, the Drake concert, and the Out of Time event. It was a busy and exciting day in Fortnite — so much so that the Battle Royale was able to reach an all-time peak of nearly 20 million concurrent players.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/fortnite-battle-pass.jpeg",
-   "ts": 1796730759.9183073,
-   "msg": 1191
-  },
   "534c10a6a052": {
    "url": "https://www.gamesradar.com/games/action-rpg/path-of-exile-2s-1-0-patch-notes-are-over-35-000-words-long-introducing-the-last-2-acts-in-the-story-couch-co-op-and-more-for-the-action-rpg/",
    "source": "GamesRadar",
@@ -11636,7 +11550,127 @@
    "image": null,
    "ts": 1796999049.215788,
    "msg": 1493
+  },
+  "039a297ae1ab": {
+   "url": "https://www.ign.com/articles/the-witcher-4-narrative-director-interview-evolving-ciri-lady-gaga",
+   "source": "IGN",
+   "title": "CD Projekt Red on Making The Witcher 4’s Ciri Distinct From Geralt: ‘She Has the Capacity to Sometimes Be a Little Bit Cruel’",
+   "summary": "We've learned a lot about how The Witcher 4 is handling choice and consequence, building Ciri as a true lead, and why Lady Gaga's role is so important to the game.",
+   "content": "CD Projekt Red is without a doubt a titan in the RPG space. That's due in large part to the stories it tells, ascending to great heights with The Witcher 3: Wild Hunt in 2015 and then building upon Cyberpunk 2077 post-release with the brilliant Phantom Liberty. So, there's naturally a lot of expectation for The Witcher 4, which is due out sometime in 2028, and the story it will tell. But even this far off from launch, there's already a ton to dig into, and details on how this story can evolve the greater Witcher universe. Hot off of a new cinematic trailer shown during The Game Awards 2026, I spoke with narrative director Philipp Weber about how he's leading a new Witcher story – elevating Ciri as the main protagonist and balancing Geralt's presence, treating the lore and books as gospel, making choice and consequence more impactful, and creating side quests that also matter to the main story. Additionally, we talked about the creation of Aurelia, the new character played by the legendary Lady Gaga, and how she embodies exactly what the team wanted for the role and story, as well as the importance of intentionally using celebrity star power. We have CD Projekt Red's next game covered from every angle, so be sure to check out our stories on the new characters in The Witcher 4 , how Geralt's voice actor took to doing performance capture for the first time, and a beloved character from The Witcher 2 returning . And don't forget, we still have The Witcher 3: Songs of the Past expansion coming in 2027. Below, you can read my interview, which has been edited for clarity and readability. IGN: I want to talk a little bit about building a story around Ciri. Of course, Geralt's an icon, but Ciri's also a very important part of The Witcher's universe. Now that she is the main protagonist, tell me about what's different about building a Witcher story around her. Philipp Weber: I would say Ciri's a pretty complicated character, specifically because she has such a rich backstory. There's so much to take from both from the books of Andrzej Sapkowski and also The Witcher 3 where she was a second playable protagonist. For us, it was really interesting to say, \"Okay, if she's our new protagonist, how does that story even start? That story of her becoming a Witcher?\" Because there's so much to her. She was once trained to be a sorceress. She was a lady of space and time, a chosen one, hunted by the Wild Hunt, all of these different things. How do we bring that to a story that's emotional and grounded? I would say that was a pretty big challenge, but I'm pretty proud of what we're doing now. IGN: One of the key things about Ciri is that I feel like she has a wider range of emotions whereas Geralt's very stoic and very sure of himself. That's going to be something new for a main protagonist in The Witcher games. Can you speak to how Ciri is through all these trials and tribulations? PW: That's very interesting for us because our games are about choice and consequence. And if you know Ciri's character, also as an example from the books, she has the capacity to sometimes be a little bit cruel or more emotional than Geralt. Sometimes being hotheaded and really getting into a [tough] situation, maybe sometimes even too fast. For us, it's very nice to then sometimes give the player certain additional choices where maybe Geralt may have held back a bit because he's cool, stoic. With Ciri, we allow you to sometimes just really go for it, which is quite fun. IGN: Do you feel like that opens more avenues for storytelling, now that you're working with her? PW: I wouldn't say more avenues because I think with Geralt, we could do many, many different things. Instead, I would say, like, different kinds of avenues. We really had to find out what her tone was because we didn't want her to be completely removed from Geralt because she is Geralt's daughter, she's a Witcher, she learned a lot from him. So, there will be certain similarities with Geralt. As an examp",
+   "image": "https://assets-prd.ignimgs.com/2026/12/11/the-witcher-4-ciri-1796986236753.jpg",
+   "ts": 1797004750.2808576,
+   "msg": 1494
+  },
+  "089d501cf2e9": {
+   "url": "https://www.ign.com/articles/ans-react-to-the-persona-6-tease-velvet-room",
+   "source": "IGN",
+   "title": "Fans React to Persona 6 Character Tease and Debate Whether We Saw the Velvet Room",
+   "summary": "Persona 6 got a character tease at The Game Awards. It wasn’t much, but we got a PNG tease of the protagonist, who fans lovingly call “John Persona,” and some heavy guitar riffs for a sense of the tone and music, but little beyond that.",
+   "content": "Persona 6 got a character tease at The Game Awards. It wasn’t much, but we got a PNG tease of the protagonist, who fans lovingly call “John Persona,” and some heavy guitar riffs for a sense of the tone and music, but little beyond that. It does seem like the camera takes us walking through the halls of an asylum of some kind though. Perhaps the Velvet Room — a liminal space between dream and reality, mind and matter — will be somewhere a little more fitting than a jail this time. So, what are fans saying about the tease? First off, they love the riffs. “That f***ing music. I wish they’d show more dammit,” said one Reddit user . “I love the music. Heavy riffs!” said another . One Reddit poster gave a full analysis: “It seems the music theme is gonna be that mix between symphonic metal with that opening riff, and maybe other metal subgenres if we could pray for some melodeath. The riff at the end is like closest comparison i got right now is kinda maybe mary jane by megadeth but the distortion feels a lot like what slayer has in their guitar tones.” Fans are also dissecting the hallway, with some claiming it looks like a hospital and others saying it could be a morgue. That fits with my asylum take, so some kind of sterile medical setting seems to be the consensus. That would fit with the themes of a Persona game quite nicely, as the crew perform spiritual surgeries on broken people. 30 years of Persona… and more 💚 First, solve the mystery of the Midnight Channel in Persona 4 Revival, releasing February 18th, 2027! Pre-order now: https://t.co/Zlk5fizBWX Next? Persona 6. https://t.co/mUEZ4HAS20 — Official ATLUS West (@Atlus_West) December 11, 2026 As for the “John Persona” stuff, that’s because of the protagonist’s weird bowlcut. There’s no split there — people don’t like his hair. “I cannot fully express how much I hate the protagonist's hairstyle lmfao,” said one poster . “Wow, not loving that haircut. But hey, I'm still really looking forward to the game and looking forward to finding out who those shadows are going to be,” said another . Most people like his green eyes, at least. If you want to know more about the series, check out our interview with P-Studio Head Kazuhisa Wada about the past, present and future of Persona . We also have an article pulling together everything we know about Persona 6. Persona 6 will be available on Xbox Series X|S, Xbox on PC, PlayStation 5, Steam and Nintendo Switch 2. It will be available day one with Xbox Game Pass and PC Game Pass and will be part of Xbox Play Anywhere. No release window just yet.",
+   "image": "https://assets-prd.ignimgs.com/2026/12/11/persona-6-character-tease-2-1796995369738.png",
+   "ts": 1797004751.9774969,
+   "msg": 1495
+  },
+  "eddcdeb8eadb": {
+   "url": "https://www.ign.com/articles/where-is-the-witcher-4-set-everything-we-know-about-the-map-and-world",
+   "source": "IGN",
+   "title": "Where Is The Witcher 4 Set? Everything We Know About the Map and World",
+   "summary": "Everything you need to know about Cintra and Kovir, the two hub worlds we'll be exploring in The Witcher 4.",
+   "content": "Much has already been said about the fact that CD Projekt Red is giving us a new protagonist for its second Witcher saga. But stepping into Ciri’s boots will not be the only change in The Witcher 4 – this next chapter is taking us to places we have never visited before in the video games. The Witcher 4 will feature at least two hub locations: Cintra and Kovir. The former is an incredibly important part of Ciri’s backstory, while the latter is where we’ll find the impressive, multi-layered Lan Exeter; the city that promises to be this game’s Novigrad. Geralt’s adventures took place almost entirely within what is known as the Four Kingdoms (the central region of the wider Northern Kingdoms), comprising Kaedwen, Temeria, Redania, and Aedirn. Key locations such as Vizima, Flotsam, and Velen reside in Temeria, while Novigrad is one of Redania’s major cities. The Witcher 4’s two new regions flank the northern and southern borders of the Four Kingdoms; Cintra lies across the river to the south of Temeria, while Kovir is the most northern territory of The Continent, located beyond the furthest reaches of Redania. The vast distance between these two hubs means the sort of geography, architecture, and societies we’ll see in each will not just be very different to what we saw in the original trilogy, but very distinct from each other – Cintra’s more idyllic southern weather is in direct contrast to the harsh, snowy conditions of Kovir. But those differences are just the start. While we don’t yet know the size of The Witcher 4’s map or the many elements that will make it up, our interview with CD Projekt Red’s developers ahead of the debut of the game’s latest trailer at The Game Awards has shed a little light on what we can expect. The Kingdom of Cintra “Cintra will be one of the hubs in the game,” explains Kajetan Kapuściński, The Witcher 4’s cinematic director. “I'm really happy that we are able to show Cintra [in the new trailer] because it’s important for our new protagonist. That's her homeland.” Fans of Andrzej Sapkowski’s original Witcher novels will know that Ciri is from Cintra. Not just from Cintra: she’s heir to its throne. Ciri is the granddaughter of Queen Calanthe, who ruled Cintra during its most powerful era. “But due to Nilfgaard invading the country, she had to flee, and that triggered this whole story that we know,” says Kapuściński. All that happened when Ciri was a child. During her early 20s and the events of The Witcher 3, you can help her somewhat realise that destiny by having her take up her father’s mantle of Emperor of Nilfgaard at the end of The Witcher 3, therefore technically putting her in charge of Cintra. But that’s one of several endings to that game, and considering Ciri has taken the path of a witcher in this new saga, we can probably assume that she’s no ruler. But Cintra is more than just Ciri’s homeland. Located just north west of Blood and Wine’s Toussaint region, Cintra is a small-ish kingdom dotted with many castles, small towns (one is literally called Smallton). It is flanked by mountains to the east and the Yaruga river to the north. On its banks, where the river meets the North Sea, lies its largest city, also known as Cintra. The City of Cintra In the far distant past, this waterside area of the world was home to a dwarven society. Over a thousand years ago, it became the elven city of Xin'trea – the humans that would eventually claim the region for themselves (sort of) kept the name. In short, Cintra has changed hands often, and occasionally that transition has been bloody. Those who have read the Witcher novels will be more than familiar with Nilfgaard’s invasion and the city’s demise, but it looks like another harsh era is about to befall the city: in the new trailer we see the city’s streets on fire as Iorveth, a fan-favourite character from The Witcher 2, stares into the camera. We do get a glimpse of Cintra in a more healthy spot, though, as Ciri sails towards its harbour. And it seem",
+   "image": "https://assets-prd.ignimgs.com/2026/12/11/the-witcher-4-cintra-wide-1796991006727.jpg",
+   "ts": 1797004754.7345479,
+   "msg": 1496
+  },
+  "c980ae616198": {
+   "url": "https://www.ign.com/articles/armored-core-prisoners-vigil-fromsoftware-interview-lore-co-op-weapons",
+   "source": "IGN",
+   "title": "Armored Core: Prisoner’s Vigil – Everything FromSoftware Told Us About Its Biggest Mech Game Yet, Including New Lore, Weapons, and Co-Op Multiplayer",
+   "summary": "An interview with Producer Yasunori Ogura and Director Masaru Yamamura on the upcoming Armored Core: Prisoner's Vigil, covering details surrounding co-op play, its new setting, and how its shaping up to be the biggest Armored Core yet.",
+   "content": "At The Game Awards 2026, Bandai Namco announced Armored Core: Prisoner's Vigil , a brand new mainline entry in the storied mech battling franchise. It's releasing next year, which conveniently coincides with the 30th anniversary of the series. The announcement came with a CG trailer that establishes a brand new setting, and a press release offered some extra details, including the return of cooperative play in the form of a new \"Remote Wingman System.\" But apart from that, details right now are sparse. Fortunately, we were able to talk with returning producer Yasunori Ogura, and returning director Masaru Yamamura, to get some more details regarding the game's story, mechanics, and exactly how cooperative play is going to work this time around. Here's everything we learned about Armored Core: Prisoner's Vigil. A Walled Off Nation Engaged in Civil War Armored Core: Prisoner's Vigil takes place in an all new world with a character driven narrative centered around the unique setting of an enclosed nation, sealed away from the rest of the world with thick iron walls, with various factions all vying for control over an artificial sun that enables their very existence. It's a varied and layered nation, with slums populated by the lower strata citizens that sprawls out to the more high rise estates, populated by government officials and high ranking class. There's also dense, artificial woodland areas and dynamic farmlands, which is where the agriculture of the world is produced by the working class. According to Yamamura, this world also provided From Software with more opportunity to push the Armored Core mechs to their limits in terms of verticality and the three-dimensional action that the series is known for. Then there's the subtitle of the game, \"Prisoner's Vigil.\" In Yamamura's own words, \"Hopefully, from an outsider's perspective, the word 'Vigil' can imply both the act of staying awake and keeping watch while others sleep, as well as having the nuance of a long night devoted to prayer. We wanted the title to evoke this sense that we're in this enclosed world, which is almost like a prison in itself.\" Building on Fires of Rubicon Back when it was released in 2023, Armored Core 6: Fires of Rubicon was the first new mainline Armored Core game in 11 years. As such, there was a lot of work done to modernize its combat, customization options, and make it more approachable for newcomers to the series. Prisoner's Vigil is looking to build on that foundation, but also address some of the areas in which Yamamura and his team felt they could have done more. One of those areas is the manual targeting system. \"In AC6, we introduced target assist as a means for players to come to grips with the new systems and controls, but we didn't spend a lot of time on the manual aiming side and the hard target lock system,\" said Yamamura. \"So this time we've spent more time concentrating on those players who want a more manual freeform aiming system, and we've made adjustments there so that they can aim in the direction they want while still being able to move freely in all directions.\" This time we've spent more time concentrating on those players who want a more manual freeform aiming system. In addition to that, Prisoner's Vigil will also add a radar system in the lower right portion of the screen in an effort to help players improve their situational and enemy awareness. These are just a few of the examples of the areas that FromSoftware is looking to touch up with this new entry. How Co-op Will Work One of the big new features of Prisoner's Vigil is the addition of what's called a \"Remote Wingman System,\" which is a fancy of way of saying that co-op is back in Armored Core. The way it works this time around is that a host player will be able to essentially \"hire\" another player to join them in a mission. The guest player does not make any progress on their own save, but they are able to bring in their own customized mech to aid the host player. ",
+   "image": "https://assets-prd.ignimgs.com/2026/12/11/acpv-cgi-shot-05-1796968664707.png",
+   "ts": 1797004757.2532103,
+   "msg": 1497
+  },
+  "7b90db933237": {
+   "url": "https://www.ign.com/articles/every-difference-and-similarity-we-spotted-in-star-wars-knights-of-the-old-remake-so-far",
+   "source": "IGN",
+   "title": "Every Difference and Similarity We Spotted in Star Wars: Knights of the Old Remake So Far",
+   "summary": "Star Wars: Knights of the Old Republic Remake aims to faithfully recreate the original game, but judging from the first proper trailer, there are some huge differences.",
+   "content": "The Star Wars: Knights of the Old Republic Remake took to the stage at The Game Awards last night, giving us a new trailer after five years of silence. This trailer was much bigger than the teaser we got before, and actually recreated several shots from the original release. However, there are plenty of differences to glean over as well, as the KOTOR Remake aims to tell the same story, while expanding on it and adding new details. Here are all the similarities and differences we've spotted in the KOTOR Remake so far. The Original Voice Cast Is (Mostly) Back To start off on a similarity, we hear Carth and Bastila speak in the trailer. If their voices sound familiar, that's because they're once again being played by their original actors, Raphael Sbarge and Jennifer Hale. However, these are not lines being reused from the original game. This means that we have entirely new voice work, delivered by the same actors. Developer Saber Interactive has since confirmed that all of the companions will be voiced by their original actors (with the exception of John Cygan, who played Canderous Ordo, as he passed away in 2017). With this in mind, we can confirm the following cast members: Jennifer Hale - Bastila Shan (in the trailer) Raphael Sbarge - Carth Onasi (in the trailer) Kristoffer Tabori - HK-47 (in the trailer) Kevin Michael Richardson - Jolee Bindo Courtenay Taylor - Juhani Catherine Taber - Mission Vao It remains unclear if other major characters are voiced by the same actor. So far, the devs have only confirmed that this is the case for the companions. The Player Character Isn't a Silent Protagonist Anymore — And This Changes Everything In the original, the player character never spoke a word. That meant that all of the conversations were structured around this, with our companions doing all the talking and responding to whatever we had selected to say. As you can expect, that meant there were long pauses during key moments in the game, as we read out our options and chose what to say. With that gone, presumably replaced by something more Mass Effect-y, the flow of our conversations with companions is going to completely change. That's not even touching on the romances, which can now support fully voice acted cutscenes. The player character will be voiced by Ben Starr and Alix Wilton Regan. The Force Is Much More Free True, you could unlock Force abilties to use in combat in the original. But given that the combat was real-time with pause, it was much more RPG-like, rather than the free flowing Force powers we could play around with in other Star Wars media. Now, it looks like this classic RPG combat has been scrapped in favour of something more action focussed. I say that because we get a brief look at the player character using the Force to drag someone across the streets of Tatooine. We can't say for certain, but this did look like it could be real gameplay. If so, that might suggest that we have much more freedom with how we use the Force and lightsaber abilities against others. The KOTOR Remake Isn't Afraid To Completely Change Iconic Cutscenes From the very first frame of Darth Malak in the trailer, it's immediately apparent that this is not exactly a 1:1 recreation of KOTOR, nor its cutscenes. While the framing is pretty faithful, we can quickly see that developer Saber Interactive is using the advancements in tech since the original to add much more detail. That includes adding space battles into cutscenes that were only ever previously implied, or seen briefly. We can even see that a key moment with the player character and the Jedi council has been completely remade, with the Jedi temple built up from scratch to look much more in line with how we see them in the shows and films. Everything also has a more cinematic flair to it, with new camera angles rather than the camera just going between whoever is speaking as it did in the original. Also, the training montage that shows the player character learning the Jedi ways ",
+   "image": "https://assets-prd.ignimgs.com/2026/12/11/ss-75ab42b83d6b8d47cfc703d89c5124ae79affb7f-1920x1080-1796997777007.jpg",
+   "ts": 1797004760.0548086,
+   "msg": 1498
+  },
+  "3ceda760b9ed": {
+   "url": "https://www.polygon.com/honkai-star-rail-version-4-8-livestream-codes-redeem/",
+   "source": "Polygon",
+   "title": "Honkai Star Rail version 4.8 livestream codes",
+   "summary": "Redeem these three codes from the Honkai: Star Rail 4.8 livestream to get a handful of Stellar Jade.",
+   "content": "Honkai: Star Rail just wrapped up its version 4.8 livestream teasing what's to come in the next update, which launches the evening of Dec. 22 . Alongside new characters and events, Hoyoverse uses the stream to distribute codes that reward free Stellar Jade and other upgrade materials.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/7.png",
+   "ts": 1797004761.6529222,
+   "msg": 1499
+  },
+  "a9cad77cf82b": {
+   "url": "https://www.ign.com/articles/the-witcher-4s-game-director-on-a-gta-5-to-gta-6-style-generation-leap-for-sure-the-scale-the-fidelity",
+   "source": "IGN",
+   "title": "The Witcher 4’s Game Director on a GTA 5 to GTA 6-Style Generation Leap: ‘For Sure the Scale, the Fidelity’",
+   "summary": "The Witcher 4's game director discusses the GTA 5 to GTA 6-like generational leap between Wild Hunt and Ciri's upcoming adventure.",
+   "content": "The latest trailer for The Witcher 4, revealed at The Game Awards 2026 , is stunning to say the least. Pre-rendered in Unreal Engine 5, the game’s assets and animations were used to create the cinematic, and so it’s a glimpse at just how impressively detailed CD Projekt Red’s next RPG is. What’s clear is that it’s a huge leap beyond The Witcher 3, which launched 11 years ago. By the time The Witcher 4 arrives in 2028, it will have been 13 years – the exact same duration between GTA 5 and GTA 6. And so it makes sense that CDPR joint-CEO Michał Nowakowski recently told the company’s investors that \"We believe there's going to be a comparable leap between The Witcher 3 and The Witcher 4” when quizzed on the generation leap between Rockstar’s games. That quote was made public the day before I met with The Witcher 4’s game director, Sebastian Kalemba, to discuss the new trailer. And so I couldn’t not ask him for his own take: will this be a similar kind of generational leap? “Oh, for sure the scale, for sure the fidelity,” he confirmed. “For example, performance capture allows us to bring even more emotions to the screen, even more compelling moments. Just referring to the Orlando Tech demo [that was showcased at Unreal Fest in 2025], that actually was on PS5 in 60 fps. This is the scale and the look. The detailed world – this is something that we want to evolve a lot, by scale and by fidelity, for sure. “And when it comes to gameplay, it's something that definitely we want to push a lot,” he added. I asked Kalemba what kind of gameplay advancements the team is looking at. We’d previously discussed back in 2024 the importance of player choice , not just in dialogue but in all forms of the RPG experience, but I was interested to know what topics had come up during the subsequent two years of development. “ The way we're working on The Witcher 4 is like a combination of everything we've learned through the development of The Witcher 3, its expansions, and obviously Cyberpunk,” he explained. “In Cyberpunk, we pushed a lot the way we create cities, for example, and how we approach encounter design, level design. So when we look at that, we actually combine all these lessons and want to actually make them even better in The Witcher 4.” Our conversation covered more than just technology: our visit to CD Projekt Red also saw us talk about Geralt’s role in the trailer , the strange magical storms we see across The Continent’s skies , and the previously unseen areas of the world that we’ll be exploring .",
+   "image": "https://assets-prd.ignimgs.com/2026/12/11/witcher-4-zayin-1796996273036.jpg",
+   "ts": 1797004763.2720606,
+   "msg": 1500
+  },
+  "cec885ae58ac": {
+   "url": "https://www.gamesradar.com/games/platformer/spyro-a-realm-beyond-pre-order-guide/",
+   "source": "GamesRadar",
+   "title": "Spyro: A Realm Beyond pre-orders are live, with 10 exclusive skins up for grabs",
+   "summary": "Spyro: A Realm Beyond pre-orders are now live in the US and UK with a massive 10-skin Digital Deluxe edition on the table.",
+   "content": "null Spyro: A Realm Beyond pre-orders are now live, with PS5, Xbox, Nintendo Switch 2, and PC copies up for grabs ahead of that April 2 release date announced at The Game Awards . Spyro's brand-new adventure takes everyone's favorite purple dinosaur on an open world jaunt with two pre-order editions to take note of. Quick pre-order US: $59.99 at Best Buy UK: £49.99 at Amazon Standard edition pre-orders ($59.99 / £49.99) will kick off your flight with a \"Chonky Spyro\" skin, while the Digital Deluxe edition ($69.99 / £54.99) throws in ten additional skins and three-day early access. Those looking to secure their copies early will notice a little strangeness with US retailers at the moment. In these early pre-order days, all the stores currently stocking Spyro: A Realm Beyond pre-orders have delayed shipping dates. It's an issue that will likely be resolved by the time April comes around, but to be on the safe side, Best Buy is the quickest at the moment. There you'll find shipping options available for April 4, while Amazon and others won't start until April 5. In the UK, pre-orders are all sorted for release day delivery via Amazon , though The Game Collection has a slightly reduced rate for those willing to wait a few days. Pre-order Spyro: A Realm Beyond on PS5 Spyro: A Realm Beyond (PS5): $59.99 Best Buy has the fastest shipping on Spyro: A Realm Beyond right now, citing April 4 for both delivery and collection. Keep an eye out here, though, because all retailers are currently a little off with their release estimates. Amazon: $59.99 GameStop: $59.99 Target: $59.99 Digital Deluxe | $69.99 at PS Store View Deal Spyro: A Realm Beyond (PS5): £49.99 In the UK, you'll find free release day delivery at Amazon, though the absolute lowest price on PS5 Spyro: A Realm Beyond pre-orders sits at The Game Collection. The Game Collection: £47.95 Very: £49.99 Smyths Toys: £49.99 Digital Deluxe | £54.99 at PS Store View Deal Pre-order Spyro: A Realm Beyond on Nintendo Switch 2 Spyro: A Realm Beyond (Switch 2): $59.99 Once again, Best Buy is looking like the fastest Spyro: A Realm Beyond pre-order at the moment, with an April 4 shipping date. That's behind Amazon's April 5 estimate, though that could change as we get closer to launch. The good news here is that this is a full cart release in the US. Amazon: $59.99 GameStop: $59.99 Target: $59.99 Digital Deluxe | $69.99 at Nintendo View Deal Spyro: A Realm Beyond (Switch 2): £49.99 Over in the UK, Amazon is once again your best bet for release-day delivery, though The Game Collection also has a slightly lower price on the Switch 2 version. Just be wary of longer lead times here, though. Unfortunately, Spyro is a game key card in the UK. The Game Collection: £47.95 Very: £49.99 Smyths Toys: £49.99 Digital Deluxe | £54.99 at Nintendo View Deal Pre-order Spyro: A Realm Beyond on Xbox Spyro: A Realm Beyond (Xbox): $59.99 Just like other platforms, Amazon's delivery estimate is a day behind Best Buy's for Spyro: A Realm Beyond pre-orders on Xbox. That means we're sticking with the yellow-label store here, at least until those dates get themselves in order. Amazon: $59.99 GameStop: $59.99 Target: $59.99 Digital Deluxe | $69.99 at Xbox View Deal Spyro: A Realm Beyond (Xbox): £49.99 You can now pre-order Spyro: A Realm Beyond on Xbox at Amazon UK, with speedy release day delivery on Friday April 2. Stock is also available across the web, including a cheaper option without release day shipping. The Game Collection: £47.95 Very: £49.99 Smyths Toys: £49.99 Digital Deluxe | £54.99 at Xbox View Deal Every Spyro: A Realm Beyond Deluxe Edition Skin Digital Deluxe Spyro: A Realm Beyond pre-orders come with that Chonky Spyro standard skin as well as ten additional cosmetics for our dragon buddy: Dark Spyro Cobbled Dream Weaver Prism Gunnar Smoldering Dude Lucas The Classic Ornate Jarvis When does Spyro: A Realm Beyond launch? Spyro: A Realm Beyond launches on April 2, 2027 across PS5, Xbox, Nintendo Switch 2 ",
+   "image": "https://cdn.mos.cms.futurecdn.net/b8FQj3nVqNWbNqCdfsNzXB-1920-80.jpg",
+   "ts": 1797004802.9660032,
+   "msg": 1501
+  },
+  "97be891b7bde": {
+   "url": "https://www.polygon.com/video/denshattack-team-teases-no-denshattack-2/",
+   "source": "Polygon",
+   "title": "Denshattack! team teases no Denshattack! 2...",
+   "summary": "...because they're working on something big for Denshattack!",
+   "content": "...because they're working on something big for Denshattack!",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/screenshot-2026-12-11-at-9-06-29-am.png",
+   "ts": 1797004804.5965352,
+   "msg": 1502
+  },
+  "1a62258cbaf2": {
+   "url": "https://www.videogameschronicle.com/news/fanaticals-winter-sale-has-started-including-big-discounts-on-the-entire-ace-attorney-series/",
+   "source": "VGC",
+   "title": "Fanatical’s Winter Sale has started, including big discounts on the entire Ace Attorney series",
+   "summary": "Prepare for the upcoming return of Phoenix Wright by catching up on the games you missed",
+   "content": "Prepare for the upcoming return of Phoenix Wright by catching up on the games you missed… Source",
+   "image": "https://www.videogameschronicle.com/files/2026/12/Winter-Sale-2026-1920x1080-1.jpg",
+   "ts": 1797004816.712773,
+   "msg": 1503
+  },
+  "cc1b9d59d08e": {
+   "url": "https://insider-gaming.com/details-the-lord-of-the-rings-legolas/",
+   "source": "Insider Gaming",
+   "title": "New Details on The Lord of the Rings: Legolas Revealed",
+   "summary": "After its reveal at The Game Awards 2026, Crystal Dynamics has released new details for The Lord of the Rings: Legolas The post New Details on The Lord of the Rings: Legolas Revealed appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1797004818.5780504,
+   "msg": 1504
+  },
+  "5b9b93f6a234": {
+   "url": "https://www.gamesradar.com/games/the-witcher/cd-projekt-red-responds-to-fan-request-from-6-years-ago-with-the-witcher-4s-lady-gaga-reveal-apologies-for-the-slight-delay/",
+   "source": "GamesRadar",
+   "title": "CD Projekt Red responds to fan request from 6 years ago with The Witcher 4's Lady Gaga reveal",
+   "summary": "These conversations stretch way back",
+   "content": "<p>Anthony is an Irish entertainment and games journalist, now based in Glasgow. He previously served as Senior Anime Writer at Dexerto and News Editor at The Digital Fix, on top of providing work for Variety, IGN, Den of Geek, PC Gamer, and many more. Besides Studio Ghibli, horror movies, and The Muppets, he enjoys action-RPGs, heavy metal, and pro-wrestling. He interviewed Animal once, not that he won’t stop going on about it or anything.</p> Among the reveals and revelations from The Game Awards, we learned that the one and only Lady Gaga is in The Witcher 4 . To commemorate her involvement, CD Projekt Red took some time to highlight how this comes full circle on a joke from six years ago, because the studio is nothing if not committed. The popstar multi-hyphenate shows up as Aurelia Vanderhoff in the upcoming fantasy RPG, a central revelation of the newest trailer. A welcome surprise to many, her arrival was heralded in a Twitter exchange from 2020. When CD Projekt Red highlighted that one of her dancers in the '911' music video is wearing a Witcher amulet, a fan asked if she could have a role in the next entry of Geralt's adventures. Their wish has been granted, and the studio made sure to tell the person properly. \"It's done – apologies for the slight delay,\" the official The Witcher Twitter account says in a response to the fan's old request just this morning, hours after the ceremony had finished. Someone on that dev team has held onto that little exchange for all this time, waiting for today, and they made sure to have their moment. @HamArtPop @ladygaga It’s done - apologies for the slight delay. December 11, 2026 In another tweet, it's hinted this wasn't easy to put together. A player incredulously asked how anyone at the developer and publisher was able to keep Lady Gaga a secret, to which whomever takes care of social media insinuated it's been a gradual crawl here. \"It’s a long story. But it magically worked out,\" tweets the official The Witcher account. And I'm already looking forward to hearing it once the next game comes out, in 2028. The wait won't be as long as you might think, either. CD Projekt Red embraces AI for efficiency, but The Witcher 4 and Cyberpunk 2 are made \"by people\" for \"everything the player sees and experiences.\"",
+   "image": "https://cdn.mos.cms.futurecdn.net/85yjcAbidzNhCR6DyMQQMZ-1920-80.jpg",
+   "ts": 1797004822.7093217,
+   "msg": 1505
   }
  },
- "updated_at": "2026-12-11T14:28:50Z"
+ "updated_at": "2026-12-11T16:04:29Z"
 }
