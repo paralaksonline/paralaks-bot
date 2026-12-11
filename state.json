@@ -1,8 +1,6 @@
 {
  "telegram_offset": 990434163,
  "seen": {
-  "04d0ef7bf410": 1795772484.4811907,
-  "10bb0f9a1d19": 1795775894.0162241,
   "e48f561ad19a": 1795779095.5711055,
   "6ba6cfbe5329": 1795779095.5711055,
   "aadc52925da3": 1795779113.5007105,
@@ -1833,18 +1831,19 @@
   "5bf551b7288d": 1796981368.716572,
   "2d63e9879852": 1796981368.7166374,
   "0145fdec8a53": 1796981368.7166455,
-  "0e733426fa4f": 1796981370.398991
+  "0e733426fa4f": 1796981370.398991,
+  "655b5bcfdf78": 1796987237.963127,
+  "0f83aba3934a": 1796987237.963127,
+  "49b1d416bd5a": 1796987237.963127,
+  "03545384552d": 1796987237.963127,
+  "5a13de85564d": 1796987271.8549385,
+  "6b54dad43e4f": 1796987273.476065,
+  "36fae2abb8e5": 1796987273.476158,
+  "8a580fdab506": 1796987275.0856626,
+  "5a2a1486c0bd": 1796987276.765045,
+  "0617266cf7ae": 1796987276.7651289
  },
  "sent": [
-  {
-   "id": "10bb0f9a1d19",
-   "ts": 1795775894.352625,
-   "source": "Eurogamer",
-   "title": "Marvelous, developer of the Story of Seasons series, opens up voluntary redundancy scheme as it seeks to reduce headcount by 65 employees",
-   "game": "",
-   "event": "marvelous voluntary redundancy scheme 65 employees",
-   "msg": 669
-  },
   {
    "id": "aadc52925da3",
    "ts": 1795779113.9952657,
@@ -8513,39 +8512,36 @@
    "game": "PUBG Mobile",
    "event": "pubg united 2026 event builds cat shelters in istanbul",
    "msg": 1472
+  },
+  {
+   "id": "5a13de85564d",
+   "ts": 1796987272.2759492,
+   "source": "Eurogamer",
+   "title": "The Duskbloods is getting a limited edition Nintendo Switch 2 for $520, an amiibo, and a big Collector's Edition",
+   "game": "The Duskbloods",
+   "event": "the duskbloods limited edition switch 2 announced",
+   "msg": 1473
+  },
+  {
+   "id": "36fae2abb8e5",
+   "ts": 1796987273.8855708,
+   "source": "Eurogamer",
+   "title": "Untitled Goose Game and Big Walk developer calls for an Xbox boycott on stage at The Game Awards: \"Free Palestine\"",
+   "game": "Big Walk",
+   "event": "developer calls for xbox boycott at tga",
+   "msg": 1474
+  },
+  {
+   "id": "8a580fdab506",
+   "ts": 1796987275.5649374,
+   "source": "Insider Gaming",
+   "title": "Opinion: Team Falcons’ kyousuke Failure is as Damning as it is Predictable",
+   "game": "Counter-Strike",
+   "event": "team falcons benches kyousuke and karrigan",
+   "msg": 1475
   }
  ],
  "pending": {
-  "37650e9678d9": {
-   "url": "https://www.polygon.com/petit-planet-tree-sap-locations-how-to-get/",
-   "source": "Polygon",
-   "title": "Where to get tree sap in Petit Planet",
-   "summary": "Here's the best way to gather tree sap in Petit Planet",
-   "content": "To find tree sap in Petit Planet , you'll either have to get lucky or go on a Starsea Voyage and explore other planets. Tree sap is used in many crafting recipes and house upgrades, but unfortunately, it's also one of the rarest resources on your tiny planet.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/petit-planet-tree-sap-1.jpg",
-   "ts": 1796668584.53589,
-   "msg": 1154
-  },
-  "b357b5371c5b": {
-   "url": "https://www.gematsu.com/2026/12/starfinder-afterlight-launches-in-early-access-on-january-21-2027",
-   "source": "Gematsu",
-   "title": "Starfinder: Afterlight launches in Early Access on January 21, 2027",
-   "summary": "Starfinder: Afterlight, the story-rich turn-based RPG set in the universe of the tabletop RPG Starfinder, …",
-   "content": "Starfinder: Afterlight, the story-rich turn-based RPG set in the universe of the tabletop RPG Starfinder… Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Starfinder-EA-Date_12-07-26.jpg",
-   "ts": 1796668586.2499788,
-   "msg": 1155
-  },
-  "87a516538dfd": {
-   "url": "https://www.polygon.com/gta-6-all-meditation-spot-location/",
-   "source": "Polygon",
-   "title": "All meditation spot locations in GTA 6",
-   "summary": "Here's you learn where you can find all meditation spots in GTA 6, how to meditate, and the prerequisites to complete the meditation log",
-   "content": "Meditation spots in Grand Theft Auto 6 are the perfect places to decompress after a heist or running away from the police. Taking the time to find inner peace is just one of the many side activities you can enjoy while you're not completing missions, but to visit the spots, you must first locate them.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta6_guide_meditationspot_lead.jpg",
-   "ts": 1796668587.944786,
-   "msg": 1156
-  },
   "0a0e3476e77f": {
    "url": "https://www.polygon.com/baldurs-gate-3-perfect-dnd-replacement-wizards-of-the-coast/",
    "source": "Polygon",
@@ -11515,7 +11511,37 @@
    "image": null,
    "ts": 1796981371.4435694,
    "msg": 1472
+  },
+  "5a13de85564d": {
+   "url": "https://www.eurogamer.net/duskbloods-limited-edition-switch-2",
+   "source": "Eurogamer",
+   "title": "The Duskbloods is getting a limited edition Nintendo Switch 2 for $520, an amiibo, and a big Collector's Edition",
+   "summary": "A limited edition Nintendo Switch 2 themed after The Duskbloods is launching on the same day as FromSoftware's PvPvE multiplayer game, the console maker has announced, alongside a big Collector's Edition and a surprisingly cute amiibo. Read more",
+   "content": "",
+   "image": "https://assetsio.gnwcdn.com/The-Duskbloods-%E2%80%93-Nintendo-Direct-_-Nintendo-Switch-2-1-58-screenshot.png?width=690&quality=85&format=jpg&auto=webp",
+   "ts": 1796987272.2759562,
+   "msg": 1473
+  },
+  "36fae2abb8e5": {
+   "url": "https://www.eurogamer.net/big-walk-xbox-boycott-free-palestine",
+   "source": "Eurogamer",
+   "title": "Untitled Goose Game and Big Walk developer calls for an Xbox boycott on stage at The Game Awards: \"Free Palestine\"",
+   "summary": "House House co-founder and Big Walk designer Jake Strasser called for a boycott on Xbox products last night at The Game Awards 2026 ceremony, while expressing support for the Free Palestine movement. Read more",
+   "content": "",
+   "image": "https://assetsio.gnwcdn.com/A-sunset-in-Big-Walk.png?width=690&quality=85&format=jpg&auto=webp",
+   "ts": 1796987273.885577,
+   "msg": 1474
+  },
+  "8a580fdab506": {
+   "url": "https://insider-gaming.com/opinion-team-falcons-kyousuke-failure-is-as-damning-as-it-is-predictable/",
+   "source": "Insider Gaming",
+   "title": "Opinion: Team Falcons’ kyousuke Failure is as Damning as it is Predictable",
+   "summary": "Team Falcons has announced the benching of kyousuke and karrigan bringing an end to a predictably unworkable roster. The post Opinion: Team Falcons’ kyousuke Failure is as Damning as it is Predictable appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1796987275.564944,
+   "msg": 1475
   }
  },
- "updated_at": "2026-12-11T09:33:27Z"
+ "updated_at": "2026-12-11T11:11:51Z"
 }
