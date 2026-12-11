@@ -1,17 +1,6 @@
 {
  "telegram_offset": 990434163,
  "seen": {
-  "620b0884d5d5": 1795801593.5806646,
-  "98ef1fd1bc60": 1795801807.3461459,
-  "ba3bbab9637a": 1795801807.3461752,
-  "c2c363ac0dd1": 1795801809.2406971,
-  "35f9378e68fc": 1795801811.4733543,
-  "6b9136062714": 1795801811.4734585,
-  "5512c1237d72": 1795804683.7455,
-  "ecd23e64c7c9": 1795804685.5443516,
-  "137bc11b77ea": 1795804685.5444193,
-  "278c0a27da96": 1795804687.275889,
-  "911580103d41": 1795804689.061618,
   "5c24e0b6637c": 1795808347.204076,
   "71ca0ee7448c": 1795808349.0527987,
   "66c0798aedc8": 1795808350.8087013,
@@ -1862,63 +1851,33 @@
   "077da62608d1": 1797009414.6181064,
   "a35a567fecb5": 1797009419.855211,
   "1ccd15da1039": 1797009421.6042192,
-  "27d15d71a166": 1797009423.3534052
+  "27d15d71a166": 1797009423.3534052,
+  "03247f13b715": 1797014176.7439253,
+  "2a35ab595726": 1797014176.7439253,
+  "fcee824ca605": 1797014176.7439253,
+  "f8753e5e6732": 1797014176.7439253,
+  "14ddc72c1090": 1797014176.7439253,
+  "dc0fcbb3f63c": 1797014176.7439253,
+  "9a3ef58033c0": 1797014176.7439253,
+  "01661e53f588": 1797014176.7439253,
+  "fad27be51daa": 1797014209.2653608,
+  "aa5181a36469": 1797014210.9435353,
+  "3ce1dfe3d7d2": 1797014210.9436219,
+  "5f3ddba12216": 1797014210.9436297,
+  "a25ca2ecfce6": 1797014212.7866745,
+  "bc7ba6610885": 1797014214.4748788,
+  "ef8731ed132a": 1797014216.160943,
+  "4cb352c76313": 1797014217.8353145,
+  "de1619a44402": 1797014573.5917134,
+  "7b0d20c25bcb": 1797014575.3129036,
+  "6546376f341f": 1797014577.1529098,
+  "0e3688a47831": 1797014578.8297687,
+  "df31fd7b9387": 1797014578.8298376,
+  "fac1ce9ca09d": 1797014578.8298466,
+  "d94ce7dda326": 1797014578.8298562,
+  "9a40fef12ea2": 1797014580.5034764
  },
  "sent": [
-  {
-   "id": "ba3bbab9637a",
-   "ts": 1795801808.0405738,
-   "source": "Polygon",
-   "title": "Steam's Black Friday Sale Is Here With Some Great PC Gaming Steals",
-   "game": "",
-   "event": "steam black friday sale starts",
-   "msg": 693
-  },
-  {
-   "id": "c2c363ac0dd1",
-   "ts": 1795801810.273225,
-   "source": "Polygon",
-   "title": "Gold treasure hours schedule in the Fortnite Chapter 7 mini season",
-   "game": "Fortnite",
-   "event": "fortnite chapter 7 mini season gold treasure hours schedule",
-   "msg": 694
-  },
-  {
-   "id": "5512c1237d72",
-   "ts": 1795804684.3442261,
-   "source": "Polygon",
-   "title": "Forza Horizon 6 Still Beats GTA 6 in One Key Way",
-   "game": "",
-   "event": "forza horizon 6 vs gta 6 racing mechanics",
-   "msg": 701
-  },
-  {
-   "id": "137bc11b77ea",
-   "ts": 1795804686.07578,
-   "source": "Polygon",
-   "title": "'Pokémon Winds and Waves' Fans Will End 2026 On A Good Note",
-   "game": "Pokémon Winds and Waves",
-   "event": "pokemon winds and waves news expected late 2026",
-   "msg": 702
-  },
-  {
-   "id": "278c0a27da96",
-   "ts": 1795804687.8614995,
-   "source": "Polygon",
-   "title": "'GTA 6' Fans Are Pulling Off Perfect Robberies With Only A Six Pack of Beer",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 players perform heists using only beer",
-   "msg": 703
-  },
-  {
-   "id": "911580103d41",
-   "ts": 1795804689.5729342,
-   "source": "Polygon",
-   "title": "GTA 6 Players Are Not, In Fact, Eating Good",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 food mechanics and restaurant options review",
-   "msg": 704
-  },
   {
    "id": "5c24e0b6637c",
    "ts": 1795808347.8526814,
@@ -8713,109 +8672,99 @@
    "game": "Hollow Knight: Silksong",
    "event": "hollow knight silksong groll egg location guide",
    "msg": 1514
+  },
+  {
+   "id": "fad27be51daa",
+   "ts": 1797014209.7434022,
+   "source": "IGN",
+   "title": "Here's Why This Baldur's Gate 3 Mod Just Won The Top Prize In a New Category at The Game Awards",
+   "game": "Baldur's Gate 3",
+   "event": "baldur's gate 3 mod wins game award",
+   "msg": 1515
+  },
+  {
+   "id": "5f3ddba12216",
+   "ts": 1797014211.5865867,
+   "source": "Insider Gaming",
+   "title": "LCS Lock-In 2027 Format and Schedule Confirmed",
+   "game": "League of Legends",
+   "event": "lcs lock-in 2027 format schedule confirmed",
+   "msg": 1516
+  },
+  {
+   "id": "a25ca2ecfce6",
+   "ts": 1797014213.274751,
+   "source": "GamesRadar",
+   "title": "The Witcher 4 director wants to top legendary Bloody Baron questline in CD Projekt Red's new RPG",
+   "game": "The Witcher 4",
+   "event": "the witcher 4 bloody baron questline benchmark",
+   "msg": 1517
+  },
+  {
+   "id": "bc7ba6610885",
+   "ts": 1797014214.9608238,
+   "source": "PC Gamer",
+   "title": "After more than 3 years in early access, Witchfire, the 'RPG shooter' where you do murders for the Vatican, is set to launch in February",
+   "game": "Witchfire",
+   "event": "witchfire full release date set for february",
+   "msg": 1518
+  },
+  {
+   "id": "ef8731ed132a",
+   "ts": 1797014216.635183,
+   "source": "GamesRadar",
+   "title": "After rejecting Rockstar, a GTA 6 radio host took the role once he could block bands he didn’t like",
+   "game": "Grand Theft Auto VI",
+   "event": "gta 6 radio host details revealed",
+   "msg": 1519
+  },
+  {
+   "id": "4cb352c76313",
+   "ts": 1797014218.3094096,
+   "source": "GamesRadar",
+   "title": "Dead Rising Wreckoning trailer gameplay \"Runs like complete dogs**t,\" fans say \"we're so back\"",
+   "game": "Dead Rising Wreckoning",
+   "event": "dead rising wreckoning trailer gameplay reaction",
+   "msg": 1520
+  },
+  {
+   "id": "de1619a44402",
+   "ts": 1797014574.1127775,
+   "source": "GamesRadar",
+   "title": "Indie dev's new \"cozy life sim RPG for animal lovers\" is perfect amid wait for Stardew Valley 1.7",
+   "game": "Wish Upon A Llama",
+   "event": "wish upon a llama announced for cozy sim fans",
+   "msg": 1521
+  },
+  {
+   "id": "7b0d20c25bcb",
+   "ts": 1797014575.9527817,
+   "source": "Insider Gaming",
+   "title": "Knights of the Old Republic Not Getting XBOX Game Pass Day One Yet",
+   "game": "Star Wars: Knights of the Old Republic Remake",
+   "event": "kotor remake not coming to game pass day one",
+   "msg": 1522
+  },
+  {
+   "id": "6546376f341f",
+   "ts": 1797014577.6296473,
+   "source": "Polygon",
+   "title": "Critical Role’s Long-Awaited Video Game Is More Than a Dream: ‘We’re Deep in the Laboratory'",
+   "game": "",
+   "event": "critical role video game development still ongoing",
+   "msg": 1523
+  },
+  {
+   "id": "d94ce7dda326",
+   "ts": 1797014579.3033617,
+   "source": "PC Gamer",
+   "title": "Exodus might not be the Mass Effect successor I'm looking for",
+   "game": "Exodus",
+   "event": "exodus hands on preview and impressions",
+   "msg": 1524
   }
  ],
  "pending": {
-  "260a6bd8611c": {
-   "url": "https://www.eurogamer.net/persona-4-revival-switch-2-late-port-unreal",
-   "source": "Eurogamer",
-   "title": "Why is Persona 4 Revival's nearly \"impossible\" Switch 2 version shipping three months late? Because of \"a lot of Unreal Engine features\", apparently",
-   "summary": "Persona 4 Revival lands on Xbox, PlayStation and PC early next year, but Nintendo Switch 2 players are going to have to wait a little bit longer before they can get their hands on the game. Why? It seems like it's all down to a bit of fog. Read more",
-   "content": "",
-   "image": "https://assetsio.gnwcdn.com/p4r-rise-header.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "ts": 1796739602.1992142,
-   "msg": 1201
-  },
-  "bb1df3ff82ee": {
-   "url": "https://www.gematsu.com/2026/12/corpse-party-ii-darkness-distortion-adds-switch-2-version-delayed-to-july-22-2027",
-   "source": "Gematsu",
-   "title": "Corpse Party II: Darkness Distortion adds Switch 2 version, delayed to July 22, 2027",
-   "summary": "Corpse Party II: Darkness Distortion will launch for PlayStation 5, Switch 2, PlayStation 4, Switch, …",
-   "content": "Corpse Party II: Darkness Distortion will launch for PlayStation 5, Switch 2, PlayStation 4, Switch… Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Corpse-Party-2-Date_12-08-26.jpg",
-   "ts": 1796739603.7684157,
-   "msg": 1202
-  },
-  "02c4690befb9": {
-   "url": "https://insider-gaming.com/gta-6-post-credit-cutscene/",
-   "source": "Insider Gaming",
-   "title": "Does GTA 6 Have A Post-Credits Cutscene? Credits Length & Future of GTA 6, Explained",
-   "summary": "If you're wondering whether it's worth sticking around until the end of the GTA 6 credits, you're in the right place. The post Does GTA 6 Have A Post-Credits Cutscene? Credits Length & Future of GTA 6, Explained appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1796739608.1613972,
-   "msg": 1203
-  },
-  "061a30565452": {
-   "url": "https://www.videogameschronicle.com/guide/gta-6-bravado-gauntlet-hellfire-vehicle-location/",
-   "source": "VGC",
-   "title": "GTA 6: Bravado Gauntlet Hellfire vehicle location",
-   "summary": "Where to find the Bravado Gauntlet Hellfire Muscle car in Grand Theft Auto 6",
-   "content": "Where to find the Bravado Gauntlet Hellfire Muscle car in Grand Theft Auto 6… Source",
-   "image": "https://www.videogameschronicle.com/files/2026/12/GTA-6-Bravado-Gauntlet-Hellfire-vehicle-location-1-1.jpg",
-   "ts": 1796739609.7516499,
-   "msg": 1204
-  },
-  "5bdc30f8dde3": {
-   "url": "https://www.gematsu.com/2026/12/rockbeasts-launches-january-27-2027-for-ps5-and-pc-later-in-2027-for-xbox-series-and-switch-2",
-   "source": "Gematsu",
-   "title": "Rockbeasts launches January 27, 2027 for PS5 and PC, later in 2027 for Xbox Series and Switch 2",
-   "summary": "Story-driven band management RPG Rockbeasts will launch for PlayStation 5 and PC via Steam on …",
-   "content": "Story-driven band management RPG Rockbeasts will launch for PlayStation 5 and PC via Steam on … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Rockbeasts-Date_12-07-26.jpg",
-   "ts": 1796739611.3046105,
-   "msg": 1205
-  },
-  "223223410c62": {
-   "url": "https://www.gematsu.com/2026/12/demeo-x-dungeons-dragons-battlemarked-campaign-editor-beta-now-available-on-pc",
-   "source": "Gematsu",
-   "title": "Demeo x Dungeons & Dragons: Battlemarked ‘Campaign Editor’ beta now available on PC",
-   "summary": "Resolution Games has released a free Campaign Editor in beta for Demeo x Dungeons & …",
-   "content": "Resolution Games has released a free Campaign Editor in beta for Demeo x Dungeons & Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Battlemarked-Campaign-Editor_12-08-26.jpg",
-   "ts": 1796743679.5180655,
-   "msg": 1206
-  },
-  "1c4f88f03f1a": {
-   "url": "https://www.pcgamer.com/games/fps/were-finally-getting-a-blind-ability-in-overwatch-after-a-decade-and-some-failed-attempts-it-felt-right-for-this-hero/",
-   "source": "PC Gamer",
-   "title": "We're finally getting a blind ability in Overwatch after a decade and some failed attempts: 'It felt right for this hero'",
-   "summary": "This is going to get messy.",
-   "content": "<p>Elie is a news writer with an unhealthy love of horror games—even though their greatest fear is being chased. When they're not screaming or hiding, there's a good chance you'll find them testing their metal in metroidvanias or just admiring their Pokemon TCG collection. Elie has previously worked at TechRadar Gaming as a staff writer and studied at JOMEC in International Journalism and Documentaries – spending their free time filming short docs about Smash Bros. or any indie game that crossed their path.</p> Hudson is Overwatch's next hero, and my favourite pick of this year's new additions . We're now just hours away from his official debut in season 6, but ahead of this, we've had a peek at what he will bring to team fights, and it's definitely going to shake things up. The first thing you'll probably notice about Hudson is his detective-noir aesthetic. He fully leans into this with abilities like his sucker punch, an umbrella that can turn into a shield, and a zipline, which grants you some of the best movement of any Overwatch character. But the \"crown jewel\" of Hudson's kit is undoubtedly his ultimate, Lights Out. Hudson fires a smoke bomb from his umbrella, which has a small arc and will blind enemies within a certain radius when it lands. \"This combos really well with a lot of other heroes,\" senior game producer Kenny Hudson tells me. \"So heroes that have long-range ults, like a Soldier 76 ult, or Sojourn, it's really, really strong. Pretty much anything that relies on vision to counterplay, this goes really well with.\" I was more than a little surprised to see a blind like this debuted in Overwatch, it's just not an ability I associate with the game. Sure, we had Illari's prototype blind ability, but that was cut before she was added to the game because it was just so jarring. Overwatch has always tried to prioritise accessibility. You can see this in its UI, which neatly conveys a ton of information. It's probably going to be an ability that will take some getting used to. But I don't think it's going to break the game or going to have to be patched out, because Team 4 has given it a lot of thought. (Image credit: Blizzard Entertainment) \"It was our VFX team that wanted to really lean into the smoke aspect,\" senior art director Dion Rogers says. \"We tried a couple of versions where the world was much more obscured for the person affected by the smoke. In this attempt [we tried] to allow people to still see the environment whilst not seeing their opponents. This actually was worse. It was just too much information on the screen. So we found that if we actually truly leaned into the smoke briefly, people reoriented themselves much faster than when we tried to make this really accessible.\" We have always wanted to do a blind. Kenny Hudson, senior game producer While I doubt I'll be able to navigate an enemy Hudson ult straight away, I'm sure after a couple of failed attempts, I'll learn how to counter it. It won't be anything smart, mind you, I'll probably just do what I always do when a confusing ult lands on my head: run for cover. Honestly, I'm optimistic that things will work out because Team 4 is just so passionate about Hudson's blind. \"We have always wanted to do a blind,\" Hudson (the dev, not the hero) says. \"We are super passionate. It's almost a nerdy hobby of ours: accessibility and making sure that when you get hit by a blind it's not so disorienting that you're still feeling it in real life and kind of reeling from it.\" \"It was a very fun ability to do because, like Kenny mentioned, we tried it several times along the way,\" Rogers adds. \"I think it fits the fantasy of this hero much better than our previous attempts with characters, a detective that moves from the shadows… It felt right for this hero.\" 2026 games : All the upcoming games Best PC games : Our all-time favorites Free PC games : Freebie fest Best FPS games : Finest gunplay Best RPGs : Grand adventures Best co-op games : Better together",
-   "image": "https://cdn.mos.cms.futurecdn.net/SMbbSoU33GnipdqpNPGmNH-1920-80.png",
-   "ts": 1796743681.2092962,
-   "msg": 1207
-  },
-  "52d67e69e1f0": {
-   "url": "https://insider-gaming.com/esl-dreamleague-season-30-moves-to-playoffs/",
-   "source": "Insider Gaming",
-   "title": "ESL DreamLeague Season 30 Moves to Playoffs",
-   "summary": "ESL DreamLeague Season 30 has reached the Playoff Stage after a Swiss Stage that saw Team Yandex go undefeated. The post ESL DreamLeague Season 30 Moves to Playoffs appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1796743682.9938385,
-   "msg": 1208
-  },
-  "7d5ce8e9b040": {
-   "url": "https://www.videogameschronicle.com/news/fanaticals-mystery-festive-bundle-lets-you-buy-25-surprise-steam-games-for-17-49-with-the-chance-to-win-a-steam-machine/",
-   "source": "VGC",
-   "title": "Fanatical’s Mystery Festive Bundle lets you buy 25 surprise Steam games for $17.49 with the chance to win a Steam Machine",
-   "summary": "You could also win a Steam Frame or a 10xAAA Game Pack",
-   "content": "You could also win a Steam Frame or a 10xAAA Game Pack… Source",
-   "image": "https://www.videogameschronicle.com/files/2026/12/4568206f-7959-4284-a8b2-337af733a358.jpeg",
-   "ts": 1796743684.652628,
-   "msg": 1209
-  },
-  "5014305df597": {
-   "url": "https://www.videogameschronicle.com/guide/gta-6-buckingham-windsor-drop-vehicle-location/",
-   "source": "VGC",
-   "title": "GTA 6: Buckingham Windsor Drop vehicle location",
-   "summary": "Where to find a Buckingham Windsor Drop in Grand Theft Auto 6",
-   "content": "Where to find a Buckingham Windsor Drop in Grand Theft Auto 6… Source",
-   "image": "https://www.videogameschronicle.com/files/2026/12/GTA-6-Bravado-Gauntlet-Hellfire-vehicle-location-3.jpg",
-   "ts": 1796743686.2799947,
-   "msg": 1210
-  },
   "726b9103e82e": {
    "url": "https://www.gematsu.com/2026/12/imperium-romanum-ii-announced-for-ps5-xbox-series-and-pc",
    "source": "Gematsu",
@@ -11715,7 +11664,107 @@
    "image": "https://cdn.mos.cms.futurecdn.net/PoQ9McwWSvEpsirxXedNuR-1920-80.png",
    "ts": 1797009422.1532633,
    "msg": 1514
+  },
+  "fad27be51daa": {
+   "url": "https://www.ign.com/articles/why-a-baldurs-gate-3-mod-won-at-the-game-awards",
+   "source": "IGN",
+   "title": "Here's Why This Baldur's Gate 3 Mod Just Won The Top Prize In a New Category at The Game Awards",
+   "summary": "A Dream of Silence: Revamped is an ambitious custom campaign for Baldur's Gate 3, and the first mod to win at The Game Awards.",
+   "content": "A brand new category was rolled out at The Game Awards last night: Best User Creation. This category celebrates user-generated content, including mods available through sites like Nexus Mods. That is where you can find the first-ever winner of this new prize. A Dream of Silence: Revamped is a mod for Baldur's Gate 3 , made by Nexus Mods user Lizardphunk. This mod is a custom campaign, adding a completely new quest and fan-written story, complete with its own characters, dialogue, exploration, and combat encounters. It is also an adaptation of the fan game, A Dream of Silence . This text-based adventure was created by Abigail Corfman and released independently (and for free) in 2024. Lizardphunk would then put in the work to adapt A Dream of Silence to work as a fully realised questline in Baldur's Gate 3 itself, which went on to win the award. So, why did A Dream of Silence: Revamped take home the prize, and what does that tell us about this category going forward? A Dream of Silence centres around Astarion, although you don't actually play as him. It begins with the party being attacked by a Bastellus, a D&D creature that targets a victim while they sleep. They infect their dreams to feed off of them, and turn those dreams into nightmares based on the victim's worst fears. The player manages to wake everyone up, save for Astarion, who is trapped in his personal nightmare. The player then has to travel through the nightmare to save him. As you might expect, this nightmare is focussed on his time under Cazador's control, bringing him face to face with his tormenter. The player also comes across his former brothers and sisters, who we otherwise meet later on in Baldur's Gate 3. The mod is spread out into three Acts, like the base game. There are different paths to explore, and different endings based on the choices you make. With that in mind, it's no wonder it received so much love at The Game Awards. It's a mechanically impressive feat, expanding Baldur's Gate 3 even further with a new questline, all while delivering an emotional story that delves into the mind of a fan favourite character. With all of that said, this win also has huge implications for the category going forward. For starters, it signals that the Best User Creation category won't be dominated by creations made for games that are completely centred around user-generated content, like Roblox. Those who mod games that are otherwise handcrafted, single-player experiences still have a shot in the category. However, the fact that we had a custom campaign representing the Baldur's Gate 3 modding scene — which has been incredibly active for years — means that we can expect to see the more ambitious projects bag nominations. For instance, if Skyblivion actually does release next year, that's a shoo-in. Plenty of other games get huge overhauls and custom campaigns like this. To name a couple, Crusader Kings 3 famously has a very popular Game of Thrones overhaul, and Fallout 4 has the huge Fallout: London fan-game. New projects on that scale are also likely to receive nominations. Since last night, Lizardphunk has responded to the win online, and confirmed that they were actually there when they won. \"I have no words! ADOS won at the Game Awards!!,\" says Lizardphunk. \"Thank you so much Abigail - who made the original fan game ADOS is based on! And Larian, who helped me actually get to LA to be there! The BG3 modding CMTY is the best! But most of all thank you Astarion!\" Larian head Swen Vincke also congratulated Lizardphunk, officially acknoledging the custom campaign.",
+   "image": "https://assets-prd.ignimgs.com/2023/12/22/baldursgatesettingsing-1703240574230.jpg",
+   "ts": 1797014209.7434108,
+   "msg": 1515
+  },
+  "5f3ddba12216": {
+   "url": "https://insider-gaming.com/lcs-lock-in-2027-format-schedule-confirmed/",
+   "source": "Insider Gaming",
+   "title": "LCS Lock-In 2027 Format and Schedule Confirmed",
+   "summary": "Riot Games has confirmed the first details about LCS Lock-In 2027 but hasn't mentioned how it will feed into First Stand All-In 2027 The post LCS Lock-In 2027 Format and Schedule Confirmed appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1797014211.5865908,
+   "msg": 1516
+  },
+  "a25ca2ecfce6": {
+   "url": "https://www.gamesradar.com/games/the-witcher/the-witcher-4-director-wants-to-top-legendary-bloody-baron-questline-in-cd-projekt-reds-new-rpg-with-even-better-writing-and-im-so-ready/",
+   "source": "GamesRadar",
+   "title": "The Witcher 4 director wants to top legendary Bloody Baron questline in CD Projekt Red's new RPG",
+   "summary": "Step aside, The Witcher 3",
+   "content": "<p><br></p> The Witcher 4 made an appearance at The Game Awards last night, revealing Lady Gaga as one of its stars and re-igniting fans' excitement for CD Projekt Red's new RPG – an RPG that might feature quests with more memorable stories than The Witcher 3 did. That's certainly no easy feat, considering how well-written The Witcher 3 is (and how long many of its scattered stories have lived rent-free in my own head). The Bloody Baron quests immediately spring to mind, of course, standing the test of time as boasting some of CD Projekt Red's best writing ever – writing that The Witcher 4 game director Sebastian Kalemba hopes developers will outdo in their upcoming RPG, as per FYNG on YouTube . Kalemba explains that CD Projekt Red's hope with The Witcher 4 is to take things further narratively than they did in The Witcher 3 – particularly in questlines like the iconic Bloody Baron story. That's quite the ambition. The Bloody Baron missions aren't part of any normal questline, after all (and no, not only because of my personal bias). The heart-wrenching journey literally won the 2015 Golden Joystick Award for Best Gaming Moment. Seeing themes as heavy and serious as those involving alcoholism and domestic violence portrayed so well within a medieval-inspired fantasy setting… Well, it's no wonder the Bloody Baron questline remains one of the RPG genre's most memorable. It's packed with emotion and the decisions you make, which, if you're anything like me, will weigh heavily on you for quite some time after playing. It's difficult to imagine The Witcher 4 topping it. Everything we've heard thus far about the new RPG implies it'll be a defining title for years to come, though – and I trust Kalemba when he says the writing will be next-level, even when compared to the likes of the Bloody Baron quests' own. Heck, the director previously said he wants folks to face tough choices in his games \"even if the emotion in the end is sadness\" – because CD Projekt Red devs \"want players to feel rewarded.\" So, here's hoping The Witcher 4 really does deliver an experience as unforgettable as The Witcher 3 did – or perhaps multiple experiences, seeing as CD Projekt Red is gearing up to write what may be its greatest stories yet. CD Projekt Red responds to fan request from 6 years ago with The Witcher 4's Lady Gaga reveal: \"Apologies for the slight delay.\"",
+   "image": "https://cdn.mos.cms.futurecdn.net/GBWUJEEqSPkCAGvUb4ekqK-1920-80.jpg",
+   "ts": 1797014213.2747548,
+   "msg": 1517
+  },
+  "bc7ba6610885": {
+   "url": "https://www.pcgamer.com/games/fps/after-more-than-3-years-in-early-access-witchfire-the-rpg-shooter-where-you-do-murders-for-the-vatican-is-set-to-launch-in-february/",
+   "source": "PC Gamer",
+   "title": "After more than 3 years in early access, Witchfire, the 'RPG shooter' where you do murders for the Vatican, is set to launch in February",
+   "summary": "It's finally time to meet the witch.",
+   "content": "null After more than three years in early access, the supernatural kill-em-up Witchfire is just about ready to go into full release. Developer The Astronauts announced at The Game Awards last night that Witchfire 1.0 is finally set to arrive on February 16, 2017. I like Witchfire quite a lot. I was initially attracted to it because The Astronauts was founded by veterans of People Can Fly, the studio that gave us Painkiller, and Painkiller is friggin' amazing . Witchfire is actually quite a bit more different from Painkiller than I expected, and I bounced off it a bit at first, but as the game has evolved through early access I've really come to like what it does. What it does , broadly speaking, is combine guns, powers, and puzzles with roguelite gameplay in an unrelentingly grim fantasy world in which you're one of the Vatican's top killers: A supernaturally-infused murder machine sent to deal with witches (specifically, in this case, the Witch of the Black Sea) and her army of minions. Which isn't to say you're the good guy, strictly speaking, and the game occasionally implies that the struggle between good and evil might be as clear-cut as it seems. But there's only room for one boss at the top, right? Anyway, Witchfire encourages an aggressive approach to combat, but the game world is worthy of slower exploration too, once you've got things cleared out a bit. It is, as I said, very grim, but it's not just window dressing: Boss fights are unavoidable (the one thing about Witchfire I don't care for ) but there are all sorts of secrets to unlock and hidden areas to dive into that really combine to create the sense that this is a world with a story to tell, and not just a pretty excuse to shoot a whole bunch of guys. Here's a better look at gameplay from the most recent content update: I'm not especially good at Witchfire, but I really do like it a lot—maybe ironically, both because of that game world depth and also the fact that, as a roguelite, I can just jump in and do a bunch of quick murders for the Pope when I've got a few minutes to kill. I haven't played for several months now—I've been jumping in and out through the early access process, because I don't want to go whole-hog until it's done—but I'm definitely looking forward to diving back in come February. Witchfire is currently on sale for $28/£23.45/€28—30% off the regular price—on Steam . If killing freaks from hell is really your thing, you can also pick up Painkiller Black (which by the way is the only Painkiller you need to bother with, the sequels are bad), for 80% off on GOG right now, dropping it to just $2. Grand Theft Auto 6 GTA 6 guide : One-stop info shop GTA 6 cars : The fastest and flashest GTA 6 unique weapons : The best to grab early Criminal profiles : GTA 6's honor system How to steal cars : All the ways to boost a ride",
+   "image": "https://cdn.mos.cms.futurecdn.net/9kHrVWkvexSA3zchspfSgN-1920-80.jpg",
+   "ts": 1797014214.960827,
+   "msg": 1518
+  },
+  "ef8731ed132a": {
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/after-turning-down-rockstar-one-gta-6-radio-host-took-the-role-once-he-could-block-bands-he-didnt-like-i-would-never-pick-that-song-i-hate-this-f-king-band/",
+   "source": "GamesRadar",
+   "title": "After rejecting Rockstar, a GTA 6 radio host took the role once he could block bands he didn’t like",
+   "summary": "Slayer's guitarist knows what he enjoys",
+   "content": "<p>Anthony is an Irish entertainment and games journalist, now based in Glasgow. He previously served as Senior Anime Writer at Dexerto and News Editor at The Digital Fix, on top of providing work for Variety, IGN, Den of Geek, PC Gamer, and many more. Besides Studio Ghibli, horror movies, and The Muppets, he enjoys action-RPGs, heavy metal, and pro-wrestling. He interviewed Animal once, not that he won’t stop going on about it or anything.</p> One of the coolest parts of GTA 6 is Kerry King and Tom Araya of Slayer hosting The Chamber. It just rules hearing them introduce a cavalcade of classic and contemporary rock and heavy metal, and as it turns out, one of them would only partake if they could curate the playlist to some extent. In an interview with Radioaktiva Colombia , King revealed that picking the tunes was a prerequisite for his involvement in Rockstar's sequel. \"I’m sure the first pass at it, I was probably not interested at all, because I like to be very hands-on in things I do and things that have my name attached to it,\" he starts. \"At one point, they're like, 'Pick out songs you want to have on your radio station,'\" he continues. \"And I thought really hard about it, between friends of mine in bands, bands I admire, historical bands that I like.\" You can see all of that across the tracks and artists chosen. You've got Slayer themselves, naturally, and their big four thrash contemporaries in Anthrax, Metallica, and Megadeth, as well as fellow riff merchants from the same era in Overkill, Testament, Exodus, and Flotsam and Jetsam. Iron Maiden, Judas Priest, and Dio are included, as well as the heavy metal OGS themselves, Black Sabbath. Mastodon and Power Trip represent more modern scenes, and System of a Down fly the flag for nu metal. There are others too - it's a worthy playlist, and one that took discussion because King had no bones about telling the devs who he doesn't approve of. \"They send back some of my names with some other ones, I’m like, ‘I would never pick this song. I would never pick that song. I hate this fucking band,'\" he states. \"We had to go back and forth a couple of times until [I said] 'Alright, I'm happy with this.'\" He diplomatically avoids revealing which bands he rejected, but as a longtime fan, there are a few I can imagine he shrugged off pretty strongly. Let's just say the lack of any glam rock or metal won't have surprised anyone who knows Slayer. King recorded all his parts in a single session in a separate studio from Araya's, because they live in different parts of the US. \"I did my part [in one day] and I haven't heard anything about it other than it came out and people are happy about it. I should check it out one of these days,\" he says. \"Tom lives in the middle of Texas in nowhereville and I live in New York City where everything is so we are two very different people but through the magic of technology we sound like we're in the same room,\" he adds. GTA 6 fans furious as The Game Awards casually spoil one of Rockstar's final missions with no warning: \"I genuinely can't believe they did that\"",
+   "image": "https://cdn.mos.cms.futurecdn.net/ruB3Hrjv4rqSN9d38kkzEV-1920-80.jpg",
+   "ts": 1797014216.635186,
+   "msg": 1519
+  },
+  "4cb352c76313": {
+   "url": "https://www.gamesradar.com/games/action/dead-rising-wreckoning-trailers-rough-framerate-caught-fans-attention-but-not-the-way-you-would-think-runs-like-complete-dogs-t-were-so-back/",
+   "source": "GamesRadar",
+   "title": "Dead Rising Wreckoning trailer gameplay \"Runs like complete dogs**t,\" fans say \"we're so back\"",
+   "summary": "I can already tell it's better than Dead Rising 4 at least",
+   "content": "null Dead Rising Wreckoning's trailer featured some really rough performance issues, and the series' fans couldn't be happier. Despite taking home zero awards from its 13 nominations during a landmark year for the publisher, Capcom had a pretty good night as far as announcements were concerned. We got fresh looks at previously-announced stuff like Resident Evil Veronica gameplay and Tifa in Street Fighter 6, our first look at the Resident Evil Requiem DLC , and two beloved franchises finally making their return with new Dead Rising and Ace Attorney games announced. The Dead Rising trailer was just as silly as the rest of the franchise, but it was a lot less polished than you'd expect from Capcom, especially in terms of frame rate. And while the game is still early in development given its 2028 release date, it was still a bit of a shocker to see a trailer this rough. In a world where the rules of life and death have an asterisk, one man must fight to survive the film lot from hell using everything and anything as a weapon... In 2028, Frank West returns... Dead Rising Wreckoning! Coming to PS5, XBOX Series X|S, Switch 2, and Steam! https://t.co/ynryKeeKfF December 11, 2026 That being said, from personal experience I know Dead Rising fans are a hearty bunch, and one look at Twitter shows the fanbase celebrating this trailer. One post reads \"Dead Rising that runs like complete dogshit were so back\" while another posts a video of a wrestling crowd cheering with the caption \"new Dead Rising at 10 fps.\" Some people in Capcom's replies genuinely are pretty turned off by how rough it looks, but the sickos know what's up. The trailer also matches an earlier leak that mentioned Frank West in a movie studio with a story set between Dead Rising 1 and 2 as well as the return of the camera mechanic. This leak also said the time limit mechanic will return, which gives me hope that Capcom will nail it this time, as listening to the time limit naysayers is how we ended up with the series-killing Dead Rising 4. As a diehard fan of the series – especially the first game – I can say I'm feeling pretty positive about the sequel overall. It seemingly retains the goofy tone of the original without the over-the-top elements like mech suits that made the sequels bland, and the return of eccentric \"Psychopath\" villains are a welcome addition. Plus if the leaked details are to be believed I'm already convinced… I just hope the frame rate is a bit better. Clair Obscur: Expedition 33 director asks Capcom what we've all been thinking – \"Still no Devil May Cry 6?\"",
+   "image": "https://cdn.mos.cms.futurecdn.net/CBBi7NbJkQQvooGj97STHV-1920-80.png",
+   "ts": 1797014218.3094127,
+   "msg": 1520
+  },
+  "de1619a44402": {
+   "url": "https://www.gamesradar.com/games/simulation/indie-devs-new-cozy-life-sim-rpg-for-animal-lovers-is-perfect-amid-wait-for-stardew-valley-1-7-as-fans-dub-it-the-absolute-cutest-game-i-have-ever-seen-in-my-life/",
+   "source": "GamesRadar",
+   "title": "Indie dev's new \"cozy life sim RPG for animal lovers\" is perfect amid wait for Stardew Valley 1.7",
+   "summary": "Wish Upon A Llama is a gem",
+   "content": "<p><br></p> Cozy gamers searching for something new to play while awaiting more Stardew Valley content in its big 1.7 update , look no further than Wish Upon A Llama – a delightful life sim RPG mashup all about raising adorable animals . Wish Upon A Llama is almost too cute to handle. Having just launched a couple of days ago on PC, PlayStation 5, the Xbox Series X|S, and Nintendo Switch as indie developer Millionhare Studios' debut title, this wholesome sim lets you live life as a rancher in a pastel-perfect town. As the dev describes on its Steam page, it's a perfect game for all \"animal lovers,\" seeing you breed, care for, and raise various critters, ensuring they're fit for adoption and in tip-top shape. Wish Upon A Llama scratches other elements you might hope to see from bangers like Stardew Valley, too, including romance – and even raising children. Reviews on Valve's platform have already pinned Wish Upon A Llama as a \"Very Positive\" game as well, with folks praising its comfy vibes and fun gameplay loop. One person dubs it \"the absolute cutest game I have ever seen in my life,\" for example, while another writes, \"This has thoroughly scratched my cozy, Stardew Valley, fun little side game itch.\" Plenty of fans praise its inclusion of minigames, too, of which there are apparently a load of – something I'm quite keen on myself (just no Journey of the Prairie King, please). As one review reads, \"Incredibly fun with interesting characters. A lot of minigames when interacting with people and animals alike.\" Wish Upon A Llama is also currently on sale in celebration of its release, so if you're as sold on its vibrant aesthetic and cutesy creatures as I am, you can snag it now for just $17.99 at a nice 10% off – I know I will be. Searching for more new games to wishlist? Browse through our roundup of the best upcoming indie games for other great titles to look forward to.",
+   "image": "https://cdn.mos.cms.futurecdn.net/i7HTPWjQW8fwXhA95dkE9H-1920-80.jpg",
+   "ts": 1797014574.1127822,
+   "msg": 1521
+  },
+  "7b0d20c25bcb": {
+   "url": "https://insider-gaming.com/knights-of-the-old-republic-not-getting-xbox-game-pass-day-one-yet/",
+   "source": "Insider Gaming",
+   "title": "Knights of the Old Republic Not Getting XBOX Game Pass Day One Yet",
+   "summary": "An accidental asset stated that KOTOR would release on XBOX Game Pass day one, but a new announcement clears that up. The post Knights of the Old Republic Not Getting XBOX Game Pass Day One Yet appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1797014575.952786,
+   "msg": 1522
+  },
+  "6546376f341f": {
+   "url": "https://www.polygon.com/critical-role-video-game-update-adhoc-studio-dispatch/",
+   "source": "Polygon",
+   "title": "Critical Role’s Long-Awaited Video Game Is More Than a Dream: ‘We’re Deep in the Laboratory'",
+   "summary": "Critical Role and Dispatch developer AdHoc Studios’ Exandria video game is still in development and will share updates soon",
+   "content": "The last we heard about Critical Role's first video game was in 2025, when the project was first announced. About a year and a half later, we finally have an exciting update on the project. While it isn't a trailer or release window, the news does assure fans that the project is still alive, and they may not need to wait long for more concrete updates.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/06/vxma_s4_fg_00031723_still039.jpg",
+   "ts": 1797014577.6296518,
+   "msg": 1523
+  },
+  "d94ce7dda326": {
+   "url": "https://www.pcgamer.com/games/rpg/exodus-might-not-be-the-mass-effect-successor-im-looking-for/",
+   "source": "PC Gamer",
+   "title": "Exodus might not be the Mass Effect successor I'm looking for",
+   "summary": "If only because I really want everyone to stop talking.",
+   "content": "<p><br></p> BioWare is dead and Mass Effect 5 with it, but fans of glitzy, cinematic space RPGs still find themselves oddly well-provisioned. We've got Owlcat's Expanse game coming some time next year and, as of last night's Game Awards, a full-on, hour(ish)-long demo for Exodus . But having played that demo to completion, I'm not sure Exodus is gonna be filling Commander Shepard's boots when it releases in full, though I'm still willing to give it a shot. The outline is this: the demo lets you pick (but not customise) either a female or male version of protagonist Jun Aslan, it lets you make them a Fighter, Mage, or Thief (Soldier, Prodigy, or Operative, in the game's terms), and then it ships you off to a towering, mute space station with two of your pals to free a race of peaceable frog people from the reign of a tyrant. In fairness, it looks lovely, and what we get in the demo reminds me of the austere and mysterious representation of space we get in ME1 rather than the weirdly dense cosmos of 2 and 3. Everything is mute and towering and you are very, very small. The devs, correctly, take whatever opportunity they can to hit you with a skybox. But the quiet dignity of the void is not matched by your teammates, or by anyone, actually. Everyone's a talker and they talk constantly . Jun shouts, her enemies shout, her party member Elise—who occupies a mech suit and functions as your heavy—shouts. Even Suliman, the party's stealth guy whose face is made entirely of cheekbones, cannot shut up. In dialogue, in combat, they all natter constantly. (Image credit: Wizards of the Coast) In dialogue, this grates because everyone feels more like they are serving a purpose than embodying a character. Your advisors and party-members are fountains of proper nouns who are there to tell-not-show you exposition at breakneck speed, and when there isn't information to emit they fall back into well-worn tropes: Suliman, the cold and ruthless whisper in your ear; Elise, the warm-hearted counterbalance. Spock and Bones. It's not awful , and maybe the full game will impress me where the demo made a poor impression, but in a Mass-Effect-like game an aversion to your party members feels fatal. What did really feel quite bad, though, was the constant combat chatter. Everyone is yapping to a baffling degree while the bullets and magic powers fly. Your comrades are perpetually telling you about their powers, how charged they are, when they're fully charged, and when they think you should use them (which is always). They're also very encouraging, and will take time to affirm Jun's status as protagonist of the battlefield at every possible moment: \"Let's take this one together Jun!\" \"Just tell me when to go Jun!\" \"We can do it Jun!\" The constant reiteration of your protagonist's name makes the whole experience feel like a paintball outing your pals have organised for your birthday, and which they feel obliged to constantly put you at the centre of. I will say this, though: I enjoyed the combat for the most part, which takes the powers-and-guns-and-teammate-ability-wheel formula of, yes, Mass Effect and layers in a fair bit more complexity, asking you to combine your own powers and those of your allies to pull off synergies that ruin your enemies' day. (Image credit: Wizards of the Coast) Admittedly, I am both bad at videogames and did not quite have enough time in the demo to fully come to grips with how all those synergies worked, so many of them came more as pleasant surprises rather than the result of cold, hard tactical planning , but it feels like a system that rewards mixing and matching. It's just a demo, of course. Combat chatter can be made less frequent as development goes on, and perhaps the bits of character writing we get in this slice of the game just aren't the bits that shine best. As a known Mass Effect liker, I'm still curious to see how Exodus shakes out when it fully releases, but I can't say its demo has really whetted my appetite. 20",
+   "image": "https://cdn.mos.cms.futurecdn.net/uQ3bqNsxMaQ5PwRyf8DC7C-1920-80.jpg",
+   "ts": 1797014579.3033664,
+   "msg": 1524
   }
  },
- "updated_at": "2026-12-11T17:20:57Z"
+ "updated_at": "2026-12-11T18:46:55Z"
 }
