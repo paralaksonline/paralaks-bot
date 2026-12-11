@@ -1823,7 +1823,17 @@
   "6098d2f78c84": 1796974539.6234477,
   "bc0287263092": 1796974539.6235213,
   "63cf3d6bc823": 1796974539.6235292,
-  "9d63d3e1884e": 1796974539.6236331
+  "9d63d3e1884e": 1796974539.6236331,
+  "c8a6de2b5ece": 1796981290.6351607,
+  "deb4e6a45b27": 1796981290.6351607,
+  "3bb455f7559b": 1796981290.6351607,
+  "a850452dd3d1": 1796981363.6408448,
+  "bab3852607b0": 1796981365.3502257,
+  "82bfc1bf9549": 1796981367.0378923,
+  "5bf551b7288d": 1796981368.716572,
+  "2d63e9879852": 1796981368.7166374,
+  "0145fdec8a53": 1796981368.7166455,
+  "0e733426fa4f": 1796981370.398991
  },
  "sent": [
   {
@@ -8458,59 +8468,54 @@
    "game": "Marvel Rivals",
    "event": "marvel rivals season 11.5 downtime details",
    "msg": 1467
+  },
+  {
+   "id": "a850452dd3d1",
+   "ts": 1796981364.1501167,
+   "source": "Gematsu",
+   "title": "Nekome: Nazi Hunter launches in early 2027",
+   "game": "Nekome: Nazi Hunter",
+   "event": "nekome nazi hunter launches in early 2027",
+   "msg": 1468
+  },
+  {
+   "id": "bab3852607b0",
+   "ts": 1796981365.8378012,
+   "source": "Gematsu",
+   "title": "Fantasy action adventure RPG Dawnfire announced for PS5, Xbox Series, Switch 2, and PC",
+   "game": "Dawnfire",
+   "event": "dawnfire action adventure rpg announced",
+   "msg": 1469
+  },
+  {
+   "id": "82bfc1bf9549",
+   "ts": 1796981367.5164526,
+   "source": "IGN",
+   "title": "New Forza Horizon 6 Expansion is Set on Okinawa, Introduces Free Underglow for All Players",
+   "game": "Forza Horizon 6",
+   "event": "forza horizon 6 okinawa expansion announced",
+   "msg": 1470
+  },
+  {
+   "id": "0145fdec8a53",
+   "ts": 1796981369.1989048,
+   "source": "Eurogamer",
+   "title": "Former BioWare devs say studio's closure and cancellation of Mass Effect 5 was \"sad\", but creates a \"void\" for their game Exodus to fill",
+   "game": "Exodus",
+   "event": "former bioware devs talk about exodus and studio closure",
+   "msg": 1471
+  },
+  {
+   "id": "0e733426fa4f",
+   "ts": 1796981371.4435642,
+   "source": "Insider Gaming",
+   "title": "400 Cat Shelters Built to Celebrate PUBG United 2026",
+   "game": "PUBG Mobile",
+   "event": "pubg united 2026 event builds cat shelters in istanbul",
+   "msg": 1472
   }
  ],
  "pending": {
-  "acb3e9853b5e": {
-   "url": "https://www.gamesradar.com/games/action/marvels-iron-man-steam-ai-disclosure-suggests-ea-doesnt-know-if-or-where-it-used-ai-generative-ai-may-have-been-used/",
-   "source": "GamesRadar",
-   "title": "Marvel's Iron Man Steam AI disclosure suggests EA doesn't know if or where it used AI",
-   "summary": "Thank you, EA",
-   "content": "null Marvel's Iron Man , freshly re-revealed by EA studio Motive after a four-year wait, has an AI-generated content disclosure on Steam. True to EA's playbook, it suggests AI was used in the game's development but doesn't say how. The full disclosure reads: \"Generative AI may have been used in creating pre-rendered or live-generated content for this game. All such content is the result of a human-led artistic and creative process.\" The \"live-generated\" distinction raises an eyebrow. I read through a lot of Steam pages, and therefore a lot of AI disclosures, and I can tell you that heaps of games disclosing AI use are quick to say nothing is ever generated on the fly. This is, of course, just EA's boilerplate comment on AI use. You'll find the exact same disclosure on the Steam pages for some other EA games, including EA Sports FC 27 and EA Sports Madden NFL 27. However, this disclosure isn't attached to every recent EA game. Star Wars Zero Company, from developer Bit Reactor, doesn't use or disclose any generative AI. Interestingly, EA Sports College Football 27 has a more specific AI disclosure. It spells out areas where AI was evidently used to generate content, reading: \"Dynasty and RTG Modes - Storyline content in hub screen, Design Implementation and tuning\" \"Commentary scripting support\" \"Trophy Room Support\" \"Creating more realistic play calls made by CPU teams\" Similarly, the Road Rash: 30th Anniversary Edition disclosure reads: \"AI was used to upscale the resolution and framerate of the master full-motion video source material, enhancing the full-motion cinematics for an optional enhanced viewing experience.\" All of this indicates that Marvel's Iron Man does rely on generative AI in some way, even if it's not yet clear how because EA doesn't want to talk about it. Earlier this year, EA CEO Andrew Wilson said \"almost all – like 85% – of our quality assurance [work] is done with some kind of machine learning or AI-driven algorithm,\" yet \"we hire more QA people than we ever have.\" The latest Marvel's Iron Man trailer makes a show of what can almost be called a Tony Stark sim, with suit customization playing a major part between fights with recognizable villains. The game is due in 2027. EA's new buyers reportedly hope AI can be used to cut operating costs and boost profits, just in case that $20 billion in debt wasn't already concerning enough",
-   "image": "https://cdn.mos.cms.futurecdn.net/gAif4SBQJ5Fc9xiTxeNHbC-1920-80.jpg",
-   "ts": 1796668486.0923638,
-   "msg": 1148
-  },
-  "239df89b32b6": {
-   "url": "https://www.gematsu.com/2026/12/valor-mortis-new-game-update-launches-december-10",
-   "source": "Gematsu",
-   "title": "Valor Mortis ‘New Game+’ update launches December 10",
-   "summary": "Publisher Lyrical Games and developer One More Level will release the “New Game+” update for …",
-   "content": "Publisher Lyrical Games and developer One More Level will release the “New Game+” update for … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Valor-Mortis-Update_12-07-26.jpg",
-   "ts": 1796668487.7735493,
-   "msg": 1149
-  },
-  "9d97d2669364": {
-   "url": "https://www.polygon.com/pictonico-volume-3-impressions/",
-   "source": "Polygon",
-   "title": "Nintendo’s Most Neglected Game of 2026 Just Became a Must-Play",
-   "summary": "Nintendo's Pictonico! just got a fresh update, giving the neglected mobile game the boost it needed.",
-   "content": "Nintendo has had a banger of 2026 thanks to a steady stream of top-notch Switch 2 releases, but one of its best games isn’t on a console at all. Mobile game Pictonico! will end the year firmly in hidden gem territory after a quiet launch back in May. (So hidden, in fact, that it didn’t even manage to nab a Best Mobile Game nomination at this year’s Game Awards.) Despite a lack of buzz around it, the wacky minigame collection is an overlooked delight that deserves a second look — and its surprising new DLC only reinforces that.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/pictonico-cat-guitarist.jpg",
-   "ts": 1796668489.475405,
-   "msg": 1150
-  },
-  "ec290638b445": {
-   "url": "https://www.gamesradar.com/games/mass-effect/quote-of-the-day-from-mass-effect-3-veterans-we-underestimated-how-attached-people-would-become-to-the-characters/",
-   "source": "GamesRadar",
-   "title": "Mass Effect 3 veterans: \"We underestimated how attached people would become to the characters\"",
-   "summary": "Casey Hudson says the Citadel DLC came as a surprise",
-   "content": "null This is Quote of the Day, a daily column exclusive to GamesRadar+ members, highlighting the biggest talking points from major industry trends and our extensive magazine archive. It seems unlikely in 2026, in the wake of the Baldur's Gate 3 epilogue and with The Witcher 3: Songs of the Past somewhere over the horizon, but there was a time when one of the most acclaimed RPG series out there didn't realize just how much its audience enjoyed the characters it had created. Speaking in issue 99 of OXM, BioWare devs who had seen Mass Effect 3 over the line were reflecting on the trilogy as a whole. Asked what they'd learned from the final game's somewhat contentious ending, director Casey Hudson said that there were some distinct positives the team had drawn: \"One thing that really stood out for us is that we underestimated how attached people would become to the characters.\" Possibly that sounds naive, all these years later and after the likes of Baldur's Gate 3 would show just how strong that attachment can be. But Hudson points to Mass Effect 3's Citadel DLC - \"hours of pure character interaction\" - and says that \"we'd never have imagined that at the end of the trilogy, all people would want to do was spend more time with the characters, sort of bathing in the afterglow, getting closure and just having some time to live in this universe that they fought to save.\" Adding to that, senior level designer Dusty Everman said things like Citadel showed \"how invested a player is in the story, and how much they care about the outcomes,\" while Hudson says that those ideas would \"be built into our future games.\" That's obviously a little bitter-sweet at this point. Hudson has long-since departed BioWare (twice, since he originally left in 2014, returned in 2017, and left again in 2020), the studio has closed and Mass Effect 5 has been canceled , and it's the new generation of RPG developers that have most effectively taken up that mantle. Songs of the Past is something of a victory lap for CD Projekt Red, but I think that familiarity and fondness have been baked into that world, and the amount of post-launch support granted to Baldur's Gate 3 implies that Larian also picked up on something about just how beloved their characters could be. The unfortunate thing about the past is just how obvious some genuinely novel ideas can feel when you look back on them in hindsight, so I don't want to put Hudson's comments down too much. But it does still interest me that the studio that had already given life to Baldur's Gate, Jade Empire, KOTOR, and the Dragon Age and Mass Effect series was, in 2013, still adopting ideas that we think are basic tenets of the genre today.",
-   "image": "https://cdn.mos.cms.futurecdn.net/GQ4a8ibizVV3wdfLgTiQbZ-1920-80.jpg",
-   "ts": 1796668492.878946,
-   "msg": 1152
-  },
-  "0b506b905688": {
-   "url": "https://www.gamesradar.com/games/blizzcon-2028-dates-confirmed-as-blizzard-sets-the-stage-for-more-diablo-5-and-world-of-warcraft-news/",
-   "source": "GamesRadar",
-   "title": "BlizzCon 2028 dates confirmed as Blizzard sets stage for more Diablo 5 and World of Warcraft news",
-   "summary": "Keeping up with the a two-year schedule, it seems",
-   "content": "<p><br></p> Now that BlizzCon 2026 is a good few months behind us, Blizzard is finally ready to unveil when its next big showcase will be – and it's bound to feature Diablo 5 (and, of course, World of Warcraft) news, considering the dates. BlizzCon is indeed returning to the Anaheim Convention Center in California, though it won't take place next year. It's two years off this time around, perhaps following a new schedule that Blizzard set in 2026 with its canceled 2024 and 2025 events. The next BlizzCon will take place on November 18-19, 2028, to be precise, meaning it'll commence right at the tail end of the year – and, more than likely, feature some big news. After all, Diablo 5 is coming sometime in 2029 – just a year following BlizzCon (or months , potentially, depending on the exact date). It's likely we'll get a specific launch day out of Blizzard then, if not earlier, with a deeper dive into everything the action RPG has to offer. The potential of Diablo 5 news is made even more exciting thanks to Blizzard's new \"dedicated team\" overseeing legacy franchises like Diablo, too. While we don't know much about it yet, World of Warcraft vice president Holly Longdale is leading the team and has already mentioned the developers underneath her will show \"love\" to Diablo (and StarCraft, which may also point to a reveal of its own third-person shooter at the 2028 BlizzCon). We've got World of Warcraft: Forever , which arrived quite recently, too – shortly after its debut at the latest BlizzCon, actually. The next showcase might give a glimpse of its future content. There's no shortage of potential news, honestly. Heck, Blizzard has other AAA names under its belt, like Overwatch , as well. It's tough to pinpoint anything until the studio confirms it, though – and it does admit that it will provide a bit more information closer to BlizzCon 2028, as per a press release we've received on the event. Sadly, however, that's about all for now… fingers crossed for more soon. Path of Exile co-creator worries Blizzard will go \"too broad\" with Diablo 5: \"It's OK to not appeal to every Diablo player\"",
-   "image": "https://cdn.mos.cms.futurecdn.net/k5hcMveRsjDzb7WJrG377c-1920-80.jpg",
-   "ts": 1796668582.85579,
-   "msg": 1153
-  },
   "37650e9678d9": {
    "url": "https://www.polygon.com/petit-planet-tree-sap-locations-how-to-get/",
    "source": "Polygon",
@@ -11460,7 +11465,57 @@
    "image": null,
    "ts": 1796974540.2508717,
    "msg": 1467
+  },
+  "a850452dd3d1": {
+   "url": "https://www.gematsu.com/2026/12/nekome-nazi-hunter-launches-in-early-2027",
+   "source": "Gematsu",
+   "title": "Nekome: Nazi Hunter launches in early 2027",
+   "summary": "Single-player, third-person action combat game Nekome: Nazi Hunter will launch for PlayStation 5, Xbox Series, …",
+   "content": "Single-player, third-person action combat game Nekome: Nazi Hunter will launch for PlayStation 5, Xbox Series… Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Nekome-Nazi-Hunter_2026_12-10-26_006.jpg",
+   "ts": 1796981364.1501231,
+   "msg": 1468
+  },
+  "bab3852607b0": {
+   "url": "https://www.gematsu.com/2026/12/fantasy-action-adventure-rpg-dawnfire-announced-for-ps5-xbox-series-switch-2-and-pc",
+   "source": "Gematsu",
+   "title": "Fantasy action adventure RPG Dawnfire announced for PS5, Xbox Series, Switch 2, and PC",
+   "summary": "ProbablyMonsters has announced Dawnfire, an action adventure RPG where players must save the colorful fantasy …",
+   "content": "ProbablyMonsters has announced Dawnfire, an action adventure RPG where players must save the colorful fantasy … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Dawnfire_2026_12-10-26_010.jpg",
+   "ts": 1796981365.8378086,
+   "msg": 1469
+  },
+  "82bfc1bf9549": {
+   "url": "https://www.ign.com/articles/new-forza-horizon-6-expansion-is-set-on-okinawa-introduces-free-underglow-for-all-players",
+   "source": "IGN",
+   "title": "New Forza Horizon 6 Expansion is Set on Okinawa, Introduces Free Underglow for All Players",
+   "summary": "Forza Horizon 6: Racers Paradise features three new Time Attack circuits and the largest map for a Forza expansion to date.",
+   "content": "Playground Games has revealed a glimpse of next January’s first Forza Horizon 6 expansion at The Games Awards 2026. Forza Horizon 6: Racers Paradise will be available on January 21. Set on Okinawa and featuring a new campaign presented via Horizon Japan’s in-world Moto Auto Magazine, Racers Paradise will feature four separate racing scenes to take on. These are themed around pro racing and tuning, off-roading, exotic and luxury cars, and Okinawa’s muscle and hot rod scene. Completing all events for a scene will earn the opportunity to compete in a 1v1 boss race, from which you can win their car for your garage. Rule all these new racing scenes, and complete the new Horizon Story “The Project”, and you’ll be able to take on Okinawa’s greatest racer Tae-jun Kinjo, played by Fast & Furious star Sung Kang. Described as the largest map for a Forza Horizon expansion to date, Okinawa promises to be a tropical paradise that includes breathtaking coastal routes, a dense rainforest, pineapple and banana plantations, and Okinawa’s neon-splashed capital city, Naha. It will also feature three new Time Attack circuits, a new Drift Attack circuit, and a new Drag Meet. Racers Paradise will also introduce knockout racing, 83 new garage customisation items, and the ability to display up to five cars in any of your garages. The update will inject a variety of free features for all Forza Horizon 6 players, too, including the ability to “equip many of your favourite cars” with customisable underglow, 14 new advanced paint types (including colour-shift and foils), new music, and facial hair and makeup options for our driver avatars. Racers Paradise will introduce 10 new-to-Horizon cars, listed below: 2024 Ferrari SF90 XX Stradale 2024 Porsche Cayenne Turbo GT 2024 Yangwang U9 2023 Maserati MCXtrema 2022 Hyundai Elantra N 2020 Bentley Bacalar 1988 Nissan #18 Nissan 200SX Safari Rally 1987 Nissan #23 Nissan March Super Turbo 1966 Toyota Stout Drift Truck 1965 Chevrolet Impala Super Sport IGN’s Forza Horizon 6 review awarded it a 10/10, calling it “the best-looking and best-sounding game Playground has produced to date, set in the most wonderfully realised map it’s ever crafted.” Forza Horizon 6 arrives on PS5 on January 26, 2027, although players who opt for the premium edition will be able to play it early, from January 21, alongside the arrival of Racers Paradise. To catch up on all the awards and announcements from The Game Awards, check out The Game Awards 2026 Winners: The Full List , and The Game Awards 2026: Everything Announced .",
+   "image": "https://assets-prd.ignimgs.com/2026/12/11/forza-horizon-6-racers-paradise-1280-1796968037231.jpg",
+   "ts": 1796981367.5164578,
+   "msg": 1470
+  },
+  "0145fdec8a53": {
+   "url": "https://www.eurogamer.net/bioware-closure-mass-effect-cancellation-exodus-archetype",
+   "source": "Eurogamer",
+   "title": "Former BioWare devs say studio's closure and cancellation of Mass Effect 5 was \"sad\", but creates a \"void\" for their game Exodus to fill",
+   "summary": "The closure of BioWare and cancellation of Mass Effect 5 is bittersweet for the makers of Exodus, the developers leading the project have told me. On the one hand, they say they're sad about the outcome because they worked at BioWare for many years and it influenced both them and the game they're making. But on the other hand, they say there is undeniably now an opportunity, a void to fill. Read more",
+   "content": "",
+   "image": "https://assetsio.gnwcdn.com/exodus-bioware-mass-effect.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "ts": 1796981369.1989098,
+   "msg": 1471
+  },
+  "0e733426fa4f": {
+   "url": "https://insider-gaming.com/cat-shelters-built-for-pubg-united-2026/",
+   "source": "Insider Gaming",
+   "title": "400 Cat Shelters Built to Celebrate PUBG United 2026",
+   "summary": "Istanbul's street cats will benefit from 400 cat shelters built to celebrate the PUBG United 2026 event from December 11-13. The post 400 Cat Shelters Built to Celebrate PUBG United 2026 appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1796981371.4435694,
+   "msg": 1472
   }
  },
- "updated_at": "2026-12-11T07:39:36Z"
+ "updated_at": "2026-12-11T09:33:27Z"
 }
