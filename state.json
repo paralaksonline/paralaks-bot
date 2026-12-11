@@ -1,14 +1,6 @@
 {
  "telegram_offset": 990434163,
  "seen": {
-  "99d4eb998b7b": 1795815107.2438245,
-  "31f9177e865a": 1795815107.2438245,
-  "57b8165767f9": 1795815107.2438245,
-  "9cf4596b4e5b": 1795815107.2438245,
-  "d44c22ab84a1": 1795815112.6487272,
-  "1a91c45ff749": 1795815112.6487565,
-  "7df76b1882ef": 1795815112.648763,
-  "95d7e0b64c2f": 1795815112.648768,
   "58bb301ad65e": 1795818737.674923,
   "a76528094bc5": 1795818737.674923,
   "c07334fcd284": 1795818742.3037055,
@@ -1896,7 +1888,11 @@
   "e19530b7905b": 1797023633.7288194,
   "3858e02a65b5": 1797023633.72889,
   "33d02980f4f6": 1797023633.7288995,
-  "0b66b75fe4b2": 1797023635.3463607
+  "0b66b75fe4b2": 1797023635.3463607,
+  "5d11c9ea7df6": 1797027897.4352171,
+  "853b965b3880": 1797027899.0001795,
+  "c6e27b806907": 1797027900.5328205,
+  "7e8f617d8732": 1797027900.532916
  },
  "sent": [
   {
@@ -8909,39 +8905,36 @@
    "game": "EA Sports FC 27",
    "event": "vejrgang points deducted in fc pro open 27",
    "msg": 1542
+  },
+  {
+   "id": "5d11c9ea7df6",
+   "ts": 1797027897.8000538,
+   "source": "IGN",
+   "title": "Spyro: A Realm Beyond - Here’s What Comes in Each Edition",
+   "game": "Spyro: A Realm Beyond",
+   "event": "spyro a realm beyond editions detailed",
+   "msg": 1543
+  },
+  {
+   "id": "853b965b3880",
+   "ts": 1797027899.3326986,
+   "source": "IGN",
+   "title": "This Awesome Duskbloods-Themed Switch 2 Is Now Available to Preorder",
+   "game": "Duskbloods",
+   "event": "duskbloods themed switch 2 preorders open",
+   "msg": 1544
+  },
+  {
+   "id": "7e8f617d8732",
+   "ts": 1797027900.8601193,
+   "source": "GamesRadar",
+   "title": "State of Decay 3 head says surviving Xbox departure was \"like catching falling knives every day\"",
+   "game": "State of Decay 3",
+   "event": "state of decay 3 dev on xbox departure",
+   "msg": 1545
   }
  ],
  "pending": {
-  "2040e038cc19": {
-   "url": "https://www.videogameschronicle.com/news/bafta-awards-says-games-that-use-ai-wont-be-banned-but-the-emphasis-really-is-on-the-human-contribution/",
-   "source": "VGC",
-   "title": "BAFTA Awards says games that use AI won’t be banned, but ‘the emphasis really is on the human contribution’",
-   "summary": "\"BAFTA’s criteria is excellence,\" it tells VGC",
-   "content": "BAFTA’s criteria is excellence… Source",
-   "image": "https://www.videogameschronicle.com/files/2020/03/BAFTA-games-2020-scaled.jpg",
-   "ts": 1796751422.5884106,
-   "msg": 1229
-  },
-  "2bd6fe08606a": {
-   "url": "https://www.videogameschronicle.com/guide/gta-6-ten-pin-trophy-achievement-guide/",
-   "source": "VGC",
-   "title": "GTA 6: Ten Pin trophy and achievement guide",
-   "summary": "How to unlock the Ten Pin trophy and achievement in Grand Theft Auto 6",
-   "content": "How to unlock the Ten Pin trophy and achievement in Grand Theft Auto 6… Source",
-   "image": "https://www.videogameschronicle.com/files/2026/12/GTA-6-Ten-Pin-trophy-and-achievement-guide-1.jpg",
-   "ts": 1796751424.174177,
-   "msg": 1230
-  },
-  "dad4883a4695": {
-   "url": "https://www.gamesradar.com/games/roguelike/indie-game-where-you-drink-with-an-anime-girl-and-throw-up-a-lot-is-steams-latest-banger-boasts-overwhelmingly-positive-reviews-and-a-concurrent-peak-of-over-100k-players/",
-   "source": "GamesRadar",
-   "title": "Indie game where you get drunk with anime girl hits Steam with \"Overwhelmingly Positive\" reviews",
-   "summary": "Drunken Goddess Reflux is exactly what it sounds like",
-   "content": "<p><br></p> Another week, another indie hit on Steam – except this time, it's Drunken Goddess Reflux: a game in which you drink alongside a demonic anime girl… and vomit, a lot. Yes, you read that right. Drunken Goddess Reflux, as developer and publisher Alliance Arts describes it over on Steam , has you \"face off in a Russian roulette drinking survival with a demon who'd kill for you – or kill you – where it's puke or be puked on for your soul.\" The demon in question is, of course, a pink-haired yandere anime girl that reviewers are already dubbing \"mommy.\" And, perhaps unsurprisingly, the game is doing serious numbers. It's got a solid \"Overwhelmingly Positive\" rating despite launching only earlier today, with players hyping its \"insanely good value\" and calling it \"a great roguelike game of chance.\" There's tons of praise for the sound design and, sigh , the visuals – and, honestly, I can't fault it after taking a look through the trailer and screenshots myself. The color pop, music, and psychological horror elements are both eye- and ear-catching, to say the least. I'm not surprised to see it blowing up, either. According to SteamDB , Drunken Goddess Reflux is soaring the charts, having hit a mind-boggling peak of 109,934 concurrent players a couple of hours ago. Heck, as I'm writing this, there are a whopping 71,177 fans in-game – probably throwing up in front of the evidently revered demon girl adorning all of the Russian roulette's vivid art… because why not? Drunken Goddess Reflux (as eloquently put as its title is) appears to be one great time – even if it involves puking and risking your virtual life, I suppose. Searching for more new games to wishlist? Browse through our roundup of the best upcoming indie games for other great titles to look forward to.",
-   "image": "https://cdn.mos.cms.futurecdn.net/KrocDcjmjjSWTDfko2sq5h-1920-80.jpg",
-   "ts": 1796751425.7610025,
-   "msg": 1231
-  },
   "6d7f8dca645e": {
    "url": "https://www.gamesradar.com/games/despite-bioware-closure-and-layoffs-ea-co-founder-says-controversial-usd55b-buyout-will-work-because-the-publisher-is-getting-owned-by-someone-who-seems-to-love-games-and-has-deep-pockets/",
    "source": "GamesRadar",
@@ -11911,7 +11904,37 @@
    "image": null,
    "ts": 1797023635.912904,
    "msg": 1542
+  },
+  "5d11c9ea7df6": {
+   "url": "https://www.ign.com/articles/spyro-a-realm-beyond-where-to-buy",
+   "source": "IGN",
+   "title": "Spyro: A Realm Beyond - Here’s What Comes in Each Edition",
+   "summary": "",
+   "content": "Spyro: A Realm Beyond is set to release on PS5, Switch 2, Xbox Series X|S, and PC on April 2 . It’s a 3D platformer made by developer Toys for Bob, which also made Crash Bandicoot 4 and the Spyro Reignited Trilogy. It’s the first original Spyro game in nearly 20 years. It’s available to preorder now in various editions ( see it at Amazon ). Let’s get into the details to see what comes in each version. Spyro: A Realm Beyond (Standard Edition) PS5 Amazon | Best Buy | GameStop | Target | PS Store (digital) Switch 2 Amazon | Best Buy | GameStop | Target | eShop (digital) Xbox Amazon | Best Buy | GameStop | Target | Xbox Store (digital) PC Steam If all you want is the game, the standard edition is the one for you. Preorder on your platform of choice. Spyro: A Realm Beyond - Digital Deluxe Edition Get it for PS5 - $69.99 Get it for Switch 2 - $69.99 Get it for Xbox - $69.99 Get it for PC (Steam) - $69.99 The digital deluxe edition costs $10 more than the standard edition. It comes with the game, plus the following digital extras: 3 days early access (starting March 30) 10 skins for Spyro (Dark Spyro, Cobbled, Dream Weaver, Prism, Gunnar, Smoldering Dude, Lucas, The Classic, Ornate and Jarvis) Spyro: Realms and Reignited Bundle Get it for PS5 - $79.99 Get it for Xbox - $79.99 Get it for PC - $79.99 If you don't own the Reignited trilogy, which contains remasters of the original Spyro trilogy, you can get it bundled with the deluxe edition of the new game for $79.99. Note that, because the trilogy is not available on Switch 2, this bundle is also not available on that particular platform. Preorder Bonus Preorder any version of Spyro: A Realm Beyond by April 2, and you’ll get the following in-game extra: Chonky Spyro Skin What Is Spyro: A Realm Beyond? Spyro: A Realm Beyond is the first original Spyro game since 2008’s Spryo: Dawn of the Dragon. It’s a colorful platformer that kicks off when Spyro gets stranded far from home in the enchanted land of Emestria just as “an ancient darkness” returns to the land “to drain the world of its magic.” Once again, you control the titular purple dragon, running and flying through big, open environments, collecting gems, navigating obstacles, and fighting the invading enemies. It looks like a really fun platformer, the kind we don’t get many of anymore. I for one am looking forward to it. More Preorder Guides",
+   "image": "https://assets-prd.ignimgs.com/2026/12/11/untitled-design-1797016934400.png",
+   "ts": 1797027897.8000574,
+   "msg": 1543
+  },
+  "853b965b3880": {
+   "url": "https://www.ign.com/articles/this-awesome-duskbloods-themed-switch-2-is-now-available-to-preorder",
+   "source": "IGN",
+   "title": "This Awesome Duskbloods-Themed Switch 2 Is Now Available to Preorder",
+   "summary": "",
+   "content": "FromSoft’s upcoming Switch 2-exclusive game The Duskbloods is out on March 18, and releasing right alongside is Nintendo Switch 2 - The Duskbloods Limited Edition. This is a stylish black-and-red variant of the Nintendo Switch 2 hardware, all decked out in Duskbloods imagery. It’s glorious, and it’s available to preorder now for $519.99 at Best Buy and the Nintendo Store . Nintendo Switch 2: The Duskbloods Limited Edition Get it at Best Buy - $519.99 Get it at Nintendo Store - $519.99 Before we dive in, I want to state right here in bold letters: the game does NOT come with the console . If you’re interested in actually playing The Duskbloods on your limited-edition Switch 2 hardware, you’ll need to buy the game separately. Thankfully, here’s everything you need to know to preorder The Duskbloods , including what comes in each edition, where it’s available, how much it costs, and much more. Now back to this limited-edition Switch 2. This Duskbloody take (if I may) on the Switch 2 hardware is black and maroon, and all kinds of moody. The dock is black, just like the standard one, but the front of it has a dark red wheel pattern, and the back has a bloody moon design, both inspired by the game. The back of the Switch 2 itself (the back side of the screen) is also etched in red imagery. Finally, the Joy-Cons 2 that come with the console are blood-red and look pretty great if you ask me. I haven’t played the game myself (I missed the beta), but the red-and-black hardware looks really sharp. Let’s hope the game lives up to the stylish design. Other than the designs on the hardware, this is a standard Switch 2 console and can play any games the non-Duskbloody version can. These limited-edition consoles tend to sell out pretty quickly, so I’d lock in a preorder if I wanted one. I’ll keep updating this page as the console rolls out at other retailers, so check back if they’re already sold out when you read this.",
+   "image": "https://assets-prd.ignimgs.com/2026/12/11/switch-2-duskbloods-limited-edition-preorder-1797021326563.jpeg",
+   "ts": 1797027899.3327022,
+   "msg": 1544
+  },
+  "7e8f617d8732": {
+   "url": "https://www.gamesradar.com/games/survival/state-of-decay-3-head-says-surviving-xbox-departure-was-like-catching-falling-knives-every-day/",
+   "source": "GamesRadar",
+   "title": "State of Decay 3 head says surviving Xbox departure was \"like catching falling knives every day\"",
+   "summary": "Undead Labs had a rougher summer than most, but lives to tell the tale",
+   "content": "null It’s no small miracle that Undead Labs and State of Decay 3 are still standing. After a drastic shift in leadership at Xbox earlier this year, the studio and upcoming zombie survival game were among the first on the chopping block as Microsoft cut its losses and many of its teams. Philip Holt, who serves as studio head at Undead Labs, spoke to Knowledge , an industry newsletter from our friends at Edge, about the transition away from Xbox and, predictably, it sounds like things were a little touch and go for a while. \"So much of the summer was spent just trying to ensure that we survived,\" Holt says. \"At one point I told somebody it was like catching falling knives every day.\" Eventually the team did make it, becoming a worker-owned independent studio in a managed buyout and securing the future of State of Decay 3 through a publishing agreement with Secret Mode, which just secured a win at The Game Awards with Star Wars: Galactic Racer. Until then though, Holt says a bit of bullishness went a long way, admitting, \"I had a sort of naive optimism that no matter what, there was going to be a good outcome...I think that helped as we navigated each of the steps, because it was like trying to find a pathway through a forest.\" Unfortunately, the team did not come out unscathed, weathering layoffs as many other teams leaving the Microsoft umbrella similarly experienced. Now that the studio's survived the immediate fallout of Xbox's departure and had the ability to reset, it's heads down on State of Decay 3, which will now be launching into PC early access in 2027 before eventually coming to multiple platforms. This marks a pretty massive shift from before, where it was expected that State of Decay 3 would launch day one on Xbox Game Pass whenever it was finished. Now, thankfully it sounds like the days of catching knives are behind the studio, which can devote itself to making State of Decay 3 alongside its community in the months and years to come. These are the 10 best survival games to play right now",
+   "image": "https://cdn.mos.cms.futurecdn.net/7jEQKJCKcfQLgrom3hQjX3-1920-80.jpg",
+   "ts": 1797027900.8601227,
+   "msg": 1545
   }
  },
- "updated_at": "2026-12-11T21:17:51Z"
+ "updated_at": "2026-12-11T22:28:56Z"
 }
