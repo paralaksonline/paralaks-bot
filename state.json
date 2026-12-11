@@ -1,7 +1,6 @@
 {
  "telegram_offset": 990434163,
  "seen": {
-  "bc322ad47a5a": 1795739830.9770467,
   "006357569dca": 1795747926.1716702,
   "17049eb0bec2": 1795751411.3705037,
   "b7e598102ad4": 1795755116.848695,
@@ -1590,18 +1589,23 @@
   "6ae7cd1883c1": 1796945996.1841502,
   "dcecfe48ea1a": 1796945996.1842413,
   "710d5547c027": 1796945996.1842482,
-  "49244368235a": 1796945996.1842537
+  "49244368235a": 1796945996.1842537,
+  "9698c2c78a92": 1796949910.5432916,
+  "0a8359641116": 1796949919.7627795,
+  "4f40f7712120": 1796949919.7628114,
+  "2e0dc86be6c1": 1796949921.5113666,
+  "c741bc0256e2": 1796949923.2059402,
+  "884912ccf31e": 1796949928.6773705,
+  "7fe17a662d27": 1796949934.0927293,
+  "a1f7da94a018": 1796949934.09282,
+  "02478c45623b": 1796949937.2034533,
+  "53db8c6069e6": 1796949952.6590312,
+  "d61c98908b97": 1796949954.4300985,
+  "1cd2b8906e95": 1796949954.4301639,
+  "2e6b857ffaa3": 1796949956.2071743,
+  "bc986ac57119": 1796949958.3891914
  },
  "sent": [
-  {
-   "id": "bc322ad47a5a",
-   "ts": 1795739831.450784,
-   "source": "IGN",
-   "title": "After Playing Infinity Nikki 3.0 for Four Hours, its New Cities and Outfits Are Just Some of the Additions Worth Returning For",
-   "game": "Infinity Nikki",
-   "event": "infinity nikki update 3.0 impressions",
-   "msg": 667
-  },
   {
    "id": "006357569dca",
    "ts": 1795747926.682767,
@@ -7910,109 +7914,99 @@
    "game": "Team Fortress 2",
    "event": "team fortress 2 update released",
    "msg": 1430
+  },
+  {
+   "id": "4f40f7712120",
+   "ts": 1796949920.3112304,
+   "source": "IGN",
+   "title": "Save Mass Effect Campaign Comes to The Game Awards With a Mobile Billboard Driving Around LA",
+   "game": "Mass Effect",
+   "event": "save mass effect billboard at the game awards",
+   "msg": 1431
+  },
+  {
+   "id": "2e0dc86be6c1",
+   "ts": 1796949922.0058298,
+   "source": "VGC",
+   "title": "GTA 6 All Endings Explained: How to Get Every Ending",
+   "game": "GTA 6",
+   "event": "gta 6 all endings guide",
+   "msg": 1432
+  },
+  {
+   "id": "c741bc0256e2",
+   "ts": 1796949927.477255,
+   "source": "Insider Gaming",
+   "title": "When Should You Sell Your DaCity Coin in GTA 6? AudaCity Missions, Explained",
+   "game": "GTA 6",
+   "event": "gta 6 dacity coin audacity missions guide",
+   "msg": 1433
+  },
+  {
+   "id": "884912ccf31e",
+   "ts": 1796949932.8926167,
+   "source": "Insider Gaming",
+   "title": "Which VIPs Should You Pick in GTA 6? ‘Headliners’ Mission, Explained",
+   "game": "GTA 6",
+   "event": "gta 6 headliners mission vips guide",
+   "msg": 1434
+  },
+  {
+   "id": "a1f7da94a018",
+   "ts": 1796949936.0033703,
+   "source": "Insider Gaming",
+   "title": "GTA 6 is No Longer The Highest-Rated Game of All Time",
+   "game": "GTA 6",
+   "event": "gta 6 drops on metacritic behind ocarina of time",
+   "msg": 1435
+  },
+  {
+   "id": "02478c45623b",
+   "ts": 1796949938.3274493,
+   "source": "Gematsu",
+   "title": "Dark and melancholic action adventure game C2135 announced for consoles, PC",
+   "game": "C2135",
+   "event": "c2135 announced for consoles and pc",
+   "msg": 1436
+  },
+  {
+   "id": "53db8c6069e6",
+   "ts": 1796949953.2299857,
+   "source": "Gematsu",
+   "title": "Co-op castle-siege game Besiege Together announced for PC",
+   "game": "Besiege Together",
+   "event": "besiege together announced for pc",
+   "msg": 1437
+  },
+  {
+   "id": "1cd2b8906e95",
+   "ts": 1796949955.007054,
+   "source": "Polygon",
+   "title": "The Game Awards 2026 Full Winners List",
+   "game": "",
+   "event": "the game awards 2026 winners announced",
+   "msg": 1438
+  },
+  {
+   "id": "2e6b857ffaa3",
+   "ts": 1796949957.1891022,
+   "source": "Gematsu",
+   "title": "Puzzle adventure game The Fall of Sil Myrrha announced for PS5, Xbox Series, Switch 2, and PC",
+   "game": "The Fall of Sil Myrrha",
+   "event": "the fall of sil myrrha announced",
+   "msg": 1439
+  },
+  {
+   "id": "bc986ac57119",
+   "ts": 1796949959.3581302,
+   "source": "Insider Gaming",
+   "title": "Guild Wars 2 Spotlighted at The Game Awards 2026",
+   "game": "Guild Wars 2",
+   "event": "guild wars 2 featured at the game awards 2026",
+   "msg": 1440
   }
  ],
  "pending": {
-  "f32a4899ab36": {
-   "url": "https://www.polygon.com/final-fantasy-7-revelation-midgar-2027/",
-   "source": "Polygon",
-   "title": "Final Fantasy Officially Returns to Midgar in New 2027 Release",
-   "summary": "The quest to save the planet comes full circle",
-   "content": "The Final Fantasy 7 trilogy has had a long, eventful journey. The Square Enix project set out to adapt the 1997 RPG, capturing the epic scale, cinematic spectacle, emotional story, and deep gameplay with all the power that modern tech can provide. The first entry, Final Fantasy 7 Remake (2020), opens the tale in Midgar—a steampunk metropolis controlled by the Shinra Electric Power Company. Mercenary Cloud Strife falls in with an eco-terrorist group called Avalanche, which fights to stop the megacorporation from exploiting the planet. However, a bigger threat emerges in the form of Sephiroth , an unhinged war hero viewing himself as the world's anointed ruler. Realizing the stakes, Cloud and company set out to stop this maniac before he lays everything to waste. Of course, doing so requires venturing outside Midgar.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/midgar-final-fantasy-7.jpg",
-   "ts": 1796620224.9248674,
-   "msg": 1104
-  },
-  "7776f402eaae": {
-   "url": "https://www.ign.com/articles/halo-co-creator-marcus-lehto-says-hes-open-to-helping-methodical-games-with-the-franchises-next-chapter",
-   "source": "IGN",
-   "title": "Halo Co-Creator Marcus Lehto Says He's Open to Helping Methodical Games With the Franchise's Next Chapter",
-   "summary": "The next Halo game is being overseen by Xbox and Activision's Methodical Games, and franchise co-creator Marcus Lehto said he's willing to lend a hand if it wants the help.",
-   "content": "The next Halo game is being overseen by Xbox and Activision's Methodical Games, and franchise co-creator Marcus Lehto said he's willing to lend a hand if it wants the help. The flagship Xbox franchise has been in a rough patch the last few years. It's been almost five years to the day since Halo Infinite launched for Xbox Series X/S, and outside of Paramount's short-lived TV show and this year's original Halo remake , the franchise hasn't given fans much reason to be excited – but Xbox aims to change that. Activision, which was handed the reins to the series back in September, announced just last week that it had acquired Methodical so that it could lead the development of the Halo franchise moving forward . Comprised of staff with experience on shooters like Gears of War, Call of Duty, Apex Legends, Titanfall, Destiny, Fortnite, and even Halo, the goal is to get things back on track. Microsoft clearly cares about bringing Halo back into the public consciousness, but doing that will be easier said than done. It's safe to say Lehto, who helped Bungie mold Halo, Master Chief, and the series as a whole across multiple installments, knows a thing or two about the franchise. He also headed up the now-shuttered V1 Interactive and chipped in on EA's Battlefield for a few years. Now, working as a consultant for game studios and startups, he's taken the time to congratulate the Methodical team on its new gig. Oh, and if they ever need a bit of guidance, he took the time to remind them that he won't be too hard to reach. \"Halo is a universe I've spent a huge part of my life building, and I'm excited to see where this team takes it. Wishing you all the best,\" he said on X/Twitter . \"If my experience can help along the way, I’d welcome the conversation.\" As far as we know, Lehto hasn't talked to anyone at Activision or Microsoft, and it's been a long time since he last officially contributed to a Halo game's development. There's no telling if Methodical will take him up on his offer, but just the thought that the door is open already has longtime fans on the edges of their seats. \"Please hire Marcus,\" one fan said , tagging Methodical and Activision. \"Please hire him ASAP,\" another said . As noted by Windows Central and many, many of Lehto's social media followers, Methodical is, indeed, hiring for a number of positions , including art director. After designing Master Chief, one of the most iconic video game characters of all time, it is a role that would seemingly make a lot of sense. His brief comment on the matter suggested that he's simply open to consulting for now, but with the future uncertain, there's no telling where things could go. \"Art director role looks good on you sir....\" another reply said . \"Hope they at the very least give you the time of day to chat :)\" @game_fabricator @MethodicalGames Even if you're considered as a consultant is good enough for me https://t.co/cAMqUvcZfM — Stache Twentyfour (@StacheTwenty4) December 4, 2026 For now, there is no word on what shape Methodical's first shot at Halo will take or when it will even release. We're hoping for the best . In the meantime, you can read IGN's 7/10 review of Halo: Campaign Evolved.",
-   "image": "https://assets-prd.ignimgs.com/2026/09/29/assets-2026-06-1780857686-3b-hce-energy-sword-no-logo-3840x2180-1790710842204.png",
-   "ts": 1796624690.0883467,
-   "msg": 1105
-  },
-  "efc341e23c5c": {
-   "url": "https://www.eurogamer.net/grand-theft-auto-6-snow-weather-tech-modder",
-   "source": "Eurogamer",
-   "title": "GTA 6 already has snow, modders discover, sparking even more speculation there's a festive holiday event waiting to happen",
-   "summary": "Of all the different weather scenarios possible in Grand Theft Auto 6 , snow is not among them. That is, in part, because it doesn't snow in Florida, the real-world American state the game's Leonida is based on. But that doesn't mean GTA 6's engine isn't capable of creating snow, as some modders have found. Read more",
-   "content": "",
-   "image": "https://assetsio.gnwcdn.com/gta-6-headline-launch-gallery-10.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "ts": 1796636599.7666638,
-   "msg": 1106
-  },
-  "e373ece4afee": {
-   "url": "https://insider-gaming.com/cdl-2027-kick-off-tournament-bracket-locked/",
-   "source": "Insider Gaming",
-   "title": "CDL 2027’s Kick-off Tournament Bracket is Locked In, But The Challengers Teams Aren’t",
-   "summary": "The Call of Duty League's Pro-Am Kick-off event's bracket is locked in ahead of the run set to land next weekend. The post CDL 2027’s Kick-off Tournament Bracket is Locked In, But The Challengers Teams Aren’t appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1796641222.2728858,
-   "msg": 1107
-  },
-  "7cf00475128c": {
-   "url": "https://insider-gaming.com/t1-make-overwatch-history-with-world-finals-victory/",
-   "source": "Insider Gaming",
-   "title": "T1 Make Overwatch History with World Finals Victory",
-   "summary": "T1 has become the Overwatch World Champions after a historic victory at the Overwatch Champions Series 2026 World Finals in Guangzhou, China. The post T1 Make Overwatch History with World Finals Victory appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1796641224.0614474,
-   "msg": 1108
-  },
-  "4b95dbcb56df": {
-   "url": "https://www.videogameschronicle.com/news/star-wars-galactic-racer-gets-free-speed-legends-update-adding-new-racers-scenarios-and-private-lobbies/",
-   "source": "VGC",
-   "title": "Star Wars Galactic Racer gets free Speed Legends update adding new racers, scenarios and private lobbies",
-   "summary": "Paid DLC including ships inspired by Solo and The Mandalorian has also been added",
-   "content": "Paid DLC including ships inspired by Solo and The Mandalorian has also been added… Source",
-   "image": "https://www.videogameschronicle.com/files/2026/12/videoframe_14075.jpg",
-   "ts": 1796641225.7369895,
-   "msg": 1109
-  },
-  "368acd1ccc2d": {
-   "url": "https://insider-gaming.com/marvel-rivals-season-11-5-release-date-start-times-new-hero/",
-   "source": "Insider Gaming",
-   "title": "Marvel Rivals Season 11.5 Release Date, Start Times & New Hero",
-   "summary": "Marvel Rivals Season 11.5 is on the horizon, so here's when you can expect to dive in, as well as which Hero is on the way. The post Marvel Rivals Season 11.5 Release Date, Start Times & New Hero appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1796641227.5046108,
-   "msg": 1110
-  },
-  "33c75f154819": {
-   "url": "https://insider-gaming.com/barca-galatasaray-and-shopify-rebellion-black-among-vct-kickoff-qualifiers-as-nongshim-miss-out/",
-   "source": "Insider Gaming",
-   "title": "Barca, Galatasaray, and Shopify Rebellion Black Among VCT Kickoff Qualifiers as Nongshim Miss Out",
-   "summary": "Seven rosters have made it through the VCT 2027 Kickoff qualifiers across Valorant's international regions. The post Barca, Galatasaray, and Shopify Rebellion Black Among VCT Kickoff Qualifiers as Nongshim Miss Out appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1796644232.412812,
-   "msg": 1111
-  },
-  "7be2a8645fed": {
-   "url": "https://www.videogameschronicle.com/news/power-rangers-battle-for-the-grid-is-being-delisted-at-short-notice-will-go-offline-later-this-month/",
-   "source": "VGC",
-   "title": "Power Rangers: Battle for the Grid is being delisted at short notice, will go offline later this month",
-   "summary": "The game was supposed to be delisted at the weekend, but is still up for now",
-   "content": "The game was supposed to be delisted at the weekend, but is still up for now… Source",
-   "image": "https://www.videogameschronicle.com/files/2026/12/power-ranges-battle-for-the-grid.jpg",
-   "ts": 1796644234.1665485,
-   "msg": 1112
-  },
-  "30bbaf228ea8": {
-   "url": "https://www.eurogamer.net/next-mortal-kombat-game-netherrealm-ed-boon-not-a-reboot",
-   "source": "Eurogamer",
-   "title": "No, the next Mortal Kombat game isn't another reboot, confirms NetherRealm boss Ed Boon",
-   "summary": "It's been a few years since we've had a new Mortal Kombat game from developer NetherRealm, leading fans of the fighting series to speculate about what's next - another reboot? Apparently not. Read more",
-   "content": "",
-   "image": "https://assetsio.gnwcdn.com/mortal-kombat-1-trailer-crop.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "ts": 1796644235.8612158,
-   "msg": 1113
-  },
   "f8379d7aed8f": {
    "url": "https://www.eurogamer.net/bethesda-terminally-ill-fan-tes-6-elder-scrolls-sentinel",
    "source": "Eurogamer",
@@ -10912,7 +10906,107 @@
    "image": null,
    "ts": 1796945994.9840248,
    "msg": 1430
+  },
+  "4f40f7712120": {
+   "url": "https://www.ign.com/articles/save-mass-effect-campaign-comes-to-the-game-awards-with-a-mobile-billboard-driving-around-la",
+   "source": "IGN",
+   "title": "Save Mass Effect Campaign Comes to The Game Awards With a Mobile Billboard Driving Around LA",
+   "summary": "We Are Mass Effect takes out another billboard, this time bringing the Save Mass Effect message to The Game Awards.",
+   "content": "We are Mass Effect — a group of Mass Effect fans who cover and promote the series online — are taking their #SaveMassEffect campaign to The Game Awards. We are Mass Effect has taken out another billboard to promote the #SaveMassEffect movement. This time, the billboard is mobile and has already been snapped driving around LA ahead of The Game Awards this evening. According to Bloomberg , EA shut down BioWare in part because it chose to invest in the development of Star Wars: Battlefront 3 over Mass Effect 5. EA reportedly had decided it could only afford to back one costly sci-fi action game, and Star Wars: Battlefront 3 was considered less of a risk than Mass Effect 5. EA is under new financial pressures as a result of the $18 billion in debt it was saddled with in the wake of Saudi Arabia’s $55 billion leveraged buyout of the company. Bloomberg said that both Star Wars and Mass Effect were expected to cost hundreds of millions of dollars to produce, and despite the fact Battlefront 3 hadn’t even begun development, it was seen as a safer bet. The decision not only to cancel Mass Effect 5 but also shut down BioWare stunned fans, and has sparked various campaigns pushing for a revival. Some have even called on the Canadian government to step in . \"Up until now we wanted to utilize the shock factor of the billboards to bring awareness to the movement,\" campaigner Kala Elizabeth said. \"The Game Awards billboard is a little different because we're bringing this message to an event that's supposed to celebrate the achievements of studios and developers behind them. \"We want to remind everyone that behind every game being celebrated are the people who deserve to be celebrated and protected as well,\" Kala continued. \"We hope that bringing this conversation to the forefront at The Game Awards will help highlight that disconnect and encourage people to keep talking about the realities developers are facing across the industry.\" We are Mass Effect also tells us that the billboard will be playing the track Uncharted Worlds, composed by Sam Hulick for the original Mass Effect. As the billboard was unveiled, IGN spoke with Mer Mora, one of the members of We are Mass Effect. \"We have a mobile billboard that will feature Save Mass Effect messaging, same as our previous billboards,\" she explained. \"It will also feature messages from two different organizations: Players Alliance and The United Videogame Workers, because they are both organizations that are committed to the same goals that we are, which are the protection of game developers and players within the industry.\" The United Videogame Workers is a union representing game devs across the United States. They will have a presence outside of The Game Awards, spreading pro-worker messaging after a year of constant layoffs and studio closures. Players Alliance, on the other hand, is a group of gamers who advocate for consumer rights. Recently, they opposed the acquisition of EA. Anyone currently in LA can expect to see the billboard over the next few days. \"It will be driving around the Peacock Theater, which it turns out is inside a mall, so it's not going to be right in front of the theater, but it will be driving around before and after the event,\" said Mer. Mer added that while they haven't been in communications with Geoff Keighley himself, they would welcome his support. \"We would absolutely love to work with anyone within the industry that is as passionate as we are to save Mass Effect and to protect developers, writers and anyone involved in the gaming industry,\" she said. The #SaveMassEffect petition (which was not made by We Are Mass Effect, but has been shared around by them as part of their campaign) has amassed 339,334 signatures at the time of writing. We Are Mass Effect had previously bought out billboards in other locations, including Times Square and another mobile billboard outside of EA itself . The Witcher and Cyberpunk developer CD Projekt recently said it would conside",
+   "image": "https://assets-prd.ignimgs.com/2026/12/10/save-mass-effect-billboard-1796908772085.jpg",
+   "ts": 1796949920.3112478,
+   "msg": 1431
+  },
+  "2e0dc86be6c1": {
+   "url": "https://www.videogameschronicle.com/guide/gta-6-all-endings-explained-how-to-get-every-ending/",
+   "source": "VGC",
+   "title": "GTA 6 All Endings Explained: How to Get Every Ending",
+   "summary": "Here's every ending in GTA 6 and how to unlock them",
+   "content": "Here's every ending in GTA 6 and how to unlock them… Source",
+   "image": "https://www.videogameschronicle.com/files/2026/12/GTA-6-All-Endings-Explained-4.jpg",
+   "ts": 1796949922.0058365,
+   "msg": 1432
+  },
+  "c741bc0256e2": {
+   "url": "https://insider-gaming.com/when-to-sell-dacity-coin-audacity-missions-gta-6/",
+   "source": "Insider Gaming",
+   "title": "When Should You Sell Your DaCity Coin in GTA 6? AudaCity Missions, Explained",
+   "summary": "Are you holding on to your DaCity Coin in GTA 6 for Papa Audacity and wondering when to sell? We've got the information you need here. The post When Should You Sell Your DaCity Coin in GTA 6? AudaCity Missions, Explained appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1796949927.477259,
+   "msg": 1433
+  },
+  "884912ccf31e": {
+   "url": "https://insider-gaming.com/which-vips-gta-6-headliners-mission/",
+   "source": "Insider Gaming",
+   "title": "Which VIPs Should You Pick in GTA 6? ‘Headliners’ Mission, Explained",
+   "summary": "In GTA 6, you'll need to organize VIPs in a club during a mission called Headliners, but which VIPs should you pick over the others? Find out. The post Which VIPs Should You Pick in GTA 6? ‘Headliners’ Mission, Explained appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1796949932.8926208,
+   "msg": 1434
+  },
+  "a1f7da94a018": {
+   "url": "https://insider-gaming.com/gta-6-no-longer-highest-rated-game-all-time/",
+   "source": "Insider Gaming",
+   "title": "GTA 6 is No Longer The Highest-Rated Game of All Time",
+   "summary": "On Metacritic, one slightly negative review has allowed GTA 6 to drop into second-place in the overall rankings, behind Ocarina of Time. The post GTA 6 is No Longer The Highest-Rated Game of All Time appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1796949936.0033739,
+   "msg": 1435
+  },
+  "02478c45623b": {
+   "url": "https://www.gematsu.com/2026/12/dark-and-melancholic-action-adventure-game-c2135-announced-for-consoles-pc",
+   "source": "Gematsu",
+   "title": "Dark and melancholic action adventure game C2135 announced for consoles, PC",
+   "summary": "French developer ArkRep has announced C2135, a dark and melancholic action adventure game set “within …",
+   "content": "French developer ArkRep has announced C2135, a dark and melancholic action adventure game set “within … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/C2135-Ann_12-10-26.jpg",
+   "ts": 1796949938.327453,
+   "msg": 1436
+  },
+  "53db8c6069e6": {
+   "url": "https://www.gematsu.com/2026/12/co-op-castle-siege-game-besiege-together-announced-for-pc",
+   "source": "Gematsu",
+   "title": "Co-op castle-siege game Besiege Together announced for PC",
+   "summary": "Spiderling Studios has announced Besiege Together, a cooperative castle-siege action game where players work together …",
+   "content": "Spiderling Studios has announced Besiege Together, a cooperative castle-siege action game where players work together … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Besiege-Together_2026_12-10-26_006.jpg",
+   "ts": 1796949953.2299905,
+   "msg": 1437
+  },
+  "1cd2b8906e95": {
+   "url": "https://www.polygon.com/the-game-awards-2026-all-winners/",
+   "source": "Polygon",
+   "title": "The Game Awards 2026 Full Winners List",
+   "summary": "The Game Awards 2026 winners include GTA 6, unsurprisingly, but quite a few more besides",
+   "content": "The Game Awards 2026 winners are rolling out now, as Geoff Keighley presents another year of world premiers and acknowledgments of the year's best games. While Grand Theft Auto 6 is nominated for most things, there's still room for quite a few others to have their moment in the spotlight, including 007: First Light , Control Resonant , Resident Evil Requiem , and The Legend of Zelda: Ocarina of Time .",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2024/12/TGA24_KV_02.jpg",
+   "ts": 1796949955.0070581,
+   "msg": 1438
+  },
+  "2e6b857ffaa3": {
+   "url": "https://www.gematsu.com/2026/12/puzzle-adventure-game-the-fall-of-sil-myrrha-announced-for-ps5-xbox-series-switch-2-and-pc",
+   "source": "Gematsu",
+   "title": "Puzzle adventure game The Fall of Sil Myrrha announced for PS5, Xbox Series, Switch 2, and PC",
+   "summary": "Publisher Focus Entertainment and Chants of Sennaar developer Rundisc have announced The Fall of Sil …",
+   "content": "Publisher Focus Entertainment and Chants of Sennaar developer Rundisc have announced The Fall of Sil … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Fall-of-Sil-Ann_12-10-26.jpg",
+   "ts": 1796949957.189106,
+   "msg": 1439
+  },
+  "bc986ac57119": {
+   "url": "https://insider-gaming.com/guild-wars-2-spotlighted-at-the-game-awards-2026/",
+   "source": "Insider Gaming",
+   "title": "Guild Wars 2 Spotlighted at The Game Awards 2026",
+   "summary": "Guild Wars 2 was featured at the 2026 Game Awards. The long-running MMORPG recently expanded its Hall of Monuments. The post Guild Wars 2 Spotlighted at The Game Awards 2026 appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1796949959.3581336,
+   "msg": 1440
   }
  },
- "updated_at": "2026-12-10T23:43:51Z"
+ "updated_at": "2026-12-11T00:49:55Z"
 }
