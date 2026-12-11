@@ -1,10 +1,6 @@
 {
  "telegram_offset": 990434163,
  "seen": {
-  "58bb301ad65e": 1795818737.674923,
-  "a76528094bc5": 1795818737.674923,
-  "c07334fcd284": 1795818742.3037055,
-  "b64be04cf258": 1795818742.303737,
   "924e686b5dea": 1795825147.3148484,
   "9395df237c84": 1795833505.477349,
   "bf7dc627c538": 1795836834.8011067,
@@ -1892,7 +1888,11 @@
   "5d11c9ea7df6": 1797027897.4352171,
   "853b965b3880": 1797027899.0001795,
   "c6e27b806907": 1797027900.5328205,
-  "7e8f617d8732": 1797027900.532916
+  "7e8f617d8732": 1797027900.532916,
+  "5957ceff0215": 1797031942.840773,
+  "f69531cf0167": 1797031944.6185389,
+  "bdbd50dbbf99": 1797031946.371277,
+  "b9c5dafd332e": 1797031946.3713512
  },
  "sent": [
   {
@@ -8932,29 +8932,27 @@
    "game": "State of Decay 3",
    "event": "state of decay 3 dev on xbox departure",
    "msg": 1545
+  },
+  {
+   "id": "5957ceff0215",
+   "ts": 1797031943.4184158,
+   "source": "IGN",
+   "title": "Path of Exile 2 Review So Far",
+   "game": "Path of Exile 2",
+   "event": "path of exile 2 review so far",
+   "msg": 1546
+  },
+  {
+   "id": "f69531cf0167",
+   "ts": 1797031945.1711693,
+   "source": "GamesRadar",
+   "title": "Blizzard \"argued constantly\" over Diablo 3's skill system, says ex-lead: \"Just do it like Diablo 2\"",
+   "game": "Diablo III",
+   "event": "blizzard argued over diablo 3 skill system",
+   "msg": 1547
   }
  ],
  "pending": {
-  "6d7f8dca645e": {
-   "url": "https://www.gamesradar.com/games/despite-bioware-closure-and-layoffs-ea-co-founder-says-controversial-usd55b-buyout-will-work-because-the-publisher-is-getting-owned-by-someone-who-seems-to-love-games-and-has-deep-pockets/",
-   "source": "GamesRadar",
-   "title": "Despite BioWare closure and layoffs, EA co-founder says controversial $55b buyout will work",
-   "summary": "There's certainly plenty of money involved",
-   "content": "<p>Anthony is an Irish entertainment and games journalist, now based in Glasgow. He previously served as Senior Anime Writer at Dexerto and News Editor at The Digital Fix, on top of providing work for Variety, IGN, Den of Geek, PC Gamer, and many more. Besides Studio Ghibli, horror movies, and The Muppets, he enjoys action-RPGs, heavy metal, and pro-wrestling. He interviewed Animal once, not that he won’t stop going on about it or anything.</p> Since BioWare closed this past October , optimism isn't high about what else may happen at EA, given the publisher's public buyout completed this year. A number of investment firms now own stakes in the company, including the Saudi Arabia Public Investment Fund, and the belief is we'll see more closures and layoffs in the years ahead. Regardless, a former higher-up at the corporation believes things will eventually improve. Chatting to The Game Business , Bing Gordon, co-founder and former CEO of EA, discusses why he believes the move to be a publicly owned entity will be helpful in the long run. \"A good reason to do acquisition is to change your investors and change your governance,\" he starts. \"I'm pretty sure that Andrew [Wilson] and Laura [Miele] are going to get better owners and better governance,\" he continues, \"because they're getting owned by someone who seems to love games and has deep pockets. Now we'll see, but the hope is that they can get back to mission.\" The pockets do seem deep in this instance. The Saudi Arabian PIF has a combined value of around $900 billion across all its assets, and it's the largest shareholder in Electronic Arts. Likewise, the PIF was already making moves in the video game space, acquiring a minority stake in Take-Two, the corporation that oversees GTA 6 studio Rockstar. But the skepticism is in what defines having \"better governance\" and \"better owners.\" The bar is low here, since EA has closed plenty of studios over the years, including Visceral Games, Mythic Entertainment, and numerous satellite offices, on top of a considerable number of layoffs. $20 billion of debt was part of the deal for EA to go private, which is exactly the kind of financial margin that leads to decisions like shutting down the development team behind the Mass Effect and Dragon Age games. Expansion and finding ways to reinvigorate dormant IP don't seem to be part of the mandate right now. I'd like to be optimistic, and I hope we see creative choices stem from all of this in time, but the pragmatic side of me considers it a lot of wishful thinking. Saving Mass Effect and Dragon Age is \"very hard,\" BioWare co-founder says: \"Support is like thick fog. It looks solid, but as you approach it melts away\"",
-   "image": "https://cdn.mos.cms.futurecdn.net/fEdmdSWuCDdYumTt6ikdwi-1920-80.jpg",
-   "ts": 1796751427.422959,
-   "msg": 1232
-  },
-  "ef0ba75e8bb5": {
-   "url": "https://insider-gaming.com/riot-games-brings-league-of-legends-and-tft-to-roblox/",
-   "source": "Insider Gaming",
-   "title": "Riot Games Brings League of Legends and TFT to Roblox",
-   "summary": "Riot Games is hoping to draw in young fans with Roblox versions of LoL and TFT in League of Legends: Wreck the Nexus and Teamfight Tactics: Spatula Smackdown The post Riot Games Brings League of Legends and TFT to Roblox appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1796751429.2637746,
-   "msg": 1233
-  },
   "b8a6dfc1cf8e": {
    "url": "https://www.polygon.com/petit-planet-all-neighbors-list-best-favorite-gifts/",
    "source": "Polygon",
@@ -11934,7 +11932,27 @@
    "image": "https://cdn.mos.cms.futurecdn.net/7jEQKJCKcfQLgrom3hQjX3-1920-80.jpg",
    "ts": 1797027900.8601227,
    "msg": 1545
+  },
+  "5957ceff0215": {
+   "url": "https://www.ign.com/articles/path-of-exile-2-review",
+   "source": "IGN",
+   "title": "Path of Exile 2 Review So Far",
+   "summary": "The 1.0 version of this deep ARPG already feels like it's fulfilled a whole lot of its potential.",
+   "content": "When Path of Exile 2’s Early Access debut first devoured my life in 2024, even though it only had half of its story, incomplete skill trees, and an endgame that needed fleshing out, it quickly became one of my favorite ARPGs. Now, at its 1.0 launch two years later, it’s downright impressive just how much this incredibly dense adventure has grown. The new acts revisit familiar Path of Exile regions in interesting ways, the new character classes and ascendancy subclasses offer a dozen different and compelling ways to play, and the absurdly cool seasonal content that has us storming castles and waging war against our fellow nerds. I’m only just starting fresh with a new 1.0 character alongside everyone else today, but I’ve also put around 10 hours into this final version at various preview events leading up to launch, and everything I’ve seen so far has already made me feel like this might just be one of the best ARPGs of all time. To be crystal clear, I wasn’t given advance access to grind through the story and endgame ahead of the 1.0 release. For a game this sprawling and deep, that means you should probably take these early impressions with a grain of salt – I’ve gone hands on with some of the big highlights of this update already, but it’s going to take dozens (and probably hundreds) of hours before I can see the full shape of them clearly. That said, given the hundreds of hours I’ve already sunk into various iterations of PoE2 over the years, it’s also not a stretch for me to draw at least some conclusions based on what I have played so far. For starters, the new Shadow and Duelist classes are both incredibly unique and fresh, more than enough of a reason to play through the campaign yet again to try them out. The Shadow’s surprisingly cohesive stealth playstyle that has you diving into darkness, laying down a bunch of traps, then setting them all off once you jump in for the kill is a high risk/high reward loop that I absolutely love (even if I’ve only succeeded at fumbling my way through it so far). Meanwhile, the Duelist, who parries enemy attacks like he’s straight out of Phantom Blade Zero then unleashes his fury upon staggered enemies, brings a really satisfying dynamic that I didn’t know I wanted in my ARPG. Combined with the already impressive number of classes to choose from, PoE2 is without question the most diverse game in the genre, making it insanely replayable. I want to take the time to do this review right and give Path of Exile 2 the attention it deserves. The 1.0 version has also properly completed the campaign now, and from what I’ve played of its later chapters, I’m pretty impressed by how much it has leveled up the number of optional objectives to take on, puzzles to solve, and just the general vibe of the areas you blast your way through. For any fans of the first Path of Exile, you’ll probably be pleased to hear that Act 5 has us returning to Oriath to battle our way through its gladiatorial colosseum and loot its creepy, ancient Rome-inspired halls. It remains to be seen if it will nail the overarching story (and as one of the rare few who cares about story in my ARPGs, I’ve got my fingers crossed), but at the very least developer Grinding Gear Games has proved to me that it really improved its level design skills in the years since PoE2 entered early access. I’m nowhere near ready to speak definitively about this massive game, and frankly, I don’t suspect I’ll be able to do so anytime soon. I want to take the time to do this review right and give Path of Exile 2 the attention it deserves, so expect regular updates here as I make my way through the story, endgame, and seasonal content over the course of what will surely be weeks of unhealthy (but blissful) marathons. I don’t plan to put a score on this game until I feel I’ve played and experienced as much as I possibly can – in the meantime, I’m happy to report that I’ve never felt better about Path of Exile 2’s future than I do today, and I look for",
+   "image": "https://assets-prd.ignimgs.com/2026/12/11/path-of-exile-2-review-blogroll-1797023942382.jpg",
+   "ts": 1797031943.4184213,
+   "msg": 1546
+  },
+  "f69531cf0167": {
+   "url": "https://www.gamesradar.com/games/diablo/blizzard-argued-constantly-over-diablo-3s-skill-system-says-former-lead-and-half-the-team-just-wanted-to-do-it-like-diablo-2/",
+   "source": "GamesRadar",
+   "title": "Blizzard \"argued constantly\" over Diablo 3's skill system, says ex-lead: \"Just do it like Diablo 2\"",
+   "summary": "\"Both sides had a point\"",
+   "content": "null After the universally loved and genre-defining releases that were Diablo 1 and 2, Blizzard stepped in it a bit with Diablo 3, which was a near-constant well of controversy in the 11 years it spent as the series' mainline offering before Diablo 4. And while things like the real-money auction house, always-online requirement, and brighter visual stylings sparked the loudest backlash, the ARPG's skill system is one its most fiercely debated elements. Diablo 3's skill system marked a big departure from the first two games by tossing out manual skill-point assigning and permanent skills altogether in favor of swappable skills and skill runes that change the way abilities work. However, according to former Diablo design director Wyatt Cheng, Diablo 3's skill system very nearly looked just like Diablo 2's. \"On Diablo 3 we argued constantly about how our skill system should work,\" Cheng says in an Instagram reel . \"Should skill runes be items? Are there skill points? Should skill choices be permanent? When can I swap skills? Half the team argued that permanent choices felt meaningful, and it was a good reason to roll an alt. \"'Just do it like Diablo 2' they'd say. The other half of the team wanted to try a skill out before committing. They felt permanent choices just sent them to website guides and said playing with all of the cool skills as you level up was part of the fun. Both sides had a point,\" says Cheng. I definitely don't envy anyone having to make these kinds of decisions on any big game project, but specifically one that has a community as passionate and vocal as Diablo's. I'm something of a traditionalist and find myself returning to the first two games more often than Diablo 3 or 4 these days, and thus would've preferred a more permanent skill system like Diablo 2, but I can definitely understand why other ARPG players would bristle at the thought. \"Both sides had a point,\" is how Cheng puts it. \"A common trap in game dev is to lock horns and just see who tires out first. How do you move forward?\" In the Diablo 3 team's case, they fell back on the Thomas-Kilman conflict resolution model, which in so many words champions collaboration. Because skill systems are \"foundational\" to ARGPs, Cheng says it was crucial for everyone to assert their point of view and to cooperate on a solution. (Image credit: Blizzard) A few options were considered during development, including a \"try before you buy\" model that would've given players a trial period before locking in skills, but that \"still left players with a feeling of regret\" during testing. They also toyed with a limited respec option and even added respec to Diablo 2 in a 2010 update \"so we could see how it affected the game.\" There was also an in-development skill system that would've allowed you to swap skills freely, but only in town. That option \"felt like too much friction during the single-player campaign,\" Cheng says. Instead, what Cheng calls a \"permissive ruleset\" is what shipped, but even that \"introduced a problem. Is the most min-max way of playing the game to swap skills between encounters?\" Probably not, so Blizzard launched Diablo 3 with an endgame buff called Nephalem Valor that gave you stat bonuses that would wipe if you swapped skills. \"Honestly, that was kind of a trainwreck. My bad,\" Cheng says, adding that the buff felt \"more like a burden than a blessing,\" so it was eventually patched out before Reaper of Souls launched in 2014. From that point on, skills could still be swapped at will, \"but your final build is intertwined tightly with your equipped items, so there's enough friction that you don't swap skills during combat,\" Cheng says. Seeing as how Diablo 4's skill system is fundamentally much closer to Diablo 3's than it is a return to Diablo 2's way of doing things, offering plenty of options to modify skills and respec trees, it seems Blizzard was generally satisfied with where they landed in Diablo 3. Frankly, there's enough freedom in Diablo 4 t",
+   "image": "https://cdn.mos.cms.futurecdn.net/NJz4XPFFiXJH79vd8HgF9k-1920-80.jpg",
+   "ts": 1797031945.1711755,
+   "msg": 1547
   }
  },
- "updated_at": "2026-12-11T22:28:56Z"
+ "updated_at": "2026-12-11T23:36:21Z"
 }
