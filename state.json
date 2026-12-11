@@ -1,13 +1,6 @@
 {
  "telegram_offset": 990434163,
  "seen": {
-  "1f0dd337b0f1": 1795787720.7392952,
-  "a41ab977022a": 1795787720.7392952,
-  "dcdd7b402a78": 1795787728.7558718,
-  "886e18ef139e": 1795787730.4338021,
-  "c7e1a25fe1a2": 1795787732.1050243,
-  "af9db3412a8b": 1795787733.76862,
-  "aa3f8a13d53e": 1795787735.516618,
   "eaafd3ea1c9d": 1795790694.2301364,
   "162325a40f4c": 1795790702.0700169,
   "92c0501f5b7a": 1795790703.74229,
@@ -1847,54 +1840,24 @@
   "e65c421cf2d1": 1796992367.0934055,
   "9101c4836199": 1796992367.093418,
   "6c11fc93b41b": 1796992368.730597,
-  "16986bcb0355": 1796992370.5376632
+  "16986bcb0355": 1796992370.5376632,
+  "b84dea46475e": 1796999003.2836878,
+  "454d7654d91b": 1796999003.2836878,
+  "dd6064822e85": 1796999003.2836878,
+  "5903be9336d9": 1796999003.2836878,
+  "94e7031e1b98": 1796999027.071666,
+  "b203193baf36": 1796999028.6472714,
+  "3d51d4888a46": 1796999030.2233355,
+  "a2a98cbacd24": 1796999041.9826908,
+  "efed078ef494": 1796999043.6387842,
+  "706763302007": 1796999045.4177732,
+  "cd36c2c3cb55": 1796999047.166025,
+  "1bc71ead3ebd": 1796999048.782636,
+  "af570c143b56": 1796999095.7192273,
+  "bdaef940811e": 1796999095.7192564,
+  "17870af9f69f": 1796999095.7192624
  },
  "sent": [
-  {
-   "id": "dcdd7b402a78",
-   "ts": 1795787729.233671,
-   "source": "IGN",
-   "title": "Despite Take-Two Takedown, Vibecoding Teen Behind Nuked GTA 6 PC Port Project 'Leonida' Vows to Continue",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 fan pc port creator vows to continue despite takedown",
-   "msg": 674
-  },
-  {
-   "id": "886e18ef139e",
-   "ts": 1795787730.9049306,
-   "source": "IGN",
-   "title": "Someone Is Making One of Baldur's Gate 3's Most Popular Villains Romanceable",
-   "game": "Baldur's Gate 3",
-   "event": "baldurs gate 3 mod makes gortash romanceable",
-   "msg": 675
-  },
-  {
-   "id": "c7e1a25fe1a2",
-   "ts": 1795787732.5685017,
-   "source": "IGN",
-   "title": "Former Gran Turismo World Series Competitor Helped Tune GTA 6 Car Physics",
-   "game": "Grand Theft Auto VI",
-   "event": "former gran turismo player helped tune gta 6 car physics",
-   "msg": 676
-  },
-  {
-   "id": "af9db3412a8b",
-   "ts": 1795787734.3165057,
-   "source": "IGN",
-   "title": "It Turns Out Jason Might Have a History With Mandy in GTA 6 After All",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 jason and mandy relationship details",
-   "msg": 677
-  },
-  {
-   "id": "aa3f8a13d53e",
-   "ts": 1795787735.9825165,
-   "source": "VGC",
-   "title": "The Simpsons Hit & Run remake may have been cancelled as developer seemingly hints they were working on it",
-   "game": "The Simpsons Hit & Run",
-   "event": "simpsons hit and run remake reportedly cancelled",
-   "msg": 678
-  },
   {
    "id": "162325a40f4c",
    "ts": 1795790702.54217,
@@ -8599,89 +8562,81 @@
    "game": "The Witcher 4",
    "event": "cd projekt recommends playing witcher 3 before witcher 4",
    "msg": 1485
+  },
+  {
+   "id": "94e7031e1b98",
+   "ts": 1796999027.4471514,
+   "source": "IGN",
+   "title": "Final Fantasy 7 Revelation Brings Back Level 4 Limit Breaks Like Omnislash As Well As Iconic Summon Knights of the Round Table",
+   "game": "Final Fantasy VII Revelation",
+   "event": "final fantasy 7 revelation gameplay details",
+   "msg": 1486
+  },
+  {
+   "id": "b203193baf36",
+   "ts": 1796999029.023213,
+   "source": "IGN",
+   "title": "Knights of the Old Republic's Story Remains Part of Star Wars Legends, Despite Remake",
+   "game": "Star Wars: Knights of the Old Republic Remake",
+   "event": "kotor remake canon status star wars legends",
+   "msg": 1487
+  },
+  {
+   "id": "3d51d4888a46",
+   "ts": 1796999040.7825792,
+   "source": "PC Gamer",
+   "title": "Valve is giving coal to toxic players for Deadlock's Christmas update: 'Santa's gifts only come to those who wound up on the Nice List'",
+   "game": "Deadlock",
+   "event": "deadlock christmas update toxic players coal",
+   "msg": 1488
+  },
+  {
+   "id": "a2a98cbacd24",
+   "ts": 1796999042.4386716,
+   "source": "Insider Gaming",
+   "title": "K-pop Group IVE Kick Off PUBG Mobile Global Championship",
+   "game": "PUBG Mobile",
+   "event": "ive pubg mobile global championship istanbul",
+   "msg": 1489
+  },
+  {
+   "id": "efed078ef494",
+   "ts": 1796999044.2176573,
+   "source": "GamesRadar",
+   "title": "After a banner year for Capcom, the publisher went home empty-handed at The Game Awards",
+   "game": "",
+   "event": "capcom no wins at the game awards",
+   "msg": 1490
+  },
+  {
+   "id": "706763302007",
+   "ts": 1796999045.9658813,
+   "source": "Insider Gaming",
+   "title": "Gray Zone Warfare and Tarkov Launch Landmark Collaboration",
+   "game": "",
+   "event": "escape from tarkov gray zone warfare collaboration",
+   "msg": 1491
+  },
+  {
+   "id": "cd36c2c3cb55",
+   "ts": 1796999047.5825431,
+   "source": "PC Gamer",
+   "title": "Unreal Engine 5.9 is here, and surprise surprise, it's stuffed with generative AI tools—although games can run in web browsers now, so that's pretty cool",
+   "game": "",
+   "event": "unreal engine 5 9 released ai tools",
+   "msg": 1492
+  },
+  {
+   "id": "1bc71ead3ebd",
+   "ts": 1796999049.2157829,
+   "source": "Insider Gaming",
+   "title": "Injustice 3 Roster—All Characters & Fighters",
+   "game": "Injustice 3",
+   "event": "injustice 3 roster details",
+   "msg": 1493
   }
  ],
  "pending": {
-  "fb4ee2a72c93": {
-   "url": "https://www.gamesradar.com/games/destiny/bungie-chief-says-when-destiny-2-went-end-of-service-i-will-say-it-was-a-life-mission-to-try-to-restore-it/",
-   "source": "GamesRadar",
-   "title": "Bungie chief says \"when Destiny 2 went end of service\" it was a\" life mission to try to restore it\"",
-   "summary": "Josh Deane speaks \"frustration\" over Marathon and that Bungie had \"gotten to the point where we were\"",
-   "content": "null Bungie product head and Marathon GM Josh Deane says his \"life mission\" is to restore Destiny following an abrupt and disappointing end to Destiny 2's active development. Deane spoke to Jake Lucky in a chat with Gaming World Interviews, focusing on upcoming changes to Marathon, including the big December 8 Symbiosis update, but also discussing Bungie's wider vision as a studio. Destiny, he reiterates, is still a major part of that. Marathon is now adding in the sort of PvE buildcrafting associated with Destiny 2, but Deane says the games will and must remain distinct in their feel, design goals, and power fantasies. To the Destiny fans who are frustrated seeing Marathon pushed while Destiny withers, Deane offers an olive branch. \"I don't think it was just about viewing it from the community,\" Deane says of players who felt upset that Marathon was replacing Destiny. \"It was also what I felt. And I think that is in very much a shared space of not just empathy, but frustration that we'd gotten to the point where we were. I think the community reaction – they're justified in looking at how us, as a studio, were managing both of these games and worlds and communities. \"When Destiny 2 went end of service, I will say it was a life mission to try to restore it,\" he continues. \"And regardless of the path that it has to take to do that, it has to be an essential part of our future.\" Deane says he, too, \"struggled\" with the untimely end of Destiny 2, and now \"the majority of my efforts are, right this instant, even this week\" is about \"standing up Destiny going into the future.\" He describes its immediate future as a \"road to recovery,\" which Bungie outlined briefly earlier this year with roadmaps-within-roadmaps charting such hopeful outcomes as \"a new forever Destiny\" and \"Destiny 'Legacy.'\" But Destiny 2 remains inert. Echoing previous promises, Deane commits to more regular communication from Bungie and rapid responses to proposed issues. He says \"what we want to achieve with Destiny,\" and what does happen with Marathon, should be evaluated as evidence of that strategy going forward. Symbiosis looks like a huge change for Marathon, but it's still positioned as the setup to a larger Marathon Evolved update coming in March. Bungie tipping its hat to Halo: Combat Evolved is no coincidence, Deane suggests. Building \"a world that you can't wait to get back to\" is the tree from which all these games branch, he says – the reason \"Destiny is so special, why we think Marathon has the potential to be like that, as well as even Halo in the past.\" Bungie addresses \"the haters\" as it tries to save Marathon, admits \"the public is correctly so dubious\" about approaching the game",
-   "image": "https://cdn.mos.cms.futurecdn.net/gXQniMea8bmZwYiRZPV9mG-1920-80.jpg",
-   "ts": 1796683963.109595,
-   "msg": 1172
-  },
-  "2bd0ed02e45c": {
-   "url": "https://www.pcgamer.com/games/sim/the-war-thunder-forum-home-to-so-many-fun-informative-leaks-of-classified-military-intelligence-is-closing-at-the-end-of-the-year/",
-   "source": "PC Gamer",
-   "title": "The War Thunder forum, home to so many fun, informative leaks of classified military intelligence, is closing at the end of the year",
-   "summary": "It won't be the same without you.",
-   "content": "null Gaijin Entertainment has announced that the official War Thunder forums will be switched to read-only mode on December 28, and \"removed entirely\" on February 8, 2027. \"We appreciate that this will be disappointing news for many of you,\" Gaijin wrote in the forum closure announcement . \"The forum is home to years of contributions from some incredibly knowledgeable and dedicated members of our community, and we recognize just how much time and effort has gone into making it what it is.\" That sounds like a pretty valuable tool alright, and so you might wonder why Gaijin is ditching it. \"The official War Thunder forums are being replaced by other, faster methods of communication,\" Gaijin said, which of course means Discord. And while PC Gamer's Lauren Morten pointed out a few years ago, extremely correctly , that Discord servers are a poor substitute for a proper forum , Gaijin said it will be \"an easy transition,\" and it's setting up Discord forums \"that have a similar structure to the official forum.\" So it'll be like the War Thunder forums to some degree, except... not. My obvious unhappiness with the closure might seem a little strong, given that I don't play War Thunder myself. That arises from two sources. First, I'm bitterly against any forum closure: It's been 10 years since BioWare closed its own official forums , and I'm still pissed off about it. Forums are an indispensable tool, treasuries of knowledge and experience that simply cannot be replaced, and while we mourn their loss piecemeal now, we will one day regret on a broad, massive scale our eagerness to yield to the false god of convenience . Beyond that, the War Thunder forums are unique. Most forums will help you troubleshoot a technical problem or get past a tough boss fight; the War Thunder forums will, on a good day, serve you classified intel on fifth-gen multirole fighters. That sounds like the kind of story your grampy would tell you to make ARPANET sound cool, but it is in fact true, and it became so commonplace that by 2023 it hardly raised an eyebrow among anyone who wasn't a War Thunder forums moderator. It was actually kind of endearing, because people weren't dropping this info for money or ideology, but out of a much purer motivation: To win an argument on the internet. I loved 'em for it, and I'm really going to miss it. Maybe that 'damn the torpedoes' attitude will carry over to the War Thunder Discord, but I doubt it. Some behavior is very specifically forum behavior, and it just doesn't work anywhere else. (Image credit: Gunjob) I'm not the only one disappointed. Responses to the announcement are almost universally negative, for reasons ranging from Discord's overall lack of suitability for the task to the fact that it's not legally available in several countries where War Thunder is popular, including China, Russia, and Turkiye. There's also upset that Gaijin is wiping the forums rather than preserving them, which as one user said means \"years of information, knowledge, and discussion\" will be permanently lost. GxneralEagle-live did think of one upside to the change: (Image credit: GxneralEagle-live) At least one forum user asked if the change was at all prompted by leaks of classified and restricted military intel on the War Thunder forums. I had the same thought, so I dropped the studio an email to ask. I'll let you know if they say yes. In the meantime... A brief and incomplete history of War Thunder forum leaks of classified and restricted military intel over the years: July 2021: Challenger 2 MBT - Poster says the British tank's modelling left it too vulnerable to enemy fire October 2021: Leclerc MBT - Posters argue over the turret rotation speed of French tank variants June 2022: DTC10-125 anti-tank round - Poster claimed War Thunder's simulation of the Chinese munition was inaccurate January 2023: F-16 Fighting Falcon - Poster says \"During early AMRAAM testing you can see how F-16A would equip the AIM-120 and use TWS on the non-MFD s",
-   "image": "https://cdn.mos.cms.futurecdn.net/w3d8GJS8Wirn6dLZaPz3GS-1920-80.jpg",
-   "ts": 1796683964.8444586,
-   "msg": 1173
-  },
-  "0255c0896d1d": {
-   "url": "https://www.ign.com/articles/gta-6-hidden-message-easter-egg-radio-circoloco-records-rhythm-of-the-night",
-   "source": "IGN",
-   "title": "GTA 6 Fans Discover Eerie Cryptic Message Hidden Inside of a New Song",
-   "summary": "GTA 6 fans have discovered a new song that includes a creepy hidden message, which may lead to a larger mystery in Leonida.",
-   "content": "GTA 6 fans have discovered a new song that includes a creepy hidden message, which may lead to a larger mystery in Leonida. On the Circoloco Records Radio station, you can hear a song called \"Rhythm of the Night\" by Michael Bibi. It's a pretty groovy track on its own, but toward the end of the song, you can hear a distorted voice speaking. One fan isolated the vocals and discovered that it appears to be a message for the player. It instructs them to \"drive beyond the marshes\" at the edge of the map, past broken signs where the radio fades to black. Apparently, you'll eventually see a road that leads to a town that shouldn't exist and get a glimpse at a burning lighthouse out at sea. A voice will also come on the radio and will lead to some mysterious location. It's all extremely cryptic and eerie. There's no freaking way GTA 6 hid this in the radio! 😳 This is easily the CREEPIEST hidden message I've heard so far. How did nobody notice this? 😭 #GTA6 https://t.co/HAbO8ufmJn — Vice & Cinema (@ViceAndCinema) December 7, 2026 Could all of this just be a weird coincidence and it leads to nothing? Sure, but it seems highly unlikely. The song was produced through Circoloco Records, which is Rockstar's very own personal record label. The song is also brand new, so it's entirely feasible that Rockstar worked with Michael Bibi to construct some kind of clue for an Easter egg it planted in GTA 6. The game is filled with weird, unnerving mysteries that range from hunts for missing people to supernatural occurrences. One of the game's side quests even leads players toward a locked bunker in the marshlands. Unlocking it appears to provide its own resolution, but is it possible that these two things are connected? I have no idea. I suppose the biggest clue that you're on the right track would be having your radio cut out. I have yet to experience that anywhere on the map throughout my 100+ hours of playing, so it seems like a unique clue. I scouted around in Grassrivers, where GTA 6's marshes are, and didn't find anything relating to the ominous broadcast. Hopefully someone will be able to put the pieces together, because it sounds like there could be an entire town or piece of the map that is otherwise undiscovered. We’ve got the Official GTA 6 guide here on IGN, complete with comprehensive walkthroughs for every chapter and mission. No matter where you are in the story, you’ll want to check our guides to Chapter 1 Missables , Chapter 2 Missables , Chapter 3 Missables , and Chapter 4 Missables before moving on. Our guides and interactive map can also help you track down Standout Vehicles and Unique Weapon Variants , plus collectibles like Discovered Styles and much more.",
-   "image": "https://assets-prd.ignimgs.com/2026/11/17/gta-6-spekulationen-beziehungssystem-1794933650291.jpg",
-   "ts": 1796687552.282639,
-   "msg": 1174
-  },
-  "0b3b2b798318": {
-   "url": "https://www.polygon.com/rayman-legends-retold-easter-egg-anti-ai-ubisoft/",
-   "source": "Polygon",
-   "title": "Ubisoft Gets Called Out Inside New Rayman Game With Hidden Anti-AI Screed",
-   "summary": "Rayman Legends Retold includes a hidden message from a game dev that lashes out at publisher Ubisoft over AI and remote work.",
-   "content": "Players have discovered an Easter egg (of sorts) in Ubisoft's latest Rayman game, Rayman Legends Retold , that is sure to be patched out now that it's public. When players input a certain cheat code, the game plays an anti-AI and pro-labor screed that appears to be written by a game developer and aimed at publisher Ubisoft, which recently instituted new generative AI guidelines, according to one report .",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/05/rayman-legends-retold-fire-level.png",
-   "ts": 1796687554.8519213,
-   "msg": 1175
-  },
-  "aaf8d1844bd7": {
-   "url": "https://www.gamesradar.com/games/open-world/rpg-veteran-josh-sawyer-says-elden-rings-open-world-gives-it-an-edge-compared-to-the-souls-games-fromsoftware-gave-players-the-come-back-later-card/",
-   "source": "GamesRadar",
-   "title": "RPG veteran Josh Sawyer says Elden Ring's open world gives it an edge \"compared to the Souls games\"",
-   "summary": "The Souls games feel \"more constrained\"",
-   "content": "null Elden Ring is by far developer FromSoftware's most commercially successful game, and it also has a pretty comfortable lead in terms of review scores, breaking the studio's tried-and-true formula wide open with a seamless, expansive world inviting you to explore at your own pace. The rich but elusive lore, tough but rewarding boss battles, and gloriously grotesque creature designs are certainly points in its favor, but where it really stands out from previous FromSoftware games is in its open world and generally non-linear approach to exploration. RPG veteran Josh Sawyer, best-known for leading Fallout: New Vegas, the Pillars of Eternity series, and Pentiment at Obsidian, says that's the reason it has an edge over the Souls games. In a new YouTube Q&A (embedded below), Sawyer touches on the advantages of open world design that gives players the freedom to tackle challenges at different points throughout the critical path, which he says is \"a lot more difficult when the game is linear,\" adding that it's \"cool and good\" to allow players to walk away from a battle they're finding too difficult and come back several levels higher or even \"super overpowered.\" \"I think it becomes a lot more challenging because you gotta go through. You gotta go through this thing, and the player has limited opportunities to vertically progress, horizontally progress, to get other gear, so I think it's challenging,\" says Sawyer. \"I like working on open world or open-ish world games in part because the player can do that, it's a lot of fun.\" Sawyer then invokes FromSoftware and compares the generally linear Souls games to the open world Elden Ring, which is an example of a game that lets you dip out of a seemingly unbeatable boss fight and return when you feel more prepared. \"It's one of the reasons – I mean Elden Ring is a great game – but I think compared to the Souls games, which can feel more constrained, Elden Ring, if you're poking at something and you just get the shit kicked out of you, you can just be like, 'Never mind. I'm fine. I'll come back later,'\" Sawyer says, laughing. Confession time: I've never beaten a FromSoftware game, even though I've played almost all of them from Dark Souls 1 on. That said, Elden Ring is definitely the most invested I've ever been in any Soulslike, and I attribute that to its gorgeous open world and exactly the freedom of exploration and progression Sawyer is describing here. If it forced me to confront the Tree Sentinel right out of the gate, I almost certainly would've noped out way sooner than I ultimately did.... you know, for what it's worth. You already know what tops our ranking of the best FromSoftware games , but can you guess the rest?",
-   "image": "https://cdn.mos.cms.futurecdn.net/Z7W5CumL4EstrmrrKnNZYV-1920-80.jpg",
-   "ts": 1796690480.7999835,
-   "msg": 1176
-  },
-  "aa778c76482b": {
-   "url": "https://www.polygon.com/gta-6-capri-rich-boomers/",
-   "source": "Polygon",
-   "title": "GTA 6’s Capri Is a Perfect Parody of Snooty Boomer Enclaves",
-   "summary": "GTA 6’s fanciest small town, Capri, located on the west coast of Leonida, is indulgent, infuriating, and enviable at once.",
-   "content": "Have you ever ventured into a store and instantly realized you’ve made a huge, tiny mistake? A quick scan of the space reveals everything is both wildly unappealing and wildly overpriced. A bored staffer senses your disinterest and, rightly or wrongly, assumes you can’t afford anything. “Can I help you?” they ask. There aren’t any other customers. You do an obligatory lap of the space, feigning interest to avoid being disrespectful. They are unburdened by these anchors. “Looking for anything in particular ?” they ask seconds later, in a tone that’s polite but could not possibly be interpreted as nice. Feeling like a mouse that’s been shooed away with a big broom, you leave soon after. I’ve experienced this weirdo nonsense in real life, but I’ve never experienced it in a video game until Grand Theft Auto 6 .",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/5737a600-a42c-4ebf-9a2f-e3b4a9ab4d61.png",
-   "ts": 1796690482.4933507,
-   "msg": 1177
-  },
-  "0d8d200aa43f": {
-   "url": "https://www.ign.com/articles/pragmata-star-david-menkin-literally-fell-off-his-chair-hearing-grace-saifs-diana-voice-for-the-first-time",
-   "source": "IGN",
-   "title": "Pragmata Star David Menkin Literally Fell Off His Chair Hearing Grace Saif's Diana Voice for the First Time",
-   "summary": "David Menkin, the voice of Pragmata’s Hugh Williams, said he literally fell out of his chair after hearing Grace Saif’s Diana voice for the first time.",
-   "content": "Warning: Mild spoilers for Pragmata ahead! David Menkin, the voice of Pragmata’s Hugh Williams, said he literally fell out of his chair after hearing Grace Saif’s Diana voice for the first time. Pragmata is up for two awards at the 2026 Game Awards , best direction and best action-adventure game. The game follows system auditor Hugh Williams as he attempts to repair a lunar facility that’s been overrun with malicious robots and a rogue AI. Along the way, he meets Diana, a peppy, childlike android who's lost her memory. The two grow to have a father-daughter bond as the story progresses — and while we won’t spoil the ending here, the performances of its two main characters make for some tear-jerking moments later down the line. We got the chance to chat with David Menkin and Grace Saif, the voices behind these protagonists, who revealed that much of their performances were recorded separately from each other. However, when they did their first script reading together over Microsoft Teams, Menkin was absolutely floored by the startlingly realistic, child-like voice that Grace had created for Diana. “In the read-through, I actually fell off [my chair],” he told us. “She was sitting in the corner of a cafeteria and this beautiful woman is just there going, ‘Hello, I'm sorry.’ And then you edged yourself into a corner of this place and you could hear glasses clattering in the background, and then a child fell out of your mouth.” “And it was great, because I was on my side with Teams malfunctioning, couldn't see anyone, didn't know when David was about to start speaking or not, because I'm literally just looking at an error code. What a great time that was,” Saif joked. Saif told us how she managed to pull off such a convincing, child-like voice. She took a two-pronged approach: one that was physical, and another that was psychological. She told us that she performed lots of drills and vocal warmups to essentially \"shorten\" her voicebox and achieve the voice of a 6-year-old girl. “What's different between a child's voice box and our voice box is that theirs is shorter and smaller, and even their heads are smaller — maybe proportionally big on their bodies. But it's like if you have a very tiny ukulele, the way it sounds is very different to a cello or a double bass or something, literally just by size. If you made that bass the size of a ukulele, it just sounds higher, so you have to cheat that in some way. I know some actors can literally bring their chin down or you can reduce the space in your mouth. There's a bunch of technical things, but that's just one part of the equation, I suppose,” she explained. Saif said she would also spend time chatting with her little cousin and watching documentaries to get a feel for how children spoke, as well as taking herself back to her own childhood memories when things were still fresh and new. “Diana's a fresh bot. AI literally hasn't existed for very long, in the same way that a child hasn't existed for very long. Everything's new, everything's abundantly interesting. There are things that me now as a 31-year-old, I'm maybe a bit jaded about or I know how that thing works. It's not actually that exciting. “But if you to tell yourself once again that you've never seen this before, you've never experienced this before, we don't get as many of those moments as adults, I would say, those moments where you just see a very beautiful sunrise and it stops you in your track and you're like, ‘I've never seen that before.’ We've just seen so many things before, and it takes away that enthusiasm. So just going back to that mindset of what life was like. And also there's a trap of her sounding too sweet, too sugary, and I wanted to try and avoid that as much as possible,” she continued. The duo’s performance directors also kept them on track; Saif credited them for helping to bring the “humor” to Diana's interactions with Hugh. “I think the edge she brings is her humor,” Saif said. “Kids are so funny, u",
-   "image": "https://assets-prd.ignimgs.com/2026/05/07/ss-9699288b90d0aad320e998f107b59edd27e9ea61-1920x1080-1778147420246.jpg",
-   "ts": 1796695684.9213972,
-   "msg": 1178
-  },
-  "9756363f41af": {
-   "url": "https://www.ign.com/articles/gta-6-is-a-big-success-but-some-fans-have-a-wishlist-of-quality-of-life-improvements",
-   "source": "IGN",
-   "title": "GTA 6 Is a Big Success, But Some Fans Have a Wishlist of Quality of Life Improvements",
-   "summary": "Despite receiving no shortage of praise since launch, some GTA 6 fans have a wishlist for how the game could be improved via post-launch updates.",
-   "content": "Despite receiving no shortage of praise since launch, some GTA 6 fans have shared a steadily-growing wishlist of changes to improve the game via post-launch updates. Now that more players are finishing GTA 6's story and viewing the game in its entirety, we're starting to see fans identifying a few of its shortcomings. Although GTA 6 is one of the best-reviewed titles in history , nothing is perfect, and there's always room for improvement. Some of the biggest critiques center around GTA 6 being a much more realistic game compared to previous entries in the series. For starters, it requires players go to a salon to get their hair and makeup done anytime they want to make any changes to Lucia's look. At players' safehouse, they have a few hairstyles and makeup options to choose from, but they're pretty basic. One fan wants Rockstar to add an option that allows you to permanently purchase hairstyles and makeup options, and then be able to use them freely at home. \"I definitely think Rockstar Games should add the hairstyles and makeup we’ve purchased to our mirror at home, because it’s annoying to try and remember where we got a certain hair, color, or makeup look from. Plus we have to drive over there and some of these places aren’t near [Vice City],\" one wrote. This ties into another request players have: GTA 6's map is massive, and you can spend a lot of time exploring all of its nooks and crannies. However, Jason and Lucia need to sleep to maintain their energy. It can be a huge pain in the butt when you're all the way up north and realize that you haven't slept in a while, so now you have to drive all the way back to Vice City for a quick power nap. Fans came up with a simple solution: let us sleep in our car, in an owned garage, or at the numerous motels/hotels around Leonida. In addition to all of this, fans want the ability to hang out with other characters like Cal. GTA 4 and 5 both allowed players to spend time with other characters, allowing you to connect with them more and hear new dialogue. Given that so much of the game is built around Jason and Lucia being a couple, slotting in other characters could probably work equally as well with some extra work. Things I'd add/change in GTA 6 after 160 hours of playtime: - Add a way to sleep while away from a safehouse, whether thats in the garages that you buy or in hotels. Both work. - A feature that allows you to register and buy airplanes/boats, plus a way to refuel boats and aircrafts. It's actually a super weird omission that you can't refuel boats at all. - Bring back the ability to hangout with side characters in the open world. I guess this is just a hold over from Red Dead 2 but not being able to go out with Cal or Dre'quan or Andy feels like such an odd omission because we do see Jason/Lucia doing that when character switching. I get the whole \"Jason & Lucia are on the run\" angle but they already hangout with these characters plenty in the story and don't see why they can't in the open world. - Make thunderstorms, hurricanes, fog, and other weather types far more common throughout the entire game. - The AI in racing's rubberbanding is far too aggressive - Hairstyles and Makeups bought at salons/barbers should be reapplyable at home for convenience - Mission replay, I think gold medals were probably removed to encourage more player expression rather than adhere to a rigid gameplay style but mission replay being gone makes no sense. - First person mode, guessing this will probably come in an update alongside the PC launch in 2027. — Synth Potato🥔 (@SynthPotato) December 5, 2026 Customizable aircrafts/boats, purchasable properties, and much more are also high up on fans' wishlists. One of their other big requests is a menu to replay missions. This was in GTA 5 and Red Dead Redemption 2, and was even originally planned for GTA 6 . Rockstar chose to ditch it, though, because the team felt that it would lessen the weight of your choices throughout the story. However, the",
-   "image": "https://assets-prd.ignimgs.com/2026/12/07/gta-6-jason-field-1796683395829.jpg",
-   "ts": 1796695686.6377618,
-   "msg": 1179
-  },
   "06104f994844": {
    "url": "https://www.gamesradar.com/games/grand-theft-auto/rockstar-wanted-gta-6-to-feel-timeless-tonally-which-is-why-it-passed-on-6-7-memes-in-favor-of-classics-from-the-60s-and-70s/",
    "source": "GamesRadar",
@@ -11601,7 +11556,87 @@
    "image": null,
    "ts": 1796992369.3375332,
    "msg": 1485
+  },
+  "94e7031e1b98": {
+   "url": "https://www.ign.com/articles/final-fantasy-7-revelation-level-4-limit-breaks-omnislash-knights-of-the-round",
+   "source": "IGN",
+   "title": "Final Fantasy 7 Revelation Brings Back Level 4 Limit Breaks Like Omnislash As Well As Iconic Summon Knights of the Round Table",
+   "summary": "The Final Fantasy 7 remake series is finally coming to an end soon with Final Fantasy 7 Revelation, launching on April 8, 2027. Expanding on the open zones of the previous game, this one allows you to explore an entire open world map aboard your airship, The Highwind, as Cloud and co explore the world from Wutai to Midgar.",
+   "content": "The Final Fantasy 7 remake series is finally coming to an end soon with Final Fantasy 7 Revelation , launching on April 8, 2027. Expanding on the open zones of the previous game, this one allows you to explore an entire open world map aboard your airship, The Highwind, as Cloud and co explore the world from Wutai to Midgar. If you played Final Fantasy 7 on the original PlayStation, you know how this might end, and you know what the party will need to get there. The new trailer at The Game Awards teased Knights of the Round Table (previously know as Knights of Round), the ultimate summon from the original game that you got by breeding chocobos who can cross sea, mountain, and thick forest to reach a secret place in the map’s corner. There’s no word on whether the acquisition method for Knights of the Round Table is the same in Revelation, but the summon itself sounds as powerful as it was in the original game. Unlike other summons, which bring in one deity to help, Knights of the Round Table boasts a chivalric order of 12 proud knights, which pummel your enemies before Arthur the Peacemaker arrives to cleave them in two. Square Enix has also confirmed Level 4 Limit Breaks return, including Cloud’s Omnislash, which sees him swing a flurry of strikes while flipping, spinning, and flourishing. Tifa will also get access to Final Heaven, allowing her to end her Limit Break combo with a decisive finisher. Meanwhile Yuffie gets Totality of Existence — this Level 4 Limit Break freezes the enemy before finishing them off with devastating ninjitsu techniques. The game will take players to Yuffie’s hometown of Wutai, to Cid’s stomping grounds in Rocket Town, and to The Forgotten Capital, where Aerith gave her life. According to Square Enix, a new breed of white chocobo will help you get around as you explore the birthplace of the Cetra. Final Fantasy Revelation continues the story as the party hunts for Sephiroth, while facing off against the planet’s hulking antibodies, called Weapons. These turn up whenever the planet is in peril, and like the original game, fighting them will probably require you get those Limit Breaks and that powerful summon beforehand. Ultimate, Ruby and Emerald Weapon were all optional fights in the original game that took plenty of strategising to take down in the turn-based battles. I’m excited to see how the developers translate that into this new real-time battle system — especially with the new job system introduced in Revelation. As well as teasing Knights of the Round Table, we got a quick glimpse at how the new Zack story will progress in the remake series’ meta story layer, and it seems like he’s going to be facing off against Kadaj from the animated movie Final Fantasy VII: Advent Children. Kadaj is the embodiment of Sephiroth’s will, who wishes to bring about the end of the world by ushering in the return of Sephiroth’s alien mum, Jenova. Square Enix really wants to tie all its Final Fantasy 7 projects together with this one. We went hands-on with Final Fantasy 7 Revelation and it’s pretty sweet — especially Cid’s snappy, spear-focused combat style.",
+   "image": "https://assets-prd.ignimgs.com/2026/12/11/ff-1796988124658.png",
+   "ts": 1796999027.4471564,
+   "msg": 1486
+  },
+  "b203193baf36": {
+   "url": "https://www.ign.com/articles/star-wars-kotor-remake-not-canon-legends",
+   "source": "IGN",
+   "title": "Knights of the Old Republic's Story Remains Part of Star Wars Legends, Despite Remake",
+   "summary": "The KOTOR Remake is finally happened, but its story and characters are still relegated to the Star Wars Legends universe.",
+   "content": "The Star Wars: Knights of the Old Republic Remake was re-revealed last night , finally giving us a proper look at the return of this fan-favourite RPG. We got a ton of new details too, such as the confirmation that the protagonist will be fully voiced (played by Ben Starr and Alix Wilton Regan), and that the story and combat have been expanded from the original. However, there is one thing about KOTOR that remains unchanged: it still isn't canon, at least to the main Star Wars timeline. Speaking after the announcement, the KOTOR Remake devs confirmed that the events of the game are still part of the Star Wars Legends universe and won't be upgraded to the main canon. \"Like the original, the remake is a Legends story, but that doesn't mean the story isn't authentic,\" insisted KOTOR Remake game director Uros Banjesevic. Banjesevic went on to explain that developer Saber Interactive pictured KOTOR as a story being told by someone within the Star Wars canon, rather than something that actually happened beat for beat. \"Imagine someone living in, say, the New Republic era, telling a tale of a long-forgotten age,\" he said. \"And this is exactly how we're approaching the remake: as if it were an authentic, believable myth within the canon Star Wars universe. \"We're working closely with Lucasfilm Games to ensure consistency with existing lore. Everything needs to feel like it could have genuinely happened in the Star Wars galaxy. And maybe some of it did. Only time will tell.\" There is a glimmer of hope there for Star Wars fans who have long wanted to see KOTOR and the entire Old Republic era enter Star Wars canon. Essentially, it sounds like Saber Interactive is making it so Lucasfilm and Disney could , in theory, retroactively canonise the events of KOTOR Remake. It just won't automatically be the case once the remake drops. Despite an initial deal with PlayStation back when it was revealed in 2021, the KOTOR Remake will now launch on PS5, Xbox Series X/S, Nintendo Switch 2, and PC. The version of the trailer that leaked ahead of The Game Awards stated that it would be available on Xbox Game Pass from day one, although this is yet to be officially confirmed. In case you need a catch up, check out The Game Awards 2026 Winners: The Full List , and The Game Awards 2026: Everything Announced .",
+   "image": "https://assets-prd.ignimgs.com/2026/12/11/ss-91e601dc08b303256d8d042d6929eeea4d0b6ac8-1920x1080-1796990904145.jpg",
+   "ts": 1796999029.0232186,
+   "msg": 1487
+  },
+  "3d51d4888a46": {
+   "url": "https://www.pcgamer.com/games/moba/valve-is-giving-coal-to-toxic-players-for-deadlocks-christmas-update-santas-gifts-only-come-to-those-who-wound-up-on-the-nice-list/",
+   "source": "PC Gamer",
+   "title": "Valve is giving coal to toxic players for Deadlock's Christmas update: 'Santa's gifts only come to those who wound up on the Nice List'",
+   "summary": "I'm on the Nice List btw.",
+   "content": "<p>Elie is a news writer with an unhealthy love of horror games—even though their greatest fear is being chased. When they're not screaming or hiding, there's a good chance you'll find them testing their metal in metroidvanias or just admiring their Pokemon TCG collection. Elie has previously worked at TechRadar Gaming as a staff writer and studied at JOMEC in International Journalism and Documentaries – spending their free time filming short docs about Smash Bros. or any indie game that crossed their path.</p> It's officially Christmas time, and Deadlock has just released its festive update. Valve has gone pretty hard for previous holidays like Thanksgiving and Halloween, but I wasn't expecting the devs to do so much for Christmas—and I'm loving it. You'll see what I'm talking about straight away, as the hideout is covered head to toe in Christmas decorations. There are piles of snow (which may or may not be asbestos), a steam train making its way around the tracks, presents, snowmen, a Christmas tree, hell, even Rabies Ronnie has a candy cane. (Image credit: Valve) But the most exciting part of the latest update isn't all the festive cheer, it's the presents, because isn't that what the holiday season is all about? Deadlock has a reward track. For every game you win in standard or comp, you get a point. This will count towards unlocking a gift, which are \"unique Hideout decorations\". Street Brawls also count, but you need to win two games to get a point, so that may be your fastest way to complete the track depending on how solid your game is. There are three gifts up for grabs. The small present needs five points, the medium present needs 15 points, and the large present needs 35 points. You do have until January 12, 2027, to complete it, though, so it's not massively time sensitive. (Image credit: Valve) Presents will unlock on Christmas day, so you'll be able to see what's under the tree then. Well, almost everyone will, 99.5% of Deadlock players can take part in this event, because we've all been so nice, but 0.5% of players have been put on the Naughty List and will be getting no presents from Santa this year. \"Hopefully, you've been good this year, as Santa's gifts only come to those who wound up on the Nice List, and those who have been naughty might find nothing but coal under their tree,\" the official blog post explains. Valve Valve Valve One YouTuber also found a line in the game's files called Xmas2026_Naughty_Desc1, which explains: \"Due to bad behaviour, your account is not eligible to earn holiday presents this year, and is on Santa's Naughty list. Over 99.5% of player accounts this year are on Santa's Nice List, and will be able to participate and earn presents\" Getting on the Naughty list isn't easy, though. You'd likely need multiple offences of leaving matches, going AFK, mutes, toxicity, and slurs to end up without any presents this year. I highly doubt that over 99.5% of Deadlock players have a squeaky clean slate, so the 0.5% must've done something quite bad. For the few who are identifying themselves as naughty listers, by coming out against this, I have one thing to tell you: You're not being discriminated against—this is legitimately funny. Your actions have consequences, and not getting pixel decorations is a pretty low consequence at that. Do better, and maybe next year you won't get coal. 2026 games : All the upcoming games Best PC games : Our all-time favorites Free PC games : Freebie fest Best FPS games : Finest gunplay Best RPGs : Grand adventures Best co-op games : Better together",
+   "image": "https://cdn.mos.cms.futurecdn.net/K2TSUWpLFLpJy4rwarhbFQ-1920-80.png",
+   "ts": 1796999040.7825835,
+   "msg": 1488
+  },
+  "a2a98cbacd24": {
+   "url": "https://insider-gaming.com/k-pop-group-ive-kick-off-pubg-mobile-global-championship/",
+   "source": "Insider Gaming",
+   "title": "K-pop Group IVE Kick Off PUBG Mobile Global Championship",
+   "summary": "The K-pop Group IVE have kicked off the PUBG Mobile Global Championships in front of a jubilant young crowd in Istanbul. The post K-pop Group IVE Kick Off PUBG Mobile Global Championship appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1796999042.4386759,
+   "msg": 1489
+  },
+  "efed078ef494": {
+   "url": "https://www.gamesradar.com/games/resident-evil/after-a-year-of-non-stop-hits-for-capcom-the-publisher-went-home-empty-handed-at-the-game-awards-despite-13-nominations-between-resident-evil-requiem-pragmata-and-more/",
+   "source": "GamesRadar",
+   "title": "After a banner year for Capcom, the publisher went home empty-handed at The Game Awards",
+   "summary": "Grand Theft Statue",
+   "content": "null Capcom went home empty-handed at The Game Awards 2026 despite the publisher led the pack with 13 nominations. GTA 6 was unsurprisingly the big winner at The Game Awards 2026, winning every category it was nominated for except for Best Art Direction (which went to The Legend of Zelda: Ocarina of Time remake). The show saw GTA 6 shut out Resident Evil Requiem's nominations for Game of the Year, Narrative, Audio Design, Performance, Players' Voice, as well as it and Pragmata's shared nominations for Action Adventure and Game Direction. Meanwhile Onimusha: Way of the Sword and Monster Hunter Stories 3: Twisted Reflection lost Best Action Game to Phantom Blade 0 and Best RPG to The Blood of Dawnwalker, respectively. Not even Resident Evil Veronica was safe, with The Witcher 4 picking up Most Anticipated. So despite 13 nominations – the most of any publisher at the show – Capcom did not pick up a single award. The only Capcom-related win was Zach Cregger's Resident Evil picking up Best Adaptation, but that film was produced by Sony, rather than Capcom itself. Even though Onimusha was the best Capcom game of 2026 in my eyes, I reckon this would've been the year that Resident Evil (and by extension, Capcom) finally picked up a Game of the Year award at the show with Requiem had GTA 6 not been eligible. As was the case with the Golden Joystick Awards this year, where Requiem took home Ultimate Game of the Year I don't really think anyone can argue that Capcom has been the single best publisher of 2026. Resident Evil Requiem, Pragmata, and Onimusha: Way of the Sword are all brilliant game of the year contenders, Dragon's Dogma 2: Dark Arisen and Monster Hunter Stories 3 are excellent RPGs, Street Fighter 6 continues to crush it as one of the best fighting games ever made, and the publisher filled the Switch 2 with excellent ports of the Resident Evil games and Monster Hunter Wilds. On top of that, the publisher had an excellent night at The Game Awards 2026 as far as new announcements were concerned, with the returns of Dead Rising and Ace Attorney as well as the reveal of the Resident Evil Requiem DLC and a new look at Resident Evil Veronica . But it had a pretty rough night as far as awards are concerned. Clair Obscur: Expedition 33 director asks Capcom what we've all been thinking – \"Still no Devil May Cry 6?\"",
+   "image": "https://cdn.mos.cms.futurecdn.net/hmMWkUoTMHUo8pAkn2p8M8-1920-80.jpg",
+   "ts": 1796999044.217662,
+   "msg": 1490
+  },
+  "706763302007": {
+   "url": "https://insider-gaming.com/tarkov-gray-zone-collaboration-event-allied-ops/",
+   "source": "Insider Gaming",
+   "title": "Gray Zone Warfare and Tarkov Launch Landmark Collaboration",
+   "summary": "Escape from Tarkov and Gray Zone Warfare have joined forces in the Allied Ops collaboration, bringing gamers great benefits. The post Gray Zone Warfare and Tarkov Launch Landmark Collaboration appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1796999045.9658856,
+   "msg": 1491
+  },
+  "cd36c2c3cb55": {
+   "url": "https://www.pcgamer.com/hardware/unreal-engine-5-9-is-here-and-surprise-surprise-its-stuffed-with-generative-ai-tools-although-games-can-run-in-web-browsers-now-so-thats-pretty-cool/",
+   "source": "PC Gamer",
+   "title": "Unreal Engine 5.9 is here, and surprise surprise, it's stuffed with generative AI tools—although games can run in web browsers now, so that's pretty cool",
+   "summary": "All in on the experimental AI.",
+   "content": "null Epic has released Unreal Engine 5.9, presumably the last major iteration before Unreal Engine 6 releases into early access at some point in 2027. And those familiar with Epic CEO Tim Sweeney's AI-defending ways will be unsurprised to learn that the latest version is full of artificial intelligence integrations. Unreal Engine 5.8 debuted an MCP plugin for LLM integration, but the UE 5.9 release page goes all-in on the experimental AI bells and whistles. Unreal MCP now launches automatically with the editor and keeps AI agents connected across restarts, while linked agents can see viewport screenshots and use \"expended toolsets\" to \"render scenes, profile performance, debug and test gameplay, and build levels.\" Then there's the Unreal Assistant, which allows devs to prompt Claude Code, Codex, Cursor, or OpenCode in a side window directly in the Unreal Editor. Should they so wish . Epic says that Materials and Blueprints edited by the AI come with deep links to modified nodes, presumably so you can double check for yourself it hasn't done anything... hallucinate-y. On the generative AI front, Unreal Canvas means devs can now use text prompts, reference images, or their own scenes to generate \"concept art, images, 3D meshes and video\" within the editor. The generated assets can then be pulled into existing projects, with an example showing a crudely-drawn tree being iteratively turned into an in-engine rendering. Given the controversy surrounding AI-generated art in games , though, it does feel like a rubicon-crossing moment. Hold on to your AI-assisted butts. Epic Epic Epic The AI list, it goes on. MetaHuman Animator now allows for automated workflows in the editor using an AI agent. Epic gives the example of asking an agent to \"process every take from today’s shoot and apply the resulting animations to this MetaHuman,\" which reads like a line taken straight from cyberpunk fiction. Putting aside my scepticism for a second, the AI-assisted animation generation does look pretty cool, albeit still an experimental feature. You know, if it means animators have less busy work to do while still retaining their jobs, of course. Naïve? Moi? (Image credit: Epic) The Guided Animation plugin uses Nvidia Kimono as a pose generator, and allows devs to use text prompts to \"describe the motion style, set a spline for your character to follow, or specify target poses at keyframes,\" although Epic does specify that the generated animation can be refined by hand within Sequencer. Or in my opinion, should be, wherever possible. The two most interesting features, though, come in the form of experimental web browser support, and native 3D gaussian splat integration. The former uses WebAssembly and WebGPU for installation-free browser-based gaming, albeit with UE 5's mobile renderer. Epic says that it currently requires a source build and C++ project, with \"Chrome offering the best experience.\" Still, more browser-based, Unreal Engine-powered gaming? I'm intrigued. (Image credit: Epic) And gaussian splatting is a tech showing real promise these days. Our Jess interviewed an ex-Epic artist about the technique earlier this year, after a free, browser-based photorealistic FPS using said splats caught our attention. Essentially, gaussian splatting involves combining multiple images of real-world environments alongside camera positioning data to create virtual spaces, and the results are quite impressive. Unreal Engine 5.9 gives devs the ability to pull these files into the Content Browser alongside existing assets, and Niagara support means they can be animated and manipulated, too. (Image credit: Epic) However, Unreal Engine 5 in all its iterations has continually caught backlash from many gamers regarding performance , and it wouldn't be a UE5 update without some sort of concession towards frame rates. This time it's faster Nanite culling, which Epic says means dense scenes spend less time on geometry that's not visible while handling simple and comp",
+   "image": "https://cdn.mos.cms.futurecdn.net/a9XUeRihaQM2NW5a7UrFWj-1920-80.jpg",
+   "ts": 1796999047.5825496,
+   "msg": 1492
+  },
+  "1bc71ead3ebd": {
+   "url": "https://insider-gaming.com/injustice-3-roster-all-characters-fighters/",
+   "source": "Insider Gaming",
+   "title": "Injustice 3 Roster—All Characters & Fighters",
+   "summary": "Here's every character set to appear in the Injustice 3 roster, including both confirmed and rumored appearances. The post Injustice 3 Roster—All Characters & Fighters appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1796999049.215788,
+   "msg": 1493
   }
  },
- "updated_at": "2026-12-11T12:36:45Z"
+ "updated_at": "2026-12-11T14:28:50Z"
 }
