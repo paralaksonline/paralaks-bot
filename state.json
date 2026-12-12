@@ -1,7 +1,6 @@
 {
  "telegram_offset": 990434163,
  "seen": {
-  "924e686b5dea": 1795825147.3148484,
   "9395df237c84": 1795833505.477349,
   "bf7dc627c538": 1795836834.8011067,
   "554c524a6524": 1795836836.3711412,
@@ -1892,7 +1891,11 @@
   "5957ceff0215": 1797031942.840773,
   "f69531cf0167": 1797031944.6185389,
   "bdbd50dbbf99": 1797031946.371277,
-  "b9c5dafd332e": 1797031946.3713512
+  "b9c5dafd332e": 1797031946.3713512,
+  "8f94a50dcb86": 1797035599.9670243,
+  "3902128b2675": 1797035603.3234465,
+  "8e1722310c52": 1797035605.1791353,
+  "ddfae2872690": 1797035605.179198
  },
  "sent": [
   {
@@ -8950,29 +8953,27 @@
    "game": "Diablo III",
    "event": "blizzard argued over diablo 3 skill system",
    "msg": 1547
+  },
+  {
+   "id": "3902128b2675",
+   "ts": 1797035603.97901,
+   "source": "Steam",
+   "title": "Team Fortress 2 Update Released",
+   "game": "Team Fortress 2",
+   "event": "team fortress 2 receives new update",
+   "msg": 1548
+  },
+  {
+   "id": "ddfae2872690",
+   "ts": 1797035605.5935767,
+   "source": "Insider Gaming",
+   "title": "Roger Craig Smith Is Batman in Injustice 3, Succeeding Kevin Conroy",
+   "game": "Injustice 3",
+   "event": "roger craig smith voices batman in injustice 3",
+   "msg": 1549
   }
  ],
  "pending": {
-  "b8a6dfc1cf8e": {
-   "url": "https://www.polygon.com/petit-planet-all-neighbors-list-best-favorite-gifts/",
-   "source": "Polygon",
-   "title": "All Neighbors and favorite gifts in Petit Planet",
-   "summary": "Here's a list of all the recruitable Neighbors in Petit Planet, along with their favorite gifts to receive.",
-   "content": "To add life to your planet in Petit Planet , you'll want to recruit Neighbors to live there. Each Neighbor has a distinct personality and interests. If you want to grow your relationships with these characters, you'll need to bring them to your planet and shower them in their favorite gifts.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/petitplanet_2026-12-06_12-22-41.jpg",
-   "ts": 1796754519.4222946,
-   "msg": 1234
-  },
-  "c1fca686e6ba": {
-   "url": "https://www.gamesradar.com/games/rpg/quote-of-the-day-by-skyrim-and-fallout-veteran-bruce-nesmith-no-a-holes/",
-   "source": "GamesRadar",
-   "title": "Quote of the Day by Skyrim and Fallout veteran Bruce Nesmith: \"No a**holes\"",
-   "summary": "\"You needed to be able to say what you needed to say, politely, nicely, and people needed to be able to hear that\"",
-   "content": "null This is Quote of the Day, a daily column exclusive to GamesRadar+ members, highlighting the biggest talking points from major industry trends and our extensive magazine archive. How do you make an era-defining RPG like Fallout or Skyrim? The potential answers to that question are myriad, but according to veteran Bethesda game designer Bruce Nesmith, the studio owed a lot to a specific hiring and culture edict: \"No assholes.\" Speaking to The Examined Game, Nesmith - who served as lead designer on Skyrim in a career at Bethesda that spanned from Daggerfall right the way to Starfield - said that in that time, \"the corporate culture was one of [the studio's] defining aspects.\" A culture spanning multiple decades and hundreds of staff might have been tricky to define, but for Nesmith it appeared pretty easy: \"It was basically a 'no assholes' rule.\" What that actually meant was that feedback had to be clear, actionable, and well-received: \"You needed to be able to say what you needed to say, politely, nicely, and people needed to be able to hear that. And they could do that - I could take feedback from just about anybody, and the way that they posed that feedback was [in] a way that was meaningful.\" Maintaining that approach was a company-wide effort, but it was one that started at the top, with Todd Howard, who Nesmith says had \"an oversized impact on it.\" That meant that existing staff had to be good to each other, but it also affected who the studio chose to bring on board. \"One of the hiring principles that Todd pushed really hard on is he wanted someone who felt like they'd fit into the culture. There were cases where we turned down people who we felt like they were extremely talented, but who didn't fit that culture. Because it was important - you can get someone who's a brilliant game designer, but if all they do is cause problems in how they interact with everyone else, you're not getting the benefit of that brilliance. They're actually causing you more problem than they are contributing benefit.\" It's a tale as old as time, and one that's not unique to Bethesda, or even the game industry. Bring in a brilliant asshole and you'll be dealing with the fallout (no pun intended) of their interactions with the other members of your team just as often as they're doing the work you're paying them for. Perhaps it shrinks the hiring pool, but when you've made Fallout 3, Oblivion, and Skyrim, I imagine you probably have so many people clamoring to work with you that it doesn't really matter all that much.",
-   "image": "https://cdn.mos.cms.futurecdn.net/oEE4LpPuhwsbhWt5Fty8aa-1920-80.jpg",
-   "ts": 1796754520.9733024,
-   "msg": 1235
-  },
   "47611289b42e": {
    "url": "https://insider-gaming.com/gta-6-samsung-smart-tvs-xbox-cloud-gaming/",
    "source": "Insider Gaming",
@@ -11952,7 +11953,27 @@
    "image": "https://cdn.mos.cms.futurecdn.net/NJz4XPFFiXJH79vd8HgF9k-1920-80.jpg",
    "ts": 1797031945.1711755,
    "msg": 1547
+  },
+  "3902128b2675": {
+   "url": "https://store.steampowered.com/news/298873/",
+   "source": "Steam",
+   "title": "Team Fortress 2 Update Released",
+   "summary": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include: Security and stability improvements Updated the Celestial Aegis, Celestial Dial, and Celestial Gyre Unusual effects to fix position and jittering issues",
+   "content": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include: Security and stability improvements Updated the Celestial Aegis, Celestial Dial, and Celestial Gyre Unusual effects to fix position and jittering issues",
+   "image": null,
+   "ts": 1797035603.9790149,
+   "msg": 1548
+  },
+  "ddfae2872690": {
+   "url": "https://insider-gaming.com/roger-craig-smith-batman-injustice-3-april-27/",
+   "source": "Insider Gaming",
+   "title": "Roger Craig Smith Is Batman in Injustice 3, Succeeding Kevin Conroy",
+   "summary": "Roger Craig Smith voices Batman in Injustice 3, taking over from Kevin Conroy, he confirmed. The DC fighting game launches April 27, 2027. The post Roger Craig Smith Is Batman in Injustice 3, Succeeding Kevin Conroy appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1797035605.5935812,
+   "msg": 1549
   }
  },
- "updated_at": "2026-12-11T23:36:21Z"
+ "updated_at": "2026-12-12T00:37:21Z"
 }
