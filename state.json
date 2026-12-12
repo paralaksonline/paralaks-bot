@@ -1,9 +1,6 @@
 {
  "telegram_offset": 990434163,
  "seen": {
-  "9395df237c84": 1795833505.477349,
-  "bf7dc627c538": 1795836834.8011067,
-  "554c524a6524": 1795836836.3711412,
   "4335403b679d": 1795844140.4916646,
   "a9ef590bcd7d": 1795855395.1036623,
   "ea5d5671a092": 1795858633.5222461,
@@ -1900,18 +1897,11 @@
   "90bb5aa7f87a": 1797042198.7193067,
   "33adb8cfdaf8": 1797042204.7188969,
   "3ef738bdbb46": 1797042206.3695197,
-  "542477a3497a": 1797042207.9971044
+  "542477a3497a": 1797042207.9971044,
+  "e0b3d03ebe0b": 1797047775.6117902,
+  "5d7fedd7a886": 1797047846.771782
  },
  "sent": [
-  {
-   "id": "bf7dc627c538",
-   "ts": 1795836835.1710258,
-   "source": "Polygon",
-   "title": "Every Free Game This Week on Steam, Epic, and Xbox (Nov. 27-Dec. 3)",
-   "game": "",
-   "event": "weekly free games steam epic xbox",
-   "msg": 709
-  },
   {
    "id": "a9ef590bcd7d",
    "ts": 1795855395.5757031,
@@ -8994,19 +8984,18 @@
    "game": "",
    "event": "playstation exec says ai could lower game budgets",
    "msg": 1551
+  },
+  {
+   "id": "5d7fedd7a886",
+   "ts": 1797047847.2370527,
+   "source": "IGN",
+   "title": "Professor Layton and the New World of Steam Review So Far",
+   "game": "Professor Layton and the New World of Steam",
+   "event": "professor layton new world steam review so far",
+   "msg": 1552
   }
  ],
  "pending": {
-  "3ee461fbff7b": {
-   "url": "https://www.gamesradar.com/games/playstation-devs-have-until-december-2027-to-make-their-final-physical-games-according-to-new-report/",
-   "source": "GamesRadar",
-   "title": "PlayStation devs have till December 2027 to make their final physical games, according to new report",
-   "summary": "We have a date to put on the gravestone of PlayStation discs",
-   "content": "null Sony has apparently given devs their final cutoff for PlayStation discs. According to a new report, publisher orders for physical PlayStation games will end December 1, 2027. After that point, any new releases on PlayStation platforms will be digital-only, making good on the threat that Sony made about ending physical games earlier this year . Reports on the December 1 cutoff began to emerge from community watchdogs like Does it play? on Bluesky earlier today, and now a new report from Stephen Totilo of Game File offers some additional details. While the deadline is December 1, the people at Sony \"strongly recommend\" getting game code and art approved for new releases by November 22, according to the report. Either way, the cutoff is a publisher-facing one – some new disc games may be released into 2028, as long as developers have their games ready to go by December 1. This is the end for new physical releases on PS5 and PS4, but publishers can apparently re-order discs for games that have already been released physically even after the cutoff. Sony also seemingly has plans for \"physical\" game releases without discs, though whether that's a GTA 6-style code-in-a-box or some other solution is currently unclear. While some figures in the industry have noted that PlayStation is \"hearing the feedback from customers\" on discs , it seems that feedback wasn't enough to get the publisher to change course. Certainly, the digital-only release of GTA 6 generating billions might make the idea of hanging onto physical games seem ludicrous from a business perspective – especially when the bean counters consider the death of the used market and the possibility of selling GTA 6 at $80 effectively forever. GTA 6 didn't need a disc to be the best-selling physical game of the year, and the biggest US release since Zelda: Tears of the Kingdom",
-   "image": "https://cdn.mos.cms.futurecdn.net/iNipzX2RDFsdYhFLAA7SiY-1920-80.jpg",
-   "ts": 1796754812.4140084,
-   "msg": 1238
-  },
   "128d7eb9f4ae": {
    "url": "https://www.polygon.com/subnautica-2-pool-table-locations-fragments-blueprint/",
    "source": "Polygon",
@@ -11996,7 +11985,17 @@
    "image": "https://cdn.mos.cms.futurecdn.net/fNUCmWqgp2ruCe3AxC9HqE-1920-80.jpg",
    "ts": 1797042206.7969756,
    "msg": 1551
+  },
+  "5d7fedd7a886": {
+   "url": "https://www.ign.com/articles/professor-layton-and-the-new-world-of-steam-review",
+   "source": "IGN",
+   "title": "Professor Layton and the New World of Steam Review So Far",
+   "summary": "A brain teasing revival with a cautiously optimistic start.",
+   "content": "No one loves a brain-tickling puzzle more than beloved top-hat-wearing archaeologist Professor Layton and his witty apprentice, Luke. Across the series, the duo has unearthed hidden artefacts, solved murders, and examined spectres through a gauntlet of logical and mathematical head-scratchers that have made me sweat more than I care to admit. 13 years after the last mainline game, Professor Layton and the New World of Steam now reunites them to solve a fresh mystery in a rapidly expanding steampunk city. Developer Level 5 didn’t give anyone review access ahead of launch, so I’m only three chapters in so far, but there's already a comforting familiarity to the charming dialogue and tricksy, mind-bending problems. While the story hasn't grabbed me quite as hard as I'd hoped early on, I'm cautiously optimistic that there's still plenty more intrigue to unpack before the credits roll, and I'm eager to push on and solve the duo's latest conundrum. The New World of Steam kicks off with Professor Layton flying across the ocean to the New World – AKA Steam Bison, America – after receiving an eager invite from his former protégé. In a bustling frontier of machinery and modernisation, one of the twin daughters of a well-connected family has been kidnapped by a phantom gunslinger hell-bent on halting the city’s technological innovations. This chaotic metropolis is teeming with eccentric inventors, humble townsfolk, and greedy investors, and Layton can't resist lending a hand on Luke’s peculiar, if somewhat sluggish, investigation to find the missing girl. I appreciate that the series is known for its slow burn, but I was hoping for a tad more conspiracy in the first six hours I’ve played to really hook me. Here's hoping that some midgame twists raise the stakes. Thankfully, while the story seems to be taking its time, the process of unpicking Steam Bison's unusual atmosphere is absorbing nonetheless. Playing like a classic point-and-click adventure, you explore areas of the city by tapping through busy locations, gawking at the architecture and gabbing with locals who are often willing to trade clues and gossip for help with their quirky problems. Catalogued by number in typical Layton fashion, the puzzles vary in both style and complexity. The process of unpicking this city's unusual atmosphere is absorbing. One moment you'll be recalling geometry to cut up irregular steaks or stack gems in an awkwardly shaped suitcase. Next, you'll be using memory tricks to help an old lady recall a phone number or rewire broken electronics with only a mechanic's vague instructions. The variety is constant and often quite funny, which helped significantly when I wanted to smack my head against a wall during the more testing conundrums. I curse the man who hid his bank vault code on a scrap of paper I had to mentally fold to figure out; it’s a wonder a city built on technological advancements and fancy robots is filled with such disorganised people. A returning feature for The New World of Steam is the in-game difficulty rating system. Every brainteaser you encounter has an associated Picarats rating, which is essentially a numerical score based on how challenging it's supposed to be to solve. The goal is to complete each puzzle cleanly on your first try so the full Picarats payout goes into your running total. Miss an attempt, however, and the reward continues to shrink. As of writing, it's unclear exactly what Picarats are used for, though if it’s replicating the previous games, they'll likely be linked to some post-game content. Regardless, it's worth noting that the real difficulty level of a puzzle ultimately reflects your own strengths and weaknesses – a dilemma rated as brutal might feel effortless to you, and vice versa. Incidentally, while that kind of inconsistency could be a drawback, the perception-warping effect actually helps maintain momentum as new problems appear. Nothing feels quite as good as smashing through a challenge touted as sup",
+   "image": "https://assets-prd.ignimgs.com/2026/12/12/layton-br-1797036824394.jpg",
+   "ts": 1797047847.237063,
+   "msg": 1552
   }
  },
- "updated_at": "2026-12-12T02:27:22Z"
+ "updated_at": "2026-12-12T04:01:23Z"
 }
