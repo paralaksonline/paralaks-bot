@@ -1,9 +1,6 @@
 {
  "telegram_offset": 990434163,
  "seen": {
-  "55b981765f6c": 1795867941.9906878,
-  "b77f81e1d6f3": 1795867941.9906878,
-  "8d603518bfdf": 1795867949.4831378,
   "a74cdbd6d088": 1795872152.4287493,
   "a0ecd02f3eea": 1795872154.1028867,
   "a4c639d10b83": 1795875480.8476837,
@@ -1900,7 +1897,14 @@
   "6ccac8904525": 1797073048.3579679,
   "3685a2e2dccf": 1797076783.9532661,
   "c2a85f0e5e28": 1797076785.7277975,
-  "0214d1bea078": 1797076787.4371617
+  "0214d1bea078": 1797076787.4371617,
+  "d470099c202d": 1797080942.8649712,
+  "e6576a46be4a": 1797080942.8649712,
+  "1d879a98685e": 1797080942.8649712,
+  "ae763e88f31b": 1797080942.8649712,
+  "d9ca65dc561d": 1797080952.6823926,
+  "9653eeb713a3": 1797080952.682421,
+  "69fd37babca7": 1797080955.5543733
  },
  "sent": [
   {
@@ -9003,29 +9007,27 @@
    "game": "",
    "event": "xbox employee confidence in leadership drops leaked survey",
    "msg": 1556
+  },
+  {
+   "id": "9653eeb713a3",
+   "ts": 1797080954.3542526,
+   "source": "PC Gamer",
+   "title": "The developers of Exodus are 'sad' about BioWare's closure, but want to think of it as more of an 'opportunity': 'We would love someday to be a titan in the industry'",
+   "game": "Exodus",
+   "event": "exodus developers interview bioware comments",
+   "msg": 1557
+  },
+  {
+   "id": "69fd37babca7",
+   "ts": 1797080956.0843976,
+   "source": "Eurogamer",
+   "title": "Ali-A video claiming his creator code would unlock Fortnite's rumoured Infinite Token pulled after Epic calls it \"misleading\"",
+   "game": "Fortnite",
+   "event": "epic games removes misleading ali a fortnite video",
+   "msg": 1558
   }
  ],
  "pending": {
-  "e5c8111afdc4": {
-   "url": "https://www.polygon.com/dungeons-dragons-long-rest-tavern-impressions/",
-   "source": "Polygon",
-   "title": "Dungeons & Dragons Meets Stardew Valley In Brand-New Fantasy RPG",
-   "summary": "Dungeons & Dragons: Long Rest Tavern is a cozy game planned for early 2027 that's showing early promise in new Steam demo.",
-   "content": "The best reward I ever received in a game of Dungeons & Dragons wasn’t a powerful magic item. It was a rundown, haunted tavern gifted to my party at the start of the 5th edition adventure module Waterdeep: Dragon Heist . My group put in the work to find the city’s missing treasury and navigate scheming rival factions, but our real passion was turning Trollskull Manor into a thriving business and pillar of the community that hosted parties, chamber of commerce meetings, and gaming tournaments.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/d-d-long-rest-tavern-featured-image-header.jpg",
-   "ts": 1796758357.640652,
-   "msg": 1243
-  },
-  "f7b287bbd8af": {
-   "url": "https://www.polygon.com/gta-6-rhythm-of-the-night-circoloco-mystery/",
-   "source": "Polygon",
-   "title": "GTA 6’s Biggest Secret Yet Is Tied to a Brand-New Song on Its Techno Station",
-   "summary": "A song on GTA 6’s Circoloco Records channel appears to contain a secret message directing players to a mysterious location",
-   "content": "Rockstar Games has become notorious for inserting elaborate mysteries and Easter eggs into their vast open worlds, and Grand Theft Auto 6 is no exception. The latest enigma to capture the attention of GTA fans revolves around a song called ‘Rhythm of the Night’ by Michael Bibi on the Circoloco Records radio station. In the game, the song includes a lengthy spoken interlude that appears to direct players to a secret location on the map. Players are still puzzling over which location the song refers to, and it’s not yet clear what — if anything — they’re supposed to do or find once they get there.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/05/cal_hampton_landscape.jpg",
-   "ts": 1796758504.783523,
-   "msg": 1244
-  },
   "afd462285114": {
    "url": "https://insider-gaming.com/marvel-rivals-season-11-5-patch-notes-all-buffs-nerfs/",
    "source": "Insider Gaming",
@@ -12005,7 +12007,27 @@
    "image": "https://assetsio.gnwcdn.com/xbox-logo_OJRhRlL.png?width=690&quality=85&format=jpg&auto=webp",
    "ts": 1797076787.953613,
    "msg": 1556
+  },
+  "9653eeb713a3": {
+   "url": "https://www.pcgamer.com/games/rpg/the-developers-of-exodus-are-sad-about-biowares-closure-but-want-to-think-of-it-as-more-of-an-opportunity-we-would-love-someday-to-be-a-titan-in-the-industry/",
+   "source": "PC Gamer",
+   "title": "The developers of Exodus are 'sad' about BioWare's closure, but want to think of it as more of an 'opportunity': 'We would love someday to be a titan in the industry'",
+   "summary": "\"Exodus is our first attempt and first step towards hopefully doing that.\"",
+   "content": "<p>Rick has been fascinated by PC gaming since he was seven years old, when he used to sneak into his dad's home office for covert sessions of Doom. He grew up on a diet of similarly unsuitable games, with favourites including Quake, Thief, Half-Life and Deus Ex. Between 2013 and 2022, Rick was games editor of Custom PC magazine and associated website <a href=\"http://bit-tech.net/\" target=\"_blank\">bit-tech.net</a>. But he's always kept one foot in freelance games journalism, writing for publications like Edge, Eurogamer, the Guardian and, naturally, PC Gamer. While he'll play anything that can be controlled with a keyboard and mouse, he has a particular passion for first-person shooters and immersive sims.</p> EA's closure of BioWare is one of the sadder events to hit the games industry in 2026, but the spirit of the legendary RPG studio hasn't been completely snuffed out. Two projects coming in 2027 draw heavily from BioWare's Mass Effect lineage, namely Owlcat's The Expanse: Osiris Reborn and Archetype Entertainment's Exodus . Indeed, the latter studio was actually founded by former BioWare developers, and while they're sad to see their old company shut its doors, they also see it as an opportunity to fill the gap left by the Mass Effect creators. In a chat with Eurogamer , Archetype co-founder Chad Robertson and Exodus lead writer Drew Karpysyn discussed their feelings around BioWare's closure, and whether Archetype felt more pressure on its shoulders with one of its main competitors suddenly gone. \"We were both at BioWare for very significant parts of our career,\" Robertson responded. \"[We're] very proud and humbled to have been part of that super-talented development studio. So how do we feel about it? We probably have a little bit more insider information having been there for so long, but we're sad as gamers that BioWare isn't going to be making games anymore.\" On the subject of feeling additional pressure, Robertson said, \"I don't know that we do personally, but I'd characterise it more as an opportunity.\" He stressed that Archetype wasn't \"trying to take advantage of the demise of a long, storied, and stellar developer like BioWare\", but pointed out that \"we love these kinds of games; there's one less titan in the industry making these kinds of games. We would love someday to be a titan in the industry, but we know we have to earn that with players. Exodus is our first attempt and first step toward hopefully doing that.\" Karpyshyn, meanwhile, addressed the comparisons between Mass Effect and Exodus specifically. He acknowledged the similarities but emphasised that Archetype is \"trying to make [its] own thing.\" Regardless, he admitted that BioWare being out of the picture leaves a space which Exodus might be in position to take advantage of. \"There's now going to be a bit of a demand for that,\" he said. \"A bit of a void, and we're going to try to hopefully fill that in some way.\" Whether Exodus has what it takes to fill the Mass Effect-shaped hole in the market remains to be seen. PC Gamer's Joshua Wolens recently took the sci-fi RPG's demo for a quick spacewalk , and while he liked its visual style and combat, he thought its writing missed the mark. \"Everyone feels more like they are serving a purpose than embodying a character. Your advisors and party-members are fountains of proper nouns who are there to tell-not-show you exposition at breakneck speed, and when there isn't information to emit they fall back into well-worn tropes.\" Hopefully, this is just a consequence of it being a demo, and the full game's dialogue will be better paced. We'll find out which it is in a few months' time, as Exodus is scheduled to launch on April 7, 2027. 2026 games : All the upcoming games Best PC games : Our all-time favorites Free PC games : Freebie fest Best FPS games : Finest gunplay Best RPGs : Grand adventures Best co-op games : Better together",
+   "image": "https://cdn.mos.cms.futurecdn.net/aSASjp7mnwjmMinZhFEuBc-1920-80.jpg",
+   "ts": 1797080954.3542593,
+   "msg": 1557
+  },
+  "69fd37babca7": {
+   "url": "https://www.eurogamer.net/ali-a-fortnite-infinite-token-video-taken-down-epic",
+   "source": "Eurogamer",
+   "title": "Ali-A video claiming his creator code would unlock Fortnite's rumoured Infinite Token pulled after Epic calls it \"misleading\"",
+   "summary": "A video from YouTuber Ali-A that suggested Fortnite players could unlock the rumoured Infinite Token by entering his creator code in the item shop has been taken down, after Epic Games said it was \"misleading\" players. Read more",
+   "content": "",
+   "image": "https://assetsio.gnwcdn.com/Screenshot-2026-12-12-at-12.22.53.png?width=690&quality=85&format=jpg&auto=webp",
+   "ts": 1797080956.084403,
+   "msg": 1558
   }
  },
- "updated_at": "2026-12-12T12:03:44Z"
+ "updated_at": "2026-12-12T13:13:12Z"
 }
