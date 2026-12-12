@@ -1,8 +1,6 @@
 {
  "telegram_offset": 990434163,
  "seen": {
-  "a0ab27643a64": 1795865159.9041784,
-  "9cbd02bd4578": 1795865164.1261988,
   "55b981765f6c": 1795867941.9906878,
   "b77f81e1d6f3": 1795867941.9906878,
   "8d603518bfdf": 1795867949.4831378,
@@ -1899,18 +1897,12 @@
   "0b10ec3d7dfc": 1797069445.2095747,
   "300c36ce608f": 1797069445.2095747,
   "efff29560ffc": 1797069445.2095747,
-  "6ccac8904525": 1797073048.3579679
+  "6ccac8904525": 1797073048.3579679,
+  "3685a2e2dccf": 1797076783.9532661,
+  "c2a85f0e5e28": 1797076785.7277975,
+  "0214d1bea078": 1797076787.4371617
  },
  "sent": [
-  {
-   "id": "9cbd02bd4578",
-   "ts": 1795865164.5829477,
-   "source": "Eurogamer",
-   "title": "ArcheAge Chronicles developer XL Games faces major layoffs and possible closure after disappointing sales",
-   "game": "ArcheAge Chronicles",
-   "event": "xl games layoffs possible closure archeage chronicles",
-   "msg": 712
-  },
   {
    "id": "a74cdbd6d088",
    "ts": 1795872152.902765,
@@ -8984,39 +8976,36 @@
    "game": "Vivid World",
    "event": "vivid world switch release dates announced",
    "msg": 1553
+  },
+  {
+   "id": "3685a2e2dccf",
+   "ts": 1797076784.5276706,
+   "source": "Eurogamer",
+   "title": "007 First Light tops 5 million sales",
+   "game": "007 First Light",
+   "event": "007 first light reaches 5 million sales",
+   "msg": 1554
+  },
+  {
+   "id": "c2a85f0e5e28",
+   "ts": 1797076786.2370465,
+   "source": "GamesRadar",
+   "title": "The Witcher 4 devs tease \"some truly humongous choices,\" and CD Projekt even \"tracks how you play\"",
+   "game": "The Witcher 4",
+   "event": "the witcher 4 developers tease massive choices",
+   "msg": 1555
+  },
+  {
+   "id": "0214d1bea078",
+   "ts": 1797076787.9536078,
+   "source": "Eurogamer",
+   "title": "Xbox employees' confidence in leadership is falling, according to leaked internal survey",
+   "game": "",
+   "event": "xbox employee confidence in leadership drops leaked survey",
+   "msg": 1556
   }
  ],
  "pending": {
-  "84d1181ff3ab": {
-   "url": "https://www.ign.com/articles/back-4-blood-2-closed-beta-leaks-on-steamdb-right-before-the-game-awards",
-   "source": "IGN",
-   "title": "Back 4 Blood 2 Closed Beta Leaks on SteamDB, Right Before The Game Awards",
-   "summary": "Ever since Back 4 Blood stopped receiving new updates all the way back in 2023, we've known that developer Turtle Rock has been working on something new. Well, a closed beta for Back 4 Blood 2 just leaked on SteamDB.",
-   "content": "Ever since Back 4 Blood stopped receiving new updates all the way back in 2023, we've known that developer Turtle Rock has been working on something new. Well, a closed beta for Back 4 Blood 2 just leaked on SteamDB. The SteamDB entry was added last night, and suggests that a closed beta is going to launch soon. The only real information in the entry is a collection of library images and icons for the game. However, looking at the images, it's clear that it's going to look fairly similar to Back 4 Blood if this is a legitimate entry. The timing of this SteamDB leak also suggests the game may appear at The Game Awards later this week. Turtle Rock has been working on its next game for a while, and although it hasn't announced anything, there is a big old 'TBA' on the company's website right on top of Back 4 Blood. It only makes sense that Turtle Rock Studios would want to follow up on the success of Back 4 Blood, too. After it made Left 4 Dead and split from Valve, the company made Evolve , which faded into obscurity shortly after launch despite getting good reviews . But Turtle Rock learned from that game, and went back to its roots with Back 4 Blood in 2021, which is still live to this day – even if the studio has stopped developing new content for it. That first Back 4 Blood game was great, too. IGN gave the game an 8 out of 10, with reviewer Kyle Campbell saying , \"Back 4 Blood doesn’t nail all the twists it attempts, but a creative card-based progression system, fantastic campaign, and lighthearted tone make it a fun spin on a familiar genre.\" It tried a lot of new things for the genre, and a sequel could really polish some of its rougher edges. Even if Back 4 Blood 2 is one of the games that's going to be revealed at The Game Awards 2026, it's starting to look like the annual awards show is going to be stacked this year. We've already heard that CD Projekt Red is bringing something to the show , whether that's The Witcher 4 or the Witcher 3 Expansion. And, because GTA 6 has been nominated for eight different awards, you can probably expect some kind of appearance from Rockstar celebrating its success.",
-   "image": "https://assets-prd.ignimgs.com/2022/12/06/back4bloodexpansion3riverofbloodlaunchtrailer-ign-blogroll-1670337138837.jpg",
-   "ts": 1796758352.4338887,
-   "msg": 1240
-  },
-  "66bf01f83e8b": {
-   "url": "https://www.ign.com/articles/one-of-the-weirdest-games-of-the-last-six-years-is-coming-to-apple-arcade",
-   "source": "IGN",
-   "title": "One of the Weirdest Games of the Last Six Years Is Coming to Apple Arcade",
-   "summary": "Bugsnax is heading to Apple Arcade as Bugsnax+ on January 7, 2027, with no new content. Young Horses also teased its next game.",
-   "content": "If you’ve ever wanted to spend your morning commute hunting down a sentient strawberry with legs, then boy, do we have good news for you. Bugsnax, the delightfully bizarre adventure from Octodad developer Young Horses, is coming to Apple Arcade on January 7, 2027. Originally released alongside the PlayStation 5 in November 2020, Bugsnax casts you as a journalist investigating the mysterious Snaktooth Island, home to a collection of creatures that are part insect, part delicious foodstuff. There are 100 different species to catch, a missing explorer to find, and a population of furry little weirdos who physically transform according to what you feed them... and that’s before things get really weird. Our reviewer called it \"a puzzle-adventure packed full of charm, mystery and a surprising amount of emotional depth.\" The Apple Arcade edition, dubbed Bugsnax+, will be available on iPhone, iPad, and Apple TV, although Young Horses has confirmed it won’t feature any new content beyond what’s already available in the existing iOS version of the game. Still, this is a chance for Apple Arcade players to get their fill of Bungers and Flamin' Cheepoofs. When you do start playing, be sure to check out our extensive Bugsnax guide. Perhaps more interesting for those of us who’ve already had our fill of Bugsnax, however, is an update on what the Chicago-based studio has been working on since. “We’ve been pretty quiet these past few years as we’ve been deep in development for our next game,” said Young Horses Community Director Bria Davis. “It’s something entirely new, unrelated to the world of Bugsnax or Octodad, but it still definitely has that Young Horses flavor! Hopefully we can share more before we become the Dead Horses.” The studio hasn’t been entirely quiet in the six years since Bugsnax’s release, having put out free expansion The Isle of Bigsnax, a VR mode on Steam, a physical card game, and a collection of experimental games and prototypes as part of its Free Range initiative. Quite where a studio goes creatively after making a game about an octopus masquerading as a suburban dad and another about the existential horrors of anthropomorphic snack foods is anyone’s guess, but I'm looking forward to finding out.",
-   "image": "https://assets-prd.ignimgs.com/2026/12/08/1-1796748742752.jpg",
-   "ts": 1796758354.1818478,
-   "msg": 1241
-  },
-  "f4ca5fb7f460": {
-   "url": "https://www.ign.com/articles/metro-2039s-bilyash-is-the-leader-of-a-childrens-underground-movement-ign-first",
-   "source": "IGN",
-   "title": "Metro 2039's Bilyash Is the Leader of a Children’s Underground Movement | IGN First",
-   "summary": "In my journey throughout the ruined lands of Metro 2039 as part of our exclusive all-December-long IGN First coverage, one of the more interesting characters I encountered was a foul-mouthed little troublemaker named Bilyash – a perfect example of resistance manifesting in unexpected (and in Bilyash’s case, often hilarious) ways. Today, we bring you a sneak preview of this new character, provided by 4A Games.",
-   "content": "In my journey throughout the ruined lands of Metro 2039 as part of our exclusive all-December-long IGN First coverage, one of the more interesting characters I encountered was a foul-mouthed little troublemaker named Bilyash – a perfect example of resistance manifesting in unexpected (and in Bilyash’s case, often hilarious) ways. Today, we bring you a sneak preview of this new character, provided by 4A Games. Character Profile Name: Bilyash About: Bilyash is the leader of a children’s underground movement, who has the traits of both a cunning teenager and rebel. He was among the first orphans captured by the Novoreich, but due to his physiological disabilities, he was rejected by the regime’s cruel ideology. His irrepressible nature and innate leadership allowed him to create an underground children’s organization that resists the regime and prepares to make their escape. Bilyash is defined by his boldness, courage, and unconventional thinking. Crawling through tunnels is second nature to him: a master of the underground, he knows every hidden passage and crawlspace, and he thinks nothing of getting dirty if it means slipping by unseen. Small but unbreakable, he isn’t afraid to challenge, even if his mischief might cost him his life. His language is rough, filled with curses, and his behaviour often leaves adults in disbelief, especially when he’s behind yet another piece of mischief at their expense. Bilyash symbolizes the spirit of resistance, even in the harshest conditions. His character illustrates how even in the darkest corners of humanity, resistance can arise, and children like him can become the catalysts for change. This is just a teaser of one of many memorable characters you will meet as you journey into the dark heart of the Metro as The Stranger in METRO 2039 on February 4th. For more Metro 2039, be sure to check out our kickoff video from last week, which gives an extended look at gameplay for this upcoming shooter, and for everything else in the world of video games stick with IGN.",
-   "image": "https://assets-prd.ignimgs.com/2026/12/08/maincharacters-bilyash-4k-1796752703626.jpg",
-   "ts": 1796758355.9007976,
-   "msg": 1242
-  },
   "e5c8111afdc4": {
    "url": "https://www.polygon.com/dungeons-dragons-long-rest-tavern-impressions/",
    "source": "Polygon",
@@ -11986,7 +11975,37 @@
    "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Vivid-World-Switch_12-11-26.webp",
    "ts": 1797052358.4626737,
    "msg": 1553
+  },
+  "3685a2e2dccf": {
+   "url": "https://www.eurogamer.net/007-first-light-5-million-copies-sold",
+   "source": "Eurogamer",
+   "title": "007 First Light tops 5 million sales",
+   "summary": "007 First Light has sold more than 5 million copies. Read more",
+   "content": "",
+   "image": "https://assetsio.gnwcdn.com/Screenshot-2026-12-12-at-10.45.28.png?width=690&quality=85&format=jpg&auto=webp",
+   "ts": 1797076784.5276752,
+   "msg": 1554
+  },
+  "c2a85f0e5e28": {
+   "url": "https://www.gamesradar.com/games/the-witcher/the-witcher-4-devs-tease-some-truly-humongous-choices-and-cd-projekt-red-even-tracks-how-you-play-too/",
+   "source": "GamesRadar",
+   "title": "The Witcher 4 devs tease \"some truly humongous choices,\" and CD Projekt even \"tracks how you play\"",
+   "summary": "\"We also have choices you might not even be aware you're making.\"",
+   "content": "<p>Kaan freelances for various websites including Rock Paper Shotgun, Eurogamer, and this one, Gamesradar. He particularly enjoys writing about spooky indies, throwback RPGs, and anything that's vaguely silly. Also has an English Literature and Film Studies degree that he'll soon forget.</p> The Witcher 3: Wild Hunt already had some huge and hugely difficult choices for players to mull over (and maybe regret), but it sounds like developer CD Projekt Red is taking things a step further with The Witcher 4 . Expect \"humungous\" decisions that you \"might not even be aware you're making.\" The new tidbit comes from the sequel's narrative director, Philipp Weber, who said the studio \"want to go far\" with the game's choice and consequence system in an interview with IGN . \"We want to really make sure that small choices matter, as well as big choices. You're going to make some truly humongous choices in The Witcher 4 that you will feel throughout the game and really keep coming back,\" Weber says. Past CD Projekt Red games already deploy a \"nice trick,\" as Weber calls it, where the consequences of your actions don't become clear until many hours later, so players can't save scum and immediately load up an older state. \"But if it's a real delayed consequence, now it's part of your story and now you have to live with it. There is a certain art to writing a good choice because for us, it really is a 50/50 scenario if it's good/bad and we don't want to give an obviously good and an obviously bad choice,\" he adds. While some roleplaying games encourage save scumming with their endlessly branching narratives - looking at you, Baldur's Gate 3 - CDPR isn't \"making educational games where we're trying to teach you a lesson.\" Weber says the studio's approach is instead giving players \"very difficult scenarios\" that \"touch your mind, touch your heart, that are about your own morals.\" Delayed consequence isn't the only way CDPR is making players live with their actions. Weber also says the game might track your actions outside of dialogue, too: \"One thing we can say as an example is that since Ciri has such a wide toolkit, we also want to make sure that sometimes choices you make on gameplay, how you act in certain situations, also affect the story. So, it's not just choices you make in dialogue, but also sometimes the game actually tracks how you play, how you act, if you kill someone, if you don't kill someone. We also have choices you might not even be aware you're making.\" The Witcher 4 director wants to top legendary Bloody Baron questline in CD Projekt Red's new RPG with even better writing – and I'm so ready",
+   "image": "https://cdn.mos.cms.futurecdn.net/2arKpozr7NFhMwhRwsFLW5-1920-80.jpg",
+   "ts": 1797076786.2370524,
+   "msg": 1555
+  },
+  "0214d1bea078": {
+   "url": "https://www.eurogamer.net/xbox-internal-signals-survey-belonging-leadership-confidence",
+   "source": "Eurogamer",
+   "title": "Xbox employees' confidence in leadership is falling, according to leaked internal survey",
+   "summary": "Xbox employees feel less like they belong at the company and have less confidence in its leadership than they did earlier this year, according to the results of an internal Microsoft survey. Read more",
+   "content": "",
+   "image": "https://assetsio.gnwcdn.com/xbox-logo_OJRhRlL.png?width=690&quality=85&format=jpg&auto=webp",
+   "ts": 1797076787.953613,
+   "msg": 1556
   }
  },
- "updated_at": "2026-12-12T11:01:24Z"
+ "updated_at": "2026-12-12T12:03:44Z"
 }
