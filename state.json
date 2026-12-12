@@ -1,13 +1,6 @@
 {
  "telegram_offset": 990434163,
  "seen": {
-  "d755f36ab955": 1795881114.7942102,
-  "e6f50809d4a0": 1795881163.737134,
-  "228be7318e53": 1795881166.4555051,
-  "d9454c368b7d": 1795884214.557678,
-  "62b70e869f58": 1795884216.2482517,
-  "343899e2a04d": 1795884217.925718,
-  "7c4cf8c4a494": 1795884219.626899,
   "4cb41d568025": 1795886736.4090576,
   "e2866586ebd5": 1795886869.7732737,
   "d8a0269ace33": 1795886869.7733066,
@@ -1909,54 +1902,20 @@
   "4990dc8949cd": 1797089992.1594617,
   "c41b24669154": 1797089992.1595335,
   "7043ac9bb3bc": 1797089992.159545,
-  "8febd064a607": 1797089993.7639704
+  "8febd064a607": 1797089993.7639704,
+  "2203b9108ded": 1797093688.9868731,
+  "1a8367957b90": 1797093688.9868731,
+  "610afcac37dd": 1797093688.9868731,
+  "1c7eb1a2630d": 1797093701.5916972,
+  "9c17158ab56d": 1797093703.2875059,
+  "0a01f626a856": 1797093704.969286,
+  "a0fadd2ee971": 1797093706.6871753,
+  "10b51e11b557": 1797093708.3876786,
+  "00ab793ea29a": 1797093710.1148407,
+  "d272d0d1fab4": 1797093711.7925348,
+  "53bbb1813a19": 1797093713.6297593
  },
  "sent": [
-  {
-   "id": "e6f50809d4a0",
-   "ts": 1795881165.2554119,
-   "source": "Polygon",
-   "title": "Xbox players Angry They Aren't Getting The Next Official Yooka-Laylee Release",
-   "game": "Yooka-Laylee and the Impossible Lair",
-   "event": "definitive edition not coming to xbox consoles",
-   "msg": 719
-  },
-  {
-   "id": "228be7318e53",
-   "ts": 1795881166.8697147,
-   "source": "VGC",
-   "title": "GTA 6: All Peewees Billboard locations, rewards",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 all peewees billboard locations and rewards",
-   "msg": 720
-  },
-  {
-   "id": "d9454c368b7d",
-   "ts": 1795884215.0481184,
-   "source": "IGN",
-   "title": "The Past, Present, and Future of Persona with P-Studio Head Kazuhisa Wada | IGN30 Interview",
-   "game": "Persona",
-   "event": "interview with p studio head kazuhisa wada",
-   "msg": 721
-  },
-  {
-   "id": "62b70e869f58",
-   "ts": 1795884216.725605,
-   "source": "Polygon",
-   "title": "So, Did GTA 6 Live up to the Hype?",
-   "game": "Grand Theft Auto 6",
-   "event": "gta 6 lives up to the hype and expectations",
-   "msg": 722
-  },
-  {
-   "id": "343899e2a04d",
-   "ts": 1795884218.426783,
-   "source": "VGC",
-   "title": "All Paranormal and Creepy missions in GTA 6",
-   "game": "Grand Theft Auto 6",
-   "event": "gta 6 all paranormal and creepy missions guide",
-   "msg": 723
-  },
   {
    "id": "d8a0269ace33",
    "ts": 1795886870.32782,
@@ -9057,89 +9016,81 @@
    "game": "Fortnite",
    "event": "fortnite major UI and style overhaul announced",
    "msg": 1567
+  },
+  {
+   "id": "1c7eb1a2630d",
+   "ts": 1797093702.0874035,
+   "source": "Gematsu",
+   "title": "Digimon Story: Time Stranger expansion ‘A Hero’s Eternal Legacy’ – ‘Story’ trailer",
+   "game": "Digimon Story: Time Stranger",
+   "event": "digimon story time stranger expansion story trailer",
+   "msg": 1568
+  },
+  {
+   "id": "9c17158ab56d",
+   "ts": 1797093703.7691653,
+   "source": "Gematsu",
+   "title": "Romance of the Three Kingdoms XV announced",
+   "game": "Romance of the Three Kingdoms XV",
+   "event": "romance of the three kingdoms xv announced",
+   "msg": 1569
+  },
+  {
+   "id": "0a01f626a856",
+   "ts": 1797093705.487065,
+   "source": "PC Gamer",
+   "title": "Undead Labs studio head says that surviving the summer after Xbox's departure 'was like catching falling knives every day'",
+   "game": "",
+   "event": "undead labs studio head discusses xbox departure",
+   "msg": 1570
+  },
+  {
+   "id": "a0fadd2ee971",
+   "ts": 1797093707.1875677,
+   "source": "Polygon",
+   "title": "Fortnite Officially Reveals Winterfest 2026 with 2-Minute Trailer",
+   "game": "Fortnite",
+   "event": "fortnite winterfest 2026 revealed",
+   "msg": 1571
+  },
+  {
+   "id": "10b51e11b557",
+   "ts": 1797093708.914714,
+   "source": "PC Gamer",
+   "title": "Resident Evil Fragments is the lore drop I've been craving from Capcom—here's what I think we'll see in the anthology series",
+   "game": "Resident Evil",
+   "event": "resident evil fragments anthology series details",
+   "msg": 1572
+  },
+  {
+   "id": "00ab793ea29a",
+   "ts": 1797093710.5924058,
+   "source": "Polygon",
+   "title": "Naughty Dog Veteran on GTA 6: ‘They’re Skating to Where We’ve Been for a Very Long Time’",
+   "game": "Grand Theft Auto VI",
+   "event": "naughty dog veteran compares crossfire and gta 6",
+   "msg": 1573
+  },
+  {
+   "id": "d272d0d1fab4",
+   "ts": 1797093712.4296362,
+   "source": "Insider Gaming",
+   "title": "EXCLUSIVE: New Details on ‘VALORANT Extraction Shooter’ Revealed",
+   "game": "Valorant",
+   "event": "valorant extraction shooter spin off details leaked",
+   "msg": 1574
+  },
+  {
+   "id": "53bbb1813a19",
+   "ts": 1797093714.1957362,
+   "source": "Polygon",
+   "title": "Wolverine’s Ending Was Filmed Multiple Ways, Leaving Narrative Room for a Sequel",
+   "game": "Marvel's Wolverine",
+   "event": "marvels wolverine ending filmed multiple ways for sequel",
+   "msg": 1575
   }
  ],
  "pending": {
-  "2c3368da9979": {
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6s-open-world-is-mind-blowing-says-kingdom-come-deliverance-2-lead-its-the-sum-of-all-the-little-things/",
-   "source": "GamesRadar",
-   "title": "GTA 6 is \"mind-blowing,\" says Kingdom Come 2 lead: \"It's the sum of all the little things\"",
-   "summary": "\"It's how Lucia greets you when you come home or when Jason greets you\"",
-   "content": "null At this point, we've heard from enough game developers about how amazing GTA 6 is, but I'm making an exception in this case because the praise is coming from someone responsible for one of the greatest open world RPGs I've ever played, Kingdom Come: Deliverance 2. I've you've read my work with any regularity over the last year-and-change, you'll know how much I love Kingdom Come: Deliverance 2. In fact, until GTA 6, I probably would've said it's the most immersive open world game I've ever played. That's why Kingdom Come: Deliverance 2 lead designer Prokop Jirsa's words hold some extra weight when commenting on another game's open world. Talking to PCGamesN about GTA 6's impact on the genre, Jirsa says he's \"amazed at how well crafted the GTA 6 world is,\" even if his expectations going in were already sky high based on available information. \"They worked on it for many years,\" says Jirsa. \"There were estimates of the budget they had, so I expected something great, but to actually see it, to see the level of polish, the amount of work put into every little nook and cranny in the world, it's just mind-blowing to be honest. \"I think it's the sum of all the little things,\" he adds. \"It's how Lucia greets you when you come home or when Jason greets you; it's what they say to each other when they wake up; it's what they say after a successful heist; it's how you can hold hands. It's amazing.\" Gamers and game developers alike have been experiencing Rockstar's opus, mouths agape, for the past few weeks now, and pretty much everyone agrees that it's a technical achievement beyond anyone's expectations. One of my favorite reactions has been from Naughty Dog design director Michael Barclay, who said: \"GTA VI appears to me as a Bugatti Veyron would to a nervous Victorian child,\" really underscoring how impossible Rockstar's world seems even to fellow AAA game devs. From my perspective, I tend to agree with Jirsa. The biggest advancement in open world realism has been GTA 6's NPCs, which react to a living world with a level of depth and variety I've never seen any other game come close to. It's the first game to actually make me feel bad for killing NPCs, which hopefully says more about GTA 6 than me. Any-who... Rockstar wanted GTA 6 to feel \"timeless, tonally,\" which is why it passed on \"'6-7' memes\" in favor of classics \"from the '60s and '70s\"",
-   "image": "https://cdn.mos.cms.futurecdn.net/ZXZG5Fz6pTkbGmN9zrfbvN-1920-80.jpg",
-   "ts": 1796768670.6347394,
-   "msg": 1254
-  },
-  "d8af983bc6b9": {
-   "url": "https://www.gamesradar.com/games/pokemon/pokemon-pokopia-now-works-on-switch-1-thanks-to-hackers-and-other-switch-2-games-are-getting-ported-too/",
-   "source": "GamesRadar",
-   "title": "Pokemon Pokopia now works on Switch 1 thanks to hackers, and other Switch 2 games are getting ported",
-   "summary": "Ounce2NX \"fills in what the Switch 1 is missing and converts the game's shaders for its GPU\"",
-   "content": "null A hacker has done something that once seemed impossible: porting Switch 2 games to Switch 1. Yes, if you've got a jailbroken OG Switch you can now play Pokemon Pokopia on it at a perfectly reasonable frame rate. Other Switch 2 games are also getting backported, though you shouldn't expect the entire Switch 2 library to come to the last-gen console. The ports are made possible with a tool called Ounce2NX, from developer traumzip (via GBAtemp ). Notably, the project's GitHub doesn't indicate any use of AI coding agents, unlike many recent homebrew projects. \"Ounce2NX runs Switch 2 games natively on a Switch 1, from your own game dumps,\" as traumzip explains. The tool takes a dumped Switch 2 game and converts it to work with the Switch 1 hardware via a PC application. The program itself \"contains no game files, keys or Nintendo code\" – it simply \"fills in what the Switch 1 is missing and converts the game's shaders for its GPU.\" Here's Pokémon Pokopia running on an original Nintendo Switch 1 via Ounce2NX. No overclocking, default settings, recorded on the console itself.It runs at around 30fps, with some drops in busy areas.➡️ https://t.co/4C6rSWLap4 https://t.co/h2QHht79X7 December 7, 2026 Currently, three games have been tested and confirmed to work: Pokemon Pokopia, Mario Tennis Fever, and Fast Fusion. Of those, Pokopia is certainly the most notable. Performance tests suggest that it \"runs at around 30fps, with some drops in busy areas,\" though those can be smoothed out somewhat by overclocking the jailbroken console. Everything is compressed to fit within the Switch 1's limited RAM, so you'll see a dramatic hit to the quality of textures in particular. It's a bit, uh, 'potato mode,' but if that's what it takes to get a current-gen game running at 30fps on a last-gen console, the visual hit is a small price to pay. It's a miracle this thing runs at all. While support for additional games is in development, there's a limit to how far this can go. To The Legend of Zelda: Ocarina of Time remake in particular, tramzip says it \"will be hard to do,\" since it's unlikely to fit within the Switch 1's RAM limits. \"Even if it fits,\" traumzip continues, \"I don't think the gpu and cpu can keep up with it.\" New PS5 system update arrives days after hacker teases new jailbreak, but Sony's \"security fixes\" may be too little, too late",
-   "image": "https://cdn.mos.cms.futurecdn.net/V9gurAjmyTHEYm8uheYBBm-1920-80.jpg",
-   "ts": 1796768672.2593641,
-   "msg": 1255
-  },
-  "2b1f6891e34d": {
-   "url": "https://www.gamesradar.com/games/valve-is-officially-going-to-court-monopoly-lawsuit-against-steam-maker-gets-trial-date/",
-   "source": "GamesRadar",
-   "title": "Valve is officially going to court: monopoly lawsuit against Steam maker gets trial date",
-   "summary": "Valve was accused of suppressing competition and exploiting its dominance in 2021",
-   "content": "null A lawsuit against Valve stretching back to 2021 is set to go to jury trial in May 2027, according to court documents released this month. Spotted by the GameDiscoverCo newsletter , the Valve antitrust litigation will begin trial May 17. The latest proceedings confirm the trial is set to run for three weeks, with a pretrial conference on May 3. Jury selection begins May 14. \"Following the December 1, 2026, scheduling conference, the Court sets the following trial and related dates for the claims of the certified class of game developers and publishers ('Publisher Class,' Dkt. No. 392) against Valve Corporation,\" it reads. This antitrust lawsuit now encompasses over 700 documents. In the very first complaint, filed April 27, 2021, plaintiffs Wolfire Games, a publisher seeking to represent game developers, and William Herbert and Daniel Escobar, residents of Florida and New York respectively, jointly accused Valve of leveraging an illegal monopoly over the PC gaming market to suppress competition and exploit consumers, developers, and publishers. The lawsuit was made on behalf of a class defined as: \"All persons and entities who, directly or through an agent, purchased or sold a PC game on the Steam Store in the United States from January 28, 2017 through the present (the 'Class Period').\" Specific allegations included: \"Steam has illegally monopolized the market for PC desktop game distribution,\" \"Valve distorts competition through the Steam key price parity provision,\" and \"Valve uses its key-based model to block competition for third-party distribution.\" The case also claimed that \"attempts at entry into the relevant markets have failed because of Valve's conduct.\" That point highlighted EA, Discord, Microsoft, Amazon, Google, and the Epic Games Store as would-be Steam competitors – all of which, you might argue, failed to oust Steam simply because they produced god awful ways to buy and play games. This should not be confused with the $900 million UK lawsuit over Valve allegedly over-charging for games and DLC, which was cleared to go to trial earlier this year. The trial period is still months away, but the fact it's happening at all, and that this whole case is still going after more than five years, speaks to just how deep both sides have dug in their heels. A settlement looks unlikely. That initial complaint demanded \"a trial by jury on all issues so triable,\" and the plaintiffs will seemingly get most of their wish, at least for now. Valve's Gabe Newell argued gamers \"have enormous choice\" when grilled over Steam's alleged monopoly on PC gaming – report",
-   "image": "https://cdn.mos.cms.futurecdn.net/e9BjePmSgrZEco3CobRWCU-1920-80.jpg",
-   "ts": 1796768673.886603,
-   "msg": 1256
-  },
-  "72a758895a19": {
-   "url": "https://www.pcgamer.com/games/fps/bungies-head-of-product-says-frustration-over-destinys-fate-is-justified/",
-   "source": "PC Gamer",
-   "title": "Bungie's head of product says frustration over Destiny's fate is 'justified'",
-   "summary": "The studio's chief strategist says restoring Destiny is a \"life mission.\"",
-   "content": "null This week, Bungie is releasing Marathon's massive Symbiosis update as an attempt to reorient its extraction shooter's trajectory with PvE and team deathmatch offerings. That substantial revision is emblematic of the greater course correction ongoing at the studio as it works to climb back from its nadir of studio mismanagement, repeated layoff waves, and the all-in gamble on Marathon's extraction-centric future. One of the most dramatic casualties of Bungie's recent history was Destiny 2, which was ushered into end-of-service in May—and then drew enough grieving Guardians with its farewell update to dwarf Marathon's player activity. While Destiny has since been un-canceled , Bungie head of product Josh Deane said in a video interview with Jake Lucky this week that any lingering frustration over the fates of Destiny and Marathon is \"justified.\" Deane moved into the role of head of product at Bungie in June during the shuffling of studio leadership and staff cuts that accompanied Destiny 2's end-of-service announcement. On LinkedIn , he describes his role as being \"responsible for stewarding Bungie’s values, studio / product vision, and portfolio strategy.\" It's notable then that, when asked what it was like to see the reactions from players who felt Destiny 2 was being shelved for Marathon's sake, he said he empathized with the feeling. \"I don't think it was just about viewing it from the community. It was also what I felt. And that is in very much a shared space of not just empathy but frustration that we had gotten to the point where we were,\" Deane said. \"Because the community reaction—I think they're justified, in looking at how us as a studio were managing both of these games and worlds and communities.\" According to Deane, it's now a \"life mission\" to restore Destiny as \"an essential part of our future\"—a sentiment that Bungie had expressed in September 2026 as it laid out its initial plans for the studio's future . But he said he can \"appreciate the skepticism,\" accepting that the studio's operating on a good will deficit until it can deliver on those promises. Still, he insisted that—even during a pivotal week for Marathon's success—\"probably the majority\" of his efforts are devoted to locking down a meaningful trajectory for Destiny's future. \"It's a very tough space. It's a road to recovery. It's going to take longer than any of us would like. That's probably the thing that we got to solve the most,\" Deane said. \"But we believe in the vision that we have for how to do this in a really powerful way.\" 2026 games : All the upcoming games Best PC games : Our all-time favorites Free PC games : Freebie fest Best FPS games : Finest gunplay Best RPGs : Grand adventures Best co-op games : Better together",
-   "image": "https://cdn.mos.cms.futurecdn.net/aKsinAhHaPAXyLZ3PqPb6o-1920-80.jpg",
-   "ts": 1796768675.5046434,
-   "msg": 1257
-  },
-  "f037e74fb9a8": {
-   "url": "https://www.ign.com/articles/gta-6-gliding-man-conspiracy-easter-egg-firewatch-towers",
-   "source": "IGN",
-   "title": "GTA 6 Has a Massive Conspiracy That Is Sending Fans All Over the Map Trying to Connect the Dots",
-   "summary": "There's a massive GTA 6 conspiracy that is sending fans all around Leonida in hopes of tying various clues together.",
-   "content": "There's a massive GTA 6 conspiracy that is sending fans all around Leonida in hopes of tying various clues together. A few days ago, I was exploring GTA 6's map with no real goal; I just wanted to see what I would stumble across. I eventually pulled up to a firewatch tower in one of the game's northern mountain ranges and explored it. There, I found a locked shed with a keypad, so I figured the code must be nearby. Inside the tower itself, there was a sticky note with the code written on it. I cracked it open, expecting to find drugs, a stack of cash, or maybe a hidden weapon, but what I found was far more compelling: a log book for whoever mans the tower. It was clear that the employee who kept the log didn't take their job too seriously, rambling about orgies and whatnot. But the more I read, the more I realized there were subtle mentions of weird lights and strange happenings at one of the other towers. The author largely wrote these off, until I found an entire page that had an eerie drawing of a tall faceless figure, not unlike Slender Man. It didn't seem like just a random one-off discovery, so I tracked down the other watch tower mentioned in the log. When I got there, it was burnt to a crisp with no log book. The only thing left intact was a working radio, bizarrely enough. Other nearby firewatch towers had similar logs, mentioning a fire, other odd occurrences, and something ominously referred to as \"the gliding man.\" And of course, the gliding man was paired with a drawing of a tall faceless figure, similar to the one I found in the first tower. There's a much larger mystery afoot here, and the internet has already started trying to put the pieces together. I stumbled upon a video from YouTuber Ch0pper that shows how deep this thing really goes, which may help us understand more about the so-called gliding man. I highly recommend watching the entire video to get the full picture, but this goes beyond a mere few watch towers. It seems to connect to all of the alien abductions found elsewhere in GTA 6, the satirical indie game that you can play at your safehouse, and potentially even the larger history of Leonida itself. Ch0pper was able to connect the stories of the various towers, determining that they're at the center of a larger alien conspiracy. Pieces of meteorites, NPCs, and other buildings in the area also suggest that there's something extraterrestrial going on in this part of the world. He theorized that the black-and-white video game, Tenebrae Lux, may contain answers to this mystery... and he appears to be right. There are a bunch of notes you can find in this in-universe game with random, incomplete symbols. If you line them all up, they eventually create an eyeball... a symbol that was prominently featured in the watchtower log books. Again, if you want to learn more, watch Ch0pper's video, because it paints a very clear picture of just how wide-ranging this whole conspiracy is, but there's one thing that isn't included in that video that may tie into this wild goose chase. Earlier this week, fans discovered that one of the songs on the Circoloco Records Radio station appears to have a hidden broadcast . The cryptic message gives players instructions on how to find a hidden town. Is it related? I have no idea, but it wouldn't be too surprising. I tried to play the song on the radio found in the burnt watchtower, as it was already on that station by default, but nothing happened. The radio does have some use, though. If players show up to the burnt tower between 9PM and 3AM in-game, they will reportedly hear distorted noises emitted from the radio which will prompt confusion from Jason and Lucia. Anyone who played GTA 5 will likely get a bit of deja vu, as this feels very similar to the Mount Chiliad Mystery. In that game, the biggest mountain in San Andreas had a cryptic mural which seemed to hint at some grand conspiracy. Ultimately, it never really led anywhere, though Rockstar seemed to lean on the var",
-   "image": "https://assets-prd.ignimgs.com/2026/12/08/gta-6-jason-flashlight-1796756649848.jpg",
-   "ts": 1796772549.8167474,
-   "msg": 1258
-  },
-  "d453ada78eff": {
-   "url": "https://www.gamesradar.com/games/metal-gear/if-metal-gear-sells-well-theyll-let-me-make-a-weird-game-hideo-kojima-hoped-before-konami-sentenced-him-to-17-years-of-metal-gear-solid-sequels/",
-   "source": "GamesRadar",
-   "title": "\"If Metal Gear sells well, they'll let me make a weird game,\" Hideo Kojima hoped",
-   "summary": "\"I'm going to seize the opportunity to put 'A Hideo Kojima Game' on something totally bizarre!\"",
-   "content": "null Hideo Kojima's best-known and best-loved creation is certainly the Metal Gear Solid series, but it seems his ambitions lied elsewhere even when the classic PS1 entry was about to hit store shelves. Even then, he aspired to create something \"totally bizarre\" after Metal Gear's success, which casts the decades he then spent on the game's sequels in something of a disappointing light. Kojima said as much in a 1998 interview for Hyper PlayStation magazine, which was recently translated by shmuplations . Joined by fellow iconoclastic game creator Kenji Eno ahead of Metal Gear Solid's launch, Kojima boasted that he was already \"thinking about making\" his next project, which was \"going to be something truly outrageous.\" \"If Metal Gear sells well, they'll let me make a weird game,\" Kojima said. \"I'm going to seize the opportunity to put 'A Hideo Kojima Game' on something totally bizarre! (laughs)\" Of course, Kojima did put his name on plenty of bizarre things that followed, but I can't imagine that further Metal Gear sequels were what he had in mind when he was making these statements. Konami may have put him to work on 17 years' worth of Metal Gear Solid sequels, but he did manage to fill them with \"truly outrageous\" plot twists, \"totally bizarre\" characters, and unquestionably \"weird\" set pieces. He did work on other games during his Konami tenure, though largely as a producer while his focus remained on Metal Gear. He did, at least, manage to bring us Boktai: The Sun is in Your Hand, a GBA cult classic with a built-in sun sensor that requires you to go outside and soak up some rays in order to power your weapon. But his first opportunity to direct something other than Metal Gear was Silent Hills, which was cancelled as he and Konami had their messy breakup, leaving only the memories of PT behind. Maybe one of those games was the project Kojima was dreaming of. Or, maybe, it was Death Stranding, his first creation after going independent. Either way, I'm delighted to learn that the celebrated director was already considering the legacy of the \"a Hideo Kojima game\" moniker even this early in his career. Nintendo's Shigeru Miyamoto never wanted to compete with other game devs: \"I view the Rubik's Cube as my eternal rival\"",
-   "image": "https://cdn.mos.cms.futurecdn.net/UZ5WWHD35Q77mnsZMgSkCA-1920-80.jpg",
-   "ts": 1796772551.3556209,
-   "msg": 1259
-  },
-  "0e6aed7560aa": {
-   "url": "https://store.steampowered.com/news/297840/",
-   "source": "Steam",
-   "title": "Team Fortress 2 Update Released",
-   "summary": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include: Happy Smissmas 2026! All players who play TF2 during the event will receive a Stuffed Stocking as a gift! Stockings contain goodies for good little Mercenaries. Featuring 5 new community maps: Permafrost, Sawtooth, Outpost, Fjord, and Snowbank Added the Winter 2026 Cosmetic Case Contains 23 new community-contributed items The Festivizer can be found as a bonus drop when opening the case Added 3 new community-contributed taunts to the Mann Co. Store Taunt: No Sweat! Taunt: Tex Support Taunt: Get Well Soon Added 16 new community-created Unusual effects 7 new effects for Unusual hats 9 new effects for Unusual taunts Added lots of weapons to the ",
-   "content": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include: Happy Smissmas 2026! All players who play TF2 during the event will receive a Stuffed Stocking as a gift! Stockings contain goodies for good little Mercenaries. Featuring 5 new community maps: Permafrost, Sawtooth, Outpost, Fjord, and Snowbank Added the Winter 2026 Cosmetic Case Contains 23 new community-contributed items The Festivizer can be found as a bonus drop when opening the case Added 3 new community-contributed taunts to the Mann Co. Store Taunt: No Sweat! Taunt: Tex Support Taunt: Get Well Soon Added 16 new community-created Unusual effects 7 new effects for Unusual hats 9 new effects for Unusual taunts Added lots of weapons to the list that can be Festivized (community-created changes!) All cosmetic and taunt cases will grant Smissmas 2026 Unusual effects instead of their normal Unusual effects during the event. This does not include crates. Mann Co. Store winter sale! Smissmas runs through January 7th, 2027 General Security and stability improvements Added Festivizer Support for weapons that change their models (community fix from Piogre) Added support to \"Inspect Item\" from Backpack for Sappers, Construction PDA, Disguise (community fix from Piogre) Fixed missing BLU skin for the Bird's Eye Viewer Fixed client crash related to the Scout's Grand Slam taunt attack (community fix from fooberticus) Fixed Exorcism not working properly for the Stickybomb launcher and Ullapool Caber's explosion kills (community fix from FrozenDragon) Fixed jiggle bone inconsistency for the Florida LAN 2014 medals (community fix from Chickenman) Fixed missing smoke effect for The Bolted Bombardier, The Scoper's Smoke, The Horned Honcho, and Minnesota Slick items (community fix from Chickenman) Fixed inconsistent VMT parameters for The Finder's Fee and The Holiday Headcase (community fix from DiskIntegrity) Fixed inconsistent VMT parameters for BLU team zombie Demoman (community fix from Chickenman) Fixed The Holiday Punch's VMTs lacking support for crit & minicrit glows (community fix from Whurrhurr) Fixed the Voodoo-Cursed Spy Soul eyes not glowing when the player is Übercharged Fixed Strangle Wrangler not tracking Dominations Fixed the \"Health\" material proxy not working on cosmetics Fixed Festivizer not attaching to jigglebones correctly in Loadout screen and other UI contexts (community fix from Piogre) Fixed team color of attachments and Übersaw vial in inventory inspect and backpack icons (community fix from Piogre) Fixed Lollichop being invisible to players not using Pyrovision (community fix from Piogre) Fixed Half-Zatoichi being invisible when held by disguised Spy (community fix from Piogre) Fixed Demoman using the wrong animations for the Half-Zatoichi in the Loadout screen and other UI contexts (community fix from Piogre) Fixed some original Festivize weapons not displaying properly when inspecting them (community fix from Piogre) Fixed Beach Ball temporarily going invisible when shot at (community fix from Joey) Fixed some projectiles not pushing the Beach Ball when colliding with it Updated Beach Ball collision to be an actual sphere Updated item_type_name and pickup/drop sounds for many items (community fix from Chickenman) Updated backpack image for the Stahlhelm Updated the Frantic Spooker, Frightened Poltergeist, and Energetic Haunter Unusual effects to fix a parenting issue Updated equip_region for Archimedes, Mecha-Medes, Archimedes the Undying, and Santarchimedes (community fix from DiskIntegrity) Updated/Added some tournament medals Updated some default settings Raised default FOV from 75 to 90 Enabled hit and kill sound effects Enabled the bell when Sniper's charge reaches full Default Medi Gun to toggle instead of hold down Updated cp_gravelpit_snowy Restructured events Removed unnecessary files",
-   "image": null,
-   "ts": 1796776069.3459723,
-   "msg": 1260
-  },
-  "e8a605109ede": {
-   "url": "https://www.gamesradar.com/games/third-person-shooter/even-if-nvidia-amd-and-others-abandon-the-gaming-consumer-altogether-warframe-director-says-the-game-will-run-on-your-2012-hardware-if-it-has-to/",
-   "source": "GamesRadar",
-   "title": "Warframe director says the game will run on \"your 2012 hardware\" if it has to amid GPU shortages",
-   "summary": "And \"it's not an accident\"",
-   "content": "null One thing you might've noticed over the last couple of years is that components crucial to your PC build, specifically GPUs, have become unaffordable largely due to the increase in demand caused by AI data centers. AMD executive vice president and CTO Mark Papermaster suggested this week that there could be a silver lining to fewer people being able to afford GPUs, saying it could \"free up more memory\" for AI data centers , which of course are largely to blame for exorbitant hardware prices. It's a mess, in other words, but there's one game you'll be able to depend on even in the worst case scenario of GPU manufacturers like AMD and Nvidia completely abandoning the consumer in favor of big AI companies: Warframe. Warframe creative director Rebecca Ford tells PC Gamer the game's robust performance underpinnings are partly to thank for its enduring popularity since its launch back in 2013. \"We have a very durable machine,\" Ford says. \"Warframe can withstand a lot of thrash because we're extremely proud of our technical competence in terms of optimization.\" Here's where my ears perk up as someone still rocking with the same 2018-era gaming PC whose only upgrades have been RAM and an RX 580 graphics card from years back. I had plans to get a new PC right around the time private jets became more affordable, so it seems I'm stuck with it for the time being. But that's OK, I'll just keep playing Warframe when I feel like gaming on my PC. \"We can withstand a market where GPUs leave and abandon the gaming consumer altogether, because Warframe will still run on your 2012 hardware. That technical acumen matters and we're very conscious of that,\" Ford says. \"It's not an accident. Our team loves to work on Warframe and Soulframe because it's our own engine. It's our own everything. They can make it how they want to make it. So that's pretty great, especially with the market and contractions being what they are for the price of hardware itself.\" The GeForce RTX 5090 isn't a \"gaming GPU\" if AI companies are buying them by the pallet",
-   "image": "https://cdn.mos.cms.futurecdn.net/nxYXfgLqXRTg86fQX7u4Qm-1920-80.jpg",
-   "ts": 1796776070.8935413,
-   "msg": 1261
-  },
   "618cac013784": {
    "url": "https://www.gematsu.com/2026/12/sopa-tale-of-the-stolen-potato-coming-to-switch-on-february-5-2027",
    "source": "Gematsu",
@@ -12059,7 +12010,87 @@
    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/one-piece-luffy-and-zoro.jpg",
    "ts": 1797089994.178043,
    "msg": 1567
+  },
+  "1c7eb1a2630d": {
+   "url": "https://www.gematsu.com/2026/12/digimon-story-time-stranger-expansion-a-heros-eternal-legacy-story-trailer",
+   "source": "Gematsu",
+   "title": "Digimon Story: Time Stranger expansion ‘A Hero’s Eternal Legacy’ – ‘Story’ trailer",
+   "summary": "Publisher Bandai Namco and developer Media.Vision have released the story trailer for Digimon Story: Time …",
+   "content": "Publisher Bandai Namco and developer Media.Vision have released the story trailer for Digimon Story: Time … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Digimon-Story-DLC_12-12-26.jpg",
+   "ts": 1797093702.0874104,
+   "msg": 1568
+  },
+  "9c17158ab56d": {
+   "url": "https://www.gematsu.com/2026/12/romance-of-the-three-kingdoms-xv-announced",
+   "source": "Gematsu",
+   "title": "Romance of the Three Kingdoms XV announced",
+   "summary": "Publisher Koei Tecmo and developer Kou Shibusawa have announced Romance of the Three Kingdoms XV, …",
+   "content": "Publisher Koei Tecmo and developer Kou Shibusawa have announced Romance of the Three Kingdoms XV… Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Sangokushi-15-Ann_12-12-26.jpg",
+   "ts": 1797093703.769171,
+   "msg": 1569
+  },
+  "0a01f626a856": {
+   "url": "https://www.pcgamer.com/games/survival-crafting/undead-labs-studio-head-says-that-surviving-the-summer-after-xboxs-departure-was-like-catching-falling-knives-every-day/",
+   "source": "PC Gamer",
+   "title": "Undead Labs studio head says that surviving the summer after Xbox's departure 'was like catching falling knives every day'",
+   "summary": "\"I had mentally prepared for the situation that we found ourselves in.\"",
+   "content": "<p>Rick has been fascinated by PC gaming since he was seven years old, when he used to sneak into his dad's home office for covert sessions of Doom. He grew up on a diet of similarly unsuitable games, with favourites including Quake, Thief, Half-Life and Deus Ex. Between 2013 and 2022, Rick was games editor of Custom PC magazine and associated website <a href=\"http://bit-tech.net/\" target=\"_blank\">bit-tech.net</a>. But he's always kept one foot in freelance games journalism, writing for publications like Edge, Eurogamer, the Guardian and, naturally, PC Gamer. While he'll play anything that can be controlled with a keyboard and mouse, he has a particular passion for first-person shooters and immersive sims.</p> State of Decay 3 developer Undead Labs was one of numerous studios to be cast adrift during Xbox's \"reset\" that began earlier this year . It could easily have been the end of the road for Undead Labs, but the studio has managed, for the moment at least, to secure its future through a new publishing deal and an employee-owned structure. Yet according to studio head Philip Holt, the road to becoming (mostly) self-sufficient has been far from easy. In an interview for Edge Magazine's Knowledge newsletter, Holt revealed that he was informed of Xbox's decision to divest from Undead Labs \"a matter of weeks\" before the public announcement. Despite this sudden change in fortunes—and the subsequent falling through of a potential buyout by a still-unnamed publisher—Holt remained hopeful about Undead Labs' future. \"I had sort of naïve optimism that no matter what, there was going to be a good outcome,\" Holt explained. \"I wasn't entirely sure of what the shape of the outcome was going to be, but I knew there was a solution to be found.\" Holt also said that he had \"mentally prepared for the situation we found ourselves in\" prior to Xbox's decision, and \"taken some initial steps of educating myself on what a management buyout would look like.\" This didn't make going through the experience any less challenging, however. \"So much of the summer was spent just trying to ensure that we survived,\" Holt said. \"At one point I told somebody it was like catching falling knives every day.\" After speaking to several publishers, Undead Labs eventually made a deal with UK outfit Secret Mode. \"They met our timelines without exploiting them, when they easily could have,\" Holt noted. The deal seems to have assisted in Undead Labs' transition to become employee-owned, with no additional investors. \"Publishing money is, in many regards, the best money you can get in the industry,\" Holt explained. \"You give up revenue for it, but you don't give up equity or control of your business.\" But this change came with a cost. In September, Undead Labs announced \"significant\" layoffs at the company, a subject Holt addressed a little during his chat with Edge. \"We had to come to terms with our own cost basis and make decisions about employees that couldn't make the journey.\" It's unfortunate that Undead Labs was unable to keep all of its employees with the studio. But it does appear to have spared State of Decay 3 from cancellation. The sequel's due to be released on March 3 next year, promising a new threat to fight within its simulation-heavy interpretation of a zombie survivalism. It doesn't look radically different from previous State of Decay games, but then, the series has never been the most daring of zombie survival sims, and that hasn't stopped it from being hugely popular in the past. 2026 games : All the upcoming games Best PC games : Our all-time favorites Free PC games : Freebie fest Best FPS games : Finest gunplay Best RPGs : Grand adventures Best co-op games : Better together",
+   "image": "https://cdn.mos.cms.futurecdn.net/QRtkHyqE2jDm6nwbNrUkbV-1920-80.jpg",
+   "ts": 1797093705.4870706,
+   "msg": 1570
+  },
+  "a0fadd2ee971": {
+   "url": "https://www.polygon.com/fortnite-winterfest-2026-reveal-trailer/",
+   "source": "Polygon",
+   "title": "Fortnite Officially Reveals Winterfest 2026 with 2-Minute Trailer",
+   "summary": "Fortnite's yearly festive event is nearly here, and it's shaping up to be the biggest on yet.",
+   "content": "Fortnite hosts several events throughout the year, letting fans celebrate their favorite seasons and holidays in-game. The biggest and most anticipated events are Fortnitemares and Winterfest. This year's Halloween-themed event was great — it introduced an array of franchises to Fortnite — but it's now behind us, so it's time to think about what's next.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/fortnite-winterfest-art-2026.jpg",
+   "ts": 1797093707.187572,
+   "msg": 1571
+  },
+  "10b51e11b557": {
+   "url": "https://www.pcgamer.com/games/resident-evil/resident-evil-fragments-is-the-lore-drop-ive-been-craving-from-capcom-heres-what-i-think-well-see-in-the-anthology-series/",
+   "source": "PC Gamer",
+   "title": "Resident Evil Fragments is the lore drop I've been craving from Capcom—here's what I think we'll see in the anthology series",
+   "summary": "Good news evil residents, we're going back to Arklay Mansion.",
+   "content": "<p>Elie is a news writer with an unhealthy love of horror games—even though their greatest fear is being chased. When they're not screaming or hiding, there's a good chance you'll find them testing their metal in metroidvanias or just admiring their Pokemon TCG collection. Elie has previously worked at TechRadar Gaming as a staff writer and studied at JOMEC in International Journalism and Documentaries – spending their free time filming short docs about Smash Bros. or any indie game that crossed their path.</p> I'm all caught up on everything we saw at The Game Awards , or should I call it Resident Evil showtime? Because, holy moly, did we get a lot of Umbrella action. There was another trailer for the Code: Veronica remake, which looked incredible, a peek at what Requiem's DLC will look like (finally), and the announcement of a new Resident Evil anthology series . Resident Evil Fragments is an animated anthology series with nine episodes, each with a different director and studio working on it. They are all based on events in and around the numbered mainline games, from Resident Evil 0 to Resident Evil 8 . This is amazing news. Not only will we be getting a shiny new look at some of the older games like Resident Evil 0 and Resident Evil 1, but it's all canon, so we'll also get some lore to add to the huge history of Resident Evil. We know the episodes will follow the order of the mainline games, and therefore can infer what they'll be about loosely at least. Here's a small rundown of what I think we'll be able to expect from this anthology: (Image credit: Capcom) (Image credit: Capcom) (Image credit: Capcom) (Image credit: Capcom) (Image credit: Capcom) (Image credit: Capcom) 2026 games : All the upcoming games Best PC games : Our all-time favorites Free PC games : Freebie fest Best FPS games : Finest gunplay Best RPGs : Grand adventures Best co-op games : Better together",
+   "image": "https://cdn.mos.cms.futurecdn.net/va6UY9AGPYQD7qnRfZFYuK-1920-80.png",
+   "ts": 1797093708.9147186,
+   "msg": 1572
+  },
+  "00ab793ea29a": {
+   "url": "https://www.polygon.com/crossfire-gta-6-interview-taylor-kurosaki/",
+   "source": "Polygon",
+   "title": "Naughty Dog Veteran on GTA 6: ‘They’re Skating to Where We’ve Been for a Very Long Time’",
+   "summary": "Naughty Dog veteran sees a link between his new studio's debut game, Crossfire, and Grand Theft Auto 6.",
+   "content": "Crossfire , the debut game from That’s No Moon, is built around the relationship between two diametrically opposed heroes. Layla, a mercenary looking to bring institutions down, has to work with Cross, a security guard who protects those institutions, in order to stop a monstrous outbreak caused by rogue xenobots. This dynamic is central to Crossfire ’s story, and That’s No Moon is aiming to build that relationship through play, not cutscenes.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta61.JPG",
+   "ts": 1797093710.59241,
+   "msg": 1573
+  },
+  "d272d0d1fab4": {
+   "url": "https://insider-gaming.com/valorant-extraction-shooter-leaks-exclusive/",
+   "source": "Insider Gaming",
+   "title": "EXCLUSIVE: New Details on ‘VALORANT Extraction Shooter’ Revealed",
+   "summary": "Riot Games has been working silently on a VALORANT extraction shooter, and Insider Gaming Esports has secured exclusive information about it. The post EXCLUSIVE: New Details on ‘VALORANT Extraction Shooter’ Revealed appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1797093712.4296408,
+   "msg": 1574
+  },
+  "53bbb1813a19": {
+   "url": "https://www.polygon.com/marvels-wolverine-playstation-ending-sequel-potential-liam-mcintyre/",
+   "source": "Polygon",
+   "title": "Wolverine’s Ending Was Filmed Multiple Ways, Leaving Narrative Room for a Sequel",
+   "summary": "Marvel’s Wolverine actor reveals the ending was shot multiple ways to leave the door open for a potential sequel should PlayStation want it",
+   "content": "There is a moment at the very end of Marvel's Wolverine where the game's titular hero shares one last tender farewell with Jean Grey before choosing to go off on his own once again in search of his past. It's a melancholy note as the credits roll, leaving players with one last question to mull over while waiting for PlayStation and Insomniac to announce a sequel. The ambiguity of the game's ending is intentional: Liam McIntyre (Wolverine himself) revealed that the scene was filmed in several ways, leaving players unsure whether Logan was lying to Jean — or to them — in the game's final minutes. That's exactly how the door is being kept open for Logan's story to continue.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/07/wolvtop.JPG",
+   "ts": 1797093714.1957407,
+   "msg": 1575
   }
  },
- "updated_at": "2026-12-12T15:43:50Z"
+ "updated_at": "2026-12-12T16:45:50Z"
 }
