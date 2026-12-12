@@ -1895,7 +1895,12 @@
   "8f94a50dcb86": 1797035599.9670243,
   "3902128b2675": 1797035603.3234465,
   "8e1722310c52": 1797035605.1791353,
-  "ddfae2872690": 1797035605.179198
+  "ddfae2872690": 1797035605.179198,
+  "f848778fd869": 1797042198.7193067,
+  "90bb5aa7f87a": 1797042198.7193067,
+  "33adb8cfdaf8": 1797042204.7188969,
+  "3ef738bdbb46": 1797042206.3695197,
+  "542477a3497a": 1797042207.9971044
  },
  "sent": [
   {
@@ -8971,29 +8976,27 @@
    "game": "Injustice 3",
    "event": "roger craig smith voices batman in injustice 3",
    "msg": 1549
+  },
+  {
+   "id": "33adb8cfdaf8",
+   "ts": 1797042205.1693816,
+   "source": "GamesRadar",
+   "title": "Blizzard nerfs Wow: Forever raids to make them \"approachable for a wide variety of raid groups\"",
+   "game": "World of Warcraft",
+   "event": "blizzard nerfs wow forever raids",
+   "msg": 1550
+  },
+  {
+   "id": "3ef738bdbb46",
+   "ts": 1797042206.7969716,
+   "source": "GamesRadar",
+   "title": "PlayStation exec thinks AI could be the cure to the games industry's budget problem",
+   "game": "",
+   "event": "playstation exec says ai could lower game budgets",
+   "msg": 1551
   }
  ],
  "pending": {
-  "47611289b42e": {
-   "url": "https://insider-gaming.com/gta-6-samsung-smart-tvs-xbox-cloud-gaming/",
-   "source": "Insider Gaming",
-   "title": "Xbox Brings GTA 6 to Samsung Smart TVs Without a Console",
-   "summary": "GTA 6 is now playable on supported Samsung Smart TVs through Xbox Cloud Gaming, giving players another way to experience Rockstar's blockbuster The post Xbox Brings GTA 6 to Samsung Smart TVs Without a Console appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1796754522.6369665,
-   "msg": 1236
-  },
-  "ecf9211684d3": {
-   "url": "https://insider-gaming.com/major-character-deaths-gta-6/",
-   "source": "Insider Gaming",
-   "title": "All Character Deaths in GTA 6—Every Death Scene",
-   "summary": "Rockstar Games isn't afraid to bring down the curtain on major characters in its games, so here's every key death in GTA 6. The post All Character Deaths in GTA 6—Every Death Scene appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1796754524.2819297,
-   "msg": 1237
-  },
   "3ee461fbff7b": {
    "url": "https://www.gamesradar.com/games/playstation-devs-have-until-december-2027-to-make-their-final-physical-games-according-to-new-report/",
    "source": "GamesRadar",
@@ -11973,7 +11976,27 @@
    "image": null,
    "ts": 1797035605.5935812,
    "msg": 1549
+  },
+  "33adb8cfdaf8": {
+   "url": "https://www.gamesradar.com/games/world-of-warcraft/blizzard-nerfs-all-enemies-in-wow-forever-raids-to-make-them-approachable-for-a-wide-variety-of-raid-groups/",
+   "source": "GamesRadar",
+   "title": "Blizzard nerfs Wow: Forever raids to make them \"approachable for a wide variety of raid groups\"",
+   "summary": "\"Earlier bosses are too hard\"",
+   "content": "null I wrote just this week that Blizzard was probably going to nerf World of Warcraft: Forever's new raids, and now it's done exactly that. Don't give me too much credit for that prediction – senior game designer Josh Greenfield came right out and said they \"were a bit harder than we expected,\" and frankly, I'm surprised it all happened so fast. A little more than 24 hours after the raids went live, they've already been significantly nerfed. Blizzard explains its thinking and approach to raid difficulty generally in a new forum post , with community manager Kaivax saying: \"We want WoW Forever raids to have a steady and satisfying difficulty curve. Raid encounters should generally be approachable for a wide variety of raid groups, particularly those who are experiencing success in endgame dungeons such as Upper Blackrock Spire, Stratholme, Scholomance, and Shaper's Terrace. Being able to make appreciable progress through a large raid like Hyjal Summit or Barrow Deeps in your first foray into the dungeon should be the goal for those groups.\" Talking specifically about the two new raids, Blizzard says \"a lot of the early bosses in the raids simply do too much damage or have too much health, and the healing requirements are higher than we'd like,\" and thus, a sweeping list of nerfs has been implemented, including a 25% decrease in damage across all enemies in both raids and big reductions in many bosses' health. The whole lost of changes is available in the post I linked in the previous paragraph, but suffice it to say, this is no minor nerf, but instead a massive correction in response to clear feedback that the raids were too difficult. Of course, if you spend any time online reading reactions to the nerfs, you'll see lots of negative pushback claiming the raids were just fine how they were, and that Blizzard risks removing too much friction from WoW: Forever, but such quick and decisive action tells me the studio received an overwhelming number of complaints about raid difficulty. Blizzard \"argued constantly\" over Diablo 3's skill system, says former lead, and half the team just wanted to \"do it like Diablo 2\"",
+   "image": "https://cdn.mos.cms.futurecdn.net/nkoDL8pKYUbrHob5RHUzD9-1920-80.jpg",
+   "ts": 1797042205.169386,
+   "msg": 1550
+  },
+  "3ef738bdbb46": {
+   "url": "https://www.gamesradar.com/games/playstation-exec-thinks-ai-could-be-the-cure-to-the-games-industrys-budget-problem/",
+   "source": "GamesRadar",
+   "title": "PlayStation exec thinks AI could be the cure to the games industry's budget problem",
+   "summary": "The CTO also believes future games could be scoped down",
+   "content": "null Over the past few years, it’s become quite apparent that gaming companies big and small are betting pretty heavily on AI to fix the modern gaming industry’s ails. Among the greatest problems it is currently facing is a budget crisis: games are making tons of money still, but it increasingly takes tremendous budgets and timelines to produce a modern game, especially at the AAA scale. It’s a problem everyone’s facing, even PlayStation, which has produced many hits and also stumbled more often than not throughout the PS5's lifecycle to put out titles with long tails that justify and make good on the investments made in them. Now, PlayStation’s CTO Luis Villegas is claiming that AI can help remedy this issue per a report from PC Gamer . At a recent showcase, Villegas states that PlayStation is trying to tackle the problem of games \"too big to fail\" from a variety of angles, including deploying AI to \"amplify creative throughput\" and save on time and resources devoted to repetitive tasks for workers and management alike. Besides banking on AI more heavily, Villegas suggests that studios at PlayStation are also scoping their games down. He says that many teams are assessing whether or not trying to make \"200, 300 hour games\" is worth it at what has come to be a perilous time for the games industry. \"We're looking at that data. We're looking at like, what is the sweet spot? What is the right level of scoping for the games? A lot of studios are actually scoping down as they think about what is the best way to give more entertainment without creating more content,\" Villegas says. Across the board it seems, many companies are attempting to hedge the risks that have become commonplace with modern game development. It's a refrain that many have heard as teams have been cut over the years and execs increasingly double down on the dubious and still early tech. PlayStation devs have until December 2027 to make their final physical games, according to new report",
+   "image": "https://cdn.mos.cms.futurecdn.net/fNUCmWqgp2ruCe3AxC9HqE-1920-80.jpg",
+   "ts": 1797042206.7969756,
+   "msg": 1551
   }
  },
- "updated_at": "2026-12-12T00:37:21Z"
+ "updated_at": "2026-12-12T02:27:22Z"
 }
