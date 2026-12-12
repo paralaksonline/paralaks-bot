@@ -1,9 +1,6 @@
 {
  "telegram_offset": 990434163,
  "seen": {
-  "51c7d8be85c0": 1795861821.3668828,
-  "ca4c3d167a6b": 1795861821.3668828,
-  "a45eb2763ada": 1795861826.7927928,
   "a0ab27643a64": 1795865159.9041784,
   "9cbd02bd4578": 1795865164.1261988,
   "55b981765f6c": 1795867941.9906878,
@@ -1901,18 +1898,10 @@
   "30465f5179cf": 1797064336.5530713,
   "0b10ec3d7dfc": 1797069445.2095747,
   "300c36ce608f": 1797069445.2095747,
-  "efff29560ffc": 1797069445.2095747
+  "efff29560ffc": 1797069445.2095747,
+  "6ccac8904525": 1797073048.3579679
  },
  "sent": [
-  {
-   "id": "a45eb2763ada",
-   "ts": 1795861827.1353736,
-   "source": "Eurogamer",
-   "title": "A game of cards that could change the world - All Will Rise appeals because it's unafraid to have a perspective",
-   "game": "All Will Rise",
-   "event": "all will rise deckbuilding game impressions",
-   "msg": 711
-  },
   {
    "id": "9cbd02bd4578",
    "ts": 1795865164.5829477,
@@ -11999,5 +11988,5 @@
    "msg": 1553
   }
  },
- "updated_at": "2026-12-12T10:01:20Z"
+ "updated_at": "2026-12-12T11:01:24Z"
 }
