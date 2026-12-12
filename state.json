@@ -1,8 +1,6 @@
 {
  "telegram_offset": 990434163,
  "seen": {
-  "d9e9e28f72e5": 1795889535.7061646,
-  "9a13978a62b5": 1795889537.3139386,
   "8817ccc951f4": 1795892313.6704931,
   "7536cbc8e41f": 1795892313.670523,
   "edb03b58a1a2": 1795892313.6705291,
@@ -1916,27 +1914,15 @@
   "aa5fc1e3e824": 1797097548.6197221,
   "a5cbe9dc24f8": 1797097550.3325424,
   "ab70efba6fcd": 1797097550.3326204,
-  "a00a12928a72": 1797097551.9281404
+  "a00a12928a72": 1797097551.9281404,
+  "217df7c92170": 1797100737.1619177,
+  "c794dc75669d": 1797100749.8379917,
+  "af1e41a00f4c": 1797100751.6814992,
+  "bd0f93ba19f6": 1797100753.503839,
+  "be45f71623e8": 1797100755.2209508,
+  "85c08334d1fc": 1797100757.0200307
  },
  "sent": [
-  {
-   "id": "d9e9e28f72e5",
-   "ts": 1795889536.1138167,
-   "source": "Polygon",
-   "title": "Fire Emblem: Fortune’s Weave’s Fan-Favorite Hero Is Definitely a Secret Vampire",
-   "game": "Fire Emblem: Fortune's Weave",
-   "event": "fire emblem fortunes weave fan favorite hero vampire theory",
-   "msg": 726
-  },
-  {
-   "id": "9a13978a62b5",
-   "ts": 1795889537.649094,
-   "source": "Eurogamer",
-   "title": "No Man's Sky's QSSR upgrade on PS5 is \"night and day\", says Hello Games developer",
-   "game": "No Man's Sky",
-   "event": "no mans sky ps5 qssr visual upgrade announced",
-   "msg": 727
-  },
   {
    "id": "dce47ed0cb21",
    "ts": 1795895440.4306011,
@@ -9091,59 +9077,54 @@
    "game": "Untitled Goose Game",
    "event": "untitled goose game pulled xbox store bds",
    "msg": 1577
+  },
+  {
+   "id": "c794dc75669d",
+   "ts": 1797100750.4813864,
+   "source": "PC Gamer",
+   "title": "Grand Theft Auto: Vice City review (2003)",
+   "game": "Grand Theft Auto: Vice City",
+   "event": "gta vice city 2003 review",
+   "msg": 1578
+  },
+  {
+   "id": "af1e41a00f4c",
+   "ts": 1797100752.3037202,
+   "source": "GamesRadar",
+   "title": "Star Wars: Knights of the Old Republic 2 lead \"would be very sad\" if the KOTOR Remake messed around with the dialogue",
+   "game": "Star Wars: Knights of the Old Republic Remake",
+   "event": "kotor remake dialogue changes discussion",
+   "msg": 1579
+  },
+  {
+   "id": "bd0f93ba19f6",
+   "ts": 1797100754.0208473,
+   "source": "Polygon",
+   "title": "Nintendo Always Gets Snubbed at the Game Awards",
+   "game": "",
+   "event": "nintendo at the game awards opinion",
+   "msg": 1580
+  },
+  {
+   "id": "be45f71623e8",
+   "ts": 1797100755.8199356,
+   "source": "PC Gamer",
+   "title": "CD Projekt Red adds modders to Cyberpunk 2077 credits 'who contributed to foundations, tooling, or documentation of modding our game'",
+   "game": "Cyberpunk 2077",
+   "event": "cyberpunk 2077 credits add modders",
+   "msg": 1581
+  },
+  {
+   "id": "85c08334d1fc",
+   "ts": 1797100757.585212,
+   "source": "Eurogamer",
+   "title": "Crimson Desert's latest update lets you hire 100 Greymanes and finally fills your wedding with guests",
+   "game": "Crimson Desert",
+   "event": "crimson desert update hires greymanes",
+   "msg": 1582
   }
  ],
  "pending": {
-  "ae00277d839c": {
-   "url": "https://www.gematsu.com/2026/12/hyperyuki-snowboard-syndicate-pc-demo-now-available",
-   "source": "Gematsu",
-   "title": "HYPERyuki: Snowboard Syndicate PC demo now available",
-   "summary": "A demo for Y2K-style extreme snowboarding game HYPERyuki: Snowboard Syndicate is now available for PC …",
-   "content": "A demo for Y2K-style extreme snowboarding game HYPERyuki: Snowboard Syndicate is now available for PC … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/HyperYuki-Demo_12-05-26.jpeg",
-   "ts": 1796781125.554878,
-   "msg": 1264
-  },
-  "119fde090556": {
-   "url": "https://www.gematsu.com/2026/12/storyteller-special-edition-coming-to-ps5-xbox-series-and-switch-2-on-january-20-2027",
-   "source": "Gematsu",
-   "title": "Storyteller: Special Edition coming to PS5, Xbox Series, and Switch 2 on January 20, 2027",
-   "summary": "Publisher Annapurna Interactive and developer Daniel Benmergui will release Storyteller: Special Edition for PlayStation 5, …",
-   "content": "Publisher Annapurna Interactive and developer Daniel Benmergui will release Storyteller: Special Edition for PlayStation 5… Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Storyteller-Specail-Edition_12-08-26.jpg",
-   "ts": 1796781127.2939358,
-   "msg": 1265
-  },
-  "0ad240602559": {
-   "url": "https://www.gematsu.com/2026/12/llamalandia-to-be-published-by-raw-fury-for-ps5-xbox-series-switch-2-and-pc",
-   "source": "Gematsu",
-   "title": "Llamalandia to be published by Raw Fury for PS5, Xbox Series, Switch 2, and PC",
-   "summary": "Llamalandia, the single-player and cooperative cozy adventure game developed by Paramo Games, will be published …",
-   "content": "Llamalandia, the single-player and cooperative cozy adventure game developed by Paramo Games, will be published … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Llamalandia_12-08-26.jpg",
-   "ts": 1796781128.9930966,
-   "msg": 1266
-  },
-  "82d9b7fcf67b": {
-   "url": "https://www.gematsu.com/2026/12/steampunk-2-5d-metroidvania-under-the-frozen-fate-announced-for-pc",
-   "source": "Gematsu",
-   "title": "Steampunk 2.5D Metroidvania Under the Frozen Fate announced for PC",
-   "summary": "Chilean developer Secret Mixture Studios has announced Under the Frozen Fate, a 2.5D Metroidvania set …",
-   "content": "Chilean developer Secret Mixture Studios has announced Under the Frozen Fate, a 2.5D Metroidvania set … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Under-Frozen-Fate-Ann_12-08-26.jpg",
-   "ts": 1796785125.471211,
-   "msg": 1267
-  },
-  "88c3d1d6725d": {
-   "url": "https://www.gematsu.com/2026/12/action-adventure-metroidvania-game-xplorite-launches-march-18-2027-for-ps5-xbox-series-switch-and-pc",
-   "source": "Gematsu",
-   "title": "Action adventure Metroidvania game Xplorite launches March 18, 2027 for PS5, Xbox Series, Switch, and PC",
-   "summary": "Action adventure Metroidvania game Xplorite will launch for PlayStation 5, Xbox Series, switch, and PC …",
-   "content": "Action adventure Metroidvania game Xplorite will launch for PlayStation 5, Xbox Series, switch, and PC … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Xplroite-Date_12-08-26.jpg",
-   "ts": 1796785127.204494,
-   "msg": 1268
-  },
   "243d84ab9cdf": {
    "url": "https://insider-gaming.com/injustice-3-screenshots-leak-ahead-of-the-game-awards/",
    "source": "Insider Gaming",
@@ -12093,7 +12074,57 @@
    "image": "https://cdn.mos.cms.futurecdn.net/xKT9SfKYH4LgBeupNcFLfW-1920-80.png",
    "ts": 1797097550.7279992,
    "msg": 1577
+  },
+  "c794dc75669d": {
+   "url": "https://www.pcgamer.com/games/grand-theft-auto/grand-theft-auto-vice-city-review-2003/",
+   "source": "PC Gamer",
+   "title": "Grand Theft Auto: Vice City review (2003)",
+   "summary": "Viva anarchy - it's the finest, Day-Glo-est hour yet for the Grand Theft Auto series",
+   "content": "null Special commentary on this classic PC Gamer review provided by: From the archives: The review below appears as originally rwritten, with only minor changes in formatting and screenshots. By Alec Meer. Grand Theft Auto: Vice City review - PC Gamer #124 (July 2003) I've been naughty. I've been bad. I've even been evil. I've lied to parents and I've lied to girlfriends. I've stolen, I've threatened, I've cheated. I even once tried to beat up the one boy in the school (and probably the nation) smaller and weaker than me with a Tupperware lunchbox full of Dairylea sandwiches. Now I regret everything and nothing. But in Vice City, at least I have an excuse for being a terrible, horrible person. I see a yellow car - surely the rarest, and in my needy, materialistic world view, therefore the most coveted automobile colour - and I can't help but lightly brush against the door handle as I pass, testing it gently with tremulous, questing fingers, smiling slightly and just... wondering. And I know why. Why I feel the urge to impassively beat to a pulp with her own handbag the woman with the pushchair impeding my progress through WHSmith. And. I. Feel. Good. Because not only can I mercifully go home and safely live out every single violent fantasy that my head has space for on my PC, but now I can do it while hollering in baritone insanity, “THERE'S NOTHING THAT A HUNDRED MEN OR MORE COULD EVER DO, I BLESS THE RAINS DOWN IN AFRICA, GONNA TAKE SOME TIME TO DO THE THINGS WE NEVER HAD.\" The Property Ladder (Image credit: Rockstar Games) The ability to buy property is one of Vice City's biggest new features. Gain enough money (through missions and killings) and you can snap up buildings around the city, where you can save the game and store cars. Later, you can buy businesses, such as porn studios and strip joints, which unlock more missions and earn you daily cash. You are Tommy Vercetti, recently released from stir and making his way in Vice City. Various employers offer you work in a non-linear fashion, with individual missions leading into short story arcs. Typically, these stories ultimately end with you taking over an opposing crim’s estates and business in Scarface fashion. To not like this game is to hate videogames. To like it means you're a twisted little individual, and a blasé, massmarket conformist like the rest and best of us. But don't worry, that's fine. I'm fully aware that this is, after all, a game in which you can kill a lot of people and do some driving and shooting - but in a more entertaining way than anywhere else. Granted, it's not without its flaws: repetitive missions, some dodgy Al and physics, and city interactivity is limited by its PS2 origins. Most prominently, it’s a repeat performance of a show we've seen four times before, albeit one that's light years ahead of its predecessors. But then Vice City really is spectacular, and possibly the most polished game you're likely to see this side of a Brasso factory. The production values alone are insanely high. The presumable cost of all the Hollywood actors, from the so-so (Ray Liotta) to the legendary (Dennis Hopper) and the sublime Tourettism of Luis Guzman, together with the 100-plus tracks of ‘80s hits, is mindboggling, and a harsh reminder of just how populist Grand Theft Auto IlI was, no matter how much it felt like it was yours, heart and soul. (Image credit: Future) This review was originally published in PC Gamer #124 (UK, June 2003) . You can still subscribe to PC Gamer to get new issues of the magazine (in print!) every month. But that's irrelevant. Almost. The lurking, irrepressible problem that dogged the grimy but alluring heels of GTA Ill and held it back from real greatness is now gone. The last game would seemingly only run on one in three PCs, and probably only if it had been built by the screwdriver of the gods. Now it's almost impossible to recall the jerking and stuttering, the screwed-up fogging or the illegible text — Vice City runs smooth",
+   "image": "https://cdn.mos.cms.futurecdn.net/MpG4sq4nhSBfgJKr5qJzrT-1920-80.jpg",
+   "ts": 1797100750.4813929,
+   "msg": 1578
+  },
+  "af1e41a00f4c": {
+   "url": "https://www.gamesradar.com/games/rpg/star-wars-knights-of-the-old-republic-2-lead-would-be-very-sad-if-the-kotor-remake-messed-around-with-the-bioware-rpgs-dialogue/",
+   "source": "GamesRadar",
+   "title": "Star Wars: Knights of the Old Republic 2 lead \"would be very sad\" if the KOTOR Remake messed around with the dialogue",
+   "summary": "\"There wasn't a moment in KOTOR 1 where I was taken out of the experience by the dialogue,\" says Chris Avellone",
+   "content": "<p>I joined GamesRadar+ in May 2022 following stints at PCGamesN and PocketGamer.Biz, with some freelance for Kotaku UK, RockPaperShotgun, and VG24/7 thrown in for good measure. When I'm not running the news team on the games side, you'll find me putting News Editor duties to one side to play the hottest JRPG of 20 years ago or pillaging the depths of Final Fantasy 14 for a swanky new cloak – the more colourful, the better.</p> The lead designer of Star Wars: Knights of the Old Republic 2 says news of a KOTOR remake initially made him \"uncomfortable\" because of suggestions that the dialogue would be changed. As part of a developer roundtable (below), former Obsidian Entertainment lead Chris Avellone recalls his initial reaction to Star Wars: Knights of the Old Republic Remake in a clip that's making the rounds on social media. For Avellone, suggestions the dialogue might be changed to sound more contemporary threw up a \"red flag\" because BioWare's iconic RPG is good enough as it is. \"There wasn't a moment in KOTOR 1 where I was taken out of the experience by the dialogue,\" he says. \"So, the fact that someone would feel the need to change it bothered me a little bit, where I'm like, 'I don't see what needs to be changed about this.' And I really enjoyed playing KOTOR 1 the way it is. \"Like, I thought it hit all the touchstones of what makes Star Wars Star Wars and then elevated it to a really great story in addition. I would be very sad if someone messed around with that formula and tried to put their brand new spin on things because I just don't think it would be appropriate.\" Avellone goes on to say that freshening up the dialogue for KOTOR 3 would be \"great,\" as would doing so for any future Star Wars product. As a fan, though, he hopes KOTOR remains the same as he remembered it. While the video went up yesterday, it's worth noting that it was likely recorded before the Knights of the Old Republic Remake resurfaced at The Game Awards. Since then, we've gotten some details about how the KOTOR remake handles the events of the OG RPG. \"In retelling this story, we saw opportunities to reinforce the original narrative by recontextualizing certain events and giving more depth to others,\" game director Ivan Zorkic tells the official Star Wars website. \"The intention was not to take the narrative in a new direction, but to stay true to the intent of the original. We call this 'the campfire principle,' comparing it to people gathering around a fire and listening to someone retell a beloved tale. It is the same legend, but a different storyteller.\" It looks like Star Wars: Knights of the Old Republic Remake will be broadly faithful to the OG RPG, though some elements might be expanded beyond what you remember. Mind you, this doesn't quite address how the dialogue will be handled, though I imagine there will be some freshening up. As for how it impacts the experience, I'm happy to wait and see how the KOTOR remake feels when I get my hands on it before passing judgment. It sounds like some changes are being made to bring this one in line with what you'd expect from a modern RPG, though only time will tell if it'll stick the landing. Fittingly, Star Wars: Knights of the Old Republic Remake calls on a Mass Effect and Dragon Age veteran to bring the iconic BioWare RPG's protagonist to life.",
+   "image": "https://cdn.mos.cms.futurecdn.net/R8dDZJkPisoftjfm7Xgz7K-1920-80.jpg",
+   "ts": 1797100752.3037245,
+   "msg": 1579
+  },
+  "bd0f93ba19f6": {
+   "url": "https://www.polygon.com/switchboard-game-awards-zelda-ocarina-of-time-art-direction/",
+   "source": "Polygon",
+   "title": "Nintendo Always Gets Snubbed at the Game Awards",
+   "summary": "But at TGA 2026, The Legend of Zelda: Ocarina of Time's one win in Art Direction made an emphatic point",
+   "content": "Switchboard is Polygon's weekly newsletter for all things Nintendo, sent on Thursdays and published on the site on Saturdays. You can subscribe here .",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/zelda_2-1.jpg",
+   "ts": 1797100754.0208523,
+   "msg": 1580
+  },
+  "be45f71623e8": {
+   "url": "https://www.pcgamer.com/games/rpg/cd-projekt-red-adds-modders-to-cyberpunk-2077-credits-who-contributed-to-foundations-tooling-or-documentation-of-modding-our-game/",
+   "source": "PC Gamer",
+   "title": "CD Projekt Red adds modders to Cyberpunk 2077 credits 'who contributed to foundations, tooling, or documentation of modding our game'",
+   "summary": "A classy gesture.",
+   "content": "<p><br></p> As reported by GamesRadar , CD Projekt Red has added 18 modders to Cyberpunk 2077's credits in the game's latest update, 2.51. Cyberpunk 2077 designer Paweł Sasko, who is now associate game director on Cyberpunk's sequel, explained the reasoning behind the inclusions over on X, \"The Everything App.\" \"Choomfs, in the patch 2.51 we have updated the credits for Cyberpunk 2077 to honor our most dedicated and deserving modders, who contributed to foundations, tooling or documentation of modding our game,\" Sasko wrote, including a screenshot of the new section of the credits. \"My deepest gratitude and respect.\" Here's a full list of the modders thanked: Oxsombra Octavian \"WopsS\" Dima Leon \"keanuwheeze\" Frensch Fuzzo Akhil \"MisterChedda\" Gangadharan Jekky Rick \"RMK\" Kelly Manavortex Fabio \"Seijax\" Marangoni Łucja \"Cybervesna\" Matusiak Noladreamer Psiberx Marcel \"Seberoth\" Richter Traderain Veegee Phil \"Deceptious\" Wright Wssdude Yamashi Looking up some of the names, I got a better sense of what Sasko was talking about. Octavian \"WopsS\" Dima is the author of REDext , a script extender for Cyberpunk's iteration of the REDengine. Script extenders give modders greater flexibility for more ambitious projects, and are a ubiquitous requirement for playing many mods of Bethesda games. Leon \"keanuwheeze\" Frensch is the developer of Native Interactions Framework , which allows modders to easily place points for interactive animations like sitting, smoking, or looking in the mirror⁠—those little touches that really add a lot of texture to Cyberpunk's base game. MisterChedda has an extensive library of fun tweaks, and their Responsive V mod is featured on our very own list of the best Cyberpunk 2077 mods . It's a classy and fun move from CD Projekt, and one I would love to see more developers embrace. I've always been impressed at the way remaster specialist Nightdive Studios cultivates a relationship of mutual respect with the mod communities around classic games. The recent Thief: The Dark Project Remastered , for example, built on improvements from modders and credited them for it. Thief's new Tarnished Mirror expansion was developed by the all-star modding team behind 2023's unofficial sequel, The Black Parade. 2026 games : All the upcoming games Best PC games : Our all-time favorites Free PC games : Freebie fest Best FPS games : Finest gunplay Best RPGs : Grand adventures Best co-op games : Better together",
+   "image": "https://cdn.mos.cms.futurecdn.net/E8bY4gZmrGBt6YyBv7f8wc-1920-80.jpg",
+   "ts": 1797100755.8199406,
+   "msg": 1581
+  },
+  "85c08334d1fc": {
+   "url": "https://www.eurogamer.net/crimson-desert-patch-2-07-00-greymanes-wedding-castle",
+   "source": "Eurogamer",
+   "title": "Crimson Desert's latest update lets you hire 100 Greymanes and finally fills your wedding with guests",
+   "summary": "Crimson Desert's latest update raises the number of Honorary Greymanes you can hire from 30 to 100, and finally lets NPCs join you on your wedding day. Read more",
+   "content": "",
+   "image": "https://assetsio.gnwcdn.com/crimson-desert-dlc-header-lightened.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "ts": 1797100757.585216,
+   "msg": 1582
   }
  },
- "updated_at": "2026-12-12T17:49:46Z"
+ "updated_at": "2026-12-12T18:43:14Z"
 }
