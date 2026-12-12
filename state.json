@@ -1,7 +1,6 @@
 {
  "telegram_offset": 990434163,
  "seen": {
-  "2aaa52b8d52f": 1795898095.5592756,
   "e31ed4ce5085": 1795906716.9190822,
   "163b091b3fbb": 1795906716.9191132,
   "4f661a0912ba": 1795909006.3477592,
@@ -1919,18 +1918,10 @@
   "ee4198a52182": 1797105425.4190328,
   "a4a5ce37b986": 1797105425.4190624,
   "d1d0724da067": 1797105427.1782784,
-  "966807f520cd": 1797105427.178349
+  "966807f520cd": 1797105427.178349,
+  "37169b8133e8": 1797108873.3844302
  },
  "sent": [
-  {
-   "id": "2aaa52b8d52f",
-   "ts": 1795898096.1060336,
-   "source": "Polygon",
-   "title": "Fortnite Pirate Shop Token Gets Highest Odds Yet Ahead of End of Chapter Live Event",
-   "game": "Fortnite",
-   "event": "fortnite pirate shop token drop rate increased",
-   "msg": 729
-  },
   {
    "id": "163b091b3fbb",
    "ts": 1795906717.284052,
@@ -9121,19 +9112,18 @@
    "game": "PUBG Mobile",
    "event": "pubg united 2026 day 2 results",
    "msg": 1583
+  },
+  {
+   "id": "37169b8133e8",
+   "ts": 1797108873.7985363,
+   "source": "PC Gamer",
+   "title": "CD Projekt says everything you experience in its games will continue to be 'created by people,' though it is working on AI tools for development",
+   "game": "",
+   "event": "cd projekt ai tools human creation",
+   "msg": 1584
   }
  ],
  "pending": {
-  "9cac875cf1b8": {
-   "url": "https://insider-gaming.com/persona-6s-steam-page-updated-game-awards/",
-   "source": "Insider Gaming",
-   "title": "Persona 6’s Steam Page Updated As The Game Awards Approaches",
-   "summary": "The Game Awards is just around the corner, and Persona 6's Steam Page has been updated—could a new trailer be on the way? The post Persona 6’s Steam Page Updated As The Game Awards Approaches appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1796809556.5368512,
-   "msg": 1270
-  },
   "4a4fd445bb8b": {
    "url": "https://www.eurogamer.net/sonys-cut-off-point-for-new-playstation-games-ordering-discs-is-reportedly-less-than-a-year-away",
    "source": "Eurogamer",
@@ -12123,7 +12113,17 @@
    "image": null,
    "ts": 1797105425.9781704,
    "msg": 1583
+  },
+  "37169b8133e8": {
+   "url": "https://www.pcgamer.com/games/the-witcher/cd-projekt-says-everything-you-experience-in-its-games-will-continue-to-be-created-by-people-though-it-is-working-on-ai-tools-for-development/",
+   "source": "PC Gamer",
+   "title": "CD Projekt says everything you experience in its games will continue to be 'created by people,' though it is working on AI tools for development",
+   "summary": "It's also considering options for a potential acquisition, as a treat.",
+   "content": "<p><br></p> In a recent interview with Reuters (via GamesIndustry.biz ), CD Projekt Red chief financial officer Piotr Nielubowicz shared some details about the studio's immediate plans—for one, it expects to up its headcount from around 1,500 to over 1,800 by the end of 2027. But it's also weighing its options for the future, both as it works on AI-based gamedev tools and looks at new intellectual properties it could acquire for future games. Of course, AI tools remain as contentious as ever, with estimates suggesting that around 40% of developers use them and over half of developers don't think their impact is positive. Nielubowicz stated in the interview that the creative side of CDPR's games won't be compromised by the new tools: \"Essentially ​everything the player sees and ​experiences, that is, the ⁠storyline, graphics, animations and music, is created by people for people.\" It isn't the first time we've gotten wind of the studio's AI use. For the Polish version of the Witcher 3 expansion Songs of the Past, it worked with AI company Respeecher to modify Geralt's voice to sound more in line with past recordings after his voice actor, Jacek Rozenek, suffered a stroke which altered his speech. That said, localization producer Mikołaj Szwed did clarify back then that this was \"a special case.\" As for the new characters or settings it might be looking at for future games, Nielubowicz didn't announce anything, merely saying that \"whenever such opportunities arise, we consider them and evaluate how they might ​fit into CD ⁠Projekt RED.\" But still, it's notable that the option is on CDPR's radar given that it's already working on the original Project Hadar, which we still know very little about . \"On the other hand, ​we certainly do not want to become an acquisition target ourselves,\" Nielubowicz told Reuters. We believe we have everything we need to conquer the world, and we ​want to conquer it on our own.\" 2026 games : All the upcoming games Best PC games : Our all-time favorites Free PC games : Freebie fest Best FPS games : Finest gunplay Best RPGs : Grand adventures Best co-op games : Better together",
+   "image": "https://cdn.mos.cms.futurecdn.net/69FAzum5KPHLTGYbwUciL3-1920-80.jpg",
+   "ts": 1797108873.798549,
+   "msg": 1584
   }
  },
- "updated_at": "2026-12-12T20:01:02Z"
+ "updated_at": "2026-12-12T20:58:29Z"
 }
