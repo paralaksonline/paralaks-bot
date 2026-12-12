@@ -1,12 +1,6 @@
 {
  "telegram_offset": 990434163,
  "seen": {
-  "8817ccc951f4": 1795892313.6704931,
-  "7536cbc8e41f": 1795892313.670523,
-  "edb03b58a1a2": 1795892313.6705291,
-  "8733f376f264": 1795895282.8663971,
-  "2c284f0eef58": 1795895439.952411,
-  "dce47ed0cb21": 1795895439.9524395,
   "2aaa52b8d52f": 1795898095.5592756,
   "e31ed4ce5085": 1795906716.9190822,
   "163b091b3fbb": 1795906716.9191132,
@@ -1920,18 +1914,14 @@
   "af1e41a00f4c": 1797100751.6814992,
   "bd0f93ba19f6": 1797100753.503839,
   "be45f71623e8": 1797100755.2209508,
-  "85c08334d1fc": 1797100757.0200307
+  "85c08334d1fc": 1797100757.0200307,
+  "59c5278ffa04": 1797105416.6376169,
+  "ee4198a52182": 1797105425.4190328,
+  "a4a5ce37b986": 1797105425.4190624,
+  "d1d0724da067": 1797105427.1782784,
+  "966807f520cd": 1797105427.178349
  },
  "sent": [
-  {
-   "id": "dce47ed0cb21",
-   "ts": 1795895440.4306011,
-   "source": "Polygon",
-   "title": "2026's Best Silksong Replacement Is Officially A Hit On Steam",
-   "game": "Well Dweller",
-   "event": "well dweller becomes hit on steam",
-   "msg": 728
-  },
   {
    "id": "2aaa52b8d52f",
    "ts": 1795898096.1060336,
@@ -9122,19 +9112,18 @@
    "game": "Crimson Desert",
    "event": "crimson desert update hires greymanes",
    "msg": 1582
+  },
+  {
+   "id": "a4a5ce37b986",
+   "ts": 1797105425.9781666,
+   "source": "Insider Gaming",
+   "title": "Team Falcons and Dplus Lead the Way at PUBG United 2026 Day 2",
+   "game": "PUBG Mobile",
+   "event": "pubg united 2026 day 2 results",
+   "msg": 1583
   }
  ],
  "pending": {
-  "243d84ab9cdf": {
-   "url": "https://insider-gaming.com/injustice-3-screenshots-leak-ahead-of-the-game-awards/",
-   "source": "Insider Gaming",
-   "title": "Injustice 3 Screenshots Leak Ahead Of The Game Awards",
-   "summary": "On the day before The Game Awards 2026 takes place, screenshots have leaked for Injustice 3, the long-awaited fighting-game sequel. The post Injustice 3 Screenshots Leak Ahead Of The Game Awards appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1796809554.8308253,
-   "msg": 1269
-  },
   "9cac875cf1b8": {
    "url": "https://insider-gaming.com/persona-6s-steam-page-updated-game-awards/",
    "source": "Insider Gaming",
@@ -12124,7 +12113,17 @@
    "image": "https://assetsio.gnwcdn.com/crimson-desert-dlc-header-lightened.jpg?width=690&quality=85&format=jpg&auto=webp",
    "ts": 1797100757.585216,
    "msg": 1582
+  },
+  "a4a5ce37b986": {
+   "url": "https://insider-gaming.com/team-falcons-and-dplus-lead-the-way-at-pubg-united-2026-day-2/",
+   "source": "Insider Gaming",
+   "title": "Team Falcons and Dplus Lead the Way at PUBG United 2026 Day 2",
+   "summary": "The PUBG United 2026 Grand Finals progresses to its final day of action with Team Falcons and Dplus KIA leading their respective fields. The post Team Falcons and Dplus Lead the Way at PUBG United 2026 Day 2 appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1797105425.9781704,
+   "msg": 1583
   }
  },
- "updated_at": "2026-12-12T18:43:14Z"
+ "updated_at": "2026-12-12T20:01:02Z"
 }
