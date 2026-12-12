@@ -1899,7 +1899,8 @@
   "3ef738bdbb46": 1797042206.3695197,
   "542477a3497a": 1797042207.9971044,
   "e0b3d03ebe0b": 1797047775.6117902,
-  "5d7fedd7a886": 1797047846.771782
+  "5d7fedd7a886": 1797047846.771782,
+  "d3776fc54a72": 1797052357.871888
  },
  "sent": [
   {
@@ -8993,19 +8994,18 @@
    "game": "Professor Layton and the New World of Steam",
    "event": "professor layton new world steam review so far",
    "msg": 1552
+  },
+  {
+   "id": "d3776fc54a72",
+   "ts": 1797052358.4626694,
+   "source": "Gematsu",
+   "title": "Vivid World coming to Switch 2 and Switch on December 24 in Japan and Asia, December 28 in the west",
+   "game": "Vivid World",
+   "event": "vivid world switch release dates announced",
+   "msg": 1553
   }
  ],
  "pending": {
-  "128d7eb9f4ae": {
-   "url": "https://www.polygon.com/subnautica-2-pool-table-locations-fragments-blueprint/",
-   "source": "Polygon",
-   "title": "All pool table fragment locations in Subnautica 2",
-   "summary": "Here's where to find the three pool table blueprint fragments in Subnautica 2",
-   "content": "Crafting a pool table in Subnautica 2 is the best way to liven up your deep-sea home. It may not be particularly useful, especially since the pool table doesn't feature a mini-game, but it'll look lovely. As usual, you must unlock the crafting recipe first.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/subnautica-2-pool-table-locations-1.jpg",
-   "ts": 1796754813.9639785,
-   "msg": 1239
-  },
   "84d1181ff3ab": {
    "url": "https://www.ign.com/articles/back-4-blood-2-closed-beta-leaks-on-steamdb-right-before-the-game-awards",
    "source": "IGN",
@@ -11995,7 +11995,17 @@
    "image": "https://assets-prd.ignimgs.com/2026/12/12/layton-br-1797036824394.jpg",
    "ts": 1797047847.237063,
    "msg": 1552
+  },
+  "d3776fc54a72": {
+   "url": "https://www.gematsu.com/2026/12/vivid-world-coming-to-switch-2-and-switch-on-december-24-in-japan-and-asia-december-28-in-the-west",
+   "source": "Gematsu",
+   "title": "Vivid World coming to Switch 2 and Switch on December 24 in Japan and Asia, December 28 in the west",
+   "summary": "Asobism will release party-building roguelike auto-battler Vivid World for Switch 2 and Switch on December …",
+   "content": "Asobism will release party-building roguelike auto-battler Vivid World for Switch 2 and Switch on December … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Vivid-World-Switch_12-11-26.webp",
+   "ts": 1797052358.4626737,
+   "msg": 1553
   }
  },
- "updated_at": "2026-12-12T04:01:23Z"
+ "updated_at": "2026-12-12T05:16:35Z"
 }
