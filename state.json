@@ -1,10 +1,6 @@
 {
  "telegram_offset": 990434163,
  "seen": {
-  "4cb41d568025": 1795886736.4090576,
-  "e2866586ebd5": 1795886869.7732737,
-  "d8a0269ace33": 1795886869.7733066,
-  "b9efd4fd3847": 1795886871.5279331,
   "d9e9e28f72e5": 1795889535.7061646,
   "9a13978a62b5": 1795889537.3139386,
   "8817ccc951f4": 1795892313.6704931,
@@ -1913,27 +1909,16 @@
   "10b51e11b557": 1797093708.3876786,
   "00ab793ea29a": 1797093710.1148407,
   "d272d0d1fab4": 1797093711.7925348,
-  "53bbb1813a19": 1797093713.6297593
+  "53bbb1813a19": 1797093713.6297593,
+  "d804f128ca23": 1797097505.5735006,
+  "ce759da69459": 1797097505.5735006,
+  "fcf6e679b1b0": 1797097548.619688,
+  "aa5fc1e3e824": 1797097548.6197221,
+  "a5cbe9dc24f8": 1797097550.3325424,
+  "ab70efba6fcd": 1797097550.3326204,
+  "a00a12928a72": 1797097551.9281404
  },
  "sent": [
-  {
-   "id": "d8a0269ace33",
-   "ts": 1795886870.32782,
-   "source": "Polygon",
-   "title": "GTA 6's Long Development Cycle Even Made Rockstar Question If It Would Ever Launch",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 long development cycle rockstar doubts release",
-   "msg": 724
-  },
-  {
-   "id": "b9efd4fd3847",
-   "ts": 1795886872.0375915,
-   "source": "Polygon",
-   "title": "Persona Studio Director Wants Younger Developers To Help Shape Persona 6",
-   "game": "Persona 6",
-   "event": "persona studio director wants younger developers persona 6",
-   "msg": 725
-  },
   {
    "id": "d9e9e28f72e5",
    "ts": 1795889536.1138167,
@@ -9088,29 +9073,27 @@
    "game": "Marvel's Wolverine",
    "event": "marvels wolverine ending filmed multiple ways for sequel",
    "msg": 1575
+  },
+  {
+   "id": "aa5fc1e3e824",
+   "ts": 1797097549.1324372,
+   "source": "Insider Gaming",
+   "title": "NAVI and FURIA to Contest PGL Singapore Major Grand Final",
+   "game": "Counter-Strike 2",
+   "event": "navi furia pgl singapore major grand final",
+   "msg": 1576
+  },
+  {
+   "id": "ab70efba6fcd",
+   "ts": 1797097550.7279942,
+   "source": "PC Gamer",
+   "title": "House House pulls Untitled Goose Game from Xbox store, donates revenue to BDS movement",
+   "game": "Untitled Goose Game",
+   "event": "untitled goose game pulled xbox store bds",
+   "msg": 1577
   }
  ],
  "pending": {
-  "618cac013784": {
-   "url": "https://www.gematsu.com/2026/12/sopa-tale-of-the-stolen-potato-coming-to-switch-on-february-5-2027",
-   "source": "Gematsu",
-   "title": "SOPA: Tale of the Stolen Potato coming to Switch on February 5, 2027",
-   "summary": "Publisher PM Studios and developer StudioBando will release emotional narrative adventure game SOPA: Tale of …",
-   "content": "Publisher PM Studios and developer StudioBando will release emotional narrative adventure game SOPA: Tale of … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/SOPA-Switch_12-08-26.jpg",
-   "ts": 1796781119.6708453,
-   "msg": 1262
-  },
-  "19aa23deb4e4": {
-   "url": "https://www.gematsu.com/2026/12/anime-inspired-beat-em-up-rpg-unrivaled-under-the-sun-announced-for-pc",
-   "source": "Gematsu",
-   "title": "Anime-inspired beat ’em up RPG Unrivaled Under The Sun announced for PC",
-   "summary": "Brazilian studio Ragdoll Frog has announced Unrivaled Under The Sun, a beat ’em up RPG …",
-   "content": "Brazilian studio Ragdoll Frog has announced Unrivaled Under The Sun, a beat ’em up RPG … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Unrivaled-Under-The-Sun_2026_12-08-26_024.jpg",
-   "ts": 1796781123.8501976,
-   "msg": 1263
-  },
   "ae00277d839c": {
    "url": "https://www.gematsu.com/2026/12/hyperyuki-snowboard-syndicate-pc-demo-now-available",
    "source": "Gematsu",
@@ -12090,7 +12073,27 @@
    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/07/wolvtop.JPG",
    "ts": 1797093714.1957407,
    "msg": 1575
+  },
+  "aa5fc1e3e824": {
+   "url": "https://insider-gaming.com/navi-furia-pgl-singapore-major-grand-final/",
+   "source": "Insider Gaming",
+   "title": "NAVI and FURIA to Contest PGL Singapore Major Grand Final",
+   "summary": "NAVI and FURIA will be the teams contesting the Grand Final of the PGL Singapore Counter-Strike 2 Major 2026. The post NAVI and FURIA to Contest PGL Singapore Major Grand Final appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1797097549.1324418,
+   "msg": 1576
+  },
+  "ab70efba6fcd": {
+   "url": "https://www.pcgamer.com/gaming-industry/house-house-pulls-untitled-goose-game-from-xbox-store-donates-revenue-to-bds-movement/",
+   "source": "PC Gamer",
+   "title": "House House pulls Untitled Goose Game from Xbox store, donates revenue to BDS movement",
+   "summary": "This comes after House House dev Jake Strasser spoke in support of BDS at The Game Awards.",
+   "content": "<p><br></p> Australian developer House House confirmed to The Verge that it has pulled its second game, 2019's Untitled Goose Game, from sale on the Xbox store. The move is in line with House House's avid support of the Boycott, Divestment, and Sanctions (BDS) movement against Israel over the genocide of Palestinians in Gaza and illegal settlement of the West Bank. BDS has designated Xbox as a priority boycott target in response to parent company Microsoft's extensive business dealings with the Israeli military. House House refused to put its latest game , Big Walk, on the Xbox store for the same reason. Untitled Goose Game remained on sale on the Xbox Store following the publisher's 2025 designation as a BDS priority target. House House developer Jake Strasser told The Verge that the studio will donate to BDS \"all revenue the game generated on Xbox from the date it was made a priority target.\" Strasser made waves at the 2026 Game Awards last week by using his acceptance speech to declare \"Free Palestine,\" and to call on viewers to \"cancel your Game Pass subscription, boycott Xbox games.\" Microsoft provided the following statement in response: \"We respect the right of creators and players to express their views. We take human rights seriously, including how our technology is used around the world. Following an investigation into the use of Microsoft technology by the Israeli Ministry of Defense, Microsoft discontinued certain cloud storage and AI services to the Ministry and has strengthened its oversight and safeguards. \"The findings and actions Microsoft is taking are available at https://aka.ms/2025InvestigationSummary \" Microsoft's statement references a specific contract between itself and Israeli intelligence services. Microsoft's Azure cloud services were used to store data intercepted from telecommunications in the West Bank, supporting surveillance of Palestinians by the Israeli government. This data was stored on servers in Europe, potentially in violation of EU law. Joint reporting by The Guardian , +972 Magazine , and Local Call pressured Microsoft to internally investigate the relationship, then pull out of this contract and shake up management at its Israeli subsidiary . Microsoft maintains other contracts with the Israeli government, and BDS has not removed the company from its boycott list. 2026 games : All the upcoming games Best PC games : Our all-time favorites Free PC games : Freebie fest Best FPS games : Finest gunplay Best RPGs : Grand adventures Best co-op games : Better together",
+   "image": "https://cdn.mos.cms.futurecdn.net/xKT9SfKYH4LgBeupNcFLfW-1920-80.png",
+   "ts": 1797097550.7279992,
+   "msg": 1577
   }
  },
- "updated_at": "2026-12-12T16:45:50Z"
+ "updated_at": "2026-12-12T17:49:46Z"
 }
