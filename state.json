@@ -1,8 +1,6 @@
 {
  "telegram_offset": 990434163,
  "seen": {
-  "15b73d291c7d": 1795878617.6261537,
-  "c577953f1653": 1795878619.2926257,
   "d755f36ab955": 1795881114.7942102,
   "e6f50809d4a0": 1795881163.737134,
   "228be7318e53": 1795881166.4555051,
@@ -1902,27 +1900,18 @@
   "c0c42cf96967": 1797085954.6682286,
   "7bff97e01c2f": 1797085956.412485,
   "6590bee9fd50": 1797085958.0572171,
-  "73c5b7e527ca": 1797085959.7134068
+  "73c5b7e527ca": 1797085959.7134068,
+  "3e375665c8cb": 1797089975.8909824,
+  "2d916f255aa1": 1797089975.8909824,
+  "69fd0cfc42ad": 1797089987.3143792,
+  "f611c04e4777": 1797089988.9320986,
+  "948043a66fb5": 1797089990.5531325,
+  "4990dc8949cd": 1797089992.1594617,
+  "c41b24669154": 1797089992.1595335,
+  "7043ac9bb3bc": 1797089992.159545,
+  "8febd064a607": 1797089993.7639704
  },
  "sent": [
-  {
-   "id": "15b73d291c7d",
-   "ts": 1795878618.0925024,
-   "source": "IGN",
-   "title": "GTA 6’s Criminal Profile Isn’t a Morality Spectrum – It’s an RPG Class System",
-   "game": "GTA 6",
-   "event": "gta 6 criminal profile acts as rpg class system",
-   "msg": 717
-  },
-  {
-   "id": "c577953f1653",
-   "ts": 1795878619.6272192,
-   "source": "Polygon",
-   "title": "Marvel Snap's Black Friday Deal Went Terribly Wrong",
-   "game": "Marvel Snap",
-   "event": "marvel snap black friday deal error",
-   "msg": 718
-  },
   {
    "id": "e6f50809d4a0",
    "ts": 1795881165.2554119,
@@ -9023,59 +9012,54 @@
    "game": "Control Resonant",
    "event": "control resonant protagonist switch was planned from beginning",
    "msg": 1562
+  },
+  {
+   "id": "69fd0cfc42ad",
+   "ts": 1797089987.7319486,
+   "source": "IGN",
+   "title": "GTA 6 Is Nothing Like GTA 5 – and I Love It for That",
+   "game": "GTA 6",
+   "event": "gta 6 differs from gta 5 impressions",
+   "msg": 1563
+  },
+  {
+   "id": "f611c04e4777",
+   "ts": 1797089989.3530047,
+   "source": "GamesRadar",
+   "title": "The Witcher 4 reaches 1 million wishlists in under 24 hours since its Lady Gaga reveal",
+   "game": "The Witcher 4",
+   "event": "the witcher 4 reaches 1 million wishlists in 24 hours",
+   "msg": 1564
+  },
+  {
+   "id": "948043a66fb5",
+   "ts": 1797089990.959341,
+   "source": "PC Gamer",
+   "title": "Mandrake is the only rural life sim in which the rivers will loudly object to overfishing: 'It rather resents the whole affair'",
+   "game": "Mandrake",
+   "event": "mandrake rural life sim announced",
+   "msg": 1565
+  },
+  {
+   "id": "7043ac9bb3bc",
+   "ts": 1797089992.5638468,
+   "source": "GamesRadar",
+   "title": "Star Wars Knights of the Old Republic Remake isn't here to \"take the narrative in a new direction\"",
+   "game": "Star Wars: Knights of the Old Republic Remake",
+   "event": "star wars kotor remake narrative will stay faithful",
+   "msg": 1566
+  },
+  {
+   "id": "8febd064a607",
+   "ts": 1797089994.1780388,
+   "source": "Polygon",
+   "title": "Fortnite Officially Reveals Big Plans for the Future",
+   "game": "Fortnite",
+   "event": "fortnite major UI and style overhaul announced",
+   "msg": 1567
   }
  ],
  "pending": {
-  "e1c56802476e": {
-   "url": "https://www.gematsu.com/2026/12/camouflaj-returns-as-independent-studio",
-   "source": "Gematsu",
-   "title": "Camouflaj returns as independent studio",
-   "summary": "Camouflaj, the studio behind Batman: Arkham Shadow and Marvel’s Iron Man VR, has split from …",
-   "content": "Camouflaj, the studio behind Batman: Arkham Shadow and Marvel’s Iron Man VR, has split from … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Camouflaj-Returns_12-08-26.jpg",
-   "ts": 1796761751.8755033,
-   "msg": 1249
-  },
-  "7128c47a0116": {
-   "url": "https://www.gematsu.com/2026/12/payday-aces-high-coming-to-ps-vr2-in-early-2027",
-   "source": "Gematsu",
-   "title": "PAYDAY: Aces High coming to PS VR2 in early 2027",
-   "summary": "Fast Travel Games will release a PlayStation VR2 version of virtual reality cooperative heist game …",
-   "content": "Fast Travel Games will release a PlayStation VR2 version of virtual reality cooperative heist game … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/PAYDAY-Aces-High-PSVR2_12-10-26.jpg",
-   "ts": 1796761753.7314856,
-   "msg": 1250
-  },
-  "c7df633305ed": {
-   "url": "https://www.gematsu.com/2026/12/flatout-4-total-insanity-vr-for-ps-vr2-launches-december-15",
-   "source": "Gematsu",
-   "title": "FlatOut 4: Total Insanity VR for PS VR2 launches December 15",
-   "summary": "Virtual reality off-road racing game FlatOut 4: Total Insanity VR will launch for PlayStation VR2 …",
-   "content": "Virtual reality off-road racing game FlatOut 4: Total Insanity VR will launch for PlayStation VR2 … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/FlatOut-4-VR_12-08-26.jpg",
-   "ts": 1796761755.466723,
-   "msg": 1251
-  },
-  "e0cec8e7d3b2": {
-   "url": "https://insider-gaming.com/lol-patch-26-24-champion-buffs-nerfs/",
-   "source": "Insider Gaming",
-   "title": "LoL Patch 26.24: Huge List of Buffs and Nerfs in Final Patch Notes of 2026",
-   "summary": "LoL Patch 26.24 has a total of 18 different champions getting either buffed or nerfed for the end of the 2026 League of Legends ranked season. The post LoL Patch 26.24: Huge List of Buffs and Nerfs in Final Patch Notes of 2026 appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1796761757.3225765,
-   "msg": 1252
-  },
-  "345053fdbc3e": {
-   "url": "https://insider-gaming.com/astrae-oratio-release-window-revealed-dev/",
-   "source": "Insider Gaming",
-   "title": "Astrae Oratio Release Window Teased By Developers in New QA",
-   "summary": "During a recent South Korean Q&A, Astrae Oratio's director suggested when the game will hit the market on mobile. The post Astrae Oratio Release Window Teased By Developers in New Q&A appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1796764944.638579,
-   "msg": 1253
-  },
   "2c3368da9979": {
    "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6s-open-world-is-mind-blowing-says-kingdom-come-deliverance-2-lead-its-the-sum-of-all-the-little-things/",
    "source": "GamesRadar",
@@ -12025,7 +12009,57 @@
    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/control-resonant-key-art.png",
    "ts": 1797085960.1569054,
    "msg": 1562
+  },
+  "69fd0cfc42ad": {
+   "url": "https://www.ign.com/articles/gta-6-is-nothing-like-gta-5-and-i-love-it-for-that",
+   "source": "IGN",
+   "title": "GTA 6 Is Nothing Like GTA 5 – and I Love It for That",
+   "summary": "GTA 6 feels nothing like GTA 5, and that's just one of the reasons why we love it.",
+   "content": "This is an opinion piece from writer Tim Brinkhof. IGN's opinion columns represent the personal viewpoints of the writer, drawing on their own experiences and research to explore the exciting world of video games. There’s been a lot of discussion about how GTA 6 compares to GTA 5 , just as there once was a lot of discussion about how GTA 5 compared to GTA 4 . As then, opinions are polarized – largely because GTA 5 was itself a highly polarizing game. People either love it and are sad to see Grand Theft Auto 6 move into a radically different direction, or hate it and are happy for the exact same reason. Personally, I’m with the second group, though not because I have a bone to pick with GTA 5. Actually, there’s a lot about the game I really like – especially now that I have played GTA 6. I like the idea of Trevor being this character that thinks and acts like a typical GTA player, and while Los Santos and the surrounding San Andreas area often feels more like a playground for GTA Online than a real, lived-in place, the game itself is fun and full of personality. I also believe GTA 5 may have been even more impressive from a technical standpoint when it first debuted in 2013 than its sequel feels in 2026. I still remember how amazed I was, sitting on my friend’s couch and noticing Michael’s feet make contact with individual steps as he went up and down staircases at different speeds. It’s a feeling I haven’t really experienced with GTA 6, despite the hair physics and night lighting. Not because the game doesn’t look good, but because the competition has gotten tougher. Instead, my enjoyment with GTA 6 has less to do with how different it is from GTA 5 and more with how similar it is to the game Rockstar made after it: Red Dead Redemption 2 . Rather than throwing away everything that made GTA special, as some critical voices are saying, I’d argue GTA 6 is a culmination of everything the developers at Rockstar have learned up to this point. If it’s not beyond a doubt the best Grand Theft Auto game – which is? – it’s still a great follow-up with its own identity, and well worth the wait because of that. The first lesson GTA 6 learns from Red Dead 2 relates to the relationship between story progression and open-world exploration. In both games, the main campaign is divided into numbered chapters, each of which headquarters the player in a different location on the map. This setup not only makes that map more manageable to explore in its entirety, but also assists the development of the narrative. The opening chapter takes place in the Leonida Keys, an area where buildings are low and life relatively uneventful. This is the design equivalent of a kiddy pool: a safe, low-stakes environment where players can stretch their muscles and ease into the experience. As in Red Dead 2, story and gameplay start off slow and simple, but gradually ramp up in intensity, variety, and complexity in subsequent chapters as Jason and Lucia move first to Port Gellhorn and then to Vice City itself. In GTA 5, one epic set-piece follows another, and the game quickly loses its wow-factor as a result. This gradual progression is largely absent from GTA 5, in which an adrenaline-fueled cold open heist gives way to an equally high-speed first mission that sees you racing stolen sports cars through the heart of Los Santos. While the action-packed early game does not hold your hand the way that GTA 6 and Red Dead 2 do, payoff is proportional to setup. In GTA 5, one epic set-piece follows another, and the game quickly loses its wow-factor as a result, leaving the player desensitized. In GTA 6, not so. Another great thing about these Read Dead 2-style chapters is that each ends in a climactic event that drastically shakes up the status quo up to that point. Sure, painting Jason and Lucia’s bedroom walls and feeding that pet snake aren’t super interesting in themselves, but they add to the experience in chapter two, when you’re stuck in that run-down motel room in G",
+   "image": "https://assets-prd.ignimgs.com/2026/12/12/gta6-is-nothing-like-gta5-blogroll-1797067632553.jpg",
+   "ts": 1797089987.7319562,
+   "msg": 1563
+  },
+  "f611c04e4777": {
+   "url": "https://www.gamesradar.com/games/the-witcher/the-witcher-4-reaches-1-million-wishlists-in-under-24-hours-since-its-lady-gaga-reveal-cd-projekt-red-says/",
+   "source": "GamesRadar",
+   "title": "The Witcher 4 reaches 1 million wishlists in under 24 hours since its Lady Gaga reveal",
+   "summary": "\"We're overwhelmed by all the love\"",
+   "content": "<p>Kaan freelances for various websites including Rock Paper Shotgun, Eurogamer, and this one, Gamesradar. He particularly enjoys writing about spooky indies, throwback RPGs, and anything that's vaguely silly. Also has an English Literature and Film Studies degree that he'll soon forget.</p> The Witcher 4 has been wishlisted by more than one million people, just under 24 hours after CD Projekt Red debuted a brand new trailer for the game and revealed that Lady Gaga will play a central role . CD Projekt Red showed up to The Game Awards 2026 in full force. A snazzy trailer for The Witcher 4 showed our new lead protagonist Ciri dealing with dark creatures, it let us take a brief peak at good old Geralt, and it ended with a massive surprise - Lady Gaga portraying a bloodthirsty, regal ruler who's still chewing on her fleshy dinner. Storefront listings on all platforms went live shortly after the reveal. \"1 MILLION wishlists in under 24 hours,\" the studio said on social media. \"Thank you all for your trust and support! We're overwhelmed by all the love we've been receiving.\" There's no word on how those wishlists are split between Steam, the Xbox Store and the PlayStation Store, but the figure is impressive regardless. It didn't take long at all for the much-hyped RPG to shoot up Steam's chart of the most-wishlisted upcoming games, either. After a few short days, The Witcher 4 is already the 22nd most-wishlisted game on the PC storefront, passing heavy hitters such as State of Decay 3, Persona 6 and Final Fantasy 7 Revelation . (Thanks, SteamDB .) CDPR also assured that The Witcher 4's gameplay will look just as good as the gorgeous cinematic trailers we've seen so far, and the team is even trying to top The Witcher 3's most famous questline , the Bloody Baron, in its 2028 RPG. The Witcher 4 devs tease \"some truly humongous choices,\" and CD Projekt Red even \"tracks how you play\" too",
+   "image": "https://cdn.mos.cms.futurecdn.net/pVC8CLGsxtD7u4ZFGLm2Tg-1920-80.jpg",
+   "ts": 1797089989.3530102,
+   "msg": 1564
+  },
+  "948043a66fb5": {
+   "url": "https://www.pcgamer.com/games/life-sim/mandrake-is-the-only-rural-life-sim-in-which-the-rivers-will-loudly-object-to-overfishing-it-rather-resents-the-whole-affair/",
+   "source": "PC Gamer",
+   "title": "Mandrake is the only rural life sim in which the rivers will loudly object to overfishing: 'It rather resents the whole affair'",
+   "summary": "Britain’s best roguelike writers are taking on Stardew Valley.",
+   "content": "null The Mandrake team has doubled. Mind you, that only means 12 people, rather than the six that have been cultivating the gardening sim for some time now. \"It feels like a hive of industry at the moment,\" says narrative director Chris Gardiner. \"I'm aware of lots of things going on that I'm not super involved in, but every now and again, something like a fishing system will appear.\" Failbetter Games is one of Britain's finest cottage developers—with the emphasis on cottage, since Mandrake aims to conjure a feeling of fireside menace: sitting by the grate on a dark, stormy evening, logs crackling in conversation with the branches that beat against the windows. (Image credit: Failbetter Games) The studio is well known for Sunless Sea and Sunless Skies , two of the best roguelikes to ever rob your life and leave you wanting more. It also runs Fallen London —the browser game that shares both a universe with the Sunless games, and a yawning well of compelling mysteries. But Mandrake is the first fresh world the Failbetter team has spun into being since the noughties. It represents a chance to beguile old and new fans with strange things in the woods: smiling revenants, long-armed grannies, the timid whistling thing in the abandoned mine. The village of Chandley is saturated with magic, and you are a truffle pig for secrets. \"There is definitely a priority of creating a world that can be unfolded,\" Gardiner says. Failbetter even has a dedicated term—'domain mysteries'—for secrets that its games never explicitly answer, but which can be intuited by observant players. In Mandrake, there will absolutely be mysteries of this kind. Enigmas you can just-about make out the silhouette of, if you're dogged enough in exploration and side activities. (Image credit: Failbetter Games) But Mandrake's everyday activity is just that—day-by-day routine. \"This isn't a super in-depth RPG that will have vast sprawling consequence,\" Gardiner says. \"The narrative in Mandrake fits between and around the mechanics and the routine and the rhythms. The story provides a wrapper for the horticulture systems and helps say what's different about these horticulture systems than in other rural life sims.\" While the Mandrake team has broadly followed the path set by Stardew Valley, it has evidently been tempted from the trail on numerous occasions into wilder territory. As a sorcerous gardener, you'll be growing turnips and runner beans, encouraging green life to spread through the grounds of the derelict castle that belonged to your ancestors. You'll be planting trees that grow geese as well as cherries, and seeds that bring forth the thunder. \"It felt right to me that the player should gradually deepen their understanding of the world and the plants that they're growing,\" says game director Adam Myers. \"And that be a path to in-game mastery.\" In general, Mandrake is designed to be less about \"obligatory arithmetic\"—needing X number of plants to produce Y effect—and more about the organic acquisition of knowledge. For that reason, its interface is not constantly pinging with reminders. Instead, it leaves space for you to draw on your own memory. (Image credit: Failbetter Games) \"Learning that a particular plant is good for fertility in some way, and then reasoning about how you can use that to achieve your goals, hopefully makes you feel like you're more embedded in what your character is doing and in the operations of the world,\" Myers says. \"Part of the fun of a rural life sim is feeling immersed in the seasonality, the rhythms of the natural world. Finding that your patterns of life adapt based on the weather, the time of year and the time of day. It's of a piece with that, I hope.\" Where some rural life sims ask you to rearrange the land into gridded lines, without pondering how that might impact local ecosystems, Mandrake encourages greater harmony with the natural world. \"Most of us are very conscious that the way our society is structured results in quite",
+   "image": "https://cdn.mos.cms.futurecdn.net/6xBQjAyU3r29bvq6QETiLD-1920-80.jpg",
+   "ts": 1797089990.9593487,
+   "msg": 1565
+  },
+  "7043ac9bb3bc": {
+   "url": "https://www.gamesradar.com/games/rpg/star-wars-knights-of-the-old-republic-remake-builds-upon-the-original-but-devs-assure-the-rpg-isnt-here-to-take-the-narrative-in-a-new-direction/",
+   "source": "GamesRadar",
+   "title": "Star Wars Knights of the Old Republic Remake isn't here to \"take the narrative in a new direction\"",
+   "summary": "\"It is the same legend, but a different storyteller.\"",
+   "content": "<p>Kaan freelances for various websites including Rock Paper Shotgun, Eurogamer, and this one, Gamesradar. He particularly enjoys writing about spooky indies, throwback RPGs, and anything that's vaguely silly. Also has an English Literature and Film Studies degree that he'll soon forget.</p> The Star Wars: Knights of the Old Republic remake is giving the beloved OG Xbox RPG a fresh new coat of paint more than two decades after its landmark release, but the developers behind this new KOTOR promise they're not taking \"the narrative in a new direction.\" \"For fans of the original, our goal is to recapture the experience and the magic of playing it for the first time,\" co-game director Ivan Zorkic says in a chat with the official Star Wars website , following the remake's re-debut at The Game Awards . \"We don't want to change the essence of the story. We're staying true to who these beloved characters are.\" Developer Saber Interactive is holding on to KOTOR's special sauce by casting each of the companion's original voice actors , except for John Cygan, \"who sadly passed away.\" But that mindset also extends to the game's narrative. Zorkic explains that players might have different expectations thanks to 20 years of hindsight, so there's also an opportunity to expand on what made Knights of the Republic so brilliant all those years ago: \"In retelling this story, we saw opportunities to reinforce the original narrative by recontextualizing certain events and giving more depth to others. The intention was not to take the narrative in a new direction, but to stay true to the intent of the original. We call this 'the campfire principle,' comparing it to people gathering around a fire and listening to someone retell a beloved tale. It is the same legend, but a different storyteller.\" As for the classic game's sometimes brutal RPG choices, the team is preserving all of the most memorable decisions while adding a few new ones. \"We don't want to diminish their weight or soften their consequences,\" fellow game director Uros Banjesevic adds. \"Through your decisions, you forge your own path toward the light or the dark side. As different as these two philosophies are, we want the choices that lead you down either path to feel believable and meaningful.\" Older games had the benefit of leaving things to the players' imaginations more often, in similar ways to books - not everything is on the page, so your brain colours in the blanks. But with a highly-detailed cinematic game of this ilk, Banjesevic explains that \"less is left to the imagination than it was two decades ago\" and \"you need to fill in some gaps and reconcile some details.\" However, he adds, \"we didn't change anything for the sake of change.\" Fittingly, Star Wars: Knights of the Old Republic Remake calls on a Mass Effect and Dragon Age veteran to bring the iconic BioWare RPG's protagonist to life",
+   "image": "https://cdn.mos.cms.futurecdn.net/MGtajybgCrzrtgXtxwwx5m-1920-80.jpg",
+   "ts": 1797089992.5638516,
+   "msg": 1566
+  },
+  "8febd064a607": {
+   "url": "https://www.polygon.com/fortnite-future-plans-wonk-style-ui-overhaul-2027/",
+   "source": "Polygon",
+   "title": "Fortnite Officially Reveals Big Plans for the Future",
+   "summary": "Epic Games is working on a \"wonky\" overhaul for Fortnite, changing its style and UI to return it to its roots.",
+   "content": "Despite the changes each chapter and season, Fortnite has followed the same formula for years. Now, with Fortnite Infinite, the game is headed in a different direction, and a major overhaul of key features appears to be in the works.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/one-piece-luffy-and-zoro.jpg",
+   "ts": 1797089994.178043,
+   "msg": 1567
   }
  },
- "updated_at": "2026-12-12T14:36:36Z"
+ "updated_at": "2026-12-12T15:43:50Z"
 }
