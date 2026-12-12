@@ -1,12 +1,6 @@
 {
  "telegram_offset": 990434163,
  "seen": {
-  "a74cdbd6d088": 1795872152.4287493,
-  "a0ecd02f3eea": 1795872154.1028867,
-  "a4c639d10b83": 1795875480.8476837,
-  "f33e5137c802": 1795875480.8476837,
-  "277e78e19888": 1795875872.3829696,
-  "79c2ef16f558": 1795875874.0699751,
   "15b73d291c7d": 1795878617.6261537,
   "c577953f1653": 1795878619.2926257,
   "d755f36ab955": 1795881114.7942102,
@@ -1904,45 +1898,13 @@
   "ae763e88f31b": 1797080942.8649712,
   "d9ca65dc561d": 1797080952.6823926,
   "9653eeb713a3": 1797080952.682421,
-  "69fd37babca7": 1797080955.5543733
+  "69fd37babca7": 1797080955.5543733,
+  "c0c42cf96967": 1797085954.6682286,
+  "7bff97e01c2f": 1797085956.412485,
+  "6590bee9fd50": 1797085958.0572171,
+  "73c5b7e527ca": 1797085959.7134068
  },
  "sent": [
-  {
-   "id": "a74cdbd6d088",
-   "ts": 1795872152.902765,
-   "source": "Polygon",
-   "title": "007 First Light's Brilliant Tutorial Is a Game Direction Miracle",
-   "game": "007 First Light",
-   "event": "io interactive explains 007 first light tutorial development",
-   "msg": 713
-  },
-  {
-   "id": "a0ecd02f3eea",
-   "ts": 1795872154.573223,
-   "source": "Eurogamer",
-   "title": "It looks like GTA 6's Jason and Mandy might have had a history after all",
-   "game": "Grand Theft Auto 6",
-   "event": "gta 6 characters jason and mandy lore analysis",
-   "msg": 714
-  },
-  {
-   "id": "277e78e19888",
-   "ts": 1795875872.869872,
-   "source": "Gematsu",
-   "title": "The Eminence in Shadow: Phantom Echoes launches May 13, 2027",
-   "game": "The Eminence in Shadow: Phantom Echoes",
-   "event": "the eminence in shadow phantom echoes release date",
-   "msg": 715
-  },
-  {
-   "id": "79c2ef16f558",
-   "ts": 1795875874.4876804,
-   "source": "IGN",
-   "title": "Concern for Rumored The Simpsons: Hit & Run Remake Amid Radical Game Cancelation",
-   "game": "The Simpsons: Hit & Run",
-   "event": "rumored simpsons hit and run remake concern cancellation",
-   "msg": 716
-  },
   {
    "id": "15b73d291c7d",
    "ts": 1795878618.0925024,
@@ -9025,49 +8987,45 @@
    "game": "Fortnite",
    "event": "epic games removes misleading ali a fortnite video",
    "msg": 1558
+  },
+  {
+   "id": "c0c42cf96967",
+   "ts": 1797085955.2123594,
+   "source": "Polygon",
+   "title": "Denshattack! Director Shuts Down Sequel Talk, Teases Something New for 2027",
+   "game": "Denshattack!",
+   "event": "denshattack director rejects sequel plans new project 2027",
+   "msg": 1559
+  },
+  {
+   "id": "7bff97e01c2f",
+   "ts": 1797085956.85708,
+   "source": "PC Gamer",
+   "title": "One of the BioShock remake's 'starting points' was to ask Ken Levine 'What do you wish you could have done better in the original game?'",
+   "game": "BioShock",
+   "event": "bioshock remake developers asked ken levine for input",
+   "msg": 1560
+  },
+  {
+   "id": "6590bee9fd50",
+   "ts": 1797085958.513295,
+   "source": "GamesRadar",
+   "title": "GTA 6 left Rob Nelson \"frustrated\" during 100-hour playthroughs as he couldn't do or see everything",
+   "game": "Grand Theft Auto VI",
+   "event": "rob nelson discusses gta 6 playthrough scale",
+   "msg": 1561
+  },
+  {
+   "id": "73c5b7e527ca",
+   "ts": 1797085960.1569016,
+   "source": "Polygon",
+   "title": "Control Resonant Director Reveals Remedy Planned Its Major Protagonist Switch From the Beginning",
+   "game": "Control Resonant",
+   "event": "control resonant protagonist switch was planned from beginning",
+   "msg": 1562
   }
  ],
  "pending": {
-  "afd462285114": {
-   "url": "https://insider-gaming.com/marvel-rivals-season-11-5-patch-notes-all-buffs-nerfs/",
-   "source": "Insider Gaming",
-   "title": "Marvel Rivals Season 11.5 Patch Notes—All Buffs & Nerfs",
-   "summary": "Season 11.5 is almost here for Marvel Rivals, and with it comes a brand new sweep of buffs and nerfs for a host of characters. The post Marvel Rivals Season 11.5 Patch Notes—All Buffs & Nerfs appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1796758506.735498,
-   "msg": 1245
-  },
-  "40a91c08082a": {
-   "url": "https://www.gematsu.com/2026/12/lumines-arise-coming-to-quest-3-on-december-14",
-   "source": "Gematsu",
-   "title": "Lumines Arise coming to Quest 3 on December 14",
-   "summary": "Publisher and developer Enhance, and developers Monstars and Camouflaj will release rhythm puzzle game Lumines …",
-   "content": "Publisher and developer Enhance, and developers Monstars and Camouflaj will release rhythm puzzle game Lumines … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Lumines-Arise-Quest_12-08-26.jpg",
-   "ts": 1796758508.4976187,
-   "msg": 1246
-  },
-  "495ac526cc4f": {
-   "url": "https://www.gematsu.com/2026/12/meteora-the-race-against-spacetime-launches-in-spring-2027",
-   "source": "Gematsu",
-   "title": "METEORA: The Race Against Spacetime launches in spring 2027",
-   "summary": "PlayStation India Hero Project title and cosmic survival racing game METEORA: The Race Against Spacetime …",
-   "content": "PlayStation India Hero Project title and cosmic survival racing game METEORA: The Race Against Spacetime … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Meteora-Ann_12-08-26.jpg",
-   "ts": 1796758510.2165382,
-   "msg": 1247
-  },
-  "bb030d25c28a": {
-   "url": "https://insider-gaming.com/sony-patent-playable-streamer-moments/",
-   "source": "Insider Gaming",
-   "title": "Sony Could Turn Iconic Streamer Moments Into Playable Game Experiences",
-   "summary": "Sony's latest patent could allow you to experience streamer gameplay moments yourself though a watermark embedded in the clips. The post Sony Could Turn Iconic Streamer Moments Into Playable Game Experiences appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1796758512.0896256,
-   "msg": 1248
-  },
   "e1c56802476e": {
    "url": "https://www.gematsu.com/2026/12/camouflaj-returns-as-independent-studio",
    "source": "Gematsu",
@@ -12027,7 +11985,47 @@
    "image": "https://assetsio.gnwcdn.com/Screenshot-2026-12-12-at-12.22.53.png?width=690&quality=85&format=jpg&auto=webp",
    "ts": 1797080956.084403,
    "msg": 1558
+  },
+  "c0c42cf96967": {
+   "url": "https://www.polygon.com/denshattack-sequel-talks-future-plans/",
+   "source": "Polygon",
+   "title": "Denshattack! Director Shuts Down Sequel Talk, Teases Something New for 2027",
+   "summary": "Denshattack! director David Jaumandreu said the studio isn’t planning a sequel, but has more on the way for the base game.",
+   "content": "Denshattack! proved itself to be one of 2026’s most pleasant surprises. For those who haven’t heard of it, it’s more or less a rail-based skateboarding game where you play as a train. Heavily inspired by Japanese culture and early 2000s titles like Jet Set Radio and Tony Hawk’s Pro Skater , the game earned rave reviews for its vibrant presentation and unique, well-executed premise .",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/03/denshattack.jpg",
+   "ts": 1797085955.2123656,
+   "msg": 1559
+  },
+  "7bff97e01c2f": {
+   "url": "https://www.pcgamer.com/games/fps/one-of-the-bioshock-remakes-starting-points-was-to-ask-ken-levine-what-do-you-wish-you-could-have-done-better-in-the-original-game/",
+   "source": "PC Gamer",
+   "title": "One of the BioShock remake's 'starting points' was to ask Ken Levine 'What do you wish you could have done better in the original game?'",
+   "summary": "\"Having that information from Ken has really allowed us to be able to move forward.\"",
+   "content": "<p>Rick has been fascinated by PC gaming since he was seven years old, when he used to sneak into his dad's home office for covert sessions of Doom. He grew up on a diet of similarly unsuitable games, with favourites including Quake, Thief, Half-Life and Deus Ex. Between 2013 and 2022, Rick was games editor of Custom PC magazine and associated website <a href=\"http://bit-tech.net/\" target=\"_blank\">bit-tech.net</a>. But he's always kept one foot in freelance games journalism, writing for publications like Edge, Eurogamer, the Guardian and, naturally, PC Gamer. While he'll play anything that can be controlled with a keyboard and mouse, he has a particular passion for first-person shooters and immersive sims.</p> We got two helpings of BioShock at The Game Awards this week. Not only has the long-anticipated BioShock 4 been revealed as BioShock: Memento Mori (a name which, I'll be honest, I'm not thrilled by) but 2K games has also announced that a remake of the original BioShock is in the works. Built by Certain Affinity in collaboration with Memento Mori developers Lightspeed Studio, the remake aims to be a 'ground-up' redux of the acclaimed FPS, with an overhauled Rapture, modernised combat, and even a deeper narrative. Yet while the studio working on the remake is very different from the team that built the original BioShock, it does have at least one connection to Irrational Games. During the early stages of the remake's development, Certain Affinity and Lightspeed consulted with Ken Levine, BioShock's original creative director, to ask him how he would approach remaking the game if he had the chance. \"One of the starting points for the remake was to talk to Ken and say, 'Hey, if you had modern technology, if you had the resources you needed, what do you wish you could have done better in the original game?\" Rod Fergusson, head of Lightkeeper, told IGN . \"And having that information from Ken has really allowed us to be able to move forward and go like. 'Oh, there are things we can do with the story, things we can do with the gameplay, things we can do with the spaces, and then build our own ideas and inspirations on top of that.'\" Fergusson describes the team's discussion with Levine as \"A great starting point to go back and say, 'What do you wish you could have done better'. Interestingly, he then returns to the subject of BioShock's story, stating that it is \"at its heart, the same story, but it has sort of new ways for it to be expressed as well, whether through lore or through how it plays out.\" It's intriguing that Fergusson refers specifically to the telling of BioShock's story. As mentioned by PC Gamer's Andy Chalk yesterday, one of the most heavily criticised elements of BioShock is its ending. Levine himself has previously described BioShock's final boss encounter as \"terrible\", while the third act of BioShock more broadly is a bit wayward, throwing several gimmicky stages at you that simply aren't as interesting as its earlier levels. I'm curious to see how bold Certain Affinity will be in reworking these areas, and in revamping Rapture more broadly. We do know that the remake is getting BioShock 2-style dual-wielding, as this was shown in the trailer and seems like a smart revision to the original design. We also know that's going to be a while before we get to dive in, as the remake isn't due to be released until sometime in 2028. 2026 games : All the upcoming games Best PC games : Our all-time favorites Free PC games : Freebie fest Best FPS games : Finest gunplay Best RPGs : Grand adventures Best co-op games : Better together",
+   "image": "https://cdn.mos.cms.futurecdn.net/8pNgFy5D7EwxPoGj2YTirY-1920-80.jpg",
+   "ts": 1797085956.8570862,
+   "msg": 1560
+  },
+  "6590bee9fd50": {
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-left-rockstar-boss-rob-nelson-slightly-frustrated-during-playthroughs-because-even-after-100-hours-he-couldnt-do-everything-he-wanted/",
+   "source": "GamesRadar",
+   "title": "GTA 6 left Rob Nelson \"frustrated\" during 100-hour playthroughs as he couldn't do or see everything",
+   "summary": "\"Some people have been waiting a long time for this, and it isn't something that's meant to be rushed through.\"",
+   "content": "<p>Kaan freelances for various websites including Rock Paper Shotgun, Eurogamer, and this one, Gamesradar. He particularly enjoys writing about spooky indies, throwback RPGs, and anything that's vaguely silly. Also has an English Literature and Film Studies degree that he'll soon forget.</p> GTA 6 is a game so GTA 6 is a game so massive, it almost becomes overwhelming if you're trying to see everything Leonida has to offer. Rockstar Games previously said no one developer at the company knew absolutely everything about the open world, and studio boss Rob Nelson says he even felt \"slightly frustrated\" during internal playtests. Speaking to GamesRadar+, Rockstar North's studio lead and joint head of development hoped that players \"just really enjoy the experience of being in the world and just going through it.\" That's because Nelson had to leave a lot unfinished during his in-development runs, despite sometimes sinking 100 hours into them. \"My own playthroughs were getting so long, like well over 100 hours, and [I was] still feeling slightly frustrated that I couldn't do as much as I wanted to. Just because of internal time pressure, just to get through things. So making sure that people looking at the game and evaluating it had ample time so you don't feel like you're force feeding yourself something that is meant to take some time,\" Nelson explains. With a game as hyped and long-awaited as GTA 6, there's a danger that some players might have been tempted to binge the entire story as fast as possible. But what really makes GTA 6 special unfolds slowly, I think - the revealing conversations between Jason and Lucia during late night drives, the optional puzzles you'd need to pull out a pen and paper for, the random open-world strangers who might spontaneously take you on a multi-hour side journey. \"Some people have been waiting a long time for this, and it isn't something that's meant to be rushed through. I hope people enjoy being within the world and that they feel like it's been designed in such a way that things complement each other,\" Nelson says. After turning down Rockstar, one GTA 6 radio host took the role once he could block bands he didn't like: \"I would never pick that song. I hate this f**king band\"",
+   "image": "https://cdn.mos.cms.futurecdn.net/CevWitg9Hm9wpqsxxTNTUV-1920-80.jpg",
+   "ts": 1797085958.5132985,
+   "msg": 1561
+  },
+  "73c5b7e527ca": {
+   "url": "https://www.polygon.com/control-resonant-protagonist-switch-planned/",
+   "source": "Polygon",
+   "title": "Control Resonant Director Reveals Remedy Planned Its Major Protagonist Switch From the Beginning",
+   "summary": "Control Resonant director Mikael Kasurinen revealed in an interview with Polygon that they always planned for this sequel to switch protagonists.",
+   "content": "When planning a story, authors frequently fall into one of two buckets: planners or pantsers. Planners are those who methodically lay out an entire narrative before writing, while pantsers approach their story “by the seat of their pants,” changing endings and character fates on the fly. In some respects, the folks at Control and Alan Wake developer Remedy Entertainment seem to lean toward being planners.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/control-resonant-key-art.png",
+   "ts": 1797085960.1569054,
+   "msg": 1562
   }
  },
- "updated_at": "2026-12-12T13:13:12Z"
+ "updated_at": "2026-12-12T14:36:36Z"
 }
