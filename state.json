@@ -1,8 +1,6 @@
 {
  "telegram_offset": 990434163,
  "seen": {
-  "e31ed4ce5085": 1795906716.9190822,
-  "163b091b3fbb": 1795906716.9191132,
   "4f661a0912ba": 1795909006.3477592,
   "553a52ca5e91": 1795909006.3477592,
   "264d0ff70c43": 1795909009.1870973,
@@ -1922,18 +1920,12 @@
   "37169b8133e8": 1797108873.3844302,
   "e3140dd94100": 1797112642.1584542,
   "a1df79d58174": 1797112643.725601,
-  "bce92f0b3dfd": 1797112643.7256715
+  "bce92f0b3dfd": 1797112643.7256715,
+  "804cd4a77df7": 1797116178.9544506,
+  "9f19099ea60e": 1797116178.9544835,
+  "2bc0d7e4cb20": 1797116180.5936825
  },
  "sent": [
-  {
-   "id": "163b091b3fbb",
-   "ts": 1795906717.284052,
-   "source": "Polygon",
-   "title": "Fortnite Officially Teases Its Biggest Live Event Yet with Surprise Guest",
-   "game": "Fortnite",
-   "event": "fortnite teases biggest live event with surprise guest",
-   "msg": 730
-  },
   {
    "id": "264d0ff70c43",
    "ts": 1795909009.6250987,
@@ -9133,19 +9125,18 @@
    "game": "Queen's Domain",
    "event": "queens domain devs released free zelda parody",
    "msg": 1585
+  },
+  {
+   "id": "9f19099ea60e",
+   "ts": 1797116179.3935533,
+   "source": "Polygon",
+   "title": "GTA 6’s Boat Chases Do Not Need to Be So Annoying",
+   "game": "Grand Theft Auto VI",
+   "event": "gta 6 boat chases controls feedback",
+   "msg": 1586
   }
  ],
  "pending": {
-  "e7b6b23c554a": {
-   "url": "https://insider-gaming.com/kicks-transfers-from-mandatory-set-to-join-team-liquid/",
-   "source": "Insider Gaming",
-   "title": "Kicks Transfers from Mandatory, Set to Join Team Liquid",
-   "summary": "Kimmie 'Kicks' Laasner has departed Mandatory only days after qualifying for VCT 2027 EMEA Kickoff with the roster. The post Kicks Transfers from Mandatory, Set to Join Team Liquid appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1796815708.5175948,
-   "msg": 1272
-  },
   "e9d274c94acd": {
    "url": "https://www.polygon.com/the-witcher-4-xbox-store-listing/",
    "source": "Polygon",
@@ -12135,7 +12126,17 @@
    "image": "https://cdn.mos.cms.futurecdn.net/dg33nQjuFTf4VpkPxTP83b-1920-80.jpg",
    "ts": 1797112642.525468,
    "msg": 1585
+  },
+  "9f19099ea60e": {
+   "url": "https://www.polygon.com/gta-6-boat-chases/",
+   "source": "Polygon",
+   "title": "GTA 6’s Boat Chases Do Not Need to Be So Annoying",
+   "summary": "The thrilling boat chases in Rockstar's latest lose just a bit of their shine thanks to some button-mapping shenanigans",
+   "content": "In the months before Grand Theft Auto 6 actually came out, I assumed it couldn't possibly live up to more than a decade of breathless hype. I'm delighted to be wrong — GTA 6 is a staggering achievement, and I've joyfully spent more than 70 hours getting a taste for all the lawbreaking pleasures Leonida has to offer. It is essentially the Sistine Chapel in video game form, and even so, it is not quite perfect. Case in point: the many boat chases (both mandatory and optional) that require you to catch up to one watercraft and jump onto another. While I would imagine this is extraordinarily difficult to do in real life, it should not feel quite so difficult to pull off in a video game where you can withstand several gunshots, get hit by a truck, and still sprint at full speed.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta-6-boat-chase.jpg",
+   "ts": 1797116179.3935654,
+   "msg": 1586
   }
  },
- "updated_at": "2026-12-12T22:01:18Z"
+ "updated_at": "2026-12-12T23:00:15Z"
 }
