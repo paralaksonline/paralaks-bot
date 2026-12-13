@@ -1,8 +1,6 @@
 {
  "telegram_offset": 990434163,
  "seen": {
-  "5da13810a001": 1795948515.4293745,
-  "9fe8d42ded48": 1795951664.4211917,
   "cdf98c13b839": 1795954715.8600035,
   "60b76622194b": 1795954720.021322,
   "72786cab15f9": 1795958886.507009,
@@ -1921,7 +1919,10 @@
   "d460a639ee27": 1797157066.9061735,
   "d92e7b52f5a6": 1797157066.9061735,
   "926a483b074d": 1797157156.108826,
-  "163b2b074b10": 1797157157.8094294
+  "163b2b074b10": 1797157157.8094294,
+  "9a820b2595bc": 1797162016.7803829,
+  "e47fd690a81e": 1797162152.4016993,
+  "a3a1122f087f": 1797162154.267555
  },
  "sent": [
   {
@@ -9150,29 +9151,27 @@
    "game": "PUBG: Battlegrounds",
    "event": "godlike esports pubg pgc interview",
    "msg": 1590
+  },
+  {
+   "id": "e47fd690a81e",
+   "ts": 1797162153.067434,
+   "source": "Insider Gaming",
+   "title": "Virtus.pro PUBG Roster Speak About their Dominance, Meta Changes, and Overcoming RNG",
+   "game": "PUBG: Battlegrounds",
+   "event": "virtus pro pubg roster interview",
+   "msg": 1591
+  },
+  {
+   "id": "a3a1122f087f",
+   "ts": 1797162154.8912215,
+   "source": "Eurogamer",
+   "title": "The Witcher 4 racks up 1 million wishlists in less than a day after Lady Gaga reveal",
+   "game": "The Witcher 4",
+   "event": "the witcher 4 reaches 1 million wishlists",
+   "msg": 1592
   }
  ],
  "pending": {
-  "d40f59bc3aaa": {
-   "url": "https://insider-gaming.com/build-a-rocket-boy-creditors/",
-   "source": "Insider Gaming",
-   "title": "Build a Rocket Boy Creditors Approve Plans to Pursue $200 Million Litigation Against YouTuber",
-   "summary": "Build a Rocket Boy's creditors have approved its administrators' plan to continue pursuing litigation reportedly valued at nearly $200 million in an effort to repay its creditors. The post Build a Rocket Boy Creditors Approve Plans to Pursue $200 Million Litigation Against YouTuber appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1796815717.6064363,
-   "msg": 1277
-  },
-  "a5ed05bccbee": {
-   "url": "https://www.videogameschronicle.com/news/after-meta-laid-off-most-of-its-staff-batman-arkham-shadow-studio-camouflaj-is-now-indie-and-releasing-lumines-arise-vr/",
-   "source": "VGC",
-   "title": "After Meta laid off most of its staff, Batman Arkham Shadow studio Camouflaj is now indie and releasing Lumines Arise VR",
-   "summary": "The Quest 3 version of the puzzle game is out next week",
-   "content": "The Quest 3 version of the puzzle game is out next week… Source",
-   "image": "https://www.videogameschronicle.com/files/2026/12/lumines-arise.jpg",
-   "ts": 1796815755.798067,
-   "msg": 1278
-  },
   "5085c432135d": {
    "url": "https://www.gamesradar.com/games/saudi-arabian-pif-reportedly-looking-to-merge-ea-with-its-own-savvy-games-group-following-usd55-billion-buyout/",
    "source": "GamesRadar",
@@ -12152,7 +12151,27 @@
    "image": null,
    "ts": 1797157156.609294,
    "msg": 1590
+  },
+  "e47fd690a81e": {
+   "url": "https://insider-gaming.com/virtus-pro-pubg-global-championship-2026/",
+   "source": "Insider Gaming",
+   "title": "Virtus.pro PUBG Roster Speak About their Dominance, Meta Changes, and Overcoming RNG",
+   "summary": "Insider Gaming speaks to the Virtus.pro PUBG roster about building to greatness, meta changes, and overcoming RNG to find consistency. The post Virtus.pro PUBG Roster Speak About their Dominance, Meta Changes, and Overcoming RNG appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1797162153.0674393,
+   "msg": 1591
+  },
+  "a3a1122f087f": {
+   "url": "https://www.eurogamer.net/witcher-4-1-million-wishlists-lady-gaga",
+   "source": "Eurogamer",
+   "title": "The Witcher 4 racks up 1 million wishlists in less than a day after Lady Gaga reveal",
+   "summary": "The Witcher 4 has passed 1 million wishlists in less than 24 hours following the debut of its new trailer at The Game Awards. Read more",
+   "content": "",
+   "image": "https://assetsio.gnwcdn.com/the-witcher-4-lady-gaga-1183862562.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "ts": 1797162154.8912268,
+   "msg": 1592
   }
  },
- "updated_at": "2026-12-13T10:23:12Z"
+ "updated_at": "2026-12-13T11:46:31Z"
 }
