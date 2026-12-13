@@ -1,11 +1,6 @@
 {
  "telegram_offset": 990434163,
  "seen": {
-  "20a508e056c9": 1795968063.21767,
-  "69ad128dfe03": 1795968064.935412,
-  "b0c5911c6fa6": 1795968066.6298218,
-  "b3711b6c35cf": 1795968068.3458319,
-  "c3cb26893658": 1795968070.0375905,
   "66196086efd2": 1795971094.0823066,
   "aab65cd16c30": 1795971094.0823393,
   "e2d2d56789f0": 1795973901.434716,
@@ -1934,54 +1929,13 @@
   "2c3bf3aac0bd": 1797175102.4568841,
   "ae85f74e31bc": 1797175102.4569528,
   "7ae2bde081d2": 1797175102.456961,
-  "d14411c392a7": 1797175104.0640688
+  "d14411c392a7": 1797175104.0640688,
+  "eebd09a7a5cc": 1797178975.820731,
+  "8e012132dee1": 1797179050.4065828,
+  "bd6265f5c0ed": 1797179052.3219497,
+  "6058fb6abe8d": 1797179054.031022
  },
  "sent": [
-  {
-   "id": "20a508e056c9",
-   "ts": 1795968063.7352834,
-   "source": "Polygon",
-   "title": "RuneScape Hack Potentially Exposes Millions Of Player Account Emails",
-   "game": "RuneScape",
-   "event": "runescape hack exposes player account emails",
-   "msg": 737
-  },
-  {
-   "id": "69ad128dfe03",
-   "ts": 1795968065.4297078,
-   "source": "Eurogamer",
-   "title": "Leaked footage reportedly shows Orca, EA's cancelled open-world Star Wars game",
-   "game": "Star Wars",
-   "event": "ea cancelled star wars game footage leaked",
-   "msg": 738
-  },
-  {
-   "id": "b0c5911c6fa6",
-   "ts": 1795968067.1457338,
-   "source": "Gematsu",
-   "title": "Fatal Fury: City of the Wolves DLC character Reina launches December 17; Season 4 announced",
-   "game": "Fatal Fury: City of the Wolves",
-   "event": "fatal fury city of the wolves reina release date season 4 announced",
-   "msg": 739
-  },
-  {
-   "id": "b3711b6c35cf",
-   "ts": 1795968068.8374932,
-   "source": "Eurogamer",
-   "title": "Ubisoft has buried $500,000 of treasure in the Caribbean for a real-life Assassin's Creed Black Flag Resynced hunt",
-   "game": "Assassin's Creed Black Flag Resynced",
-   "event": "ubisoft buries treasure for assassins creed hunt",
-   "msg": 740
-  },
-  {
-   "id": "c3cb26893658",
-   "ts": 1795968070.4643393,
-   "source": "Polygon",
-   "title": "Meet the Game Awards Prediction Site That's More Accurate Than Kalshi and Polymarket",
-   "game": "",
-   "event": "stageselect game awards predictions accuracy",
-   "msg": 741
-  },
   {
    "id": "aab65cd16c30",
    "ts": 1795971094.6610453,
@@ -9235,39 +9189,36 @@
    "game": "Grand Theft Auto VI",
    "event": "rockstar discusses gta 6 love story",
    "msg": 1602
+  },
+  {
+   "id": "8e012132dee1",
+   "ts": 1797179051.1218307,
+   "source": "Eurogamer",
+   "title": "Injustice 3's new Batman, Roger Craig Smith, will reportedly voice the Dark Knight in Rocksteady's next Arkham game, too",
+   "game": "",
+   "event": "roger craig smith voicing batman in next games",
+   "msg": 1603
+  },
+  {
+   "id": "bd6265f5c0ed",
+   "ts": 1797179052.8309069,
+   "source": "PC Gamer",
+   "title": "Marathon is getting PvE Cryo Archive later this month and a new map in March next year: 'This one's definitely leaning more into the \"alien and weird\"'",
+   "game": "Marathon",
+   "event": "marathon pve mode and roadmap announced",
+   "msg": 1604
+  },
+  {
+   "id": "6058fb6abe8d",
+   "ts": 1797179055.735099,
+   "source": "PC Gamer",
+   "title": "Streamer finally free from her torment after 799 consecutive days of trashing the same Armored Core 6 boss",
+   "game": "Armored Core 6: Fires of Rubicon",
+   "event": "streamer beats armored core boss for 799 days",
+   "msg": 1605
   }
  ],
  "pending": {
-  "0299dcc01827": {
-   "url": "https://insider-gaming.com/gta-6-last-of-us-easter-egg/",
-   "source": "Insider Gaming",
-   "title": "All The Last of Us Easter Eggs in GTA 6—We Came Together JoySystem Game & Secret Mushroom Hideout",
-   "summary": "GTA 6 has multiple Last of Us easter eggs that you can find in the game's open world, and this guide explains how to discover them. The post All The Last of Us Easter Eggs in GTA 6—We Came Together JoySystem Game & Secret Mushroom Hideout appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1796821178.7605808,
-   "msg": 1289
-  },
-  "029e5c3bec73": {
-   "url": "https://www.gematsu.com/2026/12/neverness-to-everness-version-1-6-update-crimson-vows-and-final-bows-launches-december-23",
-   "source": "Gematsu",
-   "title": "Neverness to Everness version 1.6 update ‘Crimson Vows and Final Bows’ launches December 23",
-   "summary": "The version 1.6 update for free-to-play supernatural urban open-world action RPG Neverness to Everness, dubbed …",
-   "content": "The version 1.6 update for free-to-play supernatural urban open-world action RPG Neverness to Everness, dubbed … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/NTE-Update_12-09-26.jpg",
-   "ts": 1796821180.4237947,
-   "msg": 1290
-  },
-  "45512f0a151c": {
-   "url": "https://insider-gaming.com/petit-planet-animal-crossing-prefer/",
-   "source": "Insider Gaming",
-   "title": "Petit Planet Won Me Over Where Animal Crossing Didn’t",
-   "summary": "I've sunk a few hours into Petit Planet, and I can now say that I prefer it to Animal Crossing: New Horizons for a few reasons. The post Petit Planet Won Me Over Where Animal Crossing Didn’t appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1796828005.7088058,
-   "msg": 1291
-  },
   "40c7bf008cea": {
    "url": "https://insider-gaming.com/fortnite-infinite-token/",
    "source": "Insider Gaming",
@@ -12237,7 +12188,37 @@
    "image": "https://cdn.mos.cms.futurecdn.net/wbHUESLuprZGDdT4t55WzQ-1920-80.jpg",
    "ts": 1797175102.8639584,
    "msg": 1602
+  },
+  "8e012132dee1": {
+   "url": "https://www.eurogamer.net/roger-craig-smith-batman-arkham-rocksteady-injustice-3",
+   "source": "Eurogamer",
+   "title": "Injustice 3's new Batman, Roger Craig Smith, will reportedly voice the Dark Knight in Rocksteady's next Arkham game, too",
+   "summary": "Roger Craig Smith, who has just been confirmed as Batman in Injustice 3 , will reportedly also voice the Caped Crusader in Rocksteady's next Batman: Arkham game. Read more",
+   "content": "",
+   "image": "https://assetsio.gnwcdn.com/HZOqoBnbcAAzzvT.jpeg?width=690&quality=85&format=jpg&auto=webp",
+   "ts": 1797179051.1218345,
+   "msg": 1603
+  },
+  "bd6265f5c0ed": {
+   "url": "https://www.pcgamer.com/games/fps/marathon-is-getting-pve-cryo-archive-later-this-month-and-a-new-map-in-march-next-year-this-ones-definitely-leaning-more-into-the-alien-and-weird/",
+   "source": "PC Gamer",
+   "title": "Marathon is getting PvE Cryo Archive later this month and a new map in March next year: 'This one's definitely leaning more into the \"alien and weird\"'",
+   "summary": "A new upgrade system for shells is also coming in 2027.",
+   "content": "<p>Rick has been fascinated by PC gaming since he was seven years old, when he used to sneak into his dad's home office for covert sessions of Doom. He grew up on a diet of similarly unsuitable games, with favourites including Quake, Thief, Half-Life and Deus Ex. Between 2013 and 2022, Rick was games editor of Custom PC magazine and associated website <a href=\"http://bit-tech.net/\" target=\"_blank\">bit-tech.net</a>. But he's always kept one foot in freelance games journalism, writing for publications like Edge, Eurogamer, the Guardian and, naturally, PC Gamer. While he'll play anything that can be controlled with a keyboard and mouse, he has a particular passion for first-person shooters and immersive sims.</p> Marathon 's recent Symbiosis update has been a much-needed hit for developer Bungie, with the addition of PvE bringing in the largest influx of players since the extraction shooter was released back in March. While Marathon is still a long way from reaching the popularity of Destiny 2 in its heyday, it's still a promising end to the year for Bungie's stylish FPS. It probably helps that Marathon is free to play for the next few days, but Bungie is nonetheless keen to carry this recent momentum forward. On Friday, two days after Symbiosis' launch, Bungie published a new Steam blog detailing its plans around Marathon for the end of this year and the first part of 2027. The post starts with Bungie announcing that Cryo Archive will arrive in Marathon's Expeditions mode on December 15, meaning players will be able to explore Marathon's incredible endgame map in pure PvE. In fact, it sounds like Cryo Archive has been significantly retooled for Expeditions, with Bungie saying players should expect \"new challenges and opportunities\" within the generation ship's icy data vault. Unless Bungie has another surprise in store, the addition of Cryo Archive to Expeditions will mark the end of Marathon's journey in 2026. But another big update is planned for March 2027, one that will see Marathon get something it desperately needs—a new map. (Image credit: Bungie) This new area of Tau Ceti IV doesn't have a name yet, but Bungie says it is \"definitely leaning more into the 'alien and weird'\" with its design. The studio shared a work-in-progress image collage from the map, which shows a lot of strange blue and black growths stuck to the walls of wherever it is set. Given Marathon's latter maps are already pretty weird, I'm excited to see how this new environment ups the ante in that department. Bungie says the new map will also bring \"a new suite of events, new crew objectives, new enemies to fight, and a new challenge run\". Progression will be revamped alongside it too, as Bungie says it wants players \"to feel like they're really growing their Cybernetic Mercenary in Expedition, in a way that the Cradle isn't quite hitting for us.\" To put it plainly, Marathon is getting dedicated upgrade trees that will let players customise shells toward specific playstyles. Beyond March, Bungie wants to bring back its Daytime Marsh map variant, add more ways to interact and socialise with players, and introduce \"new endgame activities\" alongside Cryo Archive. On top of what Bungie has added lately, it all sounds pretty exciting and I will definitely be checking out the Symbiosis update over the holidays. 2026 games : All the upcoming games Best PC games : Our all-time favorites Free PC games : Freebie fest Best FPS games : Finest gunplay Best RPGs : Grand adventures Best co-op games : Better together",
+   "image": "https://cdn.mos.cms.futurecdn.net/oSkZFntjoJSp2WERSC49od-1920-80.jpg",
+   "ts": 1797179052.8309097,
+   "msg": 1604
+  },
+  "6058fb6abe8d": {
+   "url": "https://www.pcgamer.com/games/rpg/streamer-finally-free-from-her-torment-after-799-consecutive-days-of-trashing-the-same-armored-core-6-boss/",
+   "source": "PC Gamer",
+   "title": "Streamer finally free from her torment after 799 consecutive days of trashing the same Armored Core 6 boss",
+   "summary": "\"YOU CAN REST.\"",
+   "content": "<p><br></p> How dedicated are you to a bit? I know the answer: Nowhere near as dedicated as YouTuber and streamer Lilie, who, in her bravery (or madness, either one) destroyed Balteus for 799 consecutive days until Armored Core 7 came out. While it's not technically called Armored Core 7, Armored Core Prisoner's Vigil isn't some piddly add-on or expansion pack; announced at this year's Game Awards, it's going to be \"the largest entry in the Armored Core franchise\", so if that doesn't constitute a sequel, I don't know what does. Lilie herself has spent over two entire years killing Balteus , widely considered to be the game's proper first major wall—I, myself, had to change up my build to defeat this guy. And boy howdy has Lilie changed up her build, seemingly rocking up to Balteus with a different mech every single time. Sometimes they're user-submitted builds, too, like the \" LIE TO GOD \" mech. She even went ahead and rocked Balteus with \" MAD STOMP \", the absolute gigachad who screams out his own name when you blow him up in the campaign, a level of in-death aura I can only aspire to when my own mech is inevitably destroyed. My favorite touch from Lilie? The first mech she used is also the last mech she used . I can only assume because she felt it in her bones, with the episode prior holding the pure poetry of \"as night falls, the world dreams of tomorrow\" in its description. The circle is complete. Mecha Sisyphus has pushed her boulder so far into the heavens that she has emerged in Hades once more. The mountain is now an eternal chain, a serpent wrapped around the world. It's pretty neat is what I'm saying. That last video is filled with congratulations. \"YOU CAN REST,\" writes one commenter. \"ENDING THE SERIES ON A RUBICONIAN HANDSHAKE,\" adds another—a lot of these are in all-caps. Deservedly, I might add. I love nonsense (and I use that term affectionately) like this; it's one thing to love a game, it's another to love a game so much that you forge a daily routine around it—like that one guy who posted Silksong news for 1,700 days . I can rest easy, knowing I will never be as committed to a joke as Lilie is. The angels fly in heaven that I might walk the earth, unburdened. 2026 games : All the upcoming games Best PC games : Our all-time favorites Free PC games : Freebie fest Best FPS games : Finest gunplay Best RPGs : Grand adventures Best co-op games : Better together",
+   "image": "https://cdn.mos.cms.futurecdn.net/W5734Y9sbGgVqVEejKtj9a-1920-80.jpg",
+   "ts": 1797179055.7351022,
+   "msg": 1605
   }
  },
- "updated_at": "2026-12-13T15:22:19Z"
+ "updated_at": "2026-12-13T16:28:11Z"
 }
