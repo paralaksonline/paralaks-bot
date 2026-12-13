@@ -1,9 +1,6 @@
 {
  "telegram_offset": 990434163,
  "seen": {
-  "8c8bdcd09a81": 1795962210.423626,
-  "30e38caea937": 1795965087.4955058,
-  "c912cb91e476": 1795965089.1311758,
   "20a508e056c9": 1795968063.21767,
   "69ad128dfe03": 1795968064.935412,
   "b0c5911c6fa6": 1795968066.6298218,
@@ -1930,27 +1927,16 @@
   "d4f7c46c8c0f": 1797170973.181114,
   "75e364c05dbd": 1797170974.8952599,
   "edca8340f067": 1797170974.895348,
-  "bf2181526e73": 1797170974.8953593
+  "bf2181526e73": 1797170974.8953593,
+  "0404b8b65736": 1797175084.8918495,
+  "2e131d76743a": 1797175086.5646899,
+  "d7f27ab323ff": 1797175099.6721451,
+  "2c3bf3aac0bd": 1797175102.4568841,
+  "ae85f74e31bc": 1797175102.4569528,
+  "7ae2bde081d2": 1797175102.456961,
+  "d14411c392a7": 1797175104.0640688
  },
  "sent": [
-  {
-   "id": "30e38caea937",
-   "ts": 1795965087.9310699,
-   "source": "Polygon",
-   "title": "GTA 6 Caused An Underrated Carly Rae Jepsen Song To Blow Up On The Charts",
-   "game": "Grand Theft Auto 6",
-   "event": "gta 6 carly rae jepsen song",
-   "msg": 735
-  },
-  {
-   "id": "c912cb91e476",
-   "ts": 1795965089.5979667,
-   "source": "Polygon",
-   "title": "I’ve Never Liked GTA Games. GTA 6 Changed My Mind",
-   "game": "Grand Theft Auto 6",
-   "event": "gta 6 polygon editorial opinion",
-   "msg": 736
-  },
   {
    "id": "20a508e056c9",
    "ts": 1795968063.7352834,
@@ -9213,49 +9199,45 @@
    "game": "PUBG: Battlegrounds",
    "event": "twisted minds wins pubg global championship 2026",
    "msg": 1598
+  },
+  {
+   "id": "0404b8b65736",
+   "ts": 1797175085.3645704,
+   "source": "PC Gamer",
+   "title": "'GZDoom is officially dead': GitHub page for the popular Doom sourceport gets archived one year after dramatic community split",
+   "game": "Doom",
+   "event": "gzdoom github page officially archived",
+   "msg": 1599
+  },
+  {
+   "id": "2e131d76743a",
+   "ts": 1797175098.4720213,
+   "source": "GamesRadar",
+   "title": "Path of Exile 2's 1.0 free to play launch reaches almost 630,000 concurrent players on Steam",
+   "game": "Path of Exile 2",
+   "event": "path of exile 2 steam concurrent players peak",
+   "msg": 1600
+  },
+  {
+   "id": "d7f27ab323ff",
+   "ts": 1797175101.25677,
+   "source": "PC Gamer",
+   "title": "Dawn of War 4 has made me embrace evil, immortal machines",
+   "game": "Warhammer 40,000: Dawn of War IV",
+   "event": "dawn of war 4 preview impressions",
+   "msg": 1601
+  },
+  {
+   "id": "7ae2bde081d2",
+   "ts": 1797175102.8639553,
+   "source": "GamesRadar",
+   "title": "GTA 6's earnest love story is \"actually very Grand Theft Auto,\" Rockstar boss says",
+   "game": "Grand Theft Auto VI",
+   "event": "rockstar discusses gta 6 love story",
+   "msg": 1602
   }
  ],
  "pending": {
-  "593a53731c5e": {
-   "url": "https://www.videogameschronicle.com/guide/xenoblade-chronicles-3-nintendo-switch-2-edition-new-content/",
-   "source": "VGC",
-   "title": "All new content in Xenoblade Chronicles 3 Nintendo Switch 2 Edition",
-   "summary": "How to access all of the new content in Xenoblade Chronicles 3's Nintendo Switch 2 Edition",
-   "content": "How to access all of the new content in Xenoblade Chronicles 3's Nintendo Switch 2 Edition… Source",
-   "image": "https://www.videogameschronicle.com/files/2026/12/All-new-content-in-Xenoblade-Chronicles-3-Nintendo-Switch-2-Edition-8.jpg",
-   "ts": 1796821139.9661355,
-   "msg": 1285
-  },
-  "81fb1dac1e73": {
-   "url": "https://www.gamesradar.com/games/horror/od-actor-hunter-schafer-set-for-a-game-awards-appearance-sparking-speculation-hideo-kojimas-mysterious-horror-game-might-appear/",
-   "source": "GamesRadar",
-   "title": "OD actor Hunter Schafer set for a Game Awards appearance, sparking trailer speculation",
-   "summary": "Geoff Keighley has also seemingly confirmed she will appear in the \"Knock\" segment, too",
-   "content": "null Geoff Keighley's best friend, Hideo Kojima, could be returning to The Game Awards, as OD star Hunter Schafer has been confirmed as a presenter at this week's show. Next in line on the list of upcoming Hideo Kojima games is presumably OD , the upcoming horror game he's making with Xbox Game Studios . I say \"presumably\" because, despite how little we've seen of OD, it's at least had a trailer, whereas for Physint we have confirmed actors and not much else. Plus, Kojima has said that when it comes to OD, he wants to reveal as little as possible to make things even scarier. Again, he's been very outspoken from the start about making a game that will make people poop themselves . So it could be out way sooner than the lack of trailers might suggest Thursday, #TheGameAwards welcomes actress Hunter Schafer, one of the stars of Hideo Kojima's upcoming game OD - KNOCK as a presenter. https://t.co/CQCTMQ9j71 December 8, 2026 Schafer has been confirmed to appear at The Game Awards later this week as a presenter. The Euphoria actress could very well be there to present an award at the show, but multiple Kojima projects have had reveals and trailers at Keighley's shows – including OD, which was revealed at The Game Awards itself. Not to mention the Tweet by Keighley announcing her presence, specifically calling her \"one of the stars of Hideo Kojima's upcoming game OD - Knock,\" which, for me, makes a reveal at the show pretty likely. The game is poised to be a horror anthology with different directors leading segments of the game – with Jordan Peele confirmed and big names attached that Kojima calls \"the Avengers.\" Kojima's segment is \"Knock\" and stars Sophia Lillis; however, Keighley's tweet specifically refers to Schafer as a star of OD – Knock, seemingly confirming that she will appear in this part alongside Lillis, rather than starring in a different segment. Hideo Kojima is a \"genius,\" OD star Hunter Schafer says: \"We just did mocap not too long ago\"",
-   "image": "https://cdn.mos.cms.futurecdn.net/PEb78E4sEcN8gNpGD3DSLK-1920-80.jpg",
-   "ts": 1796821173.5205631,
-   "msg": 1286
-  },
-  "869a20bccbdb": {
-   "url": "https://insider-gaming.com/fortnite-winterfest-2026/",
-   "source": "Insider Gaming",
-   "title": "Fortnite Winterfest 2026 Expected Start Date & All Leaked Content",
-   "summary": "Epic is bringing back Fortnite Winterfest in 2026 for another annual celebration of the Holiday season—find out its dates and more. The post Fortnite Winterfest 2026 Expected Start Date & All Leaked Content appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1796821175.2496288,
-   "msg": 1287
-  },
-  "1c5f362d0bb9": {
-   "url": "https://insider-gaming.com/gta-6-pc-reveal-imminent-speculation-steam/",
-   "source": "Insider Gaming",
-   "title": "GTA 6 PC Reveal Believed Imminent After Rockstar Steam Updates",
-   "summary": "Following a slew of unidentified updates landing in Rockstar's yard on Steam, users now believe a GTA 6 PC reveal is about to happen. The post GTA 6 PC Reveal Believed Imminent After Rockstar Steam Updates appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1796821176.9702544,
-   "msg": 1288
-  },
   "0299dcc01827": {
    "url": "https://insider-gaming.com/gta-6-last-of-us-easter-egg/",
    "source": "Insider Gaming",
@@ -12215,7 +12197,47 @@
    "image": null,
    "ts": 1797170973.695107,
    "msg": 1598
+  },
+  "0404b8b65736": {
+   "url": "https://www.pcgamer.com/games/fps/gzdoom-is-officially-dead-github-page-for-the-popular-doom-sourceport-gets-archived-one-year-after-dramatic-community-split/",
+   "source": "PC Gamer",
+   "title": "'GZDoom is officially dead': GitHub page for the popular Doom sourceport gets archived one year after dramatic community split",
+   "summary": "The sourceport has largely been supplanted by UZDoom over the last twelve months.",
+   "content": "<p>Rick has been fascinated by PC gaming since he was seven years old, when he used to sneak into his dad's home office for covert sessions of Doom. He grew up on a diet of similarly unsuitable games, with favourites including Quake, Thief, Half-Life and Deus Ex. Between 2013 and 2022, Rick was games editor of Custom PC magazine and associated website <a href=\"http://bit-tech.net/\" target=\"_blank\">bit-tech.net</a>. But he's always kept one foot in freelance games journalism, writing for publications like Edge, Eurogamer, the Guardian and, naturally, PC Gamer. While he'll play anything that can be controlled with a keyboard and mouse, he has a particular passion for first-person shooters and immersive sims.</p> The most famous sourceport for id Software's legendary FPS may have ceased development completely. The GitHub page for GZDoom, upon which countless Doom mods were based, was archived by its owner yesterday, fourteen months after a major rift in the community caused many of its contributors to abandon the project. The rift emerged in October last year when GZDoom's creator Cristoph Oleckers, known online as Graf Zahl, returned from a long absence from the GZDoom community to issue several updates to the sourceport. These updates prompted complaints from other GitHub contributors, who claimed these updates had been vibe-coded, caused disruption among other updates, and likely violated GitHub's licensing agreement. Oleckers issued a brief response to the initial complaint, stating disgruntled contributors should \"feel free to fork the project\". 'Fork' in this instance means to create a separate code repository where users can make changes independent of the original. Many GZDoom contributors took this message to heart and created a new fork called UZDoom , which has largely supplanted GZDoom as the de-facto sourceport used by modders and developers. This year, UZDoom won a Cacoaward for its code. Indeed, it was the official Bluesky account for UZDoom that shared an image of GZDoom's freshly archived code repository, along with the comment \"R.I.P GZDoom.\" The archiving of the repository means that the code is read-only and can no longer be edited or receive contributions. R.I.P GZDoom 🙏 — @uzdoom.bsky.social ( @uzdoom.bsky.social.bsky.social ) 2026-12-13T14:15:40.032Z It's worth noting that, while the GitHub page now reads as \"archived by owner\", GitHub does not publicly list who owns a particular repository, only who contributes to it. It's also possible that the repository may be unarchived at some point in the future. Nonetheless, many within the Doom community have interpreted this as Oleckers finally calling time on GZDoom. The reaction from the community has been mixed. Some are holding it up as an example of how vibe-coding can destroy the reputation of software. Others are more reflective about GZDoom's impact over the years. \"GZDoom is officially dead,\" wrote Nexxtic , the lead developer of the excellent Doom-engine based FPS Selaco, on Bluesky. \"Whatever we think of how it was run, it still made Selaco possible. It let me start a studio. It gave us Hedon, Supplice, and so much more. I'm grateful for its existence, and it deserved a much better ending.\" I've reached out to Oleckers for comment on GZDoom's archiving and will update this article if I receive a response. UZDoom's functionality means that the Doom modding scene will be largely unaffected by GZDoom demise, but it is nonetheless the end of an era. 2026 games : All the upcoming games Best PC games : Our all-time favorites Free PC games : Freebie fest Best FPS games : Finest gunplay Best RPGs : Grand adventures Best co-op games : Better together",
+   "image": "https://cdn.mos.cms.futurecdn.net/hGepsyz5Aiffh5UJCnSbjN-1920-80.jpg",
+   "ts": 1797175085.364575,
+   "msg": 1599
+  },
+  "2e131d76743a": {
+   "url": "https://www.gamesradar.com/games/action-rpg/path-of-exile-2s-1-0-free-to-play-launch-reaches-almost-630-000-concurrent-players-on-steam-the-18th-highest-all-time-peak-of-any-game/",
+   "source": "GamesRadar",
+   "title": "Path of Exile 2's 1.0 free to play launch reaches almost 630,000 concurrent players on Steam",
+   "summary": "Just shy of Marvel Rivals' record",
+   "content": "<p>Kaan freelances for various websites including Rock Paper Shotgun, Eurogamer, and this one, Gamesradar. He particularly enjoys writing about spooky indies, throwback RPGs, and anything that's vaguely silly. Also has an English Literature and Film Studies degree that he'll soon forget.</p> Path of Exile 2 's early access tenure came to an end this past week, ushering in a free-to-play model and wrapping up the game's story with two new acts. That one-two punch sent Grinding Gears' ARPG soaring past the Steam peaks of several high-profile games, including Hollow Knight Silksong and Apex Legends. Just yesterday, Path of Exile 2 smashed its own previous peak and reached nearly 630,000 Steam players at the same time - that's without counting players across PS5 and Xbox Series X/S, mind you. (Thanks, SteamDB .) The Diablo-like's old concurrent record tapped out at around 580,000, back when it first came out in early access almost two years ago. Huge numbers across the board. If that's not impressive enough, Path of Exile 2's new peak is also the 18th highest for any game in Steam's entire history - it managed to court more concurrent players than Apex Legends, Hollow Knight Silksong, Slay the Spire 2, Fallout 4, Arc Raiders, and Terraria. It still lags slightly behind fellow free-to-play hit Marvel Rivals, though. And for context, PUBG still holds the all-time record with 3.2 million players logged on at the same time, which seems pretty untouchable right now. Path of Exile 2's 1.0 launch came with a novella's worth of changes . Really. The patch notes were over 35,000 words long, detailing the 24 new areas to explore, 18 new bosses to beat, over 20 Champion encounters and more than 120 fresh items in the game. And alongside the console launch, Path of Exile 2 also received a very welcome couch co-op mode. \"Blizzard, I'm looking at you\" - Path of Exile 2 boss calls out AAA studios' lackluster game announcements, implores devs to stop trying to have a \"'one more thing' moment\"",
+   "image": "https://cdn.mos.cms.futurecdn.net/v9sMmG7w9nkb9jvfKRHoCi-1920-80.jpg",
+   "ts": 1797175098.4720254,
+   "msg": 1600
+  },
+  "d7f27ab323ff": {
+   "url": "https://www.pcgamer.com/games/rts/dawn-of-war-4-has-made-me-embrace-evil-immortal-machines/",
+   "source": "PC Gamer",
+   "title": "Dawn of War 4 has made me embrace evil, immortal machines",
+   "summary": "These cold, uncaring automatons have wormed their way into my heart.",
+   "content": "null Play This Right Now Welcome to Play This Right Now, the site version of our weekly newsletter in which we celebrate a new game, update, or DLC that we think is well worth checking out. You can subscribe to the newsletter at the link if you want to get our thoughts about a new videogame happening direct to your inbox every Thursday. Warhammer 40,000: Dawn of War 4 is the best RTS I have played in the last 15 years—and I've played a lot of them. This is the RTS I've been waiting for: one that offers up a banquet of singleplayer campaigns (four of them!) with one of the strongest asymmetric faction lineups I've ever seen. At launch, Dawn of War 4 is more generous and full featured than most games get after a bunch of expansions and DLC. And while the singleplayer portion is its standout feature, developer King Art hasn't half-arsed the multiplayer. It's dense . And! We've also got a sequel to the excellent Last Stand mode from DoW2, which feels less like a cherry on top and more like a cake being stuck on another cake. So I'm smitten, if my 93% review hadn't already made it incredibly obvious. But I've gushed plenty about the game, so right now I want to focus specifically on the cold, calculating faction of evil machines that stole my heart: the necrons. Going into Dawn of War 4, I was eager to get stuck into the Adeptus Mechanicus, since this is the first time they've appeared in the series, and I'm always down for mucking around with Space Marines, but King Art has made me a necron boy, through and through. (Image credit: Deep Silver) Dawn of War 4's necron army perfectly captures the character of these horrible machines, and even when their mechanics differ from the tabletop game, they reinforce what makes them so damn cool. Take their complete lack of interest in cover, for example. In the tabletop game, necron armies can take advantage of cover like everyone else, but in Dawn of War 4 they have absolutely no use for cover—they can't build it and they can't use it. But this makes sense for a couple of reasons. It's very in keeping with the whole necron vibe, for one. These are indefatigable machines attempting to reignite their ancient empire. For an unstoppable force of corrupt souls encased in living metal, what use is cover? And ignoring this mechanic meant King Art was able to go all-in when it came to designing their reanimation protocols. In the tabletop game, necron units can recover wounds and even bring back destroyed models on a successful roll. In Dawn of War 4, there are no rolls, and necron units are constantly regenerating health and lost troops. Every faction can heal and reinforce their units, but it costs resources. Necrons do it for free. And they can heal more effectively when in their dominion, which is expanded by plonking down more buildings—again tying into that expansionist theme. (Image credit: Deep Silver) Great strategy game factions need some points of friction, and for the necrons this comes in the form of their less-than-ideal mobility. The backbone of your army, the Necron Warriors, are agonisingly slow. And they aren't alone. This is not a nimble faction. But like Michael Myers in Halloween, they don't need to run to successfully hunt their prey. Necrons love fucking with space and time, resulting in the faction mastering teleportation technology. Some units can teleport independently, as can some structures; teleporting turrets, for instance, is a great way to maintain map control or shore up gaps in your base defenses. Even better: one of the necron stratagems lets you teleport whole armies anywhere on the map, as long as it's not behind the fog of war. This is huge. Send a single unit into an enemy base as a scout and you can summon your whole army—no more long, drawn out sieges. Naturally this is just as handy if your own base is attacked and your main host is on the other side of the map. And while most necron units are incredibly slow, there are some, like the Canoptek Scarabs and t",
+   "image": "https://cdn.mos.cms.futurecdn.net/9ZdJLJHqcnovjeEtN5r7hJ-1920-80.jpg",
+   "ts": 1797175101.2567751,
+   "msg": 1601
+  },
+  "7ae2bde081d2": {
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6s-earnest-love-story-is-actually-very-grand-theft-auto-rockstar-boss-says-because-its-a-rebellious-act-in-a-world-so-polarized-and-so-angry/",
+   "source": "GamesRadar",
+   "title": "GTA 6's earnest love story is \"actually very Grand Theft Auto,\" Rockstar boss says",
+   "summary": "\"Where was there for us to go?\"",
+   "content": "<p>Kaan freelances for various websites including Rock Paper Shotgun, Eurogamer, and this one, Gamesradar. He particularly enjoys writing about spooky indies, throwback RPGs, and anything that's vaguely silly. Also has an English Literature and Film Studies degree that he'll soon forget.</p> Rockstar North studio head Rob Nelson reckons the intimate love story holding GTA 6 together is \"actually very Grand Theft Auto,\" despite the series' knack for biting satire and violent stakes. The Grand Theft Auto series has long been defined by how it pokes fun at modern American life. In GTA 5's case, that satire was sometimes overwhelmingly cynical. Fast forward 13 years, and the world at large also sometimes seems to carry that pessimistic attitude. For Nelson and the team at Rockstar Games, creating an earnest romance was perhaps the most GTA way to tackle the climate we find ourselves in, then. \"People ask us, how do you satirize a world that's gone beyond satire? How do you handle a world that's so polarised and so angry? Where was there for us to go? So putting an earnest love story at the centre of it, in some ways, feels like a bit of a rebellious act. Which is actually very Grand Theft Auto,\" Nelson says in an interview with GamesRadar+. Asked how he wants the open-world crime fest to be remembered in the future, Nelson hopes people appreciate how the game's disparate parts \"complement\" one another. \"That the systems complimented the narrative, and the tuning and the design of it – making money was really important. Not giving you too much money for missions, making it so you have to go out and utilize the open world mechanic in the way that you want to get money,\" he goes on. \"Just playing with those ideas, selfishness versus selflessness, and giving a sort of chance to have some emotional resonance which we haven't maybe had in a GTA before, and so, I think, looking back, it made me feel something, it made me emotional, and it make me care about these characters in a way that I didn't expect but I really enjoyed. That's what I hope.\" GTA 6 left Rockstar boss Rob Nelson \"slightly frustrated\" during playthroughs, because even after 100 hours he couldn't do everything he wanted",
+   "image": "https://cdn.mos.cms.futurecdn.net/wbHUESLuprZGDdT4t55WzQ-1920-80.jpg",
+   "ts": 1797175102.8639584,
+   "msg": 1602
   }
  },
- "updated_at": "2026-12-13T14:13:29Z"
+ "updated_at": "2026-12-13T15:22:19Z"
 }
