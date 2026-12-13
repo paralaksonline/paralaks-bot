@@ -1,7 +1,6 @@
 {
  "telegram_offset": 990434163,
  "seen": {
-  "b7d68a2610af": 1795923685.644459,
   "e398065808e4": 1795931035.0387735,
   "f8a8c837e700": 1795931114.2473314,
   "592657a9d226": 1795941772.134861,
@@ -1920,7 +1919,8 @@
   "33ee71fe632b": 1797119698.1114333,
   "57f96cd03753": 1797119698.1114678,
   "ad3abf91a542": 1797124707.3948934,
-  "64bd5b27cae2": 1797131225.3044505
+  "64bd5b27cae2": 1797131225.3044505,
+  "538819ee09af": 1797137787.2459648
  },
  "sent": [
   {
@@ -9122,19 +9122,18 @@
    "game": "The Witcher 4",
    "event": "the witcher 4 narrative director books bible",
    "msg": 1587
+  },
+  {
+   "id": "538819ee09af",
+   "ts": 1797137787.5872118,
+   "source": "PC Gamer",
+   "title": "Sega wants you to vote on which games will be brought 'back into the spotlight' in the 'Sega Universe'",
+   "game": "",
+   "event": "sega surveys players on dormant franchises",
+   "msg": 1588
   }
  ],
  "pending": {
-  "ff4c156e7f95": {
-   "url": "https://www.polygon.com/bafta-2027-game-awards-finalists/",
-   "source": "Polygon",
-   "title": "GTA 6 and 007 First Light Are Among the BAFTA 2027 Games Awards Finalists",
-   "summary": "The 2027 BAFTA Games Awards longlist sees GTA 6 and 007 First Light appear in its major categories",
-   "content": "Grand Theft Auto 6 is dominating the pop culture landscape this year, and will almost certainly feature heavily in The Game Awards , which will take place on Thursday, Dec. 10. Looking further ahead, though, we have the 2027 BAFTA Games Awards, which will be held next April. The British Academy of Film and Television Arts has now published the longlist for next year's event — and GTA 6 appears in 11 of the 17 categories. The final nominations list is scheduled for announcement on March 11, 2027.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/jason_and_lucia_15-1.jpg",
-   "ts": 1796815712.1722944,
-   "msg": 1274
-  },
   "b5a04e64b10c": {
    "url": "https://insider-gaming.com/exclusive-injustice-3-story-synopsis-reveals-first-game-details/",
    "source": "Insider Gaming",
@@ -12124,7 +12123,17 @@
    "image": "https://cdn.mos.cms.futurecdn.net/i4bJsyGY7yuSfNnvpyTxQj-1920-80.jpg",
    "ts": 1797131225.7628481,
    "msg": 1587
+  },
+  "538819ee09af": {
+   "url": "https://www.pcgamer.com/gaming-industry/sega-wants-you-to-vote-on-which-games-will-be-brought-back-into-the-spotlight-in-the-sega-universe/",
+   "source": "PC Gamer",
+   "title": "Sega wants you to vote on which games will be brought 'back into the spotlight' in the 'Sega Universe'",
+   "summary": "Vote for Ulala, you cowards.",
+   "content": "<p>Jody's first computer was a Commodore 64, so he remembers having to use a code wheel to play Pool of Radiance. A former music journalist who interviewed everyone from Giorgio Moroder to Trent Reznor, Jody also co-hosted Australia's first radio show about videogames, <a href=\"https://zedgamesau.net/tag/jody-macgregor\" target=\"_blank\">Zed Games</a>. He's written for <a href=\"https://www.rockpapershotgun.com/authors/jody-macgregor\" target=\"_blank\">Rock Paper Shotgun</a>, The Big Issue, <a href=\"https://www.gamesradar.com/author/jody-macgregor/\" target=\"_blank\">GamesRadar</a>, <a href=\"http://www.zam.com/author/jody-macgregor\" target=\"_blank\">Zam</a>, <a href=\"https://web.archive.org/web/20170606042647/http://www.glixel.com/contributor/jody-macgregor\" target=\"_blank\">Glixel</a>, <a href=\"https://fiveoutoftenmagazine.com/downloads/issue-16-identity/\" target=\"_blank\">Five Out of Ten Magazine</a>, and <a href=\"https://web.archive.org/web/20171009125722/https://www.playboy.com/authors/jody-macgregor\" target=\"_blank\">Playboy.com</a>, whose cheques with the bunny logo made for fun conversations at the bank. Jody's first article for PC Gamer was about the <a href=\"https://www.pcgamer.com/the-audio-of-alien-isolation/\">audio of Alien Isolation</a>, published in 2015, and since then he's written about <a href=\"https://www.pcgamer.com/why-silent-hill-belongs-on-pc/\">why Silent Hill belongs on PC</a>, <a href=\"https://www.pcgamer.com/10-years-on-recettear-an-item-shops-tale-is-still-the-best-fantasy-shopkeeper-tycoon-game/\">why Recettear: An Item Shop's Tale is the best fantasy shopkeeper tycoon game</a>, and <a href=\"https://www.pcgamer.com/there-is-so-so-much-weird-shit-in-lost-ark/\">how weird Lost Ark can get</a>. Jody edited PC Gamer Indie from 2017 to 2018, and he eventually lived up to his promise to play every Warhammer videogame.</p> Sega seems confused about what to do with its own legacy. Not that long ago Sega president Shuji Utsumi was saying it was not a retro company and delisting its classic games . Then Sega started bringing back its retro classics, releasing a new Shinobi game (fairly well-received) and announcing a Crazy Taxi remake (people seem cooler on that one, which is due out next year). Then Utsume said Sega's biggest fans were people who didn't actually play games , and told everyone to expect a Crazy Taxi movie . The whiplash is wild. As the next step in apparently becoming a company that's more about merchandise for people who don't play games, the definitely not a retro company is asking which of their classic videogame series you'd like to see drafted into something called the Sega Universe. \"SEGA has created countless titles in its storied history,\" it says. \"SEGA Universe brings these games back into the spotlight, leveraging them into new forms of entertainment beyond the realm of gaming. Our featured titles for 2027 will be decided by vote—your vote. The games you remember fondly. The games you still love. The games you want us to make more of. Your votes will send the 2027 SEGA Universe into motion.\" The bit about \"leveraging them into new forms of entertainment beyond the realm of gaming\" makes it clear this is mostly about which games will end up on Netflix or be turned into collectibles next, but with \"games you want us to make more of\" as a little tease to suggest that maybe if you're extra-excited about Space Harrier then Daddy Sega might do a new one. You can vote for three series from a list of 36, and the top 10 join the \"selected\" lineup for 2027, which already has nine games in it: Out Run, Streets of Rage, Nights into Dreams, Sakura Wars, Fantasy Zone, Rent a Hero, Guardian Heroes, Dynamite Cop, and Segagaga. The ones you can vote for include Alex Kidd, Shinobi, Space Harrier, Golden Axe, Ecco the Dolphin, Panzer Dragoon, Shenmue, Comix Zone, Space Channel 5, House of the Dead, and Rez. You can vote for your three picks on the Sega Universe website , and can vote again on subsequent days until",
+   "image": "https://cdn.mos.cms.futurecdn.net/tGP4ss3Zs7bmR9BVfRDa73-1920-80.jpg",
+   "ts": 1797137787.5872178,
+   "msg": 1588
   }
  },
- "updated_at": "2026-12-13T03:11:02Z"
+ "updated_at": "2026-12-13T05:00:23Z"
 }
