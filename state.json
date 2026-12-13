@@ -1,8 +1,6 @@
 {
  "telegram_offset": 990434163,
  "seen": {
-  "fb579ece2042": 1795980584.3791966,
-  "bf6faf4502b3": 1795980584.379227,
   "88c40af10549": 1795983757.8489587,
   "0a51fc1c1d80": 1795983757.8489892,
   "8530704295b5": 1795986614.9825888,
@@ -1937,18 +1935,18 @@
   "9f252e67e7be": 1797186622.744682,
   "39154332ecfa": 1797186624.3048112,
   "2ae70540d005": 1797186625.8523476,
-  "5a8665546ad1": 1797186625.8527186
+  "5a8665546ad1": 1797186625.8527186,
+  "5e4ebbb60dd0": 1797191240.2313085,
+  "1e5accb463e9": 1797191240.2313085,
+  "0160e9102a80": 1797191287.044169,
+  "ba10d86cac78": 1797191288.7466059,
+  "8b9f157b7278": 1797191290.4345798,
+  "6d1130a22b06": 1797191292.776562,
+  "4a30db196b17": 1797191294.484589,
+  "e79eae84ade9": 1797191296.1648107,
+  "bd9106dfa6b4": 1797191297.8521256
  },
  "sent": [
-  {
-   "id": "bf6faf4502b3",
-   "ts": 1795980584.7262561,
-   "source": "Gematsu",
-   "title": "This Week’s Japanese Game Releases: Dragon Quest Monsters: The Withered World, Monster Hunter Wilds for Switch 2, more",
-   "game": "",
-   "event": "weekly japanese game releases schedule announced",
-   "msg": 745
-  },
   {
    "id": "0a51fc1c1d80",
    "ts": 1795983758.421404,
@@ -9247,79 +9245,72 @@
    "game": "The Simpsons: Hit & Run",
    "event": "simpsons hit and run gameplay reveal date announced",
    "msg": 1611
+  },
+  {
+   "id": "0160e9102a80",
+   "ts": 1797191287.5464916,
+   "source": "GamesRadar",
+   "title": "Pragmata was so bad early that Capcom's own QA team said, \"Give back the development time you used\"",
+   "game": "Pragmata",
+   "event": "pragmata early development qa team feedback capcom",
+   "msg": 1612
+  },
+  {
+   "id": "ba10d86cac78",
+   "ts": 1797191289.2344782,
+   "source": "PC Gamer",
+   "title": "If you're having trouble navigating Thief Remastered, one modder already has a great QoL compass mod",
+   "game": "Thief Remastered",
+   "event": "thief remastered compass quality of life mod",
+   "msg": 1613
+  },
+  {
+   "id": "8b9f157b7278",
+   "ts": 1797191291.5764732,
+   "source": "Insider Gaming",
+   "title": "Tekkz Crowned EA Sports FC 27 UEFA eEURO 2026 Champion",
+   "game": "EA Sports FC 27",
+   "event": "tekkz wins ea sports fc 27 uefa eeuro 2026",
+   "msg": 1614
+  },
+  {
+   "id": "6d1130a22b06",
+   "ts": 1797191293.2844772,
+   "source": "Gematsu",
+   "title": "This Week’s Japanese Game Releases: Silver Palace, SUNSOFT is Back! Retro Game Selection 2, more",
+   "game": "",
+   "event": "this week japanese game releases silver palace",
+   "msg": 1615
+  },
+  {
+   "id": "4a30db196b17",
+   "ts": 1797191294.964677,
+   "source": "VGC",
+   "title": "GTA 6 Gliding Man mystery: All fire tower locations, clues and shed code explained",
+   "game": "Grand Theft Auto VI",
+   "event": "gta 6 gliding man mystery guide locations clues",
+   "msg": 1616
+  },
+  {
+   "id": "e79eae84ade9",
+   "ts": 1797191296.651996,
+   "source": "PC Gamer",
+   "title": "Was Doom really 3D or was it '2.5D'? The creators of the most influential FPS ever discuss their bold promise to create 'the biggest PC breakthrough ever'",
+   "game": "Doom",
+   "event": "doom creators discuss early development 3d tech history",
+   "msg": 1617
+  },
+  {
+   "id": "bd9106dfa6b4",
+   "ts": 1797191298.5402584,
+   "source": "Insider Gaming",
+   "title": "FURIA and FalleN Crowned PGL Major Singapore 2026 Champions",
+   "game": "Counter-Strike 2",
+   "event": "furia fallen win pgl major singapore 2026 championship",
+   "msg": 1618
   }
  ],
  "pending": {
-  "dd2718322520": {
-   "url": "https://www.gematsu.com/2026/12/new-dokev-gameplay-to-premiere-on-december-16",
-   "source": "Gematsu",
-   "title": "New DokeV gameplay to premiere on December 16",
-   "summary": "Pearl Abyss will premiere new gameplay for collectible massively multiplayer online RPG DokeV on December …",
-   "content": "Pearl Abyss will premiere new gameplay for collectible massively multiplayer online RPG DokeV on December … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/DokeV-Tease_12-09-26.jpg",
-   "ts": 1796828221.4545639,
-   "msg": 1298
-  },
-  "e115930a271a": {
-   "url": "https://insider-gaming.com/velan-studios-multiple-unannounced-games/",
-   "source": "Insider Gaming",
-   "title": "Star Fox Developer Is Working on at Least Three Unannounced Games",
-   "summary": "Velan Studios, the developer of Star Fox and Mario Kart Live, is working on at least three new unannounced games, as per job listings. The post Star Fox Developer Is Working on at Least Three Unannounced Games appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1796834001.44455,
-   "msg": 1299
-  },
-  "eb47e7a555f6": {
-   "url": "https://insider-gaming.com/hollow-knight-silksong-sea-of-sorrow-dlc-release-2/",
-   "source": "Insider Gaming",
-   "title": "Hollow Knight: Silksong Sea of Sorrow DLC—Release Date, Times & Price",
-   "summary": "The Hollow Knight: Silksong Sea of Sorrow DLC is a major add-on coming for the Metroidvania title, so find out its release date and times. The post Hollow Knight: Silksong Sea of Sorrow DLC—Release Date, Times & Price appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1796834003.3012753,
-   "msg": 1300
-  },
-  "63f578316baa": {
-   "url": "https://insider-gaming.com/esl-pro-league-season-25-moved-from-saudi-arabia/",
-   "source": "Insider Gaming",
-   "title": "ESL Pro League Season 25 Moved From Saudi Arabia to Sweden",
-   "summary": "The ESL Pro League 25 CS2 esports event is moving to ESL's studio in Stockholm due to the ongoing conflicts in the Middle East The post ESL Pro League Season 25 Moved From Saudi Arabia to Sweden appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1796834005.198885,
-   "msg": 1301
-  },
-  "d877eca7047f": {
-   "url": "https://www.gamesradar.com/games/action/ea-adds-ai-disclosure-back-to-marvels-iron-man-on-steam-doesnt-explain-takedown-or-how-the-tech-is-being-used/",
-   "source": "GamesRadar",
-   "title": "EA adds AI disclosure back to Marvel's Iron Man on Steam, doesn't explain takedown or how it's used",
-   "summary": "The publisher simply dubs it a \"standard AI disclosure\"",
-   "content": "<p><br></p> Marvel's Iron Man only just came back into the limelight after its 2022 announcement with a new trailer and release window of 2027 in tow – but its grand re-appearance is muddied by a growing concern regarding the superhero game's generative AI usage. That's because of a confusing AI disclosure that popped up on Steam – a disclosure that EA took down promptly… only to later reinstate it. It's now back on the game's Steam page , and there's as little context surrounding it as there was before. All it outlines is that \"generative AI may have been used in creating pre-rendered or live-generated content for this game\" and \"all such content is the result of a human-led artistic and creative process.\" If that's got you scratching your head, you're certainly not alone. Unfortunately, however, EA isn't ready to share more. The studio did respond to requests for comment from Rock Paper Shotgun – but its reply isn't all that fruitful. \"It's our standard AI disclosure statement for Steam and it is now back up,\" it reads. So, what does that mean? In terms of how gen AI falls into Iron Man's development, not a whole lot. The response is basically just EA acknowledging that the disclosure is there again – the disclosure that only says AI \"may have been used\" and not whether, or how, it is actively being utilized by developers. And, sigh , the disclosure doesn't expand on what \"pre-rendered or live-generated content\" really means, aside from attempting to assure fans it's \"the result of a human-led\" process (seeing as humans run prompts and all). It's the very same disclosure, as EA points out by dubbing it \"standard,\" you'll find on some of its other games' Steam listings, like EA Sports FC 27 and EA Sports Madden NFL 27. Some of these do have more specific explanations attached, though, like EA Sports College Football 27, which goes over which particular elements were made with gen AI (storyline content, commentary scripting support, and the like). But, of course, not Marvel's Iron Man. I suppose we'll just have to wait and see whether or not EA chooses to disclose more on how and why the controversial tech is playing a part in the making of Iron Man – a move I'd say would be wise considering how hot a topic AI is right now. Searching for even more to look forward to? Browse through our roundup of the best new games coming this year and beyond to wishlist.",
-   "image": "https://cdn.mos.cms.futurecdn.net/6RnJWK6NEvb4famEJJQji8-1920-80.jpg",
-   "ts": 1796834006.9404216,
-   "msg": 1302
-  },
-  "11f181f7e093": {
-   "url": "https://www.pcgamer.com/games/fallout/surprise-fallouts-cat-themed-hidden-object-spin-off-is-out-today-as-part-of-a-larger-celebration-of-pets-in-fallout/",
-   "source": "PC Gamer",
-   "title": "Surprise! Fallout's cat-themed hidden object spin-off is out today as part of a larger celebration of pets in Fallout",
-   "summary": "A Wasteland Full of Cats is here.",
-   "content": "<p>Jody's first computer was a Commodore 64, so he remembers having to use a code wheel to play Pool of Radiance. A former music journalist who interviewed everyone from Giorgio Moroder to Trent Reznor, Jody also co-hosted Australia's first radio show about videogames, <a href=\"https://zedgamesau.net/tag/jody-macgregor\" target=\"_blank\">Zed Games</a>. He's written for <a href=\"https://www.rockpapershotgun.com/authors/jody-macgregor\" target=\"_blank\">Rock Paper Shotgun</a>, The Big Issue, <a href=\"https://www.gamesradar.com/author/jody-macgregor/\" target=\"_blank\">GamesRadar</a>, <a href=\"http://www.zam.com/author/jody-macgregor\" target=\"_blank\">Zam</a>, <a href=\"https://web.archive.org/web/20170606042647/http://www.glixel.com/contributor/jody-macgregor\" target=\"_blank\">Glixel</a>, <a href=\"https://fiveoutoftenmagazine.com/downloads/issue-16-identity/\" target=\"_blank\">Five Out of Ten Magazine</a>, and <a href=\"https://web.archive.org/web/20171009125722/https://www.playboy.com/authors/jody-macgregor\" target=\"_blank\">Playboy.com</a>, whose cheques with the bunny logo made for fun conversations at the bank. Jody's first article for PC Gamer was about the <a href=\"https://www.pcgamer.com/the-audio-of-alien-isolation/\">audio of Alien Isolation</a>, published in 2015, and since then he's written about <a href=\"https://www.pcgamer.com/why-silent-hill-belongs-on-pc/\">why Silent Hill belongs on PC</a>, <a href=\"https://www.pcgamer.com/10-years-on-recettear-an-item-shops-tale-is-still-the-best-fantasy-shopkeeper-tycoon-game/\">why Recettear: An Item Shop's Tale is the best fantasy shopkeeper tycoon game</a>, and <a href=\"https://www.pcgamer.com/there-is-so-so-much-weird-shit-in-lost-ark/\">how weird Lost Ark can get</a>. Jody edited PC Gamer Indie from 2017 to 2018, and he eventually lived up to his promise to play every Warhammer videogame.</p> After the Australian Classification Board accidentally leaked it in November, Bethesda confirmed the truth—there really was a Fallout hidden-object game called A Wasteland Full of Cats in development by Devcats, an indie studio known for games like A Planet Full of Cats . Here's another surprising development: A Wasteland Full of Cats is out today. Bethesda also announced that it's donating its revenue share to Dallas Pets Alive, a nonprofit animal rescue the studio's been working with for over 10 years. This is part of a larger celebration of Fallout pets that includes the World Pets update for Fallout 76 released on December 1, which lets players summon their pet cat, dog, roadhog, or deathclaw in the Wasteland rather than having to leave them back at C.A.M.P. There's also a German Shepard available for free in the in-game store if you don't already have a pet, and a free profile pic of Fofiño, the protagonist of A Wasteland Full of Cats. Fallout Shelter's getting a pet-themed update as well, with baby deathclaws available from December 11 through January 15. A Wasteland Full of Cats is more than just a \"spot the cat\" game. While you do have to track down cats who escaped when the Vault door was left open (I blame Liam Neeson) across a bunch of colorful cartoon interpretations of locations like Megaton, Diamond City, the Cathedral, and New Vegas, there are also minigames for hacking, radio-tuning, and shooting mutants with VATS. There's a merchant who sells upgrades and maps leading to subsequent levels (even cats have switched to the bottlecap standard), and you can talk to NPCs based on familiar Fallout archetypes, only reinterpreted as cats. \"At Bethesda, we see pets as more than tagalongs for our journeys,\" said senior community manager Richard Stanford. \"They are our companions, our partners, and members of our family.\" A Wasteland Full of Cats is available on Steam. Fallout 4 cheats : Nuclear codes New Vegas console commands : Stacked deck Oblivion console commands : Crisis controls Skyrim console commands : Tune your Tamriel Skyrim Anniversary Edition : What it includes",
-   "image": "https://cdn.mos.cms.futurecdn.net/ihCVmjEU6bvoWnNujnhjbc-1920-80.jpg",
-   "ts": 1796834008.6916206,
-   "msg": 1303
-  },
-  "fdb4d21f4cd4": {
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/a-stolen-gta-6-animation-has-become-a-flashpoint-for-hard-to-spot-gen-ai-slop/",
-   "source": "GamesRadar",
-   "title": "A stolen GTA 6 animation has become a flashpoint for hard-to-spot gen AI slop",
-   "summary": "Grand Theft Auto 6 protagonists Jason and Lucia star in a very different brawl",
-   "content": "null On December 7, a fun GTA 6 animation showing Lucia unwittingly summoning Jason like a Final Fantasy 16 Eikon exploded on Twitter, racking up 3 million views according to the site's metrics. To the dismay of many viewers who seem to consider themselves AI-savvy, it was quickly outed as a generative AI ripoff of an animation from Darent Z Art , fed into the slop machine by Instagram user Zincou92 , whose post has over 234,000 likes on the platform. Between the popularity of GTA 6, the blatant plagiarism on display, and the hard-to-spot-for-some nature of this particular slop, this animation has been a wakeup call for many on the deceptive properties of AI-generated art. It's an exhausting reminder of the specter AI will put over media, and it shows how the quantity and cloning issue afflicting games is already present in other areas. This animation first crossed my Twitter feed via crestfallen people sharing it with reticence, shocked that they hadn't immediately identified it as AI-generated art. \"Cause what do you mean this is AI. Bro I need AI to die off like yesterday. It’s so hard to recognize now,\" says one user. \"I hate that I needed other people to tell me this is AI,\" admits another. The post's shares are full of responses like this, many of them not in English and posted by users around the world. \"It's terrifying just how much gen AI has advanced to the point where it’s sadly becoming rlly hard to differentiate it from real art,\" one user puts it . Hey papi https://t.co/oulOKvzHk9 December 7, 2026 And make no mistake: it is AI slop. Zincou92 describes their work as \"hybrid animation,\" and one of their handles includes \"AI.\" The ripoff is compelling at first blush, though the unlucky few forced to see AI art regularly may suspect Lucia's movements. The obvious tells are Lucia's hovering earring, the illogical buildings in the background (with mismatched columns that change and teleport between shots), and cars randomly strewn about the sidewalk and street. Fan animations are among the best parts of many communities, and it's not uncommon for one popular animation to spark lookalikes featuring new characters, art styles, or flourishes. If anything, this kind of trend is encouraged – by artists thrilled to see their art inspire others, and by fans who get to enjoy a conga line of similar-but-different works. But when artists with morals and pride want to riff, they'll source, credit, and link the original art profusely. When AI merchants want to present ideas as their own, they'll bury replies calling them out . Darent Z Art seemed surprised to see their animation lifted wholesale. \"Mann what a shame…wait THAT'S ME,\" they said in a post reacting to the news. It should come as no surprise, on a platform under the AI-addicted Meta, that their post on Instagram saw roughly half the reach of the AI copy. A question underpinning this is: was the problem with AI-generated art the fact that it wasn't polished or convincing enough? Is AI art that can more consistently pass as original art less problematic? When I spoke to dozens of game developers about gen AI earlier this year , this question came up several times, including with multiple artists, and they consistently told me that the quality of AI output isn't the problem – it's the obsession with output, and how that AI is made and trained. (Image credit: Rockstar Games) When a tool made by stealing from countless creators spits out work that can closely mimic those creators, to many people it doesn't matter how convincing the work is. The problem is at the root, nevermind the other deleterious effects of gen AI, like the environmental or market impacts of the data centers behind it. Which is to say nothing of the other risks of more believable AI art becoming accessible, like its applications in propaganda, threats, and misinformation. And to many creators, how \"good\" AI is doesn't determine whether they use it, especially for art. AI has been pitched by enthusiasts as",
-   "image": "https://cdn.mos.cms.futurecdn.net/DJ5yrctKvkVPiUUuSo36xg-1920-80.jpg",
-   "ts": 1796834010.4523134,
-   "msg": 1304
-  },
   "f94f6649e3b0": {
    "url": "https://insider-gaming.com/marvel-rivals-season-11-5-roadmap-revealed/",
    "source": "Insider Gaming",
@@ -12249,7 +12240,77 @@
    "image": null,
    "ts": 1797186626.299313,
    "msg": 1611
+  },
+  "0160e9102a80": {
+   "url": "https://www.gamesradar.com/games/action/pragmata-was-so-bad-in-early-play-tests-that-capcoms-own-qa-team-said-give-back-the-development-time-you-used/",
+   "source": "GamesRadar",
+   "title": "Pragmata was so bad early that Capcom's own QA team said, \"Give back the development time you used\"",
+   "summary": "\"When you get comments like that, the only path is to rise up to them\"",
+   "content": "null Our Pragmata review was glowing, the game placed highly on our best games of 2026 list, and it generally ended up being a critical and commercial hit for Capcom. That said, this game also faced serious struggles in development, and I'm not just talking about its production consuming six years. In an interview with GamesRadar+ , producer Naoto Oyama explains (via interpreter) that early play tests for Pragmata yielded brutal feedback, including from Capcom's own QA team. \"There was a lot of feedback about small details about the game, but in the very early play tests, the major feedback was that the game just wasn't fun,\" Oyama recalls, now able to laugh about the situation. \"Actually, this is something that was said at other places as well. But even Capcom's own internal QA department, their feedback on some early versions of the game was that it just wasn't fun at all and they wanted that development time back. They're like, 'Give back the development time you used.'\" Pragmata's central hacking mechanic, which sees players weaken robotic enemies by navigating and manipulating visualized mazes, was difficult to set up and even more difficult to blend with combat, and this seems to have contributed to those rough early versions. It's not unusual for video games to come together pretty late in production, but an early, barebones version feeling fun, or at least showing solid embers of fun, is always a good sign. What do you do when your game is getting grilled? (Image credit: Capcom) \"When you get comments like that, the only path is to rise up to them,\" says Oyama. \"One thing that is good about the QA team at Capcom is they will give you very honest feedback, and a lot of their feedback is in line with how a user would experience the game. So if they're giving you that kind of feedback, I feel you can be pretty confident that if you were to release the game that way, you'd be getting the same feedback in reviews. So yeah, really all you can do is rise to meet that kind of feedback.\" Oyama also touches on the right way to interpret feedback – essentially, separating symptoms from causes. I'm reminded of some evergreen game dev advice that I see shared regularly: players are very good at telling you when there's a problem, but very bad at solving those problems. (Last year, we spoke to dozens of game devs about lots of other things people get wrong about games .) \"With the comments like that, like the game isn't fun or the game is too difficult, really what you need to do is kind of dig a little bit deeper and examine why you might be getting that kind of comment,\" he observes. \"For instance, if someone says, 'Oh, this game's too difficult,' there could actually be a lot of different elements that are contributing to that experience. Is the enemy too fast? Maybe the enemy has too much HP? Are there not enough options for the player? Really, what you need to do before you take that feedback and try to implement something into the game is to examine what is behind that comment that's driving that impression. Finding what it is and then making balances to that is key.\" Check out our best of 2026 coverage for more deep dives on all the year's best games",
+   "image": "https://cdn.mos.cms.futurecdn.net/2B5u8VpcPdy8yuZrfpqmoe-1920-80.jpg",
+   "ts": 1797191287.5464957,
+   "msg": 1612
+  },
+  "ba10d86cac78": {
+   "url": "https://www.pcgamer.com/games/sim/if-youre-having-trouble-navigating-thief-remastered-one-modder-already-has-a-great-qol-compass-mod/",
+   "source": "PC Gamer",
+   "title": "If you're having trouble navigating Thief Remastered, one modder already has a great QoL compass mod",
+   "summary": "One of the best ideas they had for Deadly Shadows.",
+   "content": "<p><br></p> I was raised on quest markers, but as I've matured, I've come to appreciate a game that just leaves you to figure stuff out on your own. The Thief series is peak figuring stuff out on your own, and I'm glad Nightdive's remaster doesn't change that. But I'm always open to quality of life tweaks, particularly from modders, and I really dig the approach Athlon-x64 has taken with TDS HUD - Deadly Shadows Style Light Gem Compass . The whole thing is in the name: It adds an unobtrusive compass to the Thief remaster's HUD, anchored to the light gem and emulating the one in Thief 3: Deadly Shadows. (Image credit: Nightdive, Athlon-x64 ) The two classic Thief games do already have an in-game compass that's been carried forward to the remaster. But it takes the form of an item in your inventory that you have to select, examine, then put away when you're done. I think I might still prefer this for my own gameplay⁠—I'm extremely vulnerable to \"friction is good\" arguments about crusty old games, and I like that this mechanic simulates actually pulling out a compass to look at it. I also just find myself too attached to Thief's hyper-minimalist UI to append something so significant to it. But Thief is admittedly a game that already has a lot of friction in it, and it wasn't until I started really paying attention to the in-game compass that I really felt my mastery of Thief gameplay level up⁠—I could see this QoL tweak really helping someone get over the initial intimidation factor of Thief's massive levels, lack of objective markers, and gestural, deliberately unhelpful maps. I really appreciate that Athlon-x64 emulated the design language of Thief's remaster, rather than trying to copy Deadly Shadows' implementation wholesale. Thief: Deadly Shadows has been more warmly reappraised in the years since it came out, much like Ion Storm stablemate Deus Ex: Invisible War. Its consolidation of the compass into the light gem has been regarded by fans as one of its strongest innovations on the Thief formula. You can access Athlon-x64's mod via the Steam Workshop or the modder's GitHub page . At the time of writing, the Steam Workshop route does require two extra steps after subscribing: You have to copy the mod file from the workshop folder in your Steam directory and place it in the mods folder of your Thief Remastered installation. You then have to change a line in one of Thief Remastered's configuration files⁠—Athlon-x64 has the full instructions on the compass mod's Steam Workshop page. Thankfully, fan mission support is already much smoother sailing in Thief Remastered: One click to subscribe, and they just show up in your in-game campaign list. If you're not playing the Steam version, or otherwise want to play FMs that haven't yet made it to the workshop, I put together a guide to installing FMs in Thief Remastered the old fashioned way⁠—even that is actually still easier than it was with the original game. 2026 games : All the upcoming games Best PC games : Our all-time favorites Free PC games : Freebie fest Best FPS games : Finest gunplay Best RPGs : Grand adventures Best co-op games : Better together",
+   "image": "https://cdn.mos.cms.futurecdn.net/eZ69WpBNhLFmTUtDaEafA3-1920-80.jpg",
+   "ts": 1797191289.2344828,
+   "msg": 1613
+  },
+  "8b9f157b7278": {
+   "url": "https://insider-gaming.com/tekkz-crowned-ea-sports-fc-27-uefa-eeuro-2026-champion/",
+   "source": "Insider Gaming",
+   "title": "Tekkz Crowned EA Sports FC 27 UEFA eEURO 2026 Champion",
+   "summary": "Tekkz recorded his biggest result in years, winning the EA Sports FC 27 UEFA eEURO Championship 2026 by defeating Jafonso in the final The post Tekkz Crowned EA Sports FC 27 UEFA eEURO 2026 Champion appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1797191291.5764768,
+   "msg": 1614
+  },
+  "6d1130a22b06": {
+   "url": "https://www.gematsu.com/2026/12/this-weeks-japanese-game-releases-silver-palace-sunsoft-is-back-retro-game-selection-2-more",
+   "source": "Gematsu",
+   "title": "This Week’s Japanese Game Releases: Silver Palace, SUNSOFT is Back! Retro Game Selection 2, more",
+   "summary": "Silver Palace for PlayStation 5, PC, iOS, and Android, and SUNSOFT is Back! Retro Game …",
+   "content": "Silver Palace for PlayStation 5, PC, iOS, and Android, and SUNSOFT is Back! Retro Game … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Weekly-Japanese-Game-Releases_12-13-26.jpg",
+   "ts": 1797191293.2844803,
+   "msg": 1615
+  },
+  "4a30db196b17": {
+   "url": "https://www.videogameschronicle.com/guide/gta-6-gliding-man-mystery-all-fire-tower-locations-clues-and-shed-code-explained/",
+   "source": "VGC",
+   "title": "GTA 6 Gliding Man mystery: All fire tower locations, clues and shed code explained",
+   "summary": "We explain The Gliding Man mystery in GTA 6",
+   "content": "We explain The Gliding Man mystery in GTA 6… Source",
+   "image": "https://www.videogameschronicle.com/files/2026/12/gta-6-the-gliding-man-4.jpg",
+   "ts": 1797191294.964681,
+   "msg": 1616
+  },
+  "e79eae84ade9": {
+   "url": "https://www.pcgamer.com/games/fps/was-doom-really-3d-or-was-it-2-5d-the-creators-of-the-most-influential-fps-ever-discuss-their-bold-promise-to-create-the-biggest-pc-breakthrough-ever/",
+   "source": "PC Gamer",
+   "title": "Was Doom really 3D or was it '2.5D'? The creators of the most influential FPS ever discuss their bold promise to create 'the biggest PC breakthrough ever'",
+   "summary": "In this excerpt from the new book Knee-Deep in the '90s: The First-Person Shooters That Defined a Decade, id Software's founders discuss the early days of Doom's development.",
+   "content": "null The following is an excerpt from chapter five of Knee-Deep in the '90s: The First-Person Shooter s That Defined a Decade by David L. Craddock, published here with permission from the author. The book, which is available now from Amazon and Books 2 Read , covers the origin of the FPS genre through to the classics that came just before the turn of the millennium, including Half-Life, Quake 3, and Unreal Tournament, and is based on over 50 interviews conducted by the author over the past decade. An excerpt from Knee-Deep in the '90s: The First-Person Shooters That Defined a Decade Hype has surrounded Doom since before its release. Excited to build their next game, id Software's developers put out a press release in early 1993 that oozed hyperbole. \"Heralding another technical revolution in PC programming, Doom promises to push back the boundaries of what was thought possible on a 386sx or better computer,\" id declared in the first line of the now-infamous press release. \"You are one of four off-duty soldiers suddenly thrown into the middle of an interdimensional war! Wave after wave of demonic creatures spread through the research base where you're stationed. You must eradicate the enemy and find out where they're coming from. When you find out the truth, your sense of reality may be shattered!\" The press release went on to rattle off groundbreaking features such as diminishing lighting; texture maps on every wall, floor, and ceiling (as opposed to Wolfenstein 3D's texture maps applied only to walls); \"incredible movie-like cinematic sequences\"; and a fully explorable, seamless world—1993 speak for open world design. Everything in the press release, including promises of a bold story and landmark multiplayer functionality, was astounding. But when id Software announced Doom to the world on January 1, 1993, they had one massive, glaring problem. Years later, John Romero reflected on broadcasting such lofty goals before writing so much as a single line of code. \"Incredibly, and perhaps a bit naively, we made a list of the technological wizardry we planned to create, and boldly stated in a press release in January 1993, that Doom would be a major source of productivity loss around the world. We truly believed it, and worked hard that year to make it happen. I don't recommend writing a press release at the start of your project, especially one like that.\" In defense of id's boisterous and young developers, it was hard not to be excited for Doom. Their plans for the game had been in the works since late in 1992. Tom Hall was intent on delivering a storytelling experience that went beyond shooting everything that moved, and John Romero and John Carmack wanted to build a game engine that made environments feel three dimensional in a way their previous efforts had not. (Image credit: id Software) Romero and Carmack divided their workload. Carmack's primary focus was the game engine, while Romero concentrated on writing the tools necessary to get the most performance out of Carmack's tech. When he had an idea for a feature, he would either write it into the engine himself, or talk about it with Carmack, who would get it up and running. While the two Johns immersed themselves in all things technology, Tom Hall dreamed up a futuristic world of marines, monsters, and a desperate struggle to save the galaxy. (Image credit: id Software) One of Romero's and Carmack's priorities was to determine what sort of view Doom would present. Yes, it would be first person, but the two Johns knew there were different \"flavors\" of first-person views. In September 2023, Romero hosted the first episode of his TikTok show, Archive Explorations, in which he dug into his treasure trove of materials to talk about their history. The premiere episode featured sketches of seven first-person viewpoints for Doom's engine to render; this let them consider the complexity and types of textures the engine would need to render. This preliminary research was crucial. A",
+   "image": "https://cdn.mos.cms.futurecdn.net/hGepsyz5Aiffh5UJCnSbjN-1920-80.jpg",
+   "ts": 1797191296.6520078,
+   "msg": 1617
+  },
+  "bd9106dfa6b4": {
+   "url": "https://insider-gaming.com/furia-fallen-win-cs2-pgl-major-singapore-2026/",
+   "source": "Insider Gaming",
+   "title": "FURIA and FalleN Crowned PGL Major Singapore 2026 Champions",
+   "summary": "FURIA has won its first ever Major and FalleN his first in over a decade after being crowned the PGL Major Singapore 2026 champions The post FURIA and FalleN Crowned PGL Major Singapore 2026 Champions appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1797191298.5402622,
+   "msg": 1618
   }
  },
- "updated_at": "2026-12-13T18:34:21Z"
+ "updated_at": "2026-12-13T19:52:14Z"
 }
