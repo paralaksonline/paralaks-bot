@@ -1,9 +1,6 @@
 {
  "telegram_offset": 990434163,
  "seen": {
-  "e2d2d56789f0": 1795973901.434716,
-  "54b16bb9543a": 1795973903.1713476,
-  "5b9f16e58597": 1795976593.9911778,
   "fb579ece2042": 1795980584.3791966,
   "bf6faf4502b3": 1795980584.379227,
   "88c40af10549": 1795983757.8489587,
@@ -1934,27 +1931,15 @@
   "6058fb6abe8d": 1797179054.031022,
   "3f63fd9e80d6": 1797183142.3764005,
   "1d7a8a200d7c": 1797183223.6493711,
-  "9281b5a5d061": 1797183225.4318366
+  "9281b5a5d061": 1797183225.4318366,
+  "9f9bbac55060": 1797186619.469495,
+  "ed6322fd82b2": 1797186621.0442383,
+  "9f252e67e7be": 1797186622.744682,
+  "39154332ecfa": 1797186624.3048112,
+  "2ae70540d005": 1797186625.8523476,
+  "5a8665546ad1": 1797186625.8527186
  },
  "sent": [
-  {
-   "id": "e2d2d56789f0",
-   "ts": 1795973901.971229,
-   "source": "Polygon",
-   "title": "10 Years Ago, Final Fantasy Proved All the Haters Wrong in One Unexpected Way",
-   "game": "Final Fantasy 15",
-   "event": "final fantasy 15 cast anniversary retrospectives",
-   "msg": 743
-  },
-  {
-   "id": "5b9f16e58597",
-   "ts": 1795976594.4088109,
-   "source": "Polygon",
-   "title": "All map fragment locations in the Fortnite Chapter 7 mini season",
-   "game": "Fortnite",
-   "event": "fortnite chapter 7 map fragment locations",
-   "msg": 744
-  },
   {
    "id": "bf6faf4502b3",
    "ts": 1795980584.7262561,
@@ -9217,59 +9202,54 @@
    "game": "Subnautica 2",
    "event": "subnautica 2 director talks gaming habits",
    "msg": 1606
+  },
+  {
+   "id": "9f9bbac55060",
+   "ts": 1797186619.8440912,
+   "source": "Polygon",
+   "title": "Post Malone's Weird Card Game Announcement Actually Makes A Lot Of Sense",
+   "game": "Sundown",
+   "event": "post malone card game announcement explained",
+   "msg": 1607
+  },
+  {
+   "id": "ed6322fd82b2",
+   "ts": 1797186621.5445633,
+   "source": "Insider Gaming",
+   "title": "LCK Midlaner ShowMaker Announces He’ll Retire in 2027",
+   "game": "League of Legends",
+   "event": "showmaker announces retirement in 2027",
+   "msg": 1608
+  },
+  {
+   "id": "9f252e67e7be",
+   "ts": 1797186623.104624,
+   "source": "PC Gamer",
+   "title": "GTA 6's star-studded album has topped the charts, but its original score is just as deserving of praise",
+   "game": "Grand Theft Auto VI",
+   "event": "gta 6 soundtrack and score praise",
+   "msg": 1609
+  },
+  {
+   "id": "39154332ecfa",
+   "ts": 1797186624.6522582,
+   "source": "GamesRadar",
+   "title": "Ex-BioWare legends and Exodus developers want to fill the void left by Mass Effect studio closure",
+   "game": "Exodus",
+   "event": "exodus devs on filling mass effect void",
+   "msg": 1610
+  },
+  {
+   "id": "5a8665546ad1",
+   "ts": 1797186626.299308,
+   "source": "Insider Gaming",
+   "title": "Simpsons: Hit & Run Gameplay Reveal Set for April 19, 2027",
+   "game": "The Simpsons: Hit & Run",
+   "event": "simpsons hit and run gameplay reveal date announced",
+   "msg": 1611
   }
  ],
  "pending": {
-  "cb433346ee66": {
-   "url": "https://www.polygon.com/game-awards-2025-every-announcement-one-year-later/",
-   "source": "Polygon",
-   "title": "The Status of Every 2025 Game Awards Reveal, One Year Later",
-   "summary": "Ahead of The Game Awards 2026, we check in on every \"world premiere\" from the 2025 awards show, including a few games that are already out.",
-   "content": "The Game Awards crowns the biggest and best games each year. Grand Theft Auto 6 , The Legend of Zelda: Ocarina of Time , Resident Evil: Requiem , and more great titles are vying for top honors and more prizes this year. But as much as The Game Awards is an award show, it's also a marketing extravaganza that showcases upcoming games.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/07/lara-croft-in-tomb-raider-catalyst-teaser.jpg",
-   "ts": 1796828009.2135613,
-   "msg": 1293
-  },
-  "6c984ed51be3": {
-   "url": "https://insider-gaming.com/honkai-nexus-anima-closed-beta-test-impressions/",
-   "source": "Insider Gaming",
-   "title": "Honkai: Nexus Anima Shows Serious Potential in Closed Beta Test",
-   "summary": "Honkai: Nexus Anima's closed beta test has left me impressed and wanting more. Here's my full preview of this auto-battling RPG. The post Honkai: Nexus Anima Shows Serious Potential in Closed Beta Test appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1796828214.480018,
-   "msg": 1294
-  },
-  "e0f348c22aa2": {
-   "url": "https://insider-gaming.com/fortnites-pirate-token-coming-back/",
-   "source": "Insider Gaming",
-   "title": "Is Fortnite’s Pirate Token Coming Back? Petition, Explained",
-   "summary": "Epic Games removed the Pirate Shop Token in December 2026, but is that the end of the game's most famous collectible? The post Is Fortnite’s Pirate Token Coming Back? Petition, Explained appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1796828216.3149216,
-   "msg": 1295
-  },
-  "dfa85e68aa2b": {
-   "url": "https://www.gematsu.com/2026/12/rollercoaster-tycoon-wonderworks-launches-in-early-access-on-january-21-2027",
-   "source": "Gematsu",
-   "title": "RollerCoaster Tycoon Wonderworks launches in Early Access on January 21, 2027",
-   "summary": "RollerCoaster Tycoon Wonderworks, the latest entry in the theme park tycoon simulation game series, will …",
-   "content": "RollerCoaster Tycoon Wonderworks, the latest entry in the theme park tycoon simulation game series, will … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/RCTWW_12-09-26.jpg",
-   "ts": 1796828218.0668585,
-   "msg": 1296
-  },
-  "2e37d02d36ac": {
-   "url": "https://www.polygon.com/gta-6-nft-eddie-acosta-say-yes-to-yield-should-you-buy-grand-theft-auto/",
-   "source": "Polygon",
-   "title": "Should you buy Eddie's NFT in GTA 6?",
-   "summary": "This is a guide explaining whether you should spend $20,000 on Eddie Acosta's NFT or refuse during the \"Say Yes To Yield\" mission in GTA 6.",
-   "content": "During Chapter 4 in Grand Theft Auto 6 , you're given a choice: spend $20,000 on Eddie Acosta's NFT or refuse . This happens during the \"Say Yes To Yield\" mission, where you attend Eddie's \"party\" on the roof of an apartment building in Vice Beach. From the moment you meet Eddie at the Y Hotel pool bar in Chapter 4, you know he's insufferable as he tells you about \"a node in a limitless decentralized fiscal web\" while bragging about \"molly, models, and million-dollar deals\" at his party.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta-6-eddie-nft-header.jpg",
-   "ts": 1796828219.742588,
-   "msg": 1297
-  },
   "dd2718322520": {
    "url": "https://www.gematsu.com/2026/12/new-dokev-gameplay-to-premiere-on-december-16",
    "source": "Gematsu",
@@ -12219,7 +12199,57 @@
    "image": "https://cdn.mos.cms.futurecdn.net/GBPaiGzXSukv6QpUYrPuSY-1920-80.png",
    "ts": 1797183224.2317314,
    "msg": 1606
+  },
+  "9f9bbac55060": {
+   "url": "https://www.polygon.com/post-malone-sundown-announcement-context/",
+   "source": "Polygon",
+   "title": "Post Malone's Weird Card Game Announcement Actually Makes A Lot Of Sense",
+   "summary": "Post Malone is bringing his love for Magic: The Gathering to a game with cowboy robots",
+   "content": "Sundown was one of the weirder and more surprising announcements at The Game Awards 2026 . Musician Post Malone and Gylee Games CEO Chris Bergman came on stage to tease a new game they claimed Post Malone had wanted to make for a long time.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/sundown-post-malone.jpg",
+   "ts": 1797186619.844103,
+   "msg": 1607
+  },
+  "ed6322fd82b2": {
+   "url": "https://insider-gaming.com/lck-midlaner-showmaker-announces-hell-retire-in-2027/",
+   "source": "Insider Gaming",
+   "title": "LCK Midlaner ShowMaker Announces He’ll Retire in 2027",
+   "summary": "LCK midlaner and former LoL Worlds winner ShowMaker revealed he is planning to retire in 2027 to fulfil his mandatory military service The post LCK Midlaner ShowMaker Announces He’ll Retire in 2027 appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1797186621.54457,
+   "msg": 1608
+  },
+  "9f252e67e7be": {
+   "url": "https://www.pcgamer.com/games/gta-6s-star-studded-album-has-topped-the-charts-but-its-original-score-is-just-as-deserving-of-praise/",
+   "source": "PC Gamer",
+   "title": "GTA 6's star-studded album has topped the charts, but its original score is just as deserving of praise",
+   "summary": "Doing Leonida Justice.",
+   "content": "null Critical Hit (Image credit: Future) Welcome to Critical Hit , where I (or someone else on the PC Gamer team) celebrate and lament all things videogame music, audio design, and the ways our favourite games make our ears tingle. Rockstar has done something with Grand Theft Auto 6 that I don't think we'll see in a videogame again for a very long time. It's managed to craft tons of bespoke songs from some of this century's top artists, licence a bunch more tracks beyond that, and enlist an excellent French musical duo (Justice, not Daft Punk) to create a soundtrack that doesn't feel like stereotypical videogame music—something which makes sense when you look at GQ's interview with the artist where they say Rockstar \"did not intend for the music to sound like videogame music. It was quite the opposite.\" It's no surprise, then, that Grand Theft Auto 6: The Album is the first videogame soundtrack to ever top the US Billboard chart . As of writing it's been at number one for two weeks, ending popstar Olivia Rodrigo's five-week streak and out-performing the assorted Christmas-related albums climbing up as the festive season approaches. (Image credit: Rockstar Games) It's essentially a package containing the who's-who of pop, hip-hop, and electronica over the last decade. Travis Scott, Dua Lipa, Don Toliver, Cardi B, Zara Larsson, and Lana Del Rey are just some of the names who've penned new tracks or dug up old demos to bring Leonida to life. It's genuinely mind-boggling to me seeing so many big names across two discs—and even more shocking to me to discover (via The Ankler ) that Rockstar seems to have only shelled out approximately $16 million for both its original stuff and the hundreds of other songs it licensed. I've spent around 150 hours in Leonida at this point, taking in its sights and its sounds. While I've been loving the radio—and the huge surge in popularity for Carly Rae Jepsen's 2015 song Run Away With Me—undeniably my favourite part of GTA 6's music has come from Justice's unconventional score. Despite, by their own admittance, being rookies in the videogame scoring scene (and their apparent distaste for the looping nature of game music as children) the sound the duo has curated feels so utterly perfect. From the thumping electronic beats that play during the big, heart-pounding mission that closes out Chapter 1; to the quieter, tense pulsing that plays while you're sneaking around a gang compound or back offices of a jewellery store; to the layered intensity that ramps up as your wanted level increases into a something that feels like a thrilling '80s cop chase. (Image credit: Rockstar Games) Several moments while playing I've had to take a quick break just because Justice has so excellently nailed the tension and anxiety that all this crime-committing is bound to be causing Jason and Lucia that it's actually stressing me out. But like, in a good way, you know? It's strange, because often when videogame music doesn't feel \"videogamey,\" I can usually pinpoint it as feeling more cinematic/theatrical instead. Yet, this doesn't feel like the kinda stuff I would regularly hear in a movie score either. It's in this strange limbo that feels wonderfully distinct but also carefully placed—right where it needs to be. Grand Theft Auto 6: Original Score has been out on streaming services and available to purchase for two days now. Do I think it's going to be topping the charts the same way as its star-studded sibling? No, but I really do believe it deserves its flowers for how meticulously crafted the whole thing is. Nailing the '80s vibe while elevating it with a modern flair isn't an easy thing to do, but Justice has put together one of the most impressive soundtracks of the year.",
+   "image": "https://cdn.mos.cms.futurecdn.net/tLSMqadpch44gnK34XX8MG-1920-80.jpg",
+   "ts": 1797186623.1046286,
+   "msg": 1609
+  },
+  "39154332ecfa": {
+   "url": "https://www.gamesradar.com/games/rpg/ex-bioware-legends-and-exodus-developers-want-to-fill-the-void-left-by-mass-effect-studio-closure-we-want-to-prove-ourselves/",
+   "source": "GamesRadar",
+   "title": "Ex-BioWare legends and Exodus developers want to fill the void left by Mass Effect studio closure",
+   "summary": "\"We don't feel pressure, it's more just an opportunity to fill a void that's now a bit bigger maybe because BioWare's gone,\" says Chad Robertson, Archetype GM",
+   "content": "<p><br></p> The industry is pretty much still in shock over the BioWare closure, and the developers making Exodus at Archetype Entertainment – some of whom are former BioWare Legends themselves – \"feel it like the rest of the community.\" I spoke to Chad Robertson, general manager of Archetype Entertainment, and narrative director Drew Karpyshyn in the lead-up to the Game Awards, where the studio dropped an epic trailer – and a playable demo – for its upcoming sci-fi RPG. \"We both worked at BioWare, so we always knew there were going to be some comparisons given our history and our legacy,\" explains Karpyshyn. \"We're not going to shy away from that, but we're also not going to rely on it. We want to prove ourselves, and that's part of what this demo is about.\" The Exodus demo, which is available now on PS5, Xbox Series X, and PC (via Steam and Epic Games Store), is a 90-120 minute slice of gameplay a few hours into the game. Although your save won't carry over into the final game, it does showcase some of the powerful choice-based narrative, one of the companions (Suliman Tenjin), and some of the incredible species you'll discover on your journey through the game. \"But it's really about making the type of game we love. We love these deep story RPG experiences set in an amazing sci-fi universe, and BioWare was one of the companies that made that type of game, there are other companies, and we want to be part of that. Obviously we still know a lot of people at BioWare, and it was such surprising news, and we feel it like the rest of the community. But we are focused on making an incredible experience with Exodus, and we really do believe that fans are going to just embrace it.\" The game is dropping in April next year, and it's well worth watching the new trailer that just dropped at the Game Awards. As a life-long Mass Effect fan, it's such an emotionally poignant trailer, while also teasing the impact of the game's core time dilation mechanic, that it immediately made me pine for what Mass Effect 5 could have been. (Image credit: Archetype Entertainment) \"Drew and I were fortunate enough to spend significant parts of our careers there at BioWare, and we're very proud and humbled to have been a part of that,\" says Robertson. \"For me personally, I don't feel extra pressure from [BioWare's closure], and I don't think the team does in general. We view it more as an opportunity – we love these kinds of games as gamers, and that's why we've made Exodus.\" \"So still being in a situation where we have the opportunity to fill that hole for gamers, and hopefully make something that resonates really strongly with them. Our long-term goal is that we'd love to be considered at the echelon of a BioWare, those top-tier developers, someday, with Exodus and the games we're making. But we also know we have to earn that, we have to earn it by making a great game, and we hope players love it.\" Exodus drops April 7, 2027 on PS5, Xbox Series X, and PC. My Christmas play list is just the 10 best BioWare games for a big ol' nostalgia hit",
+   "image": "https://cdn.mos.cms.futurecdn.net/pHeoMwx7ddYV3zPBRQ3eK4-1920-80.jpg",
+   "ts": 1797186624.6522624,
+   "msg": 1610
+  },
+  "5a8665546ad1": {
+   "url": "https://insider-gaming.com/simpsons-hit-and-run-gameplay-reveal-april-19-2027/",
+   "source": "Insider Gaming",
+   "title": "Simpsons: Hit & Run Gameplay Reveal Set for April 19, 2027",
+   "summary": "Activision will reveal The Simpsons: Hit & Run remaster gameplay on World Simpsons Day, April 19, 2027, ahead of its Summer 2027 launch. The post Simpsons: Hit & Run Gameplay Reveal Set for April 19, 2027 appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1797186626.299313,
+   "msg": 1611
   }
  },
- "updated_at": "2026-12-13T17:37:40Z"
+ "updated_at": "2026-12-13T18:34:21Z"
 }
