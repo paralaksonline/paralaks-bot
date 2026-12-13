@@ -1,8 +1,6 @@
 {
  "telegram_offset": 990434163,
  "seen": {
-  "cdf98c13b839": 1795954715.8600035,
-  "60b76622194b": 1795954720.021322,
   "72786cab15f9": 1795958886.507009,
   "90d53573a338": 1795958886.5070403,
   "8c8bdcd09a81": 1795962210.423626,
@@ -1922,18 +1920,12 @@
   "163b2b074b10": 1797157157.8094294,
   "9a820b2595bc": 1797162016.7803829,
   "e47fd690a81e": 1797162152.4016993,
-  "a3a1122f087f": 1797162154.267555
+  "a3a1122f087f": 1797162154.267555,
+  "77c411ba2a96": 1797165768.631907,
+  "6671027846a8": 1797165770.330365,
+  "b2d6ba6a55e3": 1797165771.9993973
  },
  "sent": [
-  {
-   "id": "60b76622194b",
-   "ts": 1795954720.593974,
-   "source": "Eurogamer",
-   "title": "YouTuber sued by MindsEye developer Build a Rocket Boy says he'll likely lose his home even if he wins",
-   "game": "MindsEye",
-   "event": "youtuber sued by mindseye developer build a rocket boy",
-   "msg": 733
-  },
   {
    "id": "90d53573a338",
    "ts": 1795958887.0054085,
@@ -9169,39 +9161,36 @@
    "game": "The Witcher 4",
    "event": "the witcher 4 reaches 1 million wishlists",
    "msg": 1592
+  },
+  {
+   "id": "77c411ba2a96",
+   "ts": 1797165769.1301,
+   "source": "Eurogamer",
+   "title": "Phasmophobia's final update of 2026 reworks 42 Edgefield Road and brings back Krampus",
+   "game": "Phasmophobia",
+   "event": "phasmophobia edgefield road rework krampus return",
+   "msg": 1593
+  },
+  {
+   "id": "6671027846a8",
+   "ts": 1797165770.7992728,
+   "source": "GamesRadar",
+   "title": "Red Dead Redemption 2 taught Rockstar to be \"really clear\" in GTA 6",
+   "game": "Grand Theft Auto VI",
+   "event": "rockstar rdr2 lessons gta 6 development",
+   "msg": 1594
+  },
+  {
+   "id": "b2d6ba6a55e3",
+   "ts": 1797165772.4700756,
+   "source": "PC Gamer",
+   "title": "EVE Online suffers data breach with player identities compromised, and the community worries this may put in-game spy networks at risk: 'someone could use this information to work out which characters are yours'",
+   "game": "EVE Online",
+   "event": "eve online data breach player identities compromised",
+   "msg": 1595
   }
  ],
  "pending": {
-  "5085c432135d": {
-   "url": "https://www.gamesradar.com/games/saudi-arabian-pif-reportedly-looking-to-merge-ea-with-its-own-savvy-games-group-following-usd55-billion-buyout/",
-   "source": "GamesRadar",
-   "title": "Saudi Arabian PIF reportedly looking to merge EA with own Savvy Games Group after $55 billion buyout",
-   "summary": "Just 1 month after supposedly eyeing Unity deal",
-   "content": "<p><br></p> With the $55 billion deal seeing EA go private under Saudi Arabia's Public Investment Fund, Silver Lake, and Jared Kushner's Affinity Partners well behind us now, the PIF is reportedly looking to merge the FIFA and Sims studio with Savvy Games Group. In case you're out of the loop, Savvy Games is actually the Saudi Arabian PIF's own company – a company founded some five years ago to oversee video game development, publishing, investment, and, yes, Esports. News of the PIF combining EA with Savvy Games comes from the Financial Times , which cites anonymous \"people familiar with the matter\" as a source. And, as per its report, the PIF is already nearing a closure on the deal to merge the two. This deal, should it happen, would apparently see EA's ownership transferred to the PIF's Savvy Games Group sometime in the coming weeks. The then-combined company would fall under the leadership of Andrew Wilson, current CEO of EA, who'd maintain his role. No financial decisions have gone ahead in regards to the deal, however, as the Financial Times notes its sources emphasized, and such merger requires official regulatory clearance. It's eye-catching news nonetheless, to say the least, especially as it comes just a month after reports of the PIF considering a Unity buyout (a potential deal that Silver Lake was also supposedly interested in, much like the initial $55 billion EA buyout itself). Talks on that end have seemingly cooled with nothing more recent springing into the limelight, but it's interesting regardless – particularly now with the possible Savvy Games deal underway. As for how this could affect EA, it's difficult to say. Various concerns hit the web when the PIF and its accompanying firms acquired the company, and these have only grown stronger with the publisher facing backlash following the closure of BioWare and cancellation of Mass Effect 5 this year. There's no telling what direction the company might take in the future – or whether the merger itself will go through at all. EA co-founder says \"the game that excites me the most right now is probably ChatGPT.\"",
-   "image": "https://cdn.mos.cms.futurecdn.net/TJJ57heUnzck2jmpPYq8Fj-1920-80.jpg",
-   "ts": 1796815759.4408355,
-   "msg": 1279
-  },
-  "ebe8f834683d": {
-   "url": "https://www.pcgamer.com/software/windows/you-thought-you-were-just-playing-solitaire-ex-microsoft-engineer-dave-plummer-explains-how-windows-games-werent-just-for-fun-but-had-real-purpose/",
-   "source": "PC Gamer",
-   "title": "'You thought you were just playing Solitaire': Ex-Microsoft engineer Dave Plummer explains how Windows games weren't just for fun but had real purpose",
-   "summary": "I don't know about you, but I want the full list.",
-   "content": "<p>Jacob got his hands on a gaming PC for the first time when he was about 12 years old. He swiftly realised the local PC repair store had ripped him off with his build and vowed never to let another soul build his rig again. With this vow, Jacob the hardware junkie was born. Since then, Jacob's led a double-life as part-hardware geek, part-philosophy nerd, first working as a Hardware Writer for PCGamesN in 2020, then working towards a PhD in Philosophy for a few years while freelancing on the side for sites such as TechRadar, Pocket-lint, and yours truly, PC Gamer. Eventually, he gave up the ruthless mercenary life to join the world's #1 PC Gaming site full-time. It's definitely not an ego thing, he assures us.</p> Odd fact: Every Windows game had a PURPOSE.You thought you were just playing solitaire, while actually we were teaching you drag-drop.You thought you were just marking mines, while actually we were teaching your mom how to right-click.You thought pinball was just for fun, but it was to show Scott McNealy that Windows was realtime. You thought you were sticking your coworkers with the Queen of Spades, but Hearts was really there to show off networking in Windows for Workgroups.You thought FreeCell was just another solitaire, but it shipped with Win32s to prove 32-bit apps could run on 16-bit Windows.And so on! The games weren't just filler, they had reasons to exist! December 8, 2026 Dave Plummer is a seemingly endless well of interesting and nostalgic Windows trivia. The ex-Microsoft engineer who is best known for making the original Task Manager and Pinball has revealed all kinds of Windows-related eyebrow-raisers in the past, so how about one more? Or, rather, a few more, because this one covers a bunch of old Windows games. According to Plummer, explaining on X , \"Every Windows game had a PURPOSE.\" He gives a few examples: \"You thought you were just playing Solitaire, while actually we were teaching you drag-drop. You thought you were just marking mines, while actually we were teaching your mom how to right-click. You thought pinball was just for fun, but it was to show Scott McNealy that Windows was real-time. You thought you were sticking your coworkers with the Queen of Spades, but Hearts was really there to show off networking in Windows for Workgroups. You thought FreeCell was just another solitaire, but it shipped with Win32s to prove 32-bit apps could run on 16-bit Windows.\" Some of this might seem silly to us, today, such as the thought of having to learn to drag-drop or right-click. But if you think about it, before people were used to using home computers, it wouldn't have been obvious that you could hold click to drag things or that right-clicking could be useful. The other ones are even less obvious, of course, and much cooler to my eyes and ears. It makes sense, though—making a simple but fun game to demonstrate some new Windows capabilities. And once the game is made, why remove them from the OS? It seems there are more examples, too, as Plummer says, \"And so on!\" I don't know about you, but I'd be very interested in hearing a full list. Just how much else of old Windows versions was there only to demo different tech?",
-   "image": "https://cdn.mos.cms.futurecdn.net/jTBLUxf7yTcezSALaCPxBa-1920-80.jpg",
-   "ts": 1796815761.2249863,
-   "msg": 1280
-  },
-  "f72526a0a8a1": {
-   "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-makes-one-of-its-new-systems-actually-worthwhile-in-its-latest-hotfix/",
-   "source": "PC Gamer",
-   "title": "WoW: Forever makes one of its new systems actually worthwhile in its latest hotfix",
-   "summary": "Simple commerce.",
-   "content": "<p><br></p> One of the only real disappointments I've had with World of Warcraft: Forever is in its Azeroth Commerce Authority system—designed to go hand-in-hand with its revamped professions, this was a reputation grind that gave players access to new recipes while levelling up. I wrote about it in my column last weekend and everything. The problem was the rep grind itself—it was only achievable through writs, which would send you at low levels to far-flung locations in the world—sometimes requiring expensive items, too. And then there were the recipes themselves, which often required way too much gold in terms of crafting materials. Turns out that complaint was well-timed, as Blizzard's gone ahead and fixed several of my problems with the whole ordeal in its latest hotfix : \"The crafting cost of many recipes from reputations have been significantly reduced, the reputation gains they provide have been increased, and their required level has been increased to match the required level of each tier of profession skill.\" The main boost comes from two quests, \"You're Hired!\" and \"Special Deliveries.\" The first quest gives you 3,000 rep for turning in three waylaid crates, while Special Deliveries asks you to fulfil three craftsman's writs for 4,000 reputation. That's enough to get you from neutral to most of the way through friendly—which, alongside the 2,000 rep you get from your first crate hand-in, will start you off at Honored after doing all of the one-time quests. This means you can then buy Forged Delivery Receipts to grind out the rest of the reputation with Merchant's Favor and further crates, if you'd like. What's more, the rep reward from writs has been improved, the amount of gold you get for delivering them has increased and—most importantly—the actual recipes themselves are now obtainable. In the aforementioned column piece, I used the Netherpearl Cuffs, which required around 18.6 gold to make from scratch for a pair of level 45 bracers. The reagent cost has been very nearly cut in half. The hotfix continues: \"The primary goal with the changes above is to alleviate the high barrier of entry that disproportionately affects recipes at higher tiers of crafting, in addition to making the system more intuitive and approachable. \"As before, you can choose to use Forged Delivery Receipts and Forger’s Quills to your advantage, but you may find completion of Craftsman’s Writs alongside these new quests to be a more lucrative path towards your goals. We recognize that an undesired consequence of these changes is the difficulty in seeing at-a-glance whether any given writ has already been completed. We’re investigating ways to surface this information in a future update.\" All in all, a big thumbs-up from me. This was an overdue fix to the system and should make it work a lot more as-intended: A rewarding, lucrative side-system you can engage in while levelling up. The hotfix also includes fixes to pet health for warlocks and hunters, who were disproportionately affected by the stamina changes last week . Best MMOs : Most massive Best strategy games : Number crunching Best open world games : Unlimited exploration Best survival games : Live craft love Best horror games : Fight or flight",
-   "image": "https://cdn.mos.cms.futurecdn.net/X3sGbSyKzBsWnDpLiW576C-1920-80.png",
-   "ts": 1796821133.3682806,
-   "msg": 1281
-  },
   "7760945d9f99": {
    "url": "https://www.eurogamer.net/grand-theft-auto-6-samsung-tvs-xbox-cloud-gaming",
    "source": "Eurogamer",
@@ -12171,7 +12160,37 @@
    "image": "https://assetsio.gnwcdn.com/the-witcher-4-lady-gaga-1183862562.jpg?width=690&quality=85&format=jpg&auto=webp",
    "ts": 1797162154.8912268,
    "msg": 1592
+  },
+  "77c411ba2a96": {
+   "url": "https://www.eurogamer.net/phasmophobia-42-edgefield-road-rework-winters-jest-2026",
+   "source": "Eurogamer",
+   "title": "Phasmophobia's final update of 2026 reworks 42 Edgefield Road and brings back Krampus",
+   "summary": "Phasmophobia 's final update of 2026 is out now, giving 42 Edgefield Road a makeover, overhauling how Player Characters look, and bringing Krampus back for the game's annual festive event, Winter's Jest. Read more",
+   "content": "",
+   "image": "https://assetsio.gnwcdn.com/download_INfCDDN.jpeg?width=690&quality=85&format=jpg&auto=webp",
+   "ts": 1797165769.1301062,
+   "msg": 1593
+  },
+  "6671027846a8": {
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/red-dead-redemption-2s-overproduced-random-encounters-taught-rockstar-that-everything-has-to-rise-to-a-certain-level-in-gta-6/",
+   "source": "GamesRadar",
+   "title": "Red Dead Redemption 2 taught Rockstar to be \"really clear\" in GTA 6",
+   "summary": "\"At that level of fidelity, it was jarring.\"",
+   "content": "<p>Kaan freelances for various websites including Rock Paper Shotgun, Eurogamer, and this one, Gamesradar. He particularly enjoys writing about spooky indies, throwback RPGs, and anything that's vaguely silly. Also has an English Literature and Film Studies degree that he'll soon forget.</p> Red Dead Redemption 2 was and still is a stunningly beautiful game, but developers at Rockstar Games had one nitpick with the open-world epic: random encounters were so detailed, they were almost \"jarring\" next to the game's regular pedestrians. So, for GTA 6 , the studio knew everything had to \"rise to a certain level.\" \"Even on Red Dead 2, it started to become apparent that, as we started to put in that game's version of random events, they are fine but they felt overproduced and of a higher quality than just the general NPC systems,\" Rockstar North studio head Rob Nelson says in a chat with GamesRadar+. \"And at that level of fidelity, it was jarring.\" Nelson explains that random encounters were often entirely mo-capped, so two drunk guys spontaneously having a punch up in front of a bar would look oddly high-quality against all the other NPCs walking past. \"They stuck out quite badly because there's this beautiful, intricate mo-cap performance over here, fine, but then there's this fairly simple pedestrian over here with fairly simple behaviors.\" Rockstar's solution came in two parts - pull back on some of those intricately animated encounters, but also raise the bar on every single NPC in GTA 6's open world to effectively close that gap. \"You have to actually have to simplify that crazy intricate mo-cap scrap, it can't feel so much more detailed than when I get in a fight with an NPC, because they are gameplay animations. And then you have to raise the level of the NPCs, their behaviours, and their animations, and then hopefully by doing that you can kind of level out the content and get the thing to feel like it has some consistency,\" Nelson adds. \"So that's been our goal for a while now, since GTA 5 and really on Red Dead 2. We talk about 'lifting the floor' during development, and that's the idea that everything has to rise to a certain level. So that's a big challenge, and it takes a long time to get all of those systems working in a way that feels consistent.\" If Red Dead Redemption 3 really is next for Rockstar after GTA 6, a former Grand Theft Auto lead \"would be surprised\"",
+   "image": "https://cdn.mos.cms.futurecdn.net/2vDiAZxqVvWPPTJHqgEk6U-1920-80.jpg",
+   "ts": 1797165770.7992773,
+   "msg": 1594
+  },
+  "b2d6ba6a55e3": {
+   "url": "https://www.pcgamer.com/games/mmo/eve-online-suffers-data-breach-with-player-identities-compromised-and-the-community-worries-this-may-put-in-game-spy-networks-at-risk-someone-could-use-this-information-to-work-out-which-characters-are-yours/",
+   "source": "PC Gamer",
+   "title": "EVE Online suffers data breach with player identities compromised, and the community worries this may put in-game spy networks at risk: 'someone could use this information to work out which characters are yours'",
+   "summary": "Passwords and payment information remain secure, according to developer Fenris Creations.",
+   "content": "<p>Rick has been fascinated by PC gaming since he was seven years old, when he used to sneak into his dad's home office for covert sessions of Doom. He grew up on a diet of similarly unsuitable games, with favourites including Quake, Thief, Half-Life and Deus Ex. Between 2013 and 2022, Rick was games editor of Custom PC magazine and associated website <a href=\"http://bit-tech.net/\" target=\"_blank\">bit-tech.net</a>. But he's always kept one foot in freelance games journalism, writing for publications like Edge, Eurogamer, the Guardian and, naturally, PC Gamer. While he'll play anything that can be controlled with a keyboard and mouse, he has a particular passion for first-person shooters and immersive sims.</p> Fenris Creations, developer of EVE Online , has revealed it has suffered a data breach earlier this month, one which may allow those with the data to link players to their identities within the long-running space MMO. \"On Saturday 5 December, a third party obtained an internal credential for our login service from one of our websites and used it to collect account information at scale,\" Fenris Creations (formerly CCP Games) wrote on its website on Friday . \"We identified the incident on Wednesday 9 December, and our teams closed the vulnerability and replaced the credential across our systems that same day.\" According to Fenris Creations, the breach affected account usernames and character names for \"most accounts\", as well as the full names and date of birth given for \"some accounts\"—primarily accounts created before June 2019. The company says that passwords, payment information, and access to characters and other in-game assets were not affected. Fenris cautions players to be watchful for potential phishing scams, but there's another potential problem here, one more specific to EVE Online. Within the MMO's distinctive ecosystem of war, politics and trade, players often have multiple characters running at any one time. These characters may operate in opposing factions, or act as spies for rival corporations. Fenris notes that \"because this information was taken together, it links characters to each other and to the account and email address they belong to. For some accounts, it also links them to the real name of the person behind them.\" Consequently, this means that \"someone could use this information to work out which characters are yours by connecting them through your email address.\" (Image credit: CCP Games) Consequently, the community is concerned that this information could compromise whole networks of in-game espionage and duplicity: \"People do have years invested in this game. Hidden identities, specialised alts, neutral alts, spy alts, content alts … you can just add ways and ways people used alts,\" writes Reddit user GruuMasterofMinions . \"All those alts that people invested years of time in will be burned instantly.\" In a separate Reddit thread , user GrassWaterDirtHorse responds to a similar concern by point out that \"A lot of expert spies will intentionally use false names and DOBs, as well as creating fresh emails, which is standard operating procedure afaik.\" But they nonetheless concede that it is \"entirely possible\" the data could be used to reveal in-game spies. In its post detailing the breach, Fenris Creations urges players to take the usual precautions, such as switching on two-factor authentication and changing their EVE passwords if they use them for any other logins. But it also cautions players to \"be careful with anyone who uses your character names or real name to seem trustworthy,\" as \"knowing who you are doesn't mean someone is from Fenris Creations, or that they know you.\" I have contacted Fenris Creations for further information regarding the breach and will update this story if I receive a response. For now, there is no sign that the data has been released publicly, and Fenris says that it has closed the vulnerability, added further protections and blocked the accounts and network addre",
+   "image": "https://cdn.mos.cms.futurecdn.net/NRnZEzkyvdXudjAyoY9aXY-1920-80.jpg",
+   "ts": 1797165772.4700816,
+   "msg": 1595
   }
  },
- "updated_at": "2026-12-13T11:46:31Z"
+ "updated_at": "2026-12-13T12:46:48Z"
 }
