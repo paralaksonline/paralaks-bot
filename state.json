@@ -1,7 +1,6 @@
 {
  "telegram_offset": 990434163,
  "seen": {
-  "a9901f02d278": 1795989836.4464028,
   "b4ec57bac0fb": 1795995310.8811994,
   "79a55ed990be": 1795995310.8811994,
   "9cdc835261c2": 1795995315.343183,
@@ -1947,7 +1946,10 @@
   "6ccdeb5d2c74": 1797198192.0089707,
   "9bed88537159": 1797198193.8570108,
   "9084e09118ad": 1797198195.716747,
-  "69f90f5d3392": 1797198195.7169192
+  "69f90f5d3392": 1797198195.7169192,
+  "0d4621c746b2": 1797202027.5939417,
+  "959b44d7dc57": 1797202029.4526963,
+  "47f44cfc253e": 1797202031.1320007
  },
  "sent": [
   {
@@ -9320,39 +9322,36 @@
    "game": "",
    "event": "gta 6 launch boosts player counts for old rockstar games",
    "msg": 1622
+  },
+  {
+   "id": "0d4621c746b2",
+   "ts": 1797202028.252571,
+   "source": "Insider Gaming",
+   "title": "Escape from Tarkov Down ‘Indefinitely’ As Battlestate Prepares Compensation",
+   "game": "Escape from Tarkov",
+   "event": "escape from tarkov server outage compensation",
+   "msg": 1623
+  },
+  {
+   "id": "959b44d7dc57",
+   "ts": 1797202029.931885,
+   "source": "Polygon",
+   "title": "Fortnite Officially Teams Up With Avengers: Doomsday for Exclusive Trailer",
+   "game": "Fortnite",
+   "event": "fortnite avengers doomsday crossover trailer revealed",
+   "msg": 1624
+  },
+  {
+   "id": "47f44cfc253e",
+   "ts": 1797202032.1989365,
+   "source": "Insider Gaming",
+   "title": "Tarkov’s Esports Fans Pen Open Letter to Battlestate Games Amid Arena Silence",
+   "game": "Escape from Tarkov: Arena",
+   "event": "tarkov arena esports fans write open letter",
+   "msg": 1625
   }
  ],
  "pending": {
-  "ca63f6ca55f4": {
-   "url": "https://www.videogameschronicle.com/news/playstations-game-of-the-year-winner-is-coming-to-playstation-plus/",
-   "source": "VGC",
-   "title": "PlayStation’s Game of the Year winner is coming to PlayStation Plus",
-   "summary": "Astro Bot joins PS Plus in time for Christmas",
-   "content": "Astro Bot joins PS Plus in time for Christmas… Source",
-   "image": "https://www.videogameschronicle.com/files/2024/10/Astro-Bot-5.jpg",
-   "ts": 1796834039.3737378,
-   "msg": 1309
-  },
-  "14b1650cdde9": {
-   "url": "https://www.polygon.com/twin-peaks-game-announced/",
-   "source": "Polygon",
-   "title": "Twin Peaks Is Finally Getting an Official Video Game",
-   "summary": "David Lynch's Twin Peaks is getting a game adaptation from Observer Interactive and PM Studios.",
-   "content": "After leaks and speculation, the rumored Twin Peaks video game spinoff is real . The U.K. studio Observer Interactive, PM Studios, and Paramount Games Studio have teamed up with the David Lynch estate for a Twin Peaks video game.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/2322026/twin-peaks.0.jpg",
-   "ts": 1796839220.0931137,
-   "msg": 1310
-  },
-  "e035f8cf46a2": {
-   "url": "https://www.polygon.com/bad-magpie-day-devs-2026-free-demo/",
-   "source": "Polygon",
-   "title": "Untitled Goose Game Meets Zelda in a New Open-World Adventure With a Completely Free Demo",
-   "summary": "Bad Magpie shows off charming Metroid-inspired bird mischief at Game Awards 2026 Day of the Devs",
-   "content": "Ahead of the Game Awards , Day of the Devs returned for a winter edition to show off several upcoming indie games worth putting on your radar. Before Geoff Keighley's big show reveals updates on The Witcher 4, Resident Evil Veronica , and more, why not turn your attention to something a little more unique? One standout title from the show was Bad Magpie , an open-world puzzle game that looks a lot like what would happen if you combined Untitled Goose Game with Metroid or even The Legend of Zelda .",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/02_starhub.png",
-   "ts": 1796839235.6797504,
-   "msg": 1311
-  },
   "fa15ff3be660": {
    "url": "https://www.gematsu.com/2026/12/machinarium-2-launches-in-2027",
    "source": "Gematsu",
@@ -12322,7 +12321,37 @@
    "image": null,
    "ts": 1797198196.3829615,
    "msg": 1622
+  },
+  "0d4621c746b2": {
+   "url": "https://insider-gaming.com/tarkov-down-indefinitely-as-maintenance-battlestate/",
+   "source": "Insider Gaming",
+   "title": "Escape from Tarkov Down ‘Indefinitely’ As Battlestate Prepares Compensation",
+   "summary": "Battlestate Games is having maintenance issues with Escape from Tarkov, and the game is offline indefinitely. The post Escape from Tarkov Down ‘Indefinitely’ As Battlestate Prepares Compensation appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1797202028.252576,
+   "msg": 1623
+  },
+  "959b44d7dc57": {
+   "url": "https://www.polygon.com/fortnite-avengers-doomsday-trailer/",
+   "source": "Polygon",
+   "title": "Fortnite Officially Teams Up With Avengers: Doomsday for Exclusive Trailer",
+   "summary": "Fortnite reveals exclusive sneak peek at Avengers: Doomsday ahead of new in-game crossover event with Marvel.",
+   "content": "Epic Games and Marvel have worked together many times over the years in Fortnite . It all started with the Infinity Gauntlet limited-time mode back in Chapter 1 Season 4. A player would pick up the Infinity Gauntlet and become Thanos, an overpowered beast that became everyone's target. Since then, there have been dozens of crossover events and cosmetic collabs.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/magneto-doomsday.jpg",
+   "ts": 1797202029.931889,
+   "msg": 1624
+  },
+  "47f44cfc253e": {
+   "url": "https://insider-gaming.com/tarkov-arena-esports-open-letter-battlestate-games/",
+   "source": "Insider Gaming",
+   "title": "Tarkov’s Esports Fans Pen Open Letter to Battlestate Games Amid Arena Silence",
+   "summary": "Walker, a representative of the Tarkov Arena esports community, has penned a disappointed open letter to Battlestate Games. The post Tarkov’s Esports Fans Pen Open Letter to Battlestate Games Amid Arena Silence appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1797202032.1989403,
+   "msg": 1625
   }
  },
- "updated_at": "2026-12-13T21:47:13Z"
+ "updated_at": "2026-12-13T22:51:08Z"
 }
