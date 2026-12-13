@@ -1,7 +1,6 @@
 {
  "telegram_offset": 990434163,
  "seen": {
-  "592657a9d226": 1795941772.134861,
   "41a39300f30c": 1795945113.2106893,
   "5da13810a001": 1795948515.4293745,
   "9fe8d42ded48": 1795951664.4211917,
@@ -1918,7 +1917,8 @@
   "57f96cd03753": 1797119698.1114678,
   "ad3abf91a542": 1797124707.3948934,
   "64bd5b27cae2": 1797131225.3044505,
-  "538819ee09af": 1797137787.2459648
+  "538819ee09af": 1797137787.2459648,
+  "f4aacc084963": 1797152087.8844972
  },
  "sent": [
   {
@@ -9129,19 +9129,18 @@
    "game": "",
    "event": "sega surveys players on dormant franchises",
    "msg": 1588
+  },
+  {
+   "id": "f4aacc084963",
+   "ts": 1797152088.472424,
+   "source": "Insider Gaming",
+   "title": "Team Falcons PUBG: “We’re limit testing a bit more and not being scared of making mistakes”",
+   "game": "PUBG: Battlegrounds",
+   "event": "team falcons pubg global championship interview",
+   "msg": 1589
   }
  ],
  "pending": {
-  "b5a04e64b10c": {
-   "url": "https://insider-gaming.com/exclusive-injustice-3-story-synopsis-reveals-first-game-details/",
-   "source": "Insider Gaming",
-   "title": "EXCLUSIVE: Injustice 3 Story Synopsis Reveals First Game Details",
-   "summary": "Alongside the first Injustice 3 screenshots, we have the first details on the game's story and the direction the new sequel is headed. The post EXCLUSIVE: Injustice 3 Story Synopsis Reveals First Game Details appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1796815714.0041666,
-   "msg": 1275
-  },
   "5a1f9d4ea3af": {
    "url": "https://www.eurogamer.net/nintendo-switch-2-ndsr-tech-revealed-games-list",
    "source": "Eurogamer",
@@ -12131,7 +12130,17 @@
    "image": "https://cdn.mos.cms.futurecdn.net/tGP4ss3Zs7bmR9BVfRDa73-1920-80.jpg",
    "ts": 1797137787.5872178,
    "msg": 1588
+  },
+  "f4aacc084963": {
+   "url": "https://insider-gaming.com/team-falcons-pubg-global-championship-interview/",
+   "source": "Insider Gaming",
+   "title": "Team Falcons PUBG: “We’re limit testing a bit more and not being scared of making mistakes”",
+   "summary": "Insider Gaming spoke to Team Falcons at the PUBG Global Championship 2026, where the North American roster secured a 71 points Day 2. The post Team Falcons PUBG: “We’re limit testing a bit more and not being scared of making mistakes” appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1797152088.472429,
+   "msg": 1589
   }
  },
- "updated_at": "2026-12-13T07:00:30Z"
+ "updated_at": "2026-12-13T08:58:44Z"
 }
