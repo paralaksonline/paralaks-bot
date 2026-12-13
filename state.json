@@ -1,7 +1,6 @@
 {
  "telegram_offset": 990434163,
  "seen": {
-  "41a39300f30c": 1795945113.2106893,
   "5da13810a001": 1795948515.4293745,
   "9fe8d42ded48": 1795951664.4211917,
   "cdf98c13b839": 1795954715.8600035,
@@ -1918,7 +1917,11 @@
   "ad3abf91a542": 1797124707.3948934,
   "64bd5b27cae2": 1797131225.3044505,
   "538819ee09af": 1797137787.2459648,
-  "f4aacc084963": 1797152087.8844972
+  "f4aacc084963": 1797152087.8844972,
+  "d460a639ee27": 1797157066.9061735,
+  "d92e7b52f5a6": 1797157066.9061735,
+  "926a483b074d": 1797157156.108826,
+  "163b2b074b10": 1797157157.8094294
  },
  "sent": [
   {
@@ -9138,19 +9141,18 @@
    "game": "PUBG: Battlegrounds",
    "event": "team falcons pubg global championship interview",
    "msg": 1589
+  },
+  {
+   "id": "926a483b074d",
+   "ts": 1797157156.6092865,
+   "source": "Insider Gaming",
+   "title": "GodLike PUBG Interview: “We will keep surprising you guys”",
+   "game": "PUBG: Battlegrounds",
+   "event": "godlike esports pubg pgc interview",
+   "msg": 1590
   }
  ],
  "pending": {
-  "5a1f9d4ea3af": {
-   "url": "https://www.eurogamer.net/nintendo-switch-2-ndsr-tech-revealed-games-list",
-   "source": "Eurogamer",
-   "title": "New report seemingly reveals Nintendo has been using \"NDSR\" on the Switch 2, upscaling tech similar to PlayStation 5's remarkable \"PSSR\"",
-   "summary": "It looks like the Nintendo Switch 2 has been using some dedicated upscaling tech to make the games you play look and feel better. According to a new report from software developer and Nintendo dataminer 'OatmealDome', the as-yet-unannounced tech is a \"neural network-based spatial upscaler\" that has been purpose-built for Switch 2, and is part of the reason games like The Legend of Zelda: Ocarina of Time remake and Donkey Kong Bananza look and perform so well. Read more",
-   "content": "",
-   "image": "https://assetsio.gnwcdn.com/Sheik-ocarina-switch-2.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "ts": 1796815715.7367268,
-   "msg": 1276
-  },
   "d40f59bc3aaa": {
    "url": "https://insider-gaming.com/build-a-rocket-boy-creditors/",
    "source": "Insider Gaming",
@@ -12140,7 +12142,17 @@
    "image": null,
    "ts": 1797152088.472429,
    "msg": 1589
+  },
+  "926a483b074d": {
+   "url": "https://insider-gaming.com/godlike-pubg-global-championship-interview/",
+   "source": "Insider Gaming",
+   "title": "GodLike PUBG Interview: “We will keep surprising you guys”",
+   "summary": "Insider Gaming spoke to GodLike about their journey at PGC and how it feels to now be the faces of Brazilian PUBG. The post GodLike PUBG Interview: “We will keep surprising you guys” appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1797157156.609294,
+   "msg": 1590
   }
  },
- "updated_at": "2026-12-13T08:58:44Z"
+ "updated_at": "2026-12-13T10:23:12Z"
 }
