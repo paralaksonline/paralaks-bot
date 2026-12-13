@@ -1,10 +1,6 @@
 {
  "telegram_offset": 990434163,
  "seen": {
-  "f786937c3b5a": 1795916852.3625948,
-  "ad2e6165f8d5": 1795916858.7040148,
-  "55cc4ffaf4f9": 1795916860.2295554,
-  "993c4afb23b5": 1795920065.9120765,
   "b7d68a2610af": 1795923685.644459,
   "e398065808e4": 1795931035.0387735,
   "f8a8c837e700": 1795931114.2473314,
@@ -1923,18 +1919,10 @@
   "48645c6cc0b1": 1797119693.6586142,
   "33ee71fe632b": 1797119698.1114333,
   "57f96cd03753": 1797119698.1114678,
-  "ad3abf91a542": 1797124707.3948934
+  "ad3abf91a542": 1797124707.3948934,
+  "64bd5b27cae2": 1797131225.3044505
  },
  "sent": [
-  {
-   "id": "ad2e6165f8d5",
-   "ts": 1795916859.0294383,
-   "source": "Polygon",
-   "title": "Balatro Meets Burnout in Steam's Latest 'Overwhelmingly Positive' Sleeper Hit",
-   "game": "Driving Rogue",
-   "event": "driving rogue becomes steam sleeper hit",
-   "msg": 732
-  },
   {
    "id": "60b76622194b",
    "ts": 1795954720.593974,
@@ -9125,19 +9113,18 @@
    "game": "Grand Theft Auto VI",
    "event": "gta 6 boat chases controls feedback",
    "msg": 1586
+  },
+  {
+   "id": "64bd5b27cae2",
+   "ts": 1797131225.762836,
+   "source": "PC Gamer",
+   "title": "The Witcher 4's narrative director says, 'The books are our Bible'",
+   "game": "The Witcher 4",
+   "event": "the witcher 4 narrative director books bible",
+   "msg": 1587
   }
  ],
  "pending": {
-  "e9d274c94acd": {
-   "url": "https://www.polygon.com/the-witcher-4-xbox-store-listing/",
-   "source": "Polygon",
-   "title": "The Witcher 4 Appears on Storefronts, Teasing a Big The Game Awards Announcement",
-   "summary": "Microsoft briefly added The Witcher 4 to the Xbox Store, likely by mistake, hyping up fans for The Game Awards.",
-   "content": "It has been over a decade since the launch of The Witcher 3 . Although developer CD Projekt Red has done a great job of keeping fans busy since then — with expansion packs and a full-blown remaster — some players are ready to move on to the next entry in the series, The Witcher 4 .",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/the-witcher-4-ciri.jpg",
-   "ts": 1796815710.2876294,
-   "msg": 1273
-  },
   "ff4c156e7f95": {
    "url": "https://www.polygon.com/bafta-2027-game-awards-finalists/",
    "source": "Polygon",
@@ -12127,7 +12114,17 @@
    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta-6-boat-chase.jpg",
    "ts": 1797116179.3935654,
    "msg": 1586
+  },
+  "64bd5b27cae2": {
+   "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4s-narrative-director-says-the-books-are-our-bible/",
+   "source": "PC Gamer",
+   "title": "The Witcher 4's narrative director says, 'The books are our Bible'",
+   "summary": "Thou shalt not.",
+   "content": "<p>Jody's first computer was a Commodore 64, so he remembers having to use a code wheel to play Pool of Radiance. A former music journalist who interviewed everyone from Giorgio Moroder to Trent Reznor, Jody also co-hosted Australia's first radio show about videogames, <a href=\"https://zedgamesau.net/tag/jody-macgregor\" target=\"_blank\">Zed Games</a>. He's written for <a href=\"https://www.rockpapershotgun.com/authors/jody-macgregor\" target=\"_blank\">Rock Paper Shotgun</a>, The Big Issue, <a href=\"https://www.gamesradar.com/author/jody-macgregor/\" target=\"_blank\">GamesRadar</a>, <a href=\"http://www.zam.com/author/jody-macgregor\" target=\"_blank\">Zam</a>, <a href=\"https://web.archive.org/web/20170606042647/http://www.glixel.com/contributor/jody-macgregor\" target=\"_blank\">Glixel</a>, <a href=\"https://fiveoutoftenmagazine.com/downloads/issue-16-identity/\" target=\"_blank\">Five Out of Ten Magazine</a>, and <a href=\"https://web.archive.org/web/20171009125722/https://www.playboy.com/authors/jody-macgregor\" target=\"_blank\">Playboy.com</a>, whose cheques with the bunny logo made for fun conversations at the bank. Jody's first article for PC Gamer was about the <a href=\"https://www.pcgamer.com/the-audio-of-alien-isolation/\">audio of Alien Isolation</a>, published in 2015, and since then he's written about <a href=\"https://www.pcgamer.com/why-silent-hill-belongs-on-pc/\">why Silent Hill belongs on PC</a>, <a href=\"https://www.pcgamer.com/10-years-on-recettear-an-item-shops-tale-is-still-the-best-fantasy-shopkeeper-tycoon-game/\">why Recettear: An Item Shop's Tale is the best fantasy shopkeeper tycoon game</a>, and <a href=\"https://www.pcgamer.com/there-is-so-so-much-weird-shit-in-lost-ark/\">how weird Lost Ark can get</a>. Jody edited PC Gamer Indie from 2017 to 2018, and he eventually lived up to his promise to play every Warhammer videogame.</p> CD Projekt's first Witcher game felt like it was made with the understanding a sizable chunk of the audience wouldn't be familiar with the books it was based on, or even know they existed. But by the time The Witcher 3 rolled around, book characters like Ciri and Yennefer had become central and the plot was built directly on events from Andrzej Sapkowski's novels. Our US editor-in-chief Tyler Wilde got to speak to some of the people behind The Witcher 4 at The Game Awards, and he asked whether the new game would be moving outside the territory of the books, or whether it was still drawing from the them. \"The books are our Bible,\" said narrative director Philipp Weber. \"We're doing it like the first three Witcher games, where everything that happened in the books is canon to our games. As an example, King Tankred , that you saw in the trailer played by Matthew Lewis, he is a character from the books as an example. So there are still many things that we draw from these books that inspire us. You know, we always want to do justice to Andrzej Sapkowski's work, and we want to continue that with The Witcher 4 as well.\" Ciara Berkeley, who plays Ciri in The Witcher 4, said she hadn't read the books before being cast. \"I knew of the game, but that was about it, to be honest. It's been such a treat reading the books. I was going in there, being like, right, this is my research. It's so great to have such extensive research to draw on already, but it ended up just being so much fun, and I enjoyed every minute of it.\" Ciri was played by Jo Wyatt in The Witcher 3, and by Freya Allan in the Netflix show, and while those portrayals informed hers, Berkeley said the books were her central text. \"I had watched a bit of the show after I was cast,\" she said, \"but I was thinking, to respect another actor's interpretation of it, and to also respect everything that CDPR had offered already in terms of the brilliant writing and the brilliant character development, I was trying to keep it to what's on the page and what I can see. I was mostly drawing inspiration from the books because at the end of the day that's what we're ",
+   "image": "https://cdn.mos.cms.futurecdn.net/i4bJsyGY7yuSfNnvpyTxQj-1920-80.jpg",
+   "ts": 1797131225.7628481,
+   "msg": 1587
   }
  },
- "updated_at": "2026-12-13T01:22:21Z"
+ "updated_at": "2026-12-13T03:11:02Z"
 }
