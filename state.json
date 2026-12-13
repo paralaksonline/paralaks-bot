@@ -1,8 +1,6 @@
 {
  "telegram_offset": 990434163,
  "seen": {
-  "88c40af10549": 1795983757.8489587,
-  "0a51fc1c1d80": 1795983757.8489892,
   "8530704295b5": 1795986614.9825888,
   "17d4caff94d4": 1795986666.266758,
   "05c166aef39a": 1795986667.8497465,
@@ -1947,15 +1945,6 @@
   "bd9106dfa6b4": 1797191297.8521256
  },
  "sent": [
-  {
-   "id": "0a51fc1c1d80",
-   "ts": 1795983758.421404,
-   "source": "IGN",
-   "title": "Todd Howard Promises The Elder Scrolls 6: Sentinel Progress Is Moving 'at a Really Good Clip,' Says Bethesda Is Where It 'Planned to Be'",
-   "game": "The Elder Scrolls VI",
-   "event": "todd howard elder scrolls 6 development progress update",
-   "msg": 746
-  },
   {
    "id": "17d4caff94d4",
    "ts": 1795986666.649663,
@@ -12312,5 +12301,5 @@
    "msg": 1618
   }
  },
- "updated_at": "2026-12-13T19:52:14Z"
+ "updated_at": "2026-12-13T20:40:28Z"
 }
