@@ -1,9 +1,6 @@
 {
  "telegram_offset": 990434163,
  "seen": {
-  "8530704295b5": 1795986614.9825888,
-  "17d4caff94d4": 1795986666.266758,
-  "05c166aef39a": 1795986667.8497465,
   "a9901f02d278": 1795989836.4464028,
   "b4ec57bac0fb": 1795995310.8811994,
   "79a55ed990be": 1795995310.8811994,
@@ -1942,27 +1939,17 @@
   "6d1130a22b06": 1797191292.776562,
   "4a30db196b17": 1797191294.484589,
   "e79eae84ade9": 1797191296.1648107,
-  "bd9106dfa6b4": 1797191297.8521256
+  "bd9106dfa6b4": 1797191297.8521256,
+  "e35d7f7ad1da": 1797198173.7189527,
+  "d46e8505fc3c": 1797198189.5410006,
+  "a28215392bc2": 1797198189.541029,
+  "64ebf6718de0": 1797198192.0088913,
+  "6ccdeb5d2c74": 1797198192.0089707,
+  "9bed88537159": 1797198193.8570108,
+  "9084e09118ad": 1797198195.716747,
+  "69f90f5d3392": 1797198195.7169192
  },
  "sent": [
-  {
-   "id": "17d4caff94d4",
-   "ts": 1795986666.649663,
-   "source": "IGN",
-   "title": "Get 9 Destiny 2 Expansions and DLC Packs for Just $17 in Humble’s Latest Black Friday Bundle",
-   "game": "Destiny 2",
-   "event": "destiny 2 humble bundle discount offer",
-   "msg": 747
-  },
-  {
-   "id": "05c166aef39a",
-   "ts": 1795986668.2056663,
-   "source": "IGN",
-   "title": "Red Dead Redemption 2 Reaches New Steam Player Peak as Rockstar Fans Await GTA 6 PC Port",
-   "game": "Red Dead Redemption 2",
-   "event": "red dead redemption 2 steam player count record",
-   "msg": 748
-  },
   {
    "id": "9cdc835261c2",
    "ts": 1795995315.8950202,
@@ -9297,49 +9284,45 @@
    "game": "Counter-Strike 2",
    "event": "furia fallen win pgl major singapore 2026 championship",
    "msg": 1618
+  },
+  {
+   "id": "a28215392bc2",
+   "ts": 1797198190.808763,
+   "source": "Insider Gaming",
+   "title": "Rocket League Hall of Fame Adds Kaydop, Turbopolsa, and jstn.",
+   "game": "Rocket League",
+   "event": "rocket league hall of fame inductees",
+   "msg": 1619
+  },
+  {
+   "id": "6ccdeb5d2c74",
+   "ts": 1797198192.6568859,
+   "source": "Insider Gaming",
+   "title": "Get a Free VALORANT Gun Buddy For Watching Valkyrae’s Tournament",
+   "game": "VALORANT",
+   "event": "valorant free gun buddy event",
+   "msg": 1620
+  },
+  {
+   "id": "9bed88537159",
+   "ts": 1797198194.516629,
+   "source": "Insider Gaming",
+   "title": "The Witcher 4 Director: Lady Gaga Wasn’t Stunt Casting",
+   "game": "The Witcher 4",
+   "event": "the witcher 4 director comments lady gaga casting",
+   "msg": 1621
+  },
+  {
+   "id": "69f90f5d3392",
+   "ts": 1797198196.382957,
+   "source": "Insider Gaming",
+   "title": "GTA 6 Drove Red Dead Redemption 2, GTA 4 to New Peak Player Counts",
+   "game": "",
+   "event": "gta 6 launch boosts player counts for old rockstar games",
+   "msg": 1622
   }
  ],
  "pending": {
-  "f94f6649e3b0": {
-   "url": "https://insider-gaming.com/marvel-rivals-season-11-5-roadmap-revealed/",
-   "source": "Insider Gaming",
-   "title": "Marvel Rivals Season 11.5 Roadmap Revealed",
-   "summary": "Marvel Rivals has revealed its roadmap for Season 11.5, and there's a ton of content coming to the hero shooter over the next month. The post Marvel Rivals Season 11.5 Roadmap Revealed appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1796834031.382037,
-   "msg": 1305
-  },
-  "cde43abd2b05": {
-   "url": "https://insider-gaming.com/stalzone-player-count-soar-steam-new-festive-update/",
-   "source": "Insider Gaming",
-   "title": "STALZONE Hits New All-Time High As Huge Festive Event and Client Update Lands",
-   "summary": "STALZONE is going wild on Steam, hitting a new peak player count as the game's massive festive update hits the market. The post STALZONE Hits New All-Time High As Huge Festive Event and Client Update Lands appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1796834034.112538,
-   "msg": 1306
-  },
-  "d1d4542e4b97": {
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/rockstar-knew-people-would-say-thats-not-my-gta-in-response-to-grand-theft-auto-6s-relationship-but-you-cant-listen-to-too-much-of-it/",
-   "source": "GamesRadar",
-   "title": "Rockstar knew people would say \"that's not my GTA\" in response to Grand Theft Auto 6's relationship",
-   "summary": "Extreme reactions to the relationship are among \"the more surprising takes that we've seen come out of this,\" says Rob Nelson",
-   "content": "null GTA 6 devs knew some people would object to the focus on Jason and Lucia's relationship, Rockstar North co-studio head Rob Nelson says. Speaking to Eurogamer , Nelson acknowledges the people who feel like \"that's not my GTA,\" due to the early-game focus on the couple's relationship and the mechanics associated with it. While he notes that, in the opening hours, you are somewhat forced into the romance as \"the characters start by wanting to be together,\" Nelson says, \"we didn't want to foist the relationship on anybody. Equally, we don't want to put you in a naggy relationship if you're not around\" at risk of irritating players. Rockstar's goal with the relationship was \"about striking a balance,\" with Nelson noting, \"hopefully, the only people who are seeing these sort of intimacy scenes have worked for them, or have nurtured the relationship to the point that they're there.\" But of all the potential controversies GTA 6 could've stirred up, Nelson admits \"I never thought people would go, 'Wow, you're not going to be having a virtual relationship with somebody!'\" He seems to be alluding to the pseudo-cheating discourse around the game, which he calls \"one of the more surprising takes that we've seen come out of this.\" Grand Theft Auto and controversy go hand in hand, but Nelson explains, \"You can't listen to too much of it because no matter what you think people will take issue with, you never know.\" While it does seem to be the loud minority that sincerely hate the relationship being a focus in GTA 6, it certainly wasn't what I expected to see the most controversy about given pretty much everything else that's in there. Playing Rockstar's new game? Be sure to read through our GTA 6 review and look through our GTA 6 guides for more knowledge on the 2026 behemoth.",
-   "image": "https://cdn.mos.cms.futurecdn.net/WXcVqu7yt4KSLhe4AgGHGA-1920-80.jpg",
-   "ts": 1796834035.8756046,
-   "msg": 1307
-  },
-  "faf9f7ffc6f0": {
-   "url": "https://www.gematsu.com/2026/12/drunken-goddess-reflux-sales-top-one-million",
-   "source": "Gematsu",
-   "title": "Drunken Goddess Reflux sales top one million",
-   "summary": "Total sales for Russian roulette drinking survival game Drunken Goddess Reflux have surpassed one million …",
-   "content": "Total sales for Russian roulette drinking survival game Drunken Goddess Reflux have surpassed one million … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Drunken-Goddess-Sales_12-09-26_Top.jpg",
-   "ts": 1796834037.6254787,
-   "msg": 1308
-  },
   "ca63f6ca55f4": {
    "url": "https://www.videogameschronicle.com/news/playstations-game-of-the-year-winner-is-coming-to-playstation-plus/",
    "source": "VGC",
@@ -12299,7 +12282,47 @@
    "image": null,
    "ts": 1797191298.5402622,
    "msg": 1618
+  },
+  "a28215392bc2": {
+   "url": "https://insider-gaming.com/rocket-league-hall-of-fame-kaydop-turbopolsa-jstn/",
+   "source": "Insider Gaming",
+   "title": "Rocket League Hall of Fame Adds Kaydop, Turbopolsa, and jstn.",
+   "summary": "Psyonix has inducted three RLCS icons and former World Champions, Kaydop, Turbopolsa, and jstn, into the Rocket League Hall of Fame The post Rocket League Hall of Fame Adds Kaydop, Turbopolsa, and jstn. appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1797198190.808769,
+   "msg": 1619
+  },
+  "6ccdeb5d2c74": {
+   "url": "https://insider-gaming.com/watch-valkyrae-tournament-valorant-free-gun-buddy/",
+   "source": "Insider Gaming",
+   "title": "Get a Free VALORANT Gun Buddy For Watching Valkyrae’s Tournament",
+   "summary": "You can earn a free VALORANT Gun Buddy this week for spending 30 minutes watching Valkyrae's esports event. The post Get a Free VALORANT Gun Buddy For Watching Valkyrae’s Tournament appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1797198192.6568897,
+   "msg": 1620
+  },
+  "9bed88537159": {
+   "url": "https://insider-gaming.com/cdpr-lady-gaga-witcher-4-character-comes-first/",
+   "source": "Insider Gaming",
+   "title": "The Witcher 4 Director: Lady Gaga Wasn’t Stunt Casting",
+   "summary": "CDPR narrative director Philipp Weber says the studio wrote Aurelia before casting Lady Gaga, prioritizing story over sheer star power. The post The Witcher 4 Director: Lady Gaga Wasn’t Stunt Casting appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1797198194.5166328,
+   "msg": 1621
+  },
+  "69f90f5d3392": {
+   "url": "https://insider-gaming.com/gta-6-drove-red-dead-2-gta-4-new-peak/",
+   "source": "Insider Gaming",
+   "title": "GTA 6 Drove Red Dead Redemption 2, GTA 4 to New Peak Player Counts",
+   "summary": "GTA 6's release was so impactful that it drove player count boosts across Rockstar Games' GTA and Red Dead estates on Steam. The post GTA 6 Drove Red Dead Redemption 2, GTA 4 to New Peak Player Counts appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1797198196.3829615,
+   "msg": 1622
   }
  },
- "updated_at": "2026-12-13T20:40:28Z"
+ "updated_at": "2026-12-13T21:47:13Z"
 }
