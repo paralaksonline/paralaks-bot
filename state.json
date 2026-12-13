@@ -1,8 +1,6 @@
 {
  "telegram_offset": 990434163,
  "seen": {
-  "72786cab15f9": 1795958886.507009,
-  "90d53573a338": 1795958886.5070403,
   "8c8bdcd09a81": 1795962210.423626,
   "30e38caea937": 1795965087.4955058,
   "c912cb91e476": 1795965089.1311758,
@@ -1923,18 +1921,18 @@
   "a3a1122f087f": 1797162154.267555,
   "77c411ba2a96": 1797165768.631907,
   "6671027846a8": 1797165770.330365,
-  "b2d6ba6a55e3": 1797165771.9993973
+  "b2d6ba6a55e3": 1797165771.9993973,
+  "2c8f6e009fdc": 1797170939.9074857,
+  "3d775987f60c": 1797170939.9074857,
+  "f690869a66cd": 1797170969.8934927,
+  "32b5099a9c2f": 1797170971.513099,
+  "9e8db8655751": 1797170973.1809936,
+  "d4f7c46c8c0f": 1797170973.181114,
+  "75e364c05dbd": 1797170974.8952599,
+  "edca8340f067": 1797170974.895348,
+  "bf2181526e73": 1797170974.8953593
  },
  "sent": [
-  {
-   "id": "90d53573a338",
-   "ts": 1795958887.0054085,
-   "source": "Eurogamer",
-   "title": "Grand Theft Auto 6 is what happens when fidelity becomes game design",
-   "game": "Grand Theft Auto 6",
-   "event": "grand theft auto 6 visual fidelity design analysis",
-   "msg": 734
-  },
   {
    "id": "30e38caea937",
    "ts": 1795965087.9310699,
@@ -9188,39 +9186,36 @@
    "game": "EVE Online",
    "event": "eve online data breach player identities compromised",
    "msg": 1595
+  },
+  {
+   "id": "f690869a66cd",
+   "ts": 1797170970.3129668,
+   "source": "IGN",
+   "title": "One of GTA 6’s Best Side Quest Could Not Happen Without Lucia in the Driver’s Seat",
+   "game": "Grand Theft Auto VI",
+   "event": "gta 6 lucia side quest details",
+   "msg": 1596
+  },
+  {
+   "id": "32b5099a9c2f",
+   "ts": 1797170971.980837,
+   "source": "GamesRadar",
+   "title": "The Witcher 4 dev says it \"was really important\" to prop up Ciri \"without pushing Geralt down\"",
+   "game": "The Witcher 4",
+   "event": "the witcher 4 ciri geralt narrative balance",
+   "msg": 1597
+  },
+  {
+   "id": "d4f7c46c8c0f",
+   "ts": 1797170973.695104,
+   "source": "Insider Gaming",
+   "title": "Twisted Minds win PUBG Global Championship 2026",
+   "game": "PUBG: Battlegrounds",
+   "event": "twisted minds wins pubg global championship 2026",
+   "msg": 1598
   }
  ],
  "pending": {
-  "7760945d9f99": {
-   "url": "https://www.eurogamer.net/grand-theft-auto-6-samsung-tvs-xbox-cloud-gaming",
-   "source": "Eurogamer",
-   "title": "It's now possible to play GTA 6 on Samsung TVs without owning a console",
-   "summary": "Up until this point, owning a gaming console was the only way to play Grand Theft Auto 6 . While you could stream the game through the cloud on Xbox consoles - including last-gen console Xbox One - there was no way to stream it to other devices. Read more",
-   "content": "",
-   "image": "https://assetsio.gnwcdn.com/ULTIMATE_EDITION_STOCK_305_01.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "ts": 1796821134.9669209,
-   "msg": 1282
-  },
-  "cde5f48584b2": {
-   "url": "https://insider-gaming.com/fortnite-disney-plus-avengers-rewards/",
-   "source": "Insider Gaming",
-   "title": "All Fortnite Disney+ Rewards & How to Claim Them—Avengers: Doomsday Rewards",
-   "summary": "Find out how to claim special Fortnite and Avengers: Doomsday items, courtesy of Disney+, for the new movie. The post All Fortnite Disney+ Rewards & How to Claim Them—Avengers: Doomsday Rewards appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1796821136.7276137,
-   "msg": 1283
-  },
-  "a6c7584431a3": {
-   "url": "https://www.eurogamer.net/big-gta-6-interview-rockstar-games-rob-nelson",
-   "source": "Eurogamer",
-   "title": "The big GTA 6 interview: how Rockstar Games made a modern classic",
-   "summary": "If you want an idea of what kind of developer Rockstar Games might be, consider the backflip. Amongst all the breathless hype following GTA 6 's big Netflix gameplay debut in August of this year, there was one, frankly very silly nitpick that began to emerge. Some players took issue with a blink-and-you'll-miss-it moment, when Jason runs down a jetty and backflips into the ocean. There is, for a split second, a tiny pause, as his running animation transitions with ever-so-slight imperfection into the jump. And that was all it took. Reddit threads were formed. Grasping, short-form video was assembled, complete with cross-screen captions in blaring controversy red. All of it was a bit ridiculous, but as attention built and eyeballs turned towards the GTA-o-sphere, any moment that could be ma",
-   "content": "",
-   "image": "https://assetsio.gnwcdn.com/Grand-Theft-Auto-VI_20261209104111_-cropped.png?width=690&quality=85&format=jpg&auto=webp",
-   "ts": 1796821138.340364,
-   "msg": 1284
-  },
   "593a53731c5e": {
    "url": "https://www.videogameschronicle.com/guide/xenoblade-chronicles-3-nintendo-switch-2-edition-new-content/",
    "source": "VGC",
@@ -12190,7 +12185,37 @@
    "image": "https://cdn.mos.cms.futurecdn.net/NRnZEzkyvdXudjAyoY9aXY-1920-80.jpg",
    "ts": 1797165772.4700816,
    "msg": 1595
+  },
+  "f690869a66cd": {
+   "url": "https://www.ign.com/articles/one-of-gta-6s-best-side-quest-could-not-happen-without-lucia-in-the-drivers-seat",
+   "source": "IGN",
+   "title": "One of GTA 6’s Best Side Quest Could Not Happen Without Lucia in the Driver’s Seat",
+   "summary": "One of GTA 6's greatest side quests is manifested because it puts Lucia in the driver's seat.",
+   "content": "This is an opinion piece from writer Jess Kinghorn. IGN's opinion columns represent the personal viewpoints of the writer, drawing on their own experiences and research to explore the exciting world of video games. Vice City is no stranger to car jacking, drug running, and bank robbery, but a new, insidious scheme hits the streets in Grand Theft Auto 6: multi-level marketing. Anyone can fall victim to this sort of scheme, but I appreciate how GTA 6’s Cellerica side quests really hone in on the insidious way these scams can target women specifically. Warning: this article contains spoilers for Andy’s chapter three quest line. We first hear about wellness company Cellerica from Lucia’s best friend Andy, saying it's been a great source of supplemental income alongside bar work. Jason may not hear the sirens as he picks up clothes for Lucia, but I certainly do. For those unfamiliar, a multi-level marketing company typically works like this: rather than being paid a contractually agreed upon amount every month like a traditional employee, they instead make money on a commission basis, both from their direct sales of the company’s merchandise – which they usually have had to pay out of pocket for – and the sales of other sellers they have personally recruited into the fold. By chapter 3, Andy has ditched the night shifts and apparently bought a house. It’s the get rich quick refrain I know is just too good to be true, but impossible to resist for someone lacking legit alternatives – and that desperation is just what those at the top of the chain are counting on. For single mums, or those otherwise having to juggle care commitments in the real world, joining an MLM and working direct sales offers an appealingly flexible schedule. Making a little extra cash in the process doesn’t hurt either. The problem is that, while some folks high up the chain do make bank, the majority of MLM sellers at the bottom do not make back even the upfront cost of merchandise. Don’t call it a ‘pyramid scheme,’ because those at the top of the structure really hate that, but the lop-sided nature is obvious – the only way to come out on top is to ensure there are plenty of layers beneath you. Andy wastes no time attempting to recruit Lucia into her down-line, with her and her up-line mentor Bailey alternating between ‘it’s totally chill, babe’ cop, and ‘You’re wasting your potential to be a millionaire’ cop. This disorienting social pressure typifies many modern MLMs – and, coincidentally, cults. Cellerica has a strict hierarchical structure, with new sellers at the bottom of the chain not being considered full members until they make a certain number of sales – and pay the $5,000 initiation fee, of course. An MLM scam can represent hope of a better future to the desperate, and guaranteed community to the isolated. As Andy says, who can put a price on that? After all, Lucia and Jason are already chasing get rich quick schemes in the form of stick-ups and heists due to their own desperation – so, what's one more con? But there’s one more hurdle for Lucia to clear before she’s a full Cellerica member, or ‘Whisper’, and that’s the initiation ritual. In addition to donning athleisure garb, Lucia’s hair is cut to resemble Cellerica CEO Cecilia Richardson. Looking around the initiation circle, she’s not the only one sporting a fresh bob either. Between that, all the athleisure, and the colour-coded Manifestick vape that identifies where a member sits in the Cellerichain, it’s an obvious in-group uniform –- and for the isolated, an aesthetic marker of belonging. Personally, I’d prefer something featuring dramatic yards of fabric, but the sisters of Cellerica keep insisting they are not a cult, so swishy robes and cloaks are out of the question. The Cellerica side quests are peppered with all the cringey, girlboss buzz words that make my skin crawl. Now, if you’ve ever been friends with an MLM seller, you’ll already know the frustration of every interaction becoming",
+   "image": "https://assets-prd.ignimgs.com/2026/12/12/gta-6-cellerica-1797068867499.webp",
+   "ts": 1797170970.3129773,
+   "msg": 1596
+  },
+  "32b5099a9c2f": {
+   "url": "https://www.gamesradar.com/games/the-witcher/the-witcher-4-dev-says-it-was-really-important-to-prop-up-ciri-without-pushing-geralt-down-in-cd-projekt-reds-next-rpg/",
+   "source": "GamesRadar",
+   "title": "The Witcher 4 dev says it \"was really important\" to prop up Ciri \"without pushing Geralt down\"",
+   "summary": "\"And it was really important for us to not do some injustice to him.\"",
+   "content": "<p>Kaan freelances for various websites including Rock Paper Shotgun, Eurogamer, and this one, Gamesradar. He particularly enjoys writing about spooky indies, throwback RPGs, and anything that's vaguely silly. Also has an English Literature and Film Studies degree that he'll soon forget.</p> The Witcher 4 is properly putting the spotlight on Ciri this time around, but CD Projekt Red developers still think it's \"really important\" that Geralt also gets some love in the upcoming game . CD Projekt Red gave us another look at The Witcher 4's dark and dour world at The Game Awards 2026 . We got our first glimpse at Geralt, we saw Ciri confronting some monstrous foes, and in one of the most surprising moments of the night, Lady Gaga was confirmed to be in the game as well. As Ciri takes over as the game's main playable protagonist, narrative director Philipp Weber explains that Geralt won't be shoved to the side unceremoniously. The team is still treating him as a \"very important character.\" \"It was very important for us to actually have an important role for Geralt because he's the protagonist of the books and the first three games,\" Weber says in an interview with IGN . \"And it was really important for us to not do some injustice to him. Not taking him seriously enough or trying to prop up our protagonist by pushing our former protagonist down, I think that's very bad style, or immediately taking him out like, 'No, look at this new shiny protagonist.'\" CDPR wants its new main protagonist to prove herself \"by how interesting she is without pushing Geralt down,\" Weber continues. \"Geralt is still The Witcher. He's still this very important character and we're still treating him as that character in The Witcher 4. And I think after Blood and Wine, we wanted to give Geralt a nice evolution with where he would go as well.\" While Geralt is taking on a supporting role here, players might not miss him too much. Ciri is his daughter, after all, so she's adopting some of the iconic monster hunter's most loveable traits. \"We really had to find out what her tone was because we didn't want her to be completely removed from Geralt because she is Geralt's daughter, she's a Witcher, she learned a lot from him. So, there will be certain similarities with Geralt. As an example, having a certain sardonic dry humor sometimes and a little bit of sarcasm. This is something that felt natural, that she would take from Geralt. But of course, there are also very interesting differences and we're usually pretty excited to go there,\" Weber says. The Witcher 4 reaches 1 million wishlists in under 24 hours since its Lady Gaga reveal, CD Projekt Red says",
+   "image": "https://cdn.mos.cms.futurecdn.net/CKpUWctXoYvoiCnuLiN38J-1920-80.jpg",
+   "ts": 1797170971.9808414,
+   "msg": 1597
+  },
+  "d4f7c46c8c0f": {
+   "url": "https://insider-gaming.com/twisted-minds-win-pubg-global-championship-2026/",
+   "source": "Insider Gaming",
+   "title": "Twisted Minds win PUBG Global Championship 2026",
+   "summary": "Twisted Minds has won the PUBG Global Championship 2026, topping the 16-team Grand Finals with a surge of the last day of the event. The post Twisted Minds win PUBG Global Championship 2026 appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1797170973.695107,
+   "msg": 1598
   }
  },
- "updated_at": "2026-12-13T12:46:48Z"
+ "updated_at": "2026-12-13T14:13:29Z"
 }
