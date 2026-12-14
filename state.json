@@ -1,10 +1,6 @@
 {
  "telegram_offset": 990434164,
  "seen": {
-  "69022f89f6a6": 1796031831.1759536,
-  "0ad6e44070e5": 1796031934.4019072,
-  "cfb155403107": 1796031935.9830089,
-  "edefb30fe094": 1796036311.2776089,
   "dee1c9f6d808": 1796039511.8343673,
   "8f2e64130dfd": 1796039519.800836,
   "7a4f0a5e34f8": 1796039521.420497,
@@ -1955,27 +1951,24 @@
   "4818b978dce7": 1797222613.3619776,
   "eb9847ec385d": 1797222644.080244,
   "4c8f61d27455": 1797239616.2429364,
-  "3f6c60523a72": 1797239800.45577
+  "3f6c60523a72": 1797239800.45577,
+  "9ced1e258af4": 1797246803.4387827,
+  "b25f066a2caf": 1797246803.4387827,
+  "36bf8b21f461": 1797246803.4387827,
+  "862495222010": 1797246803.4387827,
+  "a13603802b4f": 1797246803.4387827,
+  "d1b60d34ff96": 1797246803.4387827,
+  "1358ae44e075": 1797246803.4387827,
+  "d06f027d2cec": 1797246925.68152,
+  "0e3b97165d48": 1797246927.4278114,
+  "4a58623422a1": 1797246929.2342305,
+  "0a059cd8cfe5": 1797246929.2343104,
+  "e2bdc880fce7": 1797246929.2343185,
+  "5147b88eaf43": 1797246931.0472665,
+  "fd4e9eb0e823": 1797246932.9265592,
+  "2ae7bf717408": 1797246932.926667
  },
  "sent": [
-  {
-   "id": "0ad6e44070e5",
-   "ts": 1796031934.782884,
-   "source": "IGN",
-   "title": "Bethesda Says 'Nobody's Forcing Anybody to Build Anything They Don't Want to' Amid Focus on Major Franchises Like Fallout",
-   "game": "Fallout",
-   "event": "bethesda comments on studio developer freedom",
-   "msg": 753
-  },
-  {
-   "id": "cfb155403107",
-   "ts": 1796031936.4153094,
-   "source": "Eurogamer",
-   "title": "PC players missing out on GTA 6 flock to Red Dead Redemption 2 on Steam, pushing it to its highest concurrent player-count ever",
-   "game": "Red Dead Redemption 2",
-   "event": "red dead redemption 2 breaks steam player record",
-   "msg": 754
-  },
   {
    "id": "8f2e64130dfd",
    "ts": 1796039520.2203934,
@@ -9382,59 +9375,54 @@
    "game": "Grand Theft Auto VI",
    "event": "microsoft ai bans xbox users gta 6 achievement",
    "msg": 1639
+  },
+  {
+   "id": "d06f027d2cec",
+   "ts": 1797246926.2276764,
+   "source": "Eurogamer",
+   "title": "Escape from Tarkov still unplayable as sudden maintenance \"extended indefinitely\"",
+   "game": "Escape from Tarkov",
+   "event": "escape from tarkov maintenance extended indefinitely",
+   "msg": 1640
+  },
+  {
+   "id": "0e3b97165d48",
+   "ts": 1797246928.0341115,
+   "source": "Eurogamer",
+   "title": "Halo: Campaign Evolved gets Firefight mode tomorrow, but it feels a bit overshadowed by Halo Studios' grim recent history",
+   "game": "Halo: Campaign Evolved",
+   "event": "halo campaign evolved gets firefight mode update",
+   "msg": 1641
+  },
+  {
+   "id": "e2bdc880fce7",
+   "ts": 1797246929.8471773,
+   "source": "Eurogamer",
+   "title": "Star Wars Knights of the Old Republic Remake has no 'Day One' Game Pass deal signed yet, says Saber CCO, despite what that leaked trailer says",
+   "game": "Star Wars: Knights of the Old Republic Remake",
+   "event": "kotor remake no game pass deal signed confirms saber",
+   "msg": 1642
+  },
+  {
+   "id": "5147b88eaf43",
+   "ts": 1797246931.726438,
+   "source": "Eurogamer",
+   "title": "Path of Exile 2 breaks player records as full 1.0 launch arrives, reaching nearly 1 million concurrent players across all platforms",
+   "game": "Path of Exile 2",
+   "event": "path of exile 2 breaks player records with 1.0 launch",
+   "msg": 1643
+  },
+  {
+   "id": "2ae7bf717408",
+   "ts": 1797246933.6569574,
+   "source": "Polygon",
+   "title": "Magic Fans Complain About the Game's Biggest Tournament Becoming 'Pay to Win'",
+   "game": "Magic: The Gathering Arena",
+   "event": "magic the gathering arena pro tour format backlash",
+   "msg": 1644
   }
  ],
  "pending": {
-  "0201e63f8cf4": {
-   "url": "https://www.gematsu.com/2026/12/midnight-horde-launches-in-early-access-on-february-15-2027",
-   "source": "Gematsu",
-   "title": "Midnight Horde launches in Early Access on February 15, 2027",
-   "summary": "Roguelite action game Midnight Horde will launch in Early Access for PC via Steam on …",
-   "content": "Roguelite action game Midnight Horde will launch in Early Access for PC via Steam on … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Midnight-Horde-Date_12-09-26.jpg",
-   "ts": 1796839266.3324885,
-   "msg": 1318
-  },
-  "047eb640feab": {
-   "url": "https://www.gematsu.com/2026/12/pixeljunk-monsters-3-limited-time-demo-now-available",
-   "source": "Gematsu",
-   "title": "PixelJunk Monsters 3 limited-time demo now available",
-   "summary": "A limited-time demo for tower defense game sequel PixelJunk Monsters 3 is now available for …",
-   "content": "A limited-time demo for tower defense game sequel PixelJunk Monsters 3 is now available for … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/PJM3-Demo_12-09-26.jpg",
-   "ts": 1796839267.930866,
-   "msg": 1319
-  },
-  "010b346e3889": {
-   "url": "https://www.gematsu.com/2026/12/salt-and-sacrilege-announced-for-ps5-xbox-series-switch-2-switch-and-pc",
-   "source": "Gematsu",
-   "title": "Salt and Sacrilege announced for PS5, Xbox Series, Switch 2, Switch, and PC",
-   "summary": "Ska Studios and Devoured Studios have announced Salt and Sacrilege, the third entry in its …",
-   "content": "Ska Studios and Devoured Studios have announced Salt and Sacrilege, the third entry in its … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Salt-Sacrilege-Announce_12-09-26.jpg",
-   "ts": 1796839269.590567,
-   "msg": 1320
-  },
-  "f7282a9240a8": {
-   "url": "https://www.gamesradar.com/games/rpg/cd-projekt-red-would-be-a-great-home-for-mass-effect-bioware-co-founder-says-and-shows-what-could-have-been-for-the-rpg-studio-ea-closed/",
-   "source": "GamesRadar",
-   "title": "CD Projekt Red \"would be a great home\" for Mass Effect, BioWare co-founder says amid fan hopes",
-   "summary": "\"If we had been able to self-capitalize and not have to sell,\" that is",
-   "content": "null Cyberpunk 2077 and The Witcher 3 developer CD Projekt Red demonstrates \"what would have been for Bioware\" if the now-closed RPG studio hadn't been absorbed by big companies, says BioWare co-founder and now Beamdog CEO Trent Oster. Oster responded to a Twitter post from an RPG fan who, amid word that CD Projekt Red is looking to expand its library of IP, expressed hopes that the newly orphaned Mass Effect IP might be bought by the house of Cyberpunk. \"CD Projekt Red is a study in what could have been for Bioware if we had been able to self-capitalize and not have to sell,\" Oster argues. \"As well, Bioware was not sold to EA, we sold to Elevation Partners, who presented a great vision of what could be only to sell out.\" Additionally, he agrees CD Projekt Red \"would be a great home\" for Mass Effect, were such a dreamy deal to materialize. Of course, CDPR already has a lot of RPGs on its plate, The Witcher 4 and Cyberpunk 2 chief among them . While EA is blamed for running BioWare into the ground in the past decade and change, Oster is correct about Elevation. An old SEC press release outlines the 2007 deal that saw the RPG studio change hands. \"Electronic Arts Inc. (NASDAQ:ERTS) today announced an agreement with Elevation Partners to acquire VG Holding Corp. — the owner of both BioWare Corp. and Pandemic Studios. This acquisition gives EA a strong competitive position in key genres in interactive entertainment: action, adventure and role-playing games. The two studios have been recognized for creating some of the highest-quality games in the industry.\" Last month, former Dragon Age lead Mark Darrah argued EA's mismanagement set BioWare up for failure by repeatedly forcing the studio to choose the least-awful option among a bad bunch. \"EA doesn't shoot you, it puts a gun on the table and then comes in everyday and asks you if you'll shoot yourself,\" he said. When EA was, itself, acquired by an even larger fish – in this case, an investor group led by Saudi Arabia's PIF in a $55 billion deal – studios like BioWare were immediately suspect for cuts as the company looked to reduce overhead and service the near-$20 billion debt it inherited as part of the leveraged buyout. Former BioWare staff, including Dragon Age narrative chief David Gaider, also repeatedly said EA never knew what to do with BioWare , and frankly didn't seem to like it very much. Games like Mass Effect and Dragon Age were \"just an afterthought\" to EA, Darrah added . Saudi Arabian PIF reportedly looking to merge EA with its own Savvy Games Group following $55 billion buyout",
-   "image": "https://cdn.mos.cms.futurecdn.net/W44EyrZgzMNjCyW5tubgJj-1920-80.jpg",
-   "ts": 1796839272.8402476,
-   "msg": 1321
-  },
-  "2f45a8840dba": {
-   "url": "https://www.videogameschronicle.com/news/heres-everything-announced-at-day-of-the-devs-the-game-awards-2026-edition/",
-   "source": "VGC",
-   "title": "Here’s everything announced at Day of the Devs: The Game Awards 2026 Edition",
-   "summary": "21 games (including seven world premieres) were shown during the latest presentation",
-   "content": "21 games (including seven world premieres) were shown during the latest presentation… Source",
-   "image": "https://www.videogameschronicle.com/files/2026/12/day-of-the-devs.jpg",
-   "ts": 1796839274.5683112,
-   "msg": 1322
-  },
   "bc79c29e04d6": {
    "url": "https://www.gematsu.com/2026/12/mr-records-launches-march-25-2027",
    "source": "Gematsu",
@@ -12384,7 +12372,57 @@
    "image": "https://assets-prd.ignimgs.com/2023/12/07/gta6-trailer-4k-00-00-38-29-still001-1701962524689.png",
    "ts": 1797239801.0319633,
    "msg": 1639
+  },
+  "d06f027d2cec": {
+   "url": "https://www.eurogamer.net/escape-from-tarkov-servers-down-indefinitely",
+   "source": "Eurogamer",
+   "title": "Escape from Tarkov still unplayable as sudden maintenance \"extended indefinitely\"",
+   "summary": "Escape from Tarkov, the punishing extraction shooter credited with kickstarting the entire extraction subgenre, is currently unplayable. Developer Battlestate Games announced a sudden server maintenance on Sunday , which was initially expected to last around six hours. Read more",
+   "content": "",
+   "image": "https://assetsio.gnwcdn.com/escape-from-tarkov-stylised-screen-1.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "ts": 1797246926.2276814,
+   "msg": 1640
+  },
+  "0e3b97165d48": {
+   "url": "https://www.eurogamer.net/halo-campaign-firefight-update-release-date",
+   "source": "Eurogamer",
+   "title": "Halo: Campaign Evolved gets Firefight mode tomorrow, but it feels a bit overshadowed by Halo Studios' grim recent history",
+   "summary": "Halo: Campaign Evolved is getting a massive update tomorrow, 15th December, on Xbox, PlayStation, and PC. The game - which will seemingly be the final Halo title developed by Halo Studios before Activision takes over stewardship of the franchise - failed to sell particularly well, and many have blamed the lack of multiplayer for its lukewarm reception. Here's hoping, then, that this big update can turn things around. Read more",
+   "content": "",
+   "image": "https://assetsio.gnwcdn.com/Halo-Firefight-header.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "ts": 1797246928.0341156,
+   "msg": 1641
+  },
+  "e2bdc880fce7": {
+   "url": "https://www.eurogamer.net/knights-of-the-old-republic-remake-game-pay-day-one-deal-not-signed-yet",
+   "source": "Eurogamer",
+   "title": "Star Wars Knights of the Old Republic Remake has no 'Day One' Game Pass deal signed yet, says Saber CCO, despite what that leaked trailer says",
+   "summary": "Saber Interactive CCO Tim Willits has confirmed the Knights of the Old Republic remake will not launch in 2027 and hasn't yet got a 'Day One' Game Pass deal, despite leaked trailers indicating as much last week. Read more",
+   "content": "",
+   "image": "https://assetsio.gnwcdn.com/Game-Pass-Kotor.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "ts": 1797246929.847181,
+   "msg": 1642
+  },
+  "5147b88eaf43": {
+   "url": "https://www.eurogamer.net/path-of-exile-poe-2-launch-player-numbers-steam",
+   "source": "Eurogamer",
+   "title": "Path of Exile 2 breaks player records as full 1.0 launch arrives, reaching nearly 1 million concurrent players across all platforms",
+   "summary": "Action-RPG heavyweight Path of Exile 2 has launched, in full 1.0 form, breaking its player records in doing so, reaching nearly 1 million people concurrently. Read more",
+   "content": "",
+   "image": "https://assetsio.gnwcdn.com/path-of-exile-2_SYf71x8.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "ts": 1797246931.7264411,
+   "msg": 1643
+  },
+  "2ae7bf717408": {
+   "url": "https://www.polygon.com/magic-arena-pro-tour-qualifiers-best-of-one-pay-to-win/",
+   "source": "Polygon",
+   "title": "Magic Fans Complain About the Game's Biggest Tournament Becoming 'Pay to Win'",
+   "summary": "Magic will introduce Arena Pro Tour Qualifiers in 2027, and they will allegedly feature best-of-one rules.",
+   "content": "The dream of every competitive Magic: The Gathering player is to make it to the Pro Tour, one of the game's most important tournaments. Winning a Pro Tour means being mentioned in the same breath as Magic's all-time greats, including Jon Finkel, Kai Budde, Luis Scott-Vargas, and Brian Kibler. The only thing bigger and better than the Pro Tour is the World Championship, which is held at the end of the Pro Tour season.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/black-market-connections-art-assassin-s-creed-161-318f8ec3-0613-448d-87d2-0bcc9e95da64-art.jpg",
+   "ts": 1797246933.6569614,
+   "msg": 1644
   }
  },
- "updated_at": "2026-12-14T09:20:37Z"
+ "updated_at": "2026-12-14T11:19:30Z"
 }
