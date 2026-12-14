@@ -1,7 +1,6 @@
 {
  "telegram_offset": 990434163,
  "seen": {
-  "dda9e26457cb": 1795998299.9885416,
   "4e5e6148301a": 1796003571.4580448,
   "51d438eae71e": 1796003585.0828965,
   "e9789eb92acf": 1796003585.0829234,
@@ -1948,7 +1947,12 @@
   "959b44d7dc57": 1797202029.4526963,
   "47f44cfc253e": 1797202031.1320007,
   "c7ee2efb59ed": 1797205357.0806162,
-  "e6b3fccea10f": 1797205357.080644
+  "e6b3fccea10f": 1797205357.080644,
+  "343899e2a04d": 1797209360.881881,
+  "f9f53c762fba": 1797209360.881911,
+  "004c65066311": 1797209360.8819168,
+  "138fd3d7666e": 1797209362.4980729,
+  "fbdf1571798f": 1797209364.3245945
  },
  "sent": [
   {
@@ -9339,39 +9343,36 @@
    "game": "Escape from Tarkov: Arena",
    "event": "tarkov arena esports fans write open letter",
    "msg": 1625
+  },
+  {
+   "id": "004c65066311",
+   "ts": 1797209361.2979383,
+   "source": "IGN",
+   "title": "Fortnite Dev Calls Ali-A Infinite Token Video 'Misleading,' Confirms It Has Been Taken Down",
+   "game": "Fortnite",
+   "event": "epic games takes down misleading fortnite video",
+   "msg": 1626
+  },
+  {
+   "id": "138fd3d7666e",
+   "ts": 1797209363.124498,
+   "source": "Insider Gaming",
+   "title": "Gentle Mates Win RLCS Club Championship 2027 Kick-Off",
+   "game": "Rocket League",
+   "event": "gentle mates wins rlcs club championship 2027",
+   "msg": 1627
+  },
+  {
+   "id": "fbdf1571798f",
+   "ts": 1797209364.7239323,
+   "source": "IGN",
+   "title": "nWay, Dev Behind Power Rangers: Battle for the Grid, Is Shutting Down",
+   "game": "Power Rangers: Battle for the Grid",
+   "event": "nway studio shuts down",
+   "msg": 1628
   }
  ],
  "pending": {
-  "fa15ff3be660": {
-   "url": "https://www.gematsu.com/2026/12/machinarium-2-launches-in-2027",
-   "source": "Gematsu",
-   "title": "Machinarium 2 launches in 2027",
-   "summary": "Hand-drawn adventure game sequel Machinarium 2 will launch for PC via Steam, Epic Games Store, …",
-   "content": "Hand-drawn adventure game sequel Machinarium 2 will launch for PC via Steam, Epic Games Store… Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Machinarium-2_12-09-26.jpg",
-   "ts": 1796839237.3032534,
-   "msg": 1312
-  },
-  "145b92143164": {
-   "url": "https://www.gematsu.com/2026/12/demi-and-the-fractured-dream-launches-february-11-2027",
-   "source": "Gematsu",
-   "title": "Demi and the Fractured Dream launches February 11, 2027",
-   "summary": "Action adventure game Demi and the Fractured Dream will launch for PlayStation 5, Xbox Series, …",
-   "content": "Action adventure game Demi and the Fractured Dream will launch for PlayStation 5, Xbox Series… Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Demi-Fractured-Dream_12-09-26.jpg",
-   "ts": 1796839238.926893,
-   "msg": 1313
-  },
-  "589d1f723a44": {
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/rockstar-boss-says-you-can-play-gta-6-exactly-the-way-you-played-older-grand-theft-auto-games-the-new-stuff-is-meant-to-ask-do-you-care/",
-   "source": "GamesRadar",
-   "title": "Rockstar boss says you can play GTA 6 \"exactly the way\" you played older Grand Theft Auto games",
-   "summary": "There are just added ramifications to your choices now",
-   "content": "<p>Anthony is an Irish entertainment and games journalist, now based in Glasgow. He previously served as Senior Anime Writer at Dexerto and News Editor at The Digital Fix, on top of providing work for Variety, IGN, Den of Geek, PC Gamer, and many more. Besides Studio Ghibli, horror movies, and The Muppets, he enjoys action-RPGs, heavy metal, and pro-wrestling. He interviewed Animal once, not that he won’t stop going on about it or anything.</p> There's a particular kind of depth to GTA 6 that wasn't present in the series beforehand. You perform chores for other characters and interact with them in a way that could be seen as mundane, but is all about demonstrating everyone's humanity. One of the leads at Rockstar says you can still approach the game like the earlier installments, that just needs to be more of a conscious choice. In an interview with Eurogamer , Rob Nelson, the co-studio head and head of development at Rockstar, explained that it's all about challenging your moral compass, even a little bit. \"You can still play the game exactly the way that you could play it before, but you have this new way of playing it,\" he points out. \"Do you care? Do you care about these characters and what they want and their savings account?\" he says. All of the things GTA games previously let you invest in, like suping up your car and getting cooler outfits, are still present, but piling your money into them now means letting other aspects suffer. \"[it is] the tension between: do I just want to spend this money on cars for myself, lots of outfits?\" he adds. \"And when you're like \"Shit, I mean I really want this nitrous, but I really should be…'\" If you've played, you'll know there's a bank account you can put money into for no obvious reason. It's just an option available to you, and however much you put into it will come into effect later. That kind of ambiguous storytelling and nuance isn't something Grand Theft Auto is known for, but it's a part of this entry Rockstar proudly includes in order to make your choices more immediate and prescient. \"You don't even know why you're putting the money in there. We don't tell you,\" Nelson adds. We've come a long way from Tommy Vercetti becoming the kingpin Vice City. You can still follow his lead in Leonida, but you'll be all too aware of the life you're turning away from in GTA 6 - and that seems to be the whole point. Rockstar knew people would say \"that's not my GTA\" in response to Grand Theft Auto 6's relationship, but \"you can't listen to too much of it\"",
-   "image": "https://cdn.mos.cms.futurecdn.net/adN8dqaKAijkARo8npWmKJ-1920-80.jpg",
-   "ts": 1796839240.5586104,
-   "msg": 1314
-  },
   "eb1a97100de2": {
    "url": "https://www.gematsu.com/2026/12/chaotic-online-co-op-game-dogs-vs-robots-announced-for-pc",
    "source": "Gematsu",
@@ -12341,7 +12342,37 @@
    "image": null,
    "ts": 1797202032.1989403,
    "msg": 1625
+  },
+  "004c65066311": {
+   "url": "https://www.ign.com/articles/fortnite-dev-calls-ali-a-infinite-token-video-misleading-confirms-it-has-been-taken-down",
+   "source": "IGN",
+   "title": "Fortnite Dev Calls Ali-A Infinite Token Video 'Misleading,' Confirms It Has Been Taken Down",
+   "summary": "Fortnite developer Epic Games has called an Ali-A video referencing a rumored Infinite Token \"misleading\" and confirmed it has been taken down following community outcry.",
+   "content": "Fortnite developer Epic Games has called an Ali-A video referencing a rumored Infinite Token \"misleading\" and confirmed it has been taken down following community outcry. The longtime YouTuber and Epic partner came under fire after a recent video showing him covering the unconfirmed existence of a collectible known as the Infinite Token started making the rounds online (via Dexerto ). The backlash mostly came from how Ali-A phrased portions of the video, as he can be heard directing those looking for the token to use his partner creator code to prepare for the rumored token to drop in 2027. \"But how do you even find the new Infinite Token? Well, it's actually quite simple,\" the video showed him saying. \"Just head to your shop and enter code: ALIA, and get ready, as the new, rumored Infinite Token will be dropping soon in 2027!\" The issue is that players accused the creator of encouraging them to use a code that benefits him in order to find a collectible that isn't real, at least not officially. It's worth noting that Ali-A does refer to the collectible as \"rumored\" here, but this comment only arrived toward the end of the video in question. Earlier moments in the upload saw him make statements like \"the Pirate Token returns but as the Infinite Token.\" Coupled with his promise that the rumored token would be launching next year, it didn't take long for players to make their grievances known. One popular post covering the topic said, \"Is it really meta to just lie to a younger impressionable audience?\" Epic caught wind of the backlash, and although what, if any, action was taken is unclear, it did confirm that the original video is no longer live. \"Misleading players about the benefits of using a Support-A-Creator code is not OK,\" the official Fortnite Developers X/Twitter account said. \"The video is now down.\" IGN has reached out to Ali-A for comment. @CODE_barrybee Misleading players about the benefits of using a Support-A-Creator code is not ok. The video is now down. — Fortnite Developers (@FNCreate) December 11, 2026 Ali-A is one of many content creators who has partnered with Epic in the past. He has an official Icon Series Fortnite skin that was released during Chapter 3 in 2022. Meanwhile, you can see how Epic defines the benefit of a Support-A-Creator code below: \"A Creator Code, this can be used in the item shop by supporters, whenever they make a purchase using V-bucks or real money using your code, you will receive some earnings.\" The Fortnite community fell into turmoil after Chapter 7 brought the reign of the fabled Pirate Token to an end and ushered in the Infinite era earlier this month. If you're unfamiliar with the token, you should know that, with excruciatingly slim odds of finding it, it unlocked access to a treasure trove of free shop items to claim. Rumors that the developers may bring it back in the form of a new Infinite Token have already sent players into a frenzy, but as of now, there is no official confirmation that any such system will make a return. The Pirate Token, Fortnite Infinite , and even Drake helped Epic reach record-breaking numbers when the Out of Time event launched a few weeks ago. For more, you can read about how fans have responded to CEO Tim Sweeney's recent comments on AI .",
+   "image": "https://assets-prd.ignimgs.com/2026/12/05/fortinfi-vcms-1796483595082.jpg",
+   "ts": 1797209361.297942,
+   "msg": 1626
+  },
+  "138fd3d7666e": {
+   "url": "https://insider-gaming.com/gentle-mates-win-rlcs-club-championship-2027-kick-off/",
+   "source": "Insider Gaming",
+   "title": "Gentle Mates Win RLCS Club Championship 2027 Kick-Off",
+   "summary": "Gentle Mates superteam of Zen, Vatira, and Atow, won its first LAN, defeating Twisted Minds in the RLCS Club Championship The post Gentle Mates Win RLCS Club Championship 2027 Kick-Off appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1797209363.1245017,
+   "msg": 1627
+  },
+  "fbdf1571798f": {
+   "url": "https://www.ign.com/articles/nway-dev-behind-power-rangers-battle-for-the-grid-is-shutting-down",
+   "source": "IGN",
+   "title": "nWay, Dev Behind Power Rangers: Battle for the Grid, Is Shutting Down",
+   "summary": "nWay, the game developer behind 2019's Power Rangers: Battle for the Grid, has announced it is shutting down.",
+   "content": "nWay, the game developer behind 2019's Power Rangers: Battle for the Grid , has announced it is shutting down. Studio CEO Steve Kuroki confirmed the news in a post on LinkedIn earlier this week. The decision to shutter the company follows news that its Power Rangers fighting game would be delisted and have its servers shut down earlier this month . \"We started out as a garage band of a few, and in a lot of ways, we never stopped being one,\" Kuroki said. \"At times our entire development team was just 14 people, one person per role. No backup and no extra hands, just a group of people who loved games and Power Rangers, and who figured it out together. \"That team kept Legacy Wars alive for nine years and nearly 120 million downloads. We took Battle for the Grid to every major console, and we loved watching the fighting game community embrace both the game and the team behind it. We brought Power Rangers, WWE, and the Olympics to life, teamed up with Capcom to bring Street Fighter into the Morphin Grid, and created original IPs of our own, from our very first game, Chronoblade, to Wreck League. But the thing I'm proudest of isn't a download number. It's that players could feel how much we cared.\" Power Rangers: Battle for the Grid didn't set the world on fire with its 3 vs. 3 tag-team gameplay but still managed to land among an audience of dedicated fans when it launched more than seven years ago. Its time on the market saw it supported with a few years of post-launch support, including DLC releases that brought Street Fighter's Ryu and Chun-Li as playable fighters . nWay announced December 4 of this year that online support for the Power Rangers game would cease starting December 31. It also announced that it would be delisted across all of its platforms – which include digital PC, Nintendo, PlayStation, and Xbox marketplaces – the same day as the announcement. However, that has not happened. Power Rangers: Battle for the Grid and its DLC remained available for purchase days after the December 4 cutoff. A Steam community post updated the deadline to December 11, but even at the time of this piece's publication, December 13, all content remains available to purchase. IGN has reached out to nWay for clarification. Kuroki encouraged publishers and developers looking to hire new staff to reach out to him for recommendations from the nWay team. He added, \"To the final crew, and to everyone who has ever been part of nWay: every game, every character, every release, and every late-night fix started with you. Whether you were here for 15 years or 15 months, you're part of this legacy. It's been the privilege of my career to build alongside you.\" Players who own Power Rangers: Battle for the Grid will still be able to access any single-player content after servers are taken offline. IGN gave it a 6.8/10 review at the time of its launch, saying that under its \"poor graphics, anemic content, and bugs is the beating heart of a mechanically sound 2D fighter.\"",
+   "image": "https://assets-prd.ignimgs.com/2026/12/14/nway-power-rangers-shutting-down-1797207496764.png",
+   "ts": 1797209364.7239347,
+   "msg": 1628
   }
  },
- "updated_at": "2026-12-13T23:46:31Z"
+ "updated_at": "2026-12-14T00:53:20Z"
 }
