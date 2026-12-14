@@ -1,9 +1,6 @@
 {
  "telegram_offset": 990434163,
  "seen": {
-  "7fd29325da7a": 1796010988.4340303,
-  "a3de49ae150f": 1796010993.0228853,
-  "72e38afd9014": 1796010993.0229146,
   "6d1637d00f23": 1796015175.4929245,
   "f8c10b4bb980": 1796026269.76192,
   "69022f89f6a6": 1796031831.1759536,
@@ -1956,18 +1953,11 @@
   "8394ecd37d06": 1797216195.5063195,
   "9897ef06aa6e": 1797216195.5063195,
   "7febb0d77b2d": 1797216199.8780482,
-  "d44728346773": 1797216203.6091979
+  "d44728346773": 1797216203.6091979,
+  "4818b978dce7": 1797222613.3619776,
+  "eb9847ec385d": 1797222644.080244
  },
  "sent": [
-  {
-   "id": "72e38afd9014",
-   "ts": 1796010993.413648,
-   "source": "Gematsu",
-   "title": "Ratatan sales top 200,000",
-   "game": "Ratatan",
-   "event": "ratatan sales top 200000",
-   "msg": 751
-  },
   {
    "id": "f8c10b4bb980",
    "ts": 1796026270.2709296,
@@ -9383,19 +9373,18 @@
    "game": "Thief",
    "event": "thief steampunk design perspective interview",
    "msg": 1630
+  },
+  {
+   "id": "eb9847ec385d",
+   "ts": 1797222644.4843261,
+   "source": "Polygon",
+   "title": "Ubisoft Is Officially Shutting Down Its New Rainbow Six Game in 2027",
+   "game": "Rainbow Six Mobile",
+   "event": "rainbow six mobile shutting down 2027",
+   "msg": 1631
   }
  ],
  "pending": {
-  "b13b8bbeeefa": {
-   "url": "https://www.gamesradar.com/games/fortnite/fortnite-ai-backlash-is-silly-epic-games-co-founder-says-not-a-single-asset-looks-like-slop-and-hed-know-because-hes-played-fortnite-longer-than-you-and-owns-2-807-skins/",
-   "source": "GamesRadar",
-   "title": "Epic Games co-founder responds to Fortnite backlash, says don't call it \"slop\" because it uses AI",
-   "summary": "Mark Rein says \"all this negative talk about AI is so silly\"",
-   "content": "<p>I'm GamesRadar+'s Deputy News Editor, working alongside the rest of the news team to deliver cool gaming stories that we love. After spending more hours than I can count filling The University of Sheffield's student newspaper with Pokemon and indie game content, and picking up a degree in Journalism Studies, I started my career at GAMINGbible where I worked as a journalist for over a year and a half. I then became TechRadar Gaming's news writer, where I sourced stories and wrote about all sorts of intriguing topics. In my spare time, you're sure to find me on my Nintendo Switch or PS5 playing through story-driven RPGs like Xenoblade Chronicles and Persona 5 Royal, nuzlocking old Pokemon games, or going for a Victory Royale in Fortnite.</p> As AI backlash overshadows the launch of Fortnite Infinite Season 1, yet another Epic Games lead has stepped in to defend the use of the tech, dismissing fans' concerns as he says \"all this negative talk about AI is so silly.\" Since the launch of Fortnite Infinite, players spotted a number of assets in the battle royale that they suspected may have been created with the help of generative AI . These included signs featuring some suspiciously inconsistent-looking text, while unreleased Sprite designs also seemed to feature telltale signs of AI use. Epic hasn't clarified where AI has been used in the development of Fortnite's latest season, or to what extent, but CEO Tim Sweeney responded to concerns, saying: \"Epic is all in on AI.\" Now, Epic vice president and co-founder Mark Rein has weighed in on Twitter , balancing praise for the human devs at the studio with a defence of AI. \"Having an outstanding group of incredibly passionate people working on the game is the main reason\" why Fortnite is so good, he says, and \"that's why all this negative talk about AI is so silly.\" He argues: \"It's our people that make the game so great. Having the best tools helps them be even better, improves their efficiency and lets them take more chances more often.\" Responding to one user who criticizes his apparent prioritization of \"efficiency\" over \"quality\" and \"fun,\" Rein doesn't seem best pleased. \"Oh come on!\" he begins . \"Better means higher quality and more fun. Efficient means we can hopefully be profitable enough to protect the jobs of the people who make it. People seem to have no concept of how expensive it is to make and operate a game like Fortnite.\" This all comes months after Epic Games laid off over 1,000 employees , with the \"downturn in Fortnite engagement\" blamed by Sweeney. At the time, the CEO said \"the layoffs aren't related to AI,\" but naturally, many players have still been wondering if the changes we're now seeing to the game are the result of AI being used to fill in the gaps where human developers once were, which obviously begs the question of whether the technology is helping people keep their jobs as Rein suggests. (Image credit: Epic Games) Regardless, though, the co-founder certainly isn't happy about the criticisms fans of the game have been airing. \"Over 4,000 amazing people currently work at Epic and I resent people calling their work 'slop' because it is not and never will be,\" he says , before going on to argue how big of a fan of Fortnite he is, listing the exact number of skins (2,807, if you were wondering) and cosmetics he owns. \"I've played Fortnite longer than you have and probably way more hours than you have. That doesn't make me any better or more important that anyone else – it's just pointing out that I've played every season of Fortnite since before there were even seasons in the game and I've seen every cosmetic in the game since even before there were cosmetics available in the game and I've spent my own money buying nearly each and every one of them,\" he says. Tangent aside, he goes back to say: \"We listen to plenty of criticism and we take it VERY seriously. We don't always agree with each point and we can't always immediately fix things even when we do.\" ",
-   "image": "https://cdn.mos.cms.futurecdn.net/z9comQUKWDYHt5rYWYvdCe-1920-80.jpg",
-   "ts": 1796839264.6913912,
-   "msg": 1317
-  },
   "0201e63f8cf4": {
    "url": "https://www.gematsu.com/2026/12/midnight-horde-launches-in-early-access-on-february-15-2027",
    "source": "Gematsu",
@@ -12385,7 +12374,17 @@
    "image": "https://cdn.mos.cms.futurecdn.net/43ATXJSV5JVwRRBRSQBBYN-1920-80.jpg",
    "ts": 1797216204.0096548,
    "msg": 1630
+  },
+  "eb9847ec385d": {
+   "url": "https://www.polygon.com/ubisoft-shutting-down-rainbox-six-mobile-2027/",
+   "source": "Polygon",
+   "title": "Ubisoft Is Officially Shutting Down Its New Rainbow Six Game in 2027",
+   "summary": "Rainbow Six Mobile is shutting down in 2027, Ubisoft announced just months after the Android and iOS R6 game officially launched.",
+   "content": "Ubisoft is shutting down its latest Rainbow Six game, which it first launched four years ago, the publisher announced Thursday. A spinoff of the popular tactical shooter Rainbow Six Siege developed for Android and iOS devices , Ubisoft's Rainbow Six Mobile is being \"sunset\" in January 2027.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/r6-mobile.jpg",
+   "ts": 1797222644.4843314,
+   "msg": 1631
   }
  },
- "updated_at": "2026-12-14T02:47:19Z"
+ "updated_at": "2026-12-14T04:34:40Z"
 }
