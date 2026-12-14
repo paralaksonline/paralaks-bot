@@ -1,19 +1,6 @@
 {
  "telegram_offset": 990434164,
  "seen": {
-  "14a54564128d": 1796048574.0115035,
-  "c6351f114fc4": 1796048750.799141,
-  "62be7327eb4e": 1796048752.4738462,
-  "1519b789ab92": 1796048754.1071775,
-  "39cab4576ad6": 1796048755.7397265,
-  "56c229745aac": 1796048757.4625793,
-  "30f84ef22731": 1796048759.1379201,
-  "ae3897f57f82": 1796048760.7670248,
-  "697dff9de868": 1796048762.4081678,
-  "f29d6ae1e0a4": 1796048921.2065246,
-  "1ace5fcf98df": 1796048921.206557,
-  "f97240435fb4": 1796048922.976692,
-  "0661a6945098": 1796048924.6173627,
   "447d61172f2c": 1796052959.1909976,
   "1761b6dda38c": 1796052959.1909976,
   "9061d5284415": 1796052959.1909976,
@@ -1975,108 +1962,36 @@
   "191f99a2f44c": 1797253485.9878008,
   "467b6333e148": 1797253487.7621613,
   "dc34b6c98538": 1797253487.7622237,
-  "82fb29fb9b1a": 1797253489.551284
+  "82fb29fb9b1a": 1797253489.551284,
+  "3f12ada7ea7b": 1797260104.3632438,
+  "ff5b1beed616": 1797260104.3632438,
+  "adb59d9da108": 1797260104.3632438,
+  "412fc07f51af": 1797260104.3632438,
+  "158dccaac0e0": 1797260104.3632438,
+  "22499beb4e2e": 1797260104.3632438,
+  "60a700df69ed": 1797260104.3632438,
+  "0c4b527fa921": 1797260104.3632438,
+  "d7e08a130c0f": 1797260104.3632438,
+  "4cb8562c2eff": 1797260104.3632438,
+  "90de9f8e8293": 1797260104.3632438,
+  "41f2aa389c1e": 1797260331.7915688,
+  "7a4eaf768596": 1797260333.5458503,
+  "a0fd8dae94b9": 1797260335.2634587,
+  "e9e3d39385f6": 1797260337.1327064,
+  "b5a6aef125a4": 1797260338.8803694,
+  "20b4ba756013": 1797260340.6414561,
+  "0c4e46692e5f": 1797260342.3511212,
+  "40cf2b3040fc": 1797260344.109553,
+  "de0b45af3a02": 1797260429.5673914,
+  "2319fe0edfb9": 1797260429.5674248,
+  "8337b65c62f3": 1797260431.346165,
+  "6148acfa6568": 1797260431.3462265,
+  "cfc4e196118e": 1797260431.3462367,
+  "4e4f59c7c01d": 1797260433.0650344,
+  "ea7533e1c5d1": 1797260434.8063104,
+  "e7646ced8c8b": 1797260434.8063712
  },
  "sent": [
-  {
-   "id": "c6351f114fc4",
-   "ts": 1796048751.273702,
-   "source": "Gematsu",
-   "title": "Little Re-collector launches December 24 for PC, later for Switch",
-   "game": "Little Re-collector",
-   "event": "little re collector pc release date announced",
-   "msg": 760
-  },
-  {
-   "id": "62be7327eb4e",
-   "ts": 1796048752.907082,
-   "source": "Gematsu",
-   "title": "WPCA: World Phasebound Control Authority ‘Red Mask Standard Spectrum’ gameplay",
-   "game": "WPCA: World Phasebound Control Authority",
-   "event": "wpca world phasebound control authority gameplay released",
-   "msg": 761
-  },
-  {
-   "id": "1519b789ab92",
-   "ts": 1796048754.539629,
-   "source": "IGN",
-   "title": "GTA 6 Lets You Completely Mess Up One of the Most Hype Parts of the Game",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 mission choice alters key moment",
-   "msg": 762
-  },
-  {
-   "id": "39cab4576ad6",
-   "ts": 1796048756.2624743,
-   "source": "IGN",
-   "title": "GTA 6 Soundtrack the First Video Game Album Ever to Hit Official Billboard Number 1",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 soundtrack hits billboard number 1",
-   "msg": 763
-  },
-  {
-   "id": "56c229745aac",
-   "ts": 1796048757.9378335,
-   "source": "IGN",
-   "title": "Rockstar Just Killed the GTA 6 First-Person Glitch, Sparking Community Debate",
-   "game": "Grand Theft Auto VI",
-   "event": "rockstar patches gta 6 first person glitch",
-   "msg": 764
-  },
-  {
-   "id": "30f84ef22731",
-   "ts": 1796048759.566928,
-   "source": "IGN",
-   "title": "Unofficial Lucia Pops Up in Vikings vs Falcons NFL Game, as GTA 6 Mania Permeates Popular Culture",
-   "game": "Grand Theft Auto VI",
-   "event": "unofficial lucia appears at nfl game",
-   "msg": 765
-  },
-  {
-   "id": "ae3897f57f82",
-   "ts": 1796048761.208072,
-   "source": "IGN",
-   "title": "After Studio Closure and the Death of Mass Effect 5, EA Nukes Official BioWare Website Only for Fans to Save It",
-   "game": "Mass Effect 5",
-   "event": "ea shuts down bioware website fans save it",
-   "msg": 766
-  },
-  {
-   "id": "697dff9de868",
-   "ts": 1796048762.9621177,
-   "source": "IGN",
-   "title": "Yes, Different Weather Effects Make It Harder To Pilot Aircraft in GTA 6",
-   "game": "Grand Theft Auto VI",
-   "event": "weather effects impact aircraft piloting gta 6",
-   "msg": 767
-  },
-  {
-   "id": "1ace5fcf98df",
-   "ts": 1796048921.77659,
-   "source": "Eurogamer",
-   "title": "GTA 6 players on Xbox Series X/S are already 100 percenting Rockstar's massive game and unlocking its 55 achievements, just nine days after release",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 achievements 100 percent completed by player",
-   "msg": 768
-  },
-  {
-   "id": "f97240435fb4",
-   "ts": 1796048923.4172773,
-   "source": "Eurogamer",
-   "title": "Milki Delivery captures the quiet magic of a good bicycle and a close community",
-   "game": "Milki Delivery",
-   "event": "milki delivery indie game spotlight",
-   "msg": 769
-  },
-  {
-   "id": "0661a6945098",
-   "ts": 1796048925.1184466,
-   "source": "Gematsu",
-   "title": "Jurassic World Evolution 3 DLC ‘Sanctuary Expansion’ announced",
-   "game": "Jurassic World Evolution 3",
-   "event": "jurassic world evolution 3 sanctuary expansion dlc announced",
-   "msg": 770
-  },
   {
    "id": "1ba1b2a1ae69",
    "ts": 1796053101.2563486,
@@ -9483,119 +9398,108 @@
    "game": "Armored Core: Prisoner's Vigil",
    "event": "armored core prisoners vigil single player details",
    "msg": 1655
+  },
+  {
+   "id": "41f2aa389c1e",
+   "ts": 1797260332.3457294,
+   "source": "Gematsu",
+   "title": "They Are Here: Alien Abduction Horror launches February 4, 2027",
+   "game": "They Are Here: Alien Abduction Horror",
+   "event": "they are here alien abduction horror release date",
+   "msg": 1656
+  },
+  {
+   "id": "7a4eaf768596",
+   "ts": 1797260334.0633376,
+   "source": "PC Gamer",
+   "title": "Knights of the Old Republic Remake no longer based on D&D mechanics, but 'it's still party-based, it's still tactical'",
+   "game": "Star Wars: Knights of the Old Republic Remake",
+   "event": "kotor remake mechanics update and details",
+   "msg": 1657
+  },
+  {
+   "id": "a0fd8dae94b9",
+   "ts": 1797260335.9325886,
+   "source": "PC Gamer",
+   "title": "The KOTOR Remake won't be word-for-word retelling the original: 'It's the same characters, it's the same story, but some things are a little bit different'",
+   "game": "Star Wars: Knights of the Old Republic Remake",
+   "event": "kotor remake story changes discussed",
+   "msg": 1658
+  },
+  {
+   "id": "e9e3d39385f6",
+   "ts": 1797260337.6802313,
+   "source": "GamesRadar",
+   "title": "Star Wars: Knights of the Old Republic Remake having a voiced protagonist is \"the right choice,\" lead says",
+   "game": "Star Wars: Knights of the Old Republic Remake",
+   "event": "kotor remake voiced protagonist defended",
+   "msg": 1659
+  },
+  {
+   "id": "b5a6aef125a4",
+   "ts": 1797260339.4413326,
+   "source": "Polygon",
+   "title": "The Star Wars: KOTOR Remake Is Being Designed ‘The Way BioWare Thought 20 Years Ago’",
+   "game": "Star Wars: Knights of the Old Republic Remake",
+   "event": "kotor remake bioware design philosophy interview",
+   "msg": 1660
+  },
+  {
+   "id": "20b4ba756013",
+   "ts": 1797260341.1510007,
+   "source": "Polygon",
+   "title": "Star Wars: KOTOR Remake ‘Adding a Little Bit’ That Fans Have Been ‘Speculating’ Over for Years",
+   "game": "Star Wars: Knights of the Old Republic Remake",
+   "event": "kotor remake adding fan speculated content",
+   "msg": 1661
+  },
+  {
+   "id": "0c4e46692e5f",
+   "ts": 1797260342.9094365,
+   "source": "Gematsu",
+   "title": "Divinity gameplay reveal set for PAX East 2027",
+   "game": "Divinity",
+   "event": "divinity gameplay reveal pax east 2027",
+   "msg": 1662
+  },
+  {
+   "id": "40cf2b3040fc",
+   "ts": 1797260344.6578467,
+   "source": "PC Gamer",
+   "title": "Ciri's actor for The Witcher 4 says she's been 'battling with my own imposter syndrome' but that 'it ties in quite well with Ciri's path to becoming a Witcher'",
+   "game": "The Witcher 4",
+   "event": "witcher 4 ciri actor imposter syndrome comments",
+   "msg": 1663
+  },
+  {
+   "id": "2319fe0edfb9",
+   "ts": 1797260430.1460476,
+   "source": "Eurogamer",
+   "title": "There's a reason Remedy's games all seem so different, and there's also more of a throughline between Control and Control Resonant than you may think",
+   "game": "Control Resonant",
+   "event": "remedy discusses control and control resonant connections",
+   "msg": 1664
+  },
+  {
+   "id": "cfc4e196118e",
+   "ts": 1797260431.8649445,
+   "source": "Polygon",
+   "title": "Steam’s New Breakout Hit Is A ‘Russian Roulette Drinking Survival’ Game",
+   "game": "Drunken Goddess Reflux",
+   "event": "drunken goddess reflux sells 2 million copies",
+   "msg": 1665
+  },
+  {
+   "id": "4e4f59c7c01d",
+   "ts": 1797260433.6061885,
+   "source": "GamesRadar",
+   "title": "GTA 6 and Cyberpunk 2077 inspired The Witcher 4 devs to \"up their game\" for their next RPG",
+   "game": "The Witcher 4",
+   "event": "witcher 4 inspired by gta 6 and cyberpunk 2077",
+   "msg": 1666
   }
  ],
  "pending": {
-  "907a4a693514": {
-   "url": "https://www.pcgamer.com/games/puzzle/heck-yeah-another-word-nerd-game-about-deduction-and-translation-has-me-hooked/",
-   "source": "PC Gamer",
-   "title": "Heck yeah, another word nerd game about deduction and translation has me hooked",
-   "summary": "The Archives of Trevosa makes it so fun seeing my own \"king???\" appear in a bunch of mysterious documents.",
-   "content": "<p><br></p> A writer likes a game about words? May as well say a dog likes belly rubs. Who's a good little investigator of plural noun formations? Me, me, I'm a good word nerd who's totally taken by yet another dorky game about reading old letters and piecing them together to translate a non-existent language. It's called The Archives of Trevosa and you can play its public playtest on Steam until December 17. In Trevosa, you're trying to uncover the true heir to the throne of a forgotten country by unpicking all the connections in its giant family tree. A trove of old letters and official documents have all the clues, but they're in a language you don't speak. They've been partially translated, but there's a ton of work left to do, so the real challenge is building your own translation so you can find out who banished whom, and which secret affairs muddied the line of succession. (Image credit: Jamwitch) A royal decree with a numbered list of laws may finally clue me in on the words \"first\" and \"second\" which I then take back to another letter to sort out which of the queen's sons (the second) became her true heir. And so on it goes with each letter giving context clues to translate more words in other documents. As you work through all the goss in the docs, you can pencil in your translations of each word you don't know in your handy notebook which will then replace those unknown words for you. I don't know what these paw-having mounts are that tons of letters are referencing, but until I see evidence to the contrary I've translated them as tigers. Trevosa reminds me a lot of Chants of Sennaar , another puzzle-y translation game that I liked a lot and still think is one of the best cozy games . Both really nail the feeling of creating a mental whiteboard full of hunches marred by partial erasing and corrections. It's the joy of being in the middle of figuring something out. Seeing my own guesses appear written into the documents I'm scouring is so mentally tickling, even if it's a placeholder \"king(?)\" that I've written in. Trevosa started out as a game jam for its developers Jamwitch, who're now working on the full version with its current playtest and expected full launch to come in 2027.",
-   "image": "https://cdn.mos.cms.futurecdn.net/L2EckrVHghdntyaV6QtXsh-1920-80.jpg",
-   "ts": 1796851027.678024,
-   "msg": 1334
-  },
-  "f6e20388b01d": {
-   "url": "https://insider-gaming.com/gta-6-lucia-nude-report-pornhub-searches-gta/",
-   "source": "Insider Gaming",
-   "title": "‘GTA 6 Lucia’ Nude Searches Drove GTA Up 8,600% on PornHub This Year",
-   "summary": "Grand Theft Auto skyrocketed on PornHub this year thanks to everyone wanting to see Lucia nude all over the place. The post ‘GTA 6 Lucia’ Nude Searches Drove GTA Up 8,600% on PornHub This Year appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1796851033.3298614,
-   "msg": 1335
-  },
-  "bc145e2aa474": {
-   "url": "https://www.polygon.com/final-fantasy-17-game-awards-tga-2026/",
-   "source": "Polygon",
-   "title": "3 Reasons Final Fantasy 17 Won't Show Up at The Game Awards 2026",
-   "summary": "A viral internet rumor claims Square Enix will reveal the next Final Fantasy game on Dec. 10, but we're not convinced",
-   "content": "Final Fantasy is in a perpetual state of reinvention. Final Fantasy 16 took inspiration from character action games like God of War and Devil May Cry . Final Fantasy 15 was an all-boys road trip that centered on exploring an expansive open world. Before that, Final Fantasy 14 had a disastrous launch but miraculously went on to reinvent the massively multiplayer online RPG. Given how many different directions the series has taken in recent years , it's only natural to wonder what Square Enix has planned next. Earlier this week, a viral rumor took social media by storm, claiming that Final Fantasy 17 would be revealed at The Game Awards on Dec. 10. The original Reddit post has since been removed, but that hasn't stopped the hype train from leaving the station.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/04/screenshot-2026-04-09-at-11-26-46-am-1.jpg",
-   "ts": 1796851062.5808554,
-   "msg": 1336
-  },
-  "8f162fa796a4": {
-   "url": "https://insider-gaming.com/tencent-to-invest-nearly-500m-more-in-ubisofts-vantage-studios/",
-   "source": "Insider Gaming",
-   "title": "Tencent to Invest Nearly $500M More in Ubisoft’s Vantage Studios",
-   "summary": "Ubisoft signed a binding agreement for €448 million (about $487 million) from Tencent, the first part of its refinancing, per a new report. The post Tencent to Invest Nearly $500M More in Ubisoft’s Vantage Studios appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1796851064.3262277,
-   "msg": 1337
-  },
-  "2f5822967019": {
-   "url": "https://insider-gaming.com/shroom-and-gloom-deeper-underground-update/",
-   "source": "Insider Gaming",
-   "title": "Shroom and Gloom Deeper Underground Update Is Out Now",
-   "summary": "Shroom and Gloom's first major Early Access update, Deeper Underground, is live on Steam, adding a new character, quests, cards, and enemies. The post Shroom and Gloom Deeper Underground Update Is Out Now appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1796855546.0985518,
-   "msg": 1338
-  },
-  "639f6c2518c0": {
-   "url": "https://www.pcgamer.com/games/lucasfilm-games-veteran-hal-barwood-has-died/",
-   "source": "PC Gamer",
-   "title": "Lucasfilm Games veteran Hal Barwood has died",
-   "summary": "After helping George Lucas launch his film career, Barwood made the move to Lucasfilm Games where he headed up Indiana Jones and the Fate of Atlantis.",
-   "content": "null Hal Barwood, who worked as a writer, director, and producer on Hollywood films before moving into the videogame industry as a part of LucasArts, has died. Barwood's death was announced on Facebook (via Game Developer ) by his daughter-in-law Erin, who said \"he was a brilliant creator, a fierce father and friend and not to mention involved in a lot of cool movies, video games and books.\" \"Above all he was one of the most honorable humans I ever had the pleasure of meeting one day when he pulled up on the street in his little red convertible,\" she wrote. \"Here’s to you, Hal/ Dad.\" A report by the International House of Mojo says Barwood was friends with Star Wars director George Lucas and contributed animation to Lucas' debut film THX-1138. He went on to write films including Corvette Summer and Dragonslayer , which he also produced, and made an uncredited writing contribution to Steven Spielberg's Close Encounters of the Third Kind. In the early 1990s Barwood made the move to videogames at Lucasfilm Games. He was the project lead on the Indiana Jones games Fate of Atlantis, Desktop Adventures, and Infernal Machine, and served as the video director on games including Star Wars: Rebel Assault 2. He also amassed an array of \"thanks\" from games including the original Star Wars: Rebel Assault, The Dig, Curse of Monkey Island, and Outlaws, as well as a few very specific other credits : Monkey Island 2: LeChuck's Revenge: (Image credit: Lucasfilm Games) Maniac Mansion: Day of the Tentacle: (Image credit: Lucasfilm Games) Full Throttle: (Image credit: Lucasfilm Games) \"Very sad to hear about the passing of the great Hal Barwood,\" Double Fine Productions head Tim Schafer, himself a storied Lucasfilm veteran, wrote on Bluesky . \"Hal was a super smart and inspirational mentor to many of us when we were young Scummlets. Learned so much from him about writing, movies, and plastic disc guns. Goodbye to a great guy!\" Also, I have to point out that with “Indiana Jones and his Desktop Adventures,” Hal basically invented mobile games a decade before they happened. — @timoflegend.bsky.social ( @timoflegend.bsky.social.bsky.social ) 2026-12-09T21:52:11.699Z The IHoM report says Barwood was 86. 2026 games : All the upcoming games Best PC games : Our all-time favorites Free PC games : Freebie fest Best FPS games : Finest gunplay Best RPGs : Grand adventures Best co-op games : Better together",
-   "image": "https://cdn.mos.cms.futurecdn.net/VctWDwbJ9ehEkkpJCx72gH-1920-80.jpg",
-   "ts": 1796855547.7293146,
-   "msg": 1339
-  },
-  "2412545d750d": {
-   "url": "https://www.polygon.com/pokemon-pokopia-outfits-cosmetics-hair-unlock-locations/",
-   "source": "Polygon",
-   "title": "All outfits and how to unlock them in Pokémon Pokopia",
-   "summary": "If you want to fancy up your Ditto in Pokopia, here's where you can find the outfits and hairstyles around the island.",
-   "content": "If you want to customize your Ditto in Pokémon Pokopia , you can find outfits and hairstyles around the deserted island to swap in to. Lots of these outfits will look familiar, as they're based off of gym leaders and trainers from previous games.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/obs64_2026-12-09_16-36-24.jpg",
-   "ts": 1796855549.3547328,
-   "msg": 1340
-  },
-  "c05624bcc06f": {
-   "url": "https://store.steampowered.com/news/298269/",
-   "source": "Steam",
-   "title": "Team Fortress 2 Update Released",
-   "summary": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include: Fixed PDA and Sapper Festivizer models not drawing in the loadout screen (community fix from Piogre) Fixed not being able to throw a Festivized Flying Guillotine Fixed missing Pyro sounds for Taunt: No Sweat! Fixed sound timing issue for Heavy's Taunt: No Sweat! Updated the Knight's Oath to fix clipping problems Updated the Permafrost Parka to fix clipping problems",
-   "content": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include: Fixed PDA and Sapper Festivizer models not drawing in the loadout screen (community fix from Piogre) Fixed not being able to throw a Festivized Flying Guillotine Fixed missing Pyro sounds for Taunt: No Sweat! Fixed sound timing issue for Heavy's Taunt: No Sweat! Updated the Knight's Oath to fix clipping problems Updated the Permafrost Parka to fix clipping problems",
-   "image": null,
-   "ts": 1796855551.6884506,
-   "msg": 1341
-  },
-  "efd9642d57ab": {
-   "url": "https://www.ign.com/articles/path-of-exile-2-gets-massive-class-nerfs-ahead-of-launch-and-the-community-is-celebrating",
-   "source": "IGN",
-   "title": "Path of Exile 2 Gets Massive Class Nerfs Ahead of Launch and the Community Is Celebrating",
-   "summary": "Path of Exile 2 finally leaves early access in less than 48 hours, and while people are eagerly awaiting washing up on the beach in the completed game, Grinding Gear Games (GGG) has made some substantial balance changes ahead of the full launch.",
-   "content": "Path of Exile 2 finally leaves early access in less than 48 hours, and while players are eagerly awaiting washing up on the beach in the completed game, Grinding Gear Games (GGG) has made some substantial balance changes ahead of the full launch. In the patch notes GGG released on Monday — beyond a lot of information about the two new classes, the Shadow and the Duelist — there are a bunch of nerfs hitting some of the most powerful ascendencies from the last league. The Gemling Legionnaire ascendency for the Mercenary class seems to be the hardest hit, with over 70 lines of nerfs coming to Advanced Thaumaturgy. Beyond Gemlings, Martial Artist, Spirit Walker, and Oracle have all been hit with nerfs, which will probably see those ascendancies drop a bit further down the tier list. However, there are still some meta builds that were left relatively untouched. Deadeye's only change is some wording for the Gathering Winds ascendancy passive skill, but it'll perform just as it did in 0.5. Titan even got a buff, with the Earthbreaker ascendancy passive skill granting 35% Surpassing chance for Slam skills to trigger an extra Aftershock, up from 25% in 0.5. One of the side effects of all of these nerfs may end up being a more difficult game when Path of Exile 2 has its full release later this week. That would typically drive some communities into a frenzy, but it really seems like the Path of Exile 2 community is actually celebrating. There are several threads on the Path of Exile 2 subreddit with hundreds of replies and upvotes celebrating the nerfs. One post, from user MarioMCP simply says, \"Nerfs were absolutely necessary,\" with more than a thousand upvotes. In that post, they criticize the way that early access ended up, where players were simply able to delete entire screens of enemies, with most of the effort going into optimizing how fast your character moved through the content, rather than trying to survive. And it's true; the game has become a lot easier since the initial early access launch at the end of 2024, and so it's not surprising that players are celebrating the game potentially returning to that more difficult state. Even in MarioMCP's comments, most people agree that the nerfs to player power are a good thing for the game, with the top comment from alwayslookingout adding, \"Nerfs were needed, although I wish they also made unpopular skills and boring ascendancies better.\" Though, as others pointed out, there are plenty of buffs that were added to some of the non-meta builds, even if it's impossible to tell how those buffs will play out in the meta until the game actually comes out on Friday. There are still some players that are skeptical that Path of Exile 2 is going to get its early access difficulty back, though. User Mysterious-Steak-480 commented on MarioMCP's thread, saying, \"I think you're overestimating the nerfs. Jonathan (and mark) have said a few times in interviews that the time to kill bosses is actually fine because the average player is taking minutes. New players were already going to get the experience you aren't having by virtue of them being new as long as they aren't following a really good build guide that is.\" However, it does seem like there was initially some pushback to the changes when the patch notes first dropped, but most of the negativity has been completely drowned out by people memeing that negativity. Even after every interview mentioned a TON OF NERFS beforehand. by u/Logical_Wrangler_809 in PathOfExile2 Warrior mains since day 1 enjoying the patch notes meltdown by in PathOfExile2 Only time will tell whether or not these nerfs are actually going to make the game more difficult or if other builds are just going to rise in their place to delete entire maps in a matter of minutes. But either way, we don't have to wait much longer to see it play out. Path of Exile 2 launches on December 11 at 11am PST / 2pm EST, with all of these changes baked in. IGN was also able to go hands-on with ",
-   "image": "https://assets-prd.ignimgs.com/2026/08/25/path-of-exile-2-1-0-release-date-1787687331803.png",
-   "ts": 1796859542.7028153,
-   "msg": 1342
-  },
-  "7b6c7c7e5df0": {
-   "url": "https://www.gamesradar.com/games/rpg/cd-projekt-red-embraces-ai-for-efficiency-but-the-witcher-4-and-cyberpunk-2-are-made-by-people-for-everything-the-player-sees-and-experiences/",
-   "source": "GamesRadar",
-   "title": "The Witcher 4 and Cyberpunk 2 are made \"by people\" for \"everything the player sees and experiences\"",
-   "summary": "\"The ⁠storyline, graphics, animations and music\" will all be human-made",
-   "content": "null It's one of the great bummers of the modern age watching generative AI increasingly creep its way into our precious video games, but if you're a fan of CD Projekt Red, you won't actually have to see it see it in upcoming CDPR games like The Witcher 4 and Cyberpunk 2, the studio insists. CDPR chief financial officer Piotr Nielubowicz tells Reuters the studio plans to significantly beef up its development personnel from 1,050 to more than 1,300 by the end of the 2027. That's encouraging as the proliferation of AI continues to wreak havoc on job security in the games industry, but CDPR is far from an anti-AI company. Nielubowicz says CDPR is developing AI tools to increase efficiency, but assures that everything you'll actually see and do in its upcoming games will be made by warm-blooded humans. \"Essentially ​everything the player sees and ​experiences, that is, the ⁠storyline, graphics, animations and music, is created by people for people,\" Nielubowicz says. That's more or less in line with what most AAA developers and game companies are currently saying about the role of AI in the production pipeline. Capcom, for instance, has said it won't \"be implementing any AI-generated assets\" into its games , but it'll still \"actively\" use the tech to improve, you guessed it, \"efficiency.\" Meanwhile, the CEO of Kingdom Come: Deliverance 2 developer Warhorse has gone on record to say replacing devs with AI is \"fundamentally flawed,\" but he also said it could help make \"bigger games for the same cost.\" Remarkably similar statements have been made by veteran Square Enix developers , leadership at Epic Games , and even the universally admired Hideo Kojima . That is all to say, CDPR isn't exactly coming out with a scorching hot take on AI in game development, but at least we can be pretty certain we won't be seeing an official AI-generated Geralt any time soon. Point-counterpoint: Why so many game developers don't want to use generative AI",
-   "image": "https://cdn.mos.cms.futurecdn.net/HPgP38Qg9EhcgopyPh9gXS-1920-80.jpg",
-   "ts": 1796859544.2483833,
-   "msg": 1343
-  },
-  "b3bd3501022d": {
-   "url": "https://www.gematsu.com/2026/12/city-connection-launches-irem-revival-brand-teases-three-upcoming-games",
-   "source": "Gematsu",
-   "title": "City Connection launches ‘irem Revival’ brand, teases three upcoming games",
-   "summary": "City Connection has launched a portal website for “irem Revival,” a new brand established in …",
-   "content": "City Connection has launched a portal website for “irem Revival,” a new brand established in … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Irem-Revival-Ann_12-09-26.jpg",
-   "ts": 1796859545.791484,
-   "msg": 1344
-  },
   "be36b1c8ec31": {
    "url": "https://www.polygon.com/inscryption-sequel-pony-island-2-release-date-2027/",
    "source": "Polygon",
@@ -12485,7 +12389,117 @@
    "image": "https://cdn.mos.cms.futurecdn.net/fHt9APJPjURQnExWz4K4Vg-1920-80.jpg",
    "ts": 1797253488.3511436,
    "msg": 1655
+  },
+  "41f2aa389c1e": {
+   "url": "https://www.gematsu.com/2026/12/they-are-here-alien-abduction-horror-launches-february-4-2027",
+   "source": "Gematsu",
+   "title": "They Are Here: Alien Abduction Horror launches February 4, 2027",
+   "summary": "They Are Here: Alien Abduction Horror will launch for PlayStation 5, Xbox Series, and PC …",
+   "content": "They Are Here: Alien Abduction Horror will launch for PlayStation 5, Xbox Series, and PC … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/They-Are-Here_12-14-26.jpg",
+   "ts": 1797260332.3457336,
+   "msg": 1656
+  },
+  "7a4eaf768596": {
+   "url": "https://www.pcgamer.com/games/rpg/knights-of-the-old-republic-remake-no-longer-based-on-d-and-d-mechanics-but-its-still-party-based-its-still-tactical/",
+   "source": "PC Gamer",
+   "title": "Knights of the Old Republic Remake no longer based on D&D mechanics, but 'it's still party-based, it's still tactical'",
+   "summary": "Unclear if I'll still be slamming the Power Attack button as much as I used to.",
+   "content": "<p><br></p> Speaking to PCG US editor-in-chief Tyler Wilde at The Game Awards, Knights of the Old Republic Remake game directors Ivan Zorkić and Uroš Banješević provided the first titbits of what we can expect from the revamped RPG's character building and combat. The original game's Dungeons & Dragons Third Edition-derived ruleset sounds like it's fully out. OG KotOR's skills, attributes, feats, and d20-based combat are immediately recognizable to anyone who's played Dungeons & Dragons. I actually had the opposite experience, being introduced to D&D through KotOR and BioWare's other games. But even with that mutual intelligibility, KotOR already made big changes to D&D mechanics to introduce more active gameplay for a console audience. Selecting between attack types like Flurry or Power Attack immediately springs to mind for me. So as much as KotOR is one of my all-time favorites, it's also an awkward midpoint in the evolution from BioWare's CRPGs to its explosively popular action-RPGs like Mass Effect or Dragon Age: Inquisition. KotOR's combat and character building strike me as prime candidates for modern reinterpretation. As for what Saber might be taking from KotOR 2, most discussion of Obsidian's cult classic sequel centers on its characters and dark sensibility, but it did take a ton of huge, underappreciated gameplay swings I could see Saber wanting to emulate. Here's the shortlist that immediately sprang to mind for me: Prestige classes like Jedi Watchman Feats to make blasters and unarmed fighting competitive with lightsabers Item crafting and deeper upgrades Companion influence tracking Of those, I think crafting, upgrades, and blaster balance are the most likely to get serious consideration by Saber. Nothing will ever replace the original game in my heart, but I am getting more and more excited to see Saber's interpretation of this story and world. 2026 games : All the upcoming games Best PC games : Our all-time favorites Free PC games : Freebie fest Best FPS games : Finest gunplay Best RPGs : Grand adventures Best co-op games : Better together",
+   "image": "https://cdn.mos.cms.futurecdn.net/YmkcyuuxhRBgPE8XbLp6Ci-1920-80.png",
+   "ts": 1797260334.0633426,
+   "msg": 1657
+  },
+  "a0fd8dae94b9": {
+   "url": "https://www.pcgamer.com/games/rpg/the-kotor-remake-wont-be-word-for-word-retelling-the-original-its-the-same-characters-its-the-same-story-but-some-things-are-a-little-bit-different/",
+   "source": "PC Gamer",
+   "title": "The KOTOR Remake won't be word-for-word retelling the original: 'It's the same characters, it's the same story, but some things are a little bit different'",
+   "summary": "\"Muchu shaka paka.\"",
+   "content": "<p>Jody's first computer was a Commodore 64, so he remembers having to use a code wheel to play Pool of Radiance. A former music journalist who interviewed everyone from Giorgio Moroder to Trent Reznor, Jody also co-hosted Australia's first radio show about videogames, <a href=\"https://zedgamesau.net/tag/jody-macgregor\" target=\"_blank\">Zed Games</a>. He's written for <a href=\"https://www.rockpapershotgun.com/authors/jody-macgregor\" target=\"_blank\">Rock Paper Shotgun</a>, The Big Issue, <a href=\"https://www.gamesradar.com/author/jody-macgregor/\" target=\"_blank\">GamesRadar</a>, <a href=\"http://www.zam.com/author/jody-macgregor\" target=\"_blank\">Zam</a>, <a href=\"https://web.archive.org/web/20170606042647/http://www.glixel.com/contributor/jody-macgregor\" target=\"_blank\">Glixel</a>, <a href=\"https://fiveoutoftenmagazine.com/downloads/issue-16-identity/\" target=\"_blank\">Five Out of Ten Magazine</a>, and <a href=\"https://web.archive.org/web/20171009125722/https://www.playboy.com/authors/jody-macgregor\" target=\"_blank\">Playboy.com</a>, whose cheques with the bunny logo made for fun conversations at the bank. Jody's first article for PC Gamer was about the <a href=\"https://www.pcgamer.com/the-audio-of-alien-isolation/\">audio of Alien Isolation</a>, published in 2015, and since then he's written about <a href=\"https://www.pcgamer.com/why-silent-hill-belongs-on-pc/\">why Silent Hill belongs on PC</a>, <a href=\"https://www.pcgamer.com/10-years-on-recettear-an-item-shops-tale-is-still-the-best-fantasy-shopkeeper-tycoon-game/\">why Recettear: An Item Shop's Tale is the best fantasy shopkeeper tycoon game</a>, and <a href=\"https://www.pcgamer.com/there-is-so-so-much-weird-shit-in-lost-ark/\">how weird Lost Ark can get</a>. Jody edited PC Gamer Indie from 2017 to 2018, and he eventually lived up to his promise to play every Warhammer videogame.</p> The Knights of the Old Republic Remake trailer was a high point of The Game Awards, despite leaking beforehand . Jennifer Hale, who played Bastila Shan in the original and does so again in the remake, was joined on stage by Alix Wilton Regan and Benn Starr, who will be providing voices for the player-character, who was silent in the original game. This has always been advertised as a remake rather than a remaster, and some changes were inevitable. Changes to the story of such a beloved game might be more contentious, however. Backstage, PC Gamer's US editor-in-chief spoke to game directors Ivan Zorkić and Uroš Banješević and asked how much the script has been altered. \"We use this term we came up with,\" Zorkić replied, \"which is the campfire principle. The idea is that you have these campfires throughout history and legends being told and carried over, but different storytellers. So the legend is the same; the storyteller is different. It's the same story, different storyteller. We are aiming for the story and the game that people remember, not exactly how it was, but how they remember it in their mind. So there are some changes for various reasons, especially due to the way that technology has advanced, and now we have—it's not just graphics, it's the ability of more dynamic storytelling. It's not just static people talking in one place. It's true gameplay, and it's more interactive.\" Conversations in Knights of the Old Republic were pretty still affairs, with people standing a set distance apart and talking in turns while a few NPCs wandered past in the background. Moments like the one where Bastila Shan uses her Force powers to playfully trip Mission would definitely be improved if they happened more dynamically. During a walk-and-talk perhaps, rather than an awkwardly staged exchange. There's also the matter of the lore. One of the changes you can see in the trailer is the addition of a new Jedi to the Council, one of the blind species called Miraluka, like Visas Marr from KotOR 2. Another is that shot of Revan posed with two lightsabers like the recent statuette. Additions that tie KOTOR to other",
+   "image": "https://cdn.mos.cms.futurecdn.net/Z93UNS42UNRNDFyW7T7DAN-1920-80.jpg",
+   "ts": 1797260335.9325936,
+   "msg": 1658
+  },
+  "e9e3d39385f6": {
+   "url": "https://www.gamesradar.com/games/rpg/star-wars-knights-of-the-old-republic-remake-lead-acknowledges-skepticism-over-the-rpgs-voiced-protagonists-but-we-really-think-we-made-the-right-choice/",
+   "source": "GamesRadar",
+   "title": "Star Wars: Knights of the Old Republic Remake having a voiced protagonist is \"the right choice,\" lead says",
+   "summary": "Game director Ivan Zorkić knows fans may be skeptical, but the change \"allows us to do so much more\"",
+   "content": "<p>I'm GamesRadar+'s Deputy News Editor, working alongside the rest of the news team to deliver cool gaming stories that we love. After spending more hours than I can count filling The University of Sheffield's student newspaper with Pokemon and indie game content, and picking up a degree in Journalism Studies, I started my career at GAMINGbible where I worked as a journalist for over a year and a half. I then became TechRadar Gaming's news writer, where I sourced stories and wrote about all sorts of intriguing topics. In my spare time, you're sure to find me on my Nintendo Switch or PS5 playing through story-driven RPGs like Xenoblade Chronicles and Persona 5 Royal, nuzlocking old Pokemon games, or going for a Victory Royale in Fortnite.</p> One of the big changes to the Star Wars: Knights of the Old Republic Remake is that the once-silent protagonist will be fully voiced – a change that both the actors and leads behind the game know fans might be \"skeptical\" about. Even so, they're confident that it works – and they're looking forward to fans realizing that, too. It's been confirmed that Final Fantasy 16 and Clair Obscur: Expedition 33 actor Ben Starr will be voicing the male protagonist in the remake, while Mass Effect and Dragon Age Inquisition star Alix Wilton-Regan voices the female protagonist . Two strong additions to any voice cast, to be sure, but making a change like this to a beloved 23-year-old RPG is always going to raise some questions – and Wilton-Regan gets it. Speaking to GamesRadar+, the actor says that joining the Star Wars universe \"is a very surreal, very beautiful experience, and also somewhat intimidating because I appreciate that we are stepping into a role with a lot of responsibility. \"I fully appreciate that some fans might have their doubts about either the player character being voiced, or perhaps Ben and I being those people to voice the character, and that's valid,\" she continues. \"But I want to reassure people it's a responsibility that Ben and I are taking extremely seriously, and talk about a lot, along with the dev team, who've provided reams and reams of information and background and so on and so forth.\" Game director Ivan Zorkić also acknowledges that \"we know that some people might be skeptical\" about the newly voiced protagonists, \"but we didn't do it just because we think, 'Oh, the silent protagonist is outdated,'\" he explains. \"No, it's not. There are some amazing games with silent protagonists, but the way we are doing the fidelity of the presentation, the dynamic nature of it, it was a natural fit, and we thought a lot about it, and we realized that it allows us to do so much more.\" Of course, this \"came with certain challenges of its own,\" but after Starr and Wilton-Regan were cast and the devs at Saber Interactive \"heard them talk to these beloved characters and had these natural conversations, we really think we made the right choice,\" Zorkić says. As such, the team, \"can't wait\" for fans to see more, \"and then even if they were skeptical, we hope to change their minds.\" Exactly when that'll be remains to be seen – despite its re-emergence at The Game Awards 2026, Star Wars: Knights of the Old Republic Remake still doesn't have a release date. However, after years of silence since its initial announcement back in 2021 , it's just nice to see it alive and well. Star Wars: Knights of the Old Republic Remake builds upon the original, but devs assure the RPG isn't here to \"take the narrative in a new direction.\"",
+   "image": "https://cdn.mos.cms.futurecdn.net/X6sRLbNDm6EcZ9cv4J6Ldn-1920-80.jpg",
+   "ts": 1797260337.6802356,
+   "msg": 1659
+  },
+  "b5a6aef125a4": {
+   "url": "https://www.polygon.com/star-wars-kotor-remake-bioware-interview/",
+   "source": "Polygon",
+   "title": "The Star Wars: KOTOR Remake Is Being Designed ‘The Way BioWare Thought 20 Years Ago’",
+   "summary": "The developers behind Star Wars: Knights of the Old Republic Remake reflect on the pressure of remaking a BioWare classic after the studio's closure.",
+   "content": "Knights of the Old Republic Remake will now feel some extra emotional heft to it when it launches, as fans still work through their grief. The team at Saber is in that same boat. In an interview with Polygon, the cast and crew behind the upcoming remake commented on the end of BioWare and the added responsibility that has been placed on what, just a few months ago, would have been a routine revisit.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/knights-of-the-old-republic-remake-droid-with-gun.jpg",
+   "ts": 1797260339.4413376,
+   "msg": 1660
+  },
+  "20b4ba756013": {
+   "url": "https://www.polygon.com/star-wars-kotor-remake-interview/",
+   "source": "Polygon",
+   "title": "Star Wars: KOTOR Remake ‘Adding a Little Bit’ That Fans Have Been ‘Speculating’ Over for Years",
+   "summary": "The directors behind Star Wars: Knights of the Old Republic Remake explains what's new in their take on the classic RPG.",
+   "content": "The team at Saber Interactive has been grappling with that question on its long quest to remake one of the finest Star Wars games ever made. In an interview with Polygon following a trailer reveal at The Game Awards 2026 , the developers behind the Knights of the Old Republic remake outlined how it decided to tackle a challenging cast. The team believes it landed in the kind of happy medium that developers dream of cracking.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/knights-of-the-old-republic-villain.jpg",
+   "ts": 1797260341.151004,
+   "msg": 1661
+  },
+  "0c4e46692e5f": {
+   "url": "https://www.gematsu.com/2026/12/divinity-gameplay-reveal-set-for-pax-east-2027",
+   "source": "Gematsu",
+   "title": "Divinity gameplay reveal set for PAX East 2027",
+   "summary": "Larian Studios will reveal over an hour of live Divinity gameplay at PAX East 2027 …",
+   "content": "Larian Studios will reveal over an hour of live Divinity gameplay at PAX East 2027 … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Divinity-Pax-East_12-14-26.jpg",
+   "ts": 1797260342.9094398,
+   "msg": 1662
+  },
+  "40cf2b3040fc": {
+   "url": "https://www.pcgamer.com/games/the-witcher/ciris-actor-for-the-witcher-4-says-shes-been-battling-with-my-own-imposter-syndrome-but-that-it-ties-in-quite-well-with-ciris-path-to-becoming-a-witcher/",
+   "source": "PC Gamer",
+   "title": "Ciri's actor for The Witcher 4 says she's been 'battling with my own imposter syndrome' but that 'it ties in quite well with Ciri's path to becoming a Witcher'",
+   "summary": "Steel cloud, silver lining.",
+   "content": "<p>Elie is a news writer with an unhealthy love of horror games—even though their greatest fear is being chased. When they're not screaming or hiding, there's a good chance you'll find them testing their metal in metroidvanias or just admiring their Pokemon TCG collection. Elie has previously worked at TechRadar Gaming as a staff writer and studied at JOMEC in International Journalism and Documentaries – spending their free time filming short docs about Smash Bros. or any indie game that crossed their path.</p> Witcher fans got one hell of a treat at The Game Awards last week, with a cracking cinematic trailer for The Witcher 4 that revealed new characters, lots of witcher stuff, and Lady Gaga. But the star of the show, at least for me, had to be Ciri, played by Ciara Berkeley. We've been looking forward to Ciri taking the reins ever since Geralt passed the baton over to her at the end of The Witcher 3 way back in 2015. Over a decade later, we're now finally getting to see what that looks like, and to no one's surprise, things are going to be a little different now. While Berkeley had to find her footing as Ciri, Philipp Weber, CD Projekt Red's narrative director, explains that The Witcher 4 \"is a story about Ciri finding herself as a witcher.\" But that doesn't mean we'll witness the slow progression into Geralt. Weber explains how \"there can be different kinds of witcher\". There's the \"lone wolf\" type that keeps to themselves, but there's also room for witchers that \"affiliate with other characters or even bigger organizations\". Ciri is likely going to fall into the latter category. \"You can make bigger political choices sometimes if you want to,\" he continues. \"Because again, this is also something that is part of Ciri's character, that she wants to be involved. She has a very strong moral compass, and sometimes that compass is a little bit too strong. Maybe sometimes you know she makes choices rashly... So it was also important for us to give the players this kind of choice that is worthy of Ciri's character.\" (Image credit: CD Projekt) We've already met Ciri's new pal Zayin , played by Travis Fimmel. A witcher from the Giffin School, CDPR has told us that his theme is \"gonna be one of the most important sub-themes of the entire arc of the game\", so clearly a good match to Ciri's more empathetically complex character. \"We make games about choice and consequence, and we want to keep that going with Ciri,\" Weber says. \"But the axis of choice is very interesting because for Geralt it became very clear [to us] what [Geralt's] range is. As an example, The Witcher 3, when Geralt meets Horston Jr, you can go quite hard as Geralt… and for Ciri, the range is a little bit different. Sometimes Ciri can go a little bit wider. If you read The Witcher books, there are some moments when Ciri really lost herself, and you know, even was a little bit cruel because she was young—she had to find herself.\" To get into Ciri's headspace, the devs at CD Projekt would ask themselves what would Ciri do at any given point? \"For us, it's actually very exciting to think about this with a new character—what is that range,\" Weber continues. \"And of course, you know Ciri is someone who has to find herself, who questions herself, who questions her own morals. Am I doing the right thing? So it's very nice that the player and her take that journey together.\" 2026 games : All the upcoming games Best PC games : Our all-time favorites Free PC games : Freebie fest Best FPS games : Finest gunplay Best RPGs : Grand adventures Best co-op games : Better together",
+   "image": "https://cdn.mos.cms.futurecdn.net/uAaTrQeHXSVafVGgj2FFuA-1920-80.jpg",
+   "ts": 1797260344.657851,
+   "msg": 1663
+  },
+  "2319fe0edfb9": {
+   "url": "https://www.eurogamer.net/next-remedy-game-unlike-control-resonant",
+   "source": "Eurogamer",
+   "title": "There's a reason Remedy's games all seem so different, and there's also more of a throughline between Control and Control Resonant than you may think",
+   "summary": "Aside from the studio's inimitable sense of weirdery, If there's one thing you can count on Control and Alan Wake developer Remedy Entertainment to do, it's to surprise players with each new game. Read more",
+   "content": "",
+   "image": "https://assetsio.gnwcdn.com/control-resonant-upside-down-new-york-shot-crop-1.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "ts": 1797260430.146051,
+   "msg": 1664
+  },
+  "cfc4e196118e": {
+   "url": "https://www.polygon.com/drunken-goddess-reflux-2-million-sales-milestone-ai-accusations/",
+   "source": "Polygon",
+   "title": "Steam’s New Breakout Hit Is A ‘Russian Roulette Drinking Survival’ Game",
+   "summary": "Drunken Goddess Reflux has already sold 2 million copies, hitting an incredible milestone in its launch week.",
+   "content": "Drunken Goddess Reflux is a drinking game with a Russian Roulette twist, developed by Alliance Arts and Who You. In it, players are tasked with getting through a night of drinking with a beautiful anime demon. It's a one-of-a-kind concept, which is why it became one of the most anticipated indie releases of December.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/drunken-goddess-reflex-drinking-game.jpg",
+   "ts": 1797260431.8649487,
+   "msg": 1665
+  },
+  "4e4f59c7c01d": {
+   "url": "https://www.gamesradar.com/games/the-witcher/gta-6-and-cyberpunk-2077-inspired-the-witcher-4-devs-to-up-their-game-for-their-next-rpg-were-exploring-doing-better-on-every-front/",
+   "source": "GamesRadar",
+   "title": "GTA 6 and Cyberpunk 2077 inspired The Witcher 4 devs to \"up their game\" for their next RPG",
+   "summary": "A touch of Leonida in Cintra and Kovir, anyone?",
+   "content": "<p>Jasmine is a Senior Staff Writer at GamesRadar+. Raised in Hong Kong and having graduated with an English Literature degree from Queen Mary, University of London, she started her games journalism career as a freelancer with TheGamer and Tech Radar Gaming before joining GamesRadar+ full-time in 2023. (You might also have seen a few of her shorter reviews printed in SFX Magazine!)</p><p>As part of the Features team, her duties include attending game previews and key international conferences such as Gamescom and Digital Dragons in between regular interviews, opinion pieces, and the occasional news or guides stint. In her spare time, you'll likely find Jasmine thinking/talking about Resident Evil, purchasing another book she's unlikely to read, or complaining about the weather.</p> The Witcher 4 doesn't even have a release date yet, but developer CD Projekt Red has grand ambitions for the reactivity of its open world – all thanks to GTA 6 and its very own Cyberpunk 2077 . \"We're not comparing ourselves to different games,\" production director Gosia Mitręga told GamesBeat in an interview , responding to a question about rival IPs. \"But in a way we're always being inspired.\" She's not alone. Rockstar's latest shattered barriers both within the games industry and without, leading to a record-breaking Game Awards sweep just weeks since launch. Our own GTA 6 review is just one of many top-score verdicts across major outlets, highlighting the astounding technical innovation applied to the thriving open world of Leonida. It's only natural that the game's near-impossible levels of fidelity and reactivity are making other gamedevs sweat. Hell, another CDPR dev joked that \" Cyberpunk 2 is canceled\" after seeing what Rockstar managed to pull off, and that's with the immense level of detail and responsiveness that Cyberpunk 2077 is already known for. But The Witcher 4 cinematics director Kajetan Kapuściński sees it as a challenge to make their next RPG exceed all expectations. \"Everyone wants to up their game,\" Kapuściński said of how the team is reacting to the new benchmark set by Rockstar. \"We want to deliver something better than our previous games. We're exploring doing better on every front.\" No, The Witcher 4 doesn't let you play as Geralt, because CD Projekt Red \"wanted his comeback to be just right\"",
+   "image": "https://cdn.mos.cms.futurecdn.net/fjVp9Tr4ThbSfsEgPba9N4-1920-80.jpg",
+   "ts": 1797260433.6061919,
+   "msg": 1666
   }
  },
- "updated_at": "2026-12-14T13:08:44Z"
+ "updated_at": "2026-12-14T15:04:30Z"
 }
