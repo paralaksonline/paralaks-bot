@@ -1,16 +1,6 @@
 {
  "telegram_offset": 990434165,
  "seen": {
-  "6766272e2dcb": 1796067769.0637946,
-  "dac49b5e223f": 1796067769.0637946,
-  "ad0ce1f12bc0": 1796067783.5987248,
-  "4a94a8edb0da": 1796067785.324751,
-  "ccb1a0e2540b": 1796067785.3248684,
-  "4e3e6e343ef1": 1796067785.3248765,
-  "d05c36030999": 1796067787.0274215,
-  "1d48a2b449e9": 1796070611.8615422,
-  "99e19ea8f48b": 1796070613.5012813,
-  "61c83da1b08d": 1796070613.5013509,
   "484d3e85b748": 1796073856.7566736,
   "a46556544a17": 1796073858.3959436,
   "d924eaefd340": 1796073860.0026078,
@@ -2028,54 +2018,25 @@
   "f40a7baa125f": 1797276031.814772,
   "823de0f00e41": 1797276033.451989,
   "d18cb022fa73": 1797276035.0918968,
-  "c984e7a90c41": 1797276036.7283578
+  "c984e7a90c41": 1797276036.7283578,
+  "77c6c041a8be": 1797280965.9739654,
+  "238076ccd2f3": 1797280965.9739654,
+  "cf0f514a7337": 1797280965.9739654,
+  "97b992318dfc": 1797280965.9739654,
+  "b06abe565653": 1797280965.9739654,
+  "df6110e14831": 1797281034.7955272,
+  "73913f1ab7be": 1797281034.7955606,
+  "162c024fe580": 1797281036.6009197,
+  "5be72a882254": 1797281036.6010096,
+  "e2a544ba5865": 1797281038.3870406,
+  "9a76a711b5d0": 1797281040.1669579,
+  "2056ea4cfc34": 1797281040.1670403,
+  "e1be3dd499c6": 1797281040.1670508,
+  "c030726d87ea": 1797281090.5606284,
+  "679e3d2211c7": 1797281090.5606656,
+  "8de3aac356c9": 1797281090.5606732
  },
  "sent": [
-  {
-   "id": "ad0ce1f12bc0",
-   "ts": 1796067784.124601,
-   "source": "IGN",
-   "title": "Rockstar Kills GTA 6 Xbox 60fps Glitch With Latest Patch",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 xbox 60fps glitch patched",
-   "msg": 791
-  },
-  {
-   "id": "4e3e6e343ef1",
-   "ts": 1796067785.8272228,
-   "source": "Polygon",
-   "title": "Sorry, GTA 6 Will Never Be a Great RPG",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 rpg mechanics open world commentary",
-   "msg": 792
-  },
-  {
-   "id": "d05c36030999",
-   "ts": 1796067787.5113626,
-   "source": "Gematsu",
-   "title": "Phantom Blade Zero “new gameplay content” in development",
-   "game": "Phantom Blade Zero",
-   "event": "phantom blade zero new gameplay content in development",
-   "msg": 793
-  },
-  {
-   "id": "1d48a2b449e9",
-   "ts": 1796070612.3011472,
-   "source": "Eurogamer",
-   "title": "Gears of War: E-Day's second season goes big on nostalgia as the series turns 20, with fan-favourite characters, old maps, and more",
-   "game": "Gears of War: E-Day",
-   "event": "gears of war eday season two announced",
-   "msg": 794
-  },
-  {
-   "id": "61c83da1b08d",
-   "ts": 1796070613.942751,
-   "source": "Polygon",
-   "title": "GTA 6 Will Be Getting ‘Sideways Expansion’ DLC Sooner Than You Think",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 sideways expansion dlc reported",
-   "msg": 795
-  },
   {
    "id": "484d3e85b748",
    "ts": 1796073857.1958451,
@@ -9644,49 +9605,45 @@
    "game": "Hollow Knight: Silksong",
    "event": "silksong sea of sorrows DLC review and impressions",
    "msg": 1704
+  },
+  {
+   "id": "73913f1ab7be",
+   "ts": 1797281035.4007277,
+   "source": "IGN",
+   "title": "Blizzard Delays WoW Midnight Season 3, Promises Slower Updates in the Future",
+   "game": "World of Warcraft",
+   "event": "wow midnight season 3 delayed",
+   "msg": 1705
+  },
+  {
+   "id": "5be72a882254",
+   "ts": 1797281037.1869106,
+   "source": "Polygon",
+   "title": "GTA 6’s Mandy on Becoming the Internet’s Favorite Ex-Girlfriend: ‘I Can Relate’",
+   "game": "Grand Theft Auto VI",
+   "event": "gta 6 mandy voice actor interview",
+   "msg": 1706
+  },
+  {
+   "id": "e2a544ba5865",
+   "ts": 1797281038.9668167,
+   "source": "GamesRadar",
+   "title": "Spyro A Realm Beyond was made completely without AI: \"We're a bunch of craftspeople\"",
+   "game": "Spyro: A Realm Beyond",
+   "event": "spyro a realm beyond developed without ai",
+   "msg": 1707
+  },
+  {
+   "id": "8de3aac356c9",
+   "ts": 1797281091.1703985,
+   "source": "PC Gamer",
+   "title": "Lady Gaga answers our Witcher 4 questions: 'We really love the players'",
+   "game": "The Witcher 4",
+   "event": "lady gaga interview about the witcher 4",
+   "msg": 1708
   }
  ],
  "pending": {
-  "3d11ad9fcdc1": {
-   "url": "https://www.eurogamer.net/cd-projekt-red-the-witcher-4-cyberpunk-2-gen-ai-made-by-people",
-   "source": "Eurogamer",
-   "title": "CD Projekt Red reportedly developing \"AI-based tools\" to improve efficiency, but everything the player sees \"is created by people for people\"",
-   "summary": "CD Projekt Red, one of the world's largest and most successful game developers, is reportedly developing AI-based tools to improve its efficiency. However, the company insisted that everything the player sees in its games will be \"created by people for people\". Read more",
-   "content": "",
-   "image": "https://assetsio.gnwcdn.com/geralt-witcher-3-remastered.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "ts": 1796915423.9614134,
-   "msg": 1383
-  },
-  "73217be031a4": {
-   "url": "https://www.videogameschronicle.com/guide/gta-6-benefactor-schafter-s-vehicle-location/",
-   "source": "VGC",
-   "title": "GTA 6: Benefactor Schafter S vehicle location",
-   "summary": "Where to find the Benefactor Schafter S in Grand Theft Auto 6",
-   "content": "Where to find the Benefactor Schafter S in Grand Theft Auto 6… Source",
-   "image": "https://www.videogameschronicle.com/files/2026/12/GTA-6-Benefactor-Schafter-S-vehicle-location-2-1.jpg",
-   "ts": 1796915425.5098994,
-   "msg": 1384
-  },
-  "5626865c8e3f": {
-   "url": "https://www.polygon.com/pokemon-pokopia-dream-islands-drifloon-dolls/",
-   "source": "Polygon",
-   "title": "How Drifloon's Dream Islands work in Pokémon Pokopia",
-   "summary": "In Pokopia, Drifloon can take you to Dream Islands, which are filled with materials to take home. We explain how they work in our guide.",
-   "content": "In Pokémon Pokopia , you'll meet a Drifloon who will offer to take you to Dream Islands pretty early on. Dream Islands are useful places you can visit every day filled with resources, comparable to the Nook Islands you'd visit in Animal Crossing: New Horizons . The islands you visit will be randomized, and you'll be able to visit a new island every day.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/obs64_2026-12-10_09-31-30.jpg",
-   "ts": 1796915427.0411074,
-   "msg": 1385
-  },
-  "4aab5b81eb70": {
-   "url": "https://www.videogameschronicle.com/news/the-game-awards-2026-heres-where-to-watch-tonights-big-presentation/",
-   "source": "VGC",
-   "title": "The Game Awards 2026: Here’s where to watch tonight’s big presentation",
-   "summary": "A number of big reveals are expected GTA is the favourite to win Game of the Year",
-   "content": "A number of big reveals are expected GTA is the favourite to win Game of the Year… Source",
-   "image": "https://www.videogameschronicle.com/files/2026/11/56601a04-2026_tga_keyart_16x9-copy-scaled-1.webp",
-   "ts": 1796915440.8110566,
-   "msg": 1386
-  },
   "978fa5eef21d": {
    "url": "https://www.polygon.com/pokemon-pokopia-dazzling-decorations-dlc-pokedex-list-specialty/",
    "source": "Polygon",
@@ -12646,7 +12603,47 @@
    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/12/hollow-knight-silksong-sea-sorrow.png",
    "ts": 1797276035.5282457,
    "msg": 1704
+  },
+  "73913f1ab7be": {
+   "url": "https://www.ign.com/articles/blizzard-delays-wow-midnight-season-3-promises-slower-updates-in-the-future",
+   "source": "IGN",
+   "title": "Blizzard Delays WoW Midnight Season 3, Promises Slower Updates in the Future",
+   "summary": "While World of Warcraft Forever is still riding high after a record-breaking launch, the modern version of WoW has been struggling due to buggy and repetitive content. Now, Blizzard is delaying its next major patch to hopefully give it some more time in the oven.",
+   "content": "While World of Warcraft Forever is still riding high after a record-breaking launch , the modern version of WoW has been struggling due to buggy and repetitive content. Now, Blizzard is delaying its next major patch to hopefully give it some more time in the oven. World of Warcraft executive producer Ion Hazzikostas posted an update announcing the delay of 12.2 Eclipse, the next update coming to WoW: Midnight. Initially, 12.2 was going to come out sometime at the end of January, but now it will be likely be launching on February 16 – though he's leaving the team a little bit of wiggle room. While this usually wouldn't seem like good news, it signals a shift in Blizzard's design philosophy that players have been asking for. The patch that just came out, 12.1.7, brought the temporary Talebound roguelite mode , and subsequently broke a lot of players' UI thanks to a bug that slipped through. Blizzard has since fixed the problem , but World of Warcraft's rapid update cadence has become notorious for also introducing bugs to the game. Before Dragonflight , WoW would typically have long content droughts at the end of each expansion, where players would sometimes have to go up to a year without any new updates. For instance, in Cataclysm , we were stuck raiding Dragon Soul for about 10 months. Then, in Warlords of Draenor , the gap between Hellfire Citadel coming out and the Legion expansion was more than a year. Ever since Dragonflight, that kind of content drought has disappeared as Blizzard took on a roughly eight week update cadence. And while that was awesome for all of Dragonflight and for most of The War Within, players have really started to notice the cracks during Midnight. It seems like Blizzard has noticed the problems, too. In his blog post, Hazzikostas talks about the problems with that rapid update schedule, saying, \"That rhythm kept Azeroth full of things to do. But quantity and frequency of updates don't mean much if quality suffers for it, and too often we feel that it has.\" That's the main reasoning for delaying the Eclipse update, and to be clear, it isn't to jam more content into the final season. Hazzikostas adds, \"That extra time isn't going toward adding more to the patch; it's to make sure we deliver the polished experience it deserves.\" This approach doesn't seem to be limited to the final season of Midnight. Blizzard is going to re-evaluate how often updates come out, but Hazzikostas stops short of promising a hard number. He says, \"Too rigid a schedule can bring its own constraints, rather than giving teams the time to better refine and iterate on our creative ideas. So rather than being locked into a fixed cadence, we'll be evaluating what the best rhythm looks like going forward for Modern. That won't change things overnight, but we'll share more as our plans take shape.\" Now that Hazzikostas is in charge of all of WoW, instead of just Retail, some of Forever's design philosophy might influence how the modern version of the game is maintained, and that could be a good thing. Because while Forever has its own problems , that team is incredibly committed to upholding the structure of that game . The bones of Retail WoW are still solid, but it could really use some extra polish these days.",
+   "image": "https://assets-prd.ignimgs.com/2026/08/10/worldthumb-1786385578078.png",
+   "ts": 1797281035.4007454,
+   "msg": 1705
+  },
+  "5be72a882254": {
+   "url": "https://www.polygon.com/gta-6-mandy-lexie-shoaibi-interview/",
+   "source": "Polygon",
+   "title": "GTA 6’s Mandy on Becoming the Internet’s Favorite Ex-Girlfriend: ‘I Can Relate’",
+   "summary": "Lexie Shoaibi sat down with Polygon at The Game Awards to chat about Mandy, overnight viral fame, and being part of the year's most talked-about game",
+   "content": "Grand Theft Auto 6 set the world on fire when it launched on Nov. 19 and sold an estimated 60 million copies in three weeks, according to Alinea Analytics . One of the breakout stars of the game's early hours was Mandy , Jason's seductive (and more than a little terrifying) neighbor in Key Lento. She calls Jason over to take a look at her clogged sink, then gives him an eyeful of all he's missing out on before tossing him out to the curb.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta-6-mandy.avif",
+   "ts": 1797281037.1869156,
+   "msg": 1706
+  },
+  "e2a544ba5865": {
+   "url": "https://www.gamesradar.com/games/platformer/spyro-a-realm-beyond-was-made-completely-without-ai-were-a-bunch-of-craftspeople/",
+   "source": "GamesRadar",
+   "title": "Spyro A Realm Beyond was made completely without AI: \"We're a bunch of craftspeople\"",
+   "summary": "Toys for Bob, not Toys for Claude",
+   "content": "null Are your ears ready for some music? Is your soul ready to be cleansed of the cynicism that's built up in your spiritual arteries over decades of bureaucratic rot? Are you ready to believe again? OK, I might be promising too much, but I do have some very refreshing news from the developer behind a longtime, beloved, and family friendly gaming franchise: the next entry in the Spyro series, the first in almost 20 years, is being made entirely without generative AI. Talking to Kotaku , associate creative director Lou Studdert confirms Toys for Bob isn't using and hasn't used AI in any capacity on Spyro: A Realm Beyond. \"We are hand-whittled,\" he says. \"[We're] a bunch of craftspeople who really love Spyro and have been thinking about making this game for a long time,\" adds art director Josh Nadelberg. I was obviously being hyperbolic before, but this is a genuinely encouraging thing to hear in 2026 as AI races toward ubiquity in the gaming industry, and especially as someone who's been playing Spyro games since my early childhood. To see that jolly little purple dragon emerge from such a long slumber completely uncorrupted by the technology that's threatening to upend entire industries is just plain delightful. Now, whether or not Spyro: A Realm Beyond will stick the landing after such a long wait is another question entirely, but at least we know it won't have any AI in it. A Realm Beyond is Spyro's first foray into open-world territory, thrusting Spyro into a strange realm away from his friends and family, poor li'l guy. Worse yet, getting in the way of his return to the Dragon Realms is the return of a malevolent army called the Scabs (gross) who are terrorizing the citizens of these unfamiliar lands. Gameplay-wise, one of the big highlights seems to be a series-first, full-blown, stamina-based flight system that'll give you more aerial freedom than ever before (even more so than the Dawn of the Dragon games). We'll have to wait and see how it all comes together, but I'm definitely more excited for Spyro's return than I was before writing this story. Spyro: A Realm Beyond gets April release date as Toys for Bob promises a huge open-world adventure",
+   "image": "https://cdn.mos.cms.futurecdn.net/t38kF9uYT54gvccsC9TvKL-1920-80.jpg",
+   "ts": 1797281038.966822,
+   "msg": 1707
+  },
+  "8de3aac356c9": {
+   "url": "https://www.pcgamer.com/games/the-witcher/lady-gaga-answers-our-witcher-4-questions-we-really-love-the-players/",
+   "source": "PC Gamer",
+   "title": "Lady Gaga answers our Witcher 4 questions: 'We really love the players'",
+   "summary": "Gamers: The original Little Monsters.",
+   "content": "<p><br></p> At The Game Awards 2026, PC Gamer's Tim Clark sat down with Lady Gaga herself to discuss her role in The Witcher 4. Gaga plays the role of the mysterious and dangerous Aurelia Vanderoff, a Nilfgaardian noblewoman and governor of Cintra, the occupied homeland of Witcher 4 protagonist Ciri⁠. Like The Witcher 4's other revealed setting of Kovir, Cintra is a story-critical locale we've never visited in the games. \"I had worked in performance capture before, but this was totally different because it's a game. And it was also this game,\" Gaga said of the process. \"There is so much history in every little detail, and that was so fun for me to be a part of, making sure that I did it right. We were finding something new but⁠—I don't want to give anything away⁠—I'll just say this: These creators, and so do I, we really love the players. So everything was really, I think, crafted for them.\" Gaga described herself as \"really an instrument for the creators,\" explaining that she tried to approach this character with as few preconceived notions as possible. At the same time, she feels that her prior acting work⁠—and the experience she gained from it⁠—is inescapable when working on a new project. \"I think every character I've ever played makes its way into all the future work,\" Gaga explained. \"Because it's experience. Not in a literal way. Not specifics or storyline or personality. It's more like a woman's experience. So how could I bring the whole woman in me to this role? But this was very different than these characters, even just in the exploration. It was really wild.\" And Gaga is no stranger to The Witcher as well: \"I have played the game, and I have seen the show as well,\" she revealed to Tim. I take \" the game\" to only mean one thing: The Witcher 3⁠. Much love to the first two Witchers (especially number one), but CDPR's 2015 masterpiece really is the reason for the season. Already knowing what CDPR was capable of, Gaga said she was \"really excited to get the call\" and work on The Witcher 4. That excitement was mutual: Witcher 4 narrative director Philipp Weber told PCG US editor-in-chief Tyler Wilde that Gaga's involvement has been kept a secret from much of the studio , and that they've been thrilled to work with the pop star. You can watch Tim's full interview with Lady Gaga over on YouTube . The Witcher 4 : What we know about Ciri's story Witcher 3 mods : Good hunting The Witcher books : Where to start Witcher 3 console commands : Cheat death",
+   "image": "https://cdn.mos.cms.futurecdn.net/stLMLhJVkSe8nvCxD24qrA-1920-80.jpg",
+   "ts": 1797281091.1704028,
+   "msg": 1708
   }
  },
- "updated_at": "2026-12-14T19:24:31Z"
+ "updated_at": "2026-12-14T20:48:46Z"
 }
