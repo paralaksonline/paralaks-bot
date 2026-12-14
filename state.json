@@ -1,8 +1,6 @@
 {
  "telegram_offset": 990434165,
  "seen": {
-  "6e602eda61d3": 1796077938.2415655,
-  "29b63524e154": 1796078126.988871,
   "0a24b54128e6": 1796081731.49678,
   "9098354dea47": 1796081738.5101786,
   "9d07eb37fae2": 1796081740.1966186,
@@ -2034,7 +2032,18 @@
   "3520d1dad38d": 1797284845.2647884,
   "9476f751f483": 1797284847.6305497,
   "c6f247fd8b57": 1797284847.6310568,
-  "47581fbfc3f6": 1797284849.3241775
+  "47581fbfc3f6": 1797284849.3241775,
+  "ffd777cef71a": 1797288998.4487257,
+  "fee291a3b89d": 1797288998.4487257,
+  "5632ede48874": 1797288998.4487257,
+  "a4d6724e7bf7": 1797288998.4487257,
+  "d83150c1b36e": 1797289156.6498954,
+  "ec04f00d2cb5": 1797289158.3669522,
+  "782d538df6fd": 1797289160.0300686,
+  "38ee6702510e": 1797289160.0300877,
+  "9fc4a130b59c": 1797289161.7214358,
+  "7ea5f0d1826b": 1797289163.4226556,
+  "504944c0d476": 1797289165.2306595
  },
  "sent": [
   {
@@ -9623,59 +9632,54 @@
    "game": "Grand Theft Auto VI",
    "event": "gta 6 manure spray robbery tactic",
    "msg": 1711
+  },
+  {
+   "id": "d83150c1b36e",
+   "ts": 1797289157.1668718,
+   "source": "GamesRadar",
+   "title": "Epic Games COO reckons AI could make a GTA 6 as you mostly need people for \"human validation of fun\"",
+   "game": "",
+   "event": "epic games coo on ai game development",
+   "msg": 1712
+  },
+  {
+   "id": "ec04f00d2cb5",
+   "ts": 1797289158.8299897,
+   "source": "GamesRadar",
+   "title": "Mina the Hollower devs were \"absolutely\" nervous about making a game that doesn't play like Zelda",
+   "game": "Mina the Hollower",
+   "event": "mina the hollower devs on zelda comparisons",
+   "msg": 1713
+  },
+  {
+   "id": "38ee6702510e",
+   "ts": 1797289160.5213566,
+   "source": "GamesRadar",
+   "title": "Mass Effect's male Commander Shepard says \"it's been wonderful\" seeing Save Mass Effect movement",
+   "game": "Mass Effect",
+   "event": "mark meer praises save mass effect movement",
+   "msg": 1714
+  },
+  {
+   "id": "9fc4a130b59c",
+   "ts": 1797289162.2225773,
+   "source": "Polygon",
+   "title": "KOTOR Remake’s Cast Knows the Stakes Are High: ‘The Pressure Is Huge’",
+   "game": "Star Wars: Knights of the Old Republic Remake",
+   "event": "kotor remake cast discusses project pressure",
+   "msg": 1715
+  },
+  {
+   "id": "7ea5f0d1826b",
+   "ts": 1797289164.0305824,
+   "source": "Insider Gaming",
+   "title": "Vejrgang Escapes FC Pro Open Group Stage Despite Points Deduction",
+   "game": "EA Sports FC 27",
+   "event": "vejrgang qualifies in fc pro open despite deduction",
+   "msg": 1716
   }
  ],
  "pending": {
-  "685f7b51a9f7": {
-   "url": "https://www.pcgamer.com/software/ai/playstation-studios-cto-warns-that-ballooning-game-budgets-are-becoming-dangerous-for-the-industry/",
-   "source": "PC Gamer",
-   "title": "PlayStation Studios CTO warns that ballooning game budgets are becoming 'dangerous' for the industry",
-   "summary": "Luis Villegas says some studios are beginning to reconsider the \"scope\" of their projects, but he thinks the real solution lies with AI.",
-   "content": "null In an interview recorded for Globant's Converge showcase on \"how the world’s leading companies are reimagining how they operate, compete, and grow with AI,\" PlayStation Studios chief technology officer Luis Villegas said game development budgets are growing to the point where they're \"dangerous for us as an industry\" because they're simply too big to fail. The solution, he said, is two-fold: Making smaller games, and embracing AI. \"We're looking at budgets of $200 million, right—in some cases, higher. Like, trying to keep them smaller, but the reality is some of these games are huge, and then it means you're too big to fail. So then you start aggregating that risk, and I think it's dangerous for us as an industry, because if we have too many failures, the industry starts collapsing.\" Villegas said PlayStation Studios is approaching that problem from two directions. \"Do we really need to make 200, 300 hour games? Is that really what the players want?\" he continued. \"We're looking at that data. We're looking at like, what is the sweet spot? What is the right level of scoping for the games? A lot of studios are actually scoping down as they think about what is the best way to give more entertainment without creating more content.\" The second direction, and the one he's really excited about, is AI. Like most other industry executives who get on the topic, Villegas said the point of employing AI in game development isn't to replace people, but to \"amplify creative throughput\" by eliminating repetitive tasks and ensuring workers can \"focus on the things that are most important.\" \"When I was working on Destiny, the process of finding cheaters, getting the evidence, banning them, was super time-consuming,\" Villegas said. \"We had a security team focused just on that. When AI came in, we said, 'Okay, can we use AI for this?' And all that tedious work of trying to categorize the players, trying to look at the evidence, trying to build a case, we're able to have a machine learning model that will just do all of that. So now the team—and the outcome was not like, hey, we let go half the team or whatever. No, now the team was working on higher level problems while they knew this pipeline was taking care of the hundreds of hours they have to spend doing that manual work.\" Of course, Bungie did lay off hundreds of developers in 2024, just a couple months after Villegas made the move from the Destiny developer to PlayStation Studios. That can't really be laid at the feet of AI, though, but was instead more a problem with \"scoping,\" as Villegas put it: Former Bungie CEO Pete Parsons said at the time that Bungie was \"overly ambitious\" with a \"rapid expansion\" into other projects fuelled by what seemed like infinite Destiny money. Villegas said Sony is also exploring how AI can be used to provide what he called \"context\" in the development process: Having AI explain to him what's changed in a project since the last time he checked in, and what his time would be best be spent doing as a result. That, he said, is another example of how AI can be used to increase efficiency without actually creating content: \"It's building the mental context of what we need to do for the game. And you can extrapolate that to engineering. You can extrapolate that to design. You can extrapolate that to production. I think there's something in that line of thinking where AI can be a huge accelerator.\" PlayStation Studios, and Sony as a whole, are unabashed believers in the role AI can play in game development, although like Villegas they've been careful to emphasize that the goal is not to replace humans but merely to enhance their work: During the company's May 2026 financial report, for instance, Sony CEO Hiroki Totoki said \"the role of our creators will remain unchanged,\" adding that \"AI is meant to augment their capabilities, not to replace them.\" That same month, Sony Interactive Entertainment president and CEO Hideaki Nishino declared that the rise of AI wil",
-   "image": "https://cdn.mos.cms.futurecdn.net/L2WH4mt4ZkrLgBJUyxkcQM-1920-80.jpg",
-   "ts": 1796921208.6682556,
-   "msg": 1390
-  },
-  "53d5b431df29": {
-   "url": "https://www.videogameschronicle.com/guide/gta-6-bulletproof-car-locations/",
-   "source": "VGC",
-   "title": "GTA 6: All Bulletproof Car locations",
-   "summary": "How to register a unique Bulletproof Car in Grand Theft Auto 6",
-   "content": "How to register a unique Bulletproof Car in Grand Theft Auto 6… Source",
-   "image": "https://www.videogameschronicle.com/files/2026/12/GTA-6-All-Bulletproof-Car-locations-1-1.jpg",
-   "ts": 1796921210.3463585,
-   "msg": 1391
-  },
-  "70cba1b1bf23": {
-   "url": "https://insider-gaming.com/shiny-yveltal-in-pokemon-legends-z-a-as-a-holiday-mystery-gift/",
-   "source": "Insider Gaming",
-   "title": "Shiny Yveltal in Pokémon Legends: Z-A as a Holiday Mystery Gift",
-   "summary": "Pokémon trainers can receive Shiny Yveltal in Pokémon Legends: Z-A until February 4. A special code also gives Pokopia furniture! The post Shiny Yveltal in Pokémon Legends: Z-A as a Holiday Mystery Gift appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1796921212.1744678,
-   "msg": 1392
-  },
-  "b3b3bf4c5bb9": {
-   "url": "https://www.polygon.com/arkheron-shutdown-final-push-bonfire-studios-blizzard/",
-   "source": "Polygon",
-   "title": "Arkheron Devs Reveal Last-Ditch Effort to Save the Game From Shutdown",
-   "summary": "Arkheron developer Bonfire Studios is shutting down in a matter of hours but is fighting to stay alive with one final plea to fans",
-   "content": "On Dec. 7, Bonfire Studios announced that it would be closing at the end of the week , with servers for its battle royale game Arkheron shutting down at the end of the year. Days later, the studio revealed it won't go down without a fight. The team is working with the community to make one final push to save Arkheron .",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/arkheron-hed.jpg",
-   "ts": 1796921213.8375247,
-   "msg": 1393
-  },
-  "c2d08fa371c2": {
-   "url": "https://www.gamesradar.com/games/fortnite/indie-studio-says-epic-asked-to-use-ai-in-fortnite-crossover-a-collab-the-devs-admit-is-keeping-our-studio-open-even-if-that-means-selling-out/",
-   "source": "GamesRadar",
-   "title": "Indie devs say Epic asked to use AI in Fortnite crossover, a collab that's \"keeping our studio open\"",
-   "summary": "\"No AI was used in the development of our assets\" as Kaizen Game Works \"said no\" to the tech",
-   "content": "<p>I'm GamesRadar+'s Deputy News Editor, working alongside the rest of the news team to deliver cool gaming stories that we love. After spending more hours than I can count filling The University of Sheffield's student newspaper with Pokemon and indie game content, and picking up a degree in Journalism Studies, I started my career at GAMINGbible where I worked as a journalist for over a year and a half. I then became TechRadar Gaming's news writer, where I sourced stories and wrote about all sorts of intriguing topics. In my spare time, you're sure to find me on my Nintendo Switch or PS5 playing through story-driven RPGs like Xenoblade Chronicles and Persona 5 Royal, nuzlocking old Pokemon games, or going for a Victory Royale in Fortnite.</p> Indie RPG Promise Mascot Agency is getting a Fortnite collaboration, and in the wake of recent AI backlash aimed at the battle royale , developer Kaizen Game Works clarifies that Epic asked permission to use AI in the crossover – a request it denied. Yesterday, Kaizen Game Works announced : \"Our friends at Epic are bringing Promise Mascot Agency to Fortnite! Please stay tuned for further details.\" With that, we can expect some cosmetics are on the way – whether that's in the form of one or more skins or sidekicks remains to be seen, but something is coming. The timing of this comes right in the midst of AI allegations being thrown against Epic following the release of Fortnite Infinite Season 1, with players suspicious of a number of assets potentially being AI-generated. Epic hasn't explicitly confirmed this to be the case, but several execs at the company have come out to defend the use of AI in game development since, with CEO Tim Sweeney specifically saying \"Epic is all in on AI,\" and \"anything we can make better and faster with AI, we'll do it.\" So, y'know, it's evidently being used to some extent. With all that in mind, Kaizen Game Works wants to \"clear something up quickly.\" Over in a thread on Bluesky, the studio says on Epic: \"They asked if they were able to use AI on it, we said no. So no AI was used in the development of our assets. That was very important to us.\" It's an interesting insight into what the development of collaborations like this might look like behind the scenes, as, again, Epic hasn't actually given any real specifics of the technology's use at the company. In addition, it's notable that it sounds like AI use isn't an outright requirement in a given Fortnite collaboration's development pipeline. (Image credit: Epic Games) Regardless, though, the crossover is clearly important to Kaizen Game Works on a financial level, even though the devs themselves do seem to think of it as \"selling out.\" In a follow-up post, the studio says: \"For transparency, we didn't manage to secure a deal for our next game after Promise Mascot Agency. This deal is keeping our studio open and we made it with the best terms we could about a year ago with a lot of excitement.\" Responding to one fan who says they're glad that the deal is allowing the studio to stay up and running, the devs continue: \"Thank you for understanding a difficult position! Selling out for one last ditch at another chance wasn't on our punk-ethos vision board, but it's survival at this point.\" Kaizen Game Works adds: \"Our human team at Epic were great too, it has to be said.\" Even so, though, the devs are clearly aware that not all fans are going to be happy about the collab, and are \"sorry to disappoint\" anyone who feels that way. \"A lot of things have changed since\" the deal was made, they note, and while \"we still think it's going to be funny to see our characters beating up celebrities,\" they \"wish it was in an earlier industry climate.\" CD Projekt Red embraces AI for efficiency, but The Witcher 4 and Cyberpunk 2 are made \"by people\" for \"everything the player sees and experiences\"",
-   "image": "https://cdn.mos.cms.futurecdn.net/HWANekizLcxpW2hRfw6AHY-1920-80.jpg",
-   "ts": 1796921271.3691874,
-   "msg": 1394
-  },
   "8b364053745b": {
    "url": "https://www.polygon.com/gta-6-nova-auto-junkyard-safe-code-location-grand-theft-auto/",
    "source": "Polygon",
@@ -12625,7 +12629,57 @@
    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/ambrosia_06.jpg",
    "ts": 1797284848.1240833,
    "msg": 1711
+  },
+  "d83150c1b36e": {
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/epic-games-coo-reckons-ai-could-make-a-gta-6-as-you-mostly-need-people-for-human-validation-of-fun/",
+   "source": "GamesRadar",
+   "title": "Epic Games COO reckons AI could make a GTA 6 as you mostly need people for \"human validation of fun\"",
+   "summary": "GPT 6.3 Astra was a \"turning point,\" exec says",
+   "content": "null The many features of GTA 6 are not \"out of reach of AI,\" says Epic Games COO Daniel Vogel, one of many company leaders loudly campaigning for development driven or assisted by generative AI tools. In a Twitter thread , the chief operating officer claimed that the recent release of OpenAI's GPT 6.3 Astra model marked a \"turning point in how 3D content is made.\" In his view, creation will shift from manual sculpting and texturing to \"a workflow where creativity is expressed first through sketches, quick paintings, or words (spoken or typed) and translated into assets by AI. Iteration then happens through paintovers, markups, or further conversation with the model.\" Vogel adds, \"This will be divisive, no doubt. But it is clearly the future.\" That is, it is the future he has envisioned for Epic's work. \"We have a lot of artists at Epic whose passion isn’t the mechanical aspect of the craft, but bringing the vision in their mind’s eye to life,\" he says. In a separate reply , he compares this imagined workflow, the relationship between a creator and their project, to \"the way an art director would provide feedback to an artist.\" Responding to a user who speculated Astra 6.3 could produce a \"comparable game\" to GTA 6 in as little as two years (it took Rockstar about eight years of full production), Vogel reckons \"GTA is a masterpiece of decomposable features, but none of them are out of reach of AI.\" \"You’d probably want to start in February or March and then ship a few months later,\" Vogel says of such an AI-powered game. \"Human validation of fun with a game of that size is probably the only thing that will require meaningful [sic] number of people.\" (Image credit: Rockstar Games) You might call this disrespectful toward the creators of the highest-rated, most successful video game of all time . I had a quick scan of the roughly 5,000 people in the credits for GTA 6 and couldn't find any Human Fun Validators. Instead I found thousands of designers, writers, programmers, artists, producers, directors, musicians, QA and UX staff, engineers, technicians, and other creatives who didn't use gen AI to make GTA 6. Vogel elaborates on his Temu GTA 6 timeline. \"On the current exponential curve, the mechanical aspects of building the game (world scale, content, interactions, systems) will be straightforward and fast in that timeframe,\" he expects. \"I’m leaving a few months after to hone the fun and with a large enough fleet of agents and hardware, you should be able to iterate on the whole game holistically and very quickly.\" Earlier this year, Strauss Zelnick, CEO of Rockstar owner Take-Two, called the idea of AI making something on GTA 6's level \"laughable.\" \"The notion that somehow new tools would allow an individual to push a button and generate a hit, and market a hit, and bring it to many millions of consumers around the world... It's a laughable notion,\" he said. GTA 6 was, indeed, made without gen AI, and actor Manni L. Perez, who plays the game's co-protagonist Lucia, notably praised people and minimized AI in her The Game Awards acceptance speech. We know some folks at Epic are aware of this because Fortnite senior director Chris Yu met Perez at the awards. Asked about her quietly anti-AI speech, Yu responds, \"She’s entitled to that opinion 100%! Respect.\" So, if everyone could ask a computer to make them a GTA, what makes your version special? A self-described AAA game dev put the question to Vogel: \"Do you see Epic really having a moat?\" \"Answering in general. I think moats in the future are going to be distribution, audience, IP, taste, and velocity,\" Vogel answers. This argument may carry more weight if we had literally a single fun, AI-made game. This past month alone, multiple Epic leaders have publicly defended the company's \"all in\" pivot to AI-assisted development, calling backlash to AI assets in Fortnite \"silly.\" In interviews with GamesRadar+, many game developers said they simply do not want to offload thinking and",
+   "image": "https://cdn.mos.cms.futurecdn.net/VN2gVwqfJLyPHiQu2F2ZNA-1920-80.jpg",
+   "ts": 1797289157.1668746,
+   "msg": 1712
+  },
+  "ec04f00d2cb5": {
+   "url": "https://www.gamesradar.com/games/adventure/mina-the-hollower-devs-were-absolutely-nervous-about-making-a-game-that-looks-like-links-awakening-but-doesnt-play-like-classic-zelda/",
+   "source": "GamesRadar",
+   "title": "Mina the Hollower devs were \"absolutely\" nervous about making a game that doesn't play like Zelda",
+   "summary": "\"People are so Zelda-brained about everything\"",
+   "content": "null Mina the Hollower takes obvious visual inspiration from The Legend of Zelda: Link's Awakening, but it deviates substantially from the classic Zelda formula. Its combat and world design is more akin to a Souls game, and its puzzles are much more open-ended than the lock-and-key format that define Nintendo's series. So was developer Yacht Club Games nervous about turning away the audience who was coming to Mina the Hollower hoping for the second coming of Game Boy Zelda? \"Absolutely, yes,\" programmer David D'Angelo says when I pose the question. \"That's always a tricky thing with games in general. Just take Shovel Knight. Someone will play it and they think it's DuckTales, and they go, 'oh, the bouncing isn't working like DuckTales. I press this button and it does the down thrust instead of pressing this and doing the cane.'\" This kind of friction is \"always there in a small way,\" unless you're building a game that's \"just hitting the notes of another trend,\" D'Angelo notes. \"That was definitely a concern, but we did try to make sure it would be satisfying for those kind of players too. There are puzzles in the game. Exploration, which is a huge part of Zelda, is a huge part of Mina. Whatever reason you like Zelda, hopefully you can find that in Mina, even though it plays really differently, or might not have the same percentages of the things you like.\" The expectations that Zelda players bring to Mina were a challenge from a design perspective, too. \"People are so Zelda-brained about everything,\" designer and director Sean Velasco jokes. \"The thing that keeps coming to mind is my sister got the ax that you throw early on and used it to destroy some of the bushes that were over a gap, and then she could jump over into the gap and get to it. But then when you die, you lose the item, and she didn't get it again. She's like, 'How do I get across? I can't get across anymore. I can't solve the puzzle. How do I do this?' The answer, of course, is that you just approach it a little bit closer and whip them.\" \"One of the biggest parts of the game people struggled with was they would go to the bayou and it has water and they would think they need the flippers,\" D'Angelo adds. \"We knew about that before release and we did as much as we could to try to help you understand that you don't need the flippers to get through the water. But people come up with expectations, they see that water, they're thinking Zelda, and they immediately go, 'I need the flippers.' There's only so much we can do to make you not just rely on your instincts. It's a big, big challenge.\" Mina the Hollower builds on a wide range of influences, which D'Angelo compares to Quentin Tarantino films – if those tributes are deployed well enough, they'll somehow feel original. Thankfully, Yacht Club Games was smart about how it put them all together, which is why Mina the Hollower is one of the best games of 2026 . Check out our full Mina the Hollower review to find out why it's one of my new retro-style favorites",
+   "image": "https://cdn.mos.cms.futurecdn.net/ftDZTqb7doxp7QxFCvmYNi-1920-80.jpg",
+   "ts": 1797289158.8299916,
+   "msg": 1713
+  },
+  "38ee6702510e": {
+   "url": "https://www.gamesradar.com/games/mass-effect/mass-effects-male-commander-shepard-says-in-the-face-of-biowares-closure-its-been-wonderful-to-watch-mass-effect-fans-coming-together-for-save-mass-effect/",
+   "source": "GamesRadar",
+   "title": "Mass Effect's male Commander Shepard says \"it's been wonderful\" seeing Save Mass Effect movement",
+   "summary": "Shepard himself is behind the #SaveMassEffect wave",
+   "content": "null Mark Meer, voice of male Commander Shepard in BioWare's Mass Effect series, says it's \"inspiring\" to see fans come together to try to \"Save Mass Effect\" following the studio's shutdown under EA. Meer fielded questions from fans in a recent Reddit AMA , with one user asking what he would say to the #SaveMassEffect devotees. \"Congratulations to all of you on everything you've done so far,\" Meer responds. \"In the face of BioWare's closure, it's been wonderful to watch Mass Effect fans coming together out of shared love for a universe that means so much to them. The billboard campaign, the petitions, the outpouring of fan art, cosplay, and more has been inspiring - I salute you all and you have my continuing support.\" Other developers, like those behind the Mass Effect-esque RPG The Expanse: Osiris Reborn, have also backed the revival movement . Even at The Game Awards , BioWare had a sizable presence thanks to former studio members or fellow game devs paying tribute to the RPG powerhouse. Outside the event venue, fans set up a billboard truck pleading with show host Geoff Keighley to help save Mass Effect. BioWare co-founder Trent Oster said earlier this month that getting any material support behind the series would be \"very hard,\" as \"support is like thick fog. It looks solid, but as you approach it melts away.\" Some fans have hoped to see Cyberpunk 2077 and The Witcher 4 house CD Projekt Red, which is apparently in the market for more IP, snap up Mass Effect. Oster agreed that CDPR would be a \"great home\" for the series , as the studio itself demonstrates what could have been for BioWare had it never been saddled with corporate ownership. \"RPGs rule the world\": Former BioWare lead celebrates The Game Awards despite Mass Effect 5 cancellation, says \"the future is going to be incredible\"",
+   "image": "https://cdn.mos.cms.futurecdn.net/fEdmdSWuCDdYumTt6ikdwi-1920-80.jpg",
+   "ts": 1797289160.5213578,
+   "msg": 1714
+  },
+  "9fc4a130b59c": {
+   "url": "https://www.polygon.com/kotor-remake-ben-starr-jennifer-hale-alix-wilton-regan-interview/",
+   "source": "Polygon",
+   "title": "KOTOR Remake’s Cast Knows the Stakes Are High: ‘The Pressure Is Huge’",
+   "summary": "The cast of Star Wars: Knights of the Old Republic Remake explains what the emotionally charged project means to them.",
+   "content": "It was more than your standard cast reveal. It felt like Hale, an actress that is so important to the series’ history, publicly giving the newcomers her blessing in front of fans who might have been skeptical about the remake giving its once silent Jedi protagonist a voice. Watch the moment back, and you can catch Hale grabbing Wilton Regan’s hand as the trio introduced themselves, a physical symbol of support from one actress to another.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/kotor-remake-bastila-shan.jpg",
+   "ts": 1797289162.2225788,
+   "msg": 1715
+  },
+  "7ea5f0d1826b": {
+   "url": "https://insider-gaming.com/vejrgang-escapes-fc-pro-open-despite-points-deduction/",
+   "source": "Insider Gaming",
+   "title": "Vejrgang Escapes FC Pro Open Group Stage Despite Points Deduction",
+   "summary": "After losing his 15 points for winning all five of his opening round matches, Vejrgang then won his remaining five in EA FC 27's FC Pro Open The post Vejrgang Escapes FC Pro Open Group Stage Despite Points Deduction appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1797289164.030584,
+   "msg": 1716
   }
  },
- "updated_at": "2026-12-14T21:51:24Z"
+ "updated_at": "2026-12-14T23:03:20Z"
 }
