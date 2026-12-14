@@ -1,7 +1,6 @@
 {
- "telegram_offset": 990434163,
+ "telegram_offset": 990434164,
  "seen": {
-  "f8c10b4bb980": 1796026269.76192,
   "69022f89f6a6": 1796031831.1759536,
   "0ad6e44070e5": 1796031934.4019072,
   "cfb155403107": 1796031935.9830089,
@@ -1954,18 +1953,11 @@
   "7febb0d77b2d": 1797216199.8780482,
   "d44728346773": 1797216203.6091979,
   "4818b978dce7": 1797222613.3619776,
-  "eb9847ec385d": 1797222644.080244
+  "eb9847ec385d": 1797222644.080244,
+  "4c8f61d27455": 1797239616.2429364,
+  "3f6c60523a72": 1797239800.45577
  },
  "sent": [
-  {
-   "id": "f8c10b4bb980",
-   "ts": 1796026270.2709296,
-   "source": "Polygon",
-   "title": "Mortal Kombat Creators Join Forces to Save a Real 6-Year-Old Boy Named Raiden",
-   "game": "Mortal Kombat",
-   "event": "mortal kombat creators raiden charity fundraiser",
-   "msg": 752
-  },
   {
    "id": "0ad6e44070e5",
    "ts": 1796031934.782884,
@@ -9381,6 +9373,15 @@
    "game": "Rainbow Six Mobile",
    "event": "rainbow six mobile shutting down 2027",
    "msg": 1631
+  },
+  {
+   "id": "3f6c60523a72",
+   "ts": 1797239801.031958,
+   "source": "IGN",
+   "title": "Microsoft Issues Statement After AI Moderation Incorrectly Banned Xbox Users for Unlocking Profanity-Riddled GTA 6 Achievement",
+   "game": "Grand Theft Auto VI",
+   "event": "microsoft ai bans xbox users gta 6 achievement",
+   "msg": 1639
   }
  ],
  "pending": {
@@ -12374,16 +12375,16 @@
    "ts": 1797216204.0096548,
    "msg": 1630
   },
-  "eb9847ec385d": {
-   "url": "https://www.polygon.com/ubisoft-shutting-down-rainbox-six-mobile-2027/",
-   "source": "Polygon",
-   "title": "Ubisoft Is Officially Shutting Down Its New Rainbow Six Game in 2027",
-   "summary": "Rainbow Six Mobile is shutting down in 2027, Ubisoft announced just months after the Android and iOS R6 game officially launched.",
-   "content": "Ubisoft is shutting down its latest Rainbow Six game, which it first launched four years ago, the publisher announced Thursday. A spinoff of the popular tactical shooter Rainbow Six Siege developed for Android and iOS devices , Ubisoft's Rainbow Six Mobile is being \"sunset\" in January 2027.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/r6-mobile.jpg",
-   "ts": 1797222644.4843314,
-   "msg": 1631
+  "3f6c60523a72": {
+   "url": "https://www.ign.com/articles/microsoft-issues-statement-after-ai-moderation-incorrectly-banned-xbox-users-for-unlocking-profanity-riddled-gta-6-achievement",
+   "source": "IGN",
+   "title": "Microsoft Issues Statement After AI Moderation Incorrectly Banned Xbox Users for Unlocking Profanity-Riddled GTA 6 Achievement",
+   "summary": "Microsoft has admitted its AI moderation tools incorrectly banned Xbox users for unlocking a profanity-riddled GTA 6 achievement after trolls hunted public profiles to report.",
+   "content": "Microsoft has admitted its AI moderation tools incorrectly banned Xbox users for unlocking a profanity-riddled GTA 6 achievement after trolls hunted public profiles to report. Xbox players of Rockstar’s game found themselves inexplicably banned after unlocking the “T**s Ass Drug Money” achievement , which is awarded for completing all Chapter 2 main missions. It turns out that this achievement was being automatically shared online when, by default, it created a public activity feed item on the Xbox network. Seeing the achievement title, some players — or trolls — reacted by reporting player accounts. Microsoft’s AI moderation tools, seemingly incapable of telling the difference between a genuine report of profanity and a simple achievement unlock, automatically issued bans. As you’d expect, this sparked a vociferous backlash online, and a race to lock down profiles in a bid to avoid an automatic ban from the AI moderation tools. \"Anyone can go on your profile and report it resulting in a 2-day suspension,\" one affected Xbox user said in a post on reddit with 8,900 upvotes. \"Once reported, it seems Xbox are using an automated system which detects the words and instantly suspends you for two days. Because It’s a 2-day suspension there is no ability to appeal it either and it counts as a strike on your account (multiple strikes = perm ban). I would highly recommend deleting this achievement from your activity feed. \"From a user perspective this is ridiculous that I’m getting a 2-day suspension because I completed a mission on a game. For context: This foolishness is on Instagram with many doing it and I’ve just fallen victim to it… Thought I’d save you all the time as I spent over an hour trying to find out why I’ve been suspended.\" It seems trolls picked up on the issue and had their fun with it, seeking out public Xbox profiles that had automatically shared the GTA 6 achievement and reporting it. One person even admitted to doing this to their brother's account just to \"see if it works.\" Now, Microsoft has held its hands up, and in a statement published on social media promised to lift all the bans it dished out for this reason. Here’s the statement in full: Some XBOX accounts were incorrectly suspended by our systems after achievements containing profanity were automatically shared online and reported by other players. We've since issued a fix and began removing any suspensions that were given for this reason. The issue raises further questions about the reliability of AI tools for things like moderation, and that lack of humans involved in the process as video game companies — indeed pretty much all companies that require online moderation of some kind — attempt to cut costs through AI-powered automation. \"Automatic AI banning systems need to be outlawed, it's not just gaming but this shit is causing people to be banned everywhere for stupid reasons,\" one angry Xbox user said . \"So they allow the achievement on their platform then ban anyone for getting it. Hilariously dumb,\" another added . It’s also put the Xbox activity feed under the microscope, with some players calling on Microsoft to ditch it entirely due to a perceived lack of use and the threat of automatic bans for uploading clips, screenshots, and now unlocking achievements from video games. The situation with GTA 6 has rekindled memories of trouble some Baldur's Gate 3 players got into for sharing screenshots and clips of its sex scenes through the Xbox activity feed. \"I found a glitch where Jason was showering, Lucia walked in and started talking to him, and Jason clothes reappeared while he continued to shower,\" another banned Xbox player said . \"I captured the video to show my friends and it automatically uploaded to the Xbox network. 10 minutes later my account was suspended two days for uploading graphic content (Jason’s ass lol).\" We’ve got the Official Grand Theft Auto 6 guide here on IGN, complete with comprehensive walkthroughs for every chapter and missi",
+   "image": "https://assets-prd.ignimgs.com/2023/12/07/gta6-trailer-4k-00-00-38-29-still001-1701962524689.png",
+   "ts": 1797239801.0319633,
+   "msg": 1639
   }
  },
- "updated_at": "2026-12-14T06:39:24Z"
+ "updated_at": "2026-12-14T09:20:37Z"
 }
