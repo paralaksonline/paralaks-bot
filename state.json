@@ -1,10 +1,6 @@
 {
  "telegram_offset": 990434163,
  "seen": {
-  "4e5e6148301a": 1796003571.4580448,
-  "51d438eae71e": 1796003585.0828965,
-  "e9789eb92acf": 1796003585.0829234,
-  "c0616234380b": 1796003585.0829313,
   "7fd29325da7a": 1796010988.4340303,
   "a3de49ae150f": 1796010993.0228853,
   "72e38afd9014": 1796010993.0229146,
@@ -1952,18 +1948,17 @@
   "f9f53c762fba": 1797209360.881911,
   "004c65066311": 1797209360.8819168,
   "138fd3d7666e": 1797209362.4980729,
-  "fbdf1571798f": 1797209364.3245945
+  "fbdf1571798f": 1797209364.3245945,
+  "e55803e8b185": 1797216195.5063195,
+  "604f844ede6b": 1797216195.5063195,
+  "a0552c0e6fef": 1797216195.5063195,
+  "7b8b5d24b9f9": 1797216195.5063195,
+  "8394ecd37d06": 1797216195.5063195,
+  "9897ef06aa6e": 1797216195.5063195,
+  "7febb0d77b2d": 1797216199.8780482,
+  "d44728346773": 1797216203.6091979
  },
  "sent": [
-  {
-   "id": "c0616234380b",
-   "ts": 1796003585.406473,
-   "source": "Gematsu",
-   "title": "Seasons of Books and Keys launches January 28, 2027",
-   "game": "Seasons of Books and Keys",
-   "event": "seasons of books and keys release date announced",
-   "msg": 750
-  },
   {
    "id": "72e38afd9014",
    "ts": 1796010993.413648,
@@ -9370,29 +9365,27 @@
    "game": "Power Rangers: Battle for the Grid",
    "event": "nway studio shuts down",
    "msg": 1628
+  },
+  {
+   "id": "7febb0d77b2d",
+   "ts": 1797216202.409051,
+   "source": "VGC",
+   "title": "Should you kill or spare Halifax in GTA 6?",
+   "game": "Grand Theft Auto VI",
+   "event": "gta 6 halifax choice guide",
+   "msg": 1629
+  },
+  {
+   "id": "d44728346773",
+   "ts": 1797216204.0096464,
+   "source": "PC Gamer",
+   "title": "Thief's light-touch steampunk works because it makes industrialization and technology seem threatening: 'It's an invasion from the future'",
+   "game": "Thief",
+   "event": "thief steampunk design perspective interview",
+   "msg": 1630
   }
  ],
  "pending": {
-  "eb1a97100de2": {
-   "url": "https://www.gematsu.com/2026/12/chaotic-online-co-op-game-dogs-vs-robots-announced-for-pc",
-   "source": "Gematsu",
-   "title": "Chaotic online co-op game Dogs vs. Robots announced for PC",
-   "summary": "Tender Claws has announced Dogs vs. Robots, a “chaotic online cooperative game where players take …",
-   "content": "Tender Claws has announced Dogs vs. Robots, a “chaotic online cooperative game where players take … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Dogs-vs-Robots-Ann_12-09-26.jpg",
-   "ts": 1796839242.3378625,
-   "msg": 1315
-  },
-  "53a5e97e76be": {
-   "url": "https://www.gematsu.com/2026/12/three-in-one-short-comedy-adventure-games-collection-quest-quest-announced-for-pc-now-available",
-   "source": "Gematsu",
-   "title": "Three-in-one short comedy adventure games collection Quest Quest announced for PC, now available",
-   "summary": "Publisher and developer nap club, and developer WINGS has announced Quest Quest, a three-in-one collection …",
-   "content": "Publisher and developer nap club, and developer WINGS has announced Quest Quest, a three-in-one collection … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Quest-Quest-Launch_12-09-26.jpg",
-   "ts": 1796839243.9665926,
-   "msg": 1316
-  },
   "b13b8bbeeefa": {
    "url": "https://www.gamesradar.com/games/fortnite/fortnite-ai-backlash-is-silly-epic-games-co-founder-says-not-a-single-asset-looks-like-slop-and-hed-know-because-hes-played-fortnite-longer-than-you-and-owns-2-807-skins/",
    "source": "GamesRadar",
@@ -12372,7 +12365,27 @@
    "image": "https://assets-prd.ignimgs.com/2026/12/14/nway-power-rangers-shutting-down-1797207496764.png",
    "ts": 1797209364.7239347,
    "msg": 1628
+  },
+  "7febb0d77b2d": {
+   "url": "https://www.videogameschronicle.com/guide/should-you-shoot-halifax-in-gta-6-kill-or-spare-him-in-dubious-provenance/",
+   "source": "VGC",
+   "title": "Should you kill or spare Halifax in GTA 6?",
+   "summary": "What happens if you shoot Benjamin Halifax?",
+   "content": "What happens if you shoot Benjamin Halifax? Source",
+   "image": "https://www.videogameschronicle.com/files/2026/11/GTA-6-Dubious-Provenance-Mission-Walkthrough-6.jpg",
+   "ts": 1797216202.4090645,
+   "msg": 1629
+  },
+  "d44728346773": {
+   "url": "https://www.pcgamer.com/games/sim/thiefs-light-touch-steampunk-works-because-it-makes-industrialization-and-technology-seem-threatening-its-an-invasion-from-the-future/",
+   "source": "PC Gamer",
+   "title": "Thief's light-touch steampunk works because it makes industrialization and technology seem threatening: 'It's an invasion from the future'",
+   "summary": "\"The technology part became the noose that's tightening,\" as Daniel Thron said.",
+   "content": "<p>Jody's first computer was a Commodore 64, so he remembers having to use a code wheel to play Pool of Radiance. A former music journalist who interviewed everyone from Giorgio Moroder to Trent Reznor, Jody also co-hosted Australia's first radio show about videogames, <a href=\"https://zedgamesau.net/tag/jody-macgregor\" target=\"_blank\">Zed Games</a>. He's written for <a href=\"https://www.rockpapershotgun.com/authors/jody-macgregor\" target=\"_blank\">Rock Paper Shotgun</a>, The Big Issue, <a href=\"https://www.gamesradar.com/author/jody-macgregor/\" target=\"_blank\">GamesRadar</a>, <a href=\"http://www.zam.com/author/jody-macgregor\" target=\"_blank\">Zam</a>, <a href=\"https://web.archive.org/web/20170606042647/http://www.glixel.com/contributor/jody-macgregor\" target=\"_blank\">Glixel</a>, <a href=\"https://fiveoutoftenmagazine.com/downloads/issue-16-identity/\" target=\"_blank\">Five Out of Ten Magazine</a>, and <a href=\"https://web.archive.org/web/20171009125722/https://www.playboy.com/authors/jody-macgregor\" target=\"_blank\">Playboy.com</a>, whose cheques with the bunny logo made for fun conversations at the bank. Jody's first article for PC Gamer was about the <a href=\"https://www.pcgamer.com/the-audio-of-alien-isolation/\">audio of Alien Isolation</a>, published in 2015, and since then he's written about <a href=\"https://www.pcgamer.com/why-silent-hill-belongs-on-pc/\">why Silent Hill belongs on PC</a>, <a href=\"https://www.pcgamer.com/10-years-on-recettear-an-item-shops-tale-is-still-the-best-fantasy-shopkeeper-tycoon-game/\">why Recettear: An Item Shop's Tale is the best fantasy shopkeeper tycoon game</a>, and <a href=\"https://www.pcgamer.com/there-is-so-so-much-weird-shit-in-lost-ark/\">how weird Lost Ark can get</a>. Jody edited PC Gamer Indie from 2017 to 2018, and he eventually lived up to his promise to play every Warhammer videogame.</p> The Thief games get called steampunk, though they lack some of the genre's hallmarks. I don't just mean because Garrett doesn't wear goggles and a top hat with cogs glued on, or fly around in a zeppelin. There's none of the Victoriana, no analogues of the British Empire. Instead it's closer to noir than a gaslamp London. The steampunk elements of Thief are just one ingredient in the gumbo, alongside noir, horror, and fantasy. Speaking to Locke Vincent for an episode of Nightdive's Deep Dive series, Daniel Thron—artist and cutscene director on the original Thief, as well as a voice actor who played everything from The Eye to apebeasts—talked about what makes Thief feel coherent rather than \"a crazy quilt of all these different ideas.\" Thron gave lead artist Mark Lizotte \"all the credit\" for making sure steampunk didn't overwhelm the other parts of Thief. \"I love steampunk,\" Thron said, \"but it's very, very difficult. You have to have a really light touch with that, like a little goes a long, long way. And for me it can overstate itself and it becomes more novelty than story.\" \"Look how tall our top hats are!\" as interviewer Vincent put it. Thron agreed, going on to explain how Thief's prophesied Metal Age isn't something you're supposed to look forward to. \"That stuff is totally fun, but for the kind of storytelling Thief wanted to be doing it's a delicate thing to pull off, and I think that Mark had such a mastery over how much was too much and just putting in enough that it seemed a natural part of the world. Then as we grew that together we developed—especially into Thief 2 and beyond—we landed on a sensibility that the best way to have things like steampunk work isn't, 'Let's take a modern thing and make it a radio but it's made of pipes,' this kind of thing, but rather it's more like in the Industrial Revolution. When you see all those old photos, technology feels like an encumbrance on the people there. It's not fun. It's an invasion from the future. This is what's coming and it's going to eat you alive, and it will crawl into everything.\" Early on in Thief you find flashbang grenades and explosi",
+   "image": "https://cdn.mos.cms.futurecdn.net/43ATXJSV5JVwRRBRSQBBYN-1920-80.jpg",
+   "ts": 1797216204.0096548,
+   "msg": 1630
   }
  },
- "updated_at": "2026-12-14T00:53:20Z"
+ "updated_at": "2026-12-14T02:47:19Z"
 }
