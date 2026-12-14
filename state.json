@@ -1,23 +1,6 @@
 {
  "telegram_offset": 990434165,
  "seen": {
-  "92ef032b12c1": 1796056585.3472366,
-  "54ebcd503732": 1796056587.2183764,
-  "51baf54bd069": 1796056588.956691,
-  "4470703ff0b7": 1796056588.956789,
-  "c810f7e962b2": 1796056588.9567983,
-  "76ec93761567": 1796056588.956803,
-  "7046c0412d70": 1796056590.7114575,
-  "3aae63ab2c1b": 1796056592.4529095,
-  "26b491215fac": 1796060245.7180207,
-  "1f825c94c1c5": 1796060366.2535555,
-  "bdd1ddc88207": 1796060368.0280395,
-  "9d2d5f017bfd": 1796060369.7991824,
-  "26a4b5ed6312": 1796060371.5512218,
-  "c069ac34b7ee": 1796060373.3527384,
-  "7c2a205ab41b": 1796060375.1411233,
-  "eaded063cfe7": 1796060376.9181592,
-  "64b334e47c4a": 1796060378.6847365,
   "15aa5c63a8dc": 1796063764.3048563,
   "b7425aa682b5": 1796063764.3048873,
   "6a0bf545f717": 1796063766.0984592,
@@ -1999,117 +1982,38 @@
   "30ad7c3b5e2f": 1797265858.6059349,
   "00750886eaa5": 1797265858.6060102,
   "1872d3fa05e6": 1797265858.6060212,
-  "f492e6406e66": 1797265858.6060271
+  "f492e6406e66": 1797265858.6060271,
+  "e6f2d87b54a3": 1797271079.1777925,
+  "fcaa564b1680": 1797271079.1777925,
+  "a5537fe7ca21": 1797271079.1777925,
+  "145ff6627b06": 1797271079.1777925,
+  "05be1617bb88": 1797271079.1777925,
+  "de120ef3446d": 1797271079.1777925,
+  "18c00ec4c03d": 1797271079.1777925,
+  "576cd455b609": 1797271079.1777925,
+  "82fddf2e17e0": 1797271079.1777925,
+  "3f07b88671b8": 1797271079.1777925,
+  "4f5dba121e2f": 1797271079.1777925,
+  "2885d6bb85a9": 1797271079.1777925,
+  "abc6c1491856": 1797271079.1777925,
+  "3c6927970a12": 1797271195.3945565,
+  "e94806d7f6b9": 1797271197.0898004,
+  "70242d35bec0": 1797271198.768716,
+  "26b34c40142c": 1797271200.5016599,
+  "78afef0a9168": 1797271203.0862248,
+  "373bf6bb4b3d": 1797271204.7597783,
+  "6936a5fe5a0f": 1797271206.5000334,
+  "2676a931979c": 1797271208.1937757,
+  "971e8e34547a": 1797271339.48396,
+  "230d409bc6eb": 1797271339.4839892,
+  "846ac967082a": 1797271341.3364358,
+  "e5875e397ad9": 1797271341.336495,
+  "cad28542b8cf": 1797271343.052264,
+  "d8f12fffc467": 1797271344.7225962,
+  "31cfceb55e2d": 1797271346.405188,
+  "2933a15f61df": 1797271346.4052284
  },
  "sent": [
-  {
-   "id": "92ef032b12c1",
-   "ts": 1796056586.0182376,
-   "source": "VGC",
-   "title": "GTA 6: All Randy’s Wish List car locations",
-   "game": "Grand Theft Auto 6",
-   "event": "gta 6 all randys wish list car locations",
-   "msg": 777
-  },
-  {
-   "id": "54ebcd503732",
-   "ts": 1796056587.7565734,
-   "source": "Gematsu",
-   "title": "Devolver Direct: Volvy’s Game Factory set for December 3",
-   "game": "",
-   "event": "devolver direct volvys game factory december 3",
-   "msg": 778
-  },
-  {
-   "id": "76ec93761567",
-   "ts": 1796056589.5113287,
-   "source": "Polygon",
-   "title": "All Port Gellhorn standout vehicles in GTA 6",
-   "game": "Grand Theft Auto 6",
-   "event": "gta 6 all port gellhorn standout vehicles guide",
-   "msg": 779
-  },
-  {
-   "id": "7046c0412d70",
-   "ts": 1796056591.2527976,
-   "source": "Polygon",
-   "title": "It’s the End of an Era for Fallout and Elder Scrolls Publisher Zenimax",
-   "game": "",
-   "event": "zenimax media changes name to bethesda softworks",
-   "msg": 780
-  },
-  {
-   "id": "3aae63ab2c1b",
-   "ts": 1796056593.0307453,
-   "source": "Gematsu",
-   "title": "Attack on Titan 3 demo launches December 1",
-   "game": "Attack on Titan 3",
-   "event": "attack on titan 3 demo launches december 1",
-   "msg": 781
-  },
-  {
-   "id": "1f825c94c1c5",
-   "ts": 1796060366.8279085,
-   "source": "IGN",
-   "title": "GTA 6 Ending Explained",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 ending explained and story details",
-   "msg": 782
-  },
-  {
-   "id": "bdd1ddc88207",
-   "ts": 1796060368.5990694,
-   "source": "IGN",
-   "title": "Why GTA 6's Breakfast Run Is the Gaming Moment of the Year",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 breakfast run gaming moment of the year",
-   "msg": 783
-  },
-  {
-   "id": "9d2d5f017bfd",
-   "ts": 1796060370.3510933,
-   "source": "IGN",
-   "title": "Warhammer 40,000: Dawn of War 4 Review So Far",
-   "game": "Warhammer 40,000: Dawn of War 4",
-   "event": "warhammer 40k dawn of war 4 review so far",
-   "msg": 784
-  },
-  {
-   "id": "26a4b5ed6312",
-   "ts": 1796060372.1526253,
-   "source": "IGN",
-   "title": "A Baldur's Gate 3 Fan Is Adding a Bunch of New Romance Content",
-   "game": "Baldur's Gate 3",
-   "event": "baldurs gate 3 fan adding new romance and cuddle content",
-   "msg": 785
-  },
-  {
-   "id": "c069ac34b7ee",
-   "ts": 1796060373.9410133,
-   "source": "Eurogamer",
-   "title": "Citizen Sleeper creator exploring comics and maybe an animated show, and offers update on tabletop role-playing game",
-   "game": "Citizen Sleeper",
-   "event": "citizen sleeper creator exploring comics and animated show",
-   "msg": 786
-  },
-  {
-   "id": "7c2a205ab41b",
-   "ts": 1796060375.718042,
-   "source": "Polygon",
-   "title": "First Official Star Wars Starfighter Trailer Finally Shows Where Star Wars Goes Next",
-   "game": "Star Wars: Starfighter",
-   "event": "star wars starfighter first official trailer released",
-   "msg": 787
-  },
-  {
-   "id": "eaded063cfe7",
-   "ts": 1796060377.4845982,
-   "source": "Polygon",
-   "title": "The Game Awards Announces Official Fan-Voted 2026 GOTY Nominees",
-   "game": "",
-   "event": "the game awards announces 2026 goty nominees",
-   "msg": 788
-  },
   {
    "id": "b7425aa682b5",
    "ts": 1796063764.8983512,
@@ -9534,129 +9438,126 @@
    "game": "Silver Palace",
    "event": "silver palace active redeem codes guide",
    "msg": 1675
+  },
+  {
+   "id": "3c6927970a12",
+   "ts": 1797271195.8897111,
+   "source": "IGN",
+   "title": "At 250GB, Final Fantasy 7 Revelation Is Bigger Than GTA 6, PC Specs Confirmed",
+   "game": "Final Fantasy 7 Revelation",
+   "event": "final fantasy 7 revelation pc specs and storage size",
+   "msg": 1682
+  },
+  {
+   "id": "e94806d7f6b9",
+   "ts": 1797271197.5686061,
+   "source": "IGN",
+   "title": "You Can Now Preorder The Stunning Duskbloods Limited Edition Nintendo Switch 2 In The UK",
+   "game": "The Duskbloods",
+   "event": "the duskbloods limited edition switch 2 preorders",
+   "msg": 1683
+  },
+  {
+   "id": "70242d35bec0",
+   "ts": 1797271199.3015232,
+   "source": "Polygon",
+   "title": "'Solitaire' Is the Latest Victim of the Everything-Gets-Worse Era",
+   "game": "Microsoft Solitaire",
+   "event": "microsoft solitaire changes over the years",
+   "msg": 1684
+  },
+  {
+   "id": "26b34c40142c",
+   "ts": 1797271201.886115,
+   "source": "Insider Gaming",
+   "title": "FaZe Vegas and Gentle Mates Set One Hell of a Standard For CDL 2027",
+   "game": "Call of Duty League",
+   "event": "cdl 2027 kicks off with faze vegas and gentle mates",
+   "msg": 1685
+  },
+  {
+   "id": "78afef0a9168",
+   "ts": 1797271203.559702,
+   "source": "PC Gamer",
+   "title": "After pivoting to Web3 gaming and NFTs, Power Rangers: Battle for the Grid developer nWay is shutting down",
+   "game": "Power Rangers: Battle for the Grid",
+   "event": "nway developer shutting down after web3 pivot",
+   "msg": 1686
+  },
+  {
+   "id": "373bf6bb4b3d",
+   "ts": 1797271205.299923,
+   "source": "GamesRadar",
+   "title": "Valve recruits Gabe Newell and explores Half-Life 2's \"unfinished third episode\" in book update",
+   "game": "Half-Life 2",
+   "event": "half life 2 raising the bar book update with gabe newell",
+   "msg": 1687
+  },
+  {
+   "id": "6936a5fe5a0f",
+   "ts": 1797271206.9936666,
+   "source": "GamesRadar",
+   "title": "Lords of the Fallen 2 is already has DLC for 2028 \"with new bosses, enemies, quests and equipment\"",
+   "game": "Lords of the Fallen 2",
+   "event": "lords of the fallen 2 dlc planned for 2028",
+   "msg": 1688
+  },
+  {
+   "id": "2676a931979c",
+   "ts": 1797271208.6727374,
+   "source": "GamesRadar",
+   "title": "Tales of the Abyss Reprise cuts swimsuit event, but \"there's no specific reason for this removal\"",
+   "game": "Tales of the Abyss Reprise",
+   "event": "tales of the abyss reprise removes swimsuit event",
+   "msg": 1689
+  },
+  {
+   "id": "230d409bc6eb",
+   "ts": 1797271340.1363163,
+   "source": "Insider Gaming",
+   "title": "Fnatic Sweeps G2 to Win Valorant Home Ground 2026",
+   "game": "Valorant",
+   "event": "fnatic sweeps g2 to win valorant home ground 2026",
+   "msg": 1690
+  },
+  {
+   "id": "e5875e397ad9",
+   "ts": 1797271341.8521566,
+   "source": "GamesRadar",
+   "title": "The best RPG of 2026 has taken a discount for PS5 and Xbox players, making it cheaper than on Steam",
+   "game": "The Blood of Dawnwalker",
+   "event": "best rpg of 2026 gets discount for ps5 and xbox",
+   "msg": 1691
+  },
+  {
+   "id": "cad28542b8cf",
+   "ts": 1797271343.5224912,
+   "source": "GamesRadar",
+   "title": "Armored Core 6 player count triples on Steam as FromSoftware announces new game Prisoner's Vigil",
+   "game": "Armored Core 6",
+   "event": "armored core 6 player count triples on steam",
+   "msg": 1692
+  },
+  {
+   "id": "d8f12fffc467",
+   "ts": 1797271345.205075,
+   "source": "GamesRadar",
+   "title": "Silksong patched after Sea of Sorrow DLC to make the screaming quieter and the fishing easier",
+   "game": "Silksong",
+   "event": "silksong patched after sea of sorrow dlc",
+   "msg": 1693
+  },
+  {
+   "id": "2933a15f61df",
+   "ts": 1797271346.868771,
+   "source": "GamesRadar",
+   "title": "GTA 6 boss says it's \"harder to know where to stop\" with complexity in games thanks to new consoles",
+   "game": "Grand Theft Auto VI",
+   "event": "gta 6 boss says complexity is harder with new consoles",
+   "msg": 1694
   }
  ],
  "pending": {
-  "094078e34eac": {
-   "url": "https://www.gamesradar.com/games/survival/palworld-communications-lead-reacts-to-pocketpair-not-receiving-any-award-nominations-in-2026-id-have-loved-to-see-the-team-recognised/",
-   "source": "GamesRadar",
-   "title": "Palworld communications lead reacts to Pocketpair not receiving any award nominations in 2026",
-   "summary": "Bucky is taking the Game Awards snub in stride",
-   "content": "null It's never easy for a game developer to lose out on a big award, but I can only imagine it's even worse being left out of the list of nominees entirely. That's the position Palworld developer Pocketpair has found itself after releasing the survival hit's 1.0 update this year, but it's famously outspoken publishing and communications lead, Bucky, is taking it all in stride. For the filthy casuals among us (no judgment), Palworld could have been eligible for the 2026 awards season despite initially launching in 2024 because it wasn't until this year that its 1.0 update brought it out of early access and it fully launched. Unfortunately though, with the Golden Joysticks in the rearview and the Game Awards nominations having recently been confirmed as excluding Palworld, it looks like Pocketpair isn't winning any major awards this year. That's been a big blow to the game's diehard community, but people in that group would do well to read this reaction from Mr. Palworld himself: \"With the last few awards lists now out, it looks like Palworld is ending 2026 without any nominations,\" he writes. \"I’d have loved to see the team recognised, but we’ve already had an incredible year and seeing so many of you enjoy 1.0 has given us plenty to celebrate. \"Thank you so much for your endless support! The last 2 years have truly been life-changing and I'm grateful to have played a small part in it.\" While Bucky is respectably dignified in his response to the multiple snubs this year, he's still holding out hope for one last chance at validation. \"That said, if we somehow sneak into the Steam Awards nominations...forgive me for I shall be spamming for your votes!\" he says. \"The beacons will be lit, gamers.\" With the last few awards lists now out, it looks like Palworld is ending 2026 without any nominations.I’d have loved to see the team recognised, but we’ve already had an incredible year and seeing so many of you enjoy 1.0 has given us plenty to celebrate. Thank you so much for your endless support! The last 2 years have truly been life-changing and I'm grateful to have played a small part in it. ...that said, if we somehow sneak into the Steam Awards nominations...forgive me for I shall be spamming for your votes! The beacons will be lit, gamers😇 December 9, 2026 If I can offer some humble words of encouragement to Pocketpair, having played quite a bit of Palworld during early access, it not being nominated probably has much more to do with the unparalleled slate of releases this year across a wide range of genres. GTA 6 , the literal biggest game of all time, came out just a few weeks ago, so it's easy to forget that so did Resident Evil Requiem, Pragmata, Marvel's Wolverine, 007 First Light, The Blood of Dawnwalker, and more relevant to Palworld, huge online co-op sensations like Valheim 1.0, Path of Exile 2 1.0, and Big Walk. In other words, I'm glad to hear Bucky, and hopefully by extension Pocketpair, isn't too disheartened to miss out on this year's awards season. Palworld's a winner in our hearts. Palworld 1.1 is an update \"based on fan requests,\" Pocketpair lead teases, and it's arriving in under 2 weeks",
-   "image": "https://cdn.mos.cms.futurecdn.net/jU3HQtpVt8azFw4GmDC9f8-1920-80.jpg",
-   "ts": 1796870407.6175334,
-   "msg": 1354
-  },
-  "894c7c66a746": {
-   "url": "https://www.pcgamer.com/gaming-industry/events-conferences/what-time-is-the-game-awards-2026/",
-   "source": "PC Gamer",
-   "title": "The Game Awards premieres live on Thursday, here's exactly when and where to watch and what to expect",
-   "summary": "Trailers, more trailers, and some trophies too.",
-   "content": "<p><br></p> The end of another year is here which means its GOTY season. Among oh so many other award-giving bodies (PC Gamer included, not for nuthin'), the flashiest of them is The Game Awards hosted by Geoff Keighley live from Los Angeles. As always, TGA will have musical performances, world premiere trailers, and guest appearances. Oh, and they'll probably remember to hand out some awards too. What time are The Game Awards 2026? The Game Awards take place live in Los Angeles at 4:30 pm Pacific on Thursday, December 10 this year. It streams on basically any service you can name, and a few I didn't even realize aired live events: YouTube , Twitch , Facebook , Spotify , and, for some reason, PlayStation 5 live TV . Here's when it airs in other time zones around the world: Location Time Los Angeles 4:30 pm PST New York 7:30 pm EST São Paulo 9:30 pm BRT London 12:30 am GMT, December 11 Berlin 1:30 am CET, December 11 Sydney 11:30 am AEDT, December 11 Auckland 1:30 pm NZDT, December 11 What games will be at The Game Awards? You can check out the full list of The Game Awards nominees for 2026 and expect all the big names on the nominees list to be present at the show. The biggest nomination categories are pretty dominated by: Rockstar (GTA 6) Remedy (Control Resonant) IO Interactive (007 First Light), Capcom (Resident Evil Requiem, Pragmata) S-Game (Phantom Blade Zero) Nintendo (Ocarina of Time remake) As ever, the actual awards part of The Game Awards is going to get elbowed outta the way by a bunch of World Premiere trailers, so it's a mix of an actual awards show with trophies and speeches with a usual gaming trailer showcase. Here's some of what Geoff Keighley has teased so far: A \"new technology\" called Soul Atomic Heart: The Cube Something about The Witcher series Crossfire Exodus",
-   "image": "https://cdn.mos.cms.futurecdn.net/d3GDWQw79MfNTGgYBGiFA9-1920-80.jpg",
-   "ts": 1796870409.1482296,
-   "msg": 1355
-  },
-  "d7aef002466e": {
-   "url": "https://www.gematsu.com/2026/12/dokapon-kingdom-connect-2-introduces-mine-yoshizaki-designed-characters-endgame-rush-mode",
-   "source": "Gematsu",
-   "title": "Dokapon Kingdom: Connect 2 introduces Mine Yoshizaki-designed characters, Endgame Rush mode",
-   "summary": "Publishers Compile Heart and Idea Factory International, and developer Sting have released new information and …",
-   "content": "Publishers Compile Heart and Idea Factory International, and developer Sting have released new information and … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Dokapon-Kingdom-Connect-2_2026_12-09-26_001.jpg",
-   "ts": 1796876383.0994914,
-   "msg": 1356
-  },
-  "42acf8172ad3": {
-   "url": "https://www.pcgamer.com/games/fighting/looks-like-injustice-3-has-leaked-right-before-the-game-awards/",
-   "source": "PC Gamer",
-   "title": "Looks like Injustice 3 has leaked right before The Game Awards",
-   "summary": "The new Batsuit looks quite decent.",
-   "content": "<p>Jody's first computer was a Commodore 64, so he remembers having to use a code wheel to play Pool of Radiance. A former music journalist who interviewed everyone from Giorgio Moroder to Trent Reznor, Jody also co-hosted Australia's first radio show about videogames, <a href=\"https://zedgamesau.net/tag/jody-macgregor\" target=\"_blank\">Zed Games</a>. He's written for <a href=\"https://www.rockpapershotgun.com/authors/jody-macgregor\" target=\"_blank\">Rock Paper Shotgun</a>, The Big Issue, <a href=\"https://www.gamesradar.com/author/jody-macgregor/\" target=\"_blank\">GamesRadar</a>, <a href=\"http://www.zam.com/author/jody-macgregor\" target=\"_blank\">Zam</a>, <a href=\"https://web.archive.org/web/20170606042647/http://www.glixel.com/contributor/jody-macgregor\" target=\"_blank\">Glixel</a>, <a href=\"https://fiveoutoftenmagazine.com/downloads/issue-16-identity/\" target=\"_blank\">Five Out of Ten Magazine</a>, and <a href=\"https://web.archive.org/web/20171009125722/https://www.playboy.com/authors/jody-macgregor\" target=\"_blank\">Playboy.com</a>, whose cheques with the bunny logo made for fun conversations at the bank. Jody's first article for PC Gamer was about the <a href=\"https://www.pcgamer.com/the-audio-of-alien-isolation/\">audio of Alien Isolation</a>, published in 2015, and since then he's written about <a href=\"https://www.pcgamer.com/why-silent-hill-belongs-on-pc/\">why Silent Hill belongs on PC</a>, <a href=\"https://www.pcgamer.com/10-years-on-recettear-an-item-shops-tale-is-still-the-best-fantasy-shopkeeper-tycoon-game/\">why Recettear: An Item Shop's Tale is the best fantasy shopkeeper tycoon game</a>, and <a href=\"https://www.pcgamer.com/there-is-so-so-much-weird-shit-in-lost-ark/\">how weird Lost Ark can get</a>. Jody edited PC Gamer Indie from 2017 to 2018, and he eventually lived up to his promise to play every Warhammer videogame.</p> The last time the possibility of NetherRealm making Injustice 3 leaked was in May, thanks to the résumé of a Warner Bros. Games employee . And it's not like anybody was surprised the studio that has made four Kombats Mortal might be making a third Injustice. It is interesting that the latest leak has come so close to The Game Awards, however. Add it to the list of things to expect, just below confirmed stuff like something Witcher-related and whatever \"Soul\" turns out to be , but above Half-Life 3. The leak is a piece of key art showing Batman and Superman, with menacing red eyes, as well as three screens showing Batwoman and Batman, who seems to be piloting a version of the Justice Buster suit he used in the comics as a way of powering up to take on the Justice League if they ever went rogue. While some fans were hoping Injustice 3 might be an opportunity for the series to move past its \"Evil Superman\" storyline and do something different, this art suggests it won't. Unless that's what they want us to think and there's a Shocking Twist at the end of the first act, or an alternate universe, or time travel, or Superboy reboots reality by punching it really hard. It wouldn't be the first time. If Injustice 3 turns out to be more of the same, that would still be fine by me. Injustice 2 is one of the more beginner-friendly fighting games ever made, easy to get your friends into, but with a long-game of gear-collecting and upgrades that can easily devour dozens of hours. Incredible facial animation too, which is an odd thing for a fighting game to prioritize though I'm glad it did. Steam sale dates : When's the next event? Epic Store free games : What's free right now? Free PC games : The best freebies you can grab 2026 games : This year's upcoming releases Free Steam games : No purchase necessary",
-   "image": "https://cdn.mos.cms.futurecdn.net/9D5UDmWP2i7iKJrrnYMtbY-1920-80.jpg",
-   "ts": 1796882857.7065523,
-   "msg": 1357
-  },
-  "ec9dd9ad78f5": {
-   "url": "https://www.gematsu.com/2026/12/multiple-disney-owned-ip-game-trailers-registered-in-eidr-ahead-of-the-game-awards-2026",
-   "source": "Gematsu",
-   "title": "Multiple Disney-owned IP game trailers registered in EIDR ahead of The Game Awards 2026",
-   "summary": "Several announcement trailers for games based on Disney-owned intellectual property have appeared in the Entertainment …",
-   "content": "Several announcement trailers for games based on Disney-owned intellectual property have appeared in the Entertainment … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/TGA-2026-Trailers-Leak-Disney_12-09-26.jpg",
-   "ts": 1796882859.254292,
-   "msg": 1358
-  },
-  "7d207f9cd05f": {
-   "url": "https://insider-gaming.com/new-fallout-game-released-on-pc-cozy-vibes/",
-   "source": "Insider Gaming",
-   "title": "New Fallout Game with Cozy Wasteland Vibes Released on PC",
-   "summary": "There's an all-new and cozy Fallout game exclusively on PC, and it's a charitable thing backed by Bethesda Game Studios. The post New Fallout Game with Cozy Wasteland Vibes Released on PC appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1796896835.658191,
-   "msg": 1366
-  },
-  "9add0b48e8e6": {
-   "url": "https://www.eurogamer.net/tencent-ubisoft-500-million-investment-vantage-studios",
-   "source": "Eurogamer",
-   "title": "Ubisoft to receive nearly $500m more from Tencent as it increases stake in subsidiary that controls Assassin's Creed, Rainbow Six and Far Cry",
-   "summary": "Ubisoft is receiving additional investment from Tencent , the Chinese conglomerate that already has a large stake in the company. Ubisoft reportedly signed a deal that gives Tencent an even bigger share in subsidiary company Vantage Studios, and voting rights, in exchange for €448m (£373m / $487m). Read more",
-   "content": "",
-   "image": "https://assetsio.gnwcdn.com/ubisoft_twGFEoN.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "ts": 1796896837.4139578,
-   "msg": 1367
-  },
-  "cf6d46acc85b": {
-   "url": "https://www.polygon.com/gta-6-online-summer-2027/",
-   "source": "Polygon",
-   "title": "GTA 6 Online is reportedly still months away",
-   "summary": "A new report from Kotaku suggests that GTA 6 Online could not be coming before summer 2027.",
-   "content": "Fans have been waiting for over a decade for Grand Theft Auto 6 , and if reports are correct, there'll be several months before this generation's version of GTA Online launches. While GTA 5' s online component launched in October 2013, just weeks after the single-player game, Kotaku reports that GTA 6 Online won't appear until at least the summer of 2027.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/jason_and_lucia_02.jpg",
-   "ts": 1796896839.0977418,
-   "msg": 1368
-  },
-  "74e61ff802bc": {
-   "url": "https://insider-gaming.com/simpsons-hit-run-remake-trailer-registered-online/",
-   "source": "Insider Gaming",
-   "title": "Simpsons Hit & Run Remake Trailer Registered Online",
-   "summary": "Despite rumors of its cancellation, a Simpsons Hit & Run trailer has been registered online ahead of The Game Awards 2026. The post Simpsons Hit & Run Remake Trailer Registered Online appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1796902883.3634214,
-   "msg": 1369
-  },
-  "e13faef88cd1": {
-   "url": "https://www.polygon.com/video/of-course-critical-role-is-making-a-video-game/",
-   "source": "Polygon",
-   "title": "Of course Critical Role is making a video game",
-   "summary": "Travis Willingham and Micah McFarland, narrative designer for ROCKBEASTS, stopped by Polygon's The Game Awards interview suite to talk about why a Critical Role game was such a natural move.#TGA #CriticalRole #VideoGameNews",
-   "content": "Travis Willingham and Micah McFarland, narrative designer for ROCKBEASTS, stopped by Polygon's The Game Awards interview suite to talk about why a Critical Role game was such a natural move.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/of-course-critical-role-is-making-a-video-game.png",
-   "ts": 1796902885.0271294,
-   "msg": 1370
-  },
-  "0da9bc6e8a2b": {
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-fans-discover-new-stash-bag-money-glitch-just-2-days-after-rockstar-killed-the-last-one-ive-tried-it-but-its-harder-to-pull-off/",
-   "source": "GamesRadar",
-   "title": "GTA 6 fans discover new stash bag money glitch just 2 days after Rockstar killed the last one",
-   "summary": "I mean, it's not impossible, but the convenience of just dropping a bag is gone",
-   "content": "null Despite Rockstar killing the existing GTA 6 money glitch in the newest patch, the community has already found a way to cheat the system once again. GTA 6 is all about breaking the law and getting money illicitly, and, in an almost metanarrative way, players have done that with a glitch that lets Jason or Lucia double the value of their stolen goods by simply dropping them. Like the long arm of the law coming down on the duo of protagonists, Rockstar released a new GTA 6 patch and the evil glitch was dead . But like Rocky going the distance with Apollo Creed, the indomitable human spirit has emerged, and would-be criminals have found another way to double their money with little effort. As pointed out by YouTube user Leonida Mojo , a new in-game glitch has emerged after Rockstar killed the last one. The good news is, the new GTA 6 money glitch works pretty well, but this time around it's not quite as simple as dropping a bag and picking it back up. To do the new money glitch, you need to have Jason and Lucia together, have a stash bag (obviously), and a wall you can press up against. This time around, you need to use the command to hand over the stash bag (D-Pad right and Circle/B), immediately go forward into cover (R1/RB), and before the stash bag is handed over, input the hand over stash bag command again. If done correctly, your bag's value should be doubled when you switch to your partner. Having tested it myself, I can confirm the timing is a little awkward, but it does work. Of course, now that the info is out there, it's only a matter of time until Rockstar kills this glitch too. So if you want to break the game to meet savings goals or pay off a lawyer, I'd be quick about it. Playing Rockstar's new game? Be sure to read through our GTA 6 review and look through our GTA 6 guides for more knowledge on the 2026 behemoth.",
-   "image": "https://cdn.mos.cms.futurecdn.net/sxWdBUBimAc5dB53dcoBxh-1920-80.jpg",
-   "ts": 1796902886.6410792,
-   "msg": 1371
-  },
-  "8b8940dc1d45": {
-   "url": "https://www.gamesradar.com/hardware/handhelds/sonys-new-playstation-portal-has-128gb-of-internal-storage-these-are-the-top-theories-as-to-why/",
-   "source": "GamesRadar",
-   "title": "Sony's new PlayStation Portal has 128GB of internal storage, these are the top theories as to why",
-   "summary": "Sony launches its revised PlayStation Portal in Japan today, with 128GB of internal storage, but without any further details, fans are left to guess what that upgrade is for.",
-   "content": "null Last month, Sony announced it would be releasing a new version of the PlayStation Portal for Japan only, at the same price and with the same Midnight Black colorway that's been available across other parts of the world for some time. There's just one major change; the newer handheld version includes 128GB of internal storage. At the time, the brand didn't explain what that space was going to be used for and, on the day of its release, we still don't know. The new PlayStation Portal is due to drop in Japan today, December 10, about dead-on a month since Sony promised more information was to follow. More details have come our way, but only in the form of that 128GB figure, and only from Famitsu 's hands-on with the new device. Sony initially stated the upgrade was designed to support \"future functionality,\" - a super helpful snippet of vagueness. We've been patient enough, so let's start guessing. The first and most obvious answer is that the upgrade will allow for games to be locally stored and played on the handheld. 128GB is a notable upgrade, but it's certainly not enough to support a PS5 library. Besides, the system's weaker Snapdragon processor won't be able to keep those titles chugging along in competition with the best gaming handhelds on the market. Could current component shortages have hampered Sony's big Portal plans? Potentially, but half-baking with 128GB isn't really serving anyone. It's unlikely we're looking at a full handheld upgrade here. The next theory hits streaming services. On the road with your Portal but lose internet access? That 128GB could be reserved for shiny new streaming apps (not currently available on the device) to download and store content to continue offline functionality. Sony's device hasn't supported streaming or native web browsing since its launch. (Image credit: Future / Phil Hayton) The final, and potentially the most unrealistic, theory comes from Sony's recent movements to make the Portal more child-friendly. A new update just a couple of days ago added the cloud streaming feature on child accounts and enabled parental controls in one fell swoop. If Sony is looking to bring its Portal to the Switch fight, that additional storage could support more offline child-friendly features and content. Sony has promised its plans will be announced in due course, though many expected those details to come alongside the revised Japanese handheld. As it stands now, we're none the wiser as to how that storage will be used, though don't get too smart about trying to see for yourself. This device is limited to Japan-only accounts with some heavy restrictions on who can actually use it. Until Sony's done testing whatever it's got cooking, we'll have to wait to see where the PlayStation Portal is heading next. PlayStation Portal | $249.99 at Amazon We're rounding up plenty more of the best PS5 accessories and taking a look at the best retro handhelds for something a little more old-school.",
-   "image": "https://cdn.mos.cms.futurecdn.net/3o6FCEpyAhMo9XZGUFBAi9-1920-80.jpg",
-   "ts": 1796902899.4934413,
-   "msg": 1372
-  },
   "4284bac8d6ca": {
    "url": "https://www.polygon.com/control-resonant-big-update-free-demo/",
    "source": "Polygon",
@@ -12526,7 +12427,137 @@
    "image": null,
    "ts": 1797265857.4058363,
    "msg": 1675
+  },
+  "3c6927970a12": {
+   "url": "https://www.ign.com/articles/final-fantasy-7-pc-system-requirements",
+   "source": "IGN",
+   "title": "At 250GB, Final Fantasy 7 Revelation Is Bigger Than GTA 6, PC Specs Confirmed",
+   "summary": "Final Fantasy 7 Revelation is going to be the first of the remake trilogy to actually come out on PC day-and-date with the console version, and while the system requirements are actually quite reasonable, you're going to need a lot of storage to play it.",
+   "content": "Final Fantasy 7 Revelation is going to be the first of the remake trilogy to actually come out on PC day-and-date with the console version, and while the system requirements are actually quite reasonable, you're going to need a lot of storage to play it. The Final Fantasy 7 Revelation system requirements dropped over the weekend, and probably the most eye-catching spec callout is for storage: you're going to need 250GB of space. And, like a lot of recent games, you can't rely on slower and cheaper storage for this one, as it straight up just requires an SSD to run. That is a ton of space for a single-player game to take up, and I'd bet that a huge portion of that is for cutscenes. To put that number in perspective, Call of Duty: Modern Warfare 4 takes up just a bit more space on my SSD at 286GB, while both World of Warcraft Forever and Midnight take up a combined 142GB — and that's with a ton of mods. Even GTA 6 is smaller, taking up 'only' 210GB on my PS5 at the time of writing. Revealing the Final Fantasy VII Revelation PC specs. https://t.co/WetZZ16o3o — FINAL FANTASY VII (@finalfantasyvii) December 11, 2026 What makes that storage requirement harder to swallow is how expensive SSDs are getting lately. A good 1TB SSD is going to cost you at least $120 these days, and that's if you grab an older SATA drive. Newer M.2 drives are going to be even more costly. To get around that cost, a lot of people are running on 512GB drives these days, and FF7 Revelation is going to hog half of that storage. Luckily, as long as you have the space, Final Fantasy 7 Revelation isn't going to be that hard to run otherwise. Square Enix is calling for an RTX 2060 or a Radeon RX 6600 for 1080p at 30 fps. That's not ideal, but it is an attainable enough spec that most people should be able to get the game running. If you want to max the game out to, as Square Enix puts it \"enjoy the immersive experience that only the PC version can offer,\" you're going to need a solid 8-core CPU like the Ryzen 7 7700 and an Nvidia GeForce RTX 5070 Ti . That final spec is to run the game at 4K with 60 fps and the graphics quality set to 'high.' Hopefully, Square Enix has some decent upscaling solutions, because if you're throwing a $1,500 GPU at it, you should be able to max the game out at 4K with DLSS or FSR enabled. Final Fantasy 7 Revelation launches on PC, along with Xbox Series X and S and PS5, on April 8, and so we're going to see just how it runs soon enough. But don't think that the huge size is going to be limited to PC. While the game is going to have a disc on PS5 , it'll require a huge download, as director Naoki Hamaguchi has hinted that the final size would end up around 200GB . And, now we know that it will be exceeding that number.",
+   "image": "https://assets-prd.ignimgs.com/2026/12/14/ss-08ac266ff651e59f3af6021e46ce7391b60fdeae-1920x1080-1797265386871.jpg",
+   "ts": 1797271195.8897154,
+   "msg": 1682
+  },
+  "e94806d7f6b9": {
+   "url": "https://www.ign.com/articles/duskbloods-limited-edition-nintendo-switch-2-preorders-uk",
+   "source": "IGN",
+   "title": "You Can Now Preorder The Stunning Duskbloods Limited Edition Nintendo Switch 2 In The UK",
+   "summary": "Pre-order The Duskbloods Limited Edition Nintendo Switch 2 for £434.85 at ShopTo, or £426.15 with Gold membership, ahead of its 18 March 2027 release.",
+   "content": "After The Legend of Zelda’s 40th Anniversary Edition of the Switch 2 became one of the best-looking special edition Nintendo consoles yet, FromSoftware lovers can get geared up for The Duskbloods with its own limited-edition console set to come out alongside the developer’s next game. Ahead of its release on 18 March 2027, The Duskbloods Limited Edition Nintendo Switch 2 console is now available to pre-order for £434.85 at ShopTo , though you can get yours for as little as £426.15 if you spend enough with the retailer to earn its Gold membership tier . Like the TLOZ version matching Link’s tunic and Hyrule Field with earthy green Joy-Con 2s, the Duskblood’s Switch 2 upcoming bloody multiplayer action game with appropriate blood red/red wine-coloured controllers and dark red wheel pattern on the top — along with a properly eye-catching blood moon design all over the back of the dock, and an adorned emblem-heavy design over the rear of the console, as well. It is incredibly important to keep in mind, on the other hand, that this console does not come with the Duskbloods Nintendo Switch 2 game itself; that is also still available to pre-order at ShopTo for £53.85 , as low as £52.77 with that aforementioned Gold membership. Besides the incredibly stylish blood red Joy-Con controllers and decoration for a chic-and-sleek console and dock, the Duskbloods Edition of the Nintendo Switch 2 still comes with all the regular technological bells and whistles of the regular system, including its 7.9-inch 1080p display, 256GB of internal storage, mouse functionality with the Joy-Con 2 controllers in supported games, and the ability to play compatible titles in up to 4K at 60fps when docked. This Duskbloods Switch 2 has already sold out at Smyths UK , and we soon expect ShopTo to follow, even though the console is not even shipping out until March of next year. With that, though it may sound a bit cliché, be sure to grab yours whilst you can.",
+   "image": "https://assets-prd.ignimgs.com/2026/12/14/duskbloods-limited-edition-nintendo-switch-2-preorders-cover-1797260860150.jpg",
+   "ts": 1797271197.56861,
+   "msg": 1683
+  },
+  "70242d35bec0": {
+   "url": "https://www.polygon.com/solitaire-free-classic-game-subscription-price-change-microsoft-pc/",
+   "source": "Polygon",
+   "title": "'Solitaire' Is the Latest Victim of the Everything-Gets-Worse Era",
+   "summary": "PC gamers are learning that the classic card title has changed from its early days on Windows",
+   "content": "The card game Solitaire used to be a tried-and-true way to waste time for Windows owners, but the experience is way different in 2026 than when it originally launched in 1990. Technically, Solitaire is still free — as in free-to-play. If you play it now, though, you'll be bombarded with obnoxious banners and pop-up ads. If you want the unvarnished experience, you'll have to pay a subscription.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/solitaire.JPG",
+   "ts": 1797271199.3015268,
+   "msg": 1684
+  },
+  "26b34c40142c": {
+   "url": "https://insider-gaming.com/faze-vegas-gentle-mates-new-standard-cdl-2027/",
+   "source": "Insider Gaming",
+   "title": "FaZe Vegas and Gentle Mates Set One Hell of a Standard For CDL 2027",
+   "summary": "This past weekend, the CDL 2027 kicked off, and the likes of FaZe Vegas and the Paris Gentle Mates set one hell of a high bar. The post FaZe Vegas and Gentle Mates Set One Hell of a Standard For CDL 2027 appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1797271201.886119,
+   "msg": 1685
+  },
+  "78afef0a9168": {
+   "url": "https://www.pcgamer.com/games/fighting/after-pivoting-to-web3-gaming-and-nfts-power-rangers-battle-for-the-grid-developer-nway-is-shutting-down/",
+   "source": "PC Gamer",
+   "title": "After pivoting to Web3 gaming and NFTs, Power Rangers: Battle for the Grid developer nWay is shutting down",
+   "summary": "The closure was announced by the company's CEO on LinkedIn.",
+   "content": "<p>Rick has been fascinated by PC gaming since he was seven years old, when he used to sneak into his dad's home office for covert sessions of Doom. He grew up on a diet of similarly unsuitable games, with favourites including Quake, Thief, Half-Life and Deus Ex. Between 2013 and 2022, Rick was games editor of Custom PC magazine and associated website <a href=\"http://bit-tech.net/\" target=\"_blank\">bit-tech.net</a>. But he's always kept one foot in freelance games journalism, writing for publications like Edge, Eurogamer, the Guardian and, naturally, PC Gamer. While he'll play anything that can be controlled with a keyboard and mouse, he has a particular passion for first-person shooters and immersive sims.</p> Earlier this month, nWay Inc announced that its fighting game Power Rangers: Battle for the Grid would be delisted from stores and online services would end. No specific reason for this was given at the time, but it turns out that nWay itself is also shutting down. NWay CEO Steve Kuroki announced the studio's closure in a LinkedIn post : \"After 15 years, nWay is closing its doors, and by the end of the year, our final two games, Power Rangers: Legacy Wars and Battle for the Grid, will shut down their online services with it.\" Founded in 2011, nWay described itself as wanting to \"bring the fun of real-time multiplayer games across gaming platforms\". 2019's Battle for the Grid was probably the studio's most notable title for PC fans. A classically styled fighting game that let players battle as Power Rangers and villains from across the various series, it was praised for its array of characters and the surprising depth of its fighting system. In 2020, nWay was acquired by Animoca Brands, after which the studio pivoted hard into Web3 and NFT-based game development. Its various projects over the last few years include building a pay-to-earn NFT game for the 2022 Olympics, as well as the blockchain-based, play-to-earn fighting game Wreck League . It also ran a Web3-based gaming platform called nWayPlay, which officially shut down last year . It's not clear how this shift toward Web3 gaming affected nWay's prospects. But given the NFT market was already collapsing in 2022 and has largely been swept aside by the AI boom, it’s hard to imagine it did the company any favours. Weirdly, Battle for the Grid was due to be delisted on December 4. But at the time of writing, the game and all of its DLC are still available to purchase on Steam . On December 8, the delisting date was updated by nWay to December 11. But that deadline has also passed, and the game remains available to buy. Online services are still due to cease on December 31, and the game itself could disappear from stores at any time. So if you're a Power Rangers fan and somehow still haven't picked up Battle for the Grid, you might want to do that before you lose the chance forever. 2026 games : All the upcoming games Best PC games : Our all-time favorites Free PC games : Freebie fest Best FPS games : Finest gunplay Best RPGs : Grand adventures Best co-op games : Better together",
+   "image": "https://cdn.mos.cms.futurecdn.net/gPHmnukusrWZfqPT2WnCxZ-1920-80.jpg",
+   "ts": 1797271203.5597055,
+   "msg": 1686
+  },
+  "373bf6bb4b3d": {
+   "url": "https://www.gamesradar.com/games/fps/valve-recruits-gabe-newell-and-explores-half-life-2s-unfinished-third-episode-in-an-update-to-a-book-that-was-out-of-print-for-over-20-years/",
+   "source": "GamesRadar",
+   "title": "Valve recruits Gabe Newell and explores Half-Life 2's \"unfinished third episode\" in book update",
+   "summary": "After 23 years, Valve will re-release Half-Life 2: Raising the Bar",
+   "content": "null Valve has a new-again Half-Life 2 book in the works, featuring a fresh foreword from company co-founder Gabe Newell and additional pages that dig into the game's history and the missing Episode 3, some 23 years after the original release. Valve can barely put a Steam Machine together in today's AI-fueled memory crisis, but at least we have books. \"Half-Life 2: Raising the Bar is making its return this June 15th,\" Valve announced today, sharing a new listing page from publisher Dark Horse (which itself plugs partner Penguin Random House). The new version of the book costs $59.99 and will ship June 15, 2027. Valve says \"this new expanded edition covers the Half-Life 2 episodes for the first time, features a new foreword by Gabe Newell, and an updated cover.\" This updated hardback version of the book \"details the development of the seminal game series, featuring art, interviews, and development notes from the Valve team,\" the store description says. Importantly, \"This edition provides fans with a new cover, refreshed interior presentation, and additional pages to explore content from Episodes 1 and 2, as well as the unfinished third episode.\" That last bit is sure to raise an eyebrow The original Half-Life 2: Raising the Bar was first published in 2004 but was later discontinued. An eBay search sees the original book listed for anywhere from $300 to $1,000. Fans of the series have been hoping for an update on the book for ages. Valve previously said , amid Half-Life's 20th-anniversary celebrations, that an update to Raising the Bar would be released in 2025. It appears things got complicated, but at least the new version is finally on the way. \"Originally published in 2004, this book captured the story of Half-Life 2's development but missed the episodic content that followed,\" Valve said at the time. \"This new edition concludes the Half-Life 2 development story, with never-before-seen concept art from Episode One and Episode Two, along with ideas and experiments for the third episode that never came to be.\" You'll be shocked to hear that, despite persistent rumors, neither Half-Life 3 nor Episode 3 were revealed at this year's Game Awards showcase. Here's everything that was announced at The Game Awards 2026 . Gabe Newell made Steam after going \"f*** these publishers\" due to the broken relationship with Half-Life publisher Sierra, Counter-Strike co-creator says",
+   "image": "https://cdn.mos.cms.futurecdn.net/Y6M5z74vQCZzUAVsR3nTqe-1920-80.webp",
+   "ts": 1797271205.2999258,
+   "msg": 1687
+  },
+  "6936a5fe5a0f": {
+   "url": "https://www.gamesradar.com/games/action-rpg/soulslike-sequel-lords-of-the-fallen-2-is-already-planning-dlc-for-2028-with-new-bosses-enemies-quests-and-equipment/",
+   "source": "GamesRadar",
+   "title": "Lords of the Fallen 2 is already has DLC for 2028 \"with new bosses, enemies, quests and equipment\"",
+   "summary": "No rest for the wicked, as they say",
+   "content": "<p>Anthony is an Irish entertainment and games journalist, now based in Glasgow. He previously served as Senior Anime Writer at Dexerto and News Editor at The Digital Fix, on top of providing work for Variety, IGN, Den of Geek, PC Gamer, and many more. Besides Studio Ghibli, horror movies, and The Muppets, he enjoys action-RPGs, heavy metal, and pro-wrestling. He interviewed Animal once, not that he won’t stop going on about it or anything.</p> The release of Lords of the Fallen 2 isn't here yet, but that isn't stopping developer Hexworks from touting DLC plans. As an incentive for pre-ordering, purchasing one of the special editions will unlock the added features at no extra charge. The official account posted about an expansion for Lords of the Fallen 2, expected to arrive sometime in 2028. \"Discover a brand-new biome, with new bosses, enemies, quests and equipment,\" says a blurb on the official Twitter account. To ensure you'll get access to all these wondrous added goodies, you can pick up the ultimate edition of Lords of the Fallen 2, pre-orders for which are now available. All versions get the devil horns emote and a special scythe, while owners of the deluxe edition get bronze, silver and gold tincts, early unlock of a new class, and the digital soundtrack. Lords of the Fallen II Expansion arrives in 2028.Discover a brand-new biome, with new bosses, enemies, quests & equipment.Included in the Ultimate Edition. Pre-order now: https://t.co/PtcK7CeI6x https://t.co/j4ZPXND86h December 12, 2026 The ultimate version, then, gets all of that, two more classes, and the upcoming DLC. It's a neat package, especially when you consider the price is only ten US dollars more than the deluxe tier. Of course, being advertised to about an expansion that's due a year after the game itself might seem a little over-zealous. However good this added biome may be, I can imagine most people who pre-ordered want to hear more about the base game they'll be getting, rather than bells and whistles coming months down the line. Lords of the Fallen 2 suffered a delay in November, moving from late 2026 to April 29, 2027. Thus far, this has been the only change in the schedule for the upcoming soulslike. If you want to get involved as soon as possible, you know what to do - and what you're getting for the bother. Lords of the Fallen 2 boss says \"a boxed copy pays a studio about half of what a digital one does,\" but \"we ship the disc anyway\"",
+   "image": "https://cdn.mos.cms.futurecdn.net/ChdnR7iEKBf5A8bEfzV4Rd-1920-80.jpg",
+   "ts": 1797271206.9936707,
+   "msg": 1688
+  },
+  "2676a931979c": {
+   "url": "https://www.gamesradar.com/games/jrpg/tales-of-the-abyss-reprise-cuts-the-original-jrpgs-horny-swimsuit-event-but-producer-says-theres-no-specific-reason-for-this-removal/",
+   "source": "GamesRadar",
+   "title": "Tales of the Abyss Reprise cuts swimsuit event, but \"there's no specific reason for this removal\"",
+   "summary": "\"It just doesn't seem to align with how we view things today, compared to 2005\"",
+   "content": "null Tales of the Abyss Reprise makes some controversial changes to the classic PS2 JRPG, including a revamped combat system that deemphasizes the party, along with a \"compressed\" storyline. One specific element that's getting excised entirely is a bathhouse sequence that originally featured some mildly raunchy jokes at the expense of the game's female characters. \"In the original, there was a scene where all the members of the group – men and women alike – went to bathe in an onsen, a hot spring,\" producer Yuki Ishikawa tells French outlet Gamekult , via Automaton (translated by DeepL and verified by a French-speaking member of the GamesRadar+ team). \"That was removed. Scenes like that were common in the Tales of series, not just in Abyss. There's no specific reason for this removal, but really, as you said, it just doesn't seem to align with how we view things today, compared to 2005. So we removed it.\" This spa scene is optional in the original game, and if you've seen any anime from the mid-'00s you can probably guess how it goes. The male characters look forward to seeing their female compatriots in revealing swimwear, the girls make their grand entrance, and we get some low-brow comedy around an accidental groping. You know, anime stuff. Whether or not that scene would be in good taste in 2026, it likely wouldn't fit with Bandai Namco's approach to Tales of the Abyss Reprise anyway, as many other tertiary story sequences have been cut back, too. \"We've actually compressed those elements that weren't central to the battle and action of the storyline,\" Ishikawa told GamesRadar+ in an interview ahead of the game's reveal. \"But for this one, really, we are seeing the world through Luke's perspective, following Luke's life and the timeline to make it a lot more immersing for the players.\" Despite the increased emphasis on the main storyline, Ishikawa was quick to note that \"there are lots of additional sequences to really enhance\" the stories of the party members, as well as plenty of Tales' signature skits. Just don't expect any swimsuit events in particular. The next Tales RPG is \"under development,\" producer says after a 5-year wait since Tales of Arise",
+   "image": "https://cdn.mos.cms.futurecdn.net/92RYoaAN5ckFLc3yNwiiSk-1920-80.jpg",
+   "ts": 1797271208.6727412,
+   "msg": 1689
+  },
+  "230d409bc6eb": {
+   "url": "https://insider-gaming.com/fnatic-win-valorant-home-ground-2026/",
+   "source": "Insider Gaming",
+   "title": "Fnatic Sweeps G2 to Win Valorant Home Ground 2026",
+   "summary": "Fnatic's new VCT EMEA roster impressed at Red Bull Valorant Home Ground, beating G2 Esports 3-0 to claim the Valorant trophy The post Fnatic Sweeps G2 to Win Valorant Home Ground 2026 appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1797271340.1363196,
+   "msg": 1690
+  },
+  "e5875e397ad9": {
+   "url": "https://www.gamesradar.com/games/action-rpg/the-game-award-winner-for-best-rpg-has-taken-a-discount-for-ps5-and-xbox-players-making-it-cheaper-than-on-steam/",
+   "source": "GamesRadar",
+   "title": "The best RPG of 2026 has taken a discount for PS5 and Xbox players, making it cheaper than on Steam",
+   "summary": "The Blood of Dawnwalker took home the award for \"best RPG\" at last week's game awards; now, it's discounted across the various platforms.",
+   "content": "<p>One of my earliest memories is playing SuperMario64 and wondering why the controller I held had three grips, but I only had two hands. Ever since I've been in love with video games and their technology. After graduating from Edinburgh Napier University with a degree in Journalism, I contributed to the Scottish Games Network and completed an Editorial Internship at Expert Reviews. Over the last decade, I’ve been managing my own <a href=\"http://www.youtube.com/GameCoping\"><u>YouTube channel</u></a> about my love of games too. These days, I'm one of the resident hardware nerds at GamesRadar+, and I take the lead on our coverage of gaming PCs, VR, controllers, gaming chairs, and content creation gear. Now, I better stop myself here before I get talking about my favourite games like HUNT: Showdown, Dishonored, and Towerfall Ascension. <br><br><strong>Location</strong>: UK Remote</p> The Blood of Dawnwalker went home after The Game Awards last week wearing the crown for the best RPG of 2026. That's quite an accomplishment for a debut title from a new studio, even if the dev team is made up of Witcher 3 veterans. It's even more impressive in a year when GTA 6, Phantom Blade Zero, Control Resonant, 007 First Light, and Crimson Desert all came out. To celebrate its win for best RPG , the developers behind Dawnwalker announced that there'd be a celebratory promotion on the game on Steam. That counted for both the Eclipse Edition and the regular version of the title that launched in September. It brought the price down from $69.99 to as low as $63.99. The Blood of Dawnwalker: was $69.99 now $47.49 But PS5 and Xbox players can do even better, because Blood of Dawnwalker is seeing a price drop at physical retailers too, which makes it even more affordable than on Valve's storefront. Over at Amazon, Best Buy, and Walmart, the price of the game is down to $49.99. In the UK, the game is down even cheaper at £42. UK: £42.95 at Amazon View Deal That's a hell of a steal for a Game Award winner which only came out in September and was likely one of the most highly anticipated launches of 2026. It really shows you the impact that the launch of GTA 6 has had when big, well-reviewed games like this haven't had a lot of conversation about them since launch - it's just been a really competitive year for games like these. You can see that at the various storefronts too, because when publishers like Bandai Namco are discounting their brand-new titles in an attempt to push game sales, the GTA 6 impact is definitely present. This was something I noticed during the Black Friday weekend too, with even Sony discounting its AAA exclusive titles from 2026 just to give gamers a bit more of an incentive to buy anything but GTA 6. (Image credit: Rebel Wolves) If you ask me, because it's been such a competitive year for big action, narrative, third-person games, we may be in the odd situation where the best RPG of the year (Dawnwalker) is also one of the most underrated games of the year. Yes, if you really dig down into the nitty-gritty definitions of an RPG, technically none of the actual GOTY nominees from last week were in that genre, while Dawnwalker definitely is. But all of the GOTY nominees steal so many RPG elements that you'd be mistaken for thinking any of them could be one. In reality, Dawnwalker walked away the winner in its category against Final Fantasy Resonance, Fire Emblem Fortune's Weave, Monster Hunter Stories 3, and Trails in the Sky. Having started playing Dawnwalker only in the last few weeks, I'm actually shocked it didn't get more nominations at the Game Awards, even one for Game of the Year. So far, it's actually threatening to steal my personal game of the year award away from Control Resonant and Big Walk, although the latter holds a very different place in my heart for its social aspects. The reasons I'm loving Dawnwalker are due to its very original spins on the typical fantasy RPG formula. (Image credit: Rebel Wolves) First of all",
+   "image": "https://cdn.mos.cms.futurecdn.net/89Xf2zb2qay6SHiao2WMW4-1920-80.jpg",
+   "ts": 1797271341.852163,
+   "msg": 1691
+  },
+  "cad28542b8cf": {
+   "url": "https://www.gamesradar.com/games/action/armored-core-6-player-count-triples-on-steam-as-fromsoftware-announces-new-game-prisoners-vigil-and-offers-a-50-percent-discount-too/",
+   "source": "GamesRadar",
+   "title": "Armored Core 6 player count triples on Steam as FromSoftware announces new game Prisoner's Vigil",
+   "summary": "More mech mayhem for everyone",
+   "content": "<p><br></p> Armored Core Prisoner's Vigil just saw its big reveal during The Game Awards last week – a big reveal that's apparently drawing fans of FromSoftware's mech series back to its last entry, Armored Core 6 . The player count – that of Armored Core 6: Fires of Rubicon – actually tripled from just a thousand players or so to over 4,000, as per SteamDB . This upward trend started right before The Game Awards (when intriguing rumors of a potential new FromSoftware mech game were circulating online, that is) on December 7, when the previous Armored Core's peak shot up to 4,619 concurrent players from only 1,099. Since then, it's remained steady around the 4,000 mark, boasting a 24-hour peak of 4,404 players as of today. It seems that rumors of another mech game (and subsequent confirmation following The Game Awards' exciting Armored Core Prisoner's Vigil reveal, of course) helped boost FromSoftware's 2023 gem back into the limelight – that and the fact that it's currently a whopping 50% off on Steam , placing it at just $29.99. It's important to note that the sixth Armored Core's highest peak is much , much higher than the figure we're seeing right now, though: 156,171, to be precise, which it hit at release. Who knows, however – Prisoner's Vigil might overtake that by a good bit, especially with the hype that FromSoftware itself has accumulated over the past few years. Folks only have it and The Duskbloods , a Switch 2 exclusive, to look forward to right now, after all. The new Armored Core is shaping up to be something special as well, with leads admitting its design revolves around a \"robust single-player experience\" – not to mention that it'll harbor FromSoftware's \"new approach to co-op\" (a two-player \"pilot and wingman\" style multiplayer I personally can't wait to see pan out). Fingers crossed it delivers come its 2027 release date… although something tells me it certainly will. Need even more to look forward to? In that case, check our quick roundup of the best new games to wishlist – across all platforms, that is.",
+   "image": "https://cdn.mos.cms.futurecdn.net/9URQumCdCF93iXNZivTyjH-1920-80.jpg",
+   "ts": 1797271343.5224938,
+   "msg": 1692
+  },
+  "d8f12fffc467": {
+   "url": "https://www.gamesradar.com/games/action/hollow-knight-silksong-patched-immediately-after-sea-of-sorrow-dlc-release-making-the-screaming-quieter-and-the-fishing-easier/",
+   "source": "GamesRadar",
+   "title": "Silksong patched after Sea of Sorrow DLC to make the screaming quieter and the fishing easier",
+   "summary": "Team Cherry is sorting out all the loud noises",
+   "content": "<p>Anthony is an Irish entertainment and games journalist, now based in Glasgow. He previously served as Senior Anime Writer at Dexerto and News Editor at The Digital Fix, on top of providing work for Variety, IGN, Den of Geek, PC Gamer, and many more. Besides Studio Ghibli, horror movies, and The Muppets, he enjoys action-RPGs, heavy metal, and pro-wrestling. He interviewed Animal once, not that he won’t stop going on about it or anything.</p> Last week was a good one for fans of Hollow Knight: Silksong , because we finally got the highly-anticipated DLC, Sea of Sorrow. Now that players have gotten to spend a little of time in the expansion, Team Cherry's issued an update to fix a few things, including how loud the Abyss is, just in case it was becoming distracting. No, seriously. \"Reduced volume of Abyss screams while in Undersea areas,\" read the patch notes . I mean, the screaming is bad enough in real life without needing more of it in a video game, am I right? Or is that just me? Anyway. Those sound effects could definitely be cacophonous. I considered the discomfort more of a feature than a bug, but I can easily imagine them being overwhelming for others, and such a change will almost certainly make playing through Undersea more pleasant, given how much movement back-and-forth the game requires generally. The DLC brings fishing to your quest across Pharloom, and there are a few quality-of-life improvements to that whole endeavour. The likelihood of catching certain fish will now reset properly if you quit the game and go back to the main menu. Obviously you weren't wrong if your fishing odds seemed to be gradually out of whack the more you did it, regardless of how often you left the game. On top of this, you now have a greater chance of getting a different reelbug to your previous catch on any given throw with your rod. The balance on these things is always tricky, and since it's a new mechanic, I wouldn't be surprised if Team Cherry winds up altering these odds again in a future update. Silksong hasn't been substantially patched in months, and it's not a coincidence one arrived now. That said, this is a fairly well-rounded set of tweaks, and the team does tend to zero in on what needs fixing quite quickly. Regardless, be sure to report anything out of the ordinary that you encounter, even if it's just some wailing that feels louder than it should. Hollow Knight: Silksong player counts explode on Steam to celebrate the launch of Sea of Sorrow DLC",
+   "image": "https://cdn.mos.cms.futurecdn.net/5G2jJbkbM58xVXDkeebGp6-1920-80.jpg",
+   "ts": 1797271345.2050822,
+   "msg": 1693
+  },
+  "2933a15f61df": {
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-boss-says-its-harder-to-know-where-to-stop-with-complexity-in-games-as-new-consoles-like-ps6-and-xbox-helix-loom/",
+   "source": "GamesRadar",
+   "title": "GTA 6 boss says it's \"harder to know where to stop\" with complexity in games thanks to new consoles",
+   "summary": "Rob Nelson says \"you have to figure out where you draw that line\" when it comes to that sophistication",
+   "content": "<p>I'm GamesRadar+'s Deputy News Editor, working alongside the rest of the news team to deliver cool gaming stories that we love. After spending more hours than I can count filling The University of Sheffield's student newspaper with Pokemon and indie game content, and picking up a degree in Journalism Studies, I started my career at GAMINGbible where I worked as a journalist for over a year and a half. I then became TechRadar Gaming's news writer, where I sourced stories and wrote about all sorts of intriguing topics. In my spare time, you're sure to find me on my Nintendo Switch or PS5 playing through story-driven RPGs like Xenoblade Chronicles and Persona 5 Royal, nuzlocking old Pokemon games, or going for a Victory Royale in Fortnite.</p> GTA 6 is arguably the most technically impressive game of all time with its attention to detail and complex systems, and Rockstar North co-studio head Rob Nelson admits that \"it becomes harder to know where to stop\" as consoles become more powerful and keep raising the bar. This is something that Rockstar has experienced from GTA 5 to Red Dead Redemption 2, and then, of course, GTA 6 itself. Speaking to GamesRadar+ in a recent interview, Nelson explains: \"As resolution has increased generation after generation of console, it becomes harder to know where to stop in terms of complexity or simplicity.\" Given that it's been 13 years between this and the last GTA entry… yeah, that thought process tracks. Nelson acknowledges that GTA 5 \"was pushing the PS3-era of consoles to the limit,\" and by the time Rockstar had finished with its PC version and getting GTA Online up and running properly, the team \"had been staring at the limitations\" of the game's systems for some time. Going into Red Dead Redemption 2, the team \"knew how to take advantage of that increase in memory\" provided by the PS4, allowing for \"more sophistication and complexity into the ambient world,\" especially with NPCs. That also wove together with the honor and law systems and the idea of giving players more choices over their actions. Rockstar wanted to \"make these systems more believable, more sophisticated, so that you could play with the world and watch things unfold\" – a lot of which came from what made sense in terms of things the devs felt players should be able to do. (Image credit: Rockstar Games) These were things that were considered all the way up to starting properly on GTA 6 – which Nelson notes came as Rockstar was finishing up Red Dead 2, though most devs remained focused on the cowboy adventure at that point. The devs were already aware of many of the improvements they wanted to make to the various systems that'd come into play in Leonida, and while all of this is \"building on this foundational knowledge,\" that doesn't mean it's an easy process. \"At this resolution, you expect a certain level of fidelity and sophistication, and you have to figure out where you draw that line,\" Nelson says. It's interesting that, while GTA 5 launched on PS3 and Xbox 360 barely two months before the next generation of consoles were released, GTA 6 has also landed towards what we can assume is near the end of the PS5 and Xbox Series X|S generation. Those current-gen consoles are now over six years old, after all, and Sony and Microsoft are talking more and more about what comes next with the eventual PS6 and Xbox Project Helix . I wonder if Nelson had this in mind as he acknowledges both the difficulty in knowing when to stop and, indeed, stopping. As GTA 6's lengthy development proves, Rockstar could probably keep tinkering at something endlessly if it really wanted to – but if it applied that mindset, we'd never get any new games from the studio at all. While you're here, be sure to read through our GTA 6 review and check out our GTA 6 guides .",
+   "image": "https://cdn.mos.cms.futurecdn.net/SP7nn8rYzBL4MseZshjQfX-1920-80.jpg",
+   "ts": 1797271346.8687742,
+   "msg": 1694
   }
  },
- "updated_at": "2026-12-14T16:34:53Z"
+ "updated_at": "2026-12-14T18:06:23Z"
 }
