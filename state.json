@@ -1,17 +1,6 @@
 {
  "telegram_offset": 990434164,
  "seen": {
-  "dee1c9f6d808": 1796039511.8343673,
-  "8f2e64130dfd": 1796039519.800836,
-  "7a4f0a5e34f8": 1796039521.420497,
-  "86f02df4778c": 1796039523.045274,
-  "d73d417aeb1b": 1796039523.045338,
-  "4add0997d8bd": 1796039523.0453434,
-  "2f6228d8a2a5": 1796043377.1844096,
-  "489c63b4f46c": 1796043544.2413712,
-  "69e8b369957a": 1796043544.2414024,
-  "89646248a8e6": 1796043544.24141,
-  "b76b839aca55": 1796043545.937507,
   "14a54564128d": 1796048574.0115035,
   "c6351f114fc4": 1796048750.799141,
   "62be7327eb4e": 1796048752.4738462,
@@ -1966,54 +1955,29 @@
   "e2bdc880fce7": 1797246929.2343185,
   "5147b88eaf43": 1797246931.0472665,
   "fd4e9eb0e823": 1797246932.9265592,
-  "2ae7bf717408": 1797246932.926667
+  "2ae7bf717408": 1797246932.926667,
+  "d9f9dd650d38": 1797253210.2963505,
+  "c0d8a92a88bb": 1797253210.2963505,
+  "f3d862125a70": 1797253210.2963505,
+  "b5c6518cf48b": 1797253210.2963505,
+  "22d6b0f10d31": 1797253223.3294091,
+  "c83d77d4a992": 1797253223.329437,
+  "a0efc1ee1664": 1797253225.2444868,
+  "147d459e7e2f": 1797253227.0845642,
+  "750d0493606c": 1797253227.0846314,
+  "6e9edbe496bf": 1797253229.0167062,
+  "44e20f463f43": 1797253230.7830236,
+  "fef3732b6d8c": 1797253230.7830896,
+  "2bf0e2b4df25": 1797253478.7711723,
+  "d625acd695d2": 1797253480.5790913,
+  "2247fd8f5d75": 1797253482.339057,
+  "fb5f1d77e27b": 1797253484.2135308,
+  "191f99a2f44c": 1797253485.9878008,
+  "467b6333e148": 1797253487.7621613,
+  "dc34b6c98538": 1797253487.7622237,
+  "82fb29fb9b1a": 1797253489.551284
  },
  "sent": [
-  {
-   "id": "8f2e64130dfd",
-   "ts": 1796039520.2203934,
-   "source": "Polygon",
-   "title": "Fortnite Event Teaser Might Officially Give Away Captain X's True Identity",
-   "game": "Fortnite",
-   "event": "fortnite live event teaser captain x identity",
-   "msg": 755
-  },
-  {
-   "id": "7a4f0a5e34f8",
-   "ts": 1796039521.8451772,
-   "source": "IGN",
-   "title": "GTA 6 Update 01.003.000 Rolling Out Now — No Patch Notes Yet",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 update 01.003.000 released",
-   "msg": 756
-  },
-  {
-   "id": "4add0997d8bd",
-   "ts": 1796039523.4843664,
-   "source": "VGC",
-   "title": "Metro closes GameCentral after 16 years of coverage",
-   "game": "",
-   "event": "metro closes gamecentral games journalism",
-   "msg": 757
-  },
-  {
-   "id": "89646248a8e6",
-   "ts": 1796043544.7373905,
-   "source": "VGC",
-   "title": "GTA 6 Manhunt mission: How to find Hyde Island and kill the Hunter",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 manhunt mission hyde island guide",
-   "msg": 758
-  },
-  {
-   "id": "b76b839aca55",
-   "ts": 1796043546.3804634,
-   "source": "Eurogamer",
-   "title": "Todd Howard confirms The Elder Scrolls 6: Sentinel definitely takes place in Hammerfell, insists Bethesda's progress is \"where we planned to be\"",
-   "game": "The Elder Scrolls VI",
-   "event": "the elder scrolls 6 set in hammerfell",
-   "msg": 759
-  },
   {
    "id": "c6351f114fc4",
    "ts": 1796048751.273702,
@@ -9420,119 +9384,108 @@
    "game": "Magic: The Gathering Arena",
    "event": "magic the gathering arena pro tour format backlash",
    "msg": 1644
+  },
+  {
+   "id": "c83d77d4a992",
+   "ts": 1797253224.0443678,
+   "source": "Insider Gaming",
+   "title": "Lords Of The Fallen 2 Expansion Arrives 2028 As Pre-Orders Start Strong",
+   "game": "Lords of the Fallen 2",
+   "event": "lords of the fallen 2 expansion release window revealed",
+   "msg": 1645
+  },
+  {
+   "id": "a0efc1ee1664",
+   "ts": 1797253225.8844562,
+   "source": "GamesRadar",
+   "title": "No, you won't get to play as Geralt in The Witcher 4, because CD Projekt Red \"wanted his comeback to be just right\"",
+   "game": "The Witcher 4",
+   "event": "geralt not playable in the witcher 4",
+   "msg": 1646
+  },
+  {
+   "id": "750d0493606c",
+   "ts": 1797253227.8165913,
+   "source": "Eurogamer",
+   "title": "Capcom dev reveals early Pragmata player feedback was so brutal it probably caused all those delays, but the end result was clearly worth it",
+   "game": "Pragmata",
+   "event": "pragmata early feedback caused delays capcom dev reveals",
+   "msg": 1647
+  },
+  {
+   "id": "6e9edbe496bf",
+   "ts": 1797253229.582909,
+   "source": "PC Gamer",
+   "title": "Final Fantasy 7 Revelation demands 250 GB of SSD space as a minimum requirement, causing me to exclaim: 'In this economy?!?'",
+   "game": "Final Fantasy VII Revelation",
+   "event": "final fantasy 7 revelation system requirements 250gb",
+   "msg": 1648
+  },
+  {
+   "id": "fef3732b6d8c",
+   "ts": 1797253231.343577,
+   "source": "Polygon",
+   "title": "Rocksteady's New Batman: Arkham Game Could Be Closer Than You Think",
+   "game": "",
+   "event": "rocksteady working on new batman arkham game rumor",
+   "msg": 1649
+  },
+  {
+   "id": "2bf0e2b4df25",
+   "ts": 1797253479.3790064,
+   "source": "PC Gamer",
+   "title": "Ciri's new actor in The Witcher 4 says Geralt's VA Doug Cockle, was 'really down to earth' and is 'so committed to the games and the fan base'",
+   "game": "The Witcher 4",
+   "event": "the witcher 4 ciri actor praise doug cockle",
+   "msg": 1650
+  },
+  {
+   "id": "d625acd695d2",
+   "ts": 1797253481.138944,
+   "source": "Polygon",
+   "title": "Garry's Mod Successor Goes Free-To-Play This Week",
+   "game": "s&box",
+   "event": "sbox goes free to play this week",
+   "msg": 1651
+  },
+  {
+   "id": "2247fd8f5d75",
+   "ts": 1797253483.013426,
+   "source": "Insider Gaming",
+   "title": "Fnatic Secures New Ownership Amid Administration Concerns",
+   "game": "",
+   "event": "fnatic acquired by new owner amid concerns",
+   "msg": 1652
+  },
+  {
+   "id": "fb5f1d77e27b",
+   "ts": 1797253484.7876956,
+   "source": "Eurogamer",
+   "title": "Bungie puts Cryo Archive hostilities on ice this week, as PvE comes to the brutal endgame map amidst community resurgence",
+   "game": "Marathon",
+   "event": "marathon pve mode coming to cryo archive",
+   "msg": 1653
+  },
+  {
+   "id": "191f99a2f44c",
+   "ts": 1797253486.5620277,
+   "source": "VGC",
+   "title": "Sega is asking fans to vote for its 10 ‘Selected Titles’ for 2027, to decide which classic IPs get new merch and events",
+   "game": "",
+   "event": "sega fan vote for 2027 selected titles",
+   "msg": 1654
+  },
+  {
+   "id": "dc34b6c98538",
+   "ts": 1797253488.3511403,
+   "source": "GamesRadar",
+   "title": "Armored Core Prisoner's Vigil designed around a \"robust single-player experience,\" producer says",
+   "game": "Armored Core: Prisoner's Vigil",
+   "event": "armored core prisoners vigil single player details",
+   "msg": 1655
   }
  ],
  "pending": {
-  "bc79c29e04d6": {
-   "url": "https://www.gematsu.com/2026/12/mr-records-launches-march-25-2027",
-   "source": "Gematsu",
-   "title": "MR. RECORDS launches March 25, 2027",
-   "summary": "Rhythm adventure game MR. RECORDS will launch for PlayStation 5, Xbox Series, Switch 2, and PC …",
-   "content": "Rhythm adventure game MR. RECORDS will launch for PlayStation 5, Xbox Series, Switch 2, and PC … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/MR-RECORDS-Date_12-09-26.jpg",
-   "ts": 1796842683.9642093,
-   "msg": 1323
-  },
-  "8d335e5fc581": {
-   "url": "https://www.ign.com/articles/story-of-seasons-celebrates-30-years-with-new-art-special-giveaway",
-   "source": "IGN",
-   "title": "Story of Seasons Celebrates 30 Years With New Art, Special Giveaway",
-   "summary": "Story of Seasons and IGN both turn 30. Check out character designer Igusa Matsuyama's anniversary poster, plus enter to win plushies, game keys and more.",
-   "content": "Story of Seasons, the cozy game franchise that started out as a farming simulator where players are tasked with maintaining the farm that their late grandfather left them and acclimating to their new home, celebrated its 30th anniversary this year. To commemorate both that milestone and the 30-year history of IGN, Story of Seasons character designer and illustrator Igusa Matsuyama has designed a special poster highlighting three decades of the series and IGN. “I created this illustration with a wish for many more bountiful harvests to come for both IGN and the Story of Seasons series,” Matsuyama says. “The boy is a character born 30 years ago, and the girl is a character born 26 years ago. One of the wonderful things about games is that the characters stay forever young, and those of us who play stay forever young at heart!” In addition to growing crops, the Story of Seasons games allow players to raise a variety of animals, such as cows, chickens, capybaras, sheep, alpacas, rabbits and more. Originally titled Harvest Moon, the series was officially renamed more than a decade ago in an announcement made exclusively with IGN . In the years since, Story of Seasons has seen numerous entries including Story of Seasons: Friends of Mineral Town, Story of Seasons: Grand Bazaar, and Story of Seasons: Trio of Towns. Story of Seasons: Your Wonderful Life will be the first AR/VR experience for the series and is expected to release for Meta Quest 3S and Meta Quest 3 in 2027. Hikaru Nakano, Story of Seasons series manager, says he hopes the series continues long past its 30th anniversary. “Congratulations on your 30th anniversary, IGN!” Nakano says. “With Story of Seasons also celebrating its 30th anniversary, I can’t help but feel a special connection. Over these years, we’ve been through so much, with both tears and laughter along the way. I imagine the same has been true for everyone at IGN. Let’s both keep writing our histories as we look toward our 50th anniversaries, our 100th, and beyond!” As part of the 30th anniversary celebration, IGN is partnering with Story of Seasons for a special giveaway, where you can enter to win special plushies, game keys, and more. Head over to IGN Rewards now for your chance to win.",
-   "image": "https://assets-prd.ignimgs.com/2026/12/09/story-1796775403149.png",
-   "ts": 1796842685.5750148,
-   "msg": 1324
-  },
-  "511fb4b22f80": {
-   "url": "https://www.gamesradar.com/games/racing/quote-of-the-day-by-star-wars-galactic-racers-biddy-blas-actor-im-in-tears/",
-   "source": "GamesRadar",
-   "title": "Star Wars Galactic Racer's Biddy Blas actor: \"I'm in tears\"",
-   "summary": "Richard Summers-Calvert has had a meteoric rise",
-   "content": "null This is Quote of the Day, a daily column exclusive to GamesRadar+ members, highlighting the biggest talking points from major industry trends and our extensive magazine archive. I'd say it's been a big year for Richard Summers-Calvert, the breakout voice-acting star of Star Wars: Galactic Racer's Biddy Blas, but I'm not sure that would be accurate. In reality, it's been an absolutely whirlwind nine weeks since the game that catapulted him into the spotlight released. And now, that's culminated in a spot on the BAFTA longlist. The top ten in each category for the 2027 awards was announced yesterday, with Summers-Calvert listed alongside the likes of 007: First Light's Lennie James and GTA 6's Bobby Moynihan. After the announcement, Summers-Calvert tweeted \"as you can imagine, I'm in tears. To be on the Longlist for nominees for Best Supporting Actor for a BAFTA is just mind-blowing\" before signing off with his character's signature \"Ding Dong Pookies.\" Traditionally, I pick Quote of the Day from insightful comments made by industry greats, hoping to offer pearls of wisdom that might resonate even with people who aren't expert game designers. Clearly, today's quote is not quite as inspiring as Kojima encouraging creators to use their anxiety in order to keep moving forward , or Hades creator Greg Kasavin offering the light at the end of the difficult tunnel that the world of game development is currently working through. But I picked up on it because it stands for something I find to be a fascinating new part of the industry. The rise of the performance actor in recent years has been astronomical. Obviously there've been stars for several years - the likes of Troy Baker, Laura Bailey, and Nolan North, for instance. But in the past few years we've seen a new generation of actors take the spotlight - and have to hold firmly onto it. I think Baldur's Gate 3 started the trend - when I spoke to Karlach actor Samantha Béart at the 2023 Golden Joystick Awards, they suggested that the prevalence of their cast mates on our social media feeds was not just part of the game's success, but part of a need on their behalf to make sure they stayed in the spotlight. Games don't offer the same royalty schemes that can sustain TV and film actors' careers, so staying relevant (and financially solvent) is a responsibility that rests firmly on the performers' shoulders. For Summers-Calvert - very much a member of the supporting rather than main cast in a game that doesn't really rely on storytelling or character development in anything like the way a massive RPG does - the need to maintain that relevance is even more important. Today's QOTD, then, is less about the words themselves, and more about what they stand for in a fast-changing creative environment.",
-   "image": "https://cdn.mos.cms.futurecdn.net/eFS6yx9cvvZ7SSf6KtHphi-1920-80.jpg",
-   "ts": 1796842687.202889,
-   "msg": 1325
-  },
-  "9cbf10c9a1c0": {
-   "url": "https://insider-gaming.com/asha-sharma-highlights-more-than-50-improvements-to-xbox-in-2026/",
-   "source": "Insider Gaming",
-   "title": "Asha Sharma Highlights “More Than 50 Improvements” to Xbox in 2026",
-   "summary": "In a post on social media, Xbox head Asha Sharma flaunted the \"more than 50 improvements\" to consoles in 2026. The post Asha Sharma Highlights “More Than 50 Improvements” to Xbox in 2026 appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1796842707.134868,
-   "msg": 1326
-  },
-  "fca79326bb75": {
-   "url": "https://insider-gaming.com/minecraft-on-switch-2-gets-mouse-mode/",
-   "source": "Insider Gaming",
-   "title": "Minecraft on Nintendo Switch 2 Gets Joy-Con 2 Mouse Mode",
-   "summary": "When playing Minecraft on the Nintendo Switch 2, you can now choose to use your Joy-Con 2 in mouse mode to make building more precise. The post Minecraft on Nintendo Switch 2 Gets Joy-Con 2 Mouse Mode appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1796847016.9441423,
-   "msg": 1327
-  },
-  "25e42bedefff": {
-   "url": "https://www.polygon.com/cyberpunk-2077-cd-projekt-red-adds-modders-to-credits/",
-   "source": "Polygon",
-   "title": "Cyberpunk 2077's Latest Update Finally Gives Modders Their Credit",
-   "summary": "CD Projekt Red is honoring modders by adding them to Cyberpunk 2077's credits in RPG's latest patch.",
-   "content": "The story of Cyberpunk 2077 has been one of ongoing work and iteration. When CD Projekt Red released its sci-fi RPG in 2020, the launch was all but a disaster, though players could glimpse something greater beneath the mess. Over the next few years, the developer committed to the game and eventually released significant reworks and a major expansion , helping turn Cyberpunk 2077 into something much better than it initially was. All that work wasn't done by CD Projekt Red, however, as the studio worked with and built on the work of the modding community. Now, the developer is giving those dedicated fans their due.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/games-like-witcher-3-cyberpunk-2077.jpg",
-   "ts": 1796847018.680315,
-   "msg": 1328
-  },
-  "c7595666c594": {
-   "url": "https://www.eurogamer.net/marvel-rivals-dracula-doom-game-awards",
-   "source": "Eurogamer",
-   "title": "Marvel Rivals fans are convinced the game's next hero Dracula is an elaborate ruse to hide Doctor Doom's arrival at The Game Awards",
-   "summary": "Marvel Rivals' next playable character is Dracula… or is he? A portion of the player base is convinced that Doctor Doom is actually next in line, waiting in the wings to claim his place on the roster during The Game Awards 2026 show. The evidence is certainly convincing, too. Read more",
-   "content": "",
-   "image": "https://assetsio.gnwcdn.com/Marvel-Rivals-Dracula.png?width=690&quality=85&format=jpg&auto=webp",
-   "ts": 1796847020.538237,
-   "msg": 1329
-  },
-  "0d55a8cbd657": {
-   "url": "https://www.gamesradar.com/games/mass-effect/the-mass-effect-games-are-more-accessible-than-ever-as-sony-adds-the-rpg-trilogy-to-playstation-plus-after-eas-bioware-shutdown/",
-   "source": "GamesRadar",
-   "title": "Sony adds Mass Effect Legendary Edition to PlayStation Plus after EA's BioWare shutdown",
-   "summary": "A very small silver lining",
-   "content": "null The untimely and shocking closure of legendary RPG studio BioWare was one of the most disheartening events in what's been an extraordinarily challenging year for the video game industry, but as we approach the winter break with hopes for a better 2027, I'm here to report on a small, but still shimmering, silver lining. After EA's BioWare shutdown, Sony is making one of the studio's most beloved series easier to access and play than ever by adding Mass Effect Legendary Edition to the PlayStation Plus game catalog for December. In an writeup for the PlayStation Blog , Sony Interactive Entertainment (SIE) senior director of game services Adam Michel reveals the entire remastered Mass Effect trilogy, not to mention the more than 40 DLC packs released across the three games, are coming to PlayStation Plus Extra and Premium tiers on December 15. \"Heart-pounding action meets gripping interactive storytelling where you decide how your unique story unfolds,\" writes Michel. \"Experience an amazingly rich and detailed universe where your decisions have profound consequences on the action and the outcome.\" For me, Mass Effect is one of those series that I've flirted with over the past nearly two decades but never fully committed to finishing despite insistence from friends, family, and co-workers that I'm doing myself a massive disservice. I've always known fate would one day present Mass Effect to me at the right moment, and I'm thinking this might be that day. The other games being added to PlayStation Plus this month are Tales of the Shire: A The Lord of the Rings Game, The Alters, Marvel Cosmic Invasion, Lego Party!, Dynasty Warriors: Origins, and Astro Bot. The original Ratchet & Clank and Tetris Forever are also new December drops, but they're exclusive to the PlayStation Plus Premium tier. Saving Mass Effect and Dragon Age is \"very hard,\" BioWare co-founder says: \"Support is like thick fog. It looks solid, but as you approach it melts away\"",
-   "image": "https://cdn.mos.cms.futurecdn.net/yGRE4BFeAMnmhfXJNKNrjb-1920-80.jpg",
-   "ts": 1796847022.284259,
-   "msg": 1330
-  },
-  "d2c80a530c89": {
-   "url": "https://www.polygon.com/marathon-50k-players-symbiosis-update/",
-   "source": "Polygon",
-   "title": "Marathon Officially Resurges on Steam as Fans Rave About New Update",
-   "summary": "Marathon just hit over 50K concurrent Steam players for the first time since launch thanks to a well-received new update and free trial week.",
-   "content": "After several rounds of updates, Marathon may finally be making a comeback. On Tuesday, Bungie’s latest shooter peaked at over 50,000 concurrent players on Steam , marking the first time the game reached those figures since its March 2026 launch.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/05/marathon-season-2-start-time-header.jpg",
-   "ts": 1796847033.0035748,
-   "msg": 1331
-  },
-  "23fe49312dae": {
-   "url": "https://www.ign.com/articles/call-of-juarez-gunslinger-free-steam-december-2026",
-   "source": "IGN",
-   "title": "Call of Juarez: Gunslinger Is Free to Keep on Steam",
-   "summary": "",
-   "content": "If you like free games and you have basically any Windows PC, you’ll want to head over to Steam right now. That’s because Call of Juarez: Gunslinger, which normally costs $14.99, is currently free to add to your library , with no strings attached. It's yours to keep and play forever. The offer ends on December 11, so don’t dilly-dally too long before adding it to your account. Call of Juarez: Gunslinger Is Free on Steam Call of Juarez: Gunslinger is a first-person shooter set in the Wild West. It was developed by Techland (better known these days as the makers of the Dying Light franchise) and released in 2013, during the Xbox 360 era. You play as Silas Greaves, a bounty hunter on the trail of some of the most notorious outlaws in the Old West. We’re talking villains like Billy the Kid, Jesse James, Butch Cassidy, and more. You search for them through locations like goldmines, saloons, and oil rigs, spilling the blood of their henchmen along the way. It’s not a revolutionary game or anything, but it controls well and it’s certainly fun enough to spend a few hours in, exploring the dusty olde-timey locales and blasting bad guys with your six-shooter. We gave it a 7.5/10 in our review , and Steam’s user reviews put it in “Very Positive” territory. I got this game for free at some point and put a couple of hours into it on Steam Deck a year or two ago. It was fun! It was fine! I don’t regret it, but I also didn’t finish it, if that tells you anything. So go ahead and add Call of Juarez: Gunslinger to your Steam account, as there’s no reason not to. Who knows, one day in the future you just might be scrolling through your library and stumble upon it and say to yourself, “I could go for a Wild West shooter right about now.” At just 5GB in size, it downloads fast, so you can start playing it quickly. If you find you don’t like it? No harm done. Move on with your life. But if you enjoy it? That’s a free game, baby.",
-   "image": "https://assets-prd.ignimgs.com/2026/12/09/call-of-juarez-gunslinger-1796841617837.jpg",
-   "ts": 1796851024.4457695,
-   "msg": 1332
-  },
-  "b4a7729711ac": {
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-online-reportedly-at-least-6-months-away/",
-   "source": "GamesRadar",
-   "title": "GTA 6 Online reportedly at least 6 months away",
-   "summary": "It's looking like a long wait for the next-gen online mode",
-   "content": "null Rockstar has not yet announced a new version of GTA Online to accompany GTA 6 , but a new report suggests that it's coming – just not as soon as you might've hoped. GTA 6 Online is said to be at least six months away, though it could take even longer than that. That's according to Kotaku , citing \"multiple\" anonymous sources familiar with the game's development. The report directly pushes back on rumors that the mode could launch soon, saying instead that it's simply not ready. Rockstar had planned to release the online mode about six months after the single-player game, \"possibly\" following in the footsteps of Red Dead Online with a beta launch, according to the report. Even that timeframe, however, may be optimistic. Some of Kotaku's sources say that the mode may be delayed beyond summer 2027, though others believe that summer target is still \"likely\" to be hit. The devs themselves have only vaguely acknowledged the possibility of GTA 6 Online, noting that the map is \"built for the long term\" with areas that \"give us options in the future.\" We do know, however, that 32-player online features were in development at some point , as that fact was revealed during Rockstar's legal dispute with union advocates at the studio. The GTA 5 version of GTA Online released just a handful of weeks after the original game. It was a similarly short wait for Red Dead Online after the launch of Red Dead Redemption 2, though in that case the online mode was billed as a beta and wasn't officially released until six months after the single-player game. Regardless, the release of a new version of GTA Online seems inevitable, given just how financially successful the existing multiplayer mode is . If GTA 6 earning billions at launch seemed impressive, just wait until the microtransactions start ramping up. Check out our GTA 6 review to find out why the single-player game is so special, or dig into our GTA 6 guides if you need a helping hand",
-   "image": "https://cdn.mos.cms.futurecdn.net/NnRLcujy7xjWDUq5xRqoCG-1920-80.jpg",
-   "ts": 1796851026.0691473,
-   "msg": 1333
-  },
   "907a4a693514": {
    "url": "https://www.pcgamer.com/games/puzzle/heck-yeah-another-word-nerd-game-about-deduction-and-translation-has-me-hooked/",
    "source": "PC Gamer",
@@ -12422,7 +12375,117 @@
    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/black-market-connections-art-assassin-s-creed-161-318f8ec3-0613-448d-87d2-0bcc9e95da64-art.jpg",
    "ts": 1797246933.6569614,
    "msg": 1644
+  },
+  "c83d77d4a992": {
+   "url": "https://insider-gaming.com/lords-of-the-fallen-2-expansion-2028-pre-orders/",
+   "source": "Insider Gaming",
+   "title": "Lords Of The Fallen 2 Expansion Arrives 2028 As Pre-Orders Start Strong",
+   "summary": "A release window has been revealed for the first expansion of The Lords of the Fallen 2, as pre-orders start strong. The post Lords Of The Fallen 2 Expansion Arrives 2028 As Pre-Orders Start Strong appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1797253224.0443733,
+   "msg": 1645
+  },
+  "a0efc1ee1664": {
+   "url": "https://www.gamesradar.com/games/the-witcher/no-the-witcher-4-doesnt-let-you-play-as-geralt-because-cd-projekt-red-wanted-his-comeback-to-be-just-right/",
+   "source": "GamesRadar",
+   "title": "No, you won't get to play as Geralt in The Witcher 4, because CD Projekt Red \"wanted his comeback to be just right\"",
+   "summary": "The White Wolf is getting the NPC treatment in The Witcher 4",
+   "content": "<p>Jasmine is a Senior Staff Writer at GamesRadar+. Raised in Hong Kong and having graduated with an English Literature degree from Queen Mary, University of London, she started her games journalism career as a freelancer with TheGamer and Tech Radar Gaming before joining GamesRadar+ full-time in 2023. (You might also have seen a few of her shorter reviews printed in SFX Magazine!)</p><p>As part of the Features team, her duties include attending game previews and key international conferences such as Gamescom and Digital Dragons in between regular interviews, opinion pieces, and the occasional news or guides stint. In her spare time, you'll likely find Jasmine thinking/talking about Resident Evil, purchasing another book she's unlikely to read, or complaining about the weather.</p> After Geralt's surprise appearance in the latest Witcher 4 trailer, developer CD Projekt Red has dashed the hopes of thousands by reaffirming that you won't get to play as Ciri's adoptive dad in the next RPG – which isn't really about him anyway. \"We really wanted his comeback to be just right,\" production director Gosia Mitręga tells GamesBeat in an interview , joined by cinematics director Kajetan Kapuściński. As a brand-new chapter in The Witcher franchise that sees Geralt's daughter and protégée stepping into her own well-worn pair of witcher boots, Kapuściński makes it clear that \"he’s not a playable character” in Ciri's story. \"It’s a bit early to talk about exactly how much time you’ll be able to spend with Geralt,\" he says; \"The scene in which we introduce him to the game is actually portraying a moment that symbolizes the passing of the torch.\" It'll be weird to play a Witcher game where Geralt is an NPC rather than our playable hero, but I do think it makes sense, given that The Witcher 3: Blood and Wine ends with the aging White Wolf kicking back in retirement. Still, Geralt-lovers have much to look forward to in the upcoming expansion The Witcher 3: Songs of the Past , where he'll once more take up his silver blade to rescue his ever-imperiled best pal, Dandelion. But get your Geralt thrills while you can. \"His story has ended in a way,\" Mitręga says of Geralt's role in Ciri's adventure. \"This is a new story about her. We want to frame it in a way where there’s a space for her to shine.” The Witcher 4 dev says it \"was really important\" to prop up Ciri \"without pushing Geralt down\" in CD Projekt Red's next RPG",
+   "image": "https://cdn.mos.cms.futurecdn.net/fUjhXtgeCSYE7Trfex3aDN-1920-80.jpg",
+   "ts": 1797253225.8844602,
+   "msg": 1646
+  },
+  "750d0493606c": {
+   "url": "https://www.eurogamer.net/pragmata-capcom-negative-early-tester-feedback",
+   "source": "Eurogamer",
+   "title": "Capcom dev reveals early Pragmata player feedback was so brutal it probably caused all those delays, but the end result was clearly worth it",
+   "summary": "Given its critical acclaim and commercial success , it's hard to imagine Pragmata as anything but a huge hit for Capcom. Things didn't always look so rosy, however, especially during the game's extended development period, when early player feedback wasn't encouraging. Read more",
+   "content": "",
+   "image": "https://assetsio.gnwcdn.com/diana-header-pragmata.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "ts": 1797253227.8165946,
+   "msg": 1647
+  },
+  "6e9edbe496bf": {
+   "url": "https://www.pcgamer.com/hardware/storage/final-fantasy-7-revelation-demands-250-gb-of-ssd-space-as-a-minimum-requirement-causing-me-to-exclaim-in-this-economy/",
+   "source": "PC Gamer",
+   "title": "Final Fantasy 7 Revelation demands 250 GB of SSD space as a minimum requirement, causing me to exclaim: 'In this economy?!?'",
+   "summary": "Think of my precious gigabytes.",
+   "content": "null SSD space is at a premium at the moment, what with the whole NAND/memory crisis going on , and NVMe SSD prices continuing to sail upwards at ever-increasing rates—but I'm not sure Square Enix has got the memo. Final Fantasy 7 Revelation , the third part of the remake trilogy releasing on April 8 2027, demands 250 GB \"or more\" of your precious storage space, according to the newly released PC system requirements . Revealing the Final Fantasy VII Revelation PC specs. https://t.co/WetZZ16o3o December 11, 2026 The specs also list an SSD as a requirement across the stack, although that's increasingly common these days. Still, 250 GB is a whopping amount of storage to find for those running a 1 TB drive or smaller, and still a hefty chunk for those of us lucky enough to grab a 2 TB+ drive before the prices went bananas . As a silver lining, the rest of the requirements look somewhat reasonable for a 2027 release, given all the shiny particle effects and floppy haircuts to render. The minimum GPUs are listed as the AMD Radeon RX 6600, the Intel Arc A580 , and the Nvidia GeForce RTX 2060—although with an aim of 30 fps at 1080p Low. If you're shooting for 60 fps at 1080p, Square Enix recommends an RX 7600 XT or RTX 3060 paired with a Ryzen 7 5700X or a Core i7 10700, and 16 GB of RAM. That's at Medium settings, mind, and there's no mention of upscaling. This wouldn't be the first time I've seen an early specs sheet miss out upscaling requirements that are actually necessary to receive the stated performance, so YMMV. Final Fantasy VII Revelation recommended specs Minimum Recommended Ultra Graphics settings 30 fps/1080p Low 60 fps/1080p Medium 60 fps/4K High OS Windows 11 64-bit Windows 11 64-bit Windows 11 64-bit CPU AMD Ryzen 5 3600, Intel Core i5 8400 AMD Ryzen 7 5700X, Intel Core i7 10700 AMD Ryzen 7 7700, Intel Core i7 12700 GPU AMD Radeon RX 6600, Intel Arc A580, Nvidia GeForce RTX 2060 AMD Radeon RX 7600 XT, Nvidia GeForce RTX 3060 AMD Radeon RX 7900 XTX, Nvidia GeForce RTX 5070 Ti Memory 16 GB 16 GB 16 GB Storage 250 GB or more of available space (SSD required) 250 GB or more of available space (SSD required) 250 GB or more of available space (SSD required) At the top end, 60 fps 4K performance at High settings will need an RX 7900 XTX or RTX 5070 Ti , alongside a Ryzen 7 7700 (non-X) and a Core i7 12700. These are the \"system requirements for playing the game at the highest quality\" says the description. \"Enjoy the immersive experience that only the PC version can offer.\" Which seems like throwing shade at the console releases, but hey, I admire the spirit. Regardless, 250 GB as a minimum guarantees a hefty download and a whole chunk of your SSD devoted to a single game, so those of you desperate for more Cloud-in-a-sleeveless-top action had better start thinking about making room. He's got a ridiculously large sword , you know. I guess it's got to go somewhere on your machine.",
+   "image": "https://cdn.mos.cms.futurecdn.net/uF2XfcsQfehZqyDk9BSemN-1920-80.jpg",
+   "ts": 1797253229.5829139,
+   "msg": 1648
+  },
+  "fef3732b6d8c": {
+   "url": "https://www.polygon.com/batman-arkham-rocksteady-rumors/",
+   "source": "Polygon",
+   "title": "Rocksteady's New Batman: Arkham Game Could Be Closer Than You Think",
+   "summary": "Leakers suggest that Rocksteady is working on a new Batman: Arkham game, and it could arrive by 2028.",
+   "content": "It has been over a decade since the release of Batman: Arkham Knight . Although games like Lego Batman: Legacy of the Dark Knight may have scratched this particular itch, what fans have really been craving is a return to developer Rocksteady's take on the Caped Crusader.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/batman-arkham-city-batman-perched-on-a-ledge.jpg",
+   "ts": 1797253231.3435814,
+   "msg": 1649
+  },
+  "2bf0e2b4df25": {
+   "url": "https://www.pcgamer.com/games/the-witcher/ciris-new-actor-in-the-witcher-4-says-geralts-va-doug-cockle-was-really-down-to-earth-and-is-so-committed-to-the-games-and-the-fan-base/",
+   "source": "PC Gamer",
+   "title": "Ciri's new actor in The Witcher 4 says Geralt's VA Doug Cockle, was 'really down to earth' and is 'so committed to the games and the fan base'",
+   "summary": "Ciara Berkeley's been getting her mocap legs.",
+   "content": "<p><br></p> The Witcher 4 : What we know about Ciri's story Witcher 3 mods : Good hunting The Witcher books : Where to start Witcher 3 console commands : Cheat death",
+   "image": "https://cdn.mos.cms.futurecdn.net/JNnPn2cEPatmUTG9JiMowA-1920-80.jpg",
+   "ts": 1797253479.37901,
+   "msg": 1650
+  },
+  "d625acd695d2": {
+   "url": "https://www.polygon.com/sbox-free-to-play-garrys-mod-sequel-garry-newman-interview/",
+   "source": "Polygon",
+   "title": "Garry's Mod Successor Goes Free-To-Play This Week",
+   "summary": "Facepunch Studios is making Garry's Mod's spiritual successor, s&box, free-to-play on Dec. 15.",
+   "content": "Garry's Mod is a creative sandbox physics game that started out as a mod for Half-Life 2 . When Facepunch Studios founder Garry Newman began working on it, he had no idea it would take off the way it did. It has an \"Overwhelmingly Positive\" average rating on Steam, which is incredible considering over 1.1 million players have reviewed it.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/s-box-screenshot.jpg",
+   "ts": 1797253481.1389475,
+   "msg": 1651
+  },
+  "2247fd8f5d75": {
+   "url": "https://insider-gaming.com/fnatic-new-ownership-amid-administration-concerns/",
+   "source": "Insider Gaming",
+   "title": "Fnatic Secures New Ownership Amid Administration Concerns",
+   "summary": "Fnatic has a new owner after a full acquisition has allowed the company to change hands. This news comes amid financial concerns. The post Fnatic Secures New Ownership Amid Administration Concerns appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1797253483.0134296,
+   "msg": 1652
+  },
+  "fb5f1d77e27b": {
+   "url": "https://www.eurogamer.net/marathon-cryo-archive-pve-expedition",
+   "source": "Eurogamer",
+   "title": "Bungie puts Cryo Archive hostilities on ice this week, as PvE comes to the brutal endgame map amidst community resurgence",
+   "summary": "Marathon's new PvE game mode - Expeditions - seems to be going down well. After leading the game to a new spike in players, Bungie is introducing this slightly-less-intense game mode to the challenging Cryo Archive. Read more",
+   "content": "",
+   "image": "https://assetsio.gnwcdn.com/marathon-cryo-archive-gunfight.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "ts": 1797253484.7876992,
+   "msg": 1653
+  },
+  "191f99a2f44c": {
+   "url": "https://www.videogameschronicle.com/news/sega-is-asking-fans-to-vote-for-its-10-selected-titles-for-2027-to-decide-which-classic-ips-get-new-merch-and-events/",
+   "source": "VGC",
+   "title": "Sega is asking fans to vote for its 10 ‘Selected Titles’ for 2027, to decide which classic IPs get new merch and events",
+   "summary": "2026's Selected Titles included Out Run, Streets of Rage and Nights",
+   "content": "2026's Selected Titles included Out Run, Streets of Rage and Nights… Source",
+   "image": "https://www.videogameschronicle.com/files/2026/12/sega-poll.jpg",
+   "ts": 1797253486.562031,
+   "msg": 1654
+  },
+  "dc34b6c98538": {
+   "url": "https://www.gamesradar.com/games/action/armored-core-prisoners-vigil-designed-around-its-robust-single-player-experience-producer-says-fromsoftwares-new-approach-to-co-op-is-just-a-bonus/",
+   "source": "GamesRadar",
+   "title": "Armored Core Prisoner's Vigil designed around a \"robust single-player experience,\" producer says",
+   "summary": "It isn't just a rehash of Armored Core 6, either",
+   "content": "null Announced during The Game Awards last week, FromSoftware's next game is a brand-new Armored Core with a fresh approach to co-op – and, apparently, a fleshed-out singleplayer campaign to boot. Producer Yasunori Ogura teases as much in a new interview with Famitsu (as translated by Automaton ), revealing that Armored Core Prisoner's Vigil – FromSoftware's next big hit – isn't all about multiplayer action by any means. According to the developer, the studio actually designed the mech game around the premise of delivering a \"robust single-player experience\" with a solid, immersive story. The addition of two-player \"pilot and wingman\" style co-op, which has been quite the selling point for Prisoner's Vigil since its debut trailer at The Game Awards (with crossplay and the whole \"new approach to co-op\" that FromSoftware teased), adds variety to the upcoming Armored Core. But it doesn't replace its foundation, the singleplayer experience Ogura calls \"robust.\" That's great news for those of us more interested in riding solo. Armored Core Prisoner's Vigil sounds like it'll be downright massive, too, with director Masaru Yamamura admitting during the interview that there'll be more missions and options than there were in Armored Core 6 – although the playtime will be about the same, according to the lead. Still, that's quite a scale to look forward to. Plus, a hefty chunk of the new Armored Core is… well, new . It's not just Armored Core 6, the sequel. The campaign is entirely new, as are characters, so Yamamura and Ogura don't feel that any prior knowledge of Armored Core 6 is necessary. Heck, the protagonist is also original – so this might just be the best entry to lock into the series with if you've never dabbled in the more mech-y side of FromSoftware's challenging games. There's not long left to wait, either, thankfully, as Armored Core Prisoner's Vigil arrives sometime in 2027. Searching for even more to look forward to? Browse through our handy roundup of the best new games to wishlist right now.",
+   "image": "https://cdn.mos.cms.futurecdn.net/fHt9APJPjURQnExWz4K4Vg-1920-80.jpg",
+   "ts": 1797253488.3511436,
+   "msg": 1655
   }
  },
- "updated_at": "2026-12-14T11:19:30Z"
+ "updated_at": "2026-12-14T13:08:44Z"
 }
