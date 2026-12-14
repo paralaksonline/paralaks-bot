@@ -1,10 +1,6 @@
 {
  "telegram_offset": 990434165,
  "seen": {
-  "15aa5c63a8dc": 1796063764.3048563,
-  "b7425aa682b5": 1796063764.3048873,
-  "6a0bf545f717": 1796063766.0984592,
-  "f1979c839e47": 1796063766.0985281,
   "6766272e2dcb": 1796067769.0637946,
   "dac49b5e223f": 1796067769.0637946,
   "ad0ce1f12bc0": 1796067783.5987248,
@@ -2011,27 +2007,30 @@
   "cad28542b8cf": 1797271343.052264,
   "d8f12fffc467": 1797271344.7225962,
   "31cfceb55e2d": 1797271346.405188,
-  "2933a15f61df": 1797271346.4052284
+  "2933a15f61df": 1797271346.4052284,
+  "21e8514cc06a": 1797275803.0405989,
+  "9b239bd383fd": 1797275803.0405989,
+  "625f71286512": 1797275803.0405989,
+  "cf22333d33e7": 1797275803.0405989,
+  "638a9504c911": 1797275803.0405989,
+  "5fe67294c04f": 1797275891.4332628,
+  "2b21fb09a8d4": 1797275893.5141287,
+  "0aa115e9e3c0": 1797275893.5141878,
+  "b621ab9b4621": 1797275895.182871,
+  "33d72b22eea1": 1797275896.8243365,
+  "061bf196d594": 1797275898.485975,
+  "f97773303fc4": 1797275898.4860358,
+  "3e20e0534078": 1797275898.4860468,
+  "961d9437f93b": 1797276028.5099456,
+  "75cc753bab35": 1797276028.5099797,
+  "0555a3cae6db": 1797276030.147771,
+  "fa94a7051dee": 1797276031.8146772,
+  "f40a7baa125f": 1797276031.814772,
+  "823de0f00e41": 1797276033.451989,
+  "d18cb022fa73": 1797276035.0918968,
+  "c984e7a90c41": 1797276036.7283578
  },
  "sent": [
-  {
-   "id": "b7425aa682b5",
-   "ts": 1796063764.8983512,
-   "source": "Eurogamer",
-   "title": "Arc Raiders PvE returns as a permanent map condition in December, after 86% of surveyed players asked for it to stay",
-   "game": "Arc Raiders",
-   "event": "arc raiders adds permanent pve map condition in december",
-   "msg": 789
-  },
-  {
-   "id": "f1979c839e47",
-   "ts": 1796063766.8228133,
-   "source": "VGC",
-   "title": "GTA 6 Mushroom Trip: Find the secret mission and get a permanent Stamina boost",
-   "game": "GTA 6",
-   "event": "gta 6 mushroom trip secret mission stamina boost guide",
-   "msg": 790
-  },
   {
    "id": "ad0ce1f12bc0",
    "ts": 1796067784.124601,
@@ -9555,109 +9554,99 @@
    "game": "Grand Theft Auto VI",
    "event": "gta 6 boss says complexity is harder with new consoles",
    "msg": 1694
+  },
+  {
+   "id": "5fe67294c04f",
+   "ts": 1797275892.3140051,
+   "source": "PC Gamer",
+   "title": "Foundational boomer shooter Dusk is about to get a co-op mode after almost 10 years",
+   "game": "Dusk",
+   "event": "dusk co op mode announced",
+   "msg": 1695
+  },
+  {
+   "id": "0aa115e9e3c0",
+   "ts": 1797275893.9827325,
+   "source": "IGN",
+   "title": "Bandai Namco CEO Reveals Exclusive Details on Armored Core Crossplay, Tales of the Abyss Remake, Elden Ring Movie, and More",
+   "game": "",
+   "event": "bandai namco ceo interview details",
+   "msg": 1696
+  },
+  {
+   "id": "b621ab9b4621",
+   "ts": 1797275895.6242194,
+   "source": "GamesRadar",
+   "title": "Baldur's Gate 3 boss: \"Pure unedited, live gameplay in which absoutely nothing is going to go wrong\"",
+   "game": "Baldur's Gate 3",
+   "event": "baldurs gate 3 larian live gameplay comment",
+   "msg": 1697
+  },
+  {
+   "id": "33d72b22eea1",
+   "ts": 1797275897.2858596,
+   "source": "Polygon",
+   "title": "Star Wars’ Most Exciting Comeback Isn’t Even Canon",
+   "game": "Star Wars: Knights of the Old Republic",
+   "event": "star wars kotor remake canon commentary",
+   "msg": 1698
+  },
+  {
+   "id": "3e20e0534078",
+   "ts": 1797275898.9388373,
+   "source": "PC Gamer",
+   "title": "Mass Effect actor Mark Meer hasn't finished the series because he left his saves at BioWare: 'I will do a complete trilogy playthrough when I have 300 hours to spare'",
+   "game": "Mass Effect",
+   "event": "mark meer mass effect saves bioware",
+   "msg": 1699
+  },
+  {
+   "id": "75cc753bab35",
+   "ts": 1797276028.9476657,
+   "source": "IGN",
+   "title": "For Today Only, Death Stranding 2: On the Beach for PS5 Drops to $29.99 at Best Buy",
+   "game": "Death Stranding 2: On the Beach",
+   "event": "death stranding 2 on the beach drops in price at best buy",
+   "msg": 1700
+  },
+  {
+   "id": "0555a3cae6db",
+   "ts": 1797276030.6145616,
+   "source": "GamesRadar",
+   "title": "Nintendo opens a new Seal of Quality era as it threatens to ban devs clogging Switch eShop with slop",
+   "game": "Nintendo Switch",
+   "event": "nintendo threatens to ban developers clogging switch eshop with slop",
+   "msg": 1701
+  },
+  {
+   "id": "f40a7baa125f",
+   "ts": 1797276032.2518759,
+   "source": "PC Gamer",
+   "title": "Saber Interactive chief hopes the Knights of the Old Republic remake 'will be the biggest remake ever'",
+   "game": "Star Wars Knights of the Old Republic Remake",
+   "event": "saber interactive chief hopes kotor remake will be biggest remake ever",
+   "msg": 1702
+  },
+  {
+   "id": "823de0f00e41",
+   "ts": 1797276033.8917732,
+   "source": "VGC",
+   "title": "Wuthering Waves 4.0 adds mechs, underwater worlds and a year-long story",
+   "game": "Wuthering Waves",
+   "event": "wuthering waves version 4.0 adds mechs and underwater worlds",
+   "msg": 1703
+  },
+  {
+   "id": "d18cb022fa73",
+   "ts": 1797276035.5282428,
+   "source": "Polygon",
+   "title": "Silksong: Sea of Sorrows Misses What Made Hollow Knight: Silksong So Great",
+   "game": "Hollow Knight: Silksong",
+   "event": "silksong sea of sorrows DLC review and impressions",
+   "msg": 1704
   }
  ],
  "pending": {
-  "4284bac8d6ca": {
-   "url": "https://www.polygon.com/control-resonant-big-update-free-demo/",
-   "source": "Polygon",
-   "title": "Control Resonant’s Biggest Update Yet Is Officially Here — and It’s Free",
-   "summary": "Control Resonant just got its biggest update, featuring a new demo and brilliant quality-of-life improvements.",
-   "content": "Remedy Entertainment has another hit on its hands with Control Resonant , the dynamic and visually unique sequel to its 2019 masterpiece, Control . Not only did it become the fastest-selling Remedy game to date, but the company’s third-quarter revenue more than tripled, surging by 226% , bolstered by its release. It's also a contender at Thursday's The Game Awards for Game of the Year and other honors.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/control-resonant.jpg",
-   "ts": 1796908681.846063,
-   "msg": 1373
-  },
-  "3737d7bf9e5b": {
-   "url": "https://www.gamesradar.com/games/open-world/new-crimson-desert-update-increases-the-amount-of-greymanes-you-can-recruit-to-100-for-maximum-quest-assistance-and-makes-your-weddings-look-a-bit-less-lonely/",
-   "source": "GamesRadar",
-   "title": "New Crimson Desert patch increases the Greymanes you can recruit to 100 for full quest assistance",
-   "summary": "Pearl Abyss is all about the romance",
-   "content": "<p>Anthony is an Irish entertainment and games journalist, now based in Glasgow. He previously served as Senior Anime Writer at Dexerto and News Editor at The Digital Fix, on top of providing work for Variety, IGN, Den of Geek, PC Gamer, and many more. Besides Studio Ghibli, horror movies, and The Muppets, he enjoys action-RPGs, heavy metal, and pro-wrestling. He interviewed Animal once, not that he won’t stop going on about it or anything.</p> There's a new Crimson Desert patch now available, and it's a bit of a doozy. Among the long list of various changes and fixes, we have a significant increase to the amount of Greymanes you can hire, and a couple of irritating bugs have been quashed. I'll start with all the reinforcements that have just been brought in. Right at the bottom of the list of content changes is the increase of Honorary Greymanes Kliff can wrangle from 30 to 100. Yes, one hundred. That's a leap of over 200%. Pretty significant, and extremely helpful in tackling the myriad side quests and what not the fantasy sandbox offers. Other highlights in the same section include that construction work on your castle now takes exactly seven days – one full week – of in-game time to complete. A handy, round window for getting a little bit of work done. In a funny little addition, major NPCs can now be seen in the audience for the wedding ceremony. I've definitely suffered some Mandela effect here because I thought they were already there. But the changelog doesn't lie. Crashes for both PlayStation 5 and Xbox Series S have been remedied, the former occurring during character creation, the latter because of memory issues. There's a laundry list of other minor tweaks that should make playing that much easier and smoother overall. The rollout contains a small caveat in that this patch is unavailable on Mac for the time being. The patch notes simply say it's in progress. With any luck, players on that platform will have it in the coming days. Otherwise, happy questing, and keep an eye out for familiar faces when you're getting hitched. After Crimson Desert's Game Awards snub, Pearl Abyss wins a record-breaking 8 categories at the Korea Game Awards instead.",
-   "image": "https://cdn.mos.cms.futurecdn.net/JLomMtQi9xoCcR8a7C4baA-1920-80.jpg",
-   "ts": 1796908683.609885,
-   "msg": 1374
-  },
-  "f2f5279229be": {
-   "url": "https://www.polygon.com/video/did-rahul-kohli-give-the-best-game-performance-of-the-year/",
-   "source": "Polygon",
-   "title": "Did Rahul Kohli give the best game performance of the year?",
-   "summary": "Troy Baker explains why Rahul Kohli's turn as Arjun in Saros should take Best Performance at The Game Awards 2026. The two sat down with Polygon in our The Game Awards suite to talk games, awards, and the craft of production.#TGA #Saros #GamingNews",
-   "content": "Troy Baker explains why Rahul Kohli's turn as Arjun in Saros should take Best Performance at The Game Awards 2026. The two sat down with Polygon in our The Game Awards suite to talk games, awards, and the craft of production.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/did-rahul-kohli-give-the-best-game-performance-of-the-year.png",
-   "ts": 1796908685.3316073,
-   "msg": 1375
-  },
-  "e238d044ef53": {
-   "url": "https://www.videogameschronicle.com/guide/gta-6-fastest-car-truffade-thrax-vehicle-location/",
-   "source": "VGC",
-   "title": "GTA 6 Fastest Car: Truffade Thrax vehicle location",
-   "summary": "How to find and register the fastest car in Grand Theft Auto 6, the Truffade Thrax",
-   "content": "How to find and register the fastest car in Grand Theft Auto 6… Source",
-   "image": "https://www.videogameschronicle.com/files/2026/12/GTA-6-Fastest-Car-Truffade-Thrax-vehicle-location.jpg",
-   "ts": 1796908687.044617,
-   "msg": 1376
-  },
-  "7ce650f5acc3": {
-   "url": "https://www.gamesradar.com/games/action/the-duskbloods-reportedly-gets-age-rating-ahead-of-the-game-awards-sparking-hopes-that-fromsoftwares-delayed-switch-2-game-isnt-too-far-off/",
-   "source": "GamesRadar",
-   "title": "The Duskbloods reportedly gets age rating ahead of The Game Awards",
-   "summary": "We could be Zorkin it soon",
-   "content": "null FromSoftware 's delayed Nintendo Switch 2 exclusive The Duskbloods has reportedly received an age rating in Brazil, hopefully suggesting that the multiplayer title isn't too far off. Despite telling everyone that it'll definitely be out in 2026, October saw one of the most obvious announcements of the year, which was FromSoftware finally admitting that The Duskbloods would in fact not be coming out in 2026 . However, it was only ever given a generic \"2027\" release window upon the delay's announcement, and given the lack of concrete news about the game, a late 2027 release wasn't exactly out of the realm of possibility. Thankfully, some signs of life for Hidetaka Miyazaki's next game have emerged, as a rating for the game has seemingly been uncovered on the Brazilian government's ratings board website. While the link appears to be dead now, a screenshot from Gematsu on Twitter shows the game was rated on December 8, 2026. The rating itself doesn't give us much more in terms of info other than what we already knew, with fear and violence listed as the factors that gave the game its rating – which is not recommended for anyone under the age of 16. With a rating coming through, it typically means that a game is getting closer to release. However, it is worth noting that the same ratings board was responsible for leaking Metroid Ravenous back in July, and as we know now, that won't be coming out until the end of January, so it doesn't necessarily mean it'll be out too soon. That being said, with Ravenous out in January and Kirby and the World Beyond set to release in March, it does leave a big gap in February for Nintendo to fill with a game. Not to mention The Game Awards is tonight, so we could find out when we'll be playing The Duskbloods soon. Kingdom Hearts 4 and The Simpsons: Hit and Run remake may get trailers at The Game Awards as official Disney registrations pop up.",
-   "image": "https://cdn.mos.cms.futurecdn.net/n2kbqfRT2DaphiLn6D2Syd-1920-80.jpg",
-   "ts": 1796908688.8036854,
-   "msg": 1377
-  },
-  "aef3a2e56c49": {
-   "url": "https://www.eurogamer.net/the-game-awards-2026-live-report-news-announcements",
-   "source": "Eurogamer",
-   "title": "The Game Awards 2026 live report - all the big game reveals while GTA 6 maybe wins everything",
-   "summary": "Prepare your pots of coffee, it's The Game Awards 2026, which takes place tonight at an ungodly hour for Europeans (though a more palatable time if you're in the Americas) and we'll be covering the news and announcements live as they happen, right here. Read more",
-   "content": "",
-   "image": "https://assetsio.gnwcdn.com/the-game-awards-2026-live-report.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "ts": 1796908732.722829,
-   "msg": 1378
-  },
-  "78e91341c02f": {
-   "url": "https://www.pcgamer.com/games/roguelike/after-its-demo-was-cancelled-to-avoid-ai-vibe-coders-drunken-goddess-reflux-scores-a-spot-on-steams-most-played-list-with-128-399-concurrent-players-in-just-2-days/",
-   "source": "PC Gamer",
-   "title": "After its demo was cancelled to avoid AI vibe coders, Drunken Goddess Reflux scores a spot on Steam's most played list with 128,399 concurrent players in just 2 days",
-   "summary": "I'll drink to that.",
-   "content": "<p>Elie is a news writer with an unhealthy love of horror games—even though their greatest fear is being chased. When they're not screaming or hiding, there's a good chance you'll find them testing their metal in metroidvanias or just admiring their Pokemon TCG collection. Elie has previously worked at TechRadar Gaming as a staff writer and studied at JOMEC in International Journalism and Documentaries – spending their free time filming short docs about Smash Bros. or any indie game that crossed their path.</p> You may have heard about the drinking roguelite that had its demo cancelled after its developers were scared it would be cloned by AI vibe coders before its release. Instead, they opted for closed sessions, making sure to apologise to players who had been looking forward to trying it out in the demo. But a few months later, it's finally released for all to enjoy, and it has done very well. Drunken Goddess Reflux has made its way onto Steam's most- played list with a recent peak of 128,399 players within just two days of its release, putting it above Slay the Spire 2 and Call of Duty on Steam. It's also been received spectacularly, with 96% of its 5,484 reviews being overwhelmingly positive. And I'm not surprised, it's got an anime demon girl who's in love with you; it's going to be popular. Alliance Arts Alliance Arts Alliance Arts But demon girls aside, it's also just a really fun roguelite. Somewhere between a deckbuilder and Russian roulette, the whole goal is to make the demon puke before you do. Three different drinks will be placed in front of you on the bar, each with varying alcohol levels, and you need to pick the weakest one. Not every time, mind you, as both you and the demon have an alcohol bar that fills up the more you drink. Winning does take a bit of luck, especially at the beginning, but as you progress, you'll gather special cards, which you can use before taking a shot to help you decide what to do(or just ease your pain). You can light a glass on fire to see the alcohol content before drinking it, stab yourself in the hand to sober you up a bit, or call the demon's bluff and drink two shots (hopefully leaving the worst one for her). You also win demonic coins for each round that passes, which you can use to unlock new kinds of liquor or switch up what kind of alcohol is offered to you at the bar. The more you drink, the higher your level will get, and the harder the drinking competition will be. I've already lost a couple of times to the demon, but that hasn't stopped me from giving it another go. I'm starting to learn how to hold my liquor. Steam sale dates : When's the next event? Epic Store free games : What's free right now? Free PC games : The best freebies you can grab 2026 games : This year's upcoming releases Free Steam games : No purchase necessary",
-   "image": "https://cdn.mos.cms.futurecdn.net/wfJJ98tuFh9XAYfNfbJbsH-1920-80.jpg",
-   "ts": 1796908734.4233685,
-   "msg": 1379
-  },
-  "cc4540555c9d": {
-   "url": "https://www.gematsu.com/2026/12/famitsu-sales-11-30-26-12-6-26",
-   "source": "Gematsu",
-   "title": "Famitsu Sales: 11/30/26 – 12/6/26",
-   "summary": "Famitsu has published its estimated physical game software data for Japan for the week of …",
-   "content": "Famitsu has published its estimated physical game software data for Japan for the week of … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Famitsu-Sales_12-10-26_DQM4.jpg",
-   "ts": 1796908736.137658,
-   "msg": 1380
-  },
-  "7ac3362a6673": {
-   "url": "https://www.videogameschronicle.com/news/call-of-juarez-gunslinger-is-free-to-claim-on-steam-but-only-until-friday/",
-   "source": "VGC",
-   "title": "Call of Juarez Gunslinger is free to claim on Steam, but only until Friday",
-   "summary": "Techland is celebrating its 35th anniversary with the time-limited offer",
-   "content": "Techland is celebrating its 35th anniversary with the time-limited offer… Source",
-   "image": "https://www.videogameschronicle.com/files/2026/12/call-of-juarez-gunslinger.jpg",
-   "ts": 1796908737.914777,
-   "msg": 1381
-  },
-  "0c078bc4bac5": {
-   "url": "https://www.ign.com/articles/twin-peaks-the-game-mark-frost-approval-fan-reaction",
-   "source": "IGN",
-   "title": "Twin Peaks Co-Creator Gives Just-Announced Game His 'Seal of Approval,' but There's a Mixed Response From Fans",
-   "summary": "Twin Peaks Co-Creator Gives Just-Announced Game His 'Seal of Approval,' but There's a Mixed Response From Fans.",
-   "content": "Yesterday, it was revealed that Twin Peaks is returning — with a new video game . Twin Peaks: The Game is being developed by indie studios Observer Interactive and Radical Forge. It came as a surprise to fans who had long believed that Twin Peaks had come to an end, with the final chapter being the 18-episode Twin Peaks: The Return run in 2017. Twin Peaks: The Game is set between Season 2 of the original run and The Return, so it won't continue the story from where we left off. However, the announcement has drawn a mixed response from fans, some of whom are taking a cynical view of what a Twin Peaks game could look like. Publisher PM Studios describes Twin Peaks as a \"retro-detective game combining investigation with survival horror.\" It's got pixellated visuals in the '90s, PSone style. Here's the official blurb: Twin Peaks: The Game is a retro-inspired, isometric single-player detective game set in the surreal realm of The Black Lodge. The title closely follows Dale Cooper’s shattered and misplaced memories of the eerie events that take place throughout Seasons 1 and 2 of the iconic series. But some are cracking jokes about what kind of features a Twin Peaks game could include, making unfavourable comparisons to games that do a lot to guide players down an intended path. in celebration of the new twin peaks game being announced https://t.co/xHS3QKfd0e — Gecko (@Gecko_alt) December 9, 2026 [Twin Peaks Video Game in 2027] *Orchestral epic version of the intro plays* Gordon Cole: Focus Coop! You can press L3 and R3 Si-multaneously to activate FBI Special Agent vision, where you can see Laura Palmer particles and uncover seeecret hidden clues! — j (@yuandyne) September 9, 2026 \"I can't wait for this to have zero connection to the nuance and spirit of Lynch's work and provide no greater depth than its association to recognisable properties and content,\" said @tsotchke . Others feel that the idea of a Twin Peaks game makes little sense when the show itself inspired so many other games, like the Alan Wake series, the first Life is Strange, and Deadly Premonition. Countering this sentiment, there are some Twin Peaks fans who are very much looking forward to giving the game a try. However, there is one person who definitely believes in the project: Twin Peaks co-creator Mark Frost. He made the series alongside the late David Lynch, who passed away in January 2025. Speaking on Bluesky , Frost threw his support behind Twin Peaks: The Game. \"I’ve been monitoring their progress for years: it has the Frosty seal of approval,\" he said. In response to another fan who expressed their doubts, he says, \"I dig it, but you be the judge.\" Indeed, we now know that the game has been made alongside Frost and the David Lynch estate, at least in consulting roles. In the reveal, the insisted they will remain \"true to the TV series and everything the fans loved about it.\" Given Twin Peaks' place in TV history, that's a tall order. To some, it's a magic that no one else can capture, and many had made their peace with The Return marking the end of the series. Twin Peaks: The Game doesn't currently have a release date. When it launches, it will be available across PC and console.",
-   "image": "https://assets-prd.ignimgs.com/2026/12/09/twinpeaksthumb-1796844690837.png",
-   "ts": 1796915422.3874488,
-   "msg": 1382
-  },
   "3d11ad9fcdc1": {
    "url": "https://www.eurogamer.net/cd-projekt-red-the-witcher-4-cyberpunk-2-gen-ai-made-by-people",
    "source": "Eurogamer",
@@ -12557,7 +12546,107 @@
    "image": "https://cdn.mos.cms.futurecdn.net/SP7nn8rYzBL4MseZshjQfX-1920-80.jpg",
    "ts": 1797271346.8687742,
    "msg": 1694
+  },
+  "5fe67294c04f": {
+   "url": "https://www.pcgamer.com/games/fps/foundational-boomer-shooter-dusk-is-about-to-get-a-co-op-mode-after-almost-10-years/",
+   "source": "PC Gamer",
+   "title": "Foundational boomer shooter Dusk is about to get a co-op mode after almost 10 years",
+   "summary": "Grab a bud and draw some blood as the retro FPS phenom expands its multiplayer options.",
+   "content": "<p><br></p> There are tons of retro FPS these days (or \"boomer shooters\" if you're a silly goose), but few come so close to the quality of their inspirations as Dusk, New Blood's 2018 shooter that helped kickstart the retro FPS craze. On the multiplayer front, these sorts of games are mostly known for deathmatch, which Dusk did have via the Duskworld arena mode. But if you're the non-competitive sort and wanted to rope some friends in for co-op or enjoy offline comp stomp, you were out of luck—until now. Er, until \"SOON™.\" If you've been following the game, you might recall that this stuff was teased quite a long time ago, which the announcement blog on Steam cheekily acknowledges. \"It's been eight years. We can imagine that for some of you, seeing this post pop up on your feed must feel like a fever dream,\" it reads. \"'Did they finally do it?! Is it finally happening? Am I gonna reinstall DUSK... again?!' You bet your ass.\" The blog shows off support for co-op in the campaign mode, with your friend taking the form of a dubious player model which, well, looks like the sort of guy who'd be strafe-jumping through a corn field with a mortar. It also shows a multiplayer lobby full of bots, all of whom are equipped with Big John 's player model. There's also a brief teaser demonstrating some new weapons lifted from the game's coterie of enemies: chainsaws, skull missiles, that sort of thing. It's shaping up to be a big wave of new goodies for the shooter, which I would not have guessed before writing this article is nearly 10 years old. It may not be a big Hollywood blockbuster like one of creator David Szymanski's other games, but hey, it's aging gracefully nonetheless. 2026 games : All the upcoming games Best PC games : Our all-time favorites Free PC games : Freebie fest Best FPS games : Finest gunplay Best RPGs : Grand adventures Best co-op games : Better together",
+   "image": "https://cdn.mos.cms.futurecdn.net/ercGzGYVkTfjehgYt5ZRPT-1920-80.jpg",
+   "ts": 1797275892.3140101,
+   "msg": 1695
+  },
+  "0aa115e9e3c0": {
+   "url": "https://www.ign.com/articles/armored-core-elden-ring-bandai-namco-ceo-interview",
+   "source": "IGN",
+   "title": "Bandai Namco CEO Reveals Exclusive Details on Armored Core Crossplay, Tales of the Abyss Remake, Elden Ring Movie, and More",
+   "summary": "Bandai Namco CEO Nao Udagawa breaks down Armored Core: Prisoner's Vigil crossplay, the Tales of the Abyss remake, the Elden Ring movie, Pac-Man and more.",
+   "content": "At The Game Awards last week, Bandai Namco showed up big with not one, but two major game reveals: Armored Core: Prisoner’s Vigil, a new mainline entry to the nearly 30-year-old battle game franchise, and Tales of the Abyss Reprise, the studio’s first-ever true remake. Ahead of the reveals, I sat down with Bandai Namco Entertainment CEO Nao Udagawa to break down the details about the new games and tease what’s to come for the studio with Elden Ring, Dragon Ball, Pac-Man, and more. Why now is the right time for crossplay in Armored Core More than three years after the release of Armored Core VI, Bandai Namco is prepping its next entry in the franchise with Armored Core: Prisoner’s Vigil , which is being developed by its longtime partner FromSoftware. In the game, “players assemble and customize their own unique mech from a vast selection of parts and pilot it through high-intensity missions. The game supports a vast array of new playstyles and expanded customization options that give players more freedom in battle.” New to the franchise is a “ Remote Wingman System, ” where players can team up to tackle missions together. The inclusion of Armored Core’s first-ever crossplay system is something Udagawa says is important for the future of the series. “ We are also very thankful that FromSoftware has decided to support the crossplay function for the first time in one of their titles, and they started with Armored Core,” Udagawa says. “We added crossplay in order to enrich the single player experience. We wanted to add the co-op mechanics for the single player mode. The previous installment, Armored Core VI, was the first one in 10 years and has surpassed four million units in sales. So having that in the background, we wanted more players and fans to play the game. So in order to do that, we added more features. We tried to enhance the experience and improve the overall enjoyment that people can have with the game.” In addition to crossplay, Udagawa says players can expect numerous new features in the game. “ What we know so far is that there will be more parts for the Armored Core,” Udagawa says. “So there'll be a richer variety in terms of Armored Core builds. So what we hope to see is the players make their own mech and enjoy a wide range of customization that will be available.” Developing Bandai Namco’s first true remake In addition to Armored Core, Bandai Namco announced Tales of the Abyss Reprise , a “ modern reimagining of one of the most iconic entries in the Tales of series, featuring action-packed real-time battles, rebuilt visuals, and a rich, moving narrative.” It’s the studio’s first ground-up remake, and Udagawa revealed player feedback was a big reason why it’s being made. “Why Tales of the Abyss specifically? Honestly, it's because it had a huge fan support and also because the original members who made the original game were present in the studio, so it was easier to make,” Udagawa says. “Tales of Abyss is a game that has garnered a lot of fan support throughout the years. It’s known for its very deep story and we were always interested in having that experience told with modern technology, modern graphics. In order to do so, we stayed faithful to the core concept of the game, but we designed some aspects to best deliver the modern rendition of the [game].” Udagawa says that, despite sky-high player expectations for a remake of the beloved game, the studio is optimistic about bringing the game to new fans on modern consoles. “ We want the original fans to also enjoy the experience, but we are more excited for the fact that we will be able to deliver this experience in the modern console or the modern gaming environment. So we are more excited to see how fans will react towards, the modern rendition of this title.” Why non-gamers will enjoy the Elden Ring movie Perhaps Bandai Namco’s biggest non-game project is the upcoming Elden Ring movie , which is being directed by Civil War’s Alex Garland and is hitting theat",
+   "image": "https://assets-prd.ignimgs.com/2026/12/11/bandainamco-blogroll-1797033138348.jpg",
+   "ts": 1797275893.982738,
+   "msg": 1696
+  },
+  "b621ab9b4621": {
+   "url": "https://www.gamesradar.com/games/quote-of-the-day-from-baldurs-gate-3s-swen-vincke-pure-unedited-live-gameplay-in-which-absoutely-nothing-is-going-to-go-wrong/",
+   "source": "GamesRadar",
+   "title": "Baldur's Gate 3 boss: \"Pure unedited, live gameplay in which absoutely nothing is going to go wrong\"",
+   "summary": "Famous last words",
+   "content": "null This is Quote of the Day, a daily column exclusive to GamesRadar+ members, highlighting the biggest talking points from major industry trends and our extensive magazine archive. Larian is bringing back its radical approach to transparency, with the first community update for Divinity making clear that the studio is getting ready to show off everything, warts and all. At the end of a sprawling epic of a dev update, in which director Swen Vincke and narrative director Adam Smith attempt to escape from the amusingly-named Icelandic town of Baldursgata, Vincke reappears to announce that development on Divinity is going so well that Larian is almost ready to start showing it off. We first saw the team's next RPG at the 2025 iteration of The Game Awards, but as is usually the case with big reveals, that was a cinematic trailer that was far more of a scene-setter than it was a peek at what the game will actually look of play like. But we're set to see much more pretty soon, as Vincke says that Divinity will be at Boston's PAX East in April 2027.\" \"In what has become a tradition, we'll show off what we have on a big screen at PAX East in Boston with a live audience next year,\" Vincke says. \"No trickery, no trailers, no in-game engines rendered blah blah blah. Just pure, \"pure, unedited live gameplay in which absolutely nothing is going to go wrong, and in which we'll let you make the big decisions.\" Vincke's approach here isn't exactly novel - as he says, it's actually something Larian has been doing for some time, and I remember seeing a no-holds barred runthrough of parts of Baldur's Gate 3 ahead of release back in thbe summer of 2023. Fortunately for Vincke, by then the game had been in early access long enough that nothing went all that wrong, but Divinity is presumably in a much, much early state - and that's before you account for the chaos that can result from a dice roll fuelled by a community that will probably be looking to push the limits of what Larian can offer. But what also interests me here is the nod to the fact that this is such an uncommon way to show off a game. It's one thing to let players see behind the curtain, it's another thing to let them make the choices in a live environment. For another game from another studio, we might get to see a highly scripted, polished 'slice' of gameplay where all of the permutations of character decisions and expression have already been decided. By contrast, Larian is preparing to show off a game that's still early in development, in which a whole host of different gameplay outcomes might come true, and any of those might derail the entire 90-minute presentation. But that's sort of the point. This is a studio that deliberately lets people in extremely early, and has, to some extent, trained its players to delight in things going wrong. After all, that's where a lot of the joy of tabletop RPGs comes from - the improvisation when a roll goes wrong and you're forced to think on your feet. I'm sure that at least one or two pretty big things will go wrong when Swen gets up on stage in April, but that'll give a much clearer idea of the game we're looking at than a well-rehearsed demo could ever manage.",
+   "image": "https://cdn.mos.cms.futurecdn.net/tfcYj6Z3XRU2HwtjirG6EZ-1920-80.jpg",
+   "ts": 1797275895.6242228,
+   "msg": 1697
+  },
+  "33d72b22eea1": {
+   "url": "https://www.polygon.com/knights-of-the-old-republic-remake-save-star-wars/",
+   "source": "Polygon",
+   "title": "Star Wars’ Most Exciting Comeback Isn’t Even Canon",
+   "summary": "Lucasfilm Games are taking the 'Star Wars' brand in a new direction with 'Knights of the Old Republic', and that's a good thing.",
+   "content": "The Game Awards gave Star Wars fans a perfect gift: the reveal trailer for the long-awaited remake of BioWare’s 2003 Star Wars role-playing game, Knights of the Old Republic . We never thought we’d see Bastila Shan’s beautiful face rendered in such high fidelity. Carth Onasi was there too.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/kotor-remake-bastila-shan.jpg",
+   "ts": 1797275897.285863,
+   "msg": 1698
+  },
+  "3e20e0534078": {
+   "url": "https://www.pcgamer.com/games/mass-effect/mass-effect-actor-mark-meer-hasnt-finished-the-series-because-he-left-his-saves-at-bioware-i-will-do-a-complete-trilogy-playthrough-when-i-have-300-hours-to-spare/",
+   "source": "PC Gamer",
+   "title": "Mass Effect actor Mark Meer hasn't finished the series because he left his saves at BioWare: 'I will do a complete trilogy playthrough when I have 300 hours to spare'",
+   "summary": "Meer also hasn't experienced the DLC because he 'didn't have those' when he first played the games.",
+   "content": "<p>Rick has been fascinated by PC gaming since he was seven years old, when he used to sneak into his dad's home office for covert sessions of Doom. He grew up on a diet of similarly unsuitable games, with favourites including Quake, Thief, Half-Life and Deus Ex. Between 2013 and 2022, Rick was games editor of Custom PC magazine and associated website <a href=\"http://bit-tech.net/\" target=\"_blank\">bit-tech.net</a>. But he's always kept one foot in freelance games journalism, writing for publications like Edge, Eurogamer, the Guardian and, naturally, PC Gamer. While he'll play anything that can be controlled with a keyboard and mouse, he has a particular passion for first-person shooters and immersive sims.</p> Mark Meer is the voice of Commander Shephard's male variant in the Mass Effect trilogy, but the actor has also played the games himself, having completed multiple runs of Mass Effect 1 and 2. He's never actually finished the trilogy, however, because he left his saves at BioWare's office. Meer revealed this in a recent Reddit AMA (via IGN ), during which he was asked whether he actually plays the games himself or just acts in them To this, Meer responded, \"I did complete Renegade and Paragon playthroughs of 1 and 2, and I played many hours of 3 at BioWare itself, but when I got my free copy, I realised all the save files were there.\" Oops! Meer says he would love to play through the entire trilogy when he has the time. The problem is, of course, that he needs a lot of free time to do that. \"One day, I will do a complete trilogy playthrough when I have 300 hours to spare,\" he said. Alongside Mass Effect 3's ending, Meer also said that he's yet to experience any of Mass Effect's DLC. \"[I] didn't have any of those on my first times through, so I've never had Zaeed or Kasumi as companions.\" This wasn't all that Meer revealed during the AMA. He also said that, while he was cast as Commander Shepard, he initially hoped to play a different character in the series. \"I was working on Mass Effect in the very early days before I was cast as Commander Shepard, first doing a presentation to the devs,\" he explained. \"I also later recorded a demo scene between Shepard and a Salarian bartender. Tbh, I was hoping I'd eventually get to play the Salarian.\" Instead, Meer was asked to formally audition for Shepard, and after several more callbacks, he landed the central role as well as several others. \"As it turned out, I got to be Shepard AND a gaggle of aliens.\" Instead, Meer was asked to formally audition for Shepard, and after several more callbacks, he landed the central role as well as several others. \"As it turned out, I got to be Shepard AND a gaggle of aliens.\" It'll be difficult for Meer to retrieve his Mass Effect saves now, given EA shut down BioWare in October. Yet while the legendary RPG studio is gone, there are numerous BioWare-flavoured RPGs currently in development. These include Exodus and Owlcat's The Expanse: Osiris Reborn , as well as the remake of Star Wars: Knights of the Old Republic , which received its first formal showcase at The Game Awards last week (although the trailer leaked a little early ). 2026 games : All the upcoming games Best PC games : Our all-time favorites Free PC games : Freebie fest Best FPS games : Finest gunplay Best RPGs : Grand adventures Best co-op games : Better together",
+   "image": "https://cdn.mos.cms.futurecdn.net/yYFhk42HeexHNWqBH5hkhQ-1920-80.jpg",
+   "ts": 1797275898.9388404,
+   "msg": 1699
+  },
+  "75cc753bab35": {
+   "url": "https://www.ign.com/articles/death-stranding-2-ps5-deal-december-2026",
+   "source": "IGN",
+   "title": "For Today Only, Death Stranding 2: On the Beach for PS5 Drops to $29.99 at Best Buy",
+   "summary": "Delivery simulator on steroids.",
+   "content": "Heads up: for today only, Best Buy has dropped the price of Death Stranding 2: On the Beach for the PlayStation 5 to just $29.99, a huge 60% price drop from its $70 list price. You'll also have it delivered to you well before Christmas and you'll get free shipping with a (free) My Best Buy membership. IGN's Simon Cardy rated it an \"Amazing\" 9/10 . 60% Off Death Stranding 2: On the Beach for PS5 Death Stranding 2 resumes the story of Sam Porter in his ongoing mission to deliver packages for a greater good while taking care of his newly adopted kid, Lou. At its core, this is a delivery simulator with a healthy dose of MGS. The story is appropriately over-the-top for a Kojima game and is anchored by incredible visuals and an all-star motion-captured cast that includes Norman Reedus, Elle Fanning, Troy Baker, Léa Seydoux, Shioli Kutsuna (Yukio in Deadpool), and even fellow directors such as Guillermo Del Toro and George Miller. Last but certainly not least, the soundtrack in this game featuring Woodkid among others is memorable. For those of you worried about game performance, don't be. During my playtime, it ran smoothly on a standard PS5 console. I played and beat DS2 right after it came out. It might not appeal to everyone, but this was my top #2 game of 2025. From the \"nonsensical\" story to the \"grind\" of delivery packages - I loved every minute of it. How to Follow IGN Deals Recommendations The IGN Deals team has over 30 years of combined experience finding the best discounts and preorders available online. If you want the latest updates from our trusted team, here’s how to follow our coverage: Sign up for our IGN Deals Newsletter Set IGN as a preferred source in Google Shop on our Amazon Storefront Follow us on social media IGN Finds on X IGN Finds on Instagram IGN Finds on Facebook IGN Deals on Tiktok Eric Song is the IGN commerce manager in charge of finding the best gaming and tech deals every day. When Eric isn't hunting for deals for other people at work, he's hunting for deals for himself during his free time.",
+   "image": "https://assets-prd.ignimgs.com/2026/12/14/ds2-1797269836866.jpg",
+   "ts": 1797276028.9476695,
+   "msg": 1700
+  },
+  "0555a3cae6db": {
+   "url": "https://www.gamesradar.com/games/nintendo-opens-a-new-seal-of-quality-era-as-it-reportedly-threatens-to-ban-devs-clogging-the-switch-eshop-with-slop/",
+   "source": "GamesRadar",
+   "title": "Nintendo opens a new Seal of Quality era as it threatens to ban devs clogging Switch eShop with slop",
+   "summary": "Nintendo is facing the same problem it had in the '80s",
+   "content": "null While Steam's proliferation of low-effort game releases is eating up the headlines, it's not the only platform affected by slop. The eShop has similarly been clogged by a flood of terrible games, and it seems Nintendo is finally cracking down. A new report suggests that Nintendo is implementing changes to its developer submission guidelines in order to help players \"discover the quality content that they expect.\" That's according to Simon Carless, founder of analyst group GameDiscoverCo, who posted an image of Nintendo's revised submission criteria on LinkedIn (thanks, GameDeveloper.com ). \"Nintendo is clarifying its stance on impermissible content by establishing the following rules regarding content available on Nintendo eShop,\" the company's message begins. Nintendo's taking action against games that contain \"substantial asset repetition and/or internal inconsistency due to an apparent lack of sufficient review and quality control,\" that \"substantially\" reuse assets from other games, or that use imagery and names that imitate \"another game or existing franchise.\" That's the gist, anyway. The list of criteria is substantially longer than that, but it all comes down to the same thing: making sure there are fewer low-effort games on the Switch and Switch 2 eShop. (Image credit: Nintendo) This is a problem that goes back decades – WiiWare hosted its fair share of genuinely terrible software – but it's only gotten worse as the rise of AI has helped questionable developers pump out copycats of new and upcoming games alongside other low-effort slop. For devs that Nintendo \"determines are in violation of these guidelines,\" the company is threatening to either limit their visibility – excluding content from new releases and discounts tabs, or preventing it from appearing in searches – or simply banning that developer outright. In a sense, we're returning to the era of the Official Nintendo Seal of Quality. Nintendo entered the North American video game market in the wake of a massive industry crash, caused in part by a flood of terrible software for the Atari 2600. Nintendo of America dramatically limited the volume of games third-party publishers could release for NES, and emblazoned each game with the Official Nintendo Seal of Quality. While that seal was intended to indicate to consumers that the games were, y'know, good, there obviously ended up being loads of terrible games on NES – though certainly not as many as there were for the system's Japanese counterpart, where no such publishing restrictions existed. The new guidelines seem to serve a similar purpose. They won't outright block bad games from happening, but they may help stem the flood of awful shovelware. The new guidelines are evidently set to go into effect on January 6, and will apply retroactively to existing games. \"The standards set forth in these guidelines aim to ensure that our customers are better able to discover the quality content that they expect,\" Nintendo says, \"and to prevent any misunderstandings and confusion among customers on Nintendo eShop.\" Valve can't handle all the games coming to Steam, cancels the February Next Fest event to focus on fixing it",
+   "image": "https://cdn.mos.cms.futurecdn.net/eTzbCLChJvNWZv22RuXycf-1920-80.jpg",
+   "ts": 1797276030.6145651,
+   "msg": 1701
+  },
+  "f40a7baa125f": {
+   "url": "https://www.pcgamer.com/games/rpg/saber-interactive-chief-hopes-the-knights-of-the-old-republic-remake-will-be-the-biggest-remake-ever/",
+   "source": "PC Gamer",
+   "title": "Saber Interactive chief hopes the Knights of the Old Republic remake 'will be the biggest remake ever'",
+   "summary": "Aim high, right?",
+   "content": "null After years of silence and stall-outs, the Star Wars: Knights of the Old Republic remake finally made its grand (re) appearance last week at The Game Awards. Technically just ahead of The Game Awards, thanks to an unfortunate leak , but even with the surprise blown it was still nice to see the gang get together on stage for the big official reveal. Anyway, with the \"re-announcement\" taken care of and the game presumably not too far off (although there's still no release date yet), Saber Interactive has apparently decided it's time to crank up the ol' hype machine—and Saber CEO Matthew Karch isn't holding back. \"In 2011, Saber developed Halo: Combat Evolved Anniversary, reinventing the 'remake' genre with technology created by my partner Andrey that Microsoft ultimately patented for running two game engines simultaneously,\" Karch wrote on LinkedIn . \"15 years later we are upping the ante with what we hope will be the biggest remake ever. \"When Saber acquired the rights to do KOTOR, I don't think I entirely understood the extent of the impact that the original game has had on its millions of fans. It has taken multiple acquisitions, team reconfigurations, and years of patience to get to our announcement this past week. Proud of our team for moving heaven and earth to get here. I think this one is going to be big.\" \"Biggest remake ever\" is awfully ambitious, and loosely defined enough that who knows? Maybe the KOTOR remake will achieve that lofty goal in one sense or another. Saber is certainly doing more than just slapping on some new textures and calling it a day: The player-character, who was silent in the original, will be fully voiced in the remake—by Alix Wilton Regan and Ben Starr, no less—and some aspects of the game are being changed: Game director Ivan Zorkić told us that advances in technology will enable \" more dynamic storytelling ,\" for instance, while the D&D ruleset underpinning KOTOR's mechanics has been scrapped . There is an element of risk in that approach: People who like KOTOR tend to like it a lot, and may not take too kindly to the fiddling if Saber misses the mark. But if Saber pulls it off and this thing really hits, maybe Karch will get his wish. Kwizly poll: How many games did you finish this year? Grand Theft Auto 6 GTA 6 guide : One-stop info shop GTA 6 cars : The fastest and flashest GTA 6 unique weapons : The best to grab early Criminal profiles : GTA 6's honor system How to steal cars : All the ways to boost a ride",
+   "image": "https://cdn.mos.cms.futurecdn.net/Z93UNS42UNRNDFyW7T7DAN-1920-80.jpg",
+   "ts": 1797276032.2518792,
+   "msg": 1702
+  },
+  "823de0f00e41": {
+   "url": "https://www.videogameschronicle.com/features/wuthering-waves-4-0-adds-mechs-underwater-worlds-and-a-year-long-story/",
+   "source": "VGC",
+   "title": "Wuthering Waves 4.0 adds mechs, underwater worlds and a year-long story",
+   "summary": "As the hugely popular RPG clears 120m players, we take a look at its next big expansion",
+   "content": "As the hugely popular RPG clears 120m players, we take a look at its next big expansion… Source",
+   "image": "https://www.videogameschronicle.com/files/2026/12/Screenshot-2026-12-14-183513.jpg",
+   "ts": 1797276033.8917768,
+   "msg": 1703
+  },
+  "d18cb022fa73": {
+   "url": "https://www.polygon.com/silksongs-sea-of-sorrow-dlc-impressions/",
+   "source": "Polygon",
+   "title": "Silksong: Sea of Sorrows Misses What Made Hollow Knight: Silksong So Great",
+   "summary": "Silksong Sea of Sorrow relies on overly familiar enemy patterns and platforming challenges",
+   "content": "Hollow Knight: Silksong 's Sea of Sorrow expansion has immaculate vibes. The seas outside Pharloom's main cave system might be full of death and misery, but they're gorgeous. Composer Christopher Larkin's score is as enchanting as ever, even if it doesn't quite match the complexity and variation of the main game's score. These impressions smoothed over Sea of Sorrow 's weak points for the first hour or so and made it feel like Silksong . But it isn't. Sea of Sorrow is lacking Silksong 's sharp and focused design and carefully engineered challenges, and I found myself plagued by tedium more often than not.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/12/hollow-knight-silksong-sea-sorrow.png",
+   "ts": 1797276035.5282457,
+   "msg": 1704
   }
  },
- "updated_at": "2026-12-14T18:06:23Z"
+ "updated_at": "2026-12-14T19:24:31Z"
 }
