@@ -1,16 +1,6 @@
 {
  "telegram_offset": 990434165,
  "seen": {
-  "484d3e85b748": 1796073856.7566736,
-  "a46556544a17": 1796073858.3959436,
-  "d924eaefd340": 1796073860.0026078,
-  "4334e3bf4d82": 1796073861.655595,
-  "464424b101b6": 1796073861.6556692,
-  "3eb1aa92f685": 1796073863.2590857,
-  "c01841fc85ae": 1796073863.2591617,
-  "7cd05509544b": 1796073863.2591722,
-  "89a588560ad1": 1796074037.218361,
-  "93b7a2a70bed": 1796074037.2183926,
   "6e602eda61d3": 1796077938.2415655,
   "29b63524e154": 1796078126.988871,
   "0a24b54128e6": 1796081731.49678,
@@ -2034,54 +2024,19 @@
   "e1be3dd499c6": 1797281040.1670508,
   "c030726d87ea": 1797281090.5606284,
   "679e3d2211c7": 1797281090.5606656,
-  "8de3aac356c9": 1797281090.5606732
+  "8de3aac356c9": 1797281090.5606732,
+  "62b15deab5a6": 1797284705.5813353,
+  "c1f6c76cf00c": 1797284705.5813353,
+  "7b732a7ab4a2": 1797284705.5813353,
+  "b02165681489": 1797284705.5813353,
+  "ca5d97ef2e0e": 1797284705.5813353,
+  "9879d08037a7": 1797284843.5649397,
+  "3520d1dad38d": 1797284845.2647884,
+  "9476f751f483": 1797284847.6305497,
+  "c6f247fd8b57": 1797284847.6310568,
+  "47581fbfc3f6": 1797284849.3241775
  },
  "sent": [
-  {
-   "id": "484d3e85b748",
-   "ts": 1796073857.1958451,
-   "source": "IGN",
-   "title": "Bethesda Reveals Retro New Logo and Animation for 40th Anniversary",
-   "game": "",
-   "event": "bethesda reveals retro logo 40th anniversary",
-   "msg": 796
-  },
-  {
-   "id": "a46556544a17",
-   "ts": 1796073858.8023987,
-   "source": "IGN",
-   "title": "Wife Sends Players to Kill Husband's Character in WoW Because He Was Staying Up Too Late",
-   "game": "World of Warcraft",
-   "event": "wife hires wow players kill husband character",
-   "msg": 797
-  },
-  {
-   "id": "d924eaefd340",
-   "ts": 1796073860.4554756,
-   "source": "IGN",
-   "title": "MindsEye Developer Is Suing a YouTuber in $200 Million Lawsuit Alleging He Sabotaged the Game",
-   "game": "MindsEye",
-   "event": "mindseye developer sues youtuber 200 million",
-   "msg": 798
-  },
-  {
-   "id": "464424b101b6",
-   "ts": 1796073862.0589855,
-   "source": "IGN",
-   "title": "Hideo Kojima Considered Including Diapers With a Special Edition of His Horror Game OD",
-   "game": "OD",
-   "event": "kojima considered diapers special edition od",
-   "msg": 799
-  },
-  {
-   "id": "7cd05509544b",
-   "ts": 1796073863.6952467,
-   "source": "Eurogamer",
-   "title": "World of Warcraft: Talebound is the MMO's take on a roguelike \"action RPG mode,\" coming tomorrow",
-   "game": "World of Warcraft",
-   "event": "world of warcraft talebound mode announced",
-   "msg": 800
-  },
   {
    "id": "9098354dea47",
    "ts": 1796081738.9964771,
@@ -9641,39 +9596,36 @@
    "game": "The Witcher 4",
    "event": "lady gaga interview about the witcher 4",
    "msg": 1708
+  },
+  {
+   "id": "9879d08037a7",
+   "ts": 1797284844.064686,
+   "source": "IGN",
+   "title": "Star Wars: KOTOR Remake Directors Confirm No AI Is Being Used in the Game's Development, Even for Coding",
+   "game": "Star Wars: Knights of the Old Republic Remake",
+   "event": "kotor remake confirms no ai used",
+   "msg": 1709
+  },
+  {
+   "id": "3520d1dad38d",
+   "ts": 1797284846.4304526,
+   "source": "Insider Gaming",
+   "title": "Escape from Tarkov Comes Back Online Quietly After 28-Hour Outage",
+   "game": "Escape from Tarkov",
+   "event": "escape from tarkov back online after outage",
+   "msg": 1710
+  },
+  {
+   "id": "c6f247fd8b57",
+   "ts": 1797284848.1240802,
+   "source": "Polygon",
+   "title": "'GTA 6' Fans Are Using Poop Sprays To Pull Off Perfect Robberies",
+   "game": "Grand Theft Auto VI",
+   "event": "gta 6 manure spray robbery tactic",
+   "msg": 1711
   }
  ],
  "pending": {
-  "978fa5eef21d": {
-   "url": "https://www.polygon.com/pokemon-pokopia-dazzling-decorations-dlc-pokedex-list-specialty/",
-   "source": "Polygon",
-   "title": "Dazzling Decorations Pokédex and available Pokémon in Pokémon Pokopia",
-   "summary": "Here's the Pokémon Pokopia Dazzling Decorations DLC Pokédex list with all the new Pokémon, their habitats and specialties.",
-   "content": "A unique Pokédex comes with Pokémon Pokopia 's Dazzling Decorations DLC , expanding the list of Pokémon you can become friends with. This new update lets you meet the fashion enthusiast Galcremie, the naturally gorgeous Butterfree, and many others. However, you only have access to Dazzling Decorations Pokédex if you have purchased the DLC.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/pokopia_guide_dazzlingdecorationspokedex_lead.jpg",
-   "ts": 1796915442.4377844,
-   "msg": 1387
-  },
-  "705b2a5b01fc": {
-   "url": "https://www.polygon.com/gta-6-mattia-help-or-refuse-shoot-spare/",
-   "source": "Polygon",
-   "title": "Should you help Mattia in GTA 6?",
-   "summary": "Here's what happens when you shoot, spare, or help Mattia in GTA 6",
-   "content": "Deciding whether to help or refuse Mattia in Grand Theft Auto 6 is difficult, since he's not exactly your best friend. However, your decisions regarding Mattia will not only affect his story, but also change your criminal profile. You can get extra activities and cutscenes depending on your decision, before discovering Mattia's fate at the end of the main story.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta6-help-mattia-1.jpg",
-   "ts": 1796915443.9672818,
-   "msg": 1388
-  },
-  "2d0a4e4293ed": {
-   "url": "https://www.polygon.com/gta-6-standout-vehicles-hamlet-pelican-valley-locations-list-grand-theft-auto/",
-   "source": "Polygon",
-   "title": "All Hamlet and Pelican Valley standout vehicles in GTA 6",
-   "summary": "This is a guide listing all of the standout vehicles in Hamlet and Pelican Valley and where to find them in GTA 6.",
-   "content": "There are 11 Grand Theft Auto 6 standout vehicles in Hamlet and Pelican Valley , two regions next to one another south of Vice City. While the vehicles in Hamlet are straightforward to find, you'll need a boat for those in Pelican Valley, because you'll be traversing extremely swampy terrain, and the crocs and gators will not let you travel on foot.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta-6-standout-vehicles-hamlet-pelican-valley-header.jpg",
-   "ts": 1796921206.992824,
-   "msg": 1389
-  },
   "685f7b51a9f7": {
    "url": "https://www.pcgamer.com/software/ai/playstation-studios-cto-warns-that-ballooning-game-budgets-are-becoming-dangerous-for-the-industry/",
    "source": "PC Gamer",
@@ -12643,7 +12595,37 @@
    "image": "https://cdn.mos.cms.futurecdn.net/stLMLhJVkSe8nvCxD24qrA-1920-80.jpg",
    "ts": 1797281091.1704028,
    "msg": 1708
+  },
+  "9879d08037a7": {
+   "url": "https://www.ign.com/articles/star-wars-kotor-remake-directors-confirm-no-ai-is-being-used-in-the-games-development-even-for-coding",
+   "source": "IGN",
+   "title": "Star Wars: KOTOR Remake Directors Confirm No AI Is Being Used in the Game's Development, Even for Coding",
+   "summary": "The development team behind the Star Wars: Knights of the Old Republic remake have made their stance on AI clear — they aren’t using any of it, even for coding.",
+   "content": "The directors behind the Star Wars: Knights of the Old Republic remake have made their stance on AI clear — they aren’t using any of it, even for coding. The KOTOR remake got its official debut at the 2026 Game Awards last week, though it was mistakenly leaked by Xbox the morning before the big show. Despite this, fans are still extremely excited about the upcoming game, and its dev team has been exceedingly busy with the subsequent media blitz, answering as many questions as they can. Speaking with Kotaku , directors Ivan Zorkić and Uroš Banješević were asked if any generative AI is being used in the KOTOR remake’s development — and the answer is none, even where coding is concerned. “We like to say that we love Droids, but we don’t use AI. Only humans to [sic] make this game,” Zorkić said. The KOTOR devs aren’t the only ones eschewing generative AI; the folks at Toys for Bob are similarly avoiding it in their upcoming game Spyro: A Realm Beyond . Also speaking with Kotaku , Toys for Bob studio head and chief creative officer Paul Yan expressed that he had “a lot of trust” in the studio’s artistic direction. “We are hand-whittled,” Lou Studdert, associate creative director, said when asked about GenAI. “[We’re] a bunch of craftspeople who really love Spyro and have been thinking about making this game for a long time,” said art director Josh Nadelberg. “The way that we’ve worked, we’ve worked together for so long there’s…it works. There’s no reason to change that at this moment. We do things the way that we do them,” Yan added. The lack of GenAI isn’t the only way the KOTOR remake is maintaining its old-school roots: speaking with IGN’s own Ryan McCaffrey ahead of The Game Awards, Ivan Zorkić put fan’s fears to rest, emphasizing that the team isn’t changing anything about the beloved RPG “for the sake” of it. \"Our intention is to preserve the intent and the story,\" Zorkić said. \"We came up with this concept we call the 'Campfire Principle'. The idea is that you have these campfires throughout history, where people would get around the campfire and listen to a legend. And the legend stays the same, but the storyteller is different. One storyteller might focus on something different than the other, and some details might be changed, but the legend is the same. So it's important for us to communicate that it is the same story. It is the same legend.” On top of this, the game will be retaining its visible Light Side and Dark Side meters for players to keep track of their morality — but it is making a big change by introducing real-time combat, a first for the game that its co-directors explained in another exclusive interview with IGN .",
+   "image": "https://assets-prd.ignimgs.com/2026/12/11/ss-75ab42b83d6b8d47cfc703d89c5124ae79affb7f-1920x1080-1796997777007.jpg",
+   "ts": 1797284844.06469,
+   "msg": 1709
+  },
+  "3520d1dad38d": {
+   "url": "https://insider-gaming.com/tarkov-back-online-after-outage-maintenance/",
+   "source": "Insider Gaming",
+   "title": "Escape from Tarkov Comes Back Online Quietly After 28-Hour Outage",
+   "summary": "Escape from Tarkov seems to have quietly come back online after more than a day of maintenance, but Battlestate has yet to confirm. The post Escape from Tarkov Comes Back Online Quietly After 28-Hour Outage appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1797284846.430456,
+   "msg": 1710
+  },
+  "c6f247fd8b57": {
+   "url": "https://www.polygon.com/gta-6-poop-manure-heist-robbery-trick-method-where-to-find-tractor/",
+   "source": "Polygon",
+   "title": "'GTA 6' Fans Are Using Poop Sprays To Pull Off Perfect Robberies",
+   "summary": "Using farm manure is the latest OP strategy for GTA 6 robberies and heists",
+   "content": "A successful robbery in Grand Theft Auto 6 requires controlling crowds, managing alarm systems, minimizing casualties, and destroying any incriminating footage. Most of us fulfill these requirements by going into establishments guns blazing, ready to be chased by cops , or approaching heists crouched in stealth mode . Yet every day that passes, GTA 6 fans are proving that such criminal approaches are only a fraction of what's possible in the game.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/ambrosia_06.jpg",
+   "ts": 1797284848.1240833,
+   "msg": 1711
   }
  },
- "updated_at": "2026-12-14T20:48:46Z"
+ "updated_at": "2026-12-14T21:51:24Z"
 }
