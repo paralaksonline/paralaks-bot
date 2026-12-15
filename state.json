@@ -1,12 +1,6 @@
 {
  "telegram_offset": 990434165,
  "seen": {
-  "c04c90ebc839": 1796085179.4958096,
-  "010aaf5f46ff": 1796085337.5212398,
-  "40aa034ca694": 1796085339.1939864,
-  "caf811fda470": 1796085340.8240607,
-  "9e498a7c3a37": 1796085340.8241408,
-  "3683b93117d9": 1796085342.4639087,
   "f94ebfc898a9": 1796093069.9190595,
   "b51296ad2996": 1796093069.9190595,
   "ab552df737a9": 1796093102.0790803,
@@ -2044,36 +2038,15 @@
   "23561f996918": 1797292942.3620255,
   "3eab09e22bd7": 1797292944.0497715,
   "680eb609613c": 1797292945.726986,
-  "d227b0a26e11": 1797292947.4202266
+  "d227b0a26e11": 1797292947.4202266,
+  "4d78df277295": 1797298843.8148277,
+  "531c3e1fa479": 1797298843.8148277,
+  "d1c9c33920a4": 1797298966.24827,
+  "8e0668564d44": 1797298966.248308,
+  "97faecbd9097": 1797298967.9164023,
+  "fc601b976b3f": 1797298969.5400379
  },
  "sent": [
-  {
-   "id": "010aaf5f46ff",
-   "ts": 1796085337.9938686,
-   "source": "IGN",
-   "title": "Select Star Wars Eclipse Developers Laid Off Following Planned Quantic Dream Redundancies",
-   "game": "Star Wars Eclipse",
-   "event": "star wars eclipse developers laid off",
-   "msg": 803
-  },
-  {
-   "id": "40aa034ca694",
-   "ts": 1796085339.6238477,
-   "source": "IGN",
-   "title": "Dogs Mourn Their Dead Owners if Players Kill Them in GTA 6, and Fans Are Divided",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 dogs mourn dead owners detail",
-   "msg": 804
-  },
-  {
-   "id": "9e498a7c3a37",
-   "ts": 1796085341.2637794,
-   "source": "IGN",
-   "title": "Rockstar Plans to Use GTA 6's Foundation to Make Games Much Faster, Compares Future to GTA's Fast PS2 Dev Cycle",
-   "game": "Grand Theft Auto VI",
-   "event": "rockstar plans faster development cycles like ps2",
-   "msg": 805
-  },
   {
    "id": "ab552df737a9",
    "ts": 1796093102.4189723,
@@ -9687,39 +9660,36 @@
    "game": "Elden Ring",
    "event": "elden ring joins xbox disc to digital program",
    "msg": 1719
+  },
+  {
+   "id": "8e0668564d44",
+   "ts": 1797298966.7162507,
+   "source": "IGN",
+   "title": "Epic Games COO Says Making a Game Like GTA 6 Is 'Not Out of Reach' for AI",
+   "game": "GTA 6",
+   "event": "epic games coo says ai could make gta 6",
+   "msg": 1720
+  },
+  {
+   "id": "97faecbd9097",
+   "ts": 1797298968.3398945,
+   "source": "GamesRadar",
+   "title": "Lady Gaga's Witcher 4 character is \"extremely smart\" and \"strategic\" but devours \"people like pizza\"",
+   "game": "The Witcher 4",
+   "event": "lady gaga witcher 4 character details revealed",
+   "msg": 1721
+  },
+  {
+   "id": "fc601b976b3f",
+   "ts": 1797298969.9597719,
+   "source": "Gematsu",
+   "title": "SNES – Nintendo Classics adds Dragon View, Mr. Nutz, and Umihara Kawase",
+   "game": "",
+   "event": "snes nintendo classics adds three new games",
+   "msg": 1722
   }
  ],
  "pending": {
-  "efa259c97c67": {
-   "url": "https://www.polygon.com/forza-horizon-6-fh6-treasure-hunt-location/",
-   "source": "Polygon",
-   "title": "Autumn Takashiro region treasure hunt location in Forza Horizon 6",
-   "summary": "The autumn treasure hunt is located in the Takashiro region of Forza Horizon 6. Here's its exact location and how to reach it.",
-   "content": "The autumn Takashiro region treasure hunt is one of the weekly activities in Forza Horizon 6 Series 8, \"Horizon Holidays.\" Whenever a new hunt begins, a box appears somewhere on the map and, to locate it, the only hints you have are the region's name and a picture. Completing this challenge helps you get closer to claiming the weekly and the Series cars.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/fh6_guide_series8_autumn_lead.jpg",
-   "ts": 1796926610.294336,
-   "msg": 1405
-  },
-  "908c17083488": {
-   "url": "https://insider-gaming.com/riot-games-bans-lol-and-valorant-pros-from-prediction-markets/",
-   "source": "Insider Gaming",
-   "title": "Riot Games Bans LoL and Valorant Pros From Prediction Markets",
-   "summary": "Riot Games has updated its Esports Global Code of Conduct for 2027 to address competitive integrity concerns surrounding prediction markets The post Riot Games Bans LoL and Valorant Pros From Prediction Markets appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1796926612.164565,
-   "msg": 1406
-  },
-  "e380dc381217": {
-   "url": "https://www.pcgamer.com/games/grand-theft-auto/rockstar-chose-gta-6s-location-because-florida-is-a-good-place-to-give-you-a-wide-range-of-craziness/",
-   "source": "PC Gamer",
-   "title": "Rockstar chose GTA 6's location because 'Florida is a good place to give you a wide range of craziness'",
-   "summary": "Leonida is certainly a wild ride.",
-   "content": "<p>Elie is a news writer with an unhealthy love of horror games—even though their greatest fear is being chased. When they're not screaming or hiding, there's a good chance you'll find them testing their metal in metroidvanias or just admiring their Pokemon TCG collection. Elie has previously worked at TechRadar Gaming as a staff writer and studied at JOMEC in International Journalism and Documentaries – spending their free time filming short docs about Smash Bros. or any indie game that crossed their path.</p> Grand Theft Auto 6's map is just as monumental as we were promised. It's almost as big as Rockstar's last three games combined, and it contains \"an order of magnitude more interiors\" than what the studio has created before. The scale is certainly impressive, but I'm more interested in the unhinged satirical nonsense that the state of Leonida provides. Rob Nelson, the co-studio head of Rockstar North, recently explained in an interview with Eurogamer that settling on Florida as the inspiration for GTA 6's location happened \"fairly quick.\" (Image credit: Rockstar) \"We've had three major cities established; this was the one that we hadn't been back to recently,\" Nelson explains. \"If you want to sort of reflect something about contemporary America, Florida is a pretty good place to give you a wide range of craziness.\" There's a wide range, alright. The wildlife is just as unhinged as the residents. I never know if I'm going to be jumped by an alligator or an old lady on a scooter, although the latter seems to be more likely. For a series that loves to satirise the odd ecosystems (both natural and societal) found in the US, I don't think you could really pick a better place. Leonida is so unbelievably fun to traverse, and that's all thanks to the dedication of Rockstar's devs, who decided that they needed to live and breathe the chaos before making the game. Trips to Miami started around 2015/ 2016, when the team was \"fully on Red Dead Redemption 2\". During this time, small teams would go to \"feel it out and go all over the place, soak in as much variety as we can, and just start to come up with rough ideas and I guess vibes, people, places. Aspects of culture that we want to include, and it's just very loose.\" What a wild work trip. But it all worked out in the end, because from years of studying the life of Floridians came one of the best action games I've ever played. Now, if someone asks whether I've been to Florida, I can say that I actually have in spirit. Grand Theft Auto 6 GTA 6 guide : One-stop info shop GTA 6 PC release : When's it happening? GTA 6 online : Is it happening? GTA 6 characters : Characters and cast GTA 6 achievements : How to check off the list",
-   "image": "https://cdn.mos.cms.futurecdn.net/eBurYDmZJPjA4ekxZTarPV-1920-80.jpg",
-   "ts": 1796926613.986565,
-   "msg": 1407
-  },
   "98d1131a386b": {
    "url": "https://insider-gaming.com/scooby-doo-skins-come-to-dead-by-daylight/",
    "source": "Insider Gaming",
@@ -12689,7 +12659,37 @@
    "image": "https://assets-prd.ignimgs.com/2026/08/01/elden-ring-dlc-1785613743564.png",
    "ts": 1797292946.2201,
    "msg": 1719
+  },
+  "8e0668564d44": {
+   "url": "https://www.ign.com/articles/epic-games-coo-says-making-a-game-like-gta-6-is-not-out-of-reach-for-ai",
+   "source": "IGN",
+   "title": "Epic Games COO Says Making a Game Like GTA 6 Is 'Not Out of Reach' for AI",
+   "summary": "Epic Games COO Daniel Vogel believes AI could make something comparable to GTA 6 in a matter of months.",
+   "content": "Epic Games COO Daniel Vogel believes AI could make something comparable to GTA 6 in a matter of months. Over on X, Vogel responded to a tweet from someone contemplating about how GTA 6 took about a decade to make and wondered how quickly AI could do the same job. In Vogel's opinion, it's all within reach for AI, and could be done in a matter of months. \"You’d probably want to start in February or March and then ship a few months later,\" said Vogel. \"Human validation of fun with a game of that size is probably the only thing that will require [a] meaningful number of people.\" In response to an unknown post from a privated user, Vogel added : \"GTA is a masterpiece of decomposable features, but none of them are out of reach of AI. On the current exponential curve, the mechanical aspects of building the game (world scale, content, interactions, systems) will be straightforward and fast in that timeframe. I’m leaving a few months after to hone the fun, and with a large enough fleet of agents and hardware, you should be able to iterate on the whole game holistically and very quickly.\" As you might imagine, this elicited a wide range of responses from both fans and industry insiders. For starters, many were quick to point out that the only reason AI could maybe achieve this would be because it is simply copying GTA 6, rather than simply making something new. Is that as valuable or even interesting if there's nothing pushing it forward? GTA 6 is exciting because of its depth and possibilities; it feels fresh and innovative. But if AI is just stripping it for parts, it may not be as exciting. \"The features aren’t out of the reach of AI,\" responded video game developer David Goldfarb . \"Making them into a coherent masterpiece like GTA 6 is. You should think about how you frame these statements.\" Others noted that GTA 6 pokes fun at AI, even boasting an in-game version of an AI service called \"Slop.AI.\" Rockstar Games has taken a lot of pride in not using generative AI to build GTA 6, with Take-Two Interactive CEO Strauss Zelnick saying earlier this year that he considers it \"laughable\" that anyone thinks they could press a button and pop out something as successful as GTA 6. \"These tools may help you create assets, but that won’t help you create hits,\" he said at the time. \"There are loads of assets out there now. It doesn’t matter if you push a button to create an asset, or it takes you six weeks, at the end of the day, you have an asset. And thousands of mobile games are launched every year, and there are a handful of hits.\" He added: \"The notion that somehow new tools would allow an individual to push a button and generate a hit, market a hit, and bring it to many millions of consumers around the world — it’s a laughable notion,\" Zelnick said. \"It’s just never been the case with entertainment.\" Lucia actress Manni L. Perez also celebrated the human creativity behind GTA 6 during her acceptance speech for best performance at The Game Awards . \"Seeing how great of this cultural phenomenon GTA has become, I truly believe that it's a testament of what happens when actual artists – real people, real creatives – come together and collaborate on something,\" she said. \"Not just systems, not just AI, but people. And Rockstar has 5000-plus employees that I've got to work with – the privilege of working with – and I've seen these people work tirelessly day in and day out to make sure that this game was done. Eight years, so I want to say thank you to them, because watching their love for video games and passion made me come to work every day. So without them, I would not be up here.\" Epic Games has been on an AI arc in recent months and years, prompting no end of fan frustration with the company. CEO Tim Sweeney has been a vocal advocate of AI on social media and has begun implementing it across the studio, with some suspecting it's already being used in Fortnite . The Epic Games Launcher was recently revamped , an effort that was achieved thro",
+   "image": "https://assets-prd.ignimgs.com/2026/11/23/gta-6-secret-blogroll-1795445757736.jpg",
+   "ts": 1797298966.7162645,
+   "msg": 1720
+  },
+  "97faecbd9097": {
+   "url": "https://www.gamesradar.com/games/the-witcher/lady-gagas-witcher-4-character-is-extremely-smart-and-strategic-says-cd-projekt-red-lead-but-she-also-has-this-nature-of-devouring-people-like-pizza/",
+   "source": "GamesRadar",
+   "title": "Lady Gaga's Witcher 4 character is \"extremely smart\" and \"strategic\" but devours \"people like pizza\"",
+   "summary": "And no, she's not a vampire",
+   "content": "null The Witcher 4 made an even bigger splash than was expected during The Game Awards 2026 . It was all but confirmed that the game would make an appearance during the show, but developer CD Projekt Red managed to keep a lid on Lady Gaga's big reveal as a new antagonist Aurelia Vanderhoff, who is fast becoming my new favorite character in the entire series. Talking to Variety , The Witcher 4 game director Sebastian Kalemba confirms Aurelia is a brand new, original character being introduced in the upcoming sequel. Kalemba also reveals some key personality and behavioral traits of Aurelia. \"She's a super unique creature, which is great because it also fits Lady Gaga herself. She's extremely unique,\" Kalemba says. \"And she’s extremely smart, strategic, kind of always at least one step ahead. But at the same time, she has this nature of devouring people like pizza.\" I love a calculated monster. As a massive vampire nerd, my mind naturally drifts to characters like Remmick from Sinners or Brencis from Rebel Wolves' debut RPG, The Blood of Dawnwalker, but CDPR confirms with Variety that Lady Gaga plays a monster not of the vampiric variety. Instead, she's \"a super complex character\" never before seen in any Witcher book, comic, TV episode, or game. \"We created this role honestly to also fit the stakes and the time and place, so it was a very custom-tailored piece of content that is going to be part of the Cintra act,\" says Kalemba. The Star is Born, uh, star, herself, also gave a round of interviews to press recently, and she tells Variety she's a fan of the Witcher games and TV series and that her character is a collaboration between her and CDPR. \"The inception of the character originally came from The Witcher 4 team, but the exploration of the character was something that I was deeply included in and I felt so considered and embraced by them as someone who’s built a lot of female characters in my career,\" Gaga says. \"So it was definitely a collaboration. But again, there’s an entire universe that was there before this moment. So there’s so much that I have to kind of ingest and also be willing to go on the journey that they’re going to take me on. And then I’m there to kind of help them find it, too. You know, what can I bring to set to help them build?\" The Witcher 4 reaches 1 million wishlists in under 24 hours since its Lady Gaga reveal, CD Projekt Red says",
+   "image": "https://cdn.mos.cms.futurecdn.net/pVC8CLGsxtD7u4ZFGLm2Tg-1920-80.jpg",
+   "ts": 1797298968.3398995,
+   "msg": 1721
+  },
+  "fc601b976b3f": {
+   "url": "https://www.gematsu.com/2026/12/snes-nintendo-classics-adds-dragon-view-mr-nutz-and-umihara-kawase",
+   "source": "Gematsu",
+   "title": "SNES – Nintendo Classics adds Dragon View, Mr. Nutz, and Umihara Kawase",
+   "summary": "Dragon View, Mr. Nutz, and Umihara Kawase are now available as part of the Super Nintendo Entertainment …",
+   "content": "Dragon View, Mr. Nutz, and Umihara Kawase are now available as part of the Super Nintendo Entertainment … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Switch-Online-SNES_12-14-26.jpg",
+   "ts": 1797298969.9597757,
+   "msg": 1722
   }
  },
- "updated_at": "2026-12-15T00:06:22Z"
+ "updated_at": "2026-12-15T01:46:46Z"
 }
