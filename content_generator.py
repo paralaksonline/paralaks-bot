@@ -368,14 +368,6 @@ PARALAKS ÜSLUBU
   "baslik": "En fazla 100 karakter, bilgi veren Türkçe haber başlığı",
   "kisa_ozet": "1-2 cümle, en fazla 220 karakter; listeleme/meta açıklaması için",
   "ana_metin": "3-6 paragraf; paragrafları \\n\\n ile ayır. İlk paragraf haberin özü; sonrakiler detay ve bağlam. Başlık, madde işareti veya markdown kullanma.",
-  "tek_oyun_odakli": true | false,
-  "kunye": {
-    "gelistirici": "", "yayinci": "",
-    "cikis_tarihi": "Belli değilse tam olarak: Duyurulmadı",
-    "platformlar": "PC, PS5, Xbox Series X|S ... (virgülle)",
-    "tur": "Türkçe tür adı (ör. Aksiyon RPG)",
-    "turkce": "Var" | "Yok"
-  } | null,
   "haber_tipi": "standart" | "kampanya",
   "x_metni": "",
   "magaza_linki": "",
@@ -383,10 +375,6 @@ PARALAKS ÜSLUBU
 }
 
 KURALLAR
-- Haber tek bir oyuna odaklanıyorsa "tek_oyun_odakli": true ve "kunye" doldurulur. Genel sektör haberi
-  (işten çıkarma, satın alma, platform politikası, etkinlik, birden çok oyun listesi vb.) ise false ve "kunye": null.
-- Künyede bilmediğin alanı tahminle doldurma: geliştirici/yayıncı bilinmiyorsa "Belirtilmedi" yaz.
-  "turkce" yalnızca Türkçe dil desteği kaynakta ya da genel olarak kesin biliniyorsa "Var", aksi halde "Yok".
 - "haber_tipi": İndirim, ücretsiz oyun, ücretsiz hafta sonu, abonelik kataloğu (PS Plus, Game Pass), mağaza kampanyası
   ise "kampanya"; duyuru, fragman, çıkış tarihi, güncelleme, sektör haberi ise "standart".
 - "x_metni": X (Twitter) için Türkçe, tek cümlelik, sade paylaşım metni. Emoji, hashtag, kaynak adı ve link EKLEME
@@ -411,13 +399,6 @@ def generate_package(ai: _BaseAI, article: dict, source_name: str) -> dict:
     pkg = ai.generate_json(PACKAGE_SYSTEM, user, max_tokens=4096)
     if not isinstance(pkg, dict) or not pkg.get("baslik") or not pkg.get("ana_metin"):
         raise AIError(f"Eksik içerik paketi: {str(pkg)[:300]}")
-    if not pkg.get("tek_oyun_odakli"):
-        pkg["kunye"] = None
-    if pkg.get("kunye"):
-        k = pkg["kunye"]
-        if not str(k.get("cikis_tarihi", "")).strip():
-            k["cikis_tarihi"] = "Duyurulmadı"
-        k["turkce"] = "Var" if str(k.get("turkce", "")).strip().lower() == "var" else "Yok"
     pkg["x_post"] = format_x_text(pkg, source_name, article["url"])
     pkg["instagram"] = clean_instagram(pkg.get("instagram_ozet"))
     return pkg

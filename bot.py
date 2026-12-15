@@ -328,19 +328,6 @@ def deliver_package(tg: Telegram, ai, url: str, source: str | None = None, fallb
     for n, part in enumerate(body_parts, 1):
         label = "Ana Haber Metni" + (f" ({n}/{len(body_parts)})" if len(body_parts) > 1 else "")
         tg.send_text(f"<b>{label}</b>\n{pre(part)}", reply_to=reply_to)
-    k = pkg.get("kunye")
-    if k:
-        kunye = (
-            f"Geliştirici: {k.get('gelistirici') or 'Belirtilmedi'}\n"
-            f"Yayıncı: {k.get('yayinci') or 'Belirtilmedi'}\n"
-            f"Çıkış Tarihi: {k.get('cikis_tarihi') or 'Duyurulmadı'}\n"
-            f"Platformlar: {k.get('platformlar') or 'Belirtilmedi'}\n"
-            f"Tür: {k.get('tur') or 'Belirtilmedi'}\n"
-            f"Türkçe: {k.get('turkce') or 'Yok'}"
-        )
-        tg.send_text(f"<b>Oyun Künyesi</b>\n{pre(kunye)}\n<i>⚠️ Künye AI tarafından üretildi; "
-                     f"yayımlamadan önce doğrulayın.</i>", reply_to=reply_to)
-
     # B) X (Twitter)
     x = pkg["x_post"]
     kind = "Kampanya / indirim (link eklendi)" if pkg.get("haber_tipi") == "kampanya" \

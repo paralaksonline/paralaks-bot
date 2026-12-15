@@ -14,7 +14,7 @@ GitHub Actions üzerinde periyodik çalışan, oyun haberlerini tarayıp Telegra
 | `.github/workflows/rss_cron.yml` | Zamanlayıcı (varsayılan 30 dk) |
 
 ## `[Haberi Hazırla]` çıktısı
-Kapak görseli (dosya) → 🅰️ Admin paneli (başlık, kısa özet, ana metin, künye) → 🅱️ X metni → 📸 Instagram özeti (3-4 madde, @paralaksonline)
+Kapak görseli (dosya) → 🅰️ Admin paneli (başlık, kısa özet, ana metin) → 🅱️ X metni → 📸 Instagram özeti (3-4 madde, @paralaksonline)
 
 ## Komutlar
 ```
@@ -35,4 +35,3 @@ Ortam değişkenleri / GitHub Secrets  >  `.env`  >  `config.json`  >  `config.e
   `LISTEN_SECONDS` değişkenini artırın (Actions dakikası harcar).
 - Gematsu ve VGC makale sayfaları Cloudflare ile otomatik erişimi engelliyor; bu sitelerde içerik RSS özetinden
   üretilir ve bot bunu mesajda belirtir.
-- Künye alanları AI üretimidir; yayımlamadan önce doğrulayın.
