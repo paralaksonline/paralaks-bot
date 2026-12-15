@@ -1,9 +1,6 @@
 {
  "telegram_offset": 990434165,
  "seen": {
-  "0a24b54128e6": 1796081731.49678,
-  "9098354dea47": 1796081738.5101786,
-  "9d07eb37fae2": 1796081740.1966186,
   "c04c90ebc839": 1796085179.4958096,
   "010aaf5f46ff": 1796085337.5212398,
   "40aa034ca694": 1796085339.1939864,
@@ -2043,27 +2040,13 @@
   "38ee6702510e": 1797289160.0300877,
   "9fc4a130b59c": 1797289161.7214358,
   "7ea5f0d1826b": 1797289163.4226556,
-  "504944c0d476": 1797289165.2306595
+  "504944c0d476": 1797289165.2306595,
+  "23561f996918": 1797292942.3620255,
+  "3eab09e22bd7": 1797292944.0497715,
+  "680eb609613c": 1797292945.726986,
+  "d227b0a26e11": 1797292947.4202266
  },
  "sent": [
-  {
-   "id": "9098354dea47",
-   "ts": 1796081738.9964771,
-   "source": "Eurogamer",
-   "title": "World of Warcraft boss is now in charge of Blizzard's legacy games, including Starcraft and Diablo: \"I'm assembling a team\"",
-   "game": "",
-   "event": "holly longdale assigned to blizzard legacy games",
-   "msg": 801
-  },
-  {
-   "id": "9d07eb37fae2",
-   "ts": 1796081740.7654932,
-   "source": "Polygon",
-   "title": "Pokémon Go Officially Returns 4 Pokémon Missing Since 2019",
-   "game": "Pokémon GO",
-   "event": "pokemon go returns four missing pokemon in raid event",
-   "msg": 802
-  },
   {
    "id": "010aaf5f46ff",
    "ts": 1796085337.9938686,
@@ -9677,39 +9660,36 @@
    "game": "EA Sports FC 27",
    "event": "vejrgang qualifies in fc pro open despite deduction",
    "msg": 1716
+  },
+  {
+   "id": "23561f996918",
+   "ts": 1797292942.8496501,
+   "source": "IGN",
+   "title": "Injustice 3: Here’s What Comes in Each Edition",
+   "game": "Injustice 3",
+   "event": "injustice 3 game editions revealed",
+   "msg": 1717
+  },
+  {
+   "id": "3eab09e22bd7",
+   "ts": 1797292944.5268464,
+   "source": "IGN",
+   "title": "Infinity Ward Co-Studio Head Jack O'Hara Talks Call of Duty Live-Service, Remasters, and Much More",
+   "game": "Call of Duty",
+   "event": "infinity ward talks call of duty live service remasters",
+   "msg": 1718
+  },
+  {
+   "id": "680eb609613c",
+   "ts": 1797292946.2200968,
+   "source": "IGN",
+   "title": "Elden Ring Is Finally Participating in Xbox Disc to Digital Program",
+   "game": "Elden Ring",
+   "event": "elden ring joins xbox disc to digital program",
+   "msg": 1719
   }
  ],
  "pending": {
-  "8b364053745b": {
-   "url": "https://www.polygon.com/gta-6-nova-auto-junkyard-safe-code-location-grand-theft-auto/",
-   "source": "Polygon",
-   "title": "Nova Auto Junkyard safe code in GTA 6",
-   "summary": "This is a guide explaining where to find the safe code at Nova Auto Junkyard in Hamlet in GTA 6, along with the other key valuables you can find here.",
-   "content": "The Nova Auto Junkyard safe code in Grand Theft Auto 6 is hidden in plain sight, so if you're wandering around the large M7 robbery opportunity in search of a laptop or sticky note, hold your horses. The Nova Auto Junkyard is a well-defended area with only a couple of access points, and the safe is in the deepest part, along with one of the Hamlet standout vehicles , and a unique weapon found elsewhere in the area.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta-6-nova-auto-junkyard-safe-code-header.jpg",
-   "ts": 1796921273.032486,
-   "msg": 1395
-  },
-  "c80077110051": {
-   "url": "https://www.polygon.com/ubisoft-skull-and-bones-epic-games-store-giveaway/",
-   "source": "Polygon",
-   "title": "Ubisoft Officially Makes ‘AAAA’ Pirate Game Free at Epic for a Limited Time",
-   "summary": "Epic Games Store users can currently grab Skull and Bones for free, Ubisoft's 2024 pirate action game.",
-   "content": "The season of giving is upon us with the winter holidays right around the corner. Gamers will be able to snag even more free games than usual from different digital storefronts throughout December. Ubisoft and the Epic Games Store are getting in on the action too, as PC players can get the 2024 pirate game Skull and Bones free for a limited time.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/skull-and-bones-steam-screenshot.jpg",
-   "ts": 1796921274.7182481,
-   "msg": 1396
-  },
-  "a061a8c82945": {
-   "url": "https://www.videogameschronicle.com/features/housemarque-explains-why-saros-didnt-get-co-op-we-wanted-to-create-something-new/",
-   "source": "VGC",
-   "title": "Housemarque explains why Saros didn’t get co-op: ‘We wanted to create something new’",
-   "summary": "Creative director Gregory Louden reflects on Saros and what's next for the studio",
-   "content": "Creative director Gregory Louden reflects on Saros and what's next for the studio… Source",
-   "image": "https://www.videogameschronicle.com/files/2026/12/saros-thumn.jpg",
-   "ts": 1796926608.3878555,
-   "msg": 1404
-  },
   "efa259c97c67": {
    "url": "https://www.polygon.com/forza-horizon-6-fh6-treasure-hunt-location/",
    "source": "Polygon",
@@ -12679,7 +12659,37 @@
    "image": null,
    "ts": 1797289164.030584,
    "msg": 1716
+  },
+  "23561f996918": {
+   "url": "https://www.ign.com/articles/injustice-3-where-to-buy",
+   "source": "IGN",
+   "title": "Injustice 3: Here’s What Comes in Each Edition",
+   "summary": "",
+   "content": "Injustice 3 is set to release for PS5, Switch 2, Xbox Series X|S, and PC on April 27 for the standard edition, or April 22 if you order one of the more expensive editions . This is the latest installment of NetherRealm Studios’ fighting game series starring DC characters, and it’s available to preorder now ( see it at Amazon ) . It comes in several editions, and you get a couple of in-game bonuses if you preorder. Let’s take a look at what comes in each edition and where it’s available. Injustice 3 - Standard Edition Physical Copy - $69.99 Amazon - PS5 | Switch 2 | Xbox Best Buy - PS5 | Switch 2 | Xbox GameStop - PS5 | Switch 2 | Xbox Digital Copy - $69.99 PS5 | Switch 2 | Xbox | Steam (PC) The standard edition arrives on April 27 and includes the main game, as well as the preorder bonuses detailed below. Note: the Switch 2 physical edition is a Game-Key Card . Injustice 3: Premium Edition Physical Copy - $109.99 Amazon - PS5 | Switch 2 | Xbox Best Buy - PS5 | Switch 2 | Xbox GameStop - PS5 | Switch 2 | Xbox Digital Copy - $109.99 PS5 | Switch 2 | Xbox | Steam (PC) The premium edition is out April 22, five days before the standard edition. It includes the game, plus the following extras: 5-day early access to full game Hal Jordan Premiere Skin for Green Lantern Fighter Pack 7 DLC Characters (available post-launch) 1,000 Source Crystals (in-game currency) 1 Week Advance Access to DLC Characters Injustice 3: Collector’s Edition Best Buy ($299.99) : PS5 | Switch 2 GameStop ($299.99) : PS5 | Switch 2 The collector’s edition of the game comes with the game, plus the following extras: Batman and Superman sculpture Steelbook case Gift Box 3 concept art prints Collectible cards with exclusive bonus cards Batman skin inspired by Batman: Arkham Knight Premium Edition content 5-day early access to full game Hal Jordan Premiere Skin for Green Lantern Fighter Pack 7 DLC Characters (available post-launch) 1,000 Source Crystals (in-game currency) 1 Week Advance Access to DLC Characters Preorder Bonus Preorder any version of the game, and you’ll receive the following: Access to the pre-order beta Harley Quinn Playable Character (available at global launch) What Is Injustice 3? Announced at The Game Awards 2026 , Injustice 3 is the latest installment of the fighting game series starring DC characters. It’s made by NetherRealm Studios, the same developer behind the Mortal Kombat games. This game picks up after the events of Injustice 2 , which saw the city of Metropolis get destroyed and Lois Lane die. Superman is not doing well as a result of these events and has taken over the world, ruling with an iron fist to keep the peace. Batman is having none of that, so he leads a team of resistance fighters against Superman’s absolute power. Other characters shown in the trailer include Batwoman, Beast Boy, Green Lantern, John Constantine, and more . More Preorder Guides",
+   "image": "https://assets-prd.ignimgs.com/2026/12/14/untitled-design-2-1797279590185.png",
+   "ts": 1797292942.8496544,
+   "msg": 1717
+  },
+  "3eab09e22bd7": {
+   "url": "https://www.ign.com/articles/infinity-ward-co-studio-head-jack-ohara-talks-call-of-duty-live-service-remasters-and-much-more",
+   "source": "IGN",
+   "title": "Infinity Ward Co-Studio Head Jack O'Hara Talks Call of Duty Live-Service, Remasters, and Much More",
+   "summary": "Infinity Ward co-studio head Jack O'Hara sat down with IGN to talk about Call of Duty's ambitious live service aspirations, his thoughts on remasters and single-player DLC, and much more.",
+   "content": "Call of Duty remains one of gaming’s most well-oiled machines, producing a new title every autumn without fail. It has never missed a year since it became an annual release in the mid-2000s, and the studios behind the franchise have only grown more ambitious in terms of what is asked of them. It’s no longer enough to just release a game and move on to whatever comes next; now, that game needs to find ways to keep players engaged for an entire year until the next one releases. Call of Duty ditched paid DLC packs in favor of free content drops starting with 2019’s Modern Warfare. Activision saw more potential in battle passes, skins, and other forms of monetization, giving them the opportunity to make the core content free of charge. Since 2019, Call of Duty has added over 200 multiplayer maps in its live services, with roughly 160 of those being entirely new maps and 70 of them being remasters/recreations of fan favorites. They’ve also added over 400 guns and more than 100 limited-time events, showing the excess of content players have at their disposal. However, unlike something like Fortnite, Call of Duty isn't one game that is always updated. It's a yearly endeavor, with the baton being passed between different teams every 12 months or so. I spoke with Infinity Ward co-studio head Jack O’Hara to learn more about how Call of Duty’s live service efforts have evolved, how they adapt to the franchise’s vocal fans, and how they prepare for the next game while still giving support to the current title. O’Hara has been with Infinity Ward/Activision since Call of Duty 4, so he’s seen the evolution of live-service firsthand. He began in QA and localization before climbing the ranks, and has gotten a lot more visibility on the process over the years. He reflected on how the ins and outs of shipping Call of Duty has changed, as the team used to work tirelessly to get everything printed on a disc weeks or months before launch. Now, everything is done digitally. “Now, obviously, everything works with the push [of a] button, but you can also fix stuff post-launch, right? Early on, it started with, 'Let's fix stuff,' and it's like, 'Holy s**t, we can add stuff, too?' And then that evolved into, I think for all the video game industry, this idea that there can be more updates post the launch of the game.\" And of course, players no longer have to worry about being segregated by whether or not they own a certain map pack. \"There's also been the changes in the way people consume it. Back in the day, the game dropped, we all played it, [and then,] 'Holy s**t, a DLC pack, let's all play it!' There used to be issues where, 'Do you have the DLC? Can we play together?' So that used to be a thing that's gone now that we obviously give it away as part of the seasons.” He noted that Call of Duty's growth has also allowed them to cater to different parts of the game, birthing communities that obsess over what’s coming next. Some fans want more co-op content like Zombies or DMZ, while others want a greater focus on multiplayer, and a studio like Infinity Ward has to find ways to serve everyone. “It's this balancing act of trying to make sure that all parts of the game are getting constant updates and people are enjoying them. And sometimes you put good ones out, sometimes less-good ones, and you get to see the reaction and you course correct for the next one. But I do love the back-and-forth where you can actually put something live and then see the reaction from the community, from people that are playing that are your friends or you might meet in the street. Seeing them react to stuff, that's the amazing part of making games. And you used to just do it once and then, okay, see you in three years, four years kind of thing. But now it's every week.” Releasing updates to a game was also incredibly inconvenient back in the day. It used to cost quite a bit of money to release an update on a platform like the Xbox 360, so studios would have to be quite choo",
+   "image": "https://assets-prd.ignimgs.com/2026/10/30/callofduty-mw4-dmz-review-blogroll-1793400702051.jpg",
+   "ts": 1797292944.5268567,
+   "msg": 1718
+  },
+  "680eb609613c": {
+   "url": "https://www.ign.com/articles/elden-ring-is-finally-participating-in-xbox-disc-to-digital-program",
+   "source": "IGN",
+   "title": "Elden Ring Is Finally Participating in Xbox Disc to Digital Program",
+   "summary": "Back in August, Xbox implemented its disc to digital program, which lets you claim a digital license of games you own a disc for. And now, some games published by Bandai Namco, like Elden Ring, support the feature.",
+   "content": "Back in August, Xbox implemented its disc to digital program , which lets you claim a digital license of games you own a disc for. And now, some games published by Bandai Namco, like Elden Ring, support the feature. Xbox VP of next generation Jason Ronald announced the update on Twitter, where he said Blood of Dawnwalker , Elden Ring , Dark Souls II , Dark Souls III , and Little Nightmares are all being added to the program. He also clarified that these games have been added, \"thanks to our friends at Bandai Namco and FromSoftware,\" pointing to a collaborative effort in bringing these games to the disc to digital initiative. According to Xbox collection database XCT.Live , most Bandai Namco and FromSoftware titles are either confirmed to be working or waiting for an update. However, there are a couple of games like Scarlet Nexus and Tales of Arise with a big red 'X' next to them, but I'd take that with a grain of salt. Really, if you have a physical copy of any Bandai Namco or FromSoftware game, you can check to see if it's compatible by entering the disc into your console, going to your library and seeing if it has the disc to digital badge next to it. Just like with any other game participating in the program, you can insert these discs into your console and play them normally, and you shold be granted the license. However, that license is still going to be attached to the disc, so if you give away or sell your physical copy of Elden Ring after claiming the digital version, it'll also disappear from your library. Still, it's likely that no matter what Project Helix ends up looking like, it probably won't support physical discs, so this program is a great way for you to make sure you can actually play your games when the next-generation hardware gets here. On the other hand, Sony seems to be taking the complete opposite approach to discs. The company announced back in July that it was going to end disc production. The company even doubled down last week, telling publishers they had to submit final disc orders before December 1, 2027. Even if discs end up not being supported on Project Helix, at least Microsoft is giving you some way to continue to play your games in the future.",
+   "image": "https://assets-prd.ignimgs.com/2026/08/01/elden-ring-dlc-1785613743564.png",
+   "ts": 1797292946.2201,
+   "msg": 1719
   }
  },
- "updated_at": "2026-12-14T23:03:20Z"
+ "updated_at": "2026-12-15T00:06:22Z"
 }
