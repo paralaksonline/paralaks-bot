@@ -2079,7 +2079,13 @@
   "878a9642d9a7": 1797363968.796677,
   "ca1e0ee7698c": 1797363968.7966979,
   "f83eb42e9612": 1797363970.584388,
-  "1760cba2b274": 1797363972.466204
+  "1760cba2b274": 1797363972.466204,
+  "80782d357a07": 1797368063.0271423,
+  "2cf80f6a28fd": 1797368063.0271423,
+  "65154fa13bff": 1797368315.6823854,
+  "2bd1fdc84e3b": 1797368317.6558783,
+  "70edc2f5c7a5": 1797368317.6559768,
+  "9f1dfc47b1d9": 1797368319.4747915
  },
  "sent": [
   {
@@ -9902,29 +9908,27 @@
    "game": "s&box",
    "event": "s&box goes free to play",
    "msg": 1791
+  },
+  {
+   "id": "65154fa13bff",
+   "ts": 1797368316.4557526,
+   "source": "Insider Gaming",
+   "title": "1047 Games Addresses Multiple Failures and Promises More Games",
+   "game": "Splitgate",
+   "event": "1047 games addresses failures and promises future games",
+   "msg": 1792
+  },
+  {
+   "id": "70edc2f5c7a5",
+   "ts": 1797368318.2746847,
+   "source": "GamesRadar",
+   "title": "The Witcher 4 devs say Geralt's story isn't done, but \"his role is changing\" as Ciri takes over",
+   "game": "The Witcher 4",
+   "event": "the witcher 4 developers discuss geralt and ciri roles",
+   "msg": 1793
   }
  ],
  "pending": {
-  "bab3852607b0": {
-   "url": "https://www.gematsu.com/2026/12/fantasy-action-adventure-rpg-dawnfire-announced-for-ps5-xbox-series-switch-2-and-pc",
-   "source": "Gematsu",
-   "title": "Fantasy action adventure RPG Dawnfire announced for PS5, Xbox Series, Switch 2, and PC",
-   "summary": "ProbablyMonsters has announced Dawnfire, an action adventure RPG where players must save the colorful fantasy …",
-   "content": "ProbablyMonsters has announced Dawnfire, an action adventure RPG where players must save the colorful fantasy … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Dawnfire_2026_12-10-26_010.jpg",
-   "ts": 1796981365.8378086,
-   "msg": 1469
-  },
-  "82bfc1bf9549": {
-   "url": "https://www.ign.com/articles/new-forza-horizon-6-expansion-is-set-on-okinawa-introduces-free-underglow-for-all-players",
-   "source": "IGN",
-   "title": "New Forza Horizon 6 Expansion is Set on Okinawa, Introduces Free Underglow for All Players",
-   "summary": "Forza Horizon 6: Racers Paradise features three new Time Attack circuits and the largest map for a Forza expansion to date.",
-   "content": "Playground Games has revealed a glimpse of next January’s first Forza Horizon 6 expansion at The Games Awards 2026. Forza Horizon 6: Racers Paradise will be available on January 21. Set on Okinawa and featuring a new campaign presented via Horizon Japan’s in-world Moto Auto Magazine, Racers Paradise will feature four separate racing scenes to take on. These are themed around pro racing and tuning, off-roading, exotic and luxury cars, and Okinawa’s muscle and hot rod scene. Completing all events for a scene will earn the opportunity to compete in a 1v1 boss race, from which you can win their car for your garage. Rule all these new racing scenes, and complete the new Horizon Story “The Project”, and you’ll be able to take on Okinawa’s greatest racer Tae-jun Kinjo, played by Fast & Furious star Sung Kang. Described as the largest map for a Forza Horizon expansion to date, Okinawa promises to be a tropical paradise that includes breathtaking coastal routes, a dense rainforest, pineapple and banana plantations, and Okinawa’s neon-splashed capital city, Naha. It will also feature three new Time Attack circuits, a new Drift Attack circuit, and a new Drag Meet. Racers Paradise will also introduce knockout racing, 83 new garage customisation items, and the ability to display up to five cars in any of your garages. The update will inject a variety of free features for all Forza Horizon 6 players, too, including the ability to “equip many of your favourite cars” with customisable underglow, 14 new advanced paint types (including colour-shift and foils), new music, and facial hair and makeup options for our driver avatars. Racers Paradise will introduce 10 new-to-Horizon cars, listed below: 2024 Ferrari SF90 XX Stradale 2024 Porsche Cayenne Turbo GT 2024 Yangwang U9 2023 Maserati MCXtrema 2022 Hyundai Elantra N 2020 Bentley Bacalar 1988 Nissan #18 Nissan 200SX Safari Rally 1987 Nissan #23 Nissan March Super Turbo 1966 Toyota Stout Drift Truck 1965 Chevrolet Impala Super Sport IGN’s Forza Horizon 6 review awarded it a 10/10, calling it “the best-looking and best-sounding game Playground has produced to date, set in the most wonderfully realised map it’s ever crafted.” Forza Horizon 6 arrives on PS5 on January 26, 2027, although players who opt for the premium edition will be able to play it early, from January 21, alongside the arrival of Racers Paradise. To catch up on all the awards and announcements from The Game Awards, check out The Game Awards 2026 Winners: The Full List , and The Game Awards 2026: Everything Announced .",
-   "image": "https://assets-prd.ignimgs.com/2026/12/11/forza-horizon-6-racers-paradise-1280-1796968037231.jpg",
-   "ts": 1796981367.5164578,
-   "msg": 1470
-  },
   "0145fdec8a53": {
    "url": "https://www.eurogamer.net/bioware-closure-mass-effect-cancellation-exodus-archetype",
    "source": "Eurogamer",
@@ -12904,7 +12908,27 @@
    "image": "https://cdn.mos.cms.futurecdn.net/wzagerJffjbk6n3gBLy9RH-1920-80.jpg",
    "ts": 1797363971.2661083,
    "msg": 1791
+  },
+  "65154fa13bff": {
+   "url": "https://insider-gaming.com/1047-games-failures-multiple-games/",
+   "source": "Insider Gaming",
+   "title": "1047 Games Addresses Multiple Failures and Promises More Games",
+   "summary": "1047 Games, the developer behind Splitgate and Empulse, has promised more games months after a string of major failures. The post 1047 Games Addresses Multiple Failures and Promises More Games appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1797368316.4557586,
+   "msg": 1792
+  },
+  "70edc2f5c7a5": {
+   "url": "https://www.gamesradar.com/games/the-witcher/the-witcher-4-devs-say-geralts-story-isnt-done-but-his-role-is-changing-as-ciri-takes-over/",
+   "source": "GamesRadar",
+   "title": "The Witcher 4 devs say Geralt's story isn't done, but \"his role is changing\" as Ciri takes over",
+   "summary": "CD Projekt Red \"couldn't imagine\" the game without Geralt",
+   "content": "null The Witcher 4 marks a massive turning point for CD Projekt Red's beloved RPG series by sidelining longtime protagonist Geralt of Rivia for Ciri, although somewhat curiously, Geralt will remain a supporting character in the upcoming sequel. GamesRadar+ recently sat down The Witcher 4 cinematic director Kajetan Kapuscinski, and although we talked about a range of topics, we had to ask about where Geralt fits into the overall Witcher framework now that Ciri's taken the lead. Kapuscinski points out that it's arguable who's the main, main protagonist of Andrej Sapkowski's dark fantasy book series, on which the games are based. \"It's all about them, and it was all about them in the previous game as well. And we just thought it's the obvious thing to have him in the in the next game because their relationship is evolving,\" says Kapuscinski. \"A huge part of The Witcher 3: Wild Hunt was Geralt maturing as a parent, right? \"But after that there is a new stage in the relationship, and that also comes with him being there for Ciri because, you know, he will always be part of her story, right? The role will change. The relationship can change.\" More generally, Kapuscinski says Ciri is a chance to introduce a new generation of RPG fans to The Witcher universe, but he also stresses the importance of honoring the series' legacy by keeping Geralt in the fold. \"That's, in general, how we approach this title,\" he says. \"It's been years since Witcher 3: Wild Hunt was released, and with a new protagonist, we have this opportunity to bring in new players to the world of The Witcher and let them learn what it means to become a Witcher together with Ciri. \"But at the same time, we have huge respect to our legacy, to what we've done so far with the franchise, and we want to bring a lot of that familiarity and things that our fans love to the title as well. So yeah, I like we couldn't imagine the game without without Geralt ... It's not like the story of Geralt is done, it's more like his role is changing.\" CDPR has confirmed that Geralt won't be playable at all in The Witcher 4 , and although the studio is staying tight-lipped about just how prominently he's featured in the sequel, the developers have also made clear this is very much Ciri's moment. \"[Geralt's] story has ended in a way,\" production director Gosia Mitrega said in a recent interview. \"This is a new story about her. We want to frame it in a way where there’s a space for her to shine.\" Lady Gaga's Witcher 4 character is \"extremely smart\" and \"strategic,\" says CD Projekt Red lead, but she also \"has this nature of devouring people like pizza\"",
+   "image": "https://cdn.mos.cms.futurecdn.net/fUjhXtgeCSYE7Trfex3aDN-1920-80.jpg",
+   "ts": 1797368318.2746916,
+   "msg": 1793
   }
  },
- "updated_at": "2026-12-15T19:50:07Z"
+ "updated_at": "2026-12-15T21:02:34Z"
 }
