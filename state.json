@@ -1,10 +1,6 @@
 {
  "telegram_offset": 990434166,
  "seen": {
-  "96a62c3c3194": 1796153689.2959328,
-  "1a0e8a05420a": 1796153689.2959328,
-  "3ea848a008fa": 1796153689.2959328,
-  "4a6a69eca969": 1796153689.2959328,
   "aaf48cc23f67": 1796161027.8634353,
   "a1b319195c0e": 1796161201.7405663,
   "817eab443dae": 1796161203.3933165,
@@ -2066,7 +2062,24 @@
   "ceb211f54cde": 1797358614.309275,
   "c43e8858560a": 1797358616.0522544,
   "98e32837ef1d": 1797358617.6207488,
-  "7d94eea86cfe": 1797358617.6208167
+  "7d94eea86cfe": 1797358617.6208167,
+  "9b848c9c79a3": 1797363904.9735947,
+  "0eba4b7d4cc3": 1797363904.9735947,
+  "642bc1cbed8e": 1797363904.9735947,
+  "0957988ab040": 1797363923.5799336,
+  "86f42da1c8be": 1797363925.3583248,
+  "fba28118ef12": 1797363927.2042408,
+  "f7291ec53538": 1797363929.1393583,
+  "81c9535a4901": 1797363929.1394222,
+  "bb9b8b5fe286": 1797363929.139435,
+  "63201de6a4cb": 1797363929.1394553,
+  "dd7094b66547": 1797363931.0576627,
+  "e58a9da91f91": 1797363966.8739676,
+  "825cafafcd12": 1797363968.7966092,
+  "878a9642d9a7": 1797363968.796677,
+  "ca1e0ee7698c": 1797363968.7966979,
+  "f83eb42e9612": 1797363970.584388,
+  "1760cba2b274": 1797363972.466204
  },
  "sent": [
   {
@@ -9826,79 +9839,72 @@
    "game": "Aliens: Fireteam Elite 2",
    "event": "aliens fireteam elite 2 switch 2 release date",
    "msg": 1784
+  },
+  {
+   "id": "0957988ab040",
+   "ts": 1797363924.1582208,
+   "source": "IGN",
+   "title": "What Metro’s Author Thinks of Metro 2039, the Invasion of Ukraine, and His Life in Exile - IGN First",
+   "game": "Metro 2039",
+   "event": "metro author discusses metro 2039 and exile",
+   "msg": 1785
+  },
+  {
+   "id": "86f42da1c8be",
+   "ts": 1797363926.0041344,
+   "source": "IGN",
+   "title": "Marathon’s New PvE Mode Is Pulling In Players Who Had Written Bungie Off – It’s Easy To See Why",
+   "game": "Marathon",
+   "event": "marathon new pve mode boosts player count",
+   "msg": 1786
+  },
+  {
+   "id": "fba28118ef12",
+   "ts": 1797363927.9392695,
+   "source": "IGN",
+   "title": "Ex-Naughty Dog, Infinity Ward Director Says 'We Have Nothing to Lose' as His New Game Crossfire Aims to 'Reinvent the Third-Person Cover-Based Shooter'",
+   "game": "Crossfire",
+   "event": "ex naughty dog director reveals crossfire shooter",
+   "msg": 1787
+  },
+  {
+   "id": "63201de6a4cb",
+   "ts": 1797363929.8575554,
+   "source": "IGN",
+   "title": "Until Dawn 2 Doesn't Have Graphics Options, Runs at 30fps on Base PS5 and PS5 Pro",
+   "game": "Until Dawn 2",
+   "event": "until dawn 2 targets 30fps on ps5 and ps5 pro",
+   "msg": 1788
+  },
+  {
+   "id": "e58a9da91f91",
+   "ts": 1797363967.5965192,
+   "source": "IGN",
+   "title": "Everything We Saw in the Total War: Warhammer 40,000 Aeldari Faction Reveal",
+   "game": "Total War: Warhammer 40,000",
+   "event": "aeldari faction revealed in gameplay show",
+   "msg": 1789
+  },
+  {
+   "id": "ca1e0ee7698c",
+   "ts": 1797363969.3842945,
+   "source": "GamesRadar",
+   "title": "There are at least 35 crimes in GTA 6 and 13 of them are brand-new to the series",
+   "game": "Grand Theft Auto VI",
+   "event": "gta 6 crime mechanics detailed",
+   "msg": 1790
+  },
+  {
+   "id": "f83eb42e9612",
+   "ts": 1797363971.2660909,
+   "source": "PC Gamer",
+   "title": "'We probably made an easy and fun-to-use game engine at the worst time in human history': Garry's Mod successor s&box goes free-to-play",
+   "game": "s&box",
+   "event": "s&box goes free to play",
+   "msg": 1791
   }
  ],
  "pending": {
-  "cffd102123e2": {
-   "url": "https://www.polygon.com/doja-cat-the-game-awards-gta-6/",
-   "source": "Polygon",
-   "title": "TGA Making Doja Cat Announce a 'GTA 6' Award Was Kinda Cruel",
-   "summary": "Doja Cat had to give Rockstar props for its musical decisions in GTA 6, which is awkward for an unexpected reason",
-   "content": "Officially, rap star Doja Cat came to The Game Awards to promote her involvement in the James Bond game 007 First Light. The singer will take the role of NeeNee, an enforcer and advisor to Lenny Kravitz's character , Bawma. Shortly after giving the audience her spiel about the game, Doja Cat proceeded to announce the contenders for The Game Awards Best Score and Music. The winner, she revealed, was Grand Theft Auto 6 .",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/dojacat4.JPG",
-   "ts": 1796968639.946355,
-   "msg": 1462
-  },
-  "225f8eca130b": {
-   "url": "https://www.gematsu.com/2026/12/lords-of-the-fallen-ii-launches-april-29-2027",
-   "source": "Gematsu",
-   "title": "Lords of the Fallen II launches April 29, 2027",
-   "summary": "Soulslike action RPG Lords of the Fallen II will launch for PlayStation 5, Xbox Series, Switch …",
-   "content": "Soulslike action RPG Lords of the Fallen II will launch for PlayStation 5, Xbox Series, Switch … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Lords-of-the-Fallen-II_2026_12-10-26_002.jpg",
-   "ts": 1796974444.7867303,
-   "msg": 1463
-  },
-  "5ef8c71f5a39": {
-   "url": "https://www.gematsu.com/2026/12/honkai-star-rail-x-final-fantasy-vii-remake-series-collaboration-announced",
-   "source": "Gematsu",
-   "title": "Honkai: Star Rail x Final Fantasy VII Remake series collaboration announced",
-   "summary": "miHoYo has announced a collaboration with Square Enix’s Final Fantasy VII Remake series for free-to-play …",
-   "content": "miHoYo has announced a collaboration with Square Enix’s Final Fantasy VII Remake series for free-to-play … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Honkai-FF7_12-10-26.jpg",
-   "ts": 1796974446.5507576,
-   "msg": 1464
-  },
-  "53374ba3f33c": {
-   "url": "https://www.ign.com/articles/gta-6-wins-best-game-direction-at-the-game-awards-2026",
-   "source": "IGN",
-   "title": "GTA 6 Wins Best Game Direction at The Game Awards 2026",
-   "summary": "Rockstar North head of development Rob Nelson thanked the entire Grand Theft Auto community.",
-   "content": "GTA 6 has been awarded Best Game Direction at The Game Awards 2026. Rockstar North head of development Rob Nelson accepted the award, thanking the crowd for this “incredible honour” and quipping, “I think Lucia will appreciate this.” “Direction is pretty meaningless unless you have a team that has the ability, but more importantly the desire and the will to pull together to realise a shared vision, and I want to thank our entire team for doing exactly that,” said Nelson. “For persevering through so many challenges over so many years to will this game into existence, thank you. A huge thank you also to our incredibly talented, dedicated, and resilient senior team. This game simply wouldn’t have been possible without all of you and the way you work together. We’re so fortunate in that many of us have been working together for decades, with each game that we make building on the lessons and experiences of the games that came before them. It’s a set up that is unfortunately too rare in our industry today; we know how fortunate we are to have it, and to have each other.” Nelson followed up by extending his thanks to Rockstar founder Sam Houser. “For envisioning what games could become, for inspiring so many of us, and for pushing us and believing in us to deliver something with this game that hopefully gets a little bit closer to that original vision of his many years ago, so we’re all here thanks to you; thank you Sam,” continued Nelson. Nelson concluded by thanking GTA players everywhere. “And finally to the Grand Theft Auto community,” said Nelson. “Everybody who took a chance on this game, embraced it, enjoyed it; thank you for your time, thank you for your enthusiasm, thank you for your support. It’s been absolutely wonderful to see people connecting with this game and having fun with it in the same ways we did when we were making it. We are so fortunate to be able to make these games and share them with the world; for making that possible and for allowing us the opportunity to keep going, thank you so much.” The award is one of several GTA 6 has won so far at The Game Awards 2026, which began with Lucia star Manni L. Perez’s award for Best Performance. To catch up on all the awards and announcements from the event, check out The Game Awards 2026 Winners: The Full List , and The Game Awards 2026: Everything Announced .",
-   "image": "https://assets-prd.ignimgs.com/2026/12/04/gta-6-beer-open-1796359576358.png",
-   "ts": 1796974448.2929542,
-   "msg": 1465
-  },
-  "1adb76f77afe": {
-   "url": "https://www.ign.com/articles/exclusive-nakwon-last-paradise-executive-producer-reveals-more-about-the-pvpve-extraction-survival-game-its-beta-and-release-window",
-   "source": "IGN",
-   "title": "Exclusive: Nakwon: Last Paradise Executive Producer Reveals More About the PvPvE Extraction Survival Game, Its Beta, and Release Window",
-   "summary": "Nakwon: Last Paradise is an upcoming PvPvE extraction survival game that sets players loose in Seoul, Korea, during a zombie apocalypse. It was just revealed during The Game Awards that it will be getting a beta test on March 10, 2027, and we were able to exclusively interview executive producer Kyunghan Jang to learn more about what it will feature, what the game loop is all about, and when we can expect Nakwon: Last Paradise to officially be released.",
-   "content": "Nakwon: Last Paradise is an upcoming PvPvE extraction survival game that sets players loose in Seoul, Korea, during a zombie apocalypse. It was just revealed during The Game Awards that it will be getting a beta test on March 10, 2027, and we were able to exclusively interview executive producer Kyunghan Jang to learn more about what it will feature, what the game loop is all about, and when we can expect Nakwon: Last Paradise to officially be released. In Nakwon: Last Paradise, players will be able to create their own character and customize them to their liking before venturing out into a dangerous map filled with up to 16 other players. Fear not, however, as you may be able to make some friends along the way. \"You'll definitely be able to cooperate with other players,\" Jang said. \"It will be very similar in terms of Arc Raiders. You'll be able to meet other players and choose to either fight them or team up for the adventure ahead.\" As for what this adventure entails, Nakwon: Last Paradise tasks players with venturing into the city to scavenge for resources for their survival, all while watching out for zombies and other players who may want to take their loot for themselves. Unlike Arc Raiders, however, there will be much less of a focus on guns in this apocalypse. \"Guns are very hard to access in Nakwon: Last Paradise as our game system is more based on melee combat, much like Chivalry or Mordhau,\" Jang said. With that focus in mind, the team at MintRocket worked hard to make sure the weapons are still full of character and inventivness, including a shovel with spikes on it, a street sign players can use as as shield, and even a cardboard box players can hide in. Yes, stealth will also be a big part of Nakwon: Last Paradise for those who want to engage in it. \"Our play style is survival,\" Jang said. \"So players can choose to stand and fight, hide, run away, or distract opponents in each situation. We really put in a lot of effort to create a skill system where players can utilize the the different play styles as they see fit.\" Considering this is a survival game, there will be even more to worry about that other players or zombies. Hunger and Morale are two of the main stats in the game, and they can make the difference between life and death in this brutal world. \"In terms of hunger, when every day passes in Nakwon: Last Paradise, the stats will decrease,\" Jang said. \"As the stats decrease, there are going to be negative effects all around. For example, the amount of inventory you can carry might decrease. Naturally, you'll have to find and scavenge for food inside the game in order to bring those stats back up. \"The other major stat is Stress, which decreases when you are bitten by zombies or when you encounter certain events within the game. The amount of Stress you lose will also depend on what kind of choices you make along the way.\" As for the beta, it will begin on March 10 and will run for five days. Jang tells us it will let players test out the \"entire structure of the gaming system, how the systems work in tandem with each other, and for the devs to see how the global response is to the game they're creating.\" The Beta will include everything featured in the most recent Alpha Test, and it will add at least five more skill trees, new housing benefits, and a new alignment system that is \"very similar to the RPG system in Dungeons & Dragons\" and will allow players to forge their own unique identity. \"In addition to everything else announced, there's also a new map coming soon that is currently in development,\" Jang continued. \"It's called Central Plaza and it's set in a large shopping mall that lets players explore tons of stores with interconnected areas for a unique experience that sets itself apart from existing maps. Central Plaza will also the include the 'Tank,' a special infected that's exclusive to the new map.\" There's still no word on exactly when the game will officially be released, but Jang told us th",
-   "image": "https://assets-prd.ignimgs.com/2026/12/11/nakwonlastparadise-blogroll-1796962500763.jpg",
-   "ts": 1796974538.4232829,
-   "msg": 1466
-  },
-  "9d63d3e1884e": {
-   "url": "https://insider-gaming.com/marvel-rivals-servers-season-11-5-december-11-downtime/",
-   "source": "Insider Gaming",
-   "title": "When Will Marvel Rivals Servers Be Back Up? Marvel Rivals Season 11.5 December 11 Downtime",
-   "summary": "All the details on the Marvel Rivals server downtime on December 11, including all you need to know about Season 11.5. The post When Will Marvel Rivals Servers Be Back Up? Marvel Rivals Season 11.5 December 11 Downtime appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1796974540.2508717,
-   "msg": 1467
-  },
-  "a850452dd3d1": {
-   "url": "https://www.gematsu.com/2026/12/nekome-nazi-hunter-launches-in-early-2027",
-   "source": "Gematsu",
-   "title": "Nekome: Nazi Hunter launches in early 2027",
-   "summary": "Single-player, third-person action combat game Nekome: Nazi Hunter will launch for PlayStation 5, Xbox Series, …",
-   "content": "Single-player, third-person action combat game Nekome: Nazi Hunter will launch for PlayStation 5, Xbox Series… Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Nekome-Nazi-Hunter_2026_12-10-26_006.jpg",
-   "ts": 1796981364.1501231,
-   "msg": 1468
-  },
   "bab3852607b0": {
    "url": "https://www.gematsu.com/2026/12/fantasy-action-adventure-rpg-dawnfire-announced-for-ps5-xbox-series-switch-2-and-pc",
    "source": "Gematsu",
@@ -12828,7 +12834,77 @@
    "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Aliens-Fireteam-Elite-2_12-15-26.jpg",
    "ts": 1797358617.9852767,
    "msg": 1784
+  },
+  "0957988ab040": {
+   "url": "https://www.ign.com/articles/what-metros-author-thinks-of-metro-2039-the-invasion-of-ukraine-and-his-life-in-exile-ign-first",
+   "source": "IGN",
+   "title": "What Metro’s Author Thinks of Metro 2039, the Invasion of Ukraine, and His Life in Exile - IGN First",
+   "summary": "The creator of the novels behind 4A Games’ acclaimed shooters, and a story collaborator on the upcoming Metro 2039, Glukhovsky is also wanted by the Russian government, which sentenced him in absentia to eight years in prison for condemning the invasion. Meanwhile, 4A Games is a majority-Ukrainian studio whose team largely works from Kyiv and across Ukraine. This put the studio and Glukhovsky in a very odd position, as the studio works every day on a game that’s steeped in the culture of the country that’s invading their home, alongside a Russian author who can never go home.",
+   "content": "In the early days of Russia’s full-scale invasion of Ukraine, Dmitry Glukhovsky’s DMs started filling up with underground photos. “When the war started, a lot of people from Kyiv or Kharkiv were sending me their photos and videos on my social media saying, like, ‘We now live in the tunnels and the stations of [the] Kyiv Metro.’” For the author of the Metro series, novels about survivors sheltering in Moscow’s subway after a nuclear war, the messages were chilling, even if they weren’t meant to be. \"They were very excited. Like, ‘Look, we're in your books now’... And I'm like, ‘Oh my God, I didn't want this to become true. This was meant to be a warning.’\" The creator of the novels behind 4A Games’ acclaimed shooters, and a story collaborator on the upcoming Metro 2039, Glukhovsky is also wanted by the Russian government, which sentenced him in absentia to eight years in prison for condemning the invasion. Meanwhile, 4A Games is a majority-Ukrainian studio whose team largely works from Kyiv and across Ukraine. This put the studio and Glukhovsky in a very odd position, as the studio works every day on a game that’s steeped in the culture of the country that’s invading their home, alongside a Russian author who can never go home. But perhaps the strangest part of Glukhovsky’s story is how much of it he seems to have written first. “This was not just fantasizing. This was just projecting based on what I was seeing around me, but in a creepier way,” Glukhovsky explained. “Before it hits your country – before it hits your reality – you think it's one of those distant dystopian plots, like 1984 or whatever, you name it: The Hunger Games... And then you realize that these were anticipations, yes, but also projections of reality that have been shaping up around you.” \"Before it hits your country – before it hits your reality – you think it's one of those distant dystopian plots, like 1984 or whatever, you name it: The Hunger Games.\" The parallels go further than people living in tunnels, though. At the end of his 2015 novel Metro 2035, protagonist Artyom gives up trying to convince people of the uncomfortable truths and leaves Moscow. “Like eight years later, I found myself fulfilling my own prophecy, remaining outside of the country.” Glukhovsky says the decision that cost him his country took about a minute after he learned about Russia’s full-scale invasion of Ukraine. “I woke up in the morning of February 24th, 2022. I'd seen the news, and I’d been having troubles with the Russian authorities before that, right? It hadn't been that big, but I'd been getting hints that I should shut the hell up. I'd been receiving threats, including death threats and whatnot… so they were hinting that I should keep silent. But when the war happened, I realized, like, this time it's going to be serious.” Staying quiet, he realized, would mean abandoning the very thing his books had been doing for years. “Everything that I've been doing my entire life, warning people that war is possible and it's out there and it will be crushing their lives... I've been doing that just because I was in safety. Now it's the reality check for me.” Glukhovsky understood that, for the Kremlin, everything now hinged on the war, and the regime would no longer tolerate dissent. So he did the math on what speaking out could cost him. “I told myself, you're probably going to lose your apartment in Moscow, maybe all of your money there, and you will never be able to go back... It's better to be yourself and be who you are and not fail yourself and not betray your friends.” Shortly thereafter, Glukhovsky became the first major cultural figure targeted under Russia’s law criminalizing “fake” information about its military, which he believes was a deliberate signal. “They took one of each group to say, like, ‘Hey scientists, hey actors, if you don't shut the hell up, we'll do to you what we did to this guy.’” Exile hasn’t cut him off from Russian readers. His books are still sold",
+   "image": "https://assets-prd.ignimgs.com/2026/12/15/dmitry-3-blogroll-1797349839577.jpg",
+   "ts": 1797363924.1582289,
+   "msg": 1785
+  },
+  "86f42da1c8be": {
+   "url": "https://www.ign.com/articles/marathons-new-pve-mode-is-pulling-in-players-who-had-written-bungie-off-its-easy-to-see-why",
+   "source": "IGN",
+   "title": "Marathon’s New PvE Mode Is Pulling In Players Who Had Written Bungie Off – It’s Easy To See Why",
+   "summary": "Marathon's new PvE update has seen its player count spike, and it's easy to see why: this new mode achieves the near-impossible feat of pleasing both veterans and newcomers.",
+   "content": "This is an opinion piece from writer Jeremy Peel. IGN's opinion columns represent the personal viewpoints of the writer, drawing on their own experiences and research to explore the exciting world of video games. There’s a fungus spreading across the abandoned edge of New Cascadia - a “virulent, irrepressible” growth reminiscent of the outbreak that felled the colony. “Do not worry,” says Gaius, the corporate AI. “Life that is dangerous is simply life that we do not fully understand.” When Marathon launched in March, many found it too dangerous to enjoy. They didn’t understand why their excursions were ending in deaths that arrived without apparent warning - delivered by players who seemed to know their exact location in advance. They couldn’t yet know that every clip they emptied into a patrol bot was a kind of beacon, drawing in opportunistic killers from across the map. Those who stayed came to appreciate what Marathon is at its core: a game about the careful acquisition of knowledge. In which every newly uncovered route beneath a greenhouse or mentally-filed sound effect became a tool you could use to navigate and read the landscape. A shooter as strategic as it was twitchy. For those players, who dedicated themselves to learning New Cascadia’s rhythms, life on Tau Ceti IV became less dangerous. It became something they fully understood. While a critical consensus emerged that Marathon was amazing , so too word spread that it was tough as rocks. Commentators made sport of declining Steam numbers, and Marathon settled as something of a niche proposition. Yet Bungie and Sony kept the pilot light on. And with its new PvE mode, Marathon is closer than ever to cooking with gas. In co-op Expeditions, squads spill out across Marathon’s existing maps to pick through the prefab ruins of the colony, taking down minibosses and playing inventory Tetris with the best loot. An overarching roguelike system ensures escalating difficulty across three runs - with the third unlocking an area of the map where the deadliest threats and greatest treasures reside. After any successful exfil you can cash out, sacrificing the weapons and upgrades of that Run Series in exchange for more permanent rewards. But you always have the option to push onwards, tackling harder and harder runs and refining your build with better gear and unlocks - betting on your ability to face down whatever model of self-cloaking, grenade-launching tinman the UESC throws your way. Exfil Your Boots The genius of Expedition mode lies in how little it discards. The vast majority of Marathon’s magic is gracefully transposed to PvE - from the eerie, quiet worldbuilding that makes New Cascadia feel like an empty house with the Christmas lights left on, to the discomforting relationship with the level timer that makes every decision a tactical tradeoff. Perhaps you can still beat the next robot commander, even with your shield charges diminished, but how many minutes will you lose in the process? Fellow squads may be friendly, but they’re still your competition for exfil sites. Linger too long, and you’re likely to find yourself scrambling desperately for the last teleporter out of a doomed, rain-drenched land. Even in co-op, the mercenary spirit of the extraction shooter persists. That equation is complicated by the way Expeditions incentivise hanging around. There’s seemingly no limit to the number of crew objectives you can complete in a single run - and the more you take on, the better your gear and upgrades are likely to be by the time you reach that all-important third run. For experienced squads, these preparatory stages will become an exercise in squeezing the most out of every minute, ensuring their builds are powerful enough to prosper once the real test comes. Buildcrafting is enlivened by Bungie’s take on roguelike upgrades: Flash Boosts. They can be transformative - causing dead enemies to leave behind pools of overheating flame, for instance, or creating electric sh",
+   "image": "https://assets-prd.ignimgs.com/2026/12/15/marathonpve-1797333658622.jpg",
+   "ts": 1797363926.004143,
+   "msg": 1786
+  },
+  "fba28118ef12": {
+   "url": "https://www.ign.com/articles/ex-naughty-dog-infinity-ward-director-says-we-have-nothing-to-lose-as-his-new-game-crossfire-aims-to-reinvent-the-third-person-cover-based-shooter",
+   "source": "IGN",
+   "title": "Ex-Naughty Dog, Infinity Ward Director Says 'We Have Nothing to Lose' as His New Game Crossfire Aims to 'Reinvent the Third-Person Cover-Based Shooter'",
+   "summary": "Taylor Kurosaki has a pretty impressive career resume, having worked on the likes of Crash Bandicoot and Uncharted at Naughty Dog before more recently rebooting Call of Duty: Modern Warfare at Infinity Ward. He’s spent the past several years building his new studio, That’s No Moon, and its first game: the grounded-sci-fi, narrative-driven tactical action game Crossfire, which Kurosaki says aims to “reinvent the third-person cover-based shooter.”",
+   "content": "Taylor Kurosaki has a pretty impressive career resume, having worked on the likes of Crash Bandicoot and Uncharted at Naughty Dog before more recently rebooting Call of Duty: Modern Warfare at Infinity Ward. He’s spent the past several years building his new studio, That’s No Moon, and its first game: the grounded-sci-fi, narrative-driven tactical action game Crossfire, which Kurosaki says aims to “reinvent the third-person cover-based shooter.” Crossfire was first revealed at Summer Game Fest earlier this year, and at this year’s Game Awards, the studio showcased a new narrative trailer that introduces the single-player game’s primary threat: the Xenobots. But it’s the evolved cover mechanics on the gameplay side that CEO Kurosaki and That’s No Moon are betting on to be what separates Crossfire from everything else. “We're a brand new studio, Kurosaki said. “We have nothing to lose. We have to innovate to put ourselves on the map. And so that's why we took on this incredibly difficult task of, no joke, it sounds so pretentious to say it, but reinventing the third-person cover-based shooter. Our goal is nothing short of that.” He likened it to the earlier days of his career when he worked on Crash Bandicoot. “Again, back to Crash Bandicoot, halfway through development and we were really excited about this game, [until] we saw Super Mario 64 and we kind of went, ‘Oh, shit’,\" he said. “But we were also happy because [legendary Nintendo designer Shigeru] Miyamoto was pushing the medium forward. We hope that our peers, in the perfect way, see our game and go, ‘Oh, shit.’ But [also] go, ‘That's really cool.’ And there's going to be the before times of Crossfire for these kinds of games and the after times.” \"There's going to be the before times of Crossfire for these kinds of games and the after times.\" Kurosaki had nothing but kind things to say about his time working on Call of Duty, but also lamented how its success can almost be restrictive to innovation. “We've been on the front lines of creating a bunch of vernacular [Editor’s Note: meaning, new genres and descriptors like how Uncharted, which he worked on, helped create the “narrative-driven single-player action-adventure”] and we want to again with Crossfire. We want to keep pushing the medium forward. “With Call of Duty, it's a multimodal game. And so we might have an idea for a certain mechanic or a certain innovation and we would get pushback. ‘Well, how does that port to multiplayer or to co-op or to war zone or whatever?’ And we'd say, ‘Okay, fair enough.’ So there wasn't a lot of room to innovate. When you make a single-player-only game, you don't have to worry about that kind of stuff. And when you work at a big established studio, like the places we've worked at in the past, there's no incentive to really innovate. If you are Coca-Cola, it's probably bad for you to change your formula.” The reinvention comes from a dynamic cover-based system where “the whole environment is cover,” said That’s No Moon’s Senior Manager of Brand and Product Marketing Sebasteann Barradas. Unlike traditional cover-based third-person games, he continued, “You're never guaranteed safe.” Unreal Engine 5 renders Crossfire’s realistic landscapes such that it should feel pretty organic to try and find a place where the enemy can’t find you. Barradas likened it to playing hide-and-seek. You can have a good hiding spot, but you’re never completely safe from the seeker. That’s No Moon calls it adaptive cover, and their AI system is built to work within that framework. You as protagonist Layla Qassem lead and your CPU-controlled companion Delroy Cross will take his cues from you based on what you’re doing. So if you’re aggressive, he’ll be as well. If you’re being sneaky, he will be too. And the enemies, meanwhile, will always seek you out, but they do so realistically. That means, Barradas said, that it won’t be the classic video game thing where once one enemy spots you, they all instantly know ",
+   "image": "https://assets-prd.ignimgs.com/2026/12/14/crossfire-1797270803475.jpg",
+   "ts": 1797363927.939279,
+   "msg": 1787
+  },
+  "63201de6a4cb": {
+   "url": "https://www.ign.com/articles/until-dawn-2-30fps-on-ps5-pro",
+   "source": "IGN",
+   "title": "Until Dawn 2 Doesn't Have Graphics Options, Runs at 30fps on Base PS5 and PS5 Pro",
+   "summary": "Until Dawn 2 is PS5 Pro Enhanced, but that doesn’t mean what you’d probably expect from a narrative-focused horror game. The upcoming game got an official page on the PlayStation website, and the FAQ confirmed that the game is targeting 30fps on all platforms.",
+   "content": "Until Dawn 2 is PS5 Pro Enhanced, but that doesn’t mean what you’d probably expect from a narrative-focused horror game. The upcoming game got an official page on the PlayStation website, and the FAQ confirmed that the game is targeting 30fps on all platforms. “There are no graphic mode options, but Until Dawn 2 features a number of enhancements for PlayStation 5 Pro consoles, including PlayStation Spectral Super Resolution (PSSR) and Advanced Ray Tracing,” the FAQ said . “The target frame rate for all PS5 consoles is 30 frames per second.” It’s worth noting that “targeting” is different from “locked.” Like the original game on PS4, there will likely be some fluctuations in the busier scenes. According to the page, advanced ray tracing means better lightning and reflections compared to the base PS5 version. The other improvements appear in the form of sharper shadows and higher resolution textures. GTA 6 was the last game to come out with a 30fps target on both PS5 and PS5 Pro, but that game features a huge open world, advanced physics technology, and hundreds of varied NPC routines. Until Dawn 2 is prioritizing visual fidelity above smooth performance on both consoles, despite being a more linear story-based game. Presumably, this is so that developer Firesprite can push the visuals and get the experience as close as possible to playable cinema as possible. The original game hovered between 20-30fps, but it didn’t matter too much, as most of the action was slow-paced exploration and following on-screen button prompts. That will likely be the case here, too. Until Dawn 2 introduces players to a new cast of horror movie victims that they’ll have to attempt to keep alive when it launches on January 28 , 2027, for PS5 consoles. Peter Stormare returns as Dr Hill, the Cryptkeeper-style narrator of nasty things overseeing the story, but the rest of the cast is made up of fresh faces. Here’s the full list: Until Dawn 2 cast list: Peter Stormare as Dr Hill Dacre Montgomery as Owen Gavin Leatherwood as Luke Neil Newbon as Sebastian Janina Gavankar as Anna Sarah Catherine Hook as Izzy Camila Senna as Mina Gia Kim as Yoona Andie Ju as Reagan Hannah Kepple as Josie Spence Moore II as Nate Tanner Buchanan as Cameron Unlike the original game, Until Dawn 2 won’t feature multiplayer. Presumably you could pass the controller and get a similar experience, though. The story should at least be good. Until Dawn 2 was co-written by Dispatch developer AdHoc Studio , which already proved its worth with its superhero management sim.",
+   "image": "https://assets-prd.ignimgs.com/2026/09/03/untildawnthumb-1788445875392.png",
+   "ts": 1797363929.8575604,
+   "msg": 1788
+  },
+  "e58a9da91f91": {
+   "url": "https://www.ign.com/articles/everything-we-saw-in-the-total-war-warhammer-40000-aeldari-faction-reveal",
+   "source": "IGN",
+   "title": "Everything We Saw in the Total War: Warhammer 40,000 Aeldari Faction Reveal",
+   "summary": "Creative Assembly has shown the Aeldari in Total War: Warhammer 40,000 for the first time. Here's everythign we saw from Creative Aseembly's livestream.",
+   "content": "Creative Assembly has shown the Aeldari in Total War: Warhammer 40,000 for the first time. During a “Show & Tell” livestream to close out 2026, the Sega-owned developer showed pre-alpha footage of its upcoming sci-fi strategy game, including a first look at Warhammer 40,000’s famous space elves. Highlights include confirmation that Eldrad Ulthran, High Farseer of the Ulthwé craftworld and one of the most powerful psykers in the Warhammer 40,000 universe, is in the game. We also got to see the iconic Eldar unit the Avatar of Khaine, Dark Reapers, and the faction’s famous Webway Gates. Check out screenshots showing the Aeldari in Total War: Warhammer 40,000 in the slideshow below: During the stream, Creative Assembly's Dave Petry said the Aeldari “have a bunch of tricks up their sleeve,\" and said their playstyle is \"very much about setting snares and traps.” “One way we describe them is that we want you to feel a little bit like you have the cheat codes on when you’re playing as them,\" Petry said. \"Like you kind of know what’s up. You can see ahead, and you can put yourself into a position where it’s very difficult to kill you.” A key Aeldari mechanic is their Fates. Their Farseers are masters of being prescient and being able to inform their warriors of risks on the battlefield. This lets them literally dodge and avoid damage where it would otherwise take place. Each individual unit has a supply of Fates, and during combat that will run out. So, if you manage to pin down Aeldari units and keep them under sustained fire, they will start to take hits when initially they will have dodged them. The Aeldari have a powerful arsenal of strong units, but once they run out of their ability to \"see\" through problems then they start to struggle, Petry explained. At that point it’s best to pull things back to reserve, and the Aeldari have a number of abilities that help them reposition themselves. Webway Gates aren’t common on the battlefield, but where they are present, the Aeldari have the opportunity to reveal it and use it to bring in their units. The Aeldari have the power to see through the fog of war, see where their enemies are, make a decision where they want to position a Webway Gate or where they want to bring in their units (they can bring in units from more angles than other factions can — different parts of the map), and “deploy in very painful positions if you don’t pay attention to your map control.” “They can be really difficult to deal with,” Petry added. Once they do engage, they have abilities like Phantasm to pull their units away or to position them somewhere more favorable (get off a flank or deal more damage). Meanwhile, Creative Assembly said it’s still working on tweaking the user interface in response to feedback from closed beta playtests. CA is aiming to maintain visibility of relevant game mechanics and systems without losing the grim dark atmosphere Warhammer 40,000 is known for. More closed beta tests are planned. Total War: Warhammer 40,000 includes four factions at launch: Space Marines, Astra Militarum, Orks, and Aeldari. It's due out 2027 on PC and consoles.",
+   "image": "https://assets-prd.ignimgs.com/2026/12/15/screenshot-2026-12-15-165512-1797355643396.png",
+   "ts": 1797363967.596525,
+   "msg": 1789
+  },
+  "ca1e0ee7698c": {
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/there-are-at-least-35-crimes-in-gta-6-and-13-of-them-are-brand-new-to-the-series/",
+   "source": "GamesRadar",
+   "title": "There are at least 35 crimes in GTA 6 and 13 of them are brand-new to the series",
+   "summary": "Yes, speeding is now a crime",
+   "content": "null Sure, true gamers know that GTA 6 is a game about drinking coffee, working out, and making Jason and Lucia smooch, but some people like to commit crimes in Grand Theft Auto. The first step toward committing a crime is knowing what crime you're trying to commit, and we've now got an extensive breakdown of what's illegal in GTA 6. According to a video detailing extensive research from Any Austin, there are 35 recognized crimes in GTA 6, 13 of which are new to the series. The crimes here are pretty much defined as anything that will provoke a reaction – and a wanted level – from the cops. Obviously, stealing a car or shooting somebody will get you a wanted level, but there are some surprising additions to the crime list. Trespassing, for one thing. There were always areas in previous GTA games where trespassing would get the cops after you, but now striding onto anybody's private property leaves you at risk for police intervention. Assuming, of course, that the owner actually cares to call and get the police involved. They might just ask you to leave, or they might pull out a gun and shoot you. Here's the full list of crimes, with new additions for GTA 6 marked in italics. Stealing a car Carjacking Robbing a store Robbing a bank Battery Aggravated assault Armed robbery Murder Murder of a cop Assaulting a cop Vehicular homicide Trespassing Trespassing on critical infrastructure Hitting a pedestrian Carrying a body Stalking/harassment Firing a gun in public Firing a gun near the station Using explosives Drawing a long gun near a cop Holding explosives near a cop Filming a cop Honking at a cop Taunting a cop Jumping on a cop car Annoying the cops Fleeing the scene Not cooperating a crime scene Speeding Reckless driving Blocking streets and highways Brake-checking a cop Parking illegally behind cops Littering Stealing the military jet Some of those might seem to repeat each other, but different subcategories of crime will get you different wanted levels. Stealing the military jet is separate from vehicle theft, for example, because it'll get you an instant five-star wanted level. Perhaps the most surprising item in the list is speeding. You won't start a big police chase for simply driving fast – that'd make getting around Leonida infuriating – but if you blow past cops on the highway, they'll give a quick sound of the sirens as a sort of warning. According to players in the comments, some cops will also directly come after you for speeding with a soft, one-star wanted level. It's also worth calling special attention to the fact that filming a cop is now a crime, just as it is in real-life Florida. Dystopian? Uh, yeah, probably. But it does indicate just how serious Rockstar's attention to detail goes. Check out our GTA 6 review or our full list of GTA 6 guides for more on Rockstar's opus",
+   "image": "https://cdn.mos.cms.futurecdn.net/WXcVqu7yt4KSLhe4AgGHGA-1920-80.jpg",
+   "ts": 1797363969.3842983,
+   "msg": 1790
+  },
+  "f83eb42e9612": {
+   "url": "https://www.pcgamer.com/software/platforms/we-probably-made-an-easy-and-fun-to-use-game-engine-at-the-worst-time-in-human-history-garrys-mod-successor-s-and-box-goes-free-to-play/",
+   "source": "PC Gamer",
+   "title": "'We probably made an easy and fun-to-use game engine at the worst time in human history': Garry's Mod successor s&box goes free-to-play",
+   "summary": "\"Game development is a completely different world to how it was six months ago,\" says Facepunch Studios founder Garry Newman.",
+   "content": "null Garry's Mod successor s&box had a rough launch back in April: riddled with bad reviews, lambasted by complaints about AI slop, and weighed down by the backlash to its odd-looking player characters, which resembled offputting sentient sausages. Since then, Facepunch Studios founder Garry Newman has been working to turn the ship around by addressing player complaints ( often at great length ), improving the platform's engine, deep-sixing the sausage people, and making s&box free to play much earlier than planned: today, in fact. You can get s&box for free on Steam as of this morning. Via email, Newman answered a few questions about player feedback to s&box's recent changes, what players can expect in the future, and the death of the platform's sausage mascots. I have lightly edited a few responses below, mostly for formatting purposes. (Image credit: Facepunch Studios) PC Gamer: Have you seen positive results yet from all the changes you've been making to s&box? Garry Newman : I think the new menu is a lot less offputting. The player models are a lot less offputting. The engine is up to 10x faster. And the player count has gone from fuck all to two fuck alls. What have the community reactions been toward your changes? It's all been very positive. It's weird. After the year we've had, now people are being nice to us and I don't really trust it. I keep reading the reviews to figure out if it's part of some elaborate troll. Our [recent] reviews have completely turned around. From totally negative to totally positive. (Image credit: Facepunch) \"People really hated the citizen player [sausage] model and really celebrated when we got rid of it. One review asked us to bring it back so we could kill it again.\" What other changes do you have planned? We're just going to iterate at this point. There's never any real grand plan, just a bunch of avenues we want to explore. We have a lot of vague desires about what to do with the engine. We're really grateful to Valve for letting us use the Source 2 engine. But we've kind of outgrown it. We've already replaced every major system with our own implementations. We'd like it to go fully independent at some point so we can lift the restrictions we currently have with Valve's licensing—so anyone can do anything with it. What is the community requesting most? Garry's Mod. They want it to be Garry's Mod 2. Garry Newman Garry's Mod. They want it to be Garry's Mod 2. I think we've done a pretty good job of providing that so far. There's always more work to do but I'm really kind of happy with how it's turned out. One of the things about GMod that was so appealing was that making games felt very achievable for people: you could see a Prop Hunt game or Trouble in Terrorist Town and the feeling was, \"Oh, I could make something myself\". Do you feel like s&box is feeling that way to people? Are there any plans to make it more user-friendly if not? [s&box is] way more user friendly to make games in than GMod. I mean, that's the world we live in now. You don't need Garry's Mod or s&box or Unity or Unreal or Roblox to make a game now. You type \"Make me a game about grooming ponies\" in a box and eight minutes and $0.06 later you have got a game that you have \"made\". They don't need us for that anymore. Game development is a completely different world to how it was six months ago. We don't really know where it's going to land. We probably made an easy and fun to use game engine at the worst time in human history. (Image credit: Facepunch Studios) You semi-removed the sausage characters (players can still use them though). Have the new versions been well received? Yeah the citizens are way more popular now they're dead. I don't think people like the new Human models as much as they hated the Citizen, really. I do get it now. When I was implementing the human model I spent a couple of days testing the animations in third person. And then I accidentally spawned a citizen and I was like: FUCK ME! I saw it with",
+   "image": "https://cdn.mos.cms.futurecdn.net/wzagerJffjbk6n3gBLy9RH-1920-80.jpg",
+   "ts": 1797363971.2661083,
+   "msg": 1791
   }
  },
- "updated_at": "2026-12-15T18:20:53Z"
+ "updated_at": "2026-12-15T19:50:07Z"
 }
