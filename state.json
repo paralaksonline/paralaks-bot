@@ -2027,7 +2027,36 @@
   "11aee0b49046": 1797342185.6894157,
   "3d878a68e473": 1797342187.243907,
   "ef01b6ab10f9": 1797342187.2439957,
-  "05cf34c51c35": 1797342187.2440042
+  "05cf34c51c35": 1797342187.2440042,
+  "fcb932b6f6f5": 1797348084.6452286,
+  "ca8435ffe39a": 1797348084.6452286,
+  "0862399bf160": 1797348084.6452286,
+  "f0acc855a8a7": 1797348084.6452286,
+  "bffb91cdb457": 1797348084.6452286,
+  "e756200ef849": 1797348084.6452286,
+  "fd3bbf090a63": 1797348084.6452286,
+  "a799552c857c": 1797348084.6452286,
+  "c9efc730a559": 1797348084.6452286,
+  "9054e1aaa687": 1797348084.6452286,
+  "1df9ccf7a265": 1797348084.6452286,
+  "08a5a341334b": 1797348084.6452286,
+  "9ab0cb7c1d08": 1797348084.6452286,
+  "f4fae1b01f4f": 1797348164.5793314,
+  "d9c777c0f6c0": 1797348166.1437926,
+  "0264cd801251": 1797348167.7019973,
+  "dbbab8787a47": 1797348169.4124217,
+  "45a2575329b5": 1797348169.412495,
+  "127a3e9476dd": 1797348172.013171,
+  "b46374ee8c04": 1797348173.5566666,
+  "4733b4c02dc4": 1797348175.1164646,
+  "4cf5539ed3b3": 1797348250.9354143,
+  "1e93e5c73cc1": 1797348252.5128329,
+  "e8ddf859364e": 1797348252.5129137,
+  "651c86646326": 1797348252.5129268,
+  "656b333272a8": 1797348254.1615334,
+  "89a795abb75e": 1797348255.705841,
+  "5e03b78fbb5c": 1797348257.2672734,
+  "7291720edaf1": 1797348258.8650258
  },
  "sent": [
   {
@@ -9661,129 +9690,117 @@
    "game": "Divinity",
    "event": "larian teases important character in new divinity video",
    "msg": 1754
+  },
+  {
+   "id": "f4fae1b01f4f",
+   "ts": 1797348164.9436593,
+   "source": "GamesRadar",
+   "title": "First Nintendo Direct of 2027 confirmed: Metroid Ravenous gets a show all to itself",
+   "game": "Metroid Ravenous",
+   "event": "first nintendo direct of 2027 confirmed for metroid ravenous",
+   "msg": 1755
+  },
+  {
+   "id": "d9c777c0f6c0",
+   "ts": 1797348166.501856,
+   "source": "Gematsu",
+   "title": "REANIMAL DLC ‘Red Flags’ now available",
+   "game": "REANIMAL",
+   "event": "reanimal dlc red flags now available",
+   "msg": 1756
+  },
+  {
+   "id": "0264cd801251",
+   "ts": 1797348168.2123106,
+   "source": "Insider Gaming",
+   "title": "Escape from Tarkov’s Season Two Update (and Snow) is Coming Next Week",
+   "game": "Escape from Tarkov",
+   "event": "escape from tarkov season two update and snow coming next week",
+   "msg": 1757
+  },
+  {
+   "id": "45a2575329b5",
+   "ts": 1797348170.8130562,
+   "source": "Insider Gaming",
+   "title": "Exclusive Interview: Krafton Head of PUBG Esports Reflects on PUBG 2027 Esports Roadmap",
+   "game": "PUBG",
+   "event": "krafton head of pubg esports reflects on 2027 roadmap",
+   "msg": 1758
+  },
+  {
+   "id": "127a3e9476dd",
+   "ts": 1797348172.356569,
+   "source": "Gematsu",
+   "title": "Terranigma ‘New Arrangements’ trailer",
+   "game": "Terranigma",
+   "event": "terranigma new arrangements trailer released",
+   "msg": 1759
+  },
+  {
+   "id": "b46374ee8c04",
+   "ts": 1797348173.916321,
+   "source": "VGC",
+   "title": "007 First Light is ‘free’ to stream on Amazon Luna for all Prime subscribers",
+   "game": "007 First Light",
+   "event": "007 first light free to stream on amazon luna",
+   "msg": 1760
+  },
+  {
+   "id": "4cf5539ed3b3",
+   "ts": 1797348251.3127403,
+   "source": "Gematsu",
+   "title": "Robot party brawler Crushed Nuts announced for PS5, Xbox Series, Xbox One, Switch, and PC; now available",
+   "game": "Crushed Nuts",
+   "event": "crushed nuts announced and released",
+   "msg": 1761
+  },
+  {
+   "id": "651c86646326",
+   "ts": 1797348252.9614377,
+   "source": "Polygon",
+   "title": "Everything We Know About The Witcher 4",
+   "game": "The Witcher 4",
+   "event": "everything we know about the witcher 4",
+   "msg": 1762
+  },
+  {
+   "id": "656b333272a8",
+   "ts": 1797348254.5057514,
+   "source": "PC Gamer",
+   "title": "Grand Theft Auto 6's metal radio station cohost vetoed bands, one of which may have been Avenged Sevenfold: 'I hate this 'f**king band'",
+   "game": "Grand Theft Auto 6",
+   "event": "gta 6 metal radio station cohost vetoed bands",
+   "msg": 1763
+  },
+  {
+   "id": "89a795abb75e",
+   "ts": 1797348256.0671763,
+   "source": "Gematsu",
+   "title": "Co-op platformer Whisk launches February 18, 2027 for PS5, Xbox Series, Switch 2, PS4, Xbox One, Switch, and PC",
+   "game": "Whisk",
+   "event": "whisk co-op platformer release date announced",
+   "msg": 1764
+  },
+  {
+   "id": "5e03b78fbb5c",
+   "ts": 1797348257.6649249,
+   "source": "VGC",
+   "title": "GTA 6 Fastest Bike: Nagasaki SFB 1000 motorcycle location",
+   "game": "Grand Theft Auto 6",
+   "event": "gta 6 fastest bike nagaasaki sfb 1000 location",
+   "msg": 1765
+  },
+  {
+   "id": "7291720edaf1",
+   "ts": 1797348259.2213886,
+   "source": "GamesRadar",
+   "title": "Final Fantasy 7 Remake trilogy was so risky that it \"sends shivers down my spine,\" lead says",
+   "game": "Final Fantasy VII Remake",
+   "event": "final fantasy 7 remake trilogy was very risky",
+   "msg": 1766
   }
  ],
  "pending": {
-  "2e0dc86be6c1": {
-   "url": "https://www.videogameschronicle.com/guide/gta-6-all-endings-explained-how-to-get-every-ending/",
-   "source": "VGC",
-   "title": "GTA 6 All Endings Explained: How to Get Every Ending",
-   "summary": "Here's every ending in GTA 6 and how to unlock them",
-   "content": "Here's every ending in GTA 6 and how to unlock them… Source",
-   "image": "https://www.videogameschronicle.com/files/2026/12/GTA-6-All-Endings-Explained-4.jpg",
-   "ts": 1796949922.0058365,
-   "msg": 1432
-  },
-  "c741bc0256e2": {
-   "url": "https://insider-gaming.com/when-to-sell-dacity-coin-audacity-missions-gta-6/",
-   "source": "Insider Gaming",
-   "title": "When Should You Sell Your DaCity Coin in GTA 6? AudaCity Missions, Explained",
-   "summary": "Are you holding on to your DaCity Coin in GTA 6 for Papa Audacity and wondering when to sell? We've got the information you need here. The post When Should You Sell Your DaCity Coin in GTA 6? AudaCity Missions, Explained appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1796949927.477259,
-   "msg": 1433
-  },
-  "884912ccf31e": {
-   "url": "https://insider-gaming.com/which-vips-gta-6-headliners-mission/",
-   "source": "Insider Gaming",
-   "title": "Which VIPs Should You Pick in GTA 6? ‘Headliners’ Mission, Explained",
-   "summary": "In GTA 6, you'll need to organize VIPs in a club during a mission called Headliners, but which VIPs should you pick over the others? Find out. The post Which VIPs Should You Pick in GTA 6? ‘Headliners’ Mission, Explained appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1796949932.8926208,
-   "msg": 1434
-  },
-  "a1f7da94a018": {
-   "url": "https://insider-gaming.com/gta-6-no-longer-highest-rated-game-all-time/",
-   "source": "Insider Gaming",
-   "title": "GTA 6 is No Longer The Highest-Rated Game of All Time",
-   "summary": "On Metacritic, one slightly negative review has allowed GTA 6 to drop into second-place in the overall rankings, behind Ocarina of Time. The post GTA 6 is No Longer The Highest-Rated Game of All Time appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1796949936.0033739,
-   "msg": 1435
-  },
-  "02478c45623b": {
-   "url": "https://www.gematsu.com/2026/12/dark-and-melancholic-action-adventure-game-c2135-announced-for-consoles-pc",
-   "source": "Gematsu",
-   "title": "Dark and melancholic action adventure game C2135 announced for consoles, PC",
-   "summary": "French developer ArkRep has announced C2135, a dark and melancholic action adventure game set “within …",
-   "content": "French developer ArkRep has announced C2135, a dark and melancholic action adventure game set “within … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/C2135-Ann_12-10-26.jpg",
-   "ts": 1796949938.327453,
-   "msg": 1436
-  },
-  "53db8c6069e6": {
-   "url": "https://www.gematsu.com/2026/12/co-op-castle-siege-game-besiege-together-announced-for-pc",
-   "source": "Gematsu",
-   "title": "Co-op castle-siege game Besiege Together announced for PC",
-   "summary": "Spiderling Studios has announced Besiege Together, a cooperative castle-siege action game where players work together …",
-   "content": "Spiderling Studios has announced Besiege Together, a cooperative castle-siege action game where players work together … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Besiege-Together_2026_12-10-26_006.jpg",
-   "ts": 1796949953.2299905,
-   "msg": 1437
-  },
-  "1cd2b8906e95": {
-   "url": "https://www.polygon.com/the-game-awards-2026-all-winners/",
-   "source": "Polygon",
-   "title": "The Game Awards 2026 Full Winners List",
-   "summary": "The Game Awards 2026 winners include GTA 6, unsurprisingly, but quite a few more besides",
-   "content": "The Game Awards 2026 winners are rolling out now, as Geoff Keighley presents another year of world premiers and acknowledgments of the year's best games. While Grand Theft Auto 6 is nominated for most things, there's still room for quite a few others to have their moment in the spotlight, including 007: First Light , Control Resonant , Resident Evil Requiem , and The Legend of Zelda: Ocarina of Time .",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2024/12/TGA24_KV_02.jpg",
-   "ts": 1796949955.0070581,
-   "msg": 1438
-  },
-  "2e6b857ffaa3": {
-   "url": "https://www.gematsu.com/2026/12/puzzle-adventure-game-the-fall-of-sil-myrrha-announced-for-ps5-xbox-series-switch-2-and-pc",
-   "source": "Gematsu",
-   "title": "Puzzle adventure game The Fall of Sil Myrrha announced for PS5, Xbox Series, Switch 2, and PC",
-   "summary": "Publisher Focus Entertainment and Chants of Sennaar developer Rundisc have announced The Fall of Sil …",
-   "content": "Publisher Focus Entertainment and Chants of Sennaar developer Rundisc have announced The Fall of Sil … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Fall-of-Sil-Ann_12-10-26.jpg",
-   "ts": 1796949957.189106,
-   "msg": 1439
-  },
-  "bc986ac57119": {
-   "url": "https://insider-gaming.com/guild-wars-2-spotlighted-at-the-game-awards-2026/",
-   "source": "Insider Gaming",
-   "title": "Guild Wars 2 Spotlighted at The Game Awards 2026",
-   "summary": "Guild Wars 2 was featured at the 2026 Game Awards. The long-running MMORPG recently expanded its Hall of Monuments. The post Guild Wars 2 Spotlighted at The Game Awards 2026 appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1796949959.3581336,
-   "msg": 1440
-  },
-  "7cfab4983764": {
-   "url": "https://www.gamesradar.com/games/horror/resident-evil-creator-shinji-mikami-reveals-his-new-horror-game-project-sanguis-is-one-of-3-games-in-development-at-unbound/",
-   "source": "GamesRadar",
-   "title": "Resident Evil creator Shinji Mikami reveals his new horror game, Project Sanguis",
-   "summary": "\"Is it a good idea? Ask me again in a few years\"",
-   "content": "null Resident Evil creator Shinji Mikami might be biting off more than he can chew with the reveal of three games in development at his new studio Unbound. The most exciting for his fans, the horror game of course, got a brief teaser at The Game Awards 2026 as well as the working title Project Sanguis. Unbound, formed in 2022 and acquired by Stellar Blade developer Shift Up earlier this year, has been quiet about the games in its pipeline until now, with Mikami admitting during his speech at The Game Awards that he might wind up regretting taking on so much at once. \"Is it a good idea? Ask me again in a few years,\" he says. Anyway, the first trailer for Project Sanguis can be viewed just below. Not much can be inferred from the brief teaser, but there's a lot of blood, which at one point seems to defy gravity, as well as biblical scriptures and a demon-looking creature, suggesting some link to the occult or religious evil. Definitely some Evil Within vibes happening here. Check it out right here: This story is developing...",
-   "image": "https://cdn.mos.cms.futurecdn.net/jCREHSkGyUe8KGQLXvvwgA-1920-80.jpg",
-   "ts": 1796956260.3654282,
-   "msg": 1441
-  },
-  "68b124408feb": {
-   "url": "https://www.gematsu.com/2026/12/vindictus-defying-fate-beta-test-set-for-january-6-to-13-2027",
-   "source": "Gematsu",
-   "title": "Vindictus: Defying Fate beta test set for January 6 to 13, 2027",
-   "summary": "NEXON will host a beta test for medieval fantasy action RPG Vindictus: Defying Fate across …",
-   "content": "NEXON will host a beta test for medieval fantasy action RPG Vindictus: Defying Fate across … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Vindictus-TGA_12-10-26.jpg",
-   "ts": 1796956261.887648,
-   "msg": 1442
-  },
-  "b8c7cdde90a8": {
-   "url": "https://www.gamesradar.com/games/action/a-new-dead-rising-game-is-coming-back-in-2028-and-frank-west-is-back-for-more/",
-   "source": "GamesRadar",
-   "title": "A new Dead rising game is coming back in 2028, and Frank West is back for more",
-   "summary": "Ready, set, zombie!",
-   "content": "null Much like a zombie, the Dead Rising series can’t stay down for long. Despite a lengthy hiatus, Capcom has announced a return to one of its longest-running series in the form of Dead Rising: Wreckoning. And yes, Frank West is back, The Game Awards live reveal confirmed. This time around, it appears that Frank, the series’ original protagonist, is ditching the mall and heading to Hollywood, where he’ll once again be slaying zombies in ludicrous style. Due to the likely varied sets scattered around town, including some sort of medieval village, it seems like there will be more ridiculous toys than ever to fuse into ingenious zombie-killing weapons of mass destruction. In a world where the rules of life and death have an asterisk, one man must fight to survive the film lot from hell using everything and anything as a weapon... In 2028, Frank West returns... Dead Rising Wreckoning! Coming to PS5, XBOX Series X|S, Switch 2, and Steam! https://t.co/ynryKeeKfF December 11, 2026 Frank can be seen using an ice staff, which he likely pinched from the set of a fantasy film, to freeze and shatter a slew of enemies. In another instance, he takes a huge film camera that seems like it can shoot lasers. And in keeping with the series’ history, Frank can be seen getting around in unusual ways, like a surfboard. Dead Rising: Wreckoning’s trailer sets up the series’ signature tongue-in-cheek humor and even looks to amplify things as the series now turns its satire towards the oft-mocked subject of Hollywood and celebrities. I’d expect more than a few celebrities to sporadically appear through the game as some of the crazier boss characters that the series has become known for. Capcom’s been on a bit of a heater lately, enjoying a legendarily good 2026 through a spate of different releases including Pragmata and a critically acclaimed revival of the Onimusha series. Given the success it’s had between new releases in storied franchises like Resident Evil, exciting new gambits, and digging through its older franchises, it’s unsurprising to see the company turn to Dead Rising, which hasn’t had an entirely new game since 2016’s Dead rising 4. Dead Rising Wreckoning will be coming to PS5, Xbox Series X|S, Switch 2, and PC, though it doesn’t have a firm release date beyond a tentative 2028 window. The 25 best action games to play right now",
-   "image": "https://cdn.mos.cms.futurecdn.net/AZG8cSZCNQuBTH75X5ecmM-1920-80.jpg",
-   "ts": 1796956336.8014197,
-   "msg": 1443
-  },
   "7c013de90073": {
    "url": "https://www.videogameschronicle.com/news/crystal-dynamics-reveals-new-lord-of-the-rings-game-focused-on-legolas/",
    "source": "VGC",
@@ -12663,7 +12680,127 @@
    "image": "https://assets-prd.ignimgs.com/2026/12/15/divinity-community-update-screenshot-1797339843532.jpg",
    "ts": 1797342187.6418734,
    "msg": 1754
+  },
+  "f4fae1b01f4f": {
+   "url": "https://www.gamesradar.com/games/metroid/first-nintendo-direct-of-2027-confirmed-metroid-ravenous-gets-a-show-all-to-itself/",
+   "source": "GamesRadar",
+   "title": "First Nintendo Direct of 2027 confirmed: Metroid Ravenous gets a show all to itself",
+   "summary": "The Metroid Ravenous Direct airs on January 7",
+   "content": "<p>I'm GamesRadar+'s Deputy News Editor, working alongside the rest of the news team to deliver cool gaming stories that we love. After spending more hours than I can count filling The University of Sheffield's student newspaper with Pokemon and indie game content, and picking up a degree in Journalism Studies, I started my career at GAMINGbible where I worked as a journalist for over a year and a half. I then became TechRadar Gaming's news writer, where I sourced stories and wrote about all sorts of intriguing topics. In my spare time, you're sure to find me on my Nintendo Switch or PS5 playing through story-driven RPGs like Xenoblade Chronicles and Persona 5 Royal, nuzlocking old Pokemon games, or going for a Victory Royale in Fortnite.</p> Our first Nintendo Direct of 2027 has been confirmed – a Metroid Ravenous -focused show that's airing early next year, showing off more of our first 2D Metroid since Dread. The Metroid Ravenous Direct is set to air on January 7 at 6am PT / 9am ET / 2pm GMT, showing off around 15 minutes of new info on the game. This'll land a few weeks before the game's launch on January 28. There's a lot we don't yet know about Ravenous, so it's nice to see we're getting a dedicated showcase. There's clearly an appetite for more 2D games in the series – Ravenous' announcement saw 2021's Dread surge up the eShop charts , with physical copies of the game selling north of $100 following the news . It's thought that the Dread devs are likely working on this new installment , too, which is bound to be good news for anyone who enjoyed that. We've had a decent amount of Metroid in our lives since Dread's launch – it's easy to forget we finally saw Metroid Prime 4: Beyond release last year, too, though the latest 3D entry landed somewhat lukewarm for some, with sales seemingly reflecting that . Metroid Ravenous is Nintendo's first big release of 2027, followed by Kirby and the World Beyond in March. FromSoftware's delayed Switch 2 exclusive The Duskbloods arrives the same month as Kirby for a very different vibe, while other big 2027 releases like Pokemon Winds and Waves and Xenoblade Genesis are yet to get launch dates. Next year is shaping up to be a big one for Switch 2, though – hopefully Ravenous will get things off to a strong start. Be sure to check out what other new games are on the horizon in our handy roundup.",
+   "image": "https://cdn.mos.cms.futurecdn.net/BApKnvyqfnEfXKfpd6nWnA-1920-80.jpg",
+   "ts": 1797348164.943664,
+   "msg": 1755
+  },
+  "d9c777c0f6c0": {
+   "url": "https://www.gematsu.com/2026/12/reanimal-dlc-red-flags-now-available",
+   "source": "Gematsu",
+   "title": "REANIMAL DLC ‘Red Flags’ now available",
+   "summary": "Publisher THQ Nordic and developer Tarsier Studios have released cooperative horror adventure game REANIMAL downloadable …",
+   "content": "Publisher THQ Nordic and developer Tarsier Studios have released cooperative horror adventure game REANIMAL downloadable … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/REANIMAL-DLC_12-15-26.jpg",
+   "ts": 1797348166.501861,
+   "msg": 1756
+  },
+  "0264cd801251": {
+   "url": "https://insider-gaming.com/escape-from-tarkov-season-two-update-coming-snow/",
+   "source": "Insider Gaming",
+   "title": "Escape from Tarkov’s Season Two Update (and Snow) is Coming Next Week",
+   "summary": "Escape from Tarkov's season two update is coming next week, along with a winter weather overhaul to keep with the real-world seasons. The post Escape from Tarkov’s Season Two Update (and Snow) is Coming Next Week appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1797348168.212315,
+   "msg": 1757
+  },
+  "45a2575329b5": {
+   "url": "https://insider-gaming.com/krafton-head-of-esports-interview-pgc-2026/",
+   "source": "Insider Gaming",
+   "title": "Exclusive Interview: Krafton Head of PUBG Esports Reflects on PUBG 2027 Esports Roadmap",
+   "summary": "Insider Gaming spoke to Suyong Park, the Head of PUBG Esports, to discuss PUBG United 2026, meta changes, and the PUBG 2027 Esports Roadmap. The post Exclusive Interview: Krafton Head of PUBG Esports Reflects on PUBG 2027 Esports Roadmap appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1797348170.8130617,
+   "msg": 1758
+  },
+  "127a3e9476dd": {
+   "url": "https://www.gematsu.com/2026/12/terranigma-new-arrangements-trailer",
+   "source": "Gematsu",
+   "title": "Terranigma ‘New Arrangements’ trailer",
+   "summary": "Clear River Games has released a new trailer for its 2027 re-release of action RPG …",
+   "content": "Clear River Games has released a new trailer for its 2027 re-release of action RPG … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Terranigma-New-Arrange_12-15-26_001.jpg",
+   "ts": 1797348172.356574,
+   "msg": 1759
+  },
+  "b46374ee8c04": {
+   "url": "https://www.videogameschronicle.com/news/007-first-light-is-free-to-stream-on-amazon-luna-for-all-prime-subscribers/",
+   "source": "VGC",
+   "title": "007 First Light is ‘free’ to stream on Amazon Luna for all Prime subscribers",
+   "summary": "The Game of the Year nominee is one of more than 90 games available to stream at no extra cost",
+   "content": "The Game of the Year nominee is one of more than 90 games available to stream at no extra cost… Source",
+   "image": "https://www.videogameschronicle.com/files/2026/05/007-FEATURES-IMAGE.jpg",
+   "ts": 1797348173.9163246,
+   "msg": 1760
+  },
+  "4cf5539ed3b3": {
+   "url": "https://www.gematsu.com/2026/12/robot-party-brawler-crushed-nuts-announced-for-ps5-xbox-series-xbox-one-switch-and-pc-now-available",
+   "source": "Gematsu",
+   "title": "Robot party brawler Crushed Nuts announced for PS5, Xbox Series, Xbox One, Switch, and PC; now available",
+   "summary": "Publisher poncle presents and developer Clever Beans have announced Crushed Nuts",
+   "content": "Publisher poncle presents and developer Clever Beans have announced Crushed Nuts… Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Crushed-Nuts-Launch_12-15-26.jpg",
+   "ts": 1797348251.3127437,
+   "msg": 1761
+  },
+  "651c86646326": {
+   "url": "https://www.polygon.com/the-witcher-4-everything-we-know-geralt-ciri-story-where-when/",
+   "source": "Polygon",
+   "title": "Everything We Know About The Witcher 4",
+   "summary": "Explore how The Witcher 4 follows The Witcher 3, with Ciri, Cintra, the Scoia'tael, and new lore.",
+   "content": "Sharpen your swords, polish your medallions, and brush up on your Signs , monster hunters, because The Witcher will be back…in two more years. 2028 is not exactly around the corner, but at least the spectacular trailer for The Witcher 4 at The Game Awards gave us plenty to talk about while we wait for CD Projekt Red to reveal more.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/sharedimages/2026/12/the-witcher-4-press-image-6.jpg",
+   "ts": 1797348252.9614413,
+   "msg": 1762
+  },
+  "656b333272a8": {
+   "url": "https://www.pcgamer.com/games/grand-theft-auto/grand-theft-auto-6s-metal-radio-station-cohost-vetoed-bands-one-of-which-may-have-been-avenged-sevenfold-i-hate-this-f-king-band/",
+   "source": "PC Gamer",
+   "title": "Grand Theft Auto 6's metal radio station cohost vetoed bands, one of which may have been Avenged Sevenfold: 'I hate this 'f**king band'",
+   "summary": "Sevenfold was paid by Rockstar for music and likeness, but \"it hasn't shown up yet\".",
+   "content": "<p>Rick has been fascinated by PC gaming since he was seven years old, when he used to sneak into his dad's home office for covert sessions of Doom. He grew up on a diet of similarly unsuitable games, with favourites including Quake, Thief, Half-Life and Deus Ex. Between 2013 and 2022, Rick was games editor of Custom PC magazine and associated website <a href=\"http://bit-tech.net/\" target=\"_blank\">bit-tech.net</a>. But he's always kept one foot in freelance games journalism, writing for publications like Edge, Eurogamer, the Guardian and, naturally, PC Gamer. While he'll play anything that can be controlled with a keyboard and mouse, he has a particular passion for first-person shooters and immersive sims.</p> Grand Theft Auto 6 has an impressive array of radio stations, many of which are hosted by celebrity DJs like Weird Al Yankovic and Jeremy Irons. But these famous voices may have played a deeper role in shaping those stations than simply hosting them. This is certainly the case for The Chamber 106.6, GTA 6's heavy metal station hosted by Slayer bandmates Tom Araya and Kerry King. According to King, he was heavily involved in selecting the tracks, to the point of rejecting numerous suggestions for bands he doesn’t like. In an interview with the YouTube channel Radioacktivia (via Dextero ), King explained that the opportunity to work with Rockstar came through his management. \"They put it out to me, and I'm sure the first pass at it, I was probably not interested at all, because I like to be very hands-on in things that I do and things that have my name attached to it,\" he said. His feelings apparently changed when Rockstar asked for more direct involvement in the station's curation. \"At one point, they're like, 'Oh cool, pick out songs you want to have on your radio station'. And I thought really hard about it, between friends of mine in bands, bands I admire, historical bands that I like.\" Following this, King said Rockstar sent back a list featuring \"some of\" the bands he had selected. But it also included other suggestions, and King was not shy in his response to some of these. \"I'm like 'I would never pick this song. I would never pick that song. I hate this fucking band. So we had to go back and forth a couple of times [until] I'm like 'All right, I'm happy with this.'\" @CLW2_ @emowerewolfbf We were paid for music and likeness yet it hasn't shown up yet… we hope it does at some point. Amazing game 🤷‍♂️ December 11, 2026 King doesn't specify which bands he vetoed. But one of them may have been Avenged Sevenfold. Over on X (via Dextero ) Avenged Sevenfold frontman M. Shadows revealed that the band was \"paid for music and likeness\" by Rockstar \"yet it hasn't shown up yet… we hope it does at some point. Amazing game.\" Also on the site, Shadows was asked by a user : 'is this why a7X (Avenged Sevenfold) isn't in the game?' referring to King's quotes. Shadows replied with a single word. \"Basically.\" While the connection here seems obvious, there could be other reasons why Avenged Sevenfold's music hasn't appeared in GTA 6 yet. Rockstar may be saving it for future updates, or possibly whatever plans it has for the game's equivalent of Grand Theft Auto Online . Nonetheless, it's interesting to hear the sway that King carried in shaping The Chamber, and I'm curious to know whether this extends to the other stations you can listen to as you cruise around Leonida. Grand Theft Auto 6 GTA 6 guide : One-stop info shop GTA 6 map : The full Vice City tour GTA 6 cheats : A complete list GTA 6 radio : All the songs and stations GTA 6 romance : How to keep a strong bond",
+   "image": "https://cdn.mos.cms.futurecdn.net/mGAbwHEYqU99h2xFrdszPL-1920-80.jpg",
+   "ts": 1797348254.5057547,
+   "msg": 1763
+  },
+  "89a795abb75e": {
+   "url": "https://www.gematsu.com/2026/12/co-op-platformer-whisk-launches-february-18-2027-for-ps5-xbox-series-switch-2-ps4-xbox-one-switch-and-pc",
+   "source": "Gematsu",
+   "title": "Co-op platformer Whisk launches February 18, 2027 for PS5, Xbox Series, Switch 2, PS4, Xbox One, Switch, and PC",
+   "summary": "Cooperative platformer Whisk will launch for PlayStation 5, Xbox Series, Switch 2, PlayStation 4, Xbox …",
+   "content": "Cooperative platformer Whisk will launch for PlayStation 5, Xbox Series, Switch 2, PlayStation 4, Xbox … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Whisk-Date_12-15-26.jpg",
+   "ts": 1797348256.06718,
+   "msg": 1764
+  },
+  "5e03b78fbb5c": {
+   "url": "https://www.videogameschronicle.com/guide/gta-6-fastest-bike-nagasaki-sfb-1000-motorcycle-location/",
+   "source": "VGC",
+   "title": "GTA 6 Fastest Bike: Nagasaki SFB 1000 motorcycle location",
+   "summary": "How to get the fastest motorcycle in Grand Theft Auto 6, the SFB 1000, for free",
+   "content": "How to get the fastest motorcycle in Grand Theft Auto 6, the SFB 1000… Source",
+   "image": "https://www.videogameschronicle.com/files/2026/12/GTA-6-Fastest-Bike-Nagasaki-SFB-1000-motorcycle-location-2.jpg",
+   "ts": 1797348257.6649296,
+   "msg": 1765
+  },
+  "7291720edaf1": {
+   "url": "https://www.gamesradar.com/games/final-fantasy/final-fantasy-7-remake-trilogy-was-so-risky-that-it-sends-shivers-down-my-spine-lead-says-but-he-wouldnt-change-the-jrpgs-3-part-split-we-would-have-had-to-cut-too-much/",
+   "source": "GamesRadar",
+   "title": "Final Fantasy 7 Remake trilogy was so risky that it \"sends shivers down my spine,\" lead says",
+   "summary": "\"If I could go back with everything I know today, I would stick with three instalments,\" said Naoki Hamaguchi",
+   "content": "<p>Jasmine is a Senior Staff Writer at GamesRadar+. Raised in Hong Kong and having graduated with an English Literature degree from Queen Mary, University of London, she started her games journalism career as a freelancer with TheGamer and Tech Radar Gaming before joining GamesRadar+ full-time in 2023. (You might also have seen a few of her shorter reviews printed in SFX Magazine!)</p><p>As part of the Features team, her duties include attending game previews and key international conferences such as Gamescom and Digital Dragons in between regular interviews, opinion pieces, and the occasional news or guides stint. In her spare time, you'll likely find Jasmine thinking/talking about Resident Evil, purchasing another book she's unlikely to read, or complaining about the weather.</p> Final Fantasy 7 Remake being a JRPG trilogy was an \"extremely risky project\" for Square Enix, the director reveals, and reflecting on that risk kinda makes him sweat. \"Even though [Final Fantasy] Revelation hasn't launched yet, you could say that it's still a success from a business point of view,\" Naoki Hamaguchi tells French publication JeuxVideos (translated by GamesRadar+) of the upcoming final instalment. \"Looking back today, I'd say it was of course an extremely risky project, because when you make a remake in multiple parts, you're putting your company's reputation on the line. And if the first had not sold well, even making the second would have proven a huge risk for the business. So when I think about it, I think it was a very risky project after all, and that kind of sends shivers down my spine.\" Yet even with the commercial risk taken, Hamaguchi stands by the decision; \"If I could go back with everything I know today, I would stick with three instalments,\" he says. \"If we tried to make it a single game, we would have had to cut too much.\" Interesting take there, given how much Final Fantasy 7 Rebirth and Remake both add to the 1997 original. Yet when asked whether he had any regrets in hindsight, Hamaguchi wrestles with whether he could have somehow packed even more into Remake – including \"more freedom in Remake's Midgar,\" he says. Ultimately, the team's hands were tied by the story's progression: \"You are a bit short on time [in Midgar] because it's essentially a race. So while I think it would have been good to give more freedom to players, if we had done that, it would have completely changed the storyline[...] But I think I made the right choice.\" Final Fantasy 7 Revelation file size even bigger than Square Enix warned, calling for at least 250 GB for the new JRPG – even more than GTA 6",
+   "image": "https://cdn.mos.cms.futurecdn.net/9WraauTXtvt6PyL8Xgn8ia-1920-80.jpg",
+   "ts": 1797348259.2213922,
+   "msg": 1766
   }
  },
- "updated_at": "2026-12-15T13:47:03Z"
+ "updated_at": "2026-12-15T15:28:15Z"
 }
