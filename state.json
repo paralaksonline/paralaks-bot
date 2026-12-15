@@ -1,18 +1,6 @@
 {
  "telegram_offset": 990434165,
  "seen": {
-  "f94ebfc898a9": 1796093069.9190595,
-  "b51296ad2996": 1796093069.9190595,
-  "ab552df737a9": 1796093102.0790803,
-  "e1b2a7e8c506": 1796093103.6190834,
-  "4c1eebbd2685": 1796093105.143473,
-  "bdbcc2073057": 1796093106.679892,
-  "8deade7a9711": 1796093108.2177913,
-  "8823956d50a2": 1796093109.8039467,
-  "09a2180125bf": 1796093109.80405,
-  "f49d29470c7a": 1796093109.8040574,
-  "d2ab0d25c4a5": 1796093136.7553434,
-  "5ac159688f5b": 1796093138.3517492,
   "094ae7dc0279": 1796100123.4277322,
   "dfa16bfab7bb": 1796108338.5842755,
   "c3bb14c73da5": 1796117604.9434197,
@@ -2044,63 +2032,10 @@
   "d1c9c33920a4": 1797298966.24827,
   "8e0668564d44": 1797298966.248308,
   "97faecbd9097": 1797298967.9164023,
-  "fc601b976b3f": 1797298969.5400379
+  "fc601b976b3f": 1797298969.5400379,
+  "584653e4547d": 1797304983.7531216
  },
  "sent": [
-  {
-   "id": "ab552df737a9",
-   "ts": 1796093102.4189723,
-   "source": "Gematsu",
-   "title": "Something is Wrong with the Library launches December 8",
-   "game": "Something is Wrong with the Library",
-   "event": "something is wrong with the library release date announced",
-   "msg": 806
-  },
-  {
-   "id": "e1b2a7e8c506",
-   "ts": 1796093103.9433756,
-   "source": "IGN",
-   "title": "LA Noire 2 Theories Heat Up After Fans Dig Into GTA 6 Credits",
-   "game": "L.A. Noire",
-   "event": "la noire 2 theories surface from gta 6 credits",
-   "msg": 807
-  },
-  {
-   "id": "4c1eebbd2685",
-   "ts": 1796093105.4797914,
-   "source": "IGN",
-   "title": "GTA 6's Fashion Is So Good That Players Made a Dress Up Game Using Lucia's Clothing",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 fans create dress up game using lucias clothes",
-   "msg": 808
-  },
-  {
-   "id": "bdbcc2073057",
-   "ts": 1796093107.0176756,
-   "source": "IGN",
-   "title": "The Legend of Zelda: Ocarina of Time Remake Players Are Experiencing the Sheik Reveal for the First Time, and Their Reactions Are Priceless",
-   "game": "The Legend of Zelda: Ocarina of Time",
-   "event": "zelda ocarina of time remake sheik reveal reactions",
-   "msg": 809
-  },
-  {
-   "id": "8deade7a9711",
-   "ts": 1796093108.6038432,
-   "source": "IGN",
-   "title": "Rockstar Games Confirms GTA 6 Was Designed With Future Updates in Mind",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 designed for future updates rockstar confirms",
-   "msg": 810
-  },
-  {
-   "id": "d2ab0d25c4a5",
-   "ts": 1796093137.1516466,
-   "source": "Gematsu",
-   "title": "Japanese variety-show-style physics puzzle game Pururun Pose Show announced for PC",
-   "game": "Pururun Pose Show",
-   "event": "pururun pose show announced for pc",
-   "msg": 811
-  },
   {
    "id": "d2f81d068478",
    "ts": 1796117605.3596942,
@@ -9687,19 +9622,18 @@
    "game": "",
    "event": "snes nintendo classics adds three new games",
    "msg": 1722
+  },
+  {
+   "id": "584653e4547d",
+   "ts": 1797304984.3295672,
+   "source": "IGN",
+   "title": "Call of Duty: Modern Warfare 4 Almost Didn't Include Shipment",
+   "game": "Call of Duty: Modern Warfare 4",
+   "event": "modern warfare 4 shipment map inclusion detail",
+   "msg": 1723
   }
  ],
  "pending": {
-  "98d1131a386b": {
-   "url": "https://insider-gaming.com/scooby-doo-skins-come-to-dead-by-daylight/",
-   "source": "Insider Gaming",
-   "title": "Scooby-Doo! Skins Come to Dead by Daylight",
-   "summary": "The whole Scooby-Doo gang makes their way to Dead by Daylight with new survivor skins, available for purchase now. The post Scooby-Doo! Skins Come to Dead by Daylight appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1796926615.8228667,
-   "msg": 1408
-  },
   "dcfb53ad4ff6": {
    "url": "https://www.pcgamer.com/games/action/control-resonant-gets-a-free-demo-on-steam-plus-a-major-update-that-adds-photo-mode-and-story-mode-difficulty/",
    "source": "PC Gamer",
@@ -12689,7 +12623,17 @@
    "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Switch-Online-SNES_12-14-26.jpg",
    "ts": 1797298969.9597757,
    "msg": 1722
+  },
+  "584653e4547d": {
+   "url": "https://www.ign.com/articles/call-of-duty-modern-warfare-4-almost-didnt-include-shipment",
+   "source": "IGN",
+   "title": "Call of Duty: Modern Warfare 4 Almost Didn't Include Shipment",
+   "summary": "Call of Duty: Modern Warfare 4 developer Infinity Ward almost decided against including Shipment, one of the franchise's most infamous maps.",
+   "content": "Call of Duty: Modern Warfare 4 developer Infinity Ward almost decided against including Shipment, one of the franchise's most infamous maps. Speaking with IGN , Infinity Ward co-studio head Jack O'Hara revealed that the team considered leaving Shipment out of this year's game. The map has been a core part of the franchise since its debut in 2007 with Call of Duty 4, but has gotten an extra amount of love in the last seven years. It's been at the core of Infinity Ward's rebooted Modern Warfare saga, with playlists being dedicated to exclusively that map. With Modern Warfare 4 , O'Hara thought it may be wise to leave Shipment behind so they can move forward with new ideas; however, the team recongized that this could divide players who have come to love the compact map. “With Call of Duty, you're always in this mix of chasing something completely new,\" said O'Hara. \"And we have one of the biggest video game audiences in the world, I can safely say. And in that, there are the people who really want something brand new with every single Call of Duty. There's the people that are coming back because it is familiar and you're always trying to ride that fine line of both familiarity and the innovator's dilemma of let's innovate every year, let's refresh the game, and all the rest. “So when it comes to the maps, it's a bit the same where there is a broad swath of different tastes out there of people who want the small lanes, three lane maps, things that are more organic and not three lanes. And we see that there's definitely maps that are popular, maps are not popular.\" Some believe Shipment is abused by fans for camo grinding, but O'Hara downplayed that theory, noting that large groups of fans keep playing the map even after they unlock everything. \"I actually went to try and find some of those people and asked them, ‘Why do you keep [playing Shipment?’] And they're just kind of like, ‘I just enter this state of flow and it's familiar. It's like a warm blanket. I put it on, it's Shipment and it's fu**ing awesome.’ And then somebody else behind them will be like, ‘I hate that thing.’ So I have to acknowledge the divisiveness of it for sure, but it is a myth that people are just doing it to grind camos. [For] some people, that is what they enjoy. They enjoy those very small experiences where it's just live, die, repeat over and over and over again.” Some fans believe Shipment is inherrently bad for Call of Duty, as it has also inspired other small, tight maps where chaos reigns. There's a fear that it has led to too much of a focus on mindless fun and has crippled level design, the development of challenges, and more. Either way, it sounds like Shipment has at least one more year in the Call of Duty cycle. Will it be in Infinity Ward's next game several years from now? We'll have to wait and see.",
+   "image": "https://assets-prd.ignimgs.com/2026/10/21/codwf4dmz-blogroll-1792622752717.jpg",
+   "ts": 1797304984.329574,
+   "msg": 1723
   }
  },
- "updated_at": "2026-12-15T01:46:46Z"
+ "updated_at": "2026-12-15T03:27:00Z"
 }
