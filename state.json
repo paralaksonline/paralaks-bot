@@ -1,27 +1,6 @@
 {
- "telegram_offset": 990434165,
+ "telegram_offset": 990434166,
  "seen": {
-  "230bc13813a3": 1796125726.3540342,
-  "fc8d346c6b2a": 1796125726.3540342,
-  "ecf697970cc7": 1796125726.3540342,
-  "0181ad33ffa9": 1796125726.3540342,
-  "3241b0301350": 1796125726.3540342,
-  "8c58db70fedb": 1796125726.3540342,
-  "914d5877a0e1": 1796125726.3540342,
-  "c0bd5e93d19d": 1796125726.3540342,
-  "7c576fe0f81c": 1796125726.3540342,
-  "bc6ff9912709": 1796125854.2029006,
-  "c88e1175bd75": 1796125855.873098,
-  "c69c203d6182": 1796125857.532004,
-  "3e657c6b7b63": 1796125857.5321126,
-  "e1f9da559164": 1796125859.1679711,
-  "097edc0f5f22": 1796125859.1681063,
-  "7ab2c9f5d02b": 1796125860.809884,
-  "d9ba60e890ab": 1796125862.445971,
-  "684bb74d08da": 1796126087.6577497,
-  "4ccd187432de": 1796126087.6577814,
-  "a74629c09b3c": 1796126087.6577885,
-  "557e3e2d972f": 1796126089.3181214,
   "1673a67d5754": 1796132555.1314075,
   "d0a6b2028117": 1796132555.1314075,
   "f7c1d398f872": 1796132555.1314075,
@@ -2035,81 +2014,35 @@
   "25f5360f6db0": 1797330432.1264446,
   "189f90a89dc1": 1797330432.1264446,
   "985d18d4bedb": 1797330549.9610531,
-  "dfc93d112f8b": 1797330551.5260618
+  "dfc93d112f8b": 1797330551.5260618,
+  "d95b13468935": 1797336050.5265505,
+  "6657ff7016b7": 1797336050.5265505,
+  "599e1b80bfb0": 1797336050.5265505,
+  "fcaaca53593e": 1797336050.5265505,
+  "853292e47466": 1797336050.5265505,
+  "67b37262ec96": 1797336050.5265505,
+  "01f4bce612c5": 1797336050.5265505,
+  "c2140abb6f13": 1797336050.5265505,
+  "db82dca1fa5a": 1797336050.5265505,
+  "8697d4c89592": 1797336050.5265505,
+  "2ea170b429a0": 1797336101.6970706,
+  "0a96d234abed": 1797336103.4270182,
+  "2bba2d861368": 1797336105.0844579,
+  "d8396cef2d95": 1797336105.0845563,
+  "b1e34a90adca": 1797336105.0845652,
+  "92c4b1c55a68": 1797336106.7711825,
+  "89bc1b2b18a3": 1797336110.3988898,
+  "b83a21d65a46": 1797336112.2231016,
+  "ad54c03f7896": 1797336132.724999,
+  "6fe8365b3cf8": 1797336132.725031,
+  "1176de7836fe": 1797336134.3905616,
+  "359749e702a8": 1797336136.0605943,
+  "564f8d388a0d": 1797336136.0606577,
+  "112f794bb462": 1797336136.060665,
+  "5f665b1d8604": 1797336137.7039268,
+  "cab6547ac149": 1797336139.6348765
  },
  "sent": [
-  {
-   "id": "bc6ff9912709",
-   "ts": 1796125854.6729636,
-   "source": "Gematsu",
-   "title": "Professor Layton to Tsukiyomi no Kaguyahime announced",
-   "game": "Professor Layton to Tsukiyomi no Kaguyahime",
-   "event": "professor layton to tsukiyomi no kaguyahime announced",
-   "msg": 813
-  },
-  {
-   "id": "c88e1175bd75",
-   "ts": 1796125856.3318646,
-   "source": "Gematsu",
-   "title": "Alchemy-driven roguelite action game Lumora: Mistbreakers announced for PS5, PC",
-   "game": "Lumora: Mistbreakers",
-   "event": "lumora mistbreakers announced for ps5 and pc",
-   "msg": 814
-  },
-  {
-   "id": "3e657c6b7b63",
-   "ts": 1796125857.9678602,
-   "source": "IGN",
-   "title": "Hela: of Mice & Magic Review",
-   "game": "Hela: of Mice & Magic",
-   "event": "hela of mice and magic review",
-   "msg": 815
-  },
-  {
-   "id": "097edc0f5f22",
-   "ts": 1796125859.6097517,
-   "source": "Gematsu",
-   "title": "Arisen Force: Vonimir launches January 18, 2027 for PS5, Switch, and PC, later for Xbox Series",
-   "game": "Arisen Force: Vonimir",
-   "event": "arisen force vonimir release date announced",
-   "msg": 816
-  },
-  {
-   "id": "7ab2c9f5d02b",
-   "ts": 1796125861.2458756,
-   "source": "Polygon",
-   "title": "All active Escape From Tarkov codes and rewards",
-   "game": "Escape From Tarkov",
-   "event": "escape from tarkov active promo codes guide",
-   "msg": 817
-  },
-  {
-   "id": "d9ba60e890ab",
-   "ts": 1796125862.9059787,
-   "source": "Polygon",
-   "title": "Forget Elden Ring, This Difficult Fashion Game Will Crush You",
-   "game": "Dressmaker",
-   "event": "dressmaker steam breakout hit opinion piece",
-   "msg": 818
-  },
-  {
-   "id": "a74629c09b3c",
-   "ts": 1796126088.117998,
-   "source": "VGC",
-   "title": "Sega has earned the top rating in Japan’s Pride Index for the eighth year in a row for its LGBTQ+ workplace initiatives",
-   "game": "Sega",
-   "event": "sega earns top rating in japans pride index",
-   "msg": 819
-  },
-  {
-   "id": "557e3e2d972f",
-   "ts": 1796126089.7728138,
-   "source": "Gematsu",
-   "title": "Witch the Showdown adds Switch 2 version",
-   "game": "Witch the Showdown",
-   "event": "witch the showdown adds switch 2 version",
-   "msg": 820
-  },
   {
    "id": "47068338e835",
    "ts": 1796132651.7658076,
@@ -9651,99 +9584,99 @@
    "game": "The Witcher 4",
    "event": "witcher 4 geralt return not playable",
    "msg": 1726
+  },
+  {
+   "id": "2ea170b429a0",
+   "ts": 1797336102.2268867,
+   "source": "VGC",
+   "title": "As Power Rangers: Battle for the Grid prepares to be delisted, its studio is closing down",
+   "game": "Power Rangers: Battle for the Grid",
+   "event": "nway studio closing down",
+   "msg": 1734
+  },
+  {
+   "id": "0a96d234abed",
+   "ts": 1797336103.8843453,
+   "source": "Gematsu",
+   "title": "Nippon Ichi Software UNTITLED// Lite set for December 17",
+   "game": "",
+   "event": "nippon ichi software untitled lite broadcast set",
+   "msg": 1735
+  },
+  {
+   "id": "b1e34a90adca",
+   "ts": 1797336105.571074,
+   "source": "Eurogamer",
+   "title": "Final Fantasy 7 Revelation specs reveal the game needs \"250GB or more\" SSD space, 40GB more than even GTA 6",
+   "game": "Final Fantasy VII Revelation",
+   "event": "final fantasy 7 revelation system specs 250gb ssd",
+   "msg": 1736
+  },
+  {
+   "id": "92c4b1c55a68",
+   "ts": 1797336109.198756,
+   "source": "PC Gamer",
+   "title": "Palworld 1.1 brings better base management and lets you recruit every Tower Boss as a companion: 'We've focused on adding things you've been asking us for'",
+   "game": "Palworld",
+   "event": "palworld update 1 1 released base management",
+   "msg": 1737
+  },
+  {
+   "id": "89bc1b2b18a3",
+   "ts": 1797336111.0229948,
+   "source": "Insider Gaming",
+   "title": "“xmpl is the GOAT” – Twisted Minds on their PUBG Global Championship 2026 Victory",
+   "game": "PUBG: Battlegrounds",
+   "event": "twisted minds wins pubg global championship 2026",
+   "msg": 1738
+  },
+  {
+   "id": "6fe8365b3cf8",
+   "ts": 1797336133.1904464,
+   "source": "Eurogamer",
+   "title": "Star Wars: Knights of The Old Republic Remake does not use AI, \"only humans,\" says developer",
+   "game": "Star Wars: Knights of the Old Republic Remake",
+   "event": "kotor remake developer avoids generative ai",
+   "msg": 1739
+  },
+  {
+   "id": "1176de7836fe",
+   "ts": 1797336134.8604898,
+   "source": "PC Gamer",
+   "title": "After a chain of bug-ridden patches, WoW'll be slowing down its breakneck pace: 'quantity and frequency of updates don't mean much if quality suffers'",
+   "game": "World of Warcraft",
+   "event": "world of warcraft delays patches for quality",
+   "msg": 1740
+  },
+  {
+   "id": "112f794bb462",
+   "ts": 1797336136.5038106,
+   "source": "GamesRadar",
+   "title": "Xbox app opens in under 2 seconds on PC and uses 70% less memory, leaving Epic and Steam in dust",
+   "game": "",
+   "event": "pc xbox app rewritten in rust performs faster",
+   "msg": 1741
+  },
+  {
+   "id": "5f665b1d8604",
+   "ts": 1797336138.434756,
+   "source": "GamesRadar",
+   "title": "Like BG3 revived RPGs, Heroes of Might & Magic: Olden Era dev says \"the cycle begins anew\" with TBS",
+   "game": "Heroes of Might & Magic: Olden Era",
+   "event": "heroes of might and magic olden era dev interview",
+   "msg": 1742
+  },
+  {
+   "id": "cab6547ac149",
+   "ts": 1797336140.1051843,
+   "source": "Polygon",
+   "title": "The Game Awards’ Biggest Reveal Makes Its Original Trilogy Under $10",
+   "game": "Phoenix Wright: Ace Attorney Trilogy",
+   "event": "ace attorney trilogy discounted following new game announcement",
+   "msg": 1743
   }
  ],
  "pending": {
-  "a38bcf2cab1e": {
-   "url": "https://insider-gaming.com/head-of-lol-esports-denies-plans-to-merge-lcs-cblol/",
-   "source": "Insider Gaming",
-   "title": "Head of LoL Esports Denies Plans to Merge LCS and CBLOL",
-   "summary": "Head of LoL esports Chris Greeley has denied Estral Esports claims that Riot wants to merge the LCS and CBLOL in the next two years The post Head of LoL Esports Denies Plans to Merge LCS and CBLOL appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1796926768.7990131,
-   "msg": 1412
-  },
-  "d43b26e69792": {
-   "url": "https://www.gamesradar.com/games/fallout/quote-of-the-day-from-rpg-legend-josh-sawyer-not-everyone-needs-to-be-awesome/",
-   "source": "GamesRadar",
-   "title": "Quote of the Day from RPG legend Josh Sawyer: \"Not everyone needs to be awesome\"",
-   "summary": "The Fallout: New Vegas director weighs in on character progression",
-   "content": "null This is Quote of the Day, a daily column exclusive to GamesRadar+ members, highlighting the biggest talking points from major industry trends and our extensive magazine archive. There are two people who I could listen to talk about RPG design for a long time. On that front, I'm very lucky. That's because one of them is Tim Cain, who's been busy putting out videos on his specialist subject between his role at Obsidian for the last few years. The other is Tim's colleague, Josh Sawyer - best known as the director of Fallout: New Vegas - who's put out fewer, longer videos, the most recent of which has just dropped. Sawyer talks about an awful lot in his 65-minute deep-dive on character progression, but the line that jumped out at me came in response to a question about how you make sure that late-game characters feel true to their archetypes, without having to rely on toolsets from other classes to feel powerful. His answer: to start thinking about that from the very beginning of building your system. \"You gotta think about it when you're designing the system, and say 'when someone gets a character up to this level, are they going to feel like a chracter is good and awesome, or are they going to feel like this character is boring?'\" An example he gives is the idea of a thief/rogue archetype, who gets to a high level expecting to jump out of the shadows and one-shot everyone with their sneak attacks, only to find that late-game enemies are immune to that; \"it's like, ok, this is not a fun character, how would I have known when I started making the character, especially if I'm not familiar with the system, that this was going to be the outcome?'\" An answer to that, he says, is that especially in pasrty-based RPGs where bases get covered by virtue of a wide variety of characters and abilities, is that \"not everybody needs to be awesome,\" and that you can go too far the other way and \"overtune things.\" But really, the answer is to think long-term, and ask \"when someone gets to high level and they're building a character, are they still going to feel like the core fantasy of this character is there, and that they have a place, and they feel important?\" Pointing to an old tabletop character of his, a D&D 4E Warden that Sawyer played for more than two years, he pointed out that the fantasy of that character was about defense and control. They don't need to be able to hand out huge damage, or fling around fireballs in order \"to feel cool in their role, and distinct.\" Instead, Sawyer says, the player should simply \"feel happy that I made this character and they're enjoyable to play.\" That's a philosophy that I definitely agree with in tabletop, where to some extent, the player is the character, and the roleplaying is as freeform as your imagination in campaigns and arcs that can run for years. In video games, I think it's trickier, as so many players want to optimize, and find the exact correct stats that do mean that every version of their character gets to be awesome all of the time. But I like the friction that Sawyer wants to skirt around. I didn't need much excuse to be excited about his next projects, but I'm looking forward to seeing how these ideas manifest in future games.",
-   "image": "https://cdn.mos.cms.futurecdn.net/KR2oaYquqjPofPDQNw6mwG-1920-80.jpg",
-   "ts": 1796926770.5546482,
-   "msg": 1413
-  },
-  "cda22993d880": {
-   "url": "https://www.gamesradar.com/games/survival-horror/state-of-decay-3-lead-calls-microsoft-split-a-challenge-but-our-friends-who-have-moved-on-helped-get-us-to-the-position-we-are-in/",
-   "source": "GamesRadar",
-   "title": "State of Decay 3 lead calls Microsoft split \"a challenge,\" but credits former devs for the game now",
-   "summary": "The sequel is now managed by Secret Mode",
-   "content": "<p>Anthony is an Irish entertainment and games journalist, now based in Glasgow. He previously served as Senior Anime Writer at Dexerto and News Editor at The Digital Fix, on top of providing work for Variety, IGN, Den of Geek, PC Gamer, and many more. Besides Studio Ghibli, horror movies, and The Muppets, he enjoys action-RPGs, heavy metal, and pro-wrestling. He interviewed Animal once, not that he won’t stop going on about it or anything.</p> You can't keep a good zombie game down, and so it is that State of Decay 3 is shambling forward into early access next year. This installment has survived a publisher change up, after becoming a casualty of Microsoft 's recent changes within Xbox, and though it's been difficult, the team remains undaunted. Brant Fitzgerald, co-creator of the State of Decay series and art director at developer Undead Labs, explains his feelings in a Reddit AMA . \"The loss of so many of our colleagues after the separation from MS was of course a challenge,\" he starts. \"But we never stopped our enthusiasm and belief in this franchise,\" he continues. \"Our friends who have moved on helped get us to the position we are in and those of us who remain have redoubled our efforts to bring this thing across the line, at quality and without sacrificing the soul of the game.\" What he's saying lines up with the first trailer. State of Decay 3 looks like a bigger, better version of what we saw in the second entry, building on the chaotic multiplayer rigamarole that defines these games. For this outing, there's now a shared world players can inhabit, akin to servers in Minecraft or what have you. It's an ambitious way to evolve the concept, and one that truly relies on you knowing who you're playing with. Are they in for the long haul? Can you trust them when things get desperate? Pick your co-habitants wisely. Fitzgerald goes to talk about how Undead Labs has always found making State of Decay to be an uphill battle, and in that sense, not much has changed. \"We've always punched above our weight class with the staff we had, this time we are delivering our most ambitious game yet and at a higher fidelity than ever before,\" he writes. \"I am very proud of the whole team for leaning into the challenges we've seen and still delivering a really fun game.\" We'll be able to see what they've been working on come March 2, 2027. Secret Mode is now the publisher, and it seems like there's plenty of life in this corpse yet, peeling flesh and all. CD Projekt Red embraces AI for efficiency, but The Witcher 4 and Cyberpunk 2 are made \"by people\" for \"everything the player sees and experiences.\"",
-   "image": "https://cdn.mos.cms.futurecdn.net/oKzF4yie3Ee8yrxSTPcjoi-1920-80.jpg",
-   "ts": 1796926772.32846,
-   "msg": 1414
-  },
-  "f10a17b1a902": {
-   "url": "https://www.ign.com/articles/indie-game-sells-a-million-copies-drunken-goddess-reflux",
-   "source": "IGN",
-   "title": "Indie Game Drunken Goddess Reflux Sells 1 Million Copies After Cancelling Demo to Prevent AI Cloning",
-   "summary": "One indie developer might have just found the trick to selling your indie game in a world where copycats are running clips and demos through AI to deconstruct them and rebuild a clone. The influx of AI has made discoverability a nightmare for indie developers, but the threat of having your game copied (sometimes before it even launches) can be devastating.",
-   "content": "One indie developer might have just found the trick to selling your indie game in a world where copycats are running clips and demos through AI to deconstruct them and rebuild a clone. The influx of AI has made discoverability a nightmare for indie developers, but the threat of having your game copied (sometimes before it even launches) can be devastating. In October, the developer behind Russian roulette drinking game Drunken Goddess Reflux cancelled plans to release a demo amid AI copycat concerns. In its place, the development team opted instead for a \"closed play session for a limited number of participants.\" \"We are concerned that, based on the content of the demo, works imitating or replicating this game's presentation and gameplay could be quickly produced using AI or other tools and released ahead of the game's launch,\" the developers said at the time. The gambit seems to have paid off. Not only did announcing the absence of a demo garner a bunch of media coverage, but the launch of the game did really well. It’s already sold 1 million copies. Obviously, it helps that it’s a good game. At the time of writing, Drunken Goddess Reflux has just short of 80,000 concurrent players on Steam. Yesterday it reached a peak of 128,399. The $4.99 price tag and strong word of mouth seems to be carrying it after that initial buzz. Players have given the game an “overwhelmingly positive” rating on Steam after 6,000 reviews. AI firm Anthropic issued an update for Claude that supposedly put a stop to the AI-generated game clones that have filled platforms like Steam, but it’s out there now and there’s likely no going back to the good times. It's a situation that rapidly spun out of control, prompting a response from Valve itself, as it said it would be \"thinking about how to solve this problem.\" The upcoming Steam Next Fest — which highlights upcoming indies, planned for February 2027 — has been cancelled as Valve attempts to figure out how to curate its store amid the deluge of AI-generated games. The industry is struggling to come to grips with generative AI. Some, such as Epic Games' Tim Sweeney, have insisted that Valve should stray from asking developers to disclose games utilizing generative AI materials . Others, including Super Smash Bros. mastermind Masahiro Sakurai, have compared AI-generated games to \"low-quality goods.\"",
-   "image": "https://assets-prd.ignimgs.com/2026/10/17/drunken-goddess-reflux-1792277336624.png",
-   "ts": 1796932142.138463,
-   "msg": 1415
-  },
-  "dc6e6dae9729": {
-   "url": "https://www.ign.com/articles/girls-frontline-2s-biggest-update-tells-a-dramatic-story-of-crisis-and-all-out-war",
-   "source": "IGN",
-   "title": "Girls' Frontline 2's Biggest Update Tells a Dramatic Story of Crisis and All-Out War",
-   "summary": "",
-   "content": "Event narratives in Girls' Frontline 2: Exilium have tended to focus on self-contained episodes or character-centric stories, but for the game's second anniversary, the writing team knew they needed to go big. With the recently released Iliad update, they've done exactly that. It tells an intense, dramatic story depicting all-out war and an unprecedented crisis facing the Commander. The Elmo has been bombed and its defenses breached, and the heroes are surrounded on all sides, and the long-awaited return of the AR Team will be needed to stem the overwhelming tide that faces the Commander and their crew. The military, the Conglomerate, Mangi Security, and even the powerful creature Ateraxis all have their sights set on the heroes. As tensions rise between all these entities, they lead to explosive conflict on a scale that the game hasn't seen before. \"We realized that Girls' Frontline 2: Exilium needed some truly major events to propel the story into a new era,\" the writing team said. \"After all, ever since launch, the in-game timeline has remained in 2074. In the history of the Girls' Frontline IP, 2075 is the year in which many iconic events that would go on to reshape history take place, and this is something many players are already aware of.\" Who Is the Enemy? The world of Girls' Frontline is not a simple tale of good vs. an obvious evil. There are several competing factions with different goals and viewpoints, so conflict is a matter of perspective. That's at the heart of the Iliad update, as the Commander finds themselves trapped between all these competing interests without a clear distinction between friend and foe. Lentine and Mangi Security have been the game's longest-running adversaries, second only to the Varjagers. And the writing team said they view Lentine as a foil for the Commander and a reflection of what they could have become if things had gone differently. \"We wanted to explore through her the struggle of someone who was never chosen by fate: how an ordinary person survives in a chaotic era, carries the people and things they hold dear, overcomes one obstacle after another, and eventually makes it to the other side,\" the writers said. She's never defeated the Commander, but her cautious nature has kept her safe and helped her rise through the ranks. But her luck has to run out eventually. How will she deal with it when she starts losing the people she cares about? Will she discover that her choice won't lead her where she expected? There's rich ground there, and the writing team expressed excitement about exploring more of those possibilities in the future. Ankyrie is a recently introduced antagonist who the writing team indicated will have a bigger part to play going forward, though she won't be replacing Lentine. Though they're both hostile military figures, they are very different characters who fill different roles in the story. \"One thing we can confirm, however, is that [Ankyrie] is far more frightening than Lentine,\" the writers said. \"Her military background and political connections give her the ability to mobilize overwhelming military force. In Iliad, it is in fact Ankyrie who ultimately breaks through the Elmo's defenses and places the Commander and their companions in genuine peril. And both the Jupiter and the land battleships are only a very small fraction of the resources at her personal disposal.\" And while these conflicts with human adversaries are going on, the crew also has to worry about Ateraxis, who longs to reach Nirvana and is the most powerful enemy the Elmo has faced. Her desire for Nirvana is all-encompassing, but she harbors little actual malice toward others. \"We wanted to portray her almost like a natural disaster: unstoppable, but not necessarily impossible to coexist with, or even to tame,\" the writing team said. \"We wanted to give her some of the qualities we might associate with a higher being: detached from worldly concerns, guided by her own whims, and unconstrained by",
-   "image": "https://assets-prd.ignimgs.com/2026/12/09/hero-image-1796848452909.jpg",
-   "ts": 1796932143.6736956,
-   "msg": 1416
-  },
-  "b2164011ee9d": {
-   "url": "https://www.pcgamer.com/games/rpg/path-of-exile-2-launch-times/",
-   "source": "PC Gamer",
-   "title": "Here's the Path of Exile 2 release time for your region",
-   "summary": "The jam-packed free-to-play action RPG is finally leaving early access.",
-   "content": "null Path of Exile 2 's release is almost here, finally unleashing one of the biggest free-to-play action RPGs around from its early access chains. It'll also kick off a new league with massive, RTS-inspired battles. Path of Exile 2 releases on December 11 or 12, depending on where you're located, but the servers will go live at the same time around the globe. Here's when you can play: West Coast US : 11 am PST (December 11) East Coast US : 2 pm EST (December 11) UK : 7 pm GMT (December 11) Europe : 8 pm CET (December 11) Australia : 6 am AEDT (December 12) New Zealand : 8 am NZDT (December 12) A preload will only be available for players who use the standalone PC client. Steam players will be able to download it as soon as the servers go live, and it will be around 150GB in size. 2026 games : All the upcoming games Best PC games : Our all-time favorites Free PC games : Freebie fest Best FPS games : Finest gunplay Best RPGs : Grand adventures Best co-op games : Better together",
-   "image": "https://cdn.mos.cms.futurecdn.net/AVWseYC6jQYiP9LmZCuk6e-1920-80.jpg",
-   "ts": 1796932145.2003896,
-   "msg": 1417
-  },
-  "b0515f715a5a": {
-   "url": "https://www.polygon.com/gta-6-chapter-3-2-im-not-leaving-trend-tiktok-reddit-gameplay-changes/",
-   "source": "Polygon",
-   "title": "GTA 6's Best Chapter Is the One Players Don’t Want to Finish",
-   "summary": "PS5 stats, alongside viral TikTok and Reddit posts show GTA 6 fans are refusing to leave a specific part of Rockstar's open-world game",
-   "content": "Life is sweet at the start of Grand Theft Auto 6 . Protagonists Jason and Lucia have a large house with a deck, a private dock, new furniture, and a growing savings account. Then, in chapter two, everything changes. By the time chapter three rolls around, many fans have been left traumatized — and now they don't want to leave Jason and Lucia's second shot at paradise.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/jason_lucia_lock_and_load_landscape-1.jpg",
-   "ts": 1796932146.7636547,
-   "msg": 1418
-  },
-  "7f95605e3fbe": {
-   "url": "https://insider-gaming.com/100-thieves-enters-competitive-tcgs-riftbound/",
-   "source": "Insider Gaming",
-   "title": "100 Thieves Enters Riftbound As First Step into Competitive TCGs",
-   "summary": "100 Thieves has moved into competitive trading card games by signing a team in League of Legends-based TCG, Riftbound The post 100 Thieves Enters Riftbound As First Step into Competitive TCGs appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1796932148.4966683,
-   "msg": 1419
-  },
-  "d7dbf0ccfbf0": {
-   "url": "https://www.gematsu.com/2026/12/bioshock-the-collection-legacy-edition-updates-now-available",
-   "source": "Gematsu",
-   "title": "BioShock: The Collection ‘Legacy Edition’ updates now available",
-   "summary": "Publisher 2K has released a free “Legacy Edition” update for BioShock: The Collection, renaming it …",
-   "content": "Publisher 2K has released a free “Legacy Edition” update for BioShock: The Collection, renaming it … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/BioShock-Legacy-Collection_12-10-26.jpg",
-   "ts": 1796932150.012858,
-   "msg": 1420
-  },
   "0dc646634b6b": {
    "url": "https://www.ign.com/articles/humble-bundle-award-nomination-bundle-2026",
    "source": "IGN",
@@ -12644,16 +12577,106 @@
    "ts": 1797311407.192289,
    "msg": 1725
   },
-  "985d18d4bedb": {
-   "url": "https://www.eurogamer.net/geralt-of-rivia-the-witcher-4-not-playable",
+  "2ea170b429a0": {
+   "url": "https://www.videogameschronicle.com/news/as-power-rangers-battle-for-the-grid-prepares-to-be-delisted-its-studio-is-closing-down/",
+   "source": "VGC",
+   "title": "As Power Rangers: Battle for the Grid prepares to be delisted, its studio is closing down",
+   "summary": "\"After 15 years, nWay is closing its doors\", CEO announces",
+   "content": "After 15 years, nWay is closing its doors\" Source",
+   "image": "https://www.videogameschronicle.com/files/2026/12/power-ranges-battle-for-the-grid.jpg",
+   "ts": 1797336102.2268922,
+   "msg": 1734
+  },
+  "0a96d234abed": {
+   "url": "https://www.gematsu.com/2026/12/nippon-ichi-software-untitled-lite-set-for-december-17",
+   "source": "Gematsu",
+   "title": "Nippon Ichi Software UNTITLED// Lite set for December 17",
+   "summary": "Nippon Ichi Software will host the “Nippon Ichi Software UNTITLED// Lite” broadcast on December 17 …",
+   "content": "Nippon Ichi Software will host the “Nippon Ichi Software UNTITLED// Lite” broadcast on December 17 … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/NIS-Untitled-Lite-Ann_12-15-26.jpg",
+   "ts": 1797336103.884349,
+   "msg": 1735
+  },
+  "b1e34a90adca": {
+   "url": "https://www.eurogamer.net/final-fantasy-7-revelation-specs-250gb-or-more-ssd-gta-6",
    "source": "Eurogamer",
-   "title": "Geralt may be back in The Witcher 4, but that doesn't mean you're going to be able to play as him",
-   "summary": "The Witcher 4 is very much Ciri's game, and the start of a new Ciri-led trilogy. While Geralt of Rivia - the protagonist of all other games in the series - does return, we won't actually be able to control him in the game. Read more",
+   "title": "Final Fantasy 7 Revelation specs reveal the game needs \"250GB or more\" SSD space, 40GB more than even GTA 6",
+   "summary": "We're closing in on the release date of the final part of the Final Fantasy 7 Remake series, with Final Fantasy 7 Revelation due to launch 8th April, 2027 for Xbox Series X/S, PlayStation 5, PC, and Nintendo Switch 2 . And - after director Naoki Hamaguchi hinted that the game might need roughly 200GB on your SSD - the final specs have been released. And, like a meteor making contact with the earth, the damage is worse than I could have imagined. Read more",
    "content": "",
-   "image": "https://assetsio.gnwcdn.com/geralt-ciri.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "ts": 1797330550.3259447,
-   "msg": 1726
+   "image": "https://assetsio.gnwcdn.com/cloud-storage.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "ts": 1797336105.5710776,
+   "msg": 1736
+  },
+  "92c4b1c55a68": {
+   "url": "https://www.pcgamer.com/games/survival-crafting/palworld-1-1-brings-better-base-management-and-lets-you-recruit-every-tower-boss-as-a-companion-weve-focused-on-adding-things-youve-been-asking-us-for/",
+   "source": "PC Gamer",
+   "title": "Palworld 1.1 brings better base management and lets you recruit every Tower Boss as a companion: 'We've focused on adding things you've been asking us for'",
+   "summary": "\"We wanted these changes to make Palworld better to play now and give us a stronger foundation for what comes next.\"",
+   "content": "<p>Rick has been fascinated by PC gaming since he was seven years old, when he used to sneak into his dad's home office for covert sessions of Doom. He grew up on a diet of similarly unsuitable games, with favourites including Quake, Thief, Half-Life and Deus Ex. Between 2013 and 2022, Rick was games editor of Custom PC magazine and associated website <a href=\"http://bit-tech.net/\" target=\"_blank\">bit-tech.net</a>. But he's always kept one foot in freelance games journalism, writing for publications like Edge, Eurogamer, the Guardian and, naturally, PC Gamer. While he'll play anything that can be controlled with a keyboard and mouse, he has a particular passion for first-person shooters and immersive sims.</p> Palworld 's first major update since 1.0 has arrived. Developer Pocketpair warned in August that it wouldn't spend a year making a 'massive update' following the creature collect-a-thon's departure from Early Access, and true to that, patch 1.1 isn't as beefy as the game's final alpha update. That said, I think Pocketpair might have undersold the update slightly, as there are some notable changes here. Foremost among these is the ability to recruit all the 'tower bosses' you fight during your adventure as companions. As of 1.1, defeating any tower boss will unlock a chain of side-missions that will explore that boss' backstory and ultimately let them fight alongside you. What's more, once you arrive at the world tree (the location for Palworld's endgame), an additional set of missions will lead to even more powerful versions of these former foes becoming available. On the subject of bosses, 1.1 also adds 'extreme' difficulty to two of Palworld's most dramatic encounters, namely the ocean king Panthalus and the climactic world tree boss. You won't be able to dive into extreme difficulty right away—there are certain conditions that must be met beforehand. But it's there for players who've mastered all the challenges Palworld has to offer. (Image credit: Pocketpair) Other newly added stuff includes extra skins for your pals, plus some new furniture to decorate your base with. For the most part, though, the remaining changes focus on improving existing features. Pocketpair has attempted to streamline base management with the addition of a production queue, item filters for storage chests, and the ability to register and switch between 'base pals' (the pals that help run your base) all at once. Training pals should also take fewer clicks thanks to some UI refinement, while certain traversal mechanics like swimming and flying are now less draining on your energy and stamina. One thing that hasn't been added to this update is a level cap increase. Pocketpair addresses this specifically, saying it wanted to focus on \"adding things you've been asking us for and improving some of the things you do every day in Palworld.\" Apparently, the intent with 1.1 is \"to make Palworld better to play now and give us a strong foundation for what comes next.\" As for what is coming next, Pocketpair doesn't specify. But the phrasing here suggests that the next update will be more substantial than this one. In the meantime, Palword is currently on a 30% discount on Steam, bringing the price down to $21 (£17.50) . So if you haven't checked Palworld out yet and were planning to spend the holidays making some new virtual friends, now might be the time to pick it up. 2026 games : All the upcoming games Best PC games : Our all-time favorites Free PC games : Freebie fest Best FPS games : Finest gunplay Best RPGs : Grand adventures Best co-op games : Better together",
+   "image": "https://cdn.mos.cms.futurecdn.net/24r4BTYCLdGxDczr9WaHk7-1920-80.png",
+   "ts": 1797336109.1987605,
+   "msg": 1737
+  },
+  "89bc1b2b18a3": {
+   "url": "https://insider-gaming.com/twisted-minds-pgc-2026-winners-interview/",
+   "source": "Insider Gaming",
+   "title": "“xmpl is the GOAT” – Twisted Minds on their PUBG Global Championship 2026 Victory",
+   "summary": "Insider Gaming spoke to Twisted Minds' PUBG IGL BatulinS and Coach TheTab after their historic PGC victory in Istanbul. The post “xmpl is the GOAT” – Twisted Minds on their PUBG Global Championship 2026 Victory appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1797336111.022998,
+   "msg": 1738
+  },
+  "6fe8365b3cf8": {
+   "url": "https://www.eurogamer.net/star-wars-knights-of-the-old-republic-remake-no-ai",
+   "source": "Eurogamer",
+   "title": "Star Wars: Knights of The Old Republic Remake does not use AI, \"only humans,\" says developer",
+   "summary": "Developers of the upcoming Star Wars: Knights of The Old Republic Remake have said they're not using generative-AI in making the game, which includes art and asset-creation, and even extends to code. Read more",
+   "content": "",
+   "image": "https://assetsio.gnwcdn.com/kotor-remake-hk-47-screen-1.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "ts": 1797336133.1904502,
+   "msg": 1739
+  },
+  "1176de7836fe": {
+   "url": "https://www.pcgamer.com/games/world-of-warcraft/after-a-chain-of-bug-ridden-patches-wowll-be-slowing-down-its-breakneck-pace-quantity-and-frequency-of-updates-dont-mean-much-if-quality-suffers/",
+   "source": "PC Gamer",
+   "title": "After a chain of bug-ridden patches, WoW'll be slowing down its breakneck pace: 'quantity and frequency of updates don't mean much if quality suffers'",
+   "summary": "Patch 12.2 is getting delayed, and further patches might take more time, too.",
+   "content": "<p><br></p> Best MMOs : Most massive Best strategy games : Number crunching Best open world games : Unlimited exploration Best survival games : Live craft love Best horror games : Fight or flight",
+   "image": "https://cdn.mos.cms.futurecdn.net/irLNNbGC9mEpQToqm3vq8T-1920-80.png",
+   "ts": 1797336134.860493,
+   "msg": 1740
+  },
+  "112f794bb462": {
+   "url": "https://www.gamesradar.com/games/xbox-app-now-opens-in-under-2-seconds-on-pc-and-uses-70-percent-less-memory-leaving-both-epic-launcher-and-steam-in-the-dust/",
+   "source": "GamesRadar",
+   "title": "Xbox app opens in under 2 seconds on PC and uses 70% less memory, leaving Epic and Steam in dust",
+   "summary": "Xbox CEO Asha Sharma says \"a small team rewrote it in Rust\"",
+   "content": "<p><br></p> The race to make the quickest PC game launcher and storefront isn't over yet, it seems, with Xbox CEO Asha Sharma now unveiling an app that opens in just over a second. Yes, you read that right. Sharma reveals as much in a new post on Twitter , explaining that the revamped Xbox app for PC – one that the public can now openly test – isn't just speedier. It's more efficient all around. \"Two weeks after making the Xbox PC app 60% faster,\" she writes, \"a small team rewrote it in Rust. It now boots in under two seconds and uses 70% less memory. We're still testing it, but you can try a build in Xbox Labs here.\" She then links to the most up-to-date build over on Xbox Labs , which comes with a similar description: \"Rewritten in Rust and available for Xbox Insiders to try today. Up to 60% faster to load and up to 70% less memory.\" It seems the company isn't done optimizing its PC app, either. Further down, Xbox notes, \"We're still iterating to see how much further we can push performance, so stay tuned for future updates during the preview.\" Two weeks after making the XBOX PC app 60% faster, a small team rewrote it in Rust. It now boots in under two seconds and uses 70% less memory. We're still testing it, but you can try a build in XBOX LABS here: https://t.co/0CNp7S83OX https://t.co/I8V0XdtPsB December 14, 2026 It appears that its claims are backed by evidence, too. Back on Sharma's post, folks testing the new Xbox PC app build are reporting that it is indeed much faster than before. As one reply reads, \"Nah, that's insane! It's ridiculously fast.\" Another so eloquently exclaims, \"Holy fuck that's fast!\" They include video proof of the app's speed – and, yeah, it's honestly wild. Others aren't so sure Sharma's \"small team\" coded it without the help of AI, though. Some presume Xbox vibecoded it – in other words, used generative AI to assist with coding – but, as of now, there's no further evidence to support these claims. Regardless, however, one thing is for certain… the new Xbox PC app is quick. So quick, in fact, it overtakes Epic's own launcher (which was actually \"vibe coded\" ) as well as Steam's speedy storefront by a good few seconds. It only takes around 1.7 seconds to fully open, after all. That's a mind-boggling figure, considering how janky game stores can be – and it may even drop lower, should Xbox hold to its promise of pushing it \"further.\" Need something to wishlist on your improved Xbox app (or anywhere else, for that matter)? Browse through our roundup of the most exciting new games underway.",
+   "image": "https://cdn.mos.cms.futurecdn.net/EaWCoiqfSPnESFFAHLUfr9-1920-80.jpg",
+   "ts": 1797336136.5038137,
+   "msg": 1741
+  },
+  "5f665b1d8604": {
+   "url": "https://www.gamesradar.com/games/strategy/after-baldurs-gate-3-and-clair-obscur-spiked-rpg-interest-heroes-of-might-and-magic-olden-era-lead-thinks-the-same-thing-is-happening-with-strategy-games-the-cycle-begins-anew/",
+   "source": "GamesRadar",
+   "title": "Like BG3 revived RPGs, Heroes of Might & Magic: Olden Era dev says \"the cycle begins anew\" with TBS",
+   "summary": "\"We also believe it's a matter of quality,\" says Unfrozen CEO Denis Fedorov",
+   "content": "<p>Jasmine is a Senior Staff Writer at GamesRadar+. Raised in Hong Kong and having graduated with an English Literature degree from Queen Mary, University of London, she started her games journalism career as a freelancer with TheGamer and Tech Radar Gaming before joining GamesRadar+ full-time in 2023. (You might also have seen a few of her shorter reviews printed in SFX Magazine!)</p><p>As part of the Features team, her duties include attending game previews and key international conferences such as Gamescom and Digital Dragons in between regular interviews, opinion pieces, and the occasional news or guides stint. In her spare time, you'll likely find Jasmine thinking/talking about Resident Evil, purchasing another book she's unlikely to read, or complaining about the weather.</p> Heroes of Might and Magic: Olden Era is \"surpassing all our expectations,\" says studio CEO Denis Fedorov, and it's all part of a unique phenomenon – one we last saw with Baldur's Gate 3 and Clair Obscur: Expedition 33 . When asked about the surging interest seen in strategy RPGs this year, Fedorov tells GamesRadar+ in an exclusive interview that \"it's a matter of cycles. \"Turn-based strategies and RPGs were incredibly popular back when we were kids in the '90s. Then after that it was RTS and shooters taking the reins, followed by MOBAs and roguelikes dominating the gaming world for a good couple of years. Now the cycle begins anew as RPGs and TBSes are in good graces again.\" But that doesn't mean every strategy-RPG under the sun is going to make the cut. \"It's a matter of quality,\" says Fedorov. \"As fewer games within the genre are made and the overall playerbase grows smaller, various developer studios have to make sure that their game can truly shine even among those not familiar with the genre. We've seen that happen with titles like Baldur's Gate 3 and Expedition 33, and we witnessed this phenomenon ourselves with Olden Era's Early Access release surpassing all of our expectations.\" 2026 has been an exciting time to be a Heroes fan. I'd been following Olden Era since its 2024 reveal, sunk hours into its smash-hit Steam demo , and went on to play a a hefty chunk more now that the game has launched into Early Access. With a Heroes of Might and Magic 3 remake also in the works, it really does seem like the franchise is having a very special moment – and long may it continue in 2027. Heroes of Might and Magic: Olden Era \"broke even on development costs in just one day\" as it launches to 90% positive Steam reviews and 250,000 sales",
+   "image": "https://cdn.mos.cms.futurecdn.net/jVY8gq9xdwqUxJgD7bHyE4-1920-80.jpg",
+   "ts": 1797336138.43476,
+   "msg": 1742
+  },
+  "cab6547ac149": {
+   "url": "https://www.polygon.com/ace-attorney-trilogy-next-chapter/",
+   "source": "Polygon",
+   "title": "The Game Awards’ Biggest Reveal Makes Its Original Trilogy Under $10",
+   "summary": "If you're curious why Ace Attorney: Next Chapter was such a huge reveal at The Game Awards, check out the games that started it all",
+   "content": "Every year at The Game Awards , host Geoff Keighley reveals one last trailer just before handing out the trophy for Game of the Year. Since 2014, an eclectic mix of games has snagged that coveted final spot, from Final Fantasy 16 to Highguard . This year's final game reveal was something nobody saw coming: Ace Attorney: Next Chapter , the seventh mainline installment of Capcom's visual-novel adventure series.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/capcom-characters-key-art.png",
+   "ts": 1797336140.1051877,
+   "msg": 1743
   }
  },
- "updated_at": "2026-12-15T10:33:06Z"
+ "updated_at": "2026-12-15T12:06:16Z"
 }
