@@ -1,16 +1,6 @@
 {
  "telegram_offset": 990434166,
  "seen": {
-  "aaf48cc23f67": 1796161027.8634353,
-  "a1b319195c0e": 1796161201.7405663,
-  "817eab443dae": 1796161203.3933165,
-  "e27f56cc2dcc": 1796161203.3933883,
-  "d0bd0ac063c5": 1796161204.9821172,
-  "a789a8665301": 1796161206.6750102,
-  "09265a0fbad7": 1796161208.2228339,
-  "ae55ad581ab4": 1796161209.7995234,
-  "6a296db24876": 1796161211.3601923,
-  "c1e873caa886": 1796161344.3149111,
   "e4c87f536706": 1796167232.6944177,
   "4e0f96e49cef": 1796167262.2498493,
   "753c2828d0c5": 1796167263.9949024,
@@ -2085,81 +2075,15 @@
   "65154fa13bff": 1797368315.6823854,
   "2bd1fdc84e3b": 1797368317.6558783,
   "70edc2f5c7a5": 1797368317.6559768,
-  "9f1dfc47b1d9": 1797368319.4747915
+  "9f1dfc47b1d9": 1797368319.4747915,
+  "3d3e28a319a2": 1797371963.3047495,
+  "42cd673add1e": 1797371963.3047495,
+  "9e628daa2294": 1797371963.3047495,
+  "b370acff2200": 1797371970.7320926,
+  "7540c9e92beb": 1797371972.9105294,
+  "3fc6c5d7cf1d": 1797371974.4365313
  },
  "sent": [
-  {
-   "id": "a1b319195c0e",
-   "ts": 1796161202.1931908,
-   "source": "IGN",
-   "title": "There Is No GTA 6 Graphics Downgrade, Tech Experts Say — It's Just Cloudy",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 graphics downgrade claims debunked",
-   "msg": 848
-  },
-  {
-   "id": "e27f56cc2dcc",
-   "ts": 1796161203.781996,
-   "source": "IGN",
-   "title": "GTA 6 Streaming on Steam Deck: Better Than It Has Any Right to Be",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 steam deck streaming performance review",
-   "msg": 849
-  },
-  {
-   "id": "d0bd0ac063c5",
-   "ts": 1796161205.4748795,
-   "source": "IGN",
-   "title": "There Might Be Hope for Arkane's Blade After All, as Xbox Nears Deal",
-   "game": "Marvel's Blade",
-   "event": "marvels blade project safe as xbox nears deal",
-   "msg": 850
-  },
-  {
-   "id": "a789a8665301",
-   "ts": 1796161207.0227375,
-   "source": "Polygon",
-   "title": "Fortnite 'Out of Time' Chapter Finale event start time in your time zone",
-   "game": "Fortnite",
-   "event": "fortnite out of time chapter finale event schedule",
-   "msg": 851
-  },
-  {
-   "id": "09265a0fbad7",
-   "ts": 1796161208.5993853,
-   "source": "Polygon",
-   "title": "Stardew Valley Creator Officially Teases Something Big for Long-awaited Update",
-   "game": "Stardew Valley",
-   "event": "stardew valley 1.7 update teased by creator",
-   "msg": 852
-  },
-  {
-   "id": "ae55ad581ab4",
-   "ts": 1796161210.1600835,
-   "source": "IGN",
-   "title": "Kirby and the World Beyond Is Up for Preorder – but Physical Copies Are Game-Key Cards",
-   "game": "Kirby and the World Beyond",
-   "event": "kirby and the world beyond preorders open with key cards",
-   "msg": 853
-  },
-  {
-   "id": "6a296db24876",
-   "ts": 1796161211.7280152,
-   "source": "Polygon",
-   "title": "Marathon’s Massive Symbiosis Update Is Only the Start, Bungie Teases",
-   "game": "Marathon",
-   "event": "marathon symbiosis update announced by bungie",
-   "msg": 854
-  },
-  {
-   "id": "c1e873caa886",
-   "ts": 1796161344.6532505,
-   "source": "Polygon",
-   "title": "GTA 6 Player Has Already Finished the World's First Nonlethal Run",
-   "game": "Grand Theft Auto 6",
-   "event": "gta 6 first nonlethal run completed",
-   "msg": 855
-  },
   {
    "id": "4e0f96e49cef",
    "ts": 1796167262.7946596,
@@ -9926,29 +9850,27 @@
    "game": "The Witcher 4",
    "event": "the witcher 4 developers discuss geralt and ciri roles",
    "msg": 1793
+  },
+  {
+   "id": "b370acff2200",
+   "ts": 1797371971.7104263,
+   "source": "Insider Gaming",
+   "title": "Watch Dogs: Legion is Set to Return with a Director’s Cut Including New Content",
+   "game": "Watch Dogs: Legion",
+   "event": "watch dogs legion directors cut announced",
+   "msg": 1794
+  },
+  {
+   "id": "7540c9e92beb",
+   "ts": 1797371973.23639,
+   "source": "Polygon",
+   "title": "Professor Layton and the New World of Steam Review: A Baffling, Illogical Mess",
+   "game": "Professor Layton and the New World of Steam",
+   "event": "professor layton new world of steam review",
+   "msg": 1795
   }
  ],
  "pending": {
-  "0145fdec8a53": {
-   "url": "https://www.eurogamer.net/bioware-closure-mass-effect-cancellation-exodus-archetype",
-   "source": "Eurogamer",
-   "title": "Former BioWare devs say studio's closure and cancellation of Mass Effect 5 was \"sad\", but creates a \"void\" for their game Exodus to fill",
-   "summary": "The closure of BioWare and cancellation of Mass Effect 5 is bittersweet for the makers of Exodus, the developers leading the project have told me. On the one hand, they say they're sad about the outcome because they worked at BioWare for many years and it influenced both them and the game they're making. But on the other hand, they say there is undeniably now an opportunity, a void to fill. Read more",
-   "content": "",
-   "image": "https://assetsio.gnwcdn.com/exodus-bioware-mass-effect.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "ts": 1796981369.1989098,
-   "msg": 1471
-  },
-  "0e733426fa4f": {
-   "url": "https://insider-gaming.com/cat-shelters-built-for-pubg-united-2026/",
-   "source": "Insider Gaming",
-   "title": "400 Cat Shelters Built to Celebrate PUBG United 2026",
-   "summary": "Istanbul's street cats will benefit from 400 cat shelters built to celebrate the PUBG United 2026 event from December 11-13. The post 400 Cat Shelters Built to Celebrate PUBG United 2026 appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1796981371.4435694,
-   "msg": 1472
-  },
   "5a13de85564d": {
    "url": "https://www.eurogamer.net/duskbloods-limited-edition-switch-2",
    "source": "Eurogamer",
@@ -12928,7 +12850,27 @@
    "image": "https://cdn.mos.cms.futurecdn.net/fUjhXtgeCSYE7Trfex3aDN-1920-80.jpg",
    "ts": 1797368318.2746916,
    "msg": 1793
+  },
+  "b370acff2200": {
+   "url": "https://insider-gaming.com/watch-dogs-legion-is-set-to-return-with-a-directors-cut-including-new-content/",
+   "source": "Insider Gaming",
+   "title": "Watch Dogs: Legion is Set to Return with a Director’s Cut Including New Content",
+   "summary": "Watch Dogs is coming back with an updated version of Legion. The post Watch Dogs: Legion is Set to Return with a Director’s Cut Including New Content appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1797371971.7104316,
+   "msg": 1794
+  },
+  "7540c9e92beb": {
+   "url": "https://www.polygon.com/professor-layton-and-the-new-world-of-steam-review/",
+   "source": "Polygon",
+   "title": "Professor Layton and the New World of Steam Review: A Baffling, Illogical Mess",
+   "summary": "Professor Layton and the New World of Steam delivers reliably fun puzzles, but its confounding story is hard to ignore.",
+   "content": "Like a lot of the series’ trick questions, Layton’s latest journey, this time to a steam-powered city populated by humans and robot helpers alike, looks pretty straightforward at first glance. It’s another point-and-click mystery game that will have you solving micro puzzles while investigating a larger mystery. The aesthetic is warm, the music is whimsical, and the riddles are occasionally clever enough to warrant a genuine aha. Elementary, right? But unravel its story, one custom-made for an era of tech apologia, and you’ll find a faulty logic puzzle that falls apart under even the slightest bit of scrutiny.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/professor-layton-and-the-new-world-of-steam.webp",
+   "ts": 1797371973.236394,
+   "msg": 1795
   }
  },
- "updated_at": "2026-12-15T21:02:34Z"
+ "updated_at": "2026-12-15T22:03:28Z"
 }
