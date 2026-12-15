@@ -1,8 +1,6 @@
 {
  "telegram_offset": 990434165,
  "seen": {
-  "c3bb14c73da5": 1796117604.9434197,
-  "d2f81d068478": 1796117604.9434536,
   "230bc13813a3": 1796125726.3540342,
   "fc8d346c6b2a": 1796125726.3540342,
   "ecf697970cc7": 1796125726.3540342,
@@ -2033,18 +2031,13 @@
   "fc601b976b3f": 1797298969.5400379,
   "584653e4547d": 1797304983.7531216,
   "034619525d03": 1797311405.2405126,
-  "45d2c63bb4be": 1797311406.8247662
+  "45d2c63bb4be": 1797311406.8247662,
+  "25f5360f6db0": 1797330432.1264446,
+  "189f90a89dc1": 1797330432.1264446,
+  "985d18d4bedb": 1797330549.9610531,
+  "dfc93d112f8b": 1797330551.5260618
  },
  "sent": [
-  {
-   "id": "d2f81d068478",
-   "ts": 1796117605.3596942,
-   "source": "Eurogamer",
-   "title": "Valve cancels February 2027 Steam Next Fest because it can't handle the number of game and demo submissions, but stops short of mentioning AI slop",
-   "game": "Steam",
-   "event": "valve cancels february 2027 steam next fest",
-   "msg": 812
-  },
   {
    "id": "bc6ff9912709",
    "ts": 1796125854.6729636,
@@ -9649,19 +9642,18 @@
    "game": "Medabots Classics Plus",
    "event": "medabots classics plus released on pc in japan",
    "msg": 1725
+  },
+  {
+   "id": "985d18d4bedb",
+   "ts": 1797330550.3259382,
+   "source": "Eurogamer",
+   "title": "Geralt may be back in The Witcher 4, but that doesn't mean you're going to be able to play as him",
+   "game": "The Witcher 4",
+   "event": "witcher 4 geralt return not playable",
+   "msg": 1726
   }
  ],
  "pending": {
-  "3e87ee6204e5": {
-   "url": "https://www.polygon.com/video/liam-mcintyre-on-doing-what-in-mocap/",
-   "source": "Polygon",
-   "title": "Liam McIntyre on doing WHAT in mocap?!",
-   "summary": "How DOES Wolverine kiss in mocap? Voice actor Liam McIntyre gave Polygon the rundown ahead of The Game Awards 2026.",
-   "content": "How DOES Wolverine kiss in mocap? Voice actor Liam McIntyre gave Polygon the rundown ahead of The Game Awards 2026.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/liam-mcintyre-on-doing-what-in-mocap.png",
-   "ts": 1796926624.8000877,
-   "msg": 1411
-  },
   "a38bcf2cab1e": {
    "url": "https://insider-gaming.com/head-of-lol-esports-denies-plans-to-merge-lcs-cblol/",
    "source": "Insider Gaming",
@@ -12651,7 +12643,17 @@
    "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Medabots-Classics-PC_12-14-26.jpg",
    "ts": 1797311407.192289,
    "msg": 1725
+  },
+  "985d18d4bedb": {
+   "url": "https://www.eurogamer.net/geralt-of-rivia-the-witcher-4-not-playable",
+   "source": "Eurogamer",
+   "title": "Geralt may be back in The Witcher 4, but that doesn't mean you're going to be able to play as him",
+   "summary": "The Witcher 4 is very much Ciri's game, and the start of a new Ciri-led trilogy. While Geralt of Rivia - the protagonist of all other games in the series - does return, we won't actually be able to control him in the game. Read more",
+   "content": "",
+   "image": "https://assetsio.gnwcdn.com/geralt-ciri.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "ts": 1797330550.3259447,
+   "msg": 1726
   }
  },
- "updated_at": "2026-12-15T08:53:32Z"
+ "updated_at": "2026-12-15T10:33:06Z"
 }
