@@ -1,39 +1,6 @@
 {
  "telegram_offset": 990434166,
  "seen": {
-  "1673a67d5754": 1796132555.1314075,
-  "d0a6b2028117": 1796132555.1314075,
-  "f7c1d398f872": 1796132555.1314075,
-  "644c94795c8e": 1796132555.1314075,
-  "7ffc0e977b3b": 1796132555.1314075,
-  "63fbc2b4f33f": 1796132555.1314075,
-  "5612954f09f3": 1796132555.1314075,
-  "a7e51fdf9daf": 1796132555.1314075,
-  "b2b133067b53": 1796132555.1314075,
-  "21787912b2a3": 1796132555.1314075,
-  "c5fcc347056d": 1796132555.1314075,
-  "2eaf5f3a198f": 1796132555.1314075,
-  "c71b2c46e42d": 1796132555.1314075,
-  "98267212fa2f": 1796132555.1314075,
-  "d0429893f261": 1796132555.1314075,
-  "55a7d64b3cc8": 1796132555.1314075,
-  "f6ff0b19bc7f": 1796132555.1314075,
-  "c61feeb95321": 1796132555.1314075,
-  "02f84f45d126": 1796132555.1314075,
-  "f771ca491759": 1796132555.1314075,
-  "b2d67581c92e": 1796132555.1314075,
-  "47068338e835": 1796132651.2428663,
-  "3758018482ce": 1796132652.9659274,
-  "e1b38175263f": 1796132654.6573176,
-  "cebe911e4b23": 1796132654.6574204,
-  "fb0d1a2725eb": 1796132656.2930593,
-  "8ce84ec7df2f": 1796132657.9274492,
-  "5446c8810f5c": 1796132659.5590434,
-  "10b5c9e3ade4": 1796132661.2182672,
-  "4062b28048fc": 1796132720.7172549,
-  "4fac91474722": 1796132722.4355326,
-  "9b3bd781a98d": 1796132724.1714196,
-  "abf09f37aa3b": 1796132725.8497877,
   "97bd46d3ad65": 1796140524.92088,
   "c0762d81d308": 1796140524.92088,
   "db0b978923c6": 1796140524.92088,
@@ -2040,108 +2007,29 @@
   "564f8d388a0d": 1797336136.0606577,
   "112f794bb462": 1797336136.060665,
   "5f665b1d8604": 1797336137.7039268,
-  "cab6547ac149": 1797336139.6348765
+  "cab6547ac149": 1797336139.6348765,
+  "fc0a7ce9d250": 1797342129.1456964,
+  "f96ebf475cb6": 1797342129.1456964,
+  "b19ddf0ad806": 1797342129.1456964,
+  "86210b855b21": 1797342129.1456964,
+  "2d73a8572152": 1797342139.6007922,
+  "578d449a9340": 1797342141.1480532,
+  "54e4b735fdd7": 1797342142.7037172,
+  "eaad144b2ada": 1797342144.2778745,
+  "80cdb9e65412": 1797342145.8471482,
+  "1a6b3d1d06fd": 1797342145.8472621,
+  "d7f846b13a75": 1797342147.4983232,
+  "3ec66eee227e": 1797342147.4984016,
+  "1b9aed04f757": 1797342181.0307033,
+  "e1ea3ac2938f": 1797342182.583421,
+  "c96d9751f6f8": 1797342184.140246,
+  "f294dfdf948c": 1797342185.6893198,
+  "11aee0b49046": 1797342185.6894157,
+  "3d878a68e473": 1797342187.243907,
+  "ef01b6ab10f9": 1797342187.2439957,
+  "05cf34c51c35": 1797342187.2440042
  },
  "sent": [
-  {
-   "id": "47068338e835",
-   "ts": 1796132651.7658076,
-   "source": "Gematsu",
-   "title": "Railborn launches in Early Access in spring 2027",
-   "game": "Railborn",
-   "event": "railborn early access release date spring 2027",
-   "msg": 821
-  },
-  {
-   "id": "3758018482ce",
-   "ts": 1796132653.4572027,
-   "source": "Gematsu",
-   "title": "Jubutsu Chan: Cursed Desktop Pets announced for PC",
-   "game": "Jubutsu Chan: Cursed Desktop Pets",
-   "event": "jubutsu chan cursed desktop pets announced for pc",
-   "msg": 822
-  },
-  {
-   "id": "cebe911e4b23",
-   "ts": 1796132655.0929399,
-   "source": "Gematsu",
-   "title": "MoonHack launches in summer 2027",
-   "game": "MoonHack",
-   "event": "moonhack launches in summer 2027 for pc",
-   "msg": 823
-  },
-  {
-   "id": "fb0d1a2725eb",
-   "ts": 1796132656.7273333,
-   "source": "Gematsu",
-   "title": "Little Cheese Works launches in 2027",
-   "game": "Little Cheese Works",
-   "event": "little cheese works launches in 2027 for pc",
-   "msg": 824
-  },
-  {
-   "id": "8ce84ec7df2f",
-   "ts": 1796132658.358922,
-   "source": "Gematsu",
-   "title": "Bloodbreaker: Labyrinth of the Witch launches in July 2027 for PS5, Xbox Series, Switch 2, Switch, and PC",
-   "game": "Bloodbreaker: Labyrinth of the Witch",
-   "event": "bloodbreaker labyrinth of the witch launches july 2027",
-   "msg": 825
-  },
-  {
-   "id": "5446c8810f5c",
-   "ts": 1796132660.018156,
-   "source": "Gematsu",
-   "title": "Ironwing Valiant: Record of Astera public playtest updated with new mechs, arena fights, more",
-   "game": "Ironwing Valiant: Record of Astera",
-   "event": "ironwing valiant record of astera public playtest updated",
-   "msg": 826
-  },
-  {
-   "id": "10b5c9e3ade4",
-   "ts": 1796132661.6728423,
-   "source": "Gematsu",
-   "title": "Dressmaker free update launches December 5",
-   "game": "Dressmaker",
-   "event": "dressmaker free update launches december 5",
-   "msg": 827
-  },
-  {
-   "id": "4062b28048fc",
-   "ts": 1796132721.235424,
-   "source": "Gematsu",
-   "title": "Co-op demolition and exploration game JUNKERS announced for PC",
-   "game": "JUNKERS",
-   "event": "junkers cooperative demolition and exploration game announced",
-   "msg": 828
-  },
-  {
-   "id": "4fac91474722",
-   "ts": 1796132722.9713058,
-   "source": "Eurogamer",
-   "title": "GTA 6 reportedly captured 40% of all playtime across PS5 and Xbox Series X/S during its launch week",
-   "game": "Grand Theft Auto 6",
-   "event": "gta 6 captured 40 percent of playtime at launch",
-   "msg": 829
-  },
-  {
-   "id": "9b3bd781a98d",
-   "ts": 1796132724.649694,
-   "source": "Gematsu",
-   "title": "Magical Girl Taboo Village launches April 27, 2027 for PC, later for Switch",
-   "game": "Magical Girl Taboo Village",
-   "event": "magical girl taboo village release date announced",
-   "msg": 830
-  },
-  {
-   "id": "abf09f37aa3b",
-   "ts": 1796132726.312114,
-   "source": "Gematsu",
-   "title": "Voivod: The Nuclear Warrior launches January 26, 2027",
-   "game": "Voivod: The Nuclear Warrior",
-   "event": "voivod the nuclear warrior launch date announced",
-   "msg": 831
-  },
   {
    "id": "361f6c012982",
    "ts": 1796140579.9570248,
@@ -9674,119 +9562,108 @@
    "game": "Phoenix Wright: Ace Attorney Trilogy",
    "event": "ace attorney trilogy discounted following new game announcement",
    "msg": 1743
+  },
+  {
+   "id": "2d73a8572152",
+   "ts": 1797342139.9478712,
+   "source": "Gematsu",
+   "title": "Muramasa: Revenant Blades ‘The Tale of Momohime’ gameplay",
+   "game": "Muramasa: Revenant Blades",
+   "event": "muramasa revenant blades gameplay video released",
+   "msg": 1744
+  },
+  {
+   "id": "578d449a9340",
+   "ts": 1797342141.5036092,
+   "source": "Gematsu",
+   "title": "Mago: Hyperdelicious Edition for PS5, Switch launches January 28, 2027",
+   "game": "Mago: Hyperdelicious Edition",
+   "event": "mago hyperdelicious edition console release date announced",
+   "msg": 1745
+  },
+  {
+   "id": "54e4b735fdd7",
+   "ts": 1797342143.0777643,
+   "source": "Gematsu",
+   "title": "Chinese historical action RPG Wei Qing announced for PC",
+   "game": "Wei Qing",
+   "event": "wei qing action rpg announced for pc",
+   "msg": 1746
+  },
+  {
+   "id": "eaad144b2ada",
+   "ts": 1797342144.6470323,
+   "source": "Gematsu",
+   "title": "Demon Slayer: Kimetsu no Yaiba Mobile – Kengeki launches in spring 2027",
+   "game": "Demon Slayer: Kimetsu no Yaiba Mobile - Kengeki",
+   "event": "demon slayer mobile kengeki release window announced",
+   "msg": 1747
+  },
+  {
+   "id": "1a6b3d1d06fd",
+   "ts": 1797342146.2981622,
+   "source": "Insider Gaming",
+   "title": "NAVI PGC 2026 Interview: “We still have an imperfect structure; we can’t get together”",
+   "game": "PUBG: Battlegrounds",
+   "event": "navi interviewed after pubg global championship 2026",
+   "msg": 1748
+  },
+  {
+   "id": "3ec66eee227e",
+   "ts": 1797342147.8913527,
+   "source": "GamesRadar",
+   "title": "New PS5 update drops days after hackers apparently jailbroke the previous firmware",
+   "game": "",
+   "event": "new ps5 firmware update released after jailbreak",
+   "msg": 1749
+  },
+  {
+   "id": "1b9aed04f757",
+   "ts": 1797342181.3832636,
+   "source": "IGN",
+   "title": "Sick of Running Away From the Cops in GTA 6? Just Spray Everyone With Poop",
+   "game": "Grand Theft Auto VI",
+   "event": "gta 6 manure robbery mechanic discovered",
+   "msg": 1750
+  },
+  {
+   "id": "e1ea3ac2938f",
+   "ts": 1797342182.9400973,
+   "source": "VGC",
+   "title": "A number of Bandai Namco and FromSoftware titles have been added to Xbox’s disc-to-digital service",
+   "game": "",
+   "event": "xbox disc to digital adds bandai namco and fromsoftware",
+   "msg": 1751
+  },
+  {
+   "id": "c96d9751f6f8",
+   "ts": 1797342184.4891393,
+   "source": "PC Gamer",
+   "title": "Report says Lenovo's Legion Go Gen 2 will be getting Intel's top-of-the-line mobile chip, but there's a pricing-shaped elephant in the room",
+   "game": "",
+   "event": "lenovo legion go gen 2 intel chip details leaked",
+   "msg": 1752
+  },
+  {
+   "id": "11aee0b49046",
+   "ts": 1797342186.043771,
+   "source": "PC Gamer",
+   "title": "Spyro: A Realm Beyond was made in 2 years without generative AI: 'We move like a speedboat'",
+   "game": "Spyro: A Realm Beyond",
+   "event": "spyro a realm beyond developed without generative ai",
+   "msg": 1753
+  },
+  {
+   "id": "05cf34c51c35",
+   "ts": 1797342187.6418693,
+   "source": "IGN",
+   "title": "Larian Sort of Revealed a Divinity Character in Its Latest Video, and Fans Already Want To Know if We Can Romance Them",
+   "game": "Divinity",
+   "event": "larian teases important character in new divinity video",
+   "msg": 1754
   }
  ],
  "pending": {
-  "0dc646634b6b": {
-   "url": "https://www.ign.com/articles/humble-bundle-award-nomination-bundle-2026",
-   "source": "IGN",
-   "title": "Humble’s Award Nomination Bundle Includes Citizen Sleeper, Disco Elysium, and 6 More Games for $15",
-   "summary": "Humble Bundle's Award Nomination Bundle 2026 includes Citizen Sleeper, Disco Elysium, and 6 more PC games that you can add to your library for just $15. Considering the total value of this bundle is normally $262.86, that's a steal.",
-   "content": "We've reached the end of the year, which means it's time for the 2026 Game Awards . While this big ceremony celebrates the best games to grace our screens this year, award season feels like a great time to celebrate the wonderful world of gaming in general. That's what Humble Bundle is doing with its latest Award Nomination Bundle 2026. This lineup features eight PC games from years past - including Citizen Sleeper and Disco Elysium - The Final Cut - that you can get for just $15. That breaks down to just under $2 a game. The total cost of all eight of these games on their own is $262.86, so this is an absolute steal for a stacked lineup of new games. All of them (which you can see listed below) are redeemable on Steam, but the keys do expire. If you decide to get the bundle, just make sure to redeem them by June 26 next year. Humble Bundle – Award Nomination Bundle 2026 Games included: Humankind Definitive Edition A Space for the Unbound Citizen Sleeper Viewfinder Scorn Tchia Disco Elysium - The Final Cut Before Your Eyes Deluxe As with other Humble Bundles, $15 is at the top end of what you can pay for this selection of games. You can always pay less, but the number of games you get will slim down in return. For example, paying $10 gets you six games (Citizen Sleeper, Viewfinder, Scorn, Tchia, Disco Elysium, Before Your Eyes), while $5 gets you two games (Disco Elysium and Before Your Eyes). The other bonus to buying a bundle like this is part of your payment goes towards a charity, publisher, and Humble. The former is Xperience Studios for the Award Nomination Bundle , and you can adjust where your money goes at the bottom of this offer's page. The Award Nomination Bundle won't be live for long, though. If this selection of games has caught your eye, you only have 15 days left (as of the time of writing) to add them to your Steam library. Be quick before the timer runs out or keys run out of stock.",
-   "image": "https://assets1.ignimgs.com/2021/02/09/disco-elysium-final-cut-1612872686961.jpg",
-   "ts": 1796936241.5643032,
-   "msg": 1421
-  },
-  "e66b9b9a33c4": {
-   "url": "https://www.ign.com/articles/embracer-ceo-says-proving-company-can-lead-lord-of-the-rings-is-going-to-take-time-after-it-went-through-2-years-of-reset-mode",
-   "source": "IGN",
-   "title": "Embracer CEO Says Proving Company Can Lead Lord of the Rings Is 'Going to Take Time,' After It Went Through 2 Years of 'Reset Mode'",
-   "summary": "Embracer CEO Phil Rogers has said it's \"going to take time\" to prove to people that it is the best owner for The Lord of the Rings after the company went through two years of \"reset mode.\"",
-   "content": "Embracer CEO Phil Rogers has said it's \"going to take time\" to prove to people that it is the best owner for The Lord of the Rings after the company went through two years of \"reset mode.\" The boss behind the mega corporation talked about the future of the legendary fantasy IP during an interview with Variety . After Embracer purchased Middle-earth Enterprises for $395 million in 2022 and then laid off staff, canceled games, and closed studios following the loss of a $2 billion deal in 2023, Rogers admitted there's a reason it's taken so long to properly put its plans into action. \"The world changed, we had conflict in the world,\" he explained. \"We had interest rates. We had debt. We had a deal, which failed to materialize. And we’ve been [since] then probably 18 months, two years in a reset mode, in a restructure. I think that didn’t really give us the best opportunity to think about the creative pathways that we would take the IP. \"We haven’t done much, but I think it comes really from the world we’ve been in and the patience to get the right teams working with the property versus [just] anyone.\" The Lord of the Rings movies, such as The Hunt for Gollum and Shadow of the Past , took a while to get off the ground but are now firmly underway. Games, meanwhile, have been few and far between, with what titles we do know about either being quite far away or canceled altogether. Amazon, for example, canceled an MMO based on the fantasy franchise but has assured fans it's still got one game in development . The developers behind the Kingdom Come: Deliverance series are also still toiling away on their open-world RPG . As Embracer braces for another big shift that will see it spun out into multiple companies – one of which being the IP-focused Fellowship Entertainment – Rogers has promised that more is coming. Not only that, but he wants fans to know that Embracer is the best company for the job, even if it takes some time. \"We have to prove that to people, and it’s going to take time,\" Rogers said. \"I always talk about Tomb Raider, now Lara Croft is 30 years old, and when they write the 50-year history or the 100-year history, I want this chapter to look at the creative direction they took, look at the edges they pushed, look at the joy they brought, and the same thing with The Lord of the Rings and Middle-Earth and The Hobbit. I want that ownership to be a period of great creative expression, bravery in the choices we take, delight that we generate, and I can’t think of a better owner.\" The Lord of the Rings: The Hunt for Gollum is set to release December 17, 2027. Shadow of the Past is in the scriptwriting stage but has no release date. We'll have to wait to see what's next for the games. Meanwhile, The Lord of the Rings: The Rings of Power, an Amazon TV show based on different rights still owned by J. R. R. Tolkien's estate, wrapped up Season 3 just weeks ago. Season 4 is on the way , but in the meantime, you can see the showrunners talk us through the finale .",
-   "image": "https://assets-prd.ignimgs.com/2022/10/20/lord-of-the-rings-nfts-1666269072272.jpg",
-   "ts": 1796936243.1471484,
-   "msg": 1422
-  },
-  "7af5009ad41b": {
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6s-criminal-profiles-were-inspired-by-the-tension-in-the-choices-you-had-to-make-in-grand-theft-auto-4-and-5-after-a-rockstar-lead-played-through-them-again/",
-   "source": "GamesRadar",
-   "title": "GTA 6 took \"whatever bits of DNA were appropriate\" from Grand Theft Auto 4 and 5, Rockstar lead says",
-   "summary": "What better inspiration than Liberty City?",
-   "content": "<p>Anthony is an Irish entertainment and games journalist, now based in Glasgow. He previously served as Senior Anime Writer at Dexerto and News Editor at The Digital Fix, on top of providing work for Variety, IGN, Den of Geek, PC Gamer, and many more. Besides Studio Ghibli, horror movies, and The Muppets, he enjoys action-RPGs, heavy metal, and pro-wrestling. He interviewed Animal once, not that he won’t stop going on about it or anything.</p> Part of getting a sequel like GTA 6 right involves understanding what came before. In order to make sure Rockstar was heading in the correct direction, one of the higher-ups made sure to play previous installments to have them fresh in his mind. \"I went back to play [GTA] 4 and play 5, and the Episodes from 4 as well,\" Rob Nelson, head of development and co-studio head of Rockstar North, tells Eurogamer . \"Just to feel them and make sure that we're bringing the salient, or the most important bits, of both of those games into this one. Whatever bits of DNA that were appropriate.\" The extended parts of GTA 4 are The Lost and the Damned and The Ballad of Gay Tony, substantial pieces of DLC for the urban sandbox. Both that game and GTA 5 have particularly distinct vibes within the series, with big technical leaps happening in each, as well as more ambitious storytelling in the main narrative. Going back allowed Nelson to jog his memory, particularly in terms of just how punishing these releases feel now. \"It was 2008; it wasn't necessarily 'good' difficulty. It was just hard missions with lots of enemies, and no checkpoints,\" he says of playing through Niko Bellic's crusade through Liberty City in Grand Theft Auto 4. \"So you'd respawn, and then be able to shortcut back to the mission,\" he explains. \"But you didn't have [body] armor, and you had like half health, and it didn't regen. So then you have a choice: like, fuck, should I go to the Ammu-Nation and buy armor and more ammo? It's going to take time, but then I'm going to have a better chance because the health didn't regen.\" It's all about \"the planning and the risk-versus-reward,\" he says, and \"the tension between me and my need for speed as a player, and what is smart.\" Finding ways to do that in GTA 6 became its own kind of challenge, which is where the criminal profiles come in. \"If you think ahead and you take a bit of time, you're going to likely be better off,\" he muses. \"You certainly will have to kill less people – and so then there's that tension, right?\" That is very foundational to GTA 6, where you switch between doing chores and potentially putting money into the mysterious savings account. It's a game of contrasts, that's very much the product of what came before, even if it mightn't always feel like it. While you're here, be sure to read our GTA 6 review and look at our GTA 6 guides for some handy tips.",
-   "image": "https://cdn.mos.cms.futurecdn.net/qrbcWpiXwQczg2ARoHrCDA-1920-80.jpg",
-   "ts": 1796936244.7018037,
-   "msg": 1423
-  },
-  "25124ad34a41": {
-   "url": "https://insider-gaming.com/lol-preseason-2027-will-come-with-a-huge-quality-of-life-update/",
-   "source": "Insider Gaming",
-   "title": "LoL Preseason 2027 Will Come With a Huge Quality-of-Life Update",
-   "summary": "During LoL Preseason, Patch 27.01 will add a new quality of life feature to the pick and bans phase that will make matches fairer The post LoL Preseason 2027 Will Come With a Huge Quality-of-Life Update appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1796936246.3531344,
-   "msg": 1424
-  },
-  "fd3be6e4472a": {
-   "url": "https://insider-gaming.com/free-pokemon-pokopia-dlc-stream-pack-released/",
-   "source": "Insider Gaming",
-   "title": "Free Pokémon Pokopia DLC Stream Pack Released",
-   "summary": "Get a free stream pack with backgrounds and frames ready to plug and play for Pokémon Pokopia directly from Pokémon's X account. The post Free Pokémon Pokopia DLC Stream Pack Released appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1796936248.0506573,
-   "msg": 1425
-  },
-  "db1ecdf02b60": {
-   "url": "https://www.gematsu.com/2026/12/dungeons-of-dusk-launches-in-early-access-for-pc-in-february-2027",
-   "source": "Gematsu",
-   "title": "Dungeons of DUSK launches in Early Access for PC in February 2027",
-   "summary": "Turn-based dungeon RPG Dungeons of DUSK will launch in Early Access for PC via Steam …",
-   "content": "Turn-based dungeon RPG Dungeons of DUSK will launch in Early Access for PC via Steam … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Dungeons-DUSK-EA-Trailer_12-10-26.jpg",
-   "ts": 1796940684.422043,
-   "msg": 1426
-  },
-  "b8f6beba3717": {
-   "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forevers-new-raid-is-demolishing-players-more-than-blizzard-intended-i-think-its-pretty-safe-to-say-the-raids-were-a-bit-harder-than-we-expected/",
-   "source": "PC Gamer",
-   "title": "WoW: Forever's new raid is demolishing players more than Blizzard intended: 'I think it's pretty safe to say the raids were a bit harder than we expected'",
-   "summary": "Nerfs are coming soon.",
-   "content": "null This week is a big moment for World of Warcraft: Forever : Its first raid dropped last night, giving players their first taste of high-level group activities in the spin-off MMO. Early reports made it clear the new raid, Hyjal Summit, wasn't messing around, and Blizzard has since admitted that it might've \"overshot\" the tuning a bit.It isn't just a matter of learning how the boss fights work, players are struggling to make a dent in their health bars, even with what is considered best-in-slot gear. \"Main tank's a [protection warrior] rocking full 0.5 set and the man lives and breathes warrior across all versions of the game and he was getting shredded,\" one Reddit user said of the bloodbath they witnessed last night. \"I think it's pretty safe to say the raids were a bit harder than we expected last night,\" senior game designer Josh \"Aggrend\" Greenfield wrote at the start of his X statement on the raid's difficulty. \"The team is going to review the live data and have some conversations today and figure out a good way forward.\" Greenfield says the goal is to \"overtune rather than undertune at launch\" because it's easier to nerf than to buff after the fact. Early raid bosses are designed to be more approachable than later ones so players still \"have some semblance of progression,\" he added. \"We think the surprise and excitement of everyone seeing something totally new on launch day is worth some friction in those first few days while we dial things in.\" According to Wowhead's read on data from Warcraft Logs—a site that captures combat statistics from players in the raid—most healing classes are struggling to keep up. Restoration druids and holy priests are outputting almost twice as much healing as restoration shamans and holy paladins. Many of the bosses hit the raid with AoE damage instead of targeting a handful of people, which is why the classes equipped to handle that are pulling ahead. That massive discrepancy might be a big factor in the raid being much harder than Blizzard intended. You actually see this happen with Mythic-tier raids in regular WoW all the time. Cutting-edge raiders are often the ones who take the brunt of any bugs or tuning issues, and it's not uncommon for Blizzard to swoop in with hotfixes in between their attempts on a boss. But those raids always get tested in a PTR, so it's pretty rare for things to be that catastrophic. I'm actually surprised WoW: Forever didn't go the PTR route for raids. I guess that's because Blizzard says it wants to preserve the surprise and excitement of them for everyone. I'm still not high enough level to do them yet and I doubt I'm alone on that, so I thank the hardcore blasters for beta testing them for the rest of us. 2026 games : All the upcoming games Best PC games : Our all-time favorites Free PC games : Freebie fest Best FPS games : Finest gunplay Best RPGs : Grand adventures Best co-op games : Better together",
-   "image": "https://cdn.mos.cms.futurecdn.net/TJXTnMEBeZGYSwDNJNZ4k5-1920-80.jpg",
-   "ts": 1796940685.9597292,
-   "msg": 1427
-  },
-  "de8035fdd7cf": {
-   "url": "https://www.gematsu.com/2026/12/ghost-haunting-launches-march-10-2027",
-   "source": "Gematsu",
-   "title": "Ghost Haunting launches March 10, 2027",
-   "summary": "Pixel art point-and-click adventure game Ghost Haunting will launch for PlayStation 5, Xbox Series, Switch …",
-   "content": "Pixel art point-and-click adventure game Ghost Haunting will launch for PlayStation 5, Xbox Series, Switch … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Ghost-Haunting-Date_12-10-26.jpg",
-   "ts": 1796945989.8330054,
-   "msg": 1428
-  },
-  "1d8beb22ea5b": {
-   "url": "https://www.gamesradar.com/games/destiny/destiny-2-preservation-projects-shut-down-after-meeting-with-bungie-this-is-actually-the-best-possible-outcome/",
-   "source": "GamesRadar",
-   "title": "Destiny 2 preservation projects shut down after meeting with Bungie: \"The best possible outcome\"",
-   "summary": "Project Dawn, Project Sunrise, and Project Golden Age bow out after being \"flown out to meet with Bungie\"",
-   "content": "null Multiple Destiny and Destiny 2 preservation and modding projects have shut down after their developers met with Bungie leaders at the studio's Seattle headquarters, though the heads of these projects say the shutdown was voluntary, not mandated by Bungie or corporate parent Sony. Project Golden Age, Project Sunrise, and Project Dawn were all, in some form or other, looking to restore, archive, or build on old Destiny and Destiny 2 content. Now, all of them have stopped work immediately to give Bungie the uncontested floor as it pursues its own restoration. Project Golden Age was essentially a PC port of the original Destiny. Footage of the project in action caught the attention of Bungie product head Josh Deane earlier this year. Sunrise was shaping up to be a seasonal content archive, or a \"way to play content that was gone,\" but pivoted to custom content in September. Dawn was in a similar spot, billed as a \"fan made Destiny 2 Classic project bringing the original Red War campaign back to life on our own server.\" A statement from the Dawn dev team has gotten the most traction, and corroborates posts from other project leads. \"The Dawn Team was recently flown out to meet with Bungie, alongside the Sunrise and Project Golden Age teams,\" it reads. \"We spoke about unvaulting and the future of Destiny, and we are happy to say it is looking incredibly bright!\" (Image credit: Bungie) In September, Bungie committed to a great unvaulting that would see deleted Destiny 2 content restored. Deane called this vaulted content, which people did pay for, \"what's rightfully yours,\" and assured fans \"we are not done with Destiny.\" This intent from Bungie, which was seemingly elaborated on at this studio meeting, looks to have given all these restoration projects pause. \"That said, we will be ceasing all of our work on Dawn and related projects effective immediately,\" the Dawn devs continue. \"This is something we have chosen to do out of our own volition and respect for Bungie's IP.\" A statement from the Sunrise team says roughly the same thing. They met with Bungie, talked about \"the state and future of Destiny,\" and \"came to the realization that what we are doing may be hurting the game and its developers more than I ever thought.\" \"We are stopping development of Sunrise, and this is actually the best possible outcome,\" the team says. \"To be clear, nobody asked us to stop the project. This was our own decision.\" Project Golden Age lead aknumbers also had news to share in a Bluesky post : \"Recently I visited Bungie with members of the Dawn and Sunrise teams. We had an amicable conversation. Alongside those teams, I will be stopping work on Project Golden Age, Destiny 1, and the franchise in general. This decision was not forced by Bungie or Sony - it is of my own accord.\" In October, Bungie doubled down on plans to continue Destiny even after ending active development on Destiny 2. The studio's fractal roadmaps point to a \"new forever Destiny\" and a \"Destiny 'Legacy'\" project that may not materialize, well, ever, but at least well into 2028 to start. Bungie certainly seems to be cooking something – enough for all of the major fan-run Destiny preservation and restoration projects to willfully bow out and bet on Bungie's (space) horse. The Sunrise devs put it this way: \"The future for Destiny (and Marathon) is looking bright, and I can’t wait. ... We are stopping Sunrise because we do not want to take away from what Bungie is doing. Please do not continue the project.\" Longtime Destiny community lead and comms manager Dylan \"dmg04\" Gafner responded to the Dawn team's post. \"Had a fantastic time meeting a bunch of y'all and chatting about our shared love of the community,\" he says. \"Looking forward to the future.\" Bungie chief says \"when Destiny 2 went end of service, I will say it was a life mission to try to restore it\"",
-   "image": "https://cdn.mos.cms.futurecdn.net/H2iMzCRCe9KpwgV8DvaiH3-1920-80.jpg",
-   "ts": 1796945991.5512707,
-   "msg": 1429
-  },
-  "ad4e4a8484e2": {
-   "url": "https://store.steampowered.com/news/298588/",
-   "source": "Steam",
-   "title": "Team Fortress 2 Update Released",
-   "summary": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include: Fixed the Adjust Unusual slider also affecting the smoke effect for cosmetics Fixed Festivizer weapons appearing RED for BLU team in class select, player hud, and other areas (community fix from Piogre) Updated the Patriots Legacy Adjusted phong setting Updated backpack icon Updated the Bomber Commander Fixed issues with textues Upated rigging and LODs Updated backpack icon Updated pd_nutcracker Nutcracker's Voicelines start a few seconds later to avoid getting cut off by the announcer Fixed an area portal window fading out at a short distance to stop players hiding behind it Improved clipping Updated pl_permafrost Fixed an exploit allowing E",
-   "content": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include: Fixed the Adjust Unusual slider also affecting the smoke effect for cosmetics Fixed Festivizer weapons appearing RED for BLU team in class select, player hud, and other areas (community fix from Piogre) Updated the Patriots Legacy Adjusted phong setting Updated backpack icon Updated the Bomber Commander Fixed issues with textues Upated rigging and LODs Updated backpack icon Updated pd_nutcracker Nutcracker's Voicelines start a few seconds later to avoid getting cut off by the announcer Fixed an area portal window fading out at a short distance to stop players hiding behind it Improved clipping Updated pl_permafrost Fixed an exploit allowing Engineers to build out of bounds near Point B and in a few other spots Increased fade distances on several tree and payload track models to prevent them from disappearing prematurely Balanced respawn wave times for both teams Added a missing func_respawnroomvisualizer to BLU's second spawn Adjusted sunlight and ambient shadow lighting to reduce the yellow tint Removed unnecessary cover on the stairs inside the small wooden building near Point B Minor lighting adjustments in several areas Updated pl_sawtooth Fixed tree models using an outdated version Fixed a spot the cart could get players stuck in around the D underground area Fixed a spot in BLU's last spawn where players could build Added door that unlocks after C capture, that prevents RED Snipers from standing in the dumping shack 3d skybox improvements Clipping, detailing and level geometry improvements Updated koth_fjord Engineers can no longer build inside the spawn Adjusted respawn waves Blocked certain sightlines Minor visual changes",
-   "image": null,
-   "ts": 1796945994.9840248,
-   "msg": 1430
-  },
-  "4f40f7712120": {
-   "url": "https://www.ign.com/articles/save-mass-effect-campaign-comes-to-the-game-awards-with-a-mobile-billboard-driving-around-la",
-   "source": "IGN",
-   "title": "Save Mass Effect Campaign Comes to The Game Awards With a Mobile Billboard Driving Around LA",
-   "summary": "We Are Mass Effect takes out another billboard, this time bringing the Save Mass Effect message to The Game Awards.",
-   "content": "We are Mass Effect — a group of Mass Effect fans who cover and promote the series online — are taking their #SaveMassEffect campaign to The Game Awards. We are Mass Effect has taken out another billboard to promote the #SaveMassEffect movement. This time, the billboard is mobile and has already been snapped driving around LA ahead of The Game Awards this evening. According to Bloomberg , EA shut down BioWare in part because it chose to invest in the development of Star Wars: Battlefront 3 over Mass Effect 5. EA reportedly had decided it could only afford to back one costly sci-fi action game, and Star Wars: Battlefront 3 was considered less of a risk than Mass Effect 5. EA is under new financial pressures as a result of the $18 billion in debt it was saddled with in the wake of Saudi Arabia’s $55 billion leveraged buyout of the company. Bloomberg said that both Star Wars and Mass Effect were expected to cost hundreds of millions of dollars to produce, and despite the fact Battlefront 3 hadn’t even begun development, it was seen as a safer bet. The decision not only to cancel Mass Effect 5 but also shut down BioWare stunned fans, and has sparked various campaigns pushing for a revival. Some have even called on the Canadian government to step in . \"Up until now we wanted to utilize the shock factor of the billboards to bring awareness to the movement,\" campaigner Kala Elizabeth said. \"The Game Awards billboard is a little different because we're bringing this message to an event that's supposed to celebrate the achievements of studios and developers behind them. \"We want to remind everyone that behind every game being celebrated are the people who deserve to be celebrated and protected as well,\" Kala continued. \"We hope that bringing this conversation to the forefront at The Game Awards will help highlight that disconnect and encourage people to keep talking about the realities developers are facing across the industry.\" We are Mass Effect also tells us that the billboard will be playing the track Uncharted Worlds, composed by Sam Hulick for the original Mass Effect. As the billboard was unveiled, IGN spoke with Mer Mora, one of the members of We are Mass Effect. \"We have a mobile billboard that will feature Save Mass Effect messaging, same as our previous billboards,\" she explained. \"It will also feature messages from two different organizations: Players Alliance and The United Videogame Workers, because they are both organizations that are committed to the same goals that we are, which are the protection of game developers and players within the industry.\" The United Videogame Workers is a union representing game devs across the United States. They will have a presence outside of The Game Awards, spreading pro-worker messaging after a year of constant layoffs and studio closures. Players Alliance, on the other hand, is a group of gamers who advocate for consumer rights. Recently, they opposed the acquisition of EA. Anyone currently in LA can expect to see the billboard over the next few days. \"It will be driving around the Peacock Theater, which it turns out is inside a mall, so it's not going to be right in front of the theater, but it will be driving around before and after the event,\" said Mer. Mer added that while they haven't been in communications with Geoff Keighley himself, they would welcome his support. \"We would absolutely love to work with anyone within the industry that is as passionate as we are to save Mass Effect and to protect developers, writers and anyone involved in the gaming industry,\" she said. The #SaveMassEffect petition (which was not made by We Are Mass Effect, but has been shared around by them as part of their campaign) has amassed 339,334 signatures at the time of writing. We Are Mass Effect had previously bought out billboards in other locations, including Times Square and another mobile billboard outside of EA itself . The Witcher and Cyberpunk developer CD Projekt recently said it would conside",
-   "image": "https://assets-prd.ignimgs.com/2026/12/10/save-mass-effect-billboard-1796908772085.jpg",
-   "ts": 1796949920.3112478,
-   "msg": 1431
-  },
   "2e0dc86be6c1": {
    "url": "https://www.videogameschronicle.com/guide/gta-6-all-endings-explained-how-to-get-every-ending/",
    "source": "VGC",
@@ -12676,7 +12553,117 @@
    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/capcom-characters-key-art.png",
    "ts": 1797336140.1051877,
    "msg": 1743
+  },
+  "2d73a8572152": {
+   "url": "https://www.gematsu.com/2026/12/muramasa-revenant-blades-the-tale-of-momohime-gameplay",
+   "source": "Gematsu",
+   "title": "Muramasa: Revenant Blades ‘The Tale of Momohime’ gameplay",
+   "summary": "Publisher Marvelous and developer Vanillaware have released a new gameplay video of side-scrolling action RPG …",
+   "content": "Publisher Marvelous and developer Vanillaware have released a new gameplay video of side-scrolling action RPG … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Muramasa-Momohime_12-15-26.jpg",
+   "ts": 1797342139.9478767,
+   "msg": 1744
+  },
+  "578d449a9340": {
+   "url": "https://www.gematsu.com/2026/12/mago-hyperdelicious-edition-for-ps5-switch-launches-january-28-2027",
+   "source": "Gematsu",
+   "title": "Mago: Hyperdelicious Edition for PS5, Switch launches January 28, 2027",
+   "summary": "Retro 2D platformer Mago: Hyperdelicious Edition will launch for PlayStation 5 and Switch on January …",
+   "content": "Retro 2D platformer Mago: Hyperdelicious Edition will launch for PlayStation 5 and Switch on January … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Mago-PS5-Switch_12-15-26.jpg",
+   "ts": 1797342141.5036154,
+   "msg": 1745
+  },
+  "54e4b735fdd7": {
+   "url": "https://www.gematsu.com/2026/12/chinese-historical-action-rpg-wei-qing-announced-for-pc",
+   "source": "Gematsu",
+   "title": "Chinese historical action RPG Wei Qing announced for PC",
+   "summary": "Far Away and Noctuary developer Gratesca Studio has announced Wei Qing, a Chinese historical action …",
+   "content": "Far Away and Noctuary developer Gratesca Studio has announced Wei Qing, a Chinese historical action … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Wei-Qing-Ann_12-15-26.jpg",
+   "ts": 1797342143.0777733,
+   "msg": 1746
+  },
+  "eaad144b2ada": {
+   "url": "https://www.gematsu.com/2026/12/demon-slayer-kimetsu-no-yaiba-mobile-kengeki-launches-in-spring-2027",
+   "source": "Gematsu",
+   "title": "Demon Slayer: Kimetsu no Yaiba Mobile – Kengeki launches in spring 2027",
+   "summary": "Demon Slayer: Kimetsu no Yaiba Mobile – Kengeki will launch for iOS via App Store …",
+   "content": "Demon Slayer: Kimetsu no Yaiba Mobile – Kengeki will launch for iOS via App Store … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Demon-Slayer-Mobile-Ann_12-15-26.jpg",
+   "ts": 1797342144.6470368,
+   "msg": 1747
+  },
+  "1a6b3d1d06fd": {
+   "url": "https://insider-gaming.com/navi-pubg-global-championship-2026-interview/",
+   "source": "Insider Gaming",
+   "title": "NAVI PGC 2026 Interview: “We still have an imperfect structure; we can’t get together”",
+   "summary": "Insider Gaming spoke to NAVI after the second day at the PGC 2026 Grand Final to understand what misfired within the Ukrainian roster. The post NAVI PGC 2026 Interview: “We still have an imperfect structure; we can’t get together” appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1797342146.298166,
+   "msg": 1748
+  },
+  "3ec66eee227e": {
+   "url": "https://www.gamesradar.com/hardware/new-ps5-update-drops-days-after-hackers-apparently-jailbroke-the-previous-firmware-amid-dwindling-motivation-to-keep-up-with-sonys-patches/",
+   "source": "GamesRadar",
+   "title": "New PS5 update drops days after hackers apparently jailbroke the previous firmware",
+   "summary": "It's becoming more and more tedious for hackers to keep up",
+   "content": "<p>Anthony is an Irish entertainment and games journalist, now based in Glasgow. He previously served as Senior Anime Writer at Dexerto and News Editor at The Digital Fix, on top of providing work for Variety, IGN, Den of Geek, PC Gamer, and many more. Besides Studio Ghibli, horror movies, and The Muppets, he enjoys action-RPGs, heavy metal, and pro-wrestling. He interviewed Animal once, not that he won’t stop going on about it or anything.</p> The push and pull between jailbreaking and new firmware goes on. Right as modders were apparently able to crack open the latest version of the PlayStation 5, Sony has rolled out another update, putting a squeeze on current efforts for homebrewing. Sony announced the PlayStation 5 software update today , December 15. It'll bring your console up to version 14.42. Just recently, hackers had allegedly been able to break open the software for 14.40, with a belief they were pushing up against their capabilities to stay ahead of protections on the console. Just before this latest update, one of the leading figures in the PS5 modding scene, who goes by Jordy on Twitter , went over some of the recent developments. \"So far this works on every firmware 14.00, 14.10, 14.20, 14.40,\" they write, referring to the level of jailbreaking available. PS5 system software update 26.08-14.42.00 is available now✨Please check our page for the latest system software features and how to update.💡PS5 system software updatehttps://t.co/ANUhbrulMa https://t.co/qmBA4BKKYo December 15, 2026 \"Yes we have kstuff working at 14.40 and all versions below with fpkg working too,\" they continue. Kstuff is a fundamental bit of software that allows hackers to get around the security measures put in place by Sony to prevent people accessing a PS5's digital underbelly. Fpkg, then, is a replacement file hackers need if they want to run games and software uploaded onto a jailbroken console. Jordy's advice is that while this set of firmware is being tinkered on, earlier versions are still the most open for homebrew purposes. \"If you are on 14.00 or below do not update whatsoever you are on golden firmware DO NOT UPDATE (your jailbreak is far stronger than anything we have currently),\" they write, before later adding that new firmware 14.42 is \"not patched.\" Last month, the hacker said they'd be sharing a jailbreak for version 14.23 once Sony patched the exploit , so it sounds like whatever they found still hasn't been fixed in the latest update. Even so, they previously said they'd be sharing it come January 1 regardless of Sony's actions. They previously suggested this current wave of jailbreaking would be the \"finale\" for their work , because it's becoming too intensive for the limited rewards. How true that winds up being remains to be seen, but Sony's updates will continue unabated, that's for sure. PlayStation exec thinks AI could be the cure to the games industry's budget problem",
+   "image": "https://cdn.mos.cms.futurecdn.net/ucFKdKDgXqBiraj5haUbDF-1920-80.jpg",
+   "ts": 1797342147.8913562,
+   "msg": 1749
+  },
+  "1b9aed04f757": {
+   "url": "https://www.ign.com/articles/sick-of-running-away-from-the-cops-in-gta-6-just-spray-everyone-with-poop",
+   "source": "IGN",
+   "title": "Sick of Running Away From the Cops in GTA 6? Just Spray Everyone With Poop",
+   "summary": "In what might be the funniest GTA 6 discovery yet, the best way to rob a jewellery store is to cover it in manure.",
+   "content": "In GTA 6 , the best way to evade the cops is by not alerting them in the first place. Once they're on your trail, they can be difficult to shake. Of course, it's also very easy to get someone to call them, so if you're robbing a jewelry store or a bank, you can practically guarantee that it'll end in a high-speed chase. However, one thoughtful GTA 6 player may have found a way to guarantee that you can pull off any robbery you want without anyone alerting the police. You won't even have to bring along a partner for crowd control, as this method gets rid of the NPCs and gives you as much time as you need to pick up the goods. The secret weapon? Manure. YOU CAN USE MANURE TO ROB ANY STORE IN GTA 6! This SECRET Trick Lets You Loot Everything With NO COPS! 😳🔥 #GTA6 #GTAVI #GTA https://t.co/4XhzP36ZnI — Millzaa (@Millzaatv_) December 13, 2026 Yes, you read that right. A strat being shared around by content creator Millzaa has given us our most unique — and digusting — robbery meta: spraying a store with manure until everyone runs out screaming. I tested this out myself, and was blown away by how well it works. Just find some manure (there's plenty right next to the tractor in the farm north of Belville), and then drive it back into the city. Find a target, and start spraying. As long as some of the manure lands in the store, patrons, clerks, and security guards alike should all come rushing out. That leaves the storefront completely empty, but still unlocked, so you can walk right in and start stealing. Be sure to disable the security alarm before you start stealing, otherwise that might summon the police. This might mean quickly knocking out a security guard in the back who was blissfully unaware of the poop incident on the shop floor. But with that done, you have zero witnesses to report the crime, and no alarm system to alert the cops. They weren't even called when I left, unlike other robberies without witnesses — it really was the perfect crime. Honestly, the hardest part of this is the set-up. The tractor that Millzaa recommends picking up is a bit out of the way, in the farms north of Belville. Worse yet, the nearest jewelry store to the tractor didn't seem suited for the job, since the entrace area was quite large and full of pedestrians. Hitting them with the tractor would absolutely get the police called. But don't let that put you off, just keep going until you find a store with an entrace right up close to the road, and you're all sorted. Alas, this is one of those things I can see being made harder in updates. As fun as this is, it all hinges around the fact that spraying the streets of Vice City with manure is not, currently, considered a crime. I even did it in front of a cop, and he didn't care. I do think that warrants one star, at least. Just in case it's taken away from us soon, I thoroughly recommend you try this out. I'm yet to see if the same thing works in banks, but if so, that could be an easy money maker. We’ve got the Official Grand Theft Auto 6 guide here on IGN, complete with comprehensive walkthroughs for every chapter and mission. No matter where you are in the story, you’ll want to check our guides to Chapter 1 Missables , Chapter 2 Missables , Chapter 3 Missables , and Chapter 4 Missables before moving on. Our guides and interactive map can also help you track down Standout Vehicles and Unique Weapon Variants , plus animals for Fishing and Hunting , collectibles like Discovered Styles , 1010 Murals , WAiNK Locations , and much more.",
+   "image": "https://assets-prd.ignimgs.com/2026/12/15/gtavi-18-1797337357684.jpg",
+   "ts": 1797342181.3832672,
+   "msg": 1750
+  },
+  "e1ea3ac2938f": {
+   "url": "https://www.videogameschronicle.com/news/a-number-of-bandai-namco-and-fromsoftware-titles-have-been-added-to-xboxs-disc-to-digital-service/",
+   "source": "VGC",
+   "title": "A number of Bandai Namco and FromSoftware titles have been added to Xbox’s disc-to-digital service",
+   "summary": "Square Enix is now one of the few major publishers left which isn't taking part yet",
+   "content": "Square Enix is now one of the few major publishers left which isn't taking part yet… Source",
+   "image": "https://www.videogameschronicle.com/files/2024/02/xbox-series-x-disc-drive-and-disc.jpg",
+   "ts": 1797342182.9401011,
+   "msg": 1751
+  },
+  "c96d9751f6f8": {
+   "url": "https://www.pcgamer.com/hardware/handheld-gaming-pcs/report-says-lenovos-legion-go-gen-2-will-be-getting-intels-top-of-the-line-mobile-chip-but-theres-a-pricing-shaped-elephant-in-the-room/",
+   "source": "PC Gamer",
+   "title": "Report says Lenovo's Legion Go Gen 2 will be getting Intel's top-of-the-line mobile chip, but there's a pricing-shaped elephant in the room",
+   "summary": "It is a very impressive chip.",
+   "content": "<p>James is a more recent PC gaming convert, often admiring graphics cards, cases, and motherboards from afar. It was not until 2019, after just finishing a degree in law and media, that they decided to throw out the last few years of education, build their PC, and start writing about gaming instead. In that time, he has covered the latest doodads, contraptions, and gismos, and loved every second of it. Hey, it’s better than writing case briefs.</p> Intel's Arc G3 Extreme chip is, well, extreme, and things are seemingly about to get more extreme next year as Lenovo is reportedly cramming the chip into its Legion Go Gen 2 handheld. That's according to Windows Latest , which reportedly managed to get its hands on product images and listing details for the handheld that is supposedly due to be announced at CES 2027. The new Lenovo Legion Go Gen 2 is reportedly keeping the 8.8-inch OLED display and detachable TrueStrike controllers (like Lenovo's answer to Nintendo's Joy-Cons), but is replacing the AMD Ryzen Z2 Extreme processor in the current lineup with Intel's own flagship handheld chip. If true, this would be Lenovo's first Intel gaming handheld ever, a testament to just how good the G3 Extreme is. In our testing, with both the MSI Claw EX AI+ CG3EM and Acer Predator Atlas 8 , the G3 Extreme outpaces the Z2 Extreme by around 30% to 50%, with it doubling the average fps of Metro Exodus. Notably, the listing reportedly says the new Legion Go 2 comes with \"up to\" a G3 Extreme, which means it might also get the standard Arc G3 chip. Windows Latest also reports that the new G3 Extreme Legion Go Gen 2 will be getting TMR joysticks. The last one already had Hall effect sticks, meaning there weren't any stick drift concerns before, but TMR sticks are more efficient with battery and more precise, which are both nice to have in a handheld. & 1080p gaming performance In a handful of games, with upscaling on and off (35 W plugged in) Black Myth Wukong (1080p Medium) Black Myth Wukong | Upscaling (1080p Medium) Cyberpunk 2077 (1080p Medium) Cyberpunk 2077 | Upscaling (1080p Medium) F1 24 (1080p Medium) F1 24 | Upscaling (1080p Medium) Horizon Zero Dawn (1080p Original) Horizon Zero Dawn | Upscaling (1080p Original) Metro Exodus Enhanced (1080p High) Avg FPS 1% Low FPS Acer Predator Atlas 8 (G3 Extreme) 34 25 Asus ROG Xbox Ally X 26 19 Asus ROG Xbox Ally X20 26 19 MSI Claw 8 EX AI+ CG3EM (Endurance mode) 24 20 MSI Claw 8 EX AI+ CG3EM (v1.0) 33 16 OneXPlayer OneXFly F1 Pro 22 16 0 10 20 30 40 Black Myth Wukong (1080p Medium) Data Product Value Acer Predator Atlas 8 (G3 Extreme) 34 Avg FPS, 25 1% Low FPS Asus ROG Xbox Ally X 26 Avg FPS, 19 1% Low FPS Asus ROG Xbox Ally X20 26 Avg FPS, 19 1% Low FPS MSI Claw 8 EX AI+ CG3EM (Endurance mode) 24 Avg FPS, 20 1% Low FPS MSI Claw 8 EX AI+ CG3EM (v1.0) 33 Avg FPS, 16 1% Low FPS OneXPlayer OneXFly F1 Pro 22 Avg FPS, 16 1% Low FPS Black Myth Wukong (1080p Medium) (PC Gamer): Acer Predator Atlas 8 (G3 Extreme) leads at 34 Avg FPS, followed by MSI Claw 8 EX AI+ CG3EM (v1.0) at 33 Avg FPS. Avg FPS 1% Low FPS Acer Predator Atlas 8 (G3 Extreme) 50 36 Asus ROG Xbox Ally X 39 30 Asus ROG Xbox Ally X20 40 35 MSI Claw 8 EX AI+ CG3EM (Endurance mode) 37 29 MSI Claw 8 EX AI+ CG3EM (v1.0) 50 28 OneXPlayer OneXFly F1 Pro 34 27 0 15 30 45 60 Black Myth Wukong | Upscaling (1080p Medium) Data Product Value Acer Predator Atlas 8 (G3 Extreme) 50 Avg FPS, 36 1% Low FPS Asus ROG Xbox Ally X 39 Avg FPS, 30 1% Low FPS Asus ROG Xbox Ally X20 40 Avg FPS, 35 1% Low FPS MSI Claw 8 EX AI+ CG3EM (Endurance mode) 37 Avg FPS, 29 1% Low FPS MSI Claw 8 EX AI+ CG3EM (v1.0) 50 Avg FPS, 28 1% Low FPS OneXPlayer OneXFly F1 Pro 34 Avg FPS, 27 1% Low FPS Black Myth Wukong | Upscaling (1080p Medium) (PC Gamer): Acer Predator Atlas 8 (G3 Extreme) leads at 50 Avg FPS, followed by MSI Claw 8 EX AI+ CG3EM (v1.0) at 50 Avg FPS. Avg FPS 1% Low FPS Acer Predator Atlas 8 (G3 Extreme) 52 36 Asus ROG Xbox Ally X 41 34 Asus ROG Xbox Ally X20 42 33 MSI",
+   "image": "https://cdn.mos.cms.futurecdn.net/Mtd9KE9GGKAYgcADYHEt2L-1920-80.jpg",
+   "ts": 1797342184.4891472,
+   "msg": 1752
+  },
+  "11aee0b49046": {
+   "url": "https://www.pcgamer.com/games/action/spyro-a-realm-beyond-was-made-in-2-years-without-generative-ai-we-move-like-a-speedboat/",
+   "source": "PC Gamer",
+   "title": "Spyro: A Realm Beyond was made in 2 years without generative AI: 'We move like a speedboat'",
+   "summary": "\"We do things the way we do them.\"",
+   "content": "<p>Rick has been fascinated by PC gaming since he was seven years old, when he used to sneak into his dad's home office for covert sessions of Doom. He grew up on a diet of similarly unsuitable games, with favourites including Quake, Thief, Half-Life and Deus Ex. Between 2013 and 2022, Rick was games editor of Custom PC magazine and associated website <a href=\"http://bit-tech.net/\" target=\"_blank\">bit-tech.net</a>. But he's always kept one foot in freelance games journalism, writing for publications like Edge, Eurogamer, the Guardian and, naturally, PC Gamer. While he'll play anything that can be controlled with a keyboard and mouse, he has a particular passion for first-person shooters and immersive sims.</p> We got a fresh look at Spyro: A Realm Beyond during The Game Awards last week, in a new trailer that shows off the scale of its open world. A Realm Beyond's fantasy world is apparently so large that the entire original trilogy could fit inside its first region . Yet despite the massive scale, developer Toys for Bob says the game was made in just two years, with no generative AI involved whatsoever. Speaking to Kotaku , studio head Paul Yan said the Spyro team had \"worked together for many, many years\", crediting its efficiency to the mutual understanding he has with fellow designers like art director Josh Nadelberg and creative director Lou Studdert. \"I understand what Josh is going to be into. I can anticipate what he's going to like and dislike when we engage with conversations,\" Yan explained. \"Same with Lou, a lot of that energy exists within the studio and that just helps both speed and decisiveness on things and how we synchronize on our tastes.\" Alongside this, Studdert cites good old fashioned institutional knowledge as central to A Realm Reborn's tight turnaround. \"That is where the team tenure comes into play. We move like a speedboat. It's trying to go as fast as we can, to really trust each other, and to experiment and iterate and find the fun and find the flow.\" Sadly, a fast development cycle with a game of this scope comes with an inevitable question: did you make this using generative AI? But Studdert told Kotaku that Toys for Bob has not used the technology in any part of the development process, commenting that \"We are hand-whittled.\" To this, Nadelberg added that Toys for Bob is \"a bunch of craftspeople who really love Spyro and have been thinking about making this game for a long time\". A Realm Beyond is due out on April 2 next year, so there isn't long to wait until we see the results of Toys for Bob's professed development synergy. But such advocacy for the craft of game development is refreshing to hear. Use of generative AI has been steadily rising through the games industry, with 40% of game developers stating they've used it in a recent report. In the same report, however, more than half of developers say the technology has had a net negative impact on the industry. It's certainly been at the root of a lot of chaos and discontent this year, causing issues everywhere from Steam to the games of Paradox Interactive. 2026 games : All the upcoming games Best PC games : Our all-time favorites Free PC games : Freebie fest Best FPS games : Finest gunplay Best RPGs : Grand adventures Best co-op games : Better together",
+   "image": "https://cdn.mos.cms.futurecdn.net/RVqptBPforzLT6hPADq5KD-1920-80.jpg",
+   "ts": 1797342186.0437746,
+   "msg": 1753
+  },
+  "05cf34c51c35": {
+   "url": "https://www.ign.com/articles/divinity-potential-companion-spotted-concept-art",
+   "source": "IGN",
+   "title": "Larian Sort of Revealed a Divinity Character in Its Latest Video, and Fans Already Want To Know if We Can Romance Them",
+   "summary": "Some folks at Larian suggest that the latest Divinity teaser included a brief shot of an important character, and fans are already interested.",
+   "content": "Yesterday, Larian gave us some big Divinity news: a gameplay reveal is on the way . The Baldur's Gate 3 developer is set to hold a live demo at PAX East on April 22, 2027, taking us through more than an hour of the game complete with audience interaction. Despite this huge reveal, we didn't actually see much of Divinity in yesterday's update. However, we did get a few shots of the devs hard at work, and there's one moment in particular where you can see an artist drawing a character. Now, with so little to go on, Larian fans are already hyping up this random guy. We can't see their face. We have no idea how significant they will be to the plot, if at all. But that hasn't stopped fans having their fun. Some are even wondering if they will be romanceable, and if so, this could be our first look at one of the eligible bachelors. from larian’s divinity community update video……this character they’re working on looks so sexy, if this is a companion imma kiss swen’s bald ass head https://t.co/z8zT4x5fyI — himbo lover (@yandjoshi) December 14, 2026 \"If he's a companion, I've been here since the beginning, okay? Investment,\" said one fan. \"I spy with my little eye my next romance hyperfixation,\" said another. Others think he's somewhat reminicent of a Baldur's Gate 3 character they wanted to romance. \"They're creating Gortash 2.0,\" said one fan. \"Finally, the 'handsome young human man' they promised us.\" A couple of folks from Larian have seen the love this character is getting already, and have heavily suggested that they're right to get invested this early. \"im hoping everyone will love him as i have loved him,\" said Aki Ling, the Larian concept artist who is drawing him in the video. Senior cinematic artist Elodie Ceselli added fuel to the fire, telling fans: \"You've seen nothing yet.\" In any case, it does seem that this guy is pretty important. If so, there's a very real chance we'll see him in action in the gameplay reveal next year. And if it's anything like the chaotic Baldur's Gate 3 previews before that game launched in 2023, we might even see the player get down and dirty with him. We can't say for sure what will go down in the gameplay reveal, but if there is romance to be had, I trust the audience to find it. Excitement is certainly building for Divinity, and Larian has started hyping it up. Earlier this month, Larian said Divinity will be even more massive and interactive than the already massive and interactive Baldur's Gate 3 . And, during this week's announcement, Larian founder and game director, Swen Vincke, said Divinity will \"dwarf Baldur’s Gate 3 on pretty much all fronts.\" \"We have so many new toys to play with, so many new ideas, and there’s so much stuff we can do now that we couldn’t do before,\" he said. \"We also learned a lot. The sheer quantity of choice and consequence present in Divinity makes Baldur’s Gate 3 look like it was a linear game. “Development has been going well, and we can’t wait to show you what we’ve been cooking at PAX East in Boston with a live audience in April. No trailers, no trickery, just pure, unedited live gameplay in which nothing is going to go wrong. Probably. Showing the game directly to our players has always been one of my favourite parts of development, and the team and I can't wait to hear what you think.”",
+   "image": "https://assets-prd.ignimgs.com/2026/12/15/divinity-community-update-screenshot-1797339843532.jpg",
+   "ts": 1797342187.6418734,
+   "msg": 1754
   }
  },
- "updated_at": "2026-12-15T12:06:16Z"
+ "updated_at": "2026-12-15T13:47:03Z"
 }
