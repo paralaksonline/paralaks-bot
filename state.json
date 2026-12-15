@@ -1,7 +1,6 @@
 {
  "telegram_offset": 990434165,
  "seen": {
-  "094ae7dc0279": 1796100123.4277322,
   "dfa16bfab7bb": 1796108338.5842755,
   "c3bb14c73da5": 1796117604.9434197,
   "d2f81d068478": 1796117604.9434536,
@@ -2033,7 +2032,9 @@
   "8e0668564d44": 1797298966.248308,
   "97faecbd9097": 1797298967.9164023,
   "fc601b976b3f": 1797298969.5400379,
-  "584653e4547d": 1797304983.7531216
+  "584653e4547d": 1797304983.7531216,
+  "034619525d03": 1797311405.2405126,
+  "45d2c63bb4be": 1797311406.8247662
  },
  "sent": [
   {
@@ -9631,29 +9632,27 @@
    "game": "Call of Duty: Modern Warfare 4",
    "event": "modern warfare 4 shipment map inclusion detail",
    "msg": 1723
+  },
+  {
+   "id": "034619525d03",
+   "ts": 1797311405.6246545,
+   "source": "Gematsu",
+   "title": "Danganronpa 2×2 details Free Time Events, Island Mode",
+   "game": "Danganronpa 2×2",
+   "event": "danganronpa 2x2 island mode details revealed",
+   "msg": 1724
+  },
+  {
+   "id": "45d2c63bb4be",
+   "ts": 1797311407.1922858,
+   "source": "Gematsu",
+   "title": "Medabots Classics Plus for PC now available in Japan",
+   "game": "Medabots Classics Plus",
+   "event": "medabots classics plus released on pc in japan",
+   "msg": 1725
   }
  ],
  "pending": {
-  "dcfb53ad4ff6": {
-   "url": "https://www.pcgamer.com/games/action/control-resonant-gets-a-free-demo-on-steam-plus-a-major-update-that-adds-photo-mode-and-story-mode-difficulty/",
-   "source": "PC Gamer",
-   "title": "Control Resonant gets a free demo on Steam, plus a major update that adds photo mode and 'Story mode' difficulty",
-   "summary": "If you're not sure whether Control Resonant is the sequel you really wanted, here's your opportunity to find out.",
-   "content": "null I liked Control an awful lot, so when Remedy revealed the sequel, Control Resonant , as a melee-focused action game starring Jesse Faden's weird brother, I had questions. Doubts, even. And in fact I still haven't played it: Our 76% review was largely positive but there's no getting around the game's very big changes, which include not only ditching the Service Weapon for Dylan's mutable Mjolnir, but swapping the confines of the Oldest House for the streets of New York. Anyway, if you are like me and have not yet committed because you're just not sure , I have good news: Remedy has made a Control Resonant demo available on Steam , so you can sample the goods without opening your wallet. The demo includes the game's first main story mission, 'Wake Up,' as well as a training area where you can play with builds, enemies, and powers that normally wouldn't be available until later in the game, and the \"fan-favorite\" Into the Sinkhole story mission. Remedy also shared a Control Resonant yule log for everyone to enjoy. The studio said it's perfectly safe and there's nothing to worry about. The demo also offers two difficulty modes: Story mode, for those who want to enjoy the Control Resonant narrative without worrying too much about getting their ass beat, and the default Normal mode, for those who like a little ass-beating in their lives. And yes, if you dig the demo and decide to lay out the funds for the whole experience, your progress from the \"Wake Up\" mission will carry over so you don't have to do it again. (The other two will not, however, I guess because the training area isn't really part of the story and Into the Sinkhole is further along.) For those who already own Control Resonant, Remedy also dropped the big 1.5 update today, which adds that Story mode option to the main game as well as a photo mode, something very useful in a game like this. There's also a bunch of new outfits, various quality of life improvements, and the usual array of adjustments and fixes. The Control Resonant 1.5 update is live now, the full patch notes are below. New Features & Content Most important details first. FASHION! New outfits and cosmetic items are available for Dylan. Dress Dylan up in the following new threads with names that give nothing away, found at various vendors: Patterned Couture and Patterned Couture Glasses Aketon Plate Carrier M2 Knight Errant Sallet Combat Training Uniform Royale Goatee (does it come with cheese?) Experimental Combat Sigils Carbon-Coated Field Jacket Cold Weather Hat Added the K9 Frequency Receiver cosmetic to the game. Woof! Everyone who has to this date finished the New Game++ mode will be granted this pawesome cosmetic. Everyone who completes New Game++ for the first time from Update 1.5 onward will also be granted the K9 Frequency Receiver. Added Photo Mode. Added Story Mode as an option when starting a new game, as well as a preset in Assist Mode. If you want to experience and focus on the story without any friction or major challenges from combat encounters, then the Story Mode is for you. (Also helps you get back to GTAVI faster once you have done all the Achievements / Trophies in CONTROL Resonant!) Added Recommended Build Power information to the Quest Log to help players assess whether they're ready (or not, here I come, you can't hide) for story missions Added a new upscaling option (QSSR), available by default on base PlayStation 5. Added a new artifact (Prayer Wheel) that helps detect lore collectibles using the mini map, available from vendors. Lore hounds can now more easily sniff out every little tidbit of story hidden away in all the nooks and crannies of the game. Revised the Loadout UI to be more intuitive and added a Tutorial for it. You can now go through all available discussions with Pope and Zoe without having to exit the conversation, travel somewhere, come back and hope they were in the mood to chat again. Implemented various performance optimizations across all platforms. [PC",
-   "image": "https://cdn.mos.cms.futurecdn.net/CXGp73XHJmyU6RY9MzfGzM-1920-80.jpg",
-   "ts": 1796926621.1779943,
-   "msg": 1409
-  },
-  "eac4ff582fa2": {
-   "url": "https://insider-gaming.com/wardogs-to-add-new-map-and-night-mode-in-2027/",
-   "source": "Insider Gaming",
-   "title": "Wardogs To Add New Map and Night Mode in 2027",
-   "summary": "Bulkhead has big plans for 2027 updates in Wardogs, the early access FPS. Night mode and a new map are among the coming changes. The post Wardogs To Add New Map and Night Mode in 2027 appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1796926623.059496,
-   "msg": 1410
-  },
   "3e87ee6204e5": {
    "url": "https://www.polygon.com/video/liam-mcintyre-on-doing-what-in-mocap/",
    "source": "Polygon",
@@ -12633,7 +12632,27 @@
    "image": "https://assets-prd.ignimgs.com/2026/10/21/codwf4dmz-blogroll-1792622752717.jpg",
    "ts": 1797304984.329574,
    "msg": 1723
+  },
+  "034619525d03": {
+   "url": "https://www.gematsu.com/2026/12/danganronpa-2x2-details-free-time-events-island-mode",
+   "source": "Gematsu",
+   "title": "Danganronpa 2×2 details Free Time Events, Island Mode",
+   "summary": "Publisher Spike Chunsoft and developer Gemdrops have released new information and screenshots for Danganronpa 2×2 …",
+   "content": "Publisher Spike Chunsoft and developer Gemdrops have released new information and screenshots for Danganronpa 2×2 … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Danganronpa-2x2_2026_12-14-26_007.jpg",
+   "ts": 1797311405.6246626,
+   "msg": 1724
+  },
+  "45d2c63bb4be": {
+   "url": "https://www.gematsu.com/2026/12/medabots-classics-plus-for-pc-now-available-in-japan",
+   "source": "Gematsu",
+   "title": "Medabots Classics Plus for PC now available in Japan",
+   "summary": "The PC version of Medabots Classics Plus is now available in both Kabuto Ver. and …",
+   "content": "The PC version of Medabots Classics Plus is now available in both Kabuto Ver. and … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Medabots-Classics-PC_12-14-26.jpg",
+   "ts": 1797311407.192289,
+   "msg": 1725
   }
  },
- "updated_at": "2026-12-15T03:27:00Z"
+ "updated_at": "2026-12-15T05:14:03Z"
 }
