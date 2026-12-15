@@ -2081,7 +2081,17 @@
   "9e628daa2294": 1797371963.3047495,
   "b370acff2200": 1797371970.7320926,
   "7540c9e92beb": 1797371972.9105294,
-  "3fc6c5d7cf1d": 1797371974.4365313
+  "3fc6c5d7cf1d": 1797371974.4365313,
+  "a7fd0ba41664": 1797376293.4556513,
+  "3adfdbe2dfc6": 1797376293.4556513,
+  "42772a959330": 1797376338.022866,
+  "33e6de8140dd": 1797376339.6118767,
+  "16fd55ca8c36": 1797376339.6119552,
+  "9a1e77842d3b": 1797376341.1446748,
+  "06c5db463042": 1797376341.1447935,
+  "590e5e4ed7ed": 1797376342.687689,
+  "1de8dbc2fef1": 1797376344.3446743,
+  "97d4dda3c027": 1797376344.3447537
  },
  "sent": [
   {
@@ -9868,49 +9878,45 @@
    "game": "Professor Layton and the New World of Steam",
    "event": "professor layton new world of steam review",
    "msg": 1795
+  },
+  {
+   "id": "42772a959330",
+   "ts": 1797376338.4117322,
+   "source": "IGN",
+   "title": "Path of Exile 2 Players Are Realizing They'll Have to Play a Long Campaign Over and Over",
+   "game": "Path of Exile 2",
+   "event": "path of exile 2 campaign repetitive for seasonal play",
+   "msg": 1796
+  },
+  {
+   "id": "16fd55ca8c36",
+   "ts": 1797376339.944549,
+   "source": "IGN",
+   "title": "An AI Mod Fixed Oblivion Remastered's PC Performance. Why Didn't Bethesda?",
+   "game": "The Elder Scrolls IV: Oblivion Remastered",
+   "event": "oblivion remastered ai mod fixes pc performance",
+   "msg": 1797
+  },
+  {
+   "id": "06c5db463042",
+   "ts": 1797376341.48759,
+   "source": "GamesRadar",
+   "title": "Analyst predicts Microsoft will \"kick off plans to spin off Xbox\" in 2027",
+   "game": "",
+   "event": "analyst predicts microsoft will spin off xbox in 2027",
+   "msg": 1798
+  },
+  {
+   "id": "590e5e4ed7ed",
+   "ts": 1797376343.1445458,
+   "source": "Insider Gaming",
+   "title": "Everything New in Rocket League Season 25",
+   "game": "Rocket League",
+   "event": "rocket league season 25 details announced",
+   "msg": 1799
   }
  ],
  "pending": {
-  "5a13de85564d": {
-   "url": "https://www.eurogamer.net/duskbloods-limited-edition-switch-2",
-   "source": "Eurogamer",
-   "title": "The Duskbloods is getting a limited edition Nintendo Switch 2 for $520, an amiibo, and a big Collector's Edition",
-   "summary": "A limited edition Nintendo Switch 2 themed after The Duskbloods is launching on the same day as FromSoftware's PvPvE multiplayer game, the console maker has announced, alongside a big Collector's Edition and a surprisingly cute amiibo. Read more",
-   "content": "",
-   "image": "https://assetsio.gnwcdn.com/The-Duskbloods-%E2%80%93-Nintendo-Direct-_-Nintendo-Switch-2-1-58-screenshot.png?width=690&quality=85&format=jpg&auto=webp",
-   "ts": 1796987272.2759562,
-   "msg": 1473
-  },
-  "36fae2abb8e5": {
-   "url": "https://www.eurogamer.net/big-walk-xbox-boycott-free-palestine",
-   "source": "Eurogamer",
-   "title": "Untitled Goose Game and Big Walk developer calls for an Xbox boycott on stage at The Game Awards: \"Free Palestine\"",
-   "summary": "House House co-founder and Big Walk designer Jake Strasser called for a boycott on Xbox products last night at The Game Awards 2026 ceremony, while expressing support for the Free Palestine movement. Read more",
-   "content": "",
-   "image": "https://assetsio.gnwcdn.com/A-sunset-in-Big-Walk.png?width=690&quality=85&format=jpg&auto=webp",
-   "ts": 1796987273.885577,
-   "msg": 1474
-  },
-  "8a580fdab506": {
-   "url": "https://insider-gaming.com/opinion-team-falcons-kyousuke-failure-is-as-damning-as-it-is-predictable/",
-   "source": "Insider Gaming",
-   "title": "Opinion: Team Falcons’ kyousuke Failure is as Damning as it is Predictable",
-   "summary": "Team Falcons has announced the benching of kyousuke and karrigan bringing an end to a predictably unworkable roster. The post Opinion: Team Falcons’ kyousuke Failure is as Damning as it is Predictable appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1796987275.564944,
-   "msg": 1475
-  },
-  "60777ad3e570": {
-   "url": "https://www.ign.com/articles/why-gta-6-fans-think-an-easter-egg-hints-at-a-gta-4-remaster-or-liberty-city-expansion",
-   "source": "IGN",
-   "title": "Why GTA 6 Fans Think an Easter Egg Hints at a GTA 4 Remaster or Liberty City Expansion",
-   "summary": "There's a pretty significant GTA 4 Easter egg in GTA 6, and some fans believe it may hint at a remaster or Liberty City expansion in the not-so-distant future.",
-   "content": "There's a pretty significant GTA 4 Easter egg in GTA 6 , and some fans believe it may hint at a remaster or Liberty City expansion in the not-so-distant future. Warning! Spoilers for GTA 6 follow. At the beginning of GTA 4, protagonist Niko Bellic arrives in Liberty City on a boat known as the Platypus. The boat itself doesn't have much of a role in the story outside of the intro, but that opening cutscene made a strong, lasting impression on players. For years, fans have debated what the best GTA game is, and GTA 4 has always remained one of the top picks, thanks to its gritty story and hefty driving mechanics. Rockstar even looked back at GTA 4 for inspiration when making GTA 6. It's clearly a game that has stood the test of time for many, though some would like it to be remastered with a fresh coat of paint and quality-of-life improvements. Could Rockstar have actually teased a GTA 4 remaster is a reality? In GTA 6, players can find the Platypus IV, AKA the ship from the start of GTA 4. It's docked at Milport, and the boat also has the words \"Liberty City\" stamped on it alongside a series of numbers: 290428. GTA 4 was released on April 29 (04/29) in 2008. Found the Platypus from GTA IV in GTA VI by u/Mindtravelller in GTA The reason fans are assuming that this is a tease for a remaster is due to the fact that Rockstar used the number \"28\" instead of \"08.\" Obviously, that'll be the game's 20th anniversary, but specifically calling out a future date, if that is indeed what this is, seems noteworthy. So, is a GTA 4 remaster coming out on April 29, 2028? It seems unlikely it'll be that specific date, as it falls on a Saturday and games are usually released during the week, but it's not unreasonable to see this and assume that Rockstar is teasing something for the future. Rockstar also reportedly considered remastering GTA 4 following Red Dead Redemption 2 , but opted to prioritize the development of GTA 6. As a result, it's possible that Rockstar has circled back to the project now that it has cleared its plate. Or, this could also be hinting at a Liberty City expansion for GTA 6. After all, the game does have a variety of connections to Liberty City (we'll come back to that). That also seems possible, especially after GTA 5 reportedly canceled a Liberty City map expansion sometime in the 2010s. Warning! Major spoilers for GTA 6 Chapter 5 follow . There are a bunch of other references to Liberty City and GTA 4 in GTA 6. If players return to the motel from Chapter 2 and enter Linda's office, they can find a colorful Liberty City postcard in a cubby. It stands out due to it being prominently positioned and highly detailed, particularly in a room that is abandoned. Given the motel has been turned into a warzone, it seems odd that this appears largely untouched. And of course, the most significant link to GTA 4 is that Niko Bellic returns in Chapter 5 . He appears in two missions and, before his exit, he notes that it's time to go back home, though he was starting to like it in Vice City. It could suggest he will return in a future expansion or GTA 6 Online, whenever it's released. It seems like Rockstar is itching to revisit Liberty City. Will it make us wait years for GTA 7 to go back, or will it find another way? We'll just have to wait and find out. We’ve got the Official Grand Theft Auto 6 guide here on IGN, complete with comprehensive walkthroughs for every chapter and mission. No matter where you are in the story, you’ll want to check our guides to Chapter 1 Missables , Chapter 2 Missables , Chapter 3 Missables , and Chapter 4 Missables before moving on. Our guides and interactive map can also help you track down Standout Vehicles and Unique Weapon Variants , plus animals for Fishing and Hunting , collectibles like Discovered Styles , 1010 Murals , WAiNK Locations , and much more.",
-   "image": "https://assets-prd.ignimgs.com/2026/12/10/gta-4-1796945751678.jpg",
-   "ts": 1796992324.4655898,
-   "msg": 1476
-  },
   "008a4e32175d": {
    "url": "https://www.ign.com/articles/ready-or-not-spinoff-warrants-interview-gta-6",
    "source": "IGN",
@@ -12870,7 +12876,47 @@
    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/professor-layton-and-the-new-world-of-steam.webp",
    "ts": 1797371973.236394,
    "msg": 1795
+  },
+  "42772a959330": {
+   "url": "https://www.ign.com/articles/path-of-exile-2-players-are-realizing-theyll-have-to-play-a-long-campaign-over-and-over",
+   "source": "IGN",
+   "title": "Path of Exile 2 Players Are Realizing They'll Have to Play a Long Campaign Over and Over",
+   "summary": "After two years of early access, Path of Exile 2 is fully out, with a completed 6-act campaign. And while plenty of players will likely be satisfied after going through the story once, this is the kind of game that people will be coming back to experience seasonally.",
+   "content": "After two years of early access, Path of Exile 2 is fully out, with a completed 6-act campaign. And while plenty of players will likely be satisfied after going through the story once, this is the kind of game that people will be coming back to experience seasonally. Everyone will go through the game at their own pace, but the Path of Exile 2 campaign was long , even when it was incomplete and in early access. Now, there are two extra acts that finish up the story. The good part is that they seem great; I'm about 25 hours into the Conquerors of Wraeclast league, and I'm at the beginning of act 5, having read most of the dialogue and done all of the objectives on every map so far. When all is said and done, it'll likely have been around 40 hours before I hit endgame and start farming maps. For most RPGs, a long campaign would be a good thing, especially one as good as Path of Exile 2's. Tthe problem is that, due to the nature of the game, some players are starting to get wary of what subsequent playthroughs are going to be like. Unlike Diablo 4, where you finish the campaign once and then skip it on all of your future seasonal characters, Path of Exile 2 makes you replay the campaign every time you start a new character. And, for some players who have been playing and replaying the first half of the game since December 2024, that fatigue is already starting to set in. It's still early in the season, but even before the first week has wrapped, there are already multiple threads popping up on the Path of Exile 2 subreddit, with thousands of comments and upvotes from people dreading the idea of going back through a 40 hour story campaign every four months or so. I spotted the first of these a couple of days ago, when user Agile_Path8085 posted a thread called \"the campaign is exhaustingly long\". In that post, they praise some of the new boss fights, before questioning why the campaign has to be so lengthy. They say, \"Every league starts the same way: I'm excited, eager to jump in, and hungry for new content. But by the time I finish all the acts, I'm already burned out and have little to no motivation left to engage with the endgame loop.\" There are plenty of peole who agree with Agile_Path8085's sentiment. The top comment from user External_Fee6492 says, \"Yeah, in a vacuum it's fine, but in the context of replaying it every 4 months, it is ridiculous.\" That was immediately followed up by user AFromageATrois, who added, \"Or multiple times a league if you wanna try more builds out. So discouraging for that.\" God damn start by u/No_Guarantee1399 in PathOfExile2 Grinding Gear Games' approach to the campaign is nothing new, though. Even in the original Path of Exile, you had to play through the campaign whenever you started a new character, no matter how many times you'd done it. Longtime players are able to eventually get the campaign down to a science and run through it in just a few hours, but the longer campaign in Path of Exile 2 might draw that process out a bit. There are some players who have some ideas for how to streamline the campaign for repeated playthroughs, though. In another thread, again with more than 2,000 upvotes and nearly that many comments, the top comment from user Alientongue suggests shrinking the maps down a bit , saying, \"All they need to do is fix the maps. They have this stupid weird obsession with \"large maps\" cut the dead ends out and shorten the maps then the campaign wont feel like such a drag.\" Grinding Gear Games has already shrunk some of the maps down in the process of Path of Exile 2's time in early access, but there are still some absolutely massive maps, especially in the third act of the game, where you're running through the jungle. I doubt that the developer is going to implement a campaign skip any time soon – it certainly hasn't in the original Path of Exile – but there is definitely some room to trim some of the campaign maps so there's less empty space. At the end of the day, though, mos",
+   "image": "https://assets-prd.ignimgs.com/2026/08/25/path-of-exile-2-1-0-release-date-1787687331803.png",
+   "ts": 1797376338.4117444,
+   "msg": 1796
+  },
+  "16fd55ca8c36": {
+   "url": "https://www.ign.com/articles/an-ai-mod-fixed-oblivion-remastereds-pc-performance-why-didnt-bethesda",
+   "source": "IGN",
+   "title": "An AI Mod Fixed Oblivion Remastered's PC Performance. Why Didn't Bethesda?",
+   "summary": "Back in October, a fan used Claude to create a performance patch for The Elder Scrolls IV: Oblivion Remastered, after developers Bethesda Game Studios and Virtuos left it without updates. Now the experts over at Digital Foundry have put it to the test, and it works surprisingly well.",
+   "content": "Back in October, a fan used Claude to create a performance patch for The Elder Scrolls IV: Oblivion Remastered , after developers Bethesda Game Studios and Virtuos left it without updates. Now the experts over at Digital Foundry have put it to the test, and it works surprisingly well. Digital Foundry got their hands on the mod, created by LTSharpe using Claude, and tested it running in three different parts of the city, both with hardware-based ray tracing and software-based ray tracing using the game's Lumen implementation. The mod improved frame rates by as much as 25% when using Lumen. But what's more impressive than a higher average frame rate is how much the mod reduces the stuttering and uneven frame delivery that the base game is unfortuntately known for. In the comparison shots that Digital Foundry shared, the unmodded version of Oblivion Remastered is absolutely riddled with frame time dips. However, while there is still some variation in the modded version's framerate, it doesn't have the radical peaks and valleys of the original game. Even in a world where the modded version of the game had a lower frame rate, the improved stability would make the game feel smoother. Combine the improved stability with the up to 35% better average performance, though, and the Oblivion remake immediately becomes a much more playable game. It's great that a fan was able to spend some of his Claude tokens to make Oblivion Remastered better, but it really does raise the question of why Bethesda didn't bother doing that itself. The game still hasn't had an official update since July 2025, and it's unlikely that some patch is lurking around the corner for the game. Bethesda's games have always leaned on the community for mods to fix problems, but the radio silence on Oblivion Remastered has been deafening. This is legit embarrassing for Bethesda. Four months ago, this was the answer they shared with me on potentially fixing Oblivion Remastered. That was 15 months after launch. We are now at month 19 and a fan just did it for free. https://t.co/0pNgmG9jfh — MrMattyPlays (@G27Status) December 15, 2026 Over on Twitter, MrMattyPlays posted a screenshot of an email he got from Bethesda PR asking about potential fixes for Oblivion Remastered's performance. He was simply told there's \"nothing we can talk about right now, but the team working on remasters is focused on the Switch 2 launch, which has optimizations we hope to bring back to console/PC.\" He shared that screenshot, along with a caption saying, \"This is legit embarrassing for Bethesda. Four months ago, this was the answer they shared with me on potentially fixing Oblivion Remastered. That was 15 months after launch. We are now at month 19 and a fan just did it for free.\" In his replies, there are plenty of fans talking about how this behavior is expected from Bethesda these days. User ALegendaryDrops added, \"This is a studio that has conditioned both itself and it's audience to expect to have someone else fix their games. 'Does it run? Ship it. the modders will fix it.'\" Another user, JahidStayHumble, posted, \"This company makes it really hard to not to be jaded by them atp, and that sucks to say because this company got me into RPGs.\" The lack of updates is especially brutal because of how well the remaster was received at launch. When IGN reviewed Oblivion Remastered, we gave it an 8, with reviewer Travis Northup saying, \"The Elder Scrolls IV: Oblivion Remastered is a fantastic modernization of an iconic open-world RPG, even if it maintains some of the jank and rough edges of the original.\" It's not clear when or if The Elder Scrolls IV: Oblivion Remastered will get another official performance update from Bethesda Game Studios or Virtuos, but I've reached out to Bethesda for comment, and I'll update this story if I hear back. Regardless, just like with so many other Bethesda games, at least the community has it covered – even if AI helped make it happen.",
+   "image": "https://assets-prd.ignimgs.com/2025/04/25/oblivion-remastered-op-ed-blogroll-1745589159142.jpg",
+   "ts": 1797376339.9445555,
+   "msg": 1797
+  },
+  "06c5db463042": {
+   "url": "https://www.gamesradar.com/games/analyst-predicts-microsoft-will-kick-off-plans-to-spin-off-xbox-in-2027/",
+   "source": "GamesRadar",
+   "title": "Analyst predicts Microsoft will \"kick off plans to spin off Xbox\" in 2027",
+   "summary": "\"The groundwork for that is already happening\"",
+   "content": "null Amid Xbox's ongoing \"reset,\" which has already resulted in thousands of layoffs and numerous game cancelations and studio closures, it's hard to say exactly what's next for the company under Microsoft's stewardship. One analyst, however, predicts it won't be a Microsoft subsidiary for too much longer. New CEO Asha Sharma has outlined vague plans for the future of Xbox at various points in her young tenure, having previously admitted to \"not being in a healthy spot\" and stressing the company \"will not survive\" without \"enduring new IP.\" She has also said clearly and unequivocally that \"Xbox is not for sale\" despite rumors to the contrary, but that hasn't softened speculation that Microsoft could be looking at options to spin off Xbox into a standalone entity. The latest speculation comes from Alinea Analytics' Rhys Elliott, who is bold enough to slap a timeframe on his prediction: \"2027 prediction #1: Microsoft will kick off plans to spin off Xbox,\" says Elliott in a tweet. \"I think 2027 is the year Microsoft stops pretending Xbox is a console business and starts treating it as what it already is: a publisher. And a damn good one at that. \"The Spencer era is over, and Sarah Bond – long considered the heir apparent – is gone, as well. Enter Asha Sharma, of Meta and Instacart fame and with an incredible track record of success.\" Elliott disagrees with comments made by Xbox co-founder Seamus Blackley earlier this year that Xbox will be \"sunsetted\" under Sharma's leadership , and that her appointment is that of a \"palliative care\" physician, but he does see serious issues in the current business model. \"The deeper issue for Xbox is that its parent company is a tech giant, and a hits-driven entertainment business really isn’t compatible with that,\" says Elliott, who adds that Xbox's problems are compounded by a CEO who he says is \"chasing margins above all else,\" and who sees monthly active users (MAUs) \"as a North Star.\" 2027 prediction #1: Microsoft will kick off plans to spin off Xbox. I think 2027 is the year Microsoft stops pretending Xbox is a console business and starts treating it as what it already is: a publisher. And a damn good one at that.The Spencer era is over, and Sarah Bond – long considered the heir apparent – is gone, as well. Enter Asha Sharma, of Meta and Instacart fame and with an incredible track record of success.Xbox co-founder Seamus Blackley made headlines this year for calling Sharma's hiring a \"palliative care doctor\". Oof – hot take, that. Butit's not one I fully agree with. The deeper issue for Xbox is that its parent company is a tech giant, and a hits-driven entertainment business really isn't compatible with that – amplified by the fact that the new CEO is chasing margins above all else, with MAUs as a North Star.The thing is, though, Xbox is already behaving like a multiplatform publisher that keeps its biggest earners on competing storefronts (Steam) and hardware walled gardens (PlayStation and Switch), keeping the lower-stakes titles exclusive. Just look at the upcoming Spyro game, for example.It's clear to me that Xbox is moving towards its PC-based and publisher future, but it's also using PR to shepherd current Xbox console diehards over to PC and hoping they won't notice (most haven't, if X is anything to go by).A standalone Xbox, overseeing Activision, Bethesda and some of the most valuable IP in the business, would be free from margins-matching Azure or the everywhereness of Windows. Separate from the financial stuff, I quite like the sound of a scrappier, game-first Xbox, like the one of old. I reckon the most logical long-term move is to spin off Xbox. The groundwork for that is already happening, but it's not how Xbox communicates to its core console fandomXbox has already done a massive restructure, firing 1,600 this year, with more coming later. It also divested from studios with low ROI, trimming marketing and vendor budgets, and trimming management layers. Of course, all this co",
+   "image": "https://cdn.mos.cms.futurecdn.net/mm3HQX5Sh5mqbuZTgfGBsn-1920-80.jpg",
+   "ts": 1797376341.4875984,
+   "msg": 1798
+  },
+  "590e5e4ed7ed": {
+   "url": "https://insider-gaming.com/rocket-league-season-25-everything-new/",
+   "source": "Insider Gaming",
+   "title": "Everything New in Rocket League Season 25",
+   "summary": "Here is everything Psyonix added in Rocket League Season 25, including a new aerial targets mode, anti-cheat ranked improvements and new cars The post Everything New in Rocket League Season 25 appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1797376343.1445508,
+   "msg": 1799
   }
  },
- "updated_at": "2026-12-15T22:03:28Z"
+ "updated_at": "2026-12-15T23:16:19Z"
 }
