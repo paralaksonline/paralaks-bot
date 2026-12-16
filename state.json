@@ -1,5 +1,5 @@
 {
- "telegram_offset": 990434168,
+ "telegram_offset": 990434169,
  "seen": {
   "16cfaa136624": 1796250667.0107596,
   "0cfee563868c": 1796250715.0821545,
@@ -2163,7 +2163,8 @@
   "432616f72407": 1797457384.0545104,
   "61b491a6a4b7": 1797457427.102666,
   "5d862f818455": 1797457439.1649728,
-  "d277cb8e0e00": 1797457439.1650372
+  "d277cb8e0e00": 1797457439.1650372,
+  "48bfbe5e1d73": 1797459697.872691
  },
  "sent": [
   {
@@ -9968,19 +9969,18 @@
    "game": "Myst",
    "event": "rand miller creator of myst departing cyan worlds",
    "msg": 1856
+  },
+  {
+   "id": "48bfbe5e1d73",
+   "ts": 1797459700.5264719,
+   "source": "Gematsu",
+   "title": "Mega Man: Dual Override launches April 23, 2027",
+   "game": "Mega Man: Dual Override",
+   "event": "mega man dual override release date announced",
+   "msg": 1857
   }
  ],
  "pending": {
-  "7b0d20c25bcb": {
-   "url": "https://insider-gaming.com/knights-of-the-old-republic-not-getting-xbox-game-pass-day-one-yet/",
-   "source": "Insider Gaming",
-   "title": "Knights of the Old Republic Not Getting XBOX Game Pass Day One Yet",
-   "summary": "An accidental asset stated that KOTOR would release on XBOX Game Pass day one, but a new announcement clears that up. The post Knights of the Old Republic Not Getting XBOX Game Pass Day One Yet appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1797014575.952786,
-   "msg": 1522
-  },
   "6546376f341f": {
    "url": "https://www.polygon.com/critical-role-video-game-update-adhoc-studio-dispatch/",
    "source": "Polygon",
@@ -12972,5 +12972,5 @@
    "msg": 1856
   }
  },
- "updated_at": "2026-12-16T21:47:53Z"
+ "updated_at": "2026-12-16T22:26:44Z"
 }
