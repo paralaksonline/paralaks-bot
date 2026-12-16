@@ -2149,7 +2149,12 @@
   "3acaf92d95ff": 1797448334.1677878,
   "d3c6d60900e6": 1797448335.8271408,
   "a9e920edc50b": 1797448335.8272107,
-  "1189e5a45b68": 1797448393.6716254
+  "1189e5a45b68": 1797448393.6716254,
+  "1cd20f5e435c": 1797450666.3064396,
+  "f3646a859a55": 1797450740.6580837,
+  "b850475a94ad": 1797450740.6581116,
+  "12538595329a": 1797450740.6581202,
+  "2a04de954412": 1797450740.6581254
  },
  "sent": [
   {
@@ -9972,19 +9977,18 @@
    "game": "Marathon",
    "event": "marathon free starter edition announced",
    "msg": 1851
+  },
+  {
+   "id": "2a04de954412",
+   "ts": 1797450741.9549239,
+   "source": "Polygon",
+   "title": "Dev Apologizes For Every Game It Ever Made, Says Next Shooter Will Be Free",
+   "game": "",
+   "event": "1047 games apologizes past shooters free",
+   "msg": 1852
   }
  ],
  "pending": {
-  "a25ca2ecfce6": {
-   "url": "https://www.gamesradar.com/games/the-witcher/the-witcher-4-director-wants-to-top-legendary-bloody-baron-questline-in-cd-projekt-reds-new-rpg-with-even-better-writing-and-im-so-ready/",
-   "source": "GamesRadar",
-   "title": "The Witcher 4 director wants to top legendary Bloody Baron questline in CD Projekt Red's new RPG",
-   "summary": "Step aside, The Witcher 3",
-   "content": "<p><br></p> The Witcher 4 made an appearance at The Game Awards last night, revealing Lady Gaga as one of its stars and re-igniting fans' excitement for CD Projekt Red's new RPG – an RPG that might feature quests with more memorable stories than The Witcher 3 did. That's certainly no easy feat, considering how well-written The Witcher 3 is (and how long many of its scattered stories have lived rent-free in my own head). The Bloody Baron quests immediately spring to mind, of course, standing the test of time as boasting some of CD Projekt Red's best writing ever – writing that The Witcher 4 game director Sebastian Kalemba hopes developers will outdo in their upcoming RPG, as per FYNG on YouTube . Kalemba explains that CD Projekt Red's hope with The Witcher 4 is to take things further narratively than they did in The Witcher 3 – particularly in questlines like the iconic Bloody Baron story. That's quite the ambition. The Bloody Baron missions aren't part of any normal questline, after all (and no, not only because of my personal bias). The heart-wrenching journey literally won the 2015 Golden Joystick Award for Best Gaming Moment. Seeing themes as heavy and serious as those involving alcoholism and domestic violence portrayed so well within a medieval-inspired fantasy setting… Well, it's no wonder the Bloody Baron questline remains one of the RPG genre's most memorable. It's packed with emotion and the decisions you make, which, if you're anything like me, will weigh heavily on you for quite some time after playing. It's difficult to imagine The Witcher 4 topping it. Everything we've heard thus far about the new RPG implies it'll be a defining title for years to come, though – and I trust Kalemba when he says the writing will be next-level, even when compared to the likes of the Bloody Baron quests' own. Heck, the director previously said he wants folks to face tough choices in his games \"even if the emotion in the end is sadness\" – because CD Projekt Red devs \"want players to feel rewarded.\" So, here's hoping The Witcher 4 really does deliver an experience as unforgettable as The Witcher 3 did – or perhaps multiple experiences, seeing as CD Projekt Red is gearing up to write what may be its greatest stories yet. CD Projekt Red responds to fan request from 6 years ago with The Witcher 4's Lady Gaga reveal: \"Apologies for the slight delay.\"",
-   "image": "https://cdn.mos.cms.futurecdn.net/GBWUJEEqSPkCAGvUb4ekqK-1920-80.jpg",
-   "ts": 1797014213.2747548,
-   "msg": 1517
-  },
   "bc7ba6610885": {
    "url": "https://www.pcgamer.com/games/fps/after-more-than-3-years-in-early-access-witchfire-the-rpg-shooter-where-you-do-murders-for-the-vatican-is-set-to-launch-in-february/",
    "source": "PC Gamer",
@@ -12974,7 +12978,17 @@
    "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Marathon-F2P_12-16-26.jpg",
    "ts": 1797448334.6270468,
    "msg": 1851
+  },
+  "2a04de954412": {
+   "url": "https://www.polygon.com/splitgate-2-arena-reloaded-halo-with-portals-steam-shooter-1047/",
+   "source": "Polygon",
+   "title": "Dev Apologizes For Every Game It Ever Made, Says Next Shooter Will Be Free",
+   "summary": "Executives at 1047 say they know they messed up with Splitgate and Empulse, and promise to do better on future FPS releases",
+   "content": "Video game studio 1047 Games has had a rough few years. The developer, best known for its sci-fi shooter Splitgate and its 2025 sequel , turned a shaky PC release in 2018 into a console hit in 2021 , where over 10 million players were intrigued by the \" it's Halo , but with portals \" pitch. Five years later, and after an attempted game \"unlaunch,\" a team of almost 200 developers has been whittled down to a mere 25 employees. Empulse, the fast-paced mech shooter 1047 launched in the summer of 2026, flopped hard — dedicated servers were shut down in August, and the Steam version shows a 24-hour peak of four concurrent players in Empulse 's peer-to-peer servers. This succession of events led co-founders Ian Proulx and Nicholas Bagamian to share a lengthy post-mortem on the studio’s website that attempts to explain every misstep along the way .",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/05/empulse-key-art.png",
+   "ts": 1797450741.9549289,
+   "msg": 1852
   }
  },
- "updated_at": "2026-12-16T19:17:08Z"
+ "updated_at": "2026-12-16T19:56:17Z"
 }
