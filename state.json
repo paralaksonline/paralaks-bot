@@ -2088,7 +2088,14 @@
   "0ec372709844": 1797416770.618763,
   "e27102a8ac1e": 1797417104.5055878,
   "a3c961388254": 1797417106.2151196,
-  "8b316657fab1": 1797417106.2151866
+  "8b316657fab1": 1797417106.2151866,
+  "f96926397766": 1797419758.7327015,
+  "c8e55a364754": 1797419758.7327015,
+  "6a87fd96195c": 1797419758.7327015,
+  "6ac9cc406b97": 1797419767.073512,
+  "7c0b2477ffe6": 1797419767.0735493,
+  "b502d1d06633": 1797419772.4816546,
+  "da2a6230a10e": 1797419772.4817228
  },
  "sent": [
   {
@@ -9866,19 +9873,18 @@
    "game": "Saros",
    "event": "saros actor rahul kohli criticizes gaming community discrimination",
    "msg": 1807
+  },
+  {
+   "id": "7c0b2477ffe6",
+   "ts": 1797419771.281556,
+   "source": "Insider Gaming",
+   "title": "Gray Zone Warfare Gets First-Ever Festive Update in Operation Jingle Shells",
+   "game": "Gray Zone Warfare",
+   "event": "gray zone warfare festive update operation jingle shells",
+   "msg": 1808
   }
  ],
  "pending": {
-  "6c11fc93b41b": {
-   "url": "https://insider-gaming.com/you-have-to-play-witcher-3-before-witcher-4-official-account-says/",
-   "source": "Insider Gaming",
-   "title": "You ‘Have To Play’ Witcher 3 Before Witcher 4, Official Account Says",
-   "summary": "With a new look at The Witcher 4 stealing headlines, the game's social media account suggests you \"have to play\" The Witcher 3 first. The post You ‘Have To Play’ Witcher 3 Before Witcher 4, Official Account Says appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1796992369.3375332,
-   "msg": 1485
-  },
   "94e7031e1b98": {
    "url": "https://www.ign.com/articles/final-fantasy-7-revelation-level-4-limit-breaks-omnislash-knights-of-the-round",
    "source": "IGN",
@@ -12868,7 +12874,17 @@
    "image": "https://www.videogameschronicle.com/files/2025/03/saros.jpg",
    "ts": 1797417106.6146119,
    "msg": 1807
+  },
+  "7c0b2477ffe6": {
+   "url": "https://insider-gaming.com/gray-zone-warfare-festive-update-operation-jingle-shells/",
+   "source": "Insider Gaming",
+   "title": "Gray Zone Warfare Gets First-Ever Festive Update in Operation Jingle Shells",
+   "summary": "Gray Zone Warfare's first-ever festive update is here, with the Operational Jingle Shells event going live across Lamang. The post Gray Zone Warfare Gets First-Ever Festive Update in Operation Jingle Shells appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1797419771.2815592,
+   "msg": 1808
   }
  },
- "updated_at": "2026-12-16T10:35:42Z"
+ "updated_at": "2026-12-16T11:20:07Z"
 }
