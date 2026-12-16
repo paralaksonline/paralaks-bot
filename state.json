@@ -1,13 +1,6 @@
 {
  "telegram_offset": 990434168,
  "seen": {
-  "97bbd286f5b6": 1796223006.9406025,
-  "f78decc9dd29": 1796223031.9489977,
-  "26a0d662184f": 1796223031.9495673,
-  "08c99115e4d6": 1796223033.670751,
-  "9282c8817a2b": 1796223035.3659604,
-  "b56a9e8d841a": 1796223037.0736794,
-  "e395ffac2b9e": 1796223038.756689,
   "2fb8342c0b9b": 1796230265.7726088,
   "ab574555a116": 1796230265.7726088,
   "29b250c7cd77": 1796230265.7726088,
@@ -2123,45 +2116,19 @@
   "453ed59cc753": 1797431497.4290931,
   "867c95f108d4": 1797431499.1322956,
   "98393b87ec27": 1797431499.1324172,
-  "5bf4aa4a67ed": 1797431581.7876031
+  "5bf4aa4a67ed": 1797431581.7876031,
+  "3c7ddebbc8e2": 1797434145.4136598,
+  "4643f42b941e": 1797434145.4136598,
+  "b9fd33d58b55": 1797434170.5745473,
+  "98855b60ca28": 1797434172.1065564,
+  "dd40376fc217": 1797434172.1066406,
+  "ff4f1cfb08f5": 1797434172.1066482,
+  "7e440d3550dc": 1797434184.0658321,
+  "4b773859b53b": 1797434184.065909,
+  "ec0efb121e08": 1797434184.065926,
+  "43baf204a4b0": 1797434184.0659323
  },
  "sent": [
-  {
-   "id": "26a0d662184f",
-   "ts": 1796223032.4706225,
-   "source": "Eurogamer",
-   "title": "The number of Steam games with gen-AI disclosures is on the rise, and it's making Steam's already challenging discoverability problem worse",
-   "game": "",
-   "event": "steam generative ai disclosures increasing trend",
-   "msg": 878
-  },
-  {
-   "id": "08c99115e4d6",
-   "ts": 1796223034.1658542,
-   "source": "Eurogamer",
-   "title": "Thief: The Dark Project Remastered review",
-   "game": "Thief: The Dark Project Remastered",
-   "event": "thief the dark project remastered review",
-   "msg": 879
-  },
-  {
-   "id": "9282c8817a2b",
-   "ts": 1796223035.8735633,
-   "source": "Polygon",
-   "title": "Rockstar Co-Founder Announces New Satirical Open-World Adventure Game",
-   "game": "",
-   "event": "dan houser absurd ventures announces satirical game",
-   "msg": 880
-  },
-  {
-   "id": "b56a9e8d841a",
-   "ts": 1796223037.5565686,
-   "source": "Gematsu",
-   "title": "Pokemon Pokopia DLC ‘Expansion Pass Part 2: Dazzling Decorations’ details new features, version 3.0.0 update",
-   "game": "Pokemon Pokopia",
-   "event": "pokemon pokopia expansion pass part 2 details",
-   "msg": 881
-  },
   {
    "id": "734989ebe4fd",
    "ts": 1796230305.6243095,
@@ -10009,29 +9976,27 @@
    "game": "Valorant",
    "event": "team liquid confirms valorant 2027 roster",
    "msg": 1838
+  },
+  {
+   "id": "b9fd33d58b55",
+   "ts": 1797434170.9064214,
+   "source": "GamesRadar",
+   "title": "24 years since changing PS2 history, \"enhanced\" Ratchet and Clank lands on PS5 and PS4 with extra features and more",
+   "game": "Ratchet & Clank",
+   "event": "ratchet and clank enhanced release ps4 ps5",
+   "msg": 1839
+  },
+  {
+   "id": "ff4f1cfb08f5",
+   "ts": 1797434182.8657131,
+   "source": "Insider Gaming",
+   "title": "Star Wars: Knights of the Old Republic Was Almost Pulled From The Game Awards Unless They Paid",
+   "game": "Star Wars: Knights of the Old Republic",
+   "event": "kotor remake almost pulled from game awards",
+   "msg": 1840
   }
  ],
  "pending": {
-  "cc1b9d59d08e": {
-   "url": "https://insider-gaming.com/details-the-lord-of-the-rings-legolas/",
-   "source": "Insider Gaming",
-   "title": "New Details on The Lord of the Rings: Legolas Revealed",
-   "summary": "After its reveal at The Game Awards 2026, Crystal Dynamics has released new details for The Lord of the Rings: Legolas The post New Details on The Lord of the Rings: Legolas Revealed appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1797004818.5780504,
-   "msg": 1504
-  },
-  "5b9b93f6a234": {
-   "url": "https://www.gamesradar.com/games/the-witcher/cd-projekt-red-responds-to-fan-request-from-6-years-ago-with-the-witcher-4s-lady-gaga-reveal-apologies-for-the-slight-delay/",
-   "source": "GamesRadar",
-   "title": "CD Projekt Red responds to fan request from 6 years ago with The Witcher 4's Lady Gaga reveal",
-   "summary": "These conversations stretch way back",
-   "content": "<p>Anthony is an Irish entertainment and games journalist, now based in Glasgow. He previously served as Senior Anime Writer at Dexerto and News Editor at The Digital Fix, on top of providing work for Variety, IGN, Den of Geek, PC Gamer, and many more. Besides Studio Ghibli, horror movies, and The Muppets, he enjoys action-RPGs, heavy metal, and pro-wrestling. He interviewed Animal once, not that he won’t stop going on about it or anything.</p> Among the reveals and revelations from The Game Awards, we learned that the one and only Lady Gaga is in The Witcher 4 . To commemorate her involvement, CD Projekt Red took some time to highlight how this comes full circle on a joke from six years ago, because the studio is nothing if not committed. The popstar multi-hyphenate shows up as Aurelia Vanderhoff in the upcoming fantasy RPG, a central revelation of the newest trailer. A welcome surprise to many, her arrival was heralded in a Twitter exchange from 2020. When CD Projekt Red highlighted that one of her dancers in the '911' music video is wearing a Witcher amulet, a fan asked if she could have a role in the next entry of Geralt's adventures. Their wish has been granted, and the studio made sure to tell the person properly. \"It's done – apologies for the slight delay,\" the official The Witcher Twitter account says in a response to the fan's old request just this morning, hours after the ceremony had finished. Someone on that dev team has held onto that little exchange for all this time, waiting for today, and they made sure to have their moment. @HamArtPop @ladygaga It’s done - apologies for the slight delay. December 11, 2026 In another tweet, it's hinted this wasn't easy to put together. A player incredulously asked how anyone at the developer and publisher was able to keep Lady Gaga a secret, to which whomever takes care of social media insinuated it's been a gradual crawl here. \"It’s a long story. But it magically worked out,\" tweets the official The Witcher account. And I'm already looking forward to hearing it once the next game comes out, in 2028. The wait won't be as long as you might think, either. CD Projekt Red embraces AI for efficiency, but The Witcher 4 and Cyberpunk 2 are made \"by people\" for \"everything the player sees and experiences.\"",
-   "image": "https://cdn.mos.cms.futurecdn.net/85yjcAbidzNhCR6DyMQQMZ-1920-80.jpg",
-   "ts": 1797004822.7093217,
-   "msg": 1505
-  },
   "052ad03040de": {
    "url": "https://www.gematsu.com/2026/12/honkai-star-rail-version-4-8-update-traveler-from-the-film-reel-launches-december-23",
    "source": "Gematsu",
@@ -13011,7 +12976,27 @@
    "image": null,
    "ts": 1797431582.4959743,
    "msg": 1838
+  },
+  "b9fd33d58b55": {
+   "url": "https://www.gamesradar.com/games/ratchet-and-clank/24-years-since-changing-ps2-history-enhanced-ratchet-and-clank-lands-on-ps5-and-ps4-with-extra-features-and-more/",
+   "source": "GamesRadar",
+   "title": "24 years since changing PS2 history, \"enhanced\" Ratchet and Clank lands on PS5 and PS4 with extra features and more",
+   "summary": "I ask you again: who needs new games?",
+   "content": "<p>Jasmine is a Senior Staff Writer at GamesRadar+. Raised in Hong Kong and having graduated with an English Literature degree from Queen Mary, University of London, she started her games journalism career as a freelancer with TheGamer and Tech Radar Gaming before joining GamesRadar+ full-time in 2023. (You might also have seen a few of her shorter reviews printed in SFX Magazine!)</p><p>As part of the Features team, her duties include attending game previews and key international conferences such as Gamescom and Digital Dragons in between regular interviews, opinion pieces, and the occasional news or guides stint. In her spare time, you'll likely find Jasmine thinking/talking about Resident Evil, purchasing another book she's unlikely to read, or complaining about the weather.</p> Insomniac Games' enhanced Ratchet and Clank has just launched on PS5 and PS4, a massive win for anyone seeking the warm, nostalgic embrace of the best PS2 games this winter. Announced by the Marvel's Spider-Man developer on Twitter , the surprise re-release sees the platforming man-and-robot duo's first adventure souped up for modern consoles, featuring \"enhanced with up-rendering, rewind, quick save, custom video filters, and trophies,\" according to Insomniac. Right back to the beginning 🔧🚀 The original Ratchet & Clank officially lands on PS4 and PS5 today, enhanced with up-rendering, rewind, quick save, custom video filters, and trophies! 🏆 Download via PlayStation Plus Premium or get it separately in supported regions: https://t.co/XmJ9asea0n December 15, 2026 It might not be the full Ratchet and Clank remake that the rumor mill has been speculating upon all year, but it's safe to say that remasters, remakes, and enhanced relaunches have been all the rage in 2026. I sank another 200 hours into The Witcher 3: Wild Hunt Remastered for the GamesRadar+ RPG Club , rejoiced when Capcom put all three classic Resident Evil games on Steam back in April, and The Legend of Zelda: Ocarina of Time remake is ready and waiting for me under the Christmas tree so I can finally enjoy one of the best games of 2026 on my Switch 2. OG Ratchet and Clank's long-awaited re-entry to PlayStation consoles is just the cherry on top of a fantastic year of nostalgia, and my backlog seems teeming with far fewer new games than I'd expected because of it... Insomniac had to ditch Spider-Man's open-world for Marvel's Wolverine because Logan is \"not somebody who has a friendly neighborhood\"",
+   "image": "https://cdn.mos.cms.futurecdn.net/JBQnkJbqNQZHeLRYadwcWm-1920-80.jpg",
+   "ts": 1797434170.9064322,
+   "msg": 1839
+  },
+  "ff4f1cfb08f5": {
+   "url": "https://insider-gaming.com/star-wars-knights-of-the-old-republic-almost-pulled-the-game-awards/",
+   "source": "Insider Gaming",
+   "title": "Star Wars: Knights of the Old Republic Was Almost Pulled From The Game Awards Unless They Paid",
+   "summary": "After its trailer was leaked by Xbox, Star Wars: Knights of the Old Republic was nearly pulled from The Game Awards. The post Star Wars: Knights of the Old Republic Was Almost Pulled From The Game Awards Unless They Paid appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1797434182.8657174,
+   "msg": 1840
   }
  },
- "updated_at": "2026-12-16T14:36:58Z"
+ "updated_at": "2026-12-16T15:20:18Z"
 }
