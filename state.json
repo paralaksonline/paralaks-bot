@@ -2132,7 +2132,17 @@
   "14c5fd078f28": 1797436531.388239,
   "f716fb640c53": 1797436531.3883126,
   "117921f5b148": 1797436531.3883307,
-  "a6f34d046588": 1797436531.3883371
+  "a6f34d046588": 1797436531.3883371,
+  "edcc878439ea": 1797438311.8888764,
+  "853c9ad09529": 1797438311.8888764,
+  "7802a27edd2e": 1797438354.7844653,
+  "e6f9550fe858": 1797438354.784502,
+  "13459750c6a5": 1797438356.3957186,
+  "8226db828a73": 1797438356.3958,
+  "537d51cba855": 1797438356.3958116,
+  "9e0449f8fe2e": 1797438357.9344106,
+  "fd1bbf066295": 1797438357.9344857,
+  "2e8435d10678": 1797438357.9344954
  },
  "sent": [
   {
@@ -10009,29 +10019,27 @@
    "game": "",
    "event": "steam replay 2026 is officially live",
    "msg": 1841
+  },
+  {
+   "id": "e6f9550fe858",
+   "ts": 1797438355.1956093,
+   "source": "GamesRadar",
+   "title": "After 14 years, Star Citizen devs are finally releasing a game",
+   "game": "Squadron 42",
+   "event": "squadron 42 release date announced june 2027",
+   "msg": 1842
+  },
+  {
+   "id": "537d51cba855",
+   "ts": 1797438356.734313,
+   "source": "PC Gamer",
+   "title": "Why The Witcher 4 is doubling down on schools even though author Andrzej Sapkowski calls them 'unworthy of development and narratively incorrect'",
+   "game": "The Witcher 4",
+   "event": "thewitcher4 director explains witcher schools concept",
+   "msg": 1843
   }
  ],
  "pending": {
-  "f7a91e91ec78": {
-   "url": "https://www.gematsu.com/2026/12/wuthering-waves-version-4-0-update-embers-of-the-everbright-launches-december-22",
-   "source": "Gematsu",
-   "title": "Wuthering Waves version 4.0 update ‘Embers of the Everbright’ launches December 22",
-   "summary": "Kuro Games will release the version 4.0 update for free-to-play open-world action RPG Wuthering Waves, …",
-   "content": "Kuro Games will release the version 4.0 update for free-to-play open-world action RPG Wuthering Waves… Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Wuthering-Waves-Update_12-11-26.jpg",
-   "ts": 1797009370.4544456,
-   "msg": 1507
-  },
-  "e69bebac4277": {
-   "url": "https://www.gamesradar.com/games/final-fantasy/final-fantasy-7-revelation-file-size-even-bigger-than-square-enix-warned-calling-for-at-least-250-gb-for-the-new-jrpg-even-more-than-gta-6/",
-   "source": "GamesRadar",
-   "title": "Final Fantasy 7 Revelation file size even bigger than Square Enix warned, calling for some 250 GB",
-   "summary": "Prepare your SSD",
-   "content": "<p><br></p> Final Fantasy 7 Revelation got a brand-new trailer during The Game Awards showcase last night, followed by a chart outlining the JRPG's hardware requirements from Square Enix – a chart that might leave you shocked. We knew the threequel would be big. Developers previously warned fans it's \"probably going to be around 200 GB of game\" – which is a lot, to say the least. The thing is, though, Final Fantasy 7 Revelation won't need 200 GB. It'll need more than that, actually… a good bit more. Square Enix reveals as much in a new post on Twitter , going over the long-awaited third part to its Final Fantasy 7 remake trilogy's hardware requirements on PC. These requirements note that players will need to have at least 250 GB of free SSD space to download Final Fantasy 7 Revelation. That's a whole 50 GB more than Square Enix said we could expect in the past, and somehow more than GTA 6 itself calls for on consoles (212 GB, so a solid 38 GB under Revelation's mind-boggling figure). Unsurprisingly, folks are in disbelief – and they're not afraid to voice said disbelief, judging by the comments. Revealing the Final Fantasy VII Revelation PC specs. https://t.co/WetZZ16o3o December 11, 2026 One disgruntled fan exclaims, \"OPTIMIZED YOUR GOD DAMN GAME! Holy fucking shit, COMPRESSION IS A LOST ART!\" Indeed, it is, anon. Indeed, it is. Long gone are the days of games asking for just a few mere spare GB. Another person adds, \"That says how many gigs?\" And, of course, further down, somebody makes the GTA 6 comparison: \"Damn, this game is about to be bigger than GTA 6.\" In file size, at least, it certainly is. I suppose it does make sense, however. The devs did declare that they don't believe \"a game will ever compare in terms of scale across three titles ever again\" – and it's not difficult to see why. Final Fantasy 7 Revelation appears to be graphically and technically impressive, too, calling for an RTX 3060 for medium visual settings and a 5070 Ti for high. So, it's not just a clean SSD you'll need if you're interested in playing. Here's hoping that, come its April 8 release date next year, Final Fantasy 7 Revelation delivers and then some – I don't want to be clearing out all my installed games (and mods, rest in peace) for nothing, after all. OG Final Fantasy 7 director wanted more drastic changes for the JRPG remake – but younger staff wanted to keep it faithful.",
-   "image": "https://cdn.mos.cms.futurecdn.net/FQ5khEHb3JStvARrDTxd8Q-1920-80.jpg",
-   "ts": 1797009372.2240365,
-   "msg": 1508
-  },
   "ecd17a92682d": {
    "url": "https://insider-gaming.com/developers-confirm-the-witcher-4-trailer-was-made-in-game/",
    "source": "Insider Gaming",
@@ -13011,7 +13019,27 @@
    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/06/polygon-steam-stock-art-bloom-v2.jpg",
    "ts": 1797436530.1881254,
    "msg": 1841
+  },
+  "e6f9550fe858": {
+   "url": "https://www.gamesradar.com/games/action/after-14-years-star-citizen-devs-are-finally-releasing-a-game-a-spin-off-to-their-unfinished-space-mmo-thats-also-been-over-a-decade-in-the-making/",
+   "source": "GamesRadar",
+   "title": "After 14 years, Star Citizen devs are finally releasing a game",
+   "summary": "Squadron 42 is finally launching to show us what Mark Hamill, Henry Cavill, and the rest of the all-star cast have been up to",
+   "content": "null It's been 14 years since Star Citizen was first revealed, and developer Cloud Imperium Games still hasn't given any indication about when its epic space MMO will finally escape the realm of betas and early access. Fear not, though, because the studio is finally making plans to actually release a game: the narrative-driven spin-off, Squadron 42, launches in 2027. Squadron 42 launches for PC on June 30, 2027, to be precise. The game is a spiritual successor to Wing Commander, a series led by Cloud Imperium head Chris Roberts, and you'll see plenty of that DNA here as you pilot starfighters in combat and live alongside the rest of the crew of a massive capital ship in between missions. \"Blending spectacular, expansive set pieces with intimate, character-driven narratives,\" the official press releases enthuses, \"Squadron 42 channels the scale and drama of a blockbuster space epic into an interactive experience, putting players at the center of the action. From piloting combat ships and engaging in intense space battles to fighting on foot and exploring capital ships, space stations and frontier outposts, players will face a wide range of challenges that call for skill, strategy and quick thinking.\" The devs tease that – as in Wing Commander – the story may play out differently depending on your choices or how missions go in the campaign. The narrative is led by an all-star cast, several of which previously appeared in the FMV-driven parts of the Wing Commander series. The stars include \"Mark Hamill, Gary Oldman, Gillian Anderson, Ben Mendelsohn, Henry Cavill, Andy Serkis, John Rhys-Davies, Jonathan Bailey, Mark Strong, Alix Wilton Regan, Damson Idris, Liam Cunningham, Jane Perry and more.\" For me, a single-player Wing Commander tribute is a much more compelling pitch than whatever Star Citizen is at this point, but there's a dedicated cult of deep-pocketed players still awaiting word on when the MMO will reach its ultimate form. Certainly, Cloud Imperium Games needs a bit of a PR win at this point, as $1 billion later, Star Citizen hasn't been impressing anyone in the latest dev streams . Here's hoping Squadron 42 is worthwhile. These are the best space games available today.",
+   "image": "https://cdn.mos.cms.futurecdn.net/montZ77Btm4tNsd3DhGUEh-1920-80.jpg",
+   "ts": 1797438355.1956146,
+   "msg": 1842
+  },
+  "537d51cba855": {
+   "url": "https://www.pcgamer.com/games/the-witcher/why-the-witcher-4-is-doubling-down-on-schools-even-though-author-andrzej-sapkowski-calls-them-unworthy-of-development-and-narratively-incorrect/",
+   "source": "PC Gamer",
+   "title": "Why The Witcher 4 is doubling down on schools even though author Andrzej Sapkowski calls them 'unworthy of development and narratively incorrect'",
+   "summary": "Game director Sebastian Kalemba loves the \"world building of this concept\".",
+   "content": "null CDPR is continuing to develop the concept of Witcher schools in The Witcher 4 , after they played a significant role in the previous game—but they aren't really part of the books. The whole idea was spawned from a throwaway line in The Last Wish, which author Andrzej Sapkowski now considers a mistake . \"A single sentence about some 'school of the Wolf' mysteriously made its way into The Last Wish,\" Sapkowski explained in a Reddit AMA back in 2025. \"I later deemed it unworthy of development and narratively incorrect, even detrimental to the plot. Therefore, later I never included or referenced any Witcher Gryffindors or Slytherins again. Never.\" This hasn't turned CDPR off the idea, though, and now we're getting to meet Witchers from other schools. \"Introducing a new Witcher from School of Griffin is a big thing for us because we want to make schools a real thing,\" game director Sebastian Kalemba recently told us. \"A school is not only a medallion, but it's everything else too.\" He goes on to explain how the character of the Griffin school differs from the other schools because of their connection to royalty—\"they are supported by the king\"—which makes it their duty to slay any monsters that appear. And because they are from the northern kingdom of Kovir, \"a hazardous place\" with bigger monsters, their fighting style and gear reflects that. It gives CDPR a way to make Witchers feel less homogenous and mechanically diverse. So Kalemba isn't fazed by Sapkowski's comments. \"You know, Andrzej, I adore him, and he created an amazing world, but the way we approach the books and our games for us is canon. So when Andrzej leaves us some breadcrumbs, it's great.\" He doesn't see it as changing the lore established by Sapkowski, rather it's an expansion of a concept that the author did hint at—even if he now regrets it. Sapkowski didn't need to go into detail about Witcher schools because it didn't serve the plot, but for the games, says Kalemba, \"the concept of schools is extremely valuable\". \"I love the aspect of world building in this concept,\" Kalemba continues. \"Because the environment, the surroundings and the challenges that come from the place kind of define you. So there is this synergy between Griffins and Kovir. You can tell that they have heavier swords. What's the reason behind this? Because there are monsters that have shell skin.\" The schools also allow CDPR to maintain the RPG concept of classes, too, even in a game that doesn't have an overt class system. It's something Sapkowski never had to consider, but is a significant boon for a videogame. The Witcher 4 isn't expected to release until 2028, but we'll undoubtedly hear a bit more about its approach to the schools before then. 2026 games : All the upcoming games Best PC games : Our all-time favorites Free PC games : Freebie fest Best FPS games : Finest gunplay Best RPGs : Grand adventures Best co-op games : Better together",
+   "image": "https://cdn.mos.cms.futurecdn.net/h6CBcER4ecWGTSWuwNkjT-1920-80.jpg",
+   "ts": 1797438356.7343175,
+   "msg": 1843
   }
  },
- "updated_at": "2026-12-16T15:59:26Z"
+ "updated_at": "2026-12-16T16:29:52Z"
 }
