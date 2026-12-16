@@ -2089,7 +2089,9 @@
   "44bb4614da3c": 1797406843.108494,
   "8816329efb9f": 1797410314.2968054,
   "c740344f99df": 1797410314.2968054,
-  "26c891454c22": 1797410314.2968054
+  "26c891454c22": 1797410314.2968054,
+  "8ccfb4953d06": 1797413435.6350062,
+  "d2928a288034": 1797413440.0911303
  },
  "sent": [
   {
@@ -9867,19 +9869,18 @@
    "game": "Pragmata",
    "event": "pragmata sales surpass three million units",
    "msg": 1804
+  },
+  {
+   "id": "d2928a288034",
+   "ts": 1797413440.6201258,
+   "source": "Eurogamer",
+   "title": "Armored Core 6 Fires of Rubicon quadruples its player numbers on Steam following the reveal of Prisoner's Vigil",
+   "game": "Armored Core VI: Fires of Rubicon",
+   "event": "armored core 6 player count surges after prisoners vigil reveal",
+   "msg": 1805
   }
  ],
  "pending": {
-  "143dac8bd7f9": {
-   "url": "https://www.ign.com/articles/bioshock-memento-mori-five-major-details-from-the-trailer-explained",
-   "source": "IGN",
-   "title": "BioShock Memento Mori: Five Major Details From the Trailer Explained",
-   "summary": "BioShock is back with the newly revealed trailer for Memento Mori, but what is happening in this cryptic cinematic? We break it down.",
-   "content": "It’s been a long, long wait, but we finally have our first look at the next BioShock game . Revealed at The Game Awards 2026, BioShock Memento Mori is the next installment in the distinctive shooter series, and its debut cinematic trailer is as mysterious as it is exciting. But while it provides many more questions than answers, this first look has plenty to dig into. We’ve studied every shot to try and decipher exactly what developer Lightkeeper is communicating, and it looks like once again we can expect BioShock to tell a story about human obsession and failure. Here’s everything we think the BioShock Memento Mori trailer reveals. The Man During the final act of 2013’s BioShock Infinite , it’s revealed that the series takes place in a multiverse. This allows for completely different worlds and stories within each game, but all of them are linked by three things. As Elizabeth explains: “There's always a lighthouse. There's always a man. There's always a city.” So let's start with the man. The cinematic begins with an explorer suddenly awakening. We’ll address where he is in a moment, but the important thing this unnamed gentleman addresses is the when . His large sideburns are distinctly the facial hair fashion of the 1960s and ‘70s. As he regains consciousness, he pulls out a photograph of a man whose hairstyle, turtleneck sweater, and large sunglasses also point to the era. And, finally, the music that plays as the logo is revealed – Everybody’s Gotta Live, by the LA-based rock band Love – was released in 1974. All signs point to the 1970s as our era. But what is this man doing in what appears to be a completely inhospitable frozen wasteland? The answer may be on the back of that photograph of the man in sunglasses: the word “unkillable.” Is our protagonist attempting to discover a way to kill the man in the photo? Or does he want to acquire his powers of immortality? This is where the game’s title becomes important: memento mori is a Latin phrase that translates to “remember that you must die.” It’s clear that the next BioShock will explore themes of mortality. And there’s more to dig into as the trailer progresses. The Lighthouse As the rules dictate, we also have a lighthouse. This one is located in the middle of a snowy tundra, and unless the ground is actually frozen ocean, this is quite an unusual place for a lighthouse to be. That’s far from the strangest thing about it, though: the building is tilted, seemingly wrestled sideways by a great number of frozen hands. From the little we see, it’s impossible to tell if this is an intentional sculpture or the result of some kind of Plasmid-like phenomenon, but both would be in-keeping with BioShock’s past. The city of Rapture from the original two games was obsessed with the idea of strength and man’s will to seize his own destiny. And in Atlas, the first game’s shadowy guide, there was of course the reference to not just Ayn Rand’s Atlas Shrugged, but the mythological figure of Atlas himself, who is typically depicted with the strength to hold up the heavens. Perhaps these hands represent the strength to re-shape the world, tearing down ideas that are an affront to humanity? One could argue that there’s no bigger insult to our lives than death, and as the trailer’s events show, this lighthouse is directly linked to death. The steps leading to it are scattered with corpses, and its door sports an unusual red symbol… a symbol matched by another printed onto the bullet that the man uses to blow out his own brains. But rather than kill him, this act of suicide transports the man to a whole new place – seemingly a sunny beach lined with palm trees. As in the previous BioShock games, the lighthouse is a gateway to another world. But where the original lighthouse plunged us into the ocean’s depths and Infinite’s fired us high into the clouds, it seems like Memento Mori’s lighthouse demands a heavy sacrifice to take you to its destination. It demands death. The Symbol Let’s take",
-   "image": "https://assets-prd.ignimgs.com/2026/12/11/bioshock-thumb-blogroll-1796965487721-1796987492116.jpg",
-   "ts": 1796992335.8847275,
-   "msg": 1482
-  },
   "9c12c1d97326": {
    "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-fans-furious-as-the-game-awards-casually-spoil-one-of-rockstars-final-missions-with-no-warning-i-genuinely-cant-believe-they-did-that/",
    "source": "GamesRadar",
@@ -12869,7 +12870,17 @@
    "image": "https://www.gematsu.com/wp-content/uploads/2026/12/PRAGMATA-Sales_12-15-26_Artwork.jpg",
    "ts": 1797390293.2469049,
    "msg": 1804
+  },
+  "d2928a288034": {
+   "url": "https://www.eurogamer.net/armored-core-6-steam-player-numbers-boost-prisoners-vigil-reveal",
+   "source": "Eurogamer",
+   "title": "Armored Core 6 Fires of Rubicon quadruples its player numbers on Steam following the reveal of Prisoner's Vigil",
+   "summary": "The reveal of Armored Core Prisoner's Vigil at The Game Awards 2026 last Friday was one of the show's biggest surprises. We'd suspected FromSoftware to be making an announcement, but we didn't expect that to be a new Armored Core game. Read more",
+   "content": "",
+   "image": "https://assetsio.gnwcdn.com/armored-core-prisoner-vigil.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "ts": 1797413440.62013,
+   "msg": 1805
   }
  },
- "updated_at": "2026-12-16T08:42:29Z"
+ "updated_at": "2026-12-16T09:34:37Z"
 }
