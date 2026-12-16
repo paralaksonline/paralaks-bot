@@ -2157,7 +2157,13 @@
   "e347efe6dd7a": 1797455319.55249,
   "01fe502b29eb": 1797455319.5524957,
   "68f77d38df04": 1797455319.5525012,
-  "f1cebfecfa43": 1797455430.3745193
+  "f1cebfecfa43": 1797455430.3745193,
+  "4a2e61de51a4": 1797457384.0545104,
+  "b916b8c6b917": 1797457384.0545104,
+  "432616f72407": 1797457384.0545104,
+  "61b491a6a4b7": 1797457427.102666,
+  "5d862f818455": 1797457439.1649728,
+  "d277cb8e0e00": 1797457439.1650372
  },
  "sent": [
   {
@@ -9953,19 +9959,18 @@
    "game": "World of Warcraft",
    "event": "world of warcraft forever hardcore mode release date",
    "msg": 1855
+  },
+  {
+   "id": "61b491a6a4b7",
+   "ts": 1797457437.9648418,
+   "source": "Insider Gaming",
+   "title": "Rand Miller, Creator of Myst, Departing Cyan Worlds",
+   "game": "Myst",
+   "event": "rand miller creator of myst departing cyan worlds",
+   "msg": 1856
   }
  ],
  "pending": {
-  "de1619a44402": {
-   "url": "https://www.gamesradar.com/games/simulation/indie-devs-new-cozy-life-sim-rpg-for-animal-lovers-is-perfect-amid-wait-for-stardew-valley-1-7-as-fans-dub-it-the-absolute-cutest-game-i-have-ever-seen-in-my-life/",
-   "source": "GamesRadar",
-   "title": "Indie dev's new \"cozy life sim RPG for animal lovers\" is perfect amid wait for Stardew Valley 1.7",
-   "summary": "Wish Upon A Llama is a gem",
-   "content": "<p><br></p> Cozy gamers searching for something new to play while awaiting more Stardew Valley content in its big 1.7 update , look no further than Wish Upon A Llama – a delightful life sim RPG mashup all about raising adorable animals . Wish Upon A Llama is almost too cute to handle. Having just launched a couple of days ago on PC, PlayStation 5, the Xbox Series X|S, and Nintendo Switch as indie developer Millionhare Studios' debut title, this wholesome sim lets you live life as a rancher in a pastel-perfect town. As the dev describes on its Steam page, it's a perfect game for all \"animal lovers,\" seeing you breed, care for, and raise various critters, ensuring they're fit for adoption and in tip-top shape. Wish Upon A Llama scratches other elements you might hope to see from bangers like Stardew Valley, too, including romance – and even raising children. Reviews on Valve's platform have already pinned Wish Upon A Llama as a \"Very Positive\" game as well, with folks praising its comfy vibes and fun gameplay loop. One person dubs it \"the absolute cutest game I have ever seen in my life,\" for example, while another writes, \"This has thoroughly scratched my cozy, Stardew Valley, fun little side game itch.\" Plenty of fans praise its inclusion of minigames, too, of which there are apparently a load of – something I'm quite keen on myself (just no Journey of the Prairie King, please). As one review reads, \"Incredibly fun with interesting characters. A lot of minigames when interacting with people and animals alike.\" Wish Upon A Llama is also currently on sale in celebration of its release, so if you're as sold on its vibrant aesthetic and cutesy creatures as I am, you can snag it now for just $17.99 at a nice 10% off – I know I will be. Searching for more new games to wishlist? Browse through our roundup of the best upcoming indie games for other great titles to look forward to.",
-   "image": "https://cdn.mos.cms.futurecdn.net/i7HTPWjQW8fwXhA95dkE9H-1920-80.jpg",
-   "ts": 1797014574.1127822,
-   "msg": 1521
-  },
   "7b0d20c25bcb": {
    "url": "https://insider-gaming.com/knights-of-the-old-republic-not-getting-xbox-game-pass-day-one-yet/",
    "source": "Insider Gaming",
@@ -12955,7 +12960,17 @@
    "image": "https://assets-prd.ignimgs.com/2026/11/05/rulesetsthumb-1793902309981.png",
    "ts": 1797455318.3523316,
    "msg": 1855
+  },
+  "61b491a6a4b7": {
+   "url": "https://insider-gaming.com/rand-miller-departing-cyan-worlds/",
+   "source": "Insider Gaming",
+   "title": "Rand Miller, Creator of Myst, Departing Cyan Worlds",
+   "summary": "A legend in the gaming industry, Rand Miller, creator of Myst, is retiring from his CEO role at Cyan Worlds, the studio he co-founded. The post Rand Miller, Creator of Myst, Departing Cyan Worlds appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1797457437.964847,
+   "msg": 1856
   }
  },
- "updated_at": "2026-12-16T21:14:25Z"
+ "updated_at": "2026-12-16T21:47:53Z"
 }
