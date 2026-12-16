@@ -1,17 +1,6 @@
 {
  "telegram_offset": 990434168,
  "seen": {
-  "aeddc56e9382": 1796244565.4673285,
-  "b11fc619c990": 1796244565.4673285,
-  "55d148e9bd28": 1796244739.871791,
-  "da4dfdf8c2d2": 1796244741.5083919,
-  "a1e241937aa8": 1796244743.6934555,
-  "fdbe7f3b4012": 1796244745.3349497,
-  "29b9f6701086": 1796244747.0790968,
-  "df801e41470e": 1796244747.079172,
-  "526347b643e9": 1796244748.7048786,
-  "5d0e4f733fd4": 1796244750.349036,
-  "cb98f2285381": 1796244798.4766595,
   "16cfaa136624": 1796250667.0107596,
   "0cfee563868c": 1796250715.0821545,
   "8481c12f02cc": 1796250716.777944,
@@ -2159,72 +2148,18 @@
   "7d6e538cad2a": 1797452858.7054849,
   "37390fa1103a": 1797452860.6472607,
   "ccd49df71d09": 1797452860.6473413,
-  "b5d84ba5beeb": 1797452860.6473534
+  "b5d84ba5beeb": 1797452860.6473534,
+  "ff12ac5aecb9": 1797455315.8938973,
+  "264751316316": 1797455317.7845492,
+  "7ac8ddbe2ce8": 1797455317.7846282,
+  "c13b4c7406fa": 1797455319.5524173,
+  "7db67752737a": 1797455319.5524805,
+  "e347efe6dd7a": 1797455319.55249,
+  "01fe502b29eb": 1797455319.5524957,
+  "68f77d38df04": 1797455319.5525012,
+  "f1cebfecfa43": 1797455430.3745193
  },
  "sent": [
-  {
-   "id": "55d148e9bd28",
-   "ts": 1796244740.3082802,
-   "source": "IGN",
-   "title": "EA Sets Up Iron Man Game Reveal With Trailer Teaser, First Look Image",
-   "game": "Marvel's Iron Man",
-   "event": "ea iron man game trailer teaser",
-   "msg": 898
-  },
-  {
-   "id": "da4dfdf8c2d2",
-   "ts": 1796244742.4933183,
-   "source": "IGN",
-   "title": "WoW Forever December 1 Hotfix Is Showing the Cracks in Blizzard's Reboot",
-   "game": "World of Warcraft",
-   "event": "wow forever december hotfix community issues",
-   "msg": 899
-  },
-  {
-   "id": "a1e241937aa8",
-   "ts": 1796244744.1347883,
-   "source": "Polygon",
-   "title": "Forget Crimes, GTA 6 Players Are Spending Hours on Its Most Peaceful Activity",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 players spending time birdwatching",
-   "msg": 900
-  },
-  {
-   "id": "fdbe7f3b4012",
-   "ts": 1796244745.878974,
-   "source": "IGN",
-   "title": "GTA 6 Is the Best-Selling Physical Game of 2026 in the United States, Despite Not Having a Disc",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 best selling physical game us 2026",
-   "msg": 901
-  },
-  {
-   "id": "df801e41470e",
-   "ts": 1796244747.504773,
-   "source": "Gematsu",
-   "title": "Xbox announces developer updates for performance, shipping, and testing",
-   "game": "",
-   "event": "xbox announces developer updates performance testing",
-   "msg": 902
-  },
-  {
-   "id": "526347b643e9",
-   "ts": 1796244749.1487732,
-   "source": "Polygon",
-   "title": "Inside 2026’s Best Video Game Action",
-   "game": "",
-   "event": "inside 2026 best video game action",
-   "msg": 903
-  },
-  {
-   "id": "5d0e4f733fd4",
-   "ts": 1796244750.7920122,
-   "source": "IGN",
-   "title": "Fate/Extra Record: We Played the Remake’s Alice in Wonderland-Inspired Round 3",
-   "game": "Fate/Extra Record",
-   "event": "fate extra record preview remake round 3",
-   "msg": 904
-  },
   {
    "id": "0cfee563868c",
    "ts": 1796250715.5777829,
@@ -10000,29 +9935,27 @@
    "game": "",
    "event": "halo studios and methodical games leadership changes",
    "msg": 1853
+  },
+  {
+   "id": "ff12ac5aecb9",
+   "ts": 1797455316.584422,
+   "source": "IGN",
+   "title": "What to Expect from GTA 6 in 2027",
+   "game": "Grand Theft Auto VI",
+   "event": "gta 6 2027 expectations and future content",
+   "msg": 1854
+  },
+  {
+   "id": "7ac8ddbe2ce8",
+   "ts": 1797455318.3523283,
+   "source": "IGN",
+   "title": "World of Warcraft Forever's Hardcore Mode Launches February 4",
+   "game": "World of Warcraft",
+   "event": "world of warcraft forever hardcore mode release date",
+   "msg": 1855
   }
  ],
  "pending": {
-  "ef8731ed132a": {
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/after-turning-down-rockstar-one-gta-6-radio-host-took-the-role-once-he-could-block-bands-he-didnt-like-i-would-never-pick-that-song-i-hate-this-f-king-band/",
-   "source": "GamesRadar",
-   "title": "After rejecting Rockstar, a GTA 6 radio host took the role once he could block bands he didn’t like",
-   "summary": "Slayer's guitarist knows what he enjoys",
-   "content": "<p>Anthony is an Irish entertainment and games journalist, now based in Glasgow. He previously served as Senior Anime Writer at Dexerto and News Editor at The Digital Fix, on top of providing work for Variety, IGN, Den of Geek, PC Gamer, and many more. Besides Studio Ghibli, horror movies, and The Muppets, he enjoys action-RPGs, heavy metal, and pro-wrestling. He interviewed Animal once, not that he won’t stop going on about it or anything.</p> One of the coolest parts of GTA 6 is Kerry King and Tom Araya of Slayer hosting The Chamber. It just rules hearing them introduce a cavalcade of classic and contemporary rock and heavy metal, and as it turns out, one of them would only partake if they could curate the playlist to some extent. In an interview with Radioaktiva Colombia , King revealed that picking the tunes was a prerequisite for his involvement in Rockstar's sequel. \"I’m sure the first pass at it, I was probably not interested at all, because I like to be very hands-on in things I do and things that have my name attached to it,\" he starts. \"At one point, they're like, 'Pick out songs you want to have on your radio station,'\" he continues. \"And I thought really hard about it, between friends of mine in bands, bands I admire, historical bands that I like.\" You can see all of that across the tracks and artists chosen. You've got Slayer themselves, naturally, and their big four thrash contemporaries in Anthrax, Metallica, and Megadeth, as well as fellow riff merchants from the same era in Overkill, Testament, Exodus, and Flotsam and Jetsam. Iron Maiden, Judas Priest, and Dio are included, as well as the heavy metal OGS themselves, Black Sabbath. Mastodon and Power Trip represent more modern scenes, and System of a Down fly the flag for nu metal. There are others too - it's a worthy playlist, and one that took discussion because King had no bones about telling the devs who he doesn't approve of. \"They send back some of my names with some other ones, I’m like, ‘I would never pick this song. I would never pick that song. I hate this fucking band,'\" he states. \"We had to go back and forth a couple of times until [I said] 'Alright, I'm happy with this.'\" He diplomatically avoids revealing which bands he rejected, but as a longtime fan, there are a few I can imagine he shrugged off pretty strongly. Let's just say the lack of any glam rock or metal won't have surprised anyone who knows Slayer. King recorded all his parts in a single session in a separate studio from Araya's, because they live in different parts of the US. \"I did my part [in one day] and I haven't heard anything about it other than it came out and people are happy about it. I should check it out one of these days,\" he says. \"Tom lives in the middle of Texas in nowhereville and I live in New York City where everything is so we are two very different people but through the magic of technology we sound like we're in the same room,\" he adds. GTA 6 fans furious as The Game Awards casually spoil one of Rockstar's final missions with no warning: \"I genuinely can't believe they did that\"",
-   "image": "https://cdn.mos.cms.futurecdn.net/ruB3Hrjv4rqSN9d38kkzEV-1920-80.jpg",
-   "ts": 1797014216.635186,
-   "msg": 1519
-  },
-  "4cb352c76313": {
-   "url": "https://www.gamesradar.com/games/action/dead-rising-wreckoning-trailers-rough-framerate-caught-fans-attention-but-not-the-way-you-would-think-runs-like-complete-dogs-t-were-so-back/",
-   "source": "GamesRadar",
-   "title": "Dead Rising Wreckoning trailer gameplay \"Runs like complete dogs**t,\" fans say \"we're so back\"",
-   "summary": "I can already tell it's better than Dead Rising 4 at least",
-   "content": "null Dead Rising Wreckoning's trailer featured some really rough performance issues, and the series' fans couldn't be happier. Despite taking home zero awards from its 13 nominations during a landmark year for the publisher, Capcom had a pretty good night as far as announcements were concerned. We got fresh looks at previously-announced stuff like Resident Evil Veronica gameplay and Tifa in Street Fighter 6, our first look at the Resident Evil Requiem DLC , and two beloved franchises finally making their return with new Dead Rising and Ace Attorney games announced. The Dead Rising trailer was just as silly as the rest of the franchise, but it was a lot less polished than you'd expect from Capcom, especially in terms of frame rate. And while the game is still early in development given its 2028 release date, it was still a bit of a shocker to see a trailer this rough. In a world where the rules of life and death have an asterisk, one man must fight to survive the film lot from hell using everything and anything as a weapon... In 2028, Frank West returns... Dead Rising Wreckoning! Coming to PS5, XBOX Series X|S, Switch 2, and Steam! https://t.co/ynryKeeKfF December 11, 2026 That being said, from personal experience I know Dead Rising fans are a hearty bunch, and one look at Twitter shows the fanbase celebrating this trailer. One post reads \"Dead Rising that runs like complete dogshit were so back\" while another posts a video of a wrestling crowd cheering with the caption \"new Dead Rising at 10 fps.\" Some people in Capcom's replies genuinely are pretty turned off by how rough it looks, but the sickos know what's up. The trailer also matches an earlier leak that mentioned Frank West in a movie studio with a story set between Dead Rising 1 and 2 as well as the return of the camera mechanic. This leak also said the time limit mechanic will return, which gives me hope that Capcom will nail it this time, as listening to the time limit naysayers is how we ended up with the series-killing Dead Rising 4. As a diehard fan of the series – especially the first game – I can say I'm feeling pretty positive about the sequel overall. It seemingly retains the goofy tone of the original without the over-the-top elements like mech suits that made the sequels bland, and the return of eccentric \"Psychopath\" villains are a welcome addition. Plus if the leaked details are to be believed I'm already convinced… I just hope the frame rate is a bit better. Clair Obscur: Expedition 33 director asks Capcom what we've all been thinking – \"Still no Devil May Cry 6?\"",
-   "image": "https://cdn.mos.cms.futurecdn.net/CBBi7NbJkQQvooGj97STHV-1920-80.png",
-   "ts": 1797014218.3094127,
-   "msg": 1520
-  },
   "de1619a44402": {
    "url": "https://www.gamesradar.com/games/simulation/indie-devs-new-cozy-life-sim-rpg-for-animal-lovers-is-perfect-amid-wait-for-stardew-valley-1-7-as-fans-dub-it-the-absolute-cutest-game-i-have-ever-seen-in-my-life/",
    "source": "GamesRadar",
@@ -13002,7 +12935,27 @@
    "image": null,
    "ts": 1797452859.4471664,
    "msg": 1853
+  },
+  "ff12ac5aecb9": {
+   "url": "https://www.ign.com/articles/what-to-expect-from-gta-6-in-2027",
+   "source": "IGN",
+   "title": "What to Expect from GTA 6 in 2027",
+   "summary": "Grand Theft Auto 6 may have already launched on console, but there's still plenty more to come from Rockstar's latest. From \"sideways expansion\", story DLC, a PC version, and Online, here's what to expect from GTA 6 in 2027.",
+   "content": "I’m not sure if you noticed, but Grand Theft Auto 6 recently launched. A record-setting hit from both a critical and commercial standpoint, many of us are still working our way through its vast, dense open world and Jason and Lucia’s story that blazes across it. But, despite still being in the midst of enjoying it, that’s not going to stop us from being a little greedy. Plenty of unknowns remain about the future of GTA 6, whether that's story DLC, a PC release, or the presumed addition of an online multiplayer component. So, let’s have a little fun speculating a little about what we can maybe expect to see from Rockstar in 2027. PC Release The most obvious next step in GTA 6’s lifespan would appear to be a PC release. Historically, Rockstar has tended to wait between 12 and 18 months after the initial console release before launching its games on PC — GTA 5 originally arrived on PS3 and Xbox 360 on September 13, 2013, before coming to Windows on April 14, 2015. Red Dead Redemption 2 made the same move on November 5, 2019, following its October 26, 2018, PS4 and Xbox One launch. But could the wait be much shorter for PC players this time around? Reportedly, it might be as early as the first quarter of 2027 , as four separate sources told GamesBeat back in October. That may sound surprisingly soon, but GTA 6 has launched into a different video games industry and technological world as a whole. The race to illegally port or “vibecode” an AI-generated PC version of GTA 6 has been on since its November 19 release, with Rockstar quick to shut down any attempts. The developer will surely be eager to get its version out before imitations become even more prevalent. Could that much-desired 60fps option also be unlocked on Windows? Many also subscribe to the theory that whatever GTA 6’s version of GTA Online looks like will arrive alongside, or at least shortly after, that PC release. GTA Online GTA 6 Online, GTA Online 2, or simply GTA Online. Whatever it may be called, it remains the biggest unknown about Rockstar’s latest. It’s safe to assume that it’s happening, despite no official confirmation from the studio of its existence — the current version of GTA Online rakes in so much money that leaving that opportunity on the table would be a bigger crime than any committed in the game — but when? The truth is, there’s no pressure on Rockstar at all to rush this. GTA 6 has already made over $5 billion, which should just about be enough to keep the lights on, meaning Online can be polished ahead of its release. It’s not like the studio’s track record with launching live-service components is squeaky clean, either. The original GTA Online’s first few weeks and months were plagued with issues, rendering it virtually unplayable at release. There’s no denying that lessons have been learned since then, though, turning the mode into the behemoth it is today. Rockstar, and players, will be hoping those teachings have been put to use this time around to deliver a top-tier experience from day one. Leonida feels primed for living a second life in. The possibilities that come to mind are as exciting as they are plentiful, from riding around in gangs of four and holding up banks, to hosting mini golf tournaments that will no doubt get far more heated than they should be — golf clubs can and will be used as vehicles to enact blunt force trauma. Me? I simply plan on popping to the nearest salon, buying the best Paul Newman-esque moustache I can, and becoming Vice City’s number one pool hustler. The systems already embedded into the single-player story should translate perfectly to a multiplayer experience. Each member of your crew can take on different aspects of a heist, thanks to the number of varied options to approach each. One can watch the door for cops and hold them off if they turn up, as one threatens staff members to unload the cash onto the desk, all while somebody else has stealthed their way into the backrooms to wipe the security camera f",
+   "image": "https://assets-prd.ignimgs.com/2026/12/15/lookback-lookforward-gta6-blogroll-1797342625891.jpg",
+   "ts": 1797455316.5844288,
+   "msg": 1854
+  },
+  "7ac8ddbe2ce8": {
+   "url": "https://www.ign.com/articles/world-of-warcraft-forevers-hardcore-mode-launches-february-4",
+   "source": "IGN",
+   "title": "World of Warcraft Forever's Hardcore Mode Launches February 4",
+   "summary": "World of Warcraft Classic's Hardcore ruleset has been one of the most popular ways to play the game ever since it came out in 2023, especially among streamers. Now, World of Warcraft Forever will finally get its own Hardcore ruleset on February 4.",
+   "content": "World of Warcraft Classic's Hardcore ruleset has been one of the most popular ways to play the game ever since it came out in 2023, especially among streamers. Now, World of Warcraft Forever will finally get its own Hardcore ruleset on February 4. Blizzard posted the news on Twitter, announcing the new ruleset is coming to the game with a gif of an Undead character walking next to an Abomination that looks a lot like Gordo in the Tirisfal Glades. Blizzard has also a blog post with a few details about how Hardcore is going to work in Forever, and it's quite similar to how it works in Classic. If you start a Hardcore character, it'll exist on an exclusive Hardcore server and, to put it simply, if you die, your character is dead for good. You can't run back to your corpse, and you can't be resurrected by other players or yourself (assuming you're a Shaman with Reincarnation or have a Soulstone). Blizzard also changed some mechanics for Hardcore characters, such as a 24-hour dungeon lockout for players under level 60, along with taking away Paladins' ability to use their Hearthstone while bubbled. Make peace with your mortality 🪦 The Hardcore Ruleset launches in WoW: Forever on Feb 4! https://t.co/0rHdYfsvmr — World of Warcraft (@Warcraft) December 16, 2026 Importantly, though, WoW Forever is very much not WoW Classic. The team hasn't been shy about changing mechanics, and it's no different for Hardcore. Along with a traditional Hardcore mode, Blizzard is also adding a Self-Found mode. This kind of mode has been a thing in ARPGs like Path of Exile 2 and Diablo for years, and it essentially turns off trading with other players in any way. The only difference is that you'll still be able to play with other people. Instead, it looks like you select the option at character creation, and your character will have a buff that enables Self-Found mode. While active, you won't be able to send or receive mail, use the Auction House, or trade with other players – which includes Enchanting. However, unlike similar modes in some ARPGs, you can turn it off by visiting a vendor in each of the major cities, though you won't be able to turn it back on. Blizzard will also be adding some new Legacy achievements, along with new player titles. WoW streamer MrGM found some of these achievements and posted them on Twitter , and they apparently include reaching different levels while playing Hardcore, along with beating certain dungeon and quest enemies. Hardcore was huge for Classic when it first came out, and if anything, Forever is going to make it even more popular. After all, Forever is still fresh off of the biggest launch in WoW history , and this February 4 update should give it another shot in the arm when it comes out. Hopefully by then Blizzard will have the progression and balance of WoW Forever figured out , particularly when it comes to dungeons and the economy.",
+   "image": "https://assets-prd.ignimgs.com/2026/11/05/rulesetsthumb-1793902309981.png",
+   "ts": 1797455318.3523316,
+   "msg": 1855
   }
  },
- "updated_at": "2026-12-16T20:31:35Z"
+ "updated_at": "2026-12-16T21:14:25Z"
 }
