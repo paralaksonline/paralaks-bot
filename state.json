@@ -1,9 +1,6 @@
 {
  "telegram_offset": 990434166,
  "seen": {
-  "bec038c72ee1": 1796173486.4716015,
-  "fd68610b97d8": 1796173664.3088684,
-  "82bdd1aa6a20": 1796173665.8393416,
   "87e24c283885": 1796181846.0798004,
   "21ef70611f48": 1796181891.3232272,
   "74be3c879f99": 1796181892.9986699,
@@ -2087,18 +2084,12 @@
   "39c15fc8c915": 1797380810.96864,
   "06f143250aef": 1797380889.4398553,
   "2b4822180e17": 1797380889.4398835,
-  "625ec8f2bd47": 1797380891.0846367
+  "625ec8f2bd47": 1797380891.0846367,
+  "0010823809ca": 1797385165.9339242,
+  "f37e4e7e7f38": 1797385165.9339547,
+  "d2b7f4f231cf": 1797385167.4753187
  },
  "sent": [
-  {
-   "id": "fd68610b97d8",
-   "ts": 1796173664.639206,
-   "source": "IGN",
-   "title": "Every BioShock Game Is Coming to Xbox Game Pass This Month",
-   "game": "",
-   "event": "bioshock games coming to xbox game pass",
-   "msg": 861
-  },
   {
    "id": "21ef70611f48",
    "ts": 1796181891.7985895,
@@ -9883,29 +9874,27 @@
    "game": "",
    "event": "steam replay annual review released",
    "msg": 1801
+  },
+  {
+   "id": "f37e4e7e7f38",
+   "ts": 1797385166.275197,
+   "source": "Gematsu",
+   "title": "Persona 4 Revival ‘Costume Change Vol. 1’ trailer",
+   "game": "Persona 4 Revival",
+   "event": "persona 4 revival costume change vol 1 trailer",
+   "msg": 1802
+  },
+  {
+   "id": "d2b7f4f231cf",
+   "ts": 1797385167.8157048,
+   "source": "GamesRadar",
+   "title": "CD Projekt Red says it's \"too early\" to say if The Witcher 4 will be on Switch 2",
+   "game": "The Witcher 4",
+   "event": "the witcher 4 switch 2 release undecided",
+   "msg": 1803
   }
  ],
  "pending": {
-  "29c22deff640": {
-   "url": "https://insider-gaming.com/final-fantasy-7-revelation-pc-specs-revealed/",
-   "source": "Insider Gaming",
-   "title": "Final Fantasy 7 Revelation PC Specs Revealed",
-   "summary": "The minimum, recommended, and ultra PC specs for Final Fantasy 7 Revelation has been revealed ahead of its April launch. The post Final Fantasy 7 Revelation PC Specs Revealed appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1796992330.73484,
-   "msg": 1479
-  },
-  "9b6c57c530e6": {
-   "url": "https://www.ign.com/articles/microsoft-issues-statement-in-response-to-big-walk-devs-xbox-boycott-speech-at-the-game-awards",
-   "source": "IGN",
-   "title": "Microsoft Issues Statement in Response to Big Walk Dev's Xbox Boycott Speech at The Game Awards",
-   "summary": "Microsoft has issued a statement in response to a developer’s call to boycott Xbox during an acceptance speech at The Game Awards.",
-   "content": "Microsoft has issued a statement in response to a developer’s call to boycott Xbox during an acceptance speech at The Game Awards. After an introduction from Hollywood actor Giancarlo Esposito, Big Walk developer Jake Strasser appeared to blindside The Game Awards by declaring “free Palestine” and telling the audience to cancel their Xbox Game Pass subscriptions accepting the Games for Impact award. Strasser, co-founder of Melbourne-based indie studio House House, said: “I couldn’t stand up here talking about the impact we have on each other and the world without saying this: free Palestine.” That sparked significant applause in the audience. He continued: “There are things we can do together to try an end this genocide: cancel your Game Pass subscription, boycott Xbox games, free Palestine.” Giancarlo Esposito (@quiethandfilms) presents Big Walk with the Games for Impact award. @house_house_ #TheGameAwards https://t.co/5TDm2RYdrI — The Game Awards (@thegameawards) December 11, 2026 Now, Microsoft has issued a statement in response to Variety : “We respect the right of creators and players to express their views. We take human rights seriously, including how our technology is used around the world. Following an investigation into the use of Microsoft technology by the Israeli Ministry of Defense, Microsoft discontinued certain cloud storage and AI services to the Ministry and has strengthened its oversight and safeguards. The findings and actions Microsoft is taking are available at https://aka.ms/2025InvestigationSummary.” House House released clever co-op puzzle adventure Big Walk earlier this year on PC, PlayStation 5, and Nintendo Switch 2, leaving Xbox Series X and S out in the cold. Big Walk was critically acclaimed upon release, earning a 91 rating on Metacritic and multiple appearances on Game of the Year contender lists. Since then, fans had wondered why the game failed to come out on Xbox. In a statement published to its website , House House said it made the decision as part of its support for campaign group Boycott, Divestment, Sanctions (BDS), which describes itself as a “Palestinian-led movement for freedom, justice and equality.” BDS lists Xbox as a “priority” target, and has launched a campaign calling on gamers, streamers, and developers to boycott Microsoft’s gaming efforts. As reported by the BBC , Microsoft's work with the Israeli government has been a controversial issue, including within the company itself, prompting protests by some employees. House House indicated that it won't release Big Walk on Xbox \"until Microsoft and/or Xbox have been removed as BDS boycott targets.\" House House’s statement, issued in October, is republished in full below: Regarding Xbox In June 2026 we announced that the release of Big Walk would be limited to computers, Switch 2 and PS5. Since then, we have received many messages and comments, asking about a future Xbox release. We would like to address those questions here: We have made the decision not to release Big Walk on Xbox, in accordance with the Palestinian-led BDS (Boycott, Divestment, Sanctions) movement’s call to boycott Microsoft, and their designation of Microsoft Games (and Xbox) as a priority boycott target. If you need help understanding our motives, we would recommend reading about why Microsoft is a BDS priority target, the successes this kind of pressure has already had on Microsoft, and especially, watching this great introductory piece by People Make Games. It has always been our intention for Big Walk to be played by groups of friends, and we know that keeping the game off Xbox runs counter to those intentions. This decision means that some people will miss out on playing Big Walk with their friends, and we understand the disappointment we’re causing. We are disappointed too. We would love for people to be able to play the game on Xbox, but not until Microsoft and/or Xbox have been removed as BDS boycott targets. We’ve made this decision with the belief t",
-   "image": "https://assets-prd.ignimgs.com/2026/12/11/gettyimages-2309319562-1796987283507.jpg",
-   "ts": 1796992332.6183925,
-   "msg": 1480
-  },
   "2569abbdaf29": {
    "url": "https://www.gamesradar.com/games/rpg/fittingly-star-wars-knights-of-the-old-republic-remake-calls-on-a-mass-effect-and-dragon-age-veteran-to-bring-the-iconic-bioware-rpgs-protagonist-to-life/",
    "source": "GamesRadar",
@@ -12885,7 +12874,27 @@
    "image": "https://cdn.mos.cms.futurecdn.net/cJ5UsnAyeCLjdYB4U2CWYb-1920-80.jpg",
    "ts": 1797380891.5003712,
    "msg": 1801
+  },
+  "f37e4e7e7f38": {
+   "url": "https://www.gematsu.com/2026/12/persona-4-revival-costume-change-vol-1-trailer",
+   "source": "Gematsu",
+   "title": "Persona 4 Revival ‘Costume Change Vol. 1’ trailer",
+   "summary": "ATLUS has released a new trailer for Persona 4 Revival introducing the first set of …",
+   "content": "ATLUS has released a new trailer for Persona 4 Revival introducing the first set of … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/P4R-Costumes_12-15-26.jpg",
+   "ts": 1797385166.2752023,
+   "msg": 1802
+  },
+  "d2b7f4f231cf": {
+   "url": "https://www.gamesradar.com/games/the-witcher/cd-projekt-red-says-its-too-early-to-say-if-the-witcher-4-will-be-on-switch-2-but-we-want-our-releases-to-reach-the-broadest-possible-audiences/",
+   "source": "GamesRadar",
+   "title": "CD Projekt Red says it's \"too early\" to say if The Witcher 4 will be on Switch 2",
+   "summary": "The Witcher 4's Game Awards trailer didn't include a Switch 2 logo",
+   "content": "null CD Projekt Red fans were quick to notice that The Witcher 4's showing at The Game Awards 2026 was missing the Switch 2 logo that would indicate the upcoming RPG is coming to Nintendo's current console. Whatever is or isn't happening behind the scenes between Nintendo and CDPR, however, the studio now says it's too early to say whether The Witcher 4 will be on Switch 2 at all. For some context, The Witcher 3 first came to the original Switch in 2019, a couple of years after the Switch's launch. Meanwhile, CDPR's more current RPG, Cyberpunk 2077, was a Switch 2 launch title. Together, this sets up a pretty strong precedent for future CDPR games to launch on Nintendo platforms, but it's unclear if that'll be the case with The Witcher 4. \"It’s too early to talk about the availability of The Witcher 4 on the Nintendo Switch 2,\" CDPR chief financial officer Piotr Nielubowicz told investors during the company's latest earnings call ( transcript ). \"But you know our approach – as a rule, we want our releases to reach the broadest possible audiences.\" Nintendo consoles have been a challenge for AAA developers since the Wii due to technical limitations compared to their contemporaries. The Switch and Switch 2 have been particularly challenging due to the fact that they can be docked and undocked for mobile play, confining the CPU, GPU, and other internal components to a very small form factor. That said, The Witcher 3 and Cyberpunk 2077 are great examples of games you wouldn't think possible on a mobile console somehow running at an acceptable frame rate despite significant visual tradeoffs. If I had to put money on it, I'd guess that The Witcher 4 will eventually come to Switch 2, but it's very possible it'll skip the console when it launches in 2028. It's easy to achieve performance parity across consoles like PS5 and Xbox Series X, but the Switch 2 could require a lot more time and resources to get the job done. It sounds like CDPR is keen on a Switch 2 version, it's just unclear if and when it'll be able to get one that's up to its and Nintendo's quality standards. The Witcher 4 devs say Geralt's story isn't done, but \"his role is changing\" as Ciri takes over",
+   "image": "https://cdn.mos.cms.futurecdn.net/b8nyaGhHxxyrYLuenzgzej-1920-80.jpg",
+   "ts": 1797385167.8157089,
+   "msg": 1803
   }
  },
- "updated_at": "2026-12-16T00:32:07Z"
+ "updated_at": "2026-12-16T01:43:24Z"
 }
