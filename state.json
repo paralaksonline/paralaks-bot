@@ -1,5 +1,5 @@
 {
- "telegram_offset": 990434167,
+ "telegram_offset": 990434168,
  "seen": {
   "97bbd286f5b6": 1796223006.9406025,
   "f78decc9dd29": 1796223031.9489977,
@@ -2100,7 +2100,20 @@
   "4fcba0184e0e": 1797425156.622021,
   "aeecf503afc8": 1797425156.622058,
   "b945ff00c46c": 1797425158.3338811,
-  "c6492a061f52": 1797425159.958926
+  "c6492a061f52": 1797425159.958926,
+  "24238b240ef5": 1797428397.216799,
+  "5c4c1f418c9a": 1797428397.216799,
+  "77419be7e096": 1797428416.7774818,
+  "a0b08ac5abd3": 1797428416.7775183,
+  "8b07870028db": 1797428416.777526,
+  "47beb88d60f2": 1797428418.4773977,
+  "017578746e68": 1797428420.0870657,
+  "e7783674c232": 1797428421.7128496,
+  "269a05a89661": 1797428421.712929,
+  "ffbcd3d09875": 1797428421.7129476,
+  "c792fa61614a": 1797428540.204242,
+  "ab1b67312bcb": 1797428540.2042718,
+  "d3262c2e5ff5": 1797428542.054379
  },
  "sent": [
   {
@@ -9887,59 +9900,63 @@
    "game": "Exodus",
    "event": "exodus hits one million wishlists",
    "msg": 1817
+  },
+  {
+   "id": "8b07870028db",
+   "ts": 1797428417.277267,
+   "source": "IGN",
+   "title": "BioWare Co-Founder Says the Canadian Government's Interest in Saving the Studio Has Died Down",
+   "game": "",
+   "event": "bioware co founder canadian government support",
+   "msg": 1823
+  },
+  {
+   "id": "47beb88d60f2",
+   "ts": 1797428418.886927,
+   "source": "GamesRadar",
+   "title": "Witcher 4 devs couldn't wait to bring \"red flag\" Iorveth back, but \"needed a bigger stage\" first",
+   "game": "The Witcher 4",
+   "event": "witcher 4 iorveth return details",
+   "msg": 1824
+  },
+  {
+   "id": "017578746e68",
+   "ts": 1797428420.5127392,
+   "source": "Eurogamer",
+   "title": "Grand Theft Auto 6 is no mockery of \"weird Florida\" - it's a loving homage",
+   "game": "Grand Theft Auto VI",
+   "event": "gta 6 florida homage gameplay impressions",
+   "msg": 1825
+  },
+  {
+   "id": "ffbcd3d09875",
+   "ts": 1797428422.1526334,
+   "source": "VGC",
+   "title": "Nintendo is reportedly toughening its Switch eShop guidelines to prevent ‘slop’ and clone games",
+   "game": "",
+   "event": "nintendo eshop guidelines updated against clone games",
+   "msg": 1826
+  },
+  {
+   "id": "ab1b67312bcb",
+   "ts": 1797428540.8542562,
+   "source": "Insider Gaming",
+   "title": "Electronic Arts To Be Folded Into ‘Savvy Entertainment’ Brand Backed by Saudi PIF",
+   "game": "",
+   "event": "ea folded into savvy entertainment brand",
+   "msg": 1827
+  },
+  {
+   "id": "d3262c2e5ff5",
+   "ts": 1797428542.5595324,
+   "source": "Gematsu",
+   "title": "Palworld: Palfarm reveals new details in developer interview",
+   "game": "Palworld: Palfarm",
+   "event": "palworld palfarm new details revealed interview",
+   "msg": 1828
   }
  ],
  "pending": {
-  "089d501cf2e9": {
-   "url": "https://www.ign.com/articles/ans-react-to-the-persona-6-tease-velvet-room",
-   "source": "IGN",
-   "title": "Fans React to Persona 6 Character Tease and Debate Whether We Saw the Velvet Room",
-   "summary": "Persona 6 got a character tease at The Game Awards. It wasn’t much, but we got a PNG tease of the protagonist, who fans lovingly call “John Persona,” and some heavy guitar riffs for a sense of the tone and music, but little beyond that.",
-   "content": "Persona 6 got a character tease at The Game Awards. It wasn’t much, but we got a PNG tease of the protagonist, who fans lovingly call “John Persona,” and some heavy guitar riffs for a sense of the tone and music, but little beyond that. It does seem like the camera takes us walking through the halls of an asylum of some kind though. Perhaps the Velvet Room — a liminal space between dream and reality, mind and matter — will be somewhere a little more fitting than a jail this time. So, what are fans saying about the tease? First off, they love the riffs. “That f***ing music. I wish they’d show more dammit,” said one Reddit user . “I love the music. Heavy riffs!” said another . One Reddit poster gave a full analysis: “It seems the music theme is gonna be that mix between symphonic metal with that opening riff, and maybe other metal subgenres if we could pray for some melodeath. The riff at the end is like closest comparison i got right now is kinda maybe mary jane by megadeth but the distortion feels a lot like what slayer has in their guitar tones.” Fans are also dissecting the hallway, with some claiming it looks like a hospital and others saying it could be a morgue. That fits with my asylum take, so some kind of sterile medical setting seems to be the consensus. That would fit with the themes of a Persona game quite nicely, as the crew perform spiritual surgeries on broken people. 30 years of Persona… and more 💚 First, solve the mystery of the Midnight Channel in Persona 4 Revival, releasing February 18th, 2027! Pre-order now: https://t.co/Zlk5fizBWX Next? Persona 6. https://t.co/mUEZ4HAS20 — Official ATLUS West (@Atlus_West) December 11, 2026 As for the “John Persona” stuff, that’s because of the protagonist’s weird bowlcut. There’s no split there — people don’t like his hair. “I cannot fully express how much I hate the protagonist's hairstyle lmfao,” said one poster . “Wow, not loving that haircut. But hey, I'm still really looking forward to the game and looking forward to finding out who those shadows are going to be,” said another . Most people like his green eyes, at least. If you want to know more about the series, check out our interview with P-Studio Head Kazuhisa Wada about the past, present and future of Persona . We also have an article pulling together everything we know about Persona 6. Persona 6 will be available on Xbox Series X|S, Xbox on PC, PlayStation 5, Steam and Nintendo Switch 2. It will be available day one with Xbox Game Pass and PC Game Pass and will be part of Xbox Play Anywhere. No release window just yet.",
-   "image": "https://assets-prd.ignimgs.com/2026/12/11/persona-6-character-tease-2-1796995369738.png",
-   "ts": 1797004751.9774969,
-   "msg": 1495
-  },
-  "eddcdeb8eadb": {
-   "url": "https://www.ign.com/articles/where-is-the-witcher-4-set-everything-we-know-about-the-map-and-world",
-   "source": "IGN",
-   "title": "Where Is The Witcher 4 Set? Everything We Know About the Map and World",
-   "summary": "Everything you need to know about Cintra and Kovir, the two hub worlds we'll be exploring in The Witcher 4.",
-   "content": "Much has already been said about the fact that CD Projekt Red is giving us a new protagonist for its second Witcher saga. But stepping into Ciri’s boots will not be the only change in The Witcher 4 – this next chapter is taking us to places we have never visited before in the video games. The Witcher 4 will feature at least two hub locations: Cintra and Kovir. The former is an incredibly important part of Ciri’s backstory, while the latter is where we’ll find the impressive, multi-layered Lan Exeter; the city that promises to be this game’s Novigrad. Geralt’s adventures took place almost entirely within what is known as the Four Kingdoms (the central region of the wider Northern Kingdoms), comprising Kaedwen, Temeria, Redania, and Aedirn. Key locations such as Vizima, Flotsam, and Velen reside in Temeria, while Novigrad is one of Redania’s major cities. The Witcher 4’s two new regions flank the northern and southern borders of the Four Kingdoms; Cintra lies across the river to the south of Temeria, while Kovir is the most northern territory of The Continent, located beyond the furthest reaches of Redania. The vast distance between these two hubs means the sort of geography, architecture, and societies we’ll see in each will not just be very different to what we saw in the original trilogy, but very distinct from each other – Cintra’s more idyllic southern weather is in direct contrast to the harsh, snowy conditions of Kovir. But those differences are just the start. While we don’t yet know the size of The Witcher 4’s map or the many elements that will make it up, our interview with CD Projekt Red’s developers ahead of the debut of the game’s latest trailer at The Game Awards has shed a little light on what we can expect. The Kingdom of Cintra “Cintra will be one of the hubs in the game,” explains Kajetan Kapuściński, The Witcher 4’s cinematic director. “I'm really happy that we are able to show Cintra [in the new trailer] because it’s important for our new protagonist. That's her homeland.” Fans of Andrzej Sapkowski’s original Witcher novels will know that Ciri is from Cintra. Not just from Cintra: she’s heir to its throne. Ciri is the granddaughter of Queen Calanthe, who ruled Cintra during its most powerful era. “But due to Nilfgaard invading the country, she had to flee, and that triggered this whole story that we know,” says Kapuściński. All that happened when Ciri was a child. During her early 20s and the events of The Witcher 3, you can help her somewhat realise that destiny by having her take up her father’s mantle of Emperor of Nilfgaard at the end of The Witcher 3, therefore technically putting her in charge of Cintra. But that’s one of several endings to that game, and considering Ciri has taken the path of a witcher in this new saga, we can probably assume that she’s no ruler. But Cintra is more than just Ciri’s homeland. Located just north west of Blood and Wine’s Toussaint region, Cintra is a small-ish kingdom dotted with many castles, small towns (one is literally called Smallton). It is flanked by mountains to the east and the Yaruga river to the north. On its banks, where the river meets the North Sea, lies its largest city, also known as Cintra. The City of Cintra In the far distant past, this waterside area of the world was home to a dwarven society. Over a thousand years ago, it became the elven city of Xin'trea – the humans that would eventually claim the region for themselves (sort of) kept the name. In short, Cintra has changed hands often, and occasionally that transition has been bloody. Those who have read the Witcher novels will be more than familiar with Nilfgaard’s invasion and the city’s demise, but it looks like another harsh era is about to befall the city: in the new trailer we see the city’s streets on fire as Iorveth, a fan-favourite character from The Witcher 2, stares into the camera. We do get a glimpse of Cintra in a more healthy spot, though, as Ciri sails towards its harbour. And it seem",
-   "image": "https://assets-prd.ignimgs.com/2026/12/11/the-witcher-4-cintra-wide-1796991006727.jpg",
-   "ts": 1797004754.7345479,
-   "msg": 1496
-  },
-  "c980ae616198": {
-   "url": "https://www.ign.com/articles/armored-core-prisoners-vigil-fromsoftware-interview-lore-co-op-weapons",
-   "source": "IGN",
-   "title": "Armored Core: Prisoner’s Vigil – Everything FromSoftware Told Us About Its Biggest Mech Game Yet, Including New Lore, Weapons, and Co-Op Multiplayer",
-   "summary": "An interview with Producer Yasunori Ogura and Director Masaru Yamamura on the upcoming Armored Core: Prisoner's Vigil, covering details surrounding co-op play, its new setting, and how its shaping up to be the biggest Armored Core yet.",
-   "content": "At The Game Awards 2026, Bandai Namco announced Armored Core: Prisoner's Vigil , a brand new mainline entry in the storied mech battling franchise. It's releasing next year, which conveniently coincides with the 30th anniversary of the series. The announcement came with a CG trailer that establishes a brand new setting, and a press release offered some extra details, including the return of cooperative play in the form of a new \"Remote Wingman System.\" But apart from that, details right now are sparse. Fortunately, we were able to talk with returning producer Yasunori Ogura, and returning director Masaru Yamamura, to get some more details regarding the game's story, mechanics, and exactly how cooperative play is going to work this time around. Here's everything we learned about Armored Core: Prisoner's Vigil. A Walled Off Nation Engaged in Civil War Armored Core: Prisoner's Vigil takes place in an all new world with a character driven narrative centered around the unique setting of an enclosed nation, sealed away from the rest of the world with thick iron walls, with various factions all vying for control over an artificial sun that enables their very existence. It's a varied and layered nation, with slums populated by the lower strata citizens that sprawls out to the more high rise estates, populated by government officials and high ranking class. There's also dense, artificial woodland areas and dynamic farmlands, which is where the agriculture of the world is produced by the working class. According to Yamamura, this world also provided From Software with more opportunity to push the Armored Core mechs to their limits in terms of verticality and the three-dimensional action that the series is known for. Then there's the subtitle of the game, \"Prisoner's Vigil.\" In Yamamura's own words, \"Hopefully, from an outsider's perspective, the word 'Vigil' can imply both the act of staying awake and keeping watch while others sleep, as well as having the nuance of a long night devoted to prayer. We wanted the title to evoke this sense that we're in this enclosed world, which is almost like a prison in itself.\" Building on Fires of Rubicon Back when it was released in 2023, Armored Core 6: Fires of Rubicon was the first new mainline Armored Core game in 11 years. As such, there was a lot of work done to modernize its combat, customization options, and make it more approachable for newcomers to the series. Prisoner's Vigil is looking to build on that foundation, but also address some of the areas in which Yamamura and his team felt they could have done more. One of those areas is the manual targeting system. \"In AC6, we introduced target assist as a means for players to come to grips with the new systems and controls, but we didn't spend a lot of time on the manual aiming side and the hard target lock system,\" said Yamamura. \"So this time we've spent more time concentrating on those players who want a more manual freeform aiming system, and we've made adjustments there so that they can aim in the direction they want while still being able to move freely in all directions.\" This time we've spent more time concentrating on those players who want a more manual freeform aiming system. In addition to that, Prisoner's Vigil will also add a radar system in the lower right portion of the screen in an effort to help players improve their situational and enemy awareness. These are just a few of the examples of the areas that FromSoftware is looking to touch up with this new entry. How Co-op Will Work One of the big new features of Prisoner's Vigil is the addition of what's called a \"Remote Wingman System,\" which is a fancy of way of saying that co-op is back in Armored Core. The way it works this time around is that a host player will be able to essentially \"hire\" another player to join them in a mission. The guest player does not make any progress on their own save, but they are able to bring in their own customized mech to aid the host player. ",
-   "image": "https://assets-prd.ignimgs.com/2026/12/11/acpv-cgi-shot-05-1796968664707.png",
-   "ts": 1797004757.2532103,
-   "msg": 1497
-  },
-  "7b90db933237": {
-   "url": "https://www.ign.com/articles/every-difference-and-similarity-we-spotted-in-star-wars-knights-of-the-old-remake-so-far",
-   "source": "IGN",
-   "title": "Every Difference and Similarity We Spotted in Star Wars: Knights of the Old Remake So Far",
-   "summary": "Star Wars: Knights of the Old Republic Remake aims to faithfully recreate the original game, but judging from the first proper trailer, there are some huge differences.",
-   "content": "The Star Wars: Knights of the Old Republic Remake took to the stage at The Game Awards last night, giving us a new trailer after five years of silence. This trailer was much bigger than the teaser we got before, and actually recreated several shots from the original release. However, there are plenty of differences to glean over as well, as the KOTOR Remake aims to tell the same story, while expanding on it and adding new details. Here are all the similarities and differences we've spotted in the KOTOR Remake so far. The Original Voice Cast Is (Mostly) Back To start off on a similarity, we hear Carth and Bastila speak in the trailer. If their voices sound familiar, that's because they're once again being played by their original actors, Raphael Sbarge and Jennifer Hale. However, these are not lines being reused from the original game. This means that we have entirely new voice work, delivered by the same actors. Developer Saber Interactive has since confirmed that all of the companions will be voiced by their original actors (with the exception of John Cygan, who played Canderous Ordo, as he passed away in 2017). With this in mind, we can confirm the following cast members: Jennifer Hale - Bastila Shan (in the trailer) Raphael Sbarge - Carth Onasi (in the trailer) Kristoffer Tabori - HK-47 (in the trailer) Kevin Michael Richardson - Jolee Bindo Courtenay Taylor - Juhani Catherine Taber - Mission Vao It remains unclear if other major characters are voiced by the same actor. So far, the devs have only confirmed that this is the case for the companions. The Player Character Isn't a Silent Protagonist Anymore — And This Changes Everything In the original, the player character never spoke a word. That meant that all of the conversations were structured around this, with our companions doing all the talking and responding to whatever we had selected to say. As you can expect, that meant there were long pauses during key moments in the game, as we read out our options and chose what to say. With that gone, presumably replaced by something more Mass Effect-y, the flow of our conversations with companions is going to completely change. That's not even touching on the romances, which can now support fully voice acted cutscenes. The player character will be voiced by Ben Starr and Alix Wilton Regan. The Force Is Much More Free True, you could unlock Force abilties to use in combat in the original. But given that the combat was real-time with pause, it was much more RPG-like, rather than the free flowing Force powers we could play around with in other Star Wars media. Now, it looks like this classic RPG combat has been scrapped in favour of something more action focussed. I say that because we get a brief look at the player character using the Force to drag someone across the streets of Tatooine. We can't say for certain, but this did look like it could be real gameplay. If so, that might suggest that we have much more freedom with how we use the Force and lightsaber abilities against others. The KOTOR Remake Isn't Afraid To Completely Change Iconic Cutscenes From the very first frame of Darth Malak in the trailer, it's immediately apparent that this is not exactly a 1:1 recreation of KOTOR, nor its cutscenes. While the framing is pretty faithful, we can quickly see that developer Saber Interactive is using the advancements in tech since the original to add much more detail. That includes adding space battles into cutscenes that were only ever previously implied, or seen briefly. We can even see that a key moment with the player character and the Jedi council has been completely remade, with the Jedi temple built up from scratch to look much more in line with how we see them in the shows and films. Everything also has a more cinematic flair to it, with new camera angles rather than the camera just going between whoever is speaking as it did in the original. Also, the training montage that shows the player character learning the Jedi ways ",
-   "image": "https://assets-prd.ignimgs.com/2026/12/11/ss-75ab42b83d6b8d47cfc703d89c5124ae79affb7f-1920x1080-1796997777007.jpg",
-   "ts": 1797004760.0548086,
-   "msg": 1498
-  },
-  "3ceda760b9ed": {
-   "url": "https://www.polygon.com/honkai-star-rail-version-4-8-livestream-codes-redeem/",
-   "source": "Polygon",
-   "title": "Honkai Star Rail version 4.8 livestream codes",
-   "summary": "Redeem these three codes from the Honkai: Star Rail 4.8 livestream to get a handful of Stellar Jade.",
-   "content": "Honkai: Star Rail just wrapped up its version 4.8 livestream teasing what's to come in the next update, which launches the evening of Dec. 22 . Alongside new characters and events, Hoyoverse uses the stream to distribute codes that reward free Stellar Jade and other upgrade materials.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/7.png",
-   "ts": 1797004761.6529222,
-   "msg": 1499
-  },
   "a9cad77cf82b": {
    "url": "https://www.ign.com/articles/the-witcher-4s-game-director-on-a-gta-5-to-gta-6-style-generation-leap-for-sure-the-scale-the-fidelity",
    "source": "IGN",
@@ -12879,7 +12896,57 @@
    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/ciri-the-witcher-4-eyes.jpg",
    "ts": 1797425158.7587948,
    "msg": 1816
+  },
+  "8b07870028db": {
+   "url": "https://www.ign.com/articles/bioware-canadian-government-interest-died-down",
+   "source": "IGN",
+   "title": "BioWare Co-Founder Says the Canadian Government's Interest in Saving the Studio Has Died Down",
+   "summary": "Trent Oster fears that government interest in saving BioWare has \"died down,\" despite officials previously fighting to get the studio back from EA.",
+   "content": "BioWare co-founder Trent Oster has given us an update on efforts to save the studio after its closure. Unfortunately, the update is not a positive one. After some initial discussions, Oster now feels that the Canadian government is uninterested in saving BioWare. \"I think when the furor died down, so did the attention of the government,\" Oster said , responding to a fan on Twitter/X. Oster had previously likened government support to \"thick fog,\" saying that \"it looks solid, but as you approach it melts away.\" He alluded to that metaphor now, saying that he is \"continuing to punch fog.\" Shortly after the closure of BioWare and the cancelation of Mass Effect 5 was announced, politicians in Canada had their say . This included Opposition Leader Avi Lewis, who called out EA's recent acquisition by U.S. and Saudi Arabian investors. Additionally, he called for BioWare to receive \"federal support,\" but this never materialised. Canadian Opposition MP Don Davies also petitioned the government to step in and allow BioWare employees to buy the studio back from EA, but this doesn't seem to have amounted to anything either. Despite this, Oster is not giving up. \"The challenge is how to keep the idea front and center while not annoying the people who might help,\" he said. \"Every day is another dev looking for a job elsewhere.\" Oster was also pleased to see BioWare veteran Casey Hudson give the Save Mass Effect movement a shout-out at The Game Awards last week . \"Was great to hear all the support from all the developers,\" he said. \"If the mainstream entertainment industry ever realizes the depth of relationship RPG games engender they will be fighting to fund them.\" In any case, interest from fans certainly hasn't died down. Fan group We Are Mass Effect used money raised by the community to hire another billboard just outside of The Game Awards . The petition to save the Mass Effect series has 340,535 signatures at the time of writing. But for now, the future of BioWare's games remains uncertain. EA hasn't announced any plans for future games, and many fear that both Mass Effect and Dragon Age will be added to the pile of unused EA-owned IPs. Currently, Amazon's Mass Effect show remains in production .",
+   "image": "https://assets-prd.ignimgs.com/2026/10/22/me-1792674182792.jpg",
+   "ts": 1797428417.277272,
+   "msg": 1823
+  },
+  "47beb88d60f2": {
+   "url": "https://www.gamesradar.com/games/the-witcher/the-witcher-4-devs-couldnt-wait-to-bring-red-flag-iorveth-out-of-witcher-2-retirement-but-he-needed-a-bigger-stage-to-shine-on-first/",
+   "source": "GamesRadar",
+   "title": "Witcher 4 devs couldn't wait to bring \"red flag\" Iorveth back, but \"needed a bigger stage\" first",
+   "summary": "\"That's my perfect character!\"",
+   "content": "<p>Jasmine is a Senior Staff Writer at GamesRadar+. Raised in Hong Kong and having graduated with an English Literature degree from Queen Mary, University of London, she started her games journalism career as a freelancer with TheGamer and Tech Radar Gaming before joining GamesRadar+ full-time in 2023. (You might also have seen a few of her shorter reviews printed in SFX Magazine!)</p><p>As part of the Features team, her duties include attending game previews and key international conferences such as Gamescom and Digital Dragons in between regular interviews, opinion pieces, and the occasional news or guides stint. In her spare time, you'll likely find Jasmine thinking/talking about Resident Evil, purchasing another book she's unlikely to read, or complaining about the weather.</p> The Witcher 4 devs were so excited for Iorveth's return that they have a \"huge Team Iorveth group on Slack,\" according to CD Projekt Red's production director. Speaking to GamesRadar+ of the Witcher 2 character's surprise return, Małgorzata Mitręga says the team \"couldn't wait\" to welcome him back. \"There was a lot of talk of how his story is not finished,\" she says, with questions surrounding \"what could happen later on, [how] we can still introduce him\" still rife among the development team. \"And also, the community really loves him and really want him back as well. So we are like the community, we want it [too]!\" A skilled Scoia'tael bowman with a pronounced loathing for humans, there's a reason Iorveth has always been one of the most popular and quintessentially 'Witcher' characters on the roster; \"he's complex, [morally] gray, and he's also a red flag,\" Mitręga laughs. \"He's such a red flag. That's my perfect character.\" Cinematic director Kajetan Kapuscinski is just as on board for the elf's grand return, especially now that The Witcher 4 presents \"a good stage for him to shine on,\" he says. \"His his story was really captivating in The Witcher 2, and we always knew that to bring him back, we needed enough space and opportunities to actually fulfil [his potential],\" says Kapuscinski. \"He's the kind of character that needs a bigger stage, let's say, and right now we feel that we have that.\" With The Witcher 4 set to launch sometime after 2027, details about the role Iorveth might play in Ciri's story are still scarce. But it's good to know that the devs were always right alongside us, Iorveth truthers, and the question now on my mind is which of Iorveth's outcomes in The Witcher 2 will be made canon? The Witcher 4 devs say Geralt's story isn't done, but \"his role is changing\" as Ciri takes over",
+   "image": "https://cdn.mos.cms.futurecdn.net/ytDcYy6drXpc6Qqw7i6oFn-1920-80.jpg",
+   "ts": 1797428418.886931,
+   "msg": 1824
+  },
+  "017578746e68": {
+   "url": "https://www.eurogamer.net/grand-theft-auto-6-weird-florida-loving-homage",
+   "source": "Eurogamer",
+   "title": "Grand Theft Auto 6 is no mockery of \"weird Florida\" - it's a loving homage",
+   "summary": "Bud is a star-gazer, a space-dreamer, a UFO-spotter. You find him driving about Lummox and Kelly County, but only after the sun has gone down. I encountered him in a car park near Dawson Dam, perched on top of his pick-up truck, chugging beers and ripping a bong. He was enraptured by the twinklingly perfect night sky. So was I. \"You're plugged into the vibrations,\" he said to me. Bud was right. So I grabbed a beer, lit a joint and joined him for the evening. \"I'm hella open-minded and kinda lonely,\" Bud said a while later, catching me off guard, breaking my heart. \"So inter-spatial relationships are all good with me.\" Read more",
+   "content": "",
+   "image": "https://assetsio.gnwcdn.com/gta-6-leonida-1.jpeg?width=690&quality=85&format=jpg&auto=webp",
+   "ts": 1797428420.5127428,
+   "msg": 1825
+  },
+  "ffbcd3d09875": {
+   "url": "https://www.videogameschronicle.com/news/nintendo-is-reportedly-toughening-its-switch-eshop-guidelines-to-prevent-slop-and-clone-games/",
+   "source": "VGC",
+   "title": "Nintendo is reportedly toughening its Switch eShop guidelines to prevent ‘slop’ and clone games",
+   "summary": "The new guidelines are said to be starting next month",
+   "content": "The new guidelines are said to be starting next month… Source",
+   "image": "https://www.videogameschronicle.com/files/2019/04/swi.3.jpg",
+   "ts": 1797428422.1526372,
+   "msg": 1826
+  },
+  "d3262c2e5ff5": {
+   "url": "https://www.gematsu.com/2026/12/palworld-palfarm-reveals-new-details-in-developer-interview",
+   "source": "Gematsu",
+   "title": "Palworld: Palfarm reveals new details in developer interview",
+   "summary": "Pocketpair has released a new developer interview and screenshots for cozy farming life simulation game …",
+   "content": "Pocketpair has released a new developer interview and screenshots for cozy farming life simulation game … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Palworld-Palfarm_2026_12-16-26_003.jpg",
+   "ts": 1797428542.559537,
+   "msg": 1828
   }
  },
- "updated_at": "2026-12-16T12:49:56Z"
+ "updated_at": "2026-12-16T13:46:18Z"
 }
