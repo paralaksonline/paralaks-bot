@@ -2138,7 +2138,14 @@
   "ee412f8901ef": 1797441099.3721807,
   "c42ae7d70c5b": 1797441099.372188,
   "ebb21b361c74": 1797441099.3721976,
-  "d77332350ace": 1797441101.1554785
+  "d77332350ace": 1797441101.1554785,
+  "9d5ad9a784ce": 1797443331.126636,
+  "2ff071be1737": 1797443340.783351,
+  "a33225db6d76": 1797443340.7833796,
+  "8080ab825177": 1797443340.7833862,
+  "87411f2c7303": 1797443340.7833922,
+  "85ae4edb8f38": 1797443344.9847152,
+  "c8fd5ed24e18": 1797443350.5069578
  },
  "sent": [
   {
@@ -9952,39 +9959,36 @@
    "game": "Armatus",
    "event": "armatus action game preview details announced",
    "msg": 1844
+  },
+  {
+   "id": "87411f2c7303",
+   "ts": 1797443343.7845876,
+   "source": "GamesRadar",
+   "title": "Mass Effect actor wants \"someone to buy\" the IP and bring the cast back, just like the KOTOR Remake",
+   "game": "Mass Effect",
+   "event": "mass effect actor hopes ip gets bought out",
+   "msg": 1845
+  },
+  {
+   "id": "85ae4edb8f38",
+   "ts": 1797443349.3068244,
+   "source": "Insider Gaming",
+   "title": "LCK Awards 2026 Results: Faker Wins Nothing For First Time",
+   "game": "League of Legends",
+   "event": "faker wins no trophies at lck awards 2026",
+   "msg": 1846
+  },
+  {
+   "id": "c8fd5ed24e18",
+   "ts": 1797443351.06832,
+   "source": "Polygon",
+   "title": "Watch Dogs Reportedly Set to Return in 2027",
+   "game": "Watch Dogs: Legion",
+   "event": "watch dogs legion directors cut reportedly planned for 2027",
+   "msg": 1847
   }
  ],
  "pending": {
-  "97d06e206c54": {
-   "url": "https://www.pcgamer.com/games/action/i-grew-up-with-spyro-and-im-actually-glad-the-new-gamell-be-trying-something-new/",
-   "source": "PC Gamer",
-   "title": "I grew up with Spyro, and I'm actually glad the new game'll be trying something new",
-   "summary": "Old designs shouldn't dragon.",
-   "content": "<p><br></p> We're getting a new Spyro game soon—not a remake, not a collectable toys game, an honest-to-Sparx, bonafide, new Spyro the Dragon game with fresh ideas and concepts. A new gameplay trailer dropped at The Game Awards and I have noticed some, uh… dissenting opinions in both the comments of the trailer itself and other fan communities . I won't laboriously quote said opinions, but the general gist is that people are upset that Spyro has a timed dodge, something that smacks a lot more of the Legend of Spyro series of games than the original trilogy. Y'know, the one where Elijah Wood voiced Spyro, for some reason. These games played more like action adventures than the normal Spyro games, which treated enemies as more of a platforming obstacle. Normal enemies that could be taken out with either your fire or your charge, metal enemies that needed to be charged, and big enemies that needed to be hit with fire instead. A perfectly-balanced triad. None of this Arkham Asylum-esque nonsense! Real gaming! And I'm not going to walk out here and say that these Legend games were good, but—come on. I grew up on the Spyro games, they were some of my first experiences with a controller, and I thoroughly enjoyed Toys for Bob's Reignited trilogy when it came out as both a trip down nostalgia lane and a reminder that this old system still holds up. So believe me, I get it. Folks want a new Spyro, not something newfangled that's gonna rock the boat. However, have we considered that a series should not be beholden to design choices that were made—and god, I am sorry for this —28 years ago? I don't think old design decisions are inherently outdated, mind. I adored World of Warcraft: Forever , for instance, because I think the classic design of old-school MMOs still holds up. But, also, I think it's totally fine for Toys for Bob to take big swings on seeing how they can expand on that old formula. As much as I think old tricks still make for a damned fine dog, this is the studio that meticulously recreated three entire videogames in that old design. And I think it's personally very exciting that they're trying to mix it up—and there's nothing to say that this new version of Spyro will be going full Elijah, either. I still saw plenty of the old Spyro in there, too, collect-a-thon platforming and all. Our boy even still charges people. It's gonna be fine. And at the very least, we should see how it pans out first before passing judgement or letting our excitement be killed by something being slightly different! Particularly in an industry that has, let's face it, been drowning in nostalgia fixes. If you wanna go back to the old days, the Reignited trilogy is right there. I, for one, wanna see what Spyro can do with the new. 2026 games : All the upcoming games Best PC games : Our all-time favorites Free PC games : Freebie fest Best FPS games : Finest gunplay Best RPGs : Grand adventures Best co-op games : Better together",
-   "image": "https://cdn.mos.cms.futurecdn.net/ULY3NxAQpGoPKYYmeH4wfA-1920-80.png",
-   "ts": 1797009376.1708806,
-   "msg": 1510
-  },
-  "ba74989fbcd0": {
-   "url": "https://insider-gaming.com/league-of-legends-best-esports-game-awards-2026/",
-   "source": "Insider Gaming",
-   "title": "League of Legends Crowned Best Esport at Game Awards 2026",
-   "summary": "Riot Games' MOBA League of Legends was named Best Esports Game of the Year for the sixth time at The Game Awards 2026 The post League of Legends Crowned Best Esport at Game Awards 2026 appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1797009413.418005,
-   "msg": 1511
-  },
-  "077da62608d1": {
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/actually-gta-6-did-beat-clair-obscur-expedition-33s-game-awards-record-it-just-didnt-do-it-all-in-1-night/",
-   "source": "GamesRadar",
-   "title": "Actually, GTA 6 did beat Clair Obscur: Expedition 33's Game Awards record, just not in 1 night",
-   "summary": "Rockstar had two statues going in",
-   "content": "<p>Anthony is an Irish entertainment and games journalist, now based in Glasgow. He previously served as Senior Anime Writer at Dexerto and News Editor at The Digital Fix, on top of providing work for Variety, IGN, Den of Geek, PC Gamer, and many more. Besides Studio Ghibli, horror movies, and The Muppets, he enjoys action-RPGs, heavy metal, and pro-wrestling. He interviewed Animal once, not that he won’t stop going on about it or anything.</p> The undisputed favorite going into last night's The Game Awards was GTA 6 . Rockstar 's blockbuster follow-up managed the most nominations of any game in the show, at nine, and it swept almost all of them, coming home with eight. That still places it second to Clair Obscur: Expedition 33 's huge sweep from last year, but technically, Jason and Lucia actually have more statues overall. The simple fact is Grand Theft Auto 6 was always going to come up to short against Clair Obscur on the night simply because it was eligible for less categories. In this case, Best Debut Indie Game was the dividing line, an award completely closed off to Rockstar's behemoth of a sequel. Thus, while the crime sandbox took home the awards for almost all the categories it got a nod in, it couldn't ever surpass the nine that Sandfall Interactive managed. However, it mustn't be forgotten that GTA 6 already had two The Game Awards wins under its belt thanks to the Most Anticipated Game category. Over a decade of gradual buzz surrounding the mysterious new entry in the iconic series had generated quite a lot of excitement among players. GTA 6 got the Most Anticipated nod for 2024 and 2025, placing the overall amount at – you counted right – ten. Finally, a big victory for those rowdy upstarts at Rockstar. The company's really needed a win, what with all that money it's made over the last decade thanks to GTA 5, Red Dead Redemption 2, and now GTA 6. In all seriousness, it's interesting to keep track of these stats to see what they say about the preferences of the awarding bodies. The Game Awards has a penchant for big sweeps in recent years – Baldur's Gate 3 enjoyed another in 2023 . And sometimes those sweeps line up with the wider zeitgeist in a predictable manner, such as now, where the biggest game is now the most awarded. Personally, I prefer to give the edge here to Clair Obscur, because nine wins in one night for a new studio was just momentous. What can I say, I like seeing the underdog prevail. GTA 6 fans furious as The Game Awards casually spoil one of Rockstar's final missions with no warning: \"I genuinely can't believe they did that.\"",
-   "image": "https://cdn.mos.cms.futurecdn.net/CG3GQCJ9xpUCooLVxwVPSo-1920-80.jpg",
-   "ts": 1797009418.6550653,
-   "msg": 1512
-  },
   "a35a567fecb5": {
    "url": "https://www.gamesradar.com/games/rpg/looks-like-the-game-awards-finale-plans-were-messed-up-by-xbox-leaking-star-wars-knights-of-the-old-republic-remake-trailer/",
    "source": "GamesRadar",
@@ -12954,7 +12958,37 @@
    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/armatus-shooting-demon.jpg",
    "ts": 1797441099.9553537,
    "msg": 1844
+  },
+  "87411f2c7303": {
+   "url": "https://www.gamesradar.com/games/mass-effect/mass-effect-actor-wants-someone-to-buy-the-ip-and-bring-the-og-cast-back-just-like-the-kotor-remake-we-would-all-step-back-in-a-heartbeat/",
+   "source": "GamesRadar",
+   "title": "Mass Effect actor wants \"someone to buy\" the IP and bring the cast back, just like the KOTOR Remake",
+   "summary": "BioWare's closure was \"crushing\"",
+   "content": "<p>Anthony is an Irish entertainment and games journalist, now based in Glasgow. He previously served as Senior Anime Writer at Dexerto and News Editor at The Digital Fix, on top of providing work for Variety, IGN, Den of Geek, PC Gamer, and many more. Besides Studio Ghibli, horror movies, and The Muppets, he enjoys action-RPGs, heavy metal, and pro-wrestling. He interviewed Animal once, not that he won’t stop going on about it or anything.</p> As we continue to lament the closure of BioWare back in October , solidarity is growing for the movement to save Mass Effect 5 , or the series. Now one of the voice actors from the third installment, and a prominent performer in the industry, has added herself to the efforts. In an interview with Radio Times , Alix Wilton Regan, the actor behind Samantha Traynor in Mass Effect 3 among many other roles, spoke about how the studio being shut down impacted her. \"It was awful. I mean, it was crushing,\" she says of when she heard it had happened. \"For whatever people think of their last few games, BioWare is a titan of the video game industry,\" she adds. \"Many of the studios that are operating today and that are doing these big RPG worlds, they stand on the shoulders of the BioWare that went before them.\" With the sad closure of BioWare, Mass Effect actor Alix Wilton Regan calls for a revival of Mass Effect to honour its legacy.#BioWare #MassEffect #AlixWiltonRegan #TombRaider #LaraCroft https://t.co/kDTrOexx1P December 14, 2026 She's got a point. Whether it be CD Projekt Red with The Witcher and Cyberpunk or Sandfall Entertainment and Clair Obscur: Expedition 33 , or even Larian Studios for Baldur's Gate 3 and the Divinity series, they all owe a debt to the consistent boundary-pushing of BioWare's developers. From the Star Wars: Knights of the Old Republic games to the OG Mass Effect and Dragon Age trilogies, the studio defined many ideas around branching narrative design and worldbuilding that have been often duplicated but never replicated. Even what we know about Mass Effect 5 - that it would've involved multiverse mechanics to some degree - is just another example of how the team pushed the envelope. With fans coming out in force to implore franchise owner EA to either resurrect the fifth installment or sell on the property, Wilton Regan is clear that she's ready to take the phone call for a return. \"I want someone to buy the Mass Effect IP and call us all back into the fold,\" she states. \"We would all step back in a heartbeat.\" Sounds a lot like the reunion accompanying the KOTOR remake . I'm not holding my breath and I don't think anyone else should either, but remarkable things do happen. Have some faith, and maybe one day we'll be exploring the galaxy in the Normandy once again. Mass Effect's male Commander Shepard says \"in the face of BioWare's closure, it's been wonderful to watch Mass Effect fans coming together\" for Save Mass Effect",
+   "image": "https://cdn.mos.cms.futurecdn.net/vuVdC3v4yZuFejXoCUvyeE-1920-80.jpg",
+   "ts": 1797443343.7845929,
+   "msg": 1845
+  },
+  "85ae4edb8f38": {
+   "url": "https://insider-gaming.com/lck-awards-2026-results-faker-wins-nothing-for-first-time/",
+   "source": "Insider Gaming",
+   "title": "LCK Awards 2026 Results: Faker Wins Nothing For First Time",
+   "summary": "For the first time in six years of the LCK Awards, Faker has not won a single trophy as Gen.G and Chovy cleaned up instead The post LCK Awards 2026 Results: Faker Wins Nothing For First Time appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1797443349.3068285,
+   "msg": 1846
+  },
+  "c8fd5ed24e18": {
+   "url": "https://www.polygon.com/watch-dogs-legion-remaster-directors-cut-2027/",
+   "source": "Polygon",
+   "title": "Watch Dogs Reportedly Set to Return in 2027",
+   "summary": "According to reporter Stephen Totilo, Watch Dogs: Legion is getting a Director’s Cut.",
+   "content": "We may not have seen the last of Watch Dogs . Ubisoft is reportedly “retooling” its 2020 open-world game Watch Dogs: Legion for a new release. Insider Gaming first reported earlier this year that the game would receive a “director’s cut” of some kind , and reporter Stephen Totilo recently corroborated that rumor.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/6643305/WD2_art_marcusrooftop_e3_160613_230pm_1465823196.0.jpg",
+   "ts": 1797443351.0683231,
+   "msg": 1847
   }
  },
- "updated_at": "2026-12-16T17:15:35Z"
+ "updated_at": "2026-12-16T17:53:06Z"
 }
