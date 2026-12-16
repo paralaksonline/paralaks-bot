@@ -1,14 +1,6 @@
 {
  "telegram_offset": 990434166,
  "seen": {
-  "e4c87f536706": 1796167232.6944177,
-  "4e0f96e49cef": 1796167262.2498493,
-  "753c2828d0c5": 1796167263.9949024,
-  "b588ca1c6471": 1796167265.7388608,
-  "892a023bec5d": 1796167265.7389379,
-  "73f0d9bb907b": 1796167265.7389472,
-  "abac454c5133": 1796167267.5165257,
-  "c17c77a51dc5": 1796167269.2644026,
   "bec038c72ee1": 1796173486.4716015,
   "fd68610b97d8": 1796173664.3088684,
   "82bdd1aa6a20": 1796173665.8393416,
@@ -2091,54 +2083,13 @@
   "06c5db463042": 1797376341.1447935,
   "590e5e4ed7ed": 1797376342.687689,
   "1de8dbc2fef1": 1797376344.3446743,
-  "97d4dda3c027": 1797376344.3447537
+  "97d4dda3c027": 1797376344.3447537,
+  "39c15fc8c915": 1797380810.96864,
+  "06f143250aef": 1797380889.4398553,
+  "2b4822180e17": 1797380889.4398835,
+  "625ec8f2bd47": 1797380891.0846367
  },
  "sent": [
-  {
-   "id": "4e0f96e49cef",
-   "ts": 1796167262.7946596,
-   "source": "IGN",
-   "title": "Police Department Reports Drop in Crime-Related Calls Following GTA 6 Release",
-   "game": "Grand Theft Auto VI",
-   "event": "police report drop in crime calls after gta 6 launch",
-   "msg": 856
-  },
-  {
-   "id": "753c2828d0c5",
-   "ts": 1796167264.5387259,
-   "source": "IGN",
-   "title": "Rappers Who Play GTA 6's Real Dimez Throw Party Dedicated to Their Characters",
-   "game": "Grand Theft Auto VI",
-   "event": "real dimez voice actors throw party for gta 6 characters",
-   "msg": 857
-  },
-  {
-   "id": "73f0d9bb907b",
-   "ts": 1796167266.3164115,
-   "source": "IGN",
-   "title": "GTA 6 Is So Realistic That It's Leaving Real-Life Experts in Awe Over Details Like Radio Towers and Rock Formations",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 realism impresses real life experts",
-   "msg": 858
-  },
-  {
-   "id": "abac454c5133",
-   "ts": 1796167268.0641735,
-   "source": "IGN",
-   "title": "Four Worlds, One Canvas: Petit Planet, Cartoon Saloon, Story of Seasons, and Terraria Paint Their Ideal Worlds",
-   "game": "",
-   "event": "developers discuss ideal worlds in games feature",
-   "msg": 859
-  },
-  {
-   "id": "c17c77a51dc5",
-   "ts": 1796167269.8051698,
-   "source": "Polygon",
-   "title": "Call of Duty’s DMZ Mode is Finally Giving Fans What They Want",
-   "game": "Call of Duty: Modern Warfare IV",
-   "event": "call of duty dmz mode adds pve lobbies in season 1 reloaded",
-   "msg": 860
-  },
   {
    "id": "fd68610b97d8",
    "ts": 1796173664.639206,
@@ -9914,29 +9865,27 @@
    "game": "Rocket League",
    "event": "rocket league season 25 details announced",
    "msg": 1799
+  },
+  {
+   "id": "2b4822180e17",
+   "ts": 1797380889.8845544,
+   "source": "GamesRadar",
+   "title": "JRPG dev Falcom cracks down on \"unofficial translations\"",
+   "game": "",
+   "event": "nihon falcom targets unofficial translations",
+   "msg": 1800
+  },
+  {
+   "id": "625ec8f2bd47",
+   "ts": 1797380891.500369,
+   "source": "PC Gamer",
+   "title": "Steam Replay returns to shame us with the number of hours we spent in idle and incremental games",
+   "game": "",
+   "event": "steam replay annual review released",
+   "msg": 1801
   }
  ],
  "pending": {
-  "008a4e32175d": {
-   "url": "https://www.ign.com/articles/ready-or-not-spinoff-warrants-interview-gta-6",
-   "source": "IGN",
-   "title": "Ready or Not Spinoff Warrants Does What GTA 6 Did So Well but on a Much More Focused Scale",
-   "summary": "Warrants takes you to Ready or Not’s fictionalized L.A., Los Sueños, casting you as a lone warrants officer in a dystopian, underfunded police force to find out what happens before SWAT arrives on the scene and bumbles over a tripwire. The game’s tagline is: “No backup. No warning. No clean hands.”",
-   "content": "GTA 6 ’s secret sauce is its motion capture-first approach, which makes its world feel chaotic, alive, and unpredictable. Almost every single action non-player characters can do was acted out by someone in a mocap studio, and these actions blend together logically based on what’s happening around them. This design ethos makes it feel like almost anything can happen because the normal rules for an NPC no longer apply — there are dozens of ways they can react to the player, who can even interrupt scenes to branch characters off into something else. It’s like being in a playable cutscene. Jeff Swenty, the creative director at FreeRange games, knows ball. He’s a pioneer in the field, having first applied it to a mission in the Call of Duty: Modern Warfare reboot called Clean House. While more tightly scripted and linear than GTA 6, it broke the same rules, giving us a level made to real-world scale that your team of soldiers had to clear, working their way up tight staircases and peeking doors in claustrophobic corridors, all mocapped. Usually, video game playspaces are stretched out to give players freedom of movement, but this was a 1:1 replica of a real building. Inside there could be non-combatants, enemies pretending to be civilians, aggressors, or anything in-between — sometimes even hiding in places you wouldn’t expect an NPC to be, like under a bed, or peeking from a closet. Now Swenty is working with Void Interactive to bring that same approach to its tactical shooter series, with a new game set in the Ready or Not universe called Warrants: A Ready or Not Story. A Telltale game this ain’t, though. Warrants takes you to Ready or Not’s fictionalized L.A., Los Sueños, casting you as a lone warrants officer in a dystopian, underfunded police force to find out what happens before SWAT arrives on the scene and bumbles over a tripwire. The game’s tagline is: “No backup. No warning. No clean hands.” It’s just you and your service weapon, no tactical gear, responding to callouts across Los Sueños. Warrants features a time-of-day system, allowing you to take on the same missions at different times to slowly uncover the full story behind each callout. The trailer showed the protagonist arrive at a grimy house in a low-income area to investigate a man called Daryl with an outstanding warrant on his head. Talk to their spouse, Sheila, and they might tell you Daryl is hiding in the closet. Deal with them at the door, and it’ll play out differently. Sheila might turn up panicked, telling you her partner is overdosing. They could be waiting to ambush you when you arrive, or you could catch them in the act of committing a crime. All of this can change based on a variety of factors, time of day just one of them. These scenarios not only uncover more of the story, but can change depending on your reaction to them. People hesitate, panic, and fold under pressure. You’re not here to shoot first, you’re here to make the arrest. “We don’t even know what’s gonna happen each time you play it,” Swenty explained. “Every suspect is played by a real actor, and we capture those performances on a stage built to the size of the actual rooms. The AI decides which of those performances plays, and when. From any point in a space there are several branches it can take, and it chooses between them as you play, so there's no hardcoded linear path through a level. That's why even we can't predict exactly how a run will go. For instance, we never built a specific behaviour where Daryl, after being wounded, flees out the back and tries to steal a car. Depending on how the branches fall, that could happen in most scenarios, depending on how you play. The variety comes from a combination of interconnected scenes. Each level features multiple opening setups that establish the initial scenario, while individual rooms contain their own unique scenario variations. As these encounters unfold, character behaviours branch dynamically, creating multiple layers of unpredic",
-   "image": "https://assets-prd.ignimgs.com/2026/12/11/warrants-screenshot-04-1796985435851.png",
-   "ts": 1796992327.223425,
-   "msg": 1477
-  },
-  "8a8d7979bcb9": {
-   "url": "https://www.gamesradar.com/games/devil-may-cry/clair-obscur-expedition-33-director-asks-capcom-what-weve-all-been-thinking-still-no-devil-may-cry-6/",
-   "source": "GamesRadar",
-   "title": "Clair Obscur: Expedition 33 director asks Capcom an important question – \"Still no Devil May Cry 6?\"",
-   "summary": "Devil May Cry's influence on the award-winning RPG was blatantly obvious",
-   "content": "null Clair Obscur: Expedition 33 director Guillaume Broche used his spot presenting Game of the Year at The Game Awards to call on Capcom to finally announce Devil May Cry 6. Just like Okami 2 in 2024 and Mega Man Dual Override in 2025, The Game Awards once again had one of its final announcements be the revival of a Capcom series. Ace Attorney: Next Chapter closed the show, bringing the adventure game series back after a decade-long wait since Spirit of Justice. Capcom also confirmed the return of Dead Rising alongside the reveal of the Resident Evil Requiem DLC and a new look at Resident Evil Veronica , however there was one Capcom series I – and clearly someone else – wanted to see the return of. Taking the stage to present the award for Game of the Year following the Ace Attorney trailer, Broche – the director of last year's winner – opened saying \"lots of very cool announcements tonight,\" before following up with, \"And still no Devil May Cry 6? C'mon Capcom, please?\" Broche is a well-known fan of the series, which was extremely evident throughout Clair Obscur from Verso's gimmick being a style meter and pretty much all of his special attacks being ripped straight from Vergil, and not to mention multiple songs bringing in Victor Borba – singer of Vergil's Devil May Cry 5 theme 'Bury the Light' – for guest vocals. But shortly after the game launched, players found Broche's YouTube channel which is filled with his incredible no-damage boss runs in Devil May Cry 5 . Frankly, it's kind of wild that Capcom hasn't done anything with Devil May Cry in this long. Obviously the hiatus between 4 and 5 was substantial, but after the 11-year wait, Devil May Cry 5 released to critical acclaim, and was one of the most successful games in the series at launch. On top of that, it has been selling incredibly well in the time since, becoming one of Capcom's best-selling games ever, with last year being its most successful year in terms of sales . But we have nothing to show for it outside of a really bad Netflix show. Obviously several key members of the team have left Capcom since its release , with a number of them developing Dragon's Dogma 2 in the meantime, which does explain the absence. Capcom did say last year that it wanted three series to become \"core\" IP alongside its big three of Street Fighter, Monster Hunter, and Resident Evil, and those were Mega Man, Ace Attorney, and Devil May Cry, so I'm sure something is happening, but I want it now! GTA 6 boss says players still want \"single-player experiences of all shapes and sizes\" as Rockstar steamrolls The Game Awards and bags GOTY.",
-   "image": "https://cdn.mos.cms.futurecdn.net/SCbfvwmegS4Y5fg5yo9T85-1920-80.jpg",
-   "ts": 1796992328.8921592,
-   "msg": 1478
-  },
   "29c22deff640": {
    "url": "https://insider-gaming.com/final-fantasy-7-revelation-pc-specs-revealed/",
    "source": "Insider Gaming",
@@ -12916,7 +12865,27 @@
    "image": null,
    "ts": 1797376343.1445508,
    "msg": 1799
+  },
+  "2b4822180e17": {
+   "url": "https://www.gamesradar.com/games/jrpg/jrpg-dev-falcom-cracks-down-on-unofficial-translations-telling-fans-to-quit-it-with-the-unauthorized-distribution-of-copyrighted-materials/",
+   "source": "GamesRadar",
+   "title": "JRPG dev Falcom cracks down on \"unofficial translations\"",
+   "summary": "\"Nihon Falcom has not granted permission for these activities\"",
+   "content": "null Developer Nihon Falcom's dedication to building old-school JRPGs with continuing plotlines that have run for decades has earned it a dedicated niche of fans that's getting bigger with each release. The English-speaking fandom has taken it upon itself to translate the materials that Falcom itself refuses to, but it seems the publisher itself isn't too happy about that fact. Falcom recently posted an \"important notice regarding the unauthorized distribution of copyrighted materials\" on social media . \"It has come to our attention that certain websites are reproducing and distributing copyrighted publications associated with Nihon Falcom without authorization, including scanned materials and unofficial translations.\" While some fans have feared that this means a crackdown on fan translations of games, it seems more likely directed toward collections of Falcom books, interviews, and similar materials. A few months ago, a website called TowaDB launched, describing itself as an \"unofficial repository dedicated to archiving and preserving the history of Nihon Falcom.\" On Twitter, TowaDB has retweeted Falcom's message with an image from Jujutsu Kaisen noting, simply, \"I had fun.\" The people running TowaDB haven't said anything more than that, but the website itself is no longer accessible. https://t.co/GyNIhGOKPq December 15, 2026 \"Nihon Falcom has not granted permission for these activities,\" the publisher continues, \"which may infringe upon the intellectual property rights of Nihon Falcom and the respective rights holders. We urge all website operators currently hosting or distributing unauthorized reproductions, scans, or translations of these publications to promptly remove such content and refrain from further unauthorized publication or distribution.\" Falcom is, of course, perfectly within its legal rights to ask fans not to distribute its materials online – but man, this kind of thing is such a killer for community goodwill. You've got a fandom so dedicated to your products that they're willing to spend their hours translating and cataloging your history for free, and all that work disappears in an instant. It's a bummer. \"We ask our community to respect the intellectual property rights of the creators and rights holders who make these works possible,\" the company concludes. \"Thank you for your understanding and cooperation.\" These are the best JRPGs you can play today",
+   "image": "https://cdn.mos.cms.futurecdn.net/VitZ6TXG8yQR57bcTdSAKA-1920-80.jpg",
+   "ts": 1797380889.8845608,
+   "msg": 1800
+  },
+  "625ec8f2bd47": {
+   "url": "https://www.pcgamer.com/software/platforms/steam-replay-returns-to-shame-us-with-the-number-of-hours-we-spent-in-idle-and-incremental-games/",
+   "source": "PC Gamer",
+   "title": "Steam Replay returns to shame us with the number of hours we spent in idle and incremental games",
+   "summary": "Look, having Spirit City: Lofi Sessions on in the background all day makes me more productive, I swear.",
+   "content": "<p>Jody's first computer was a Commodore 64, so he remembers having to use a code wheel to play Pool of Radiance. A former music journalist who interviewed everyone from Giorgio Moroder to Trent Reznor, Jody also co-hosted Australia's first radio show about videogames, <a href=\"https://zedgamesau.net/tag/jody-macgregor\" target=\"_blank\">Zed Games</a>. He's written for <a href=\"https://www.rockpapershotgun.com/authors/jody-macgregor\" target=\"_blank\">Rock Paper Shotgun</a>, The Big Issue, <a href=\"https://www.gamesradar.com/author/jody-macgregor/\" target=\"_blank\">GamesRadar</a>, <a href=\"http://www.zam.com/author/jody-macgregor\" target=\"_blank\">Zam</a>, <a href=\"https://web.archive.org/web/20170606042647/http://www.glixel.com/contributor/jody-macgregor\" target=\"_blank\">Glixel</a>, <a href=\"https://fiveoutoftenmagazine.com/downloads/issue-16-identity/\" target=\"_blank\">Five Out of Ten Magazine</a>, and <a href=\"https://web.archive.org/web/20171009125722/https://www.playboy.com/authors/jody-macgregor\" target=\"_blank\">Playboy.com</a>, whose cheques with the bunny logo made for fun conversations at the bank. Jody's first article for PC Gamer was about the <a href=\"https://www.pcgamer.com/the-audio-of-alien-isolation/\">audio of Alien Isolation</a>, published in 2015, and since then he's written about <a href=\"https://www.pcgamer.com/why-silent-hill-belongs-on-pc/\">why Silent Hill belongs on PC</a>, <a href=\"https://www.pcgamer.com/10-years-on-recettear-an-item-shops-tale-is-still-the-best-fantasy-shopkeeper-tycoon-game/\">why Recettear: An Item Shop's Tale is the best fantasy shopkeeper tycoon game</a>, and <a href=\"https://www.pcgamer.com/there-is-so-so-much-weird-shit-in-lost-ark/\">how weird Lost Ark can get</a>. Jody edited PC Gamer Indie from 2017 to 2018, and he eventually lived up to his promise to play every Warhammer videogame.</p> In mid-December every year Steam informs us how many hours we left Bongo Cat running for, or whichever second-screen game consumed way too much of our time over the previous 12 months. In a delightful swarm of infographics it breaks down how many achievements we unlocked, how many games we played, what genres and themes we leaned into, and the stark percentage of how much time we spent playing with controller versus keyboard + mouse. That last stat won't show up if you didn't bust out the controller much this year (mine only sees use in racing, fighting, and Yakuza games), but it does count Steam Deck hours. If you replayed Baldur's Gate 3 on the couch in 2026 that'll explain why suddenly the number's gone up. The spider graph of \"You are what you play\" always throws some curveballs since it includes broad videogame themes as well as stricter genres. Alongside bullet heaven and MMORPG and open world survival crafting, it'll insist you really like games about birds or pirates. It's fun to imagine the perfect game for you based on this graph—mine would apparently be a Cozy Lovecraftian Turn-Based Tactics game with Tower Defense, which I actually would like to see. As Valve points out , this year the Replay is showing completed achievement sets for the first time. If you got all the achievements for a base game but not its DLC, or for the singleplayer mode but not the multiplayer, you'll still get a tidy 100% to feel a warm glow about. You can check out your stats at the Steam Replay page . Steam sale dates : When's the next event? Epic Store free games : What's free right now? Free PC games : The best freebies you can grab 2026 games : This year's upcoming releases Free Steam games : No purchase necessary",
+   "image": "https://cdn.mos.cms.futurecdn.net/cJ5UsnAyeCLjdYB4U2CWYb-1920-80.jpg",
+   "ts": 1797380891.5003712,
+   "msg": 1801
   }
  },
- "updated_at": "2026-12-15T23:16:19Z"
+ "updated_at": "2026-12-16T00:32:07Z"
 }
