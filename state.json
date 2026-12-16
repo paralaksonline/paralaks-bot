@@ -1,21 +1,6 @@
 {
  "telegram_offset": 990434168,
  "seen": {
-  "a8095eed6201": 1796237135.508142,
-  "b22dbbf3ed56": 1796237135.508142,
-  "8ebe62b160e3": 1796237135.508142,
-  "359c7c9a94d5": 1796237135.508142,
-  "108c537df412": 1796237135.508142,
-  "5c20c582c246": 1796237135.508142,
-  "4b83bdd61eec": 1796237203.251988,
-  "2eeb17d15c58": 1796237205.2244055,
-  "ece697a38e9e": 1796237207.1667116,
-  "db21d5e3c4d6": 1796237208.9504008,
-  "808751681e05": 1796237210.664308,
-  "d3196faca3c2": 1796237210.664377,
-  "2d8cb64aac53": 1796237210.6643882,
-  "ccf3bc510cdd": 1796237210.664395,
-  "a5945e1ff27b": 1796237248.4334843,
   "aeddc56e9382": 1796244565.4673285,
   "b11fc619c990": 1796244565.4673285,
   "55d148e9bd28": 1796244739.871791,
@@ -2154,63 +2139,19 @@
   "8d95ccb913e8": 1797445425.0980878,
   "a41f510a7b5f": 1797445425.098092,
   "ec75176aa41c": 1797445425.098096,
-  "4b979af98e86": 1797445426.8799863
+  "4b979af98e86": 1797445426.8799863,
+  "9804aa970625": 1797448292.793888,
+  "acdc0407c6db": 1797448330.8421433,
+  "968c03550801": 1797448330.8421738,
+  "e02ececaab08": 1797448330.8421788,
+  "3afe34b2a1f0": 1797448332.4920678,
+  "01f964f97ba2": 1797448332.492153,
+  "3acaf92d95ff": 1797448334.1677878,
+  "d3c6d60900e6": 1797448335.8271408,
+  "a9e920edc50b": 1797448335.8272107,
+  "1189e5a45b68": 1797448393.6716254
  },
  "sent": [
-  {
-   "id": "4b83bdd61eec",
-   "ts": 1796237204.024281,
-   "source": "IGN",
-   "title": "Metro 2039 Shows Off 18 Minutes of Exclusive New Gameplay – IGN First",
-   "game": "Metro 2039",
-   "event": "metro 2039 18 minutes gameplay revealed",
-   "msg": 892
-  },
-  {
-   "id": "2eeb17d15c58",
-   "ts": 1796237205.9665833,
-   "source": "IGN",
-   "title": "State of Decay 3: New Publisher and Early Access Launch Date Announced",
-   "game": "State of Decay 3",
-   "event": "state of decay 3 publisher secret mode early access date",
-   "msg": 893
-  },
-  {
-   "id": "ece697a38e9e",
-   "ts": 1796237207.75028,
-   "source": "IGN",
-   "title": "State of Decay 3 Devs Discuss Xbox Divorce, Finding a New Publisher, and Surviving With Their Community",
-   "game": "State of Decay 3",
-   "event": "state of decay 3 devs discuss xbox divorce new publisher",
-   "msg": 894
-  },
-  {
-   "id": "db21d5e3c4d6",
-   "ts": 1796237209.4641914,
-   "source": "Polygon",
-   "title": "GTA 6 Is For Sims and Stardew Fans Too",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 cozy life sim features",
-   "msg": 895
-  },
-  {
-   "id": "ccf3bc510cdd",
-   "ts": 1796237211.2370532,
-   "source": "Polygon",
-   "title": "Clothing store locations and options in GTA 6",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 clothing store locations guide",
-   "msg": 896
-  },
-  {
-   "id": "a5945e1ff27b",
-   "ts": 1796237249.3508344,
-   "source": "Polygon",
-   "title": "Every Star Wars Game Currently in Development, and When They Will Be Released",
-   "game": "",
-   "event": "every star wars game currently in development",
-   "msg": 897
-  },
   {
    "id": "55d148e9bd28",
    "ts": 1796244740.3082802,
@@ -10004,39 +9945,36 @@
    "game": "Marathon",
    "event": "marathon symbiosis update praised as bungie comeback",
    "msg": 1848
+  },
+  {
+   "id": "e02ececaab08",
+   "ts": 1797448331.2919667,
+   "source": "Eurogamer",
+   "title": "Pragmata has sold over 3 million copies so far, continuing Capcom's generational hot streak",
+   "game": "Pragmata",
+   "event": "pragmata surpasses 3 million sales",
+   "msg": 1849
+  },
+  {
+   "id": "01f964f97ba2",
+   "ts": 1797448332.967667,
+   "source": "PC Gamer",
+   "title": "As we wait The Elder Scrolls 6, the developers of Skyrim's best imitator have knocked out a whole new game",
+   "game": "Tainted Grail: A King Foretold",
+   "event": "tainted grail a king foretold announced",
+   "msg": 1850
+  },
+  {
+   "id": "3acaf92d95ff",
+   "ts": 1797448334.6270435,
+   "source": "Gematsu",
+   "title": "Marathon ‘Free Starter Edition’ announced",
+   "game": "Marathon",
+   "event": "marathon free starter edition announced",
+   "msg": 1851
   }
  ],
  "pending": {
-  "1ccd15da1039": {
-   "url": "https://www.pcgamer.com/games/action/silksong-groll-egg-locations-egg-gathering/",
-   "source": "PC Gamer",
-   "title": "All Silksong Groll Egg locations: How to complete Egg Gathering",
-   "summary": "Finish this request on the Pharloom Bay wish wall.",
-   "content": "null One of the first wishes you'll encounter after you start Silksong's Sea of Sorrow DLC is the Egg Gathering quest in Pharloom Bay. There are six eggs to gather in the Groll-infested area above the bay, which you can easily reach via the platforms just to the left of the town. Here are the six egg locations, though since there are two eggs in one spot, there are only five places to find overall. It's currently unclear whether you can reach Sea of Sorrow before you have all the movement abilities, but you'll need them here. I've also placed these in the most optimal order. First Groll Egg location (Image credit: Team Cherry) Just to the right on the ledge with two Groll enemies, as you come up into the cliff area above the town. These guys will call for support if you don't kill them quickly. Second Groll Egg location (Image credit: Team Cherry) Continue climbing up the area and then head right across some platforms to find a big Groll on a nest with some rosaries in front of it. This one always turned abyssal for me in Act 3 so be careful if you're at that point. Third Groll Egg location (Image credit: Team Cherry) In the top upper left corner of the area, not even marked on the map for some reason. Hug the left hand wall and keep jumping up it to reach this little cave with a squid enemy. Fourth Groll Egg location (Image credit: Team Cherry) From the previous egg, head right across the platforms to where you can drop down onto a tiny spike-bottomed platform with a single Groll guarding it. Fifth and sixth Groll Egg location (Image credit: Team Cherry) This nest contains the final two eggs. Head right as far as you can go on the upper platforms, then jump right over to the broken pillar and wall jump up to find a little cave nest on the left side with a big Groll. It's quite a tight area, so be ready to kill it quickly. Deposit all the Groll Eggs back at the wish wall in Pharloom Bay to get a heavy rosary necklace. Silksong guide : Home of all our bug-battling tips Silksong flea locations : Gather the lost fleas Silksong simple key locations : Where to use it Silksong Hokers location : Support the Seamstress Hunter's March bench : Yes there is one",
-   "image": "https://cdn.mos.cms.futurecdn.net/PoQ9McwWSvEpsirxXedNuR-1920-80.png",
-   "ts": 1797009422.1532633,
-   "msg": 1514
-  },
-  "fad27be51daa": {
-   "url": "https://www.ign.com/articles/why-a-baldurs-gate-3-mod-won-at-the-game-awards",
-   "source": "IGN",
-   "title": "Here's Why This Baldur's Gate 3 Mod Just Won The Top Prize In a New Category at The Game Awards",
-   "summary": "A Dream of Silence: Revamped is an ambitious custom campaign for Baldur's Gate 3, and the first mod to win at The Game Awards.",
-   "content": "A brand new category was rolled out at The Game Awards last night: Best User Creation. This category celebrates user-generated content, including mods available through sites like Nexus Mods. That is where you can find the first-ever winner of this new prize. A Dream of Silence: Revamped is a mod for Baldur's Gate 3 , made by Nexus Mods user Lizardphunk. This mod is a custom campaign, adding a completely new quest and fan-written story, complete with its own characters, dialogue, exploration, and combat encounters. It is also an adaptation of the fan game, A Dream of Silence . This text-based adventure was created by Abigail Corfman and released independently (and for free) in 2024. Lizardphunk would then put in the work to adapt A Dream of Silence to work as a fully realised questline in Baldur's Gate 3 itself, which went on to win the award. So, why did A Dream of Silence: Revamped take home the prize, and what does that tell us about this category going forward? A Dream of Silence centres around Astarion, although you don't actually play as him. It begins with the party being attacked by a Bastellus, a D&D creature that targets a victim while they sleep. They infect their dreams to feed off of them, and turn those dreams into nightmares based on the victim's worst fears. The player manages to wake everyone up, save for Astarion, who is trapped in his personal nightmare. The player then has to travel through the nightmare to save him. As you might expect, this nightmare is focussed on his time under Cazador's control, bringing him face to face with his tormenter. The player also comes across his former brothers and sisters, who we otherwise meet later on in Baldur's Gate 3. The mod is spread out into three Acts, like the base game. There are different paths to explore, and different endings based on the choices you make. With that in mind, it's no wonder it received so much love at The Game Awards. It's a mechanically impressive feat, expanding Baldur's Gate 3 even further with a new questline, all while delivering an emotional story that delves into the mind of a fan favourite character. With all of that said, this win also has huge implications for the category going forward. For starters, it signals that the Best User Creation category won't be dominated by creations made for games that are completely centred around user-generated content, like Roblox. Those who mod games that are otherwise handcrafted, single-player experiences still have a shot in the category. However, the fact that we had a custom campaign representing the Baldur's Gate 3 modding scene — which has been incredibly active for years — means that we can expect to see the more ambitious projects bag nominations. For instance, if Skyblivion actually does release next year, that's a shoo-in. Plenty of other games get huge overhauls and custom campaigns like this. To name a couple, Crusader Kings 3 famously has a very popular Game of Thrones overhaul, and Fallout 4 has the huge Fallout: London fan-game. New projects on that scale are also likely to receive nominations. Since last night, Lizardphunk has responded to the win online, and confirmed that they were actually there when they won. \"I have no words! ADOS won at the Game Awards!!,\" says Lizardphunk. \"Thank you so much Abigail - who made the original fan game ADOS is based on! And Larian, who helped me actually get to LA to be there! The BG3 modding CMTY is the best! But most of all thank you Astarion!\" Larian head Swen Vincke also congratulated Lizardphunk, officially acknoledging the custom campaign.",
-   "image": "https://assets-prd.ignimgs.com/2023/12/22/baldursgatesettingsing-1703240574230.jpg",
-   "ts": 1797014209.7434108,
-   "msg": 1515
-  },
-  "5f3ddba12216": {
-   "url": "https://insider-gaming.com/lcs-lock-in-2027-format-schedule-confirmed/",
-   "source": "Insider Gaming",
-   "title": "LCS Lock-In 2027 Format and Schedule Confirmed",
-   "summary": "Riot Games has confirmed the first details about LCS Lock-In 2027 but hasn't mentioned how it will feed into First Stand All-In 2027 The post LCS Lock-In 2027 Format and Schedule Confirmed appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1797014211.5865908,
-   "msg": 1516
-  },
   "a25ca2ecfce6": {
    "url": "https://www.gamesradar.com/games/the-witcher/the-witcher-4-director-wants-to-top-legendary-bloody-baron-questline-in-cd-projekt-reds-new-rpg-with-even-better-writing-and-im-so-ready/",
    "source": "GamesRadar",
@@ -13006,7 +12944,37 @@
    "image": "https://cdn.mos.cms.futurecdn.net/5MZcYJv7KoVLMW7VULyf4X-1920-80.jpg",
    "ts": 1797445425.6798544,
    "msg": 1848
+  },
+  "e02ececaab08": {
+   "url": "https://www.eurogamer.net/pragmata-sold-over-3-million-capcom",
+   "source": "Eurogamer",
+   "title": "Pragmata has sold over 3 million copies so far, continuing Capcom's generational hot streak",
+   "summary": "Capcom's generational hot streak reached a boiling point this year. Case in point, the publisher today announced that its action-adventure game Pragmata has sold over 3m copies since its release in April 2026. Read more",
+   "content": "",
+   "image": "https://assetsio.gnwcdn.com/20260528120351-01KSQ41K7ZKNVSKWSAHS6ZYS3X.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "ts": 1797448331.2919707,
+   "msg": 1849
+  },
+  "01f964f97ba2": {
+   "url": "https://www.pcgamer.com/games/rpg/as-we-wait-the-elder-scrolls-6-the-developers-of-skyrims-best-imitator-have-knocked-out-a-whole-new-game/",
+   "source": "PC Gamer",
+   "title": "As we wait The Elder Scrolls 6, the developers of Skyrim's best imitator have knocked out a whole new game",
+   "summary": "Tainted Grail: A King Foretold comes out next year.",
+   "content": "<p>Rick has been fascinated by PC gaming since he was seven years old, when he used to sneak into his dad's home office for covert sessions of Doom. He grew up on a diet of similarly unsuitable games, with favourites including Quake, Thief, Half-Life and Deus Ex. Between 2013 and 2022, Rick was games editor of Custom PC magazine and associated website <a href=\"http://bit-tech.net/\" target=\"_blank\">bit-tech.net</a>. But he's always kept one foot in freelance games journalism, writing for publications like Edge, Eurogamer, the Guardian and, naturally, PC Gamer. While he'll play anything that can be controlled with a keyboard and mouse, he has a particular passion for first-person shooters and immersive sims.</p> Tainted Grail: The Fall of Avalon is the best Elder Scrolls game that isn't an Elder Scrolls game: an open-world RPG based on Arthurian Legend, Tainted Grail takes the ball Bethesda left gathering dust in the corner for fifteen years and runs with it. It provides a similar first-person, open-world roleplaying experience, but in a world with a more distinctive fantasy flavour and some truly intriguing quests. Released in 2025, The Fall of Avalon thoroughly deserved a follow-up. But I didn't expect to see one quite so soon. Whatever's in the Tainted Grail must be some form of energy drink, because developer Questline has announced a new game due to release just two years after the last one. Tainted Grail: A King Foretold is a \"complete, standalone adventure\" that transports players from Avalon to a place called Tuathan, which Questline describes as \"a realm of immortals\". It'll have a similar structure to Fall of Avalon, but expands upon its ideas in several ways, introducing new traversal, crafting and progression systems. What's most immediately striking about a King Foretold, however, is its world design, which seems to be a whole lot weirder than The Fall of Avalon. The reveal trailer shows a realm dotted with floating islands, upside-down castles, and strange, thorny growths. If The Fall of Avalon was channeling Skyrim, A King Foretold definitely leans more toward Morrowind, which is instantly appealing to Elder Scrolls sickos like myself. Tuathan is also a far more vertical world than Avalon, which means you'll get new ways to cut about it. These include a spectral whip you can use to climb to higher vantage points, as well as the ability to simply fly around. A King Foretold will be the final game in Questline's Tainted Grail series, with the studio presumably moving on to something else once it's launched. In a Steam post , the developer explains it \"was supposed to be a DLC, but as we worked, it became more and more ambitious with every addition, and we just couldn't stop.\" The full experience will be 20-25 hours long and will feature 50 dungeons to explore. Questline hasn't specified a release date yet, but it's expecting to launch A King Foretold in spring 2027. 2026 games : All the upcoming games Best PC games : Our all-time favorites Free PC games : Freebie fest Best FPS games : Finest gunplay Best RPGs : Grand adventures Best co-op games : Better together",
+   "image": "https://cdn.mos.cms.futurecdn.net/KPNWYgUS5YhrwigwuYwG8c-1920-80.jpg",
+   "ts": 1797448332.9676707,
+   "msg": 1850
+  },
+  "3acaf92d95ff": {
+   "url": "https://www.gematsu.com/2026/12/marathon-free-starter-edition-announced",
+   "source": "Gematsu",
+   "title": "Marathon ‘Free Starter Edition’ announced",
+   "summary": "Bungie has announced a “Free Starter Edition” of Marathon, which will launch alongside the game’s …",
+   "content": "Bungie has announced a “Free Starter Edition” of Marathon, which will launch alongside the game’s … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Marathon-F2P_12-16-26.jpg",
+   "ts": 1797448334.6270468,
+   "msg": 1851
   }
  },
- "updated_at": "2026-12-16T18:27:41Z"
+ "updated_at": "2026-12-16T19:17:08Z"
 }
