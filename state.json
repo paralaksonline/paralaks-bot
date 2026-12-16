@@ -1,26 +1,6 @@
 {
  "telegram_offset": 990434168,
  "seen": {
-  "2fb8342c0b9b": 1796230265.7726088,
-  "ab574555a116": 1796230265.7726088,
-  "29b250c7cd77": 1796230265.7726088,
-  "00ba1bf25cdf": 1796230265.7726088,
-  "5b88563c18b6": 1796230265.7726088,
-  "cb97bb8f0a05": 1796230265.7726088,
-  "5ef436bcdaad": 1796230265.7726088,
-  "eeaeee19e1ed": 1796230265.7726088,
-  "0f4fc1236145": 1796230305.203801,
-  "734989ebe4fd": 1796230305.2038534,
-  "3c243215635d": 1796230306.8244283,
-  "58bf21a9226d": 1796230308.5190015,
-  "b698d8133135": 1796230310.0539732,
-  "a7ba6f88bd19": 1796230311.6391327,
-  "20981f7665e6": 1796230313.19101,
-  "3138fff21682": 1796230314.7651412,
-  "50d035208e12": 1796230370.3586833,
-  "9f7d545619de": 1796230371.954853,
-  "091159975291": 1796230373.4840739,
-  "60a7b1775aab": 1796230373.4841433,
   "a8095eed6201": 1796237135.508142,
   "b22dbbf3ed56": 1796237135.508142,
   "8ebe62b160e3": 1796237135.508142,
@@ -2142,99 +2122,25 @@
   "537d51cba855": 1797438356.3958116,
   "9e0449f8fe2e": 1797438357.9344106,
   "fd1bbf066295": 1797438357.9344857,
-  "2e8435d10678": 1797438357.9344954
+  "2e8435d10678": 1797438357.9344954,
+  "e6c192f86f88": 1797441017.001383,
+  "720c1d9a9f30": 1797441017.001383,
+  "2175dd534a0c": 1797441017.001383,
+  "d968e0963c02": 1797441087.7708325,
+  "44ba0b12ae98": 1797441087.7708628,
+  "6f98c1c0e013": 1797441087.7708695,
+  "611fecc1b9cb": 1797441087.7708797,
+  "faae60af421e": 1797441087.7708845,
+  "2b22c22b440d": 1797441087.7708914,
+  "7e45d3c1496e": 1797441087.7708962,
+  "cfaa36bfd52d": 1797441087.7709017,
+  "aef2f1bb9d4b": 1797441099.3721514,
+  "ee412f8901ef": 1797441099.3721807,
+  "c42ae7d70c5b": 1797441099.372188,
+  "ebb21b361c74": 1797441099.3721976,
+  "d77332350ace": 1797441101.1554785
  },
  "sent": [
-  {
-   "id": "734989ebe4fd",
-   "ts": 1796230305.6243095,
-   "source": "Polygon",
-   "title": "All north Vice City standout vehicles in GTA 6",
-   "game": "Grand Theft Auto 6",
-   "event": "gta 6 north vice city standout vehicles guide",
-   "msg": 882
-  },
-  {
-   "id": "3c243215635d",
-   "ts": 1796230307.3188822,
-   "source": "Gematsu",
-   "title": "AKIBA LOST now available for Xbox Series, Xbox One",
-   "game": "AKIBA LOST",
-   "event": "akiba lost released for xbox and pc",
-   "msg": 883
-  },
-  {
-   "id": "58bf21a9226d",
-   "ts": 1796230308.8538542,
-   "source": "VGC",
-   "title": "EA Sports FC is marking late footballer Diogo Jota’s return to Ultimate Team by giving every player his Hero card for free",
-   "game": "EA Sports FC",
-   "event": "ea sports fc gives free diogo jota hero card",
-   "msg": 884
-  },
-  {
-   "id": "b698d8133135",
-   "ts": 1796230310.439015,
-   "source": "Polygon",
-   "title": "What time does Petit Planet release in your time zone?",
-   "game": "Petit Planet",
-   "event": "petit planet release time zones announced",
-   "msg": 885
-  },
-  {
-   "id": "a7ba6f88bd19",
-   "ts": 1796230311.99089,
-   "source": "Eurogamer",
-   "title": "A year after its ban from Steam and Epic, controversial farmyard horror Horses is back with an Anniversary Edition",
-   "game": "Horses",
-   "event": "horses horror game returns with anniversary edition on gog",
-   "msg": 886
-  },
-  {
-   "id": "20981f7665e6",
-   "ts": 1796230313.5650191,
-   "source": "Polygon",
-   "title": "Pokémon TCG Pocket’s New Set Officially Reveals Return of Beloved Legendary",
-   "game": "Pokémon Trading Card Game Pocket",
-   "event": "pokemon tcg pocket legends of the silver ocean announced",
-   "msg": 887
-  },
-  {
-   "id": "3138fff21682",
-   "ts": 1796230315.2688088,
-   "source": "Polygon",
-   "title": "Forget Stardew Valley, This Magical Farming RPG Has 12 Romance Options and a Town Full of Secrets",
-   "game": "Fields of Mistria",
-   "event": "fields of mistria cozy farming rpg features",
-   "msg": 888
-  },
-  {
-   "id": "50d035208e12",
-   "ts": 1796230370.7547395,
-   "source": "Eurogamer",
-   "title": "As Valve cancels February Steam Next Fest, Itch.io rushes to plug the gap and announces a February games festival of its own",
-   "game": "",
-   "event": "itch io announces games festival after steam next fest cancellation",
-   "msg": 889
-  },
-  {
-   "id": "9f7d545619de",
-   "ts": 1796230372.2839494,
-   "source": "Gematsu",
-   "title": "Marvel’s Iron Man announced for PS5, Xbox Series, and PC",
-   "game": "Marvel’s Iron Man",
-   "event": "marvels iron man announced for ps5 xbox series and pc",
-   "msg": 890
-  },
-  {
-   "id": "60a7b1775aab",
-   "ts": 1796230373.8060942,
-   "source": "VGC",
-   "title": "GTA 6 Fresh Evidence Puzzle Solution: How to complete the puzzle in Fresh Evidence",
-   "game": "GTA 6",
-   "event": "gta 6 fresh evidence puzzle solution guide",
-   "msg": 891
-  },
   {
    "id": "4b83bdd61eec",
    "ts": 1796237204.024281,
@@ -10037,19 +9943,18 @@
    "game": "The Witcher 4",
    "event": "thewitcher4 director explains witcher schools concept",
    "msg": 1843
+  },
+  {
+   "id": "ebb21b361c74",
+   "ts": 1797441099.9553492,
+   "source": "Polygon",
+   "title": "2027's Most Exciting New Action Game Mixes Gears of War With Hades and Destiny",
+   "game": "Armatus",
+   "event": "armatus action game preview details announced",
+   "msg": 1844
   }
  ],
  "pending": {
-  "ecd17a92682d": {
-   "url": "https://insider-gaming.com/developers-confirm-the-witcher-4-trailer-was-made-in-game/",
-   "source": "Insider Gaming",
-   "title": "Developers Confirm The Witcher 4 Trailer Was Made In-Game",
-   "summary": "In an interview released after The Game Awards, CD Projekt Red shared that the trailer that was displayed was made in-game. The post Developers Confirm The Witcher 4 Trailer Was Made In-Game appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1797009374.2391534,
-   "msg": 1509
-  },
   "97d06e206c54": {
    "url": "https://www.pcgamer.com/games/action/i-grew-up-with-spyro-and-im-actually-glad-the-new-gamell-be-trying-something-new/",
    "source": "PC Gamer",
@@ -13039,7 +12944,17 @@
    "image": "https://cdn.mos.cms.futurecdn.net/h6CBcER4ecWGTSWuwNkjT-1920-80.jpg",
    "ts": 1797438356.7343175,
    "msg": 1843
+  },
+  "ebb21b361c74": {
+   "url": "https://www.polygon.com/armatus-launch-trrailer-fyi/",
+   "source": "Polygon",
+   "title": "2027's Most Exciting New Action Game Mixes Gears of War With Hades and Destiny",
+   "summary": "Armatus, the latest game from the developers of Godfall, looks to blow the doors off of 2027 in a few weeks.",
+   "content": "For fans of high-octane action games, 2026 was one hell of a good time. Phantom Blade Zero , Gears of War: E-Day , Ace Combat 8: Wings of Theve , and plenty more offered plenty of spectacular thrills. That trend isn’t slowing down in 2027; in fact, it’s continuing straight into January.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/armatus-shooting-demon.jpg",
+   "ts": 1797441099.9553537,
+   "msg": 1844
   }
  },
- "updated_at": "2026-12-16T16:29:52Z"
+ "updated_at": "2026-12-16T17:15:35Z"
 }
