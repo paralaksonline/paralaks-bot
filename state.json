@@ -1,13 +1,6 @@
 {
  "telegram_offset": 990434166,
  "seen": {
-  "342cfd24de2d": 1796206414.912429,
-  "25801afb4e79": 1796206414.912429,
-  "bd3e12a735d6": 1796206636.605291,
-  "0d4d9a0bd6af": 1796206638.1643233,
-  "bfff4b46e8ca": 1796206638.1643934,
-  "dff0d2703d31": 1796206638.1643991,
-  "b9d3ddfdd7c0": 1796206639.717857,
   "d6c6c04281f2": 1796214448.6301072,
   "81418d130c61": 1796214448.6301072,
   "f781a10ed348": 1796214448.6301072,
@@ -2091,36 +2084,13 @@
   "c740344f99df": 1797410314.2968054,
   "26c891454c22": 1797410314.2968054,
   "8ccfb4953d06": 1797413435.6350062,
-  "d2928a288034": 1797413440.0911303
+  "d2928a288034": 1797413440.0911303,
+  "0ec372709844": 1797416770.618763,
+  "e27102a8ac1e": 1797417104.5055878,
+  "a3c961388254": 1797417106.2151196,
+  "8b316657fab1": 1797417106.2151866
  },
  "sent": [
-  {
-   "id": "bd3e12a735d6",
-   "ts": 1796206636.9642048,
-   "source": "IGN",
-   "title": "GTA 6 Has Gorgeous Glasses You Can't Buy, So Everyone Is Robbing Innocent NPCs To Get Them",
-   "game": "GTA 6",
-   "event": "gta 6 players robbing npcs for glasses",
-   "msg": 866
-  },
-  {
-   "id": "dff0d2703d31",
-   "ts": 1796206638.5177085,
-   "source": "VGC",
-   "title": "Xbox is reportedly close to selling Arkane Lyon, saving the studio and its Blade game",
-   "game": "Blade",
-   "event": "xbox reportedly close to selling arkane lyon",
-   "msg": 867
-  },
-  {
-   "id": "b9d3ddfdd7c0",
-   "ts": 1796206640.0784595,
-   "source": "Polygon",
-   "title": "Fortnite Officially Raises Pirate Shop Token Odds for Final Treasure Hour",
-   "game": "Fortnite",
-   "event": "fortnite raises pirate shop token odds",
-   "msg": 868
-  },
   {
    "id": "b4e1b5d9c2a7",
    "ts": 1796214594.9839253,
@@ -9878,29 +9848,27 @@
    "game": "Armored Core VI: Fires of Rubicon",
    "event": "armored core 6 player count surges after prisoners vigil reveal",
    "msg": 1805
+  },
+  {
+   "id": "e27102a8ac1e",
+   "ts": 1797417105.0150247,
+   "source": "Eurogamer",
+   "title": "Fire Emblem: Fortunes Weave's second Expansion Pass update is live now, and lets you \"enlist the aid of powerful gods\", but there's a catch",
+   "game": "Fire Emblem: Fortune's Weave",
+   "event": "fire emblem fortunes weave expansion pass wave 2 update",
+   "msg": 1806
+  },
+  {
+   "id": "8b316657fab1",
+   "ts": 1797417106.614607,
+   "source": "VGC",
+   "title": "Saros actor Rahul Kohli says discrimination makes him not want to star in any more games: ‘I don’t like the community’",
+   "game": "Saros",
+   "event": "saros actor rahul kohli criticizes gaming community discrimination",
+   "msg": 1807
   }
  ],
  "pending": {
-  "9c12c1d97326": {
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-fans-furious-as-the-game-awards-casually-spoil-one-of-rockstars-final-missions-with-no-warning-i-genuinely-cant-believe-they-did-that/",
-   "source": "GamesRadar",
-   "title": "GTA 6 fans furious as The Game Awards casually spoil one of Rockstar's final missions with 0 warning",
-   "summary": "\"Who greenlit this?\"",
-   "content": "<p><br></p> The Game Awards brought many an exciting announcement last night, shedding light on new games of all genres – all preceded by a GTA 6 performance and accompanying footage that… well, casually spoils the final chapter of Rockstar's behemoth. Warning – this article may contain very light spoilers for the fifth chapter of Grand Theft Auto 6. Don't worry, though, we've not included any description of what happens or what was shown. Although Grand Theft Auto 6 has officially been out in the wild for three weeks now, many players haven't had the opportunity to finish the game in its entirety. After all, we're talking about an open-world so big its map rivals GTA 4, GTA 5, and Red Dead Redemption 2's combined . Heck, even Rockstar itself admitted developers were discovering places they've never seen. There's a lot to do, and most folks won't rush through the main story. That's why The Game Awards' opening act yesterday – a stellar performance from Michael MacDonald and The Weeknd following some, uh, very spoiler-y gameplay – has fans a tad bit upset… understandably, so. It shows where Jason and Lucia are at in Chapter 5 (depending on players' choices, of course), the last chapter of GTA 6. I won't get into too many details here, obviously, as it's spoiler-y with a capital S, but you get the point. People have been questioning The Game Awards' decision to show the late-game chapter on forums like Reddit , with one shocked fan exclaiming, \"I genuinely can't believe they did that.\" Another asks, \"That was a crazy decision, who greenlit this?\" The Game Awards just casually spoiling a later part of the game lmao from r/GTA6 Some argue that the spoiler isn't too bad, however, as \"you don't know what's going to happen from that clip\" – but others disagree, dubbing it a bad decision on the event's part. A separate thread on the platform raises similar complaints, asking, \"Why did they spoil the endgame story of GTA 6 literally at the start of the main event show of The Game Awards 2026?\" They've got a point – it really was the start of the showcase, meaning most viewers saw it. But, again, a few fans don't see it as such a big deal, saying, \"It's a 'if you know, you know,' otherwise you're none the wiser.\" Honestly, I'd say that – regardless of opinion – Rockstar and The Game Awards probably should've opted for some different footage… but, hey, the performance itself was spectacular and the game walked away as Game of the Year (with many other awards to boot). Read our GTA 6 review to see how we feel about the GOTY, or check out our GTA 6 guide for more on Rockstar's ground-breaking release.",
-   "image": "https://cdn.mos.cms.futurecdn.net/ruB3Hrjv4rqSN9d38kkzEV-1920-80.jpg",
-   "ts": 1796992365.8931723,
-   "msg": 1483
-  },
-  "9101c4836199": {
-   "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-nerfs-its-first-raids-melee-damage-by-25-percent-raid-encounters-should-generally-be-approachable/",
-   "source": "PC Gamer",
-   "title": "WoW: Forever nerfs its first raids' melee damage by 25%: 'Raid encounters should generally be approachable'",
-   "summary": "The damage was too Hyjal.",
-   "content": "<p><br></p> Best MMOs : Most massive Best strategy games : Number crunching Best open world games : Unlimited exploration Best survival games : Live craft love Best horror games : Fight or flight",
-   "image": "https://cdn.mos.cms.futurecdn.net/MZFtBqATCrmK4emph47sxC-1920-80.png",
-   "ts": 1796992367.5304916,
-   "msg": 1484
-  },
   "6c11fc93b41b": {
    "url": "https://insider-gaming.com/you-have-to-play-witcher-3-before-witcher-4-official-account-says/",
    "source": "Insider Gaming",
@@ -12880,7 +12848,27 @@
    "image": "https://assetsio.gnwcdn.com/armored-core-prisoner-vigil.jpg?width=690&quality=85&format=jpg&auto=webp",
    "ts": 1797413440.62013,
    "msg": 1805
+  },
+  "e27102a8ac1e": {
+   "url": "https://www.eurogamer.net/fire-emblem-fortunes-weave-expansion-pass-gods-restrictions",
+   "source": "Eurogamer",
+   "title": "Fire Emblem: Fortunes Weave's second Expansion Pass update is live now, and lets you \"enlist the aid of powerful gods\", but there's a catch",
+   "summary": "As Nintendo teased last week , Wave 2 of the Fire Emblem: Fortune's Weave Expansion Pass is now live. The downloadable content, which arrives as part of the 1.2.0 update, is available to add to your game right now. As promised in previous updates, this new bit of the Expansion Pass allows you to recruit Aurora, Smyrnos, and Jurah into your teams and make use of them in battle. But there's a pretty big catch. Read more",
+   "content": "",
+   "image": "https://assetsio.gnwcdn.com/fire-emblem-dlc-2.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "ts": 1797417105.0150332,
+   "msg": 1806
+  },
+  "8b316657fab1": {
+   "url": "https://www.videogameschronicle.com/news/saros-actor-rahul-kohli-says-discrimination-makes-him-not-want-to-star-in-any-more-games-i-dont-like-the-community/",
+   "source": "VGC",
+   "title": "Saros actor Rahul Kohli says discrimination makes him not want to star in any more games: ‘I don’t like the community’",
+   "summary": "\"If you're a minority or a woman, they've got chainsaws out\", the award nominated actor says",
+   "content": "If you're a minority or a woman, they've got chainsaws out\", the award nominated actor says… Source",
+   "image": "https://www.videogameschronicle.com/files/2025/03/saros.jpg",
+   "ts": 1797417106.6146119,
+   "msg": 1807
   }
  },
- "updated_at": "2026-12-16T09:34:37Z"
+ "updated_at": "2026-12-16T10:35:42Z"
 }
