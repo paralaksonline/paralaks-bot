@@ -1,8 +1,6 @@
 {
  "telegram_offset": 990434166,
  "seen": {
-  "6bb13d915678": 1796189809.620478,
-  "cf595a66d6cd": 1796189940.4139965,
   "342cfd24de2d": 1796206414.912429,
   "25801afb4e79": 1796206414.912429,
   "bd3e12a735d6": 1796206636.605291,
@@ -2086,18 +2084,10 @@
   "d2b7f4f231cf": 1797385167.4753187,
   "4123b6c92f73": 1797387837.8511014,
   "df68f971f4ad": 1797390292.851576,
-  "cd823a002bf3": 1797397913.635666
+  "cd823a002bf3": 1797397913.635666,
+  "2f98853c10a1": 1797400493.4851224
  },
  "sent": [
-  {
-   "id": "cf595a66d6cd",
-   "ts": 1796189940.8406625,
-   "source": "Gematsu",
-   "title": "Gal Gun Triple Collection announced for Switch",
-   "game": "Gal Gun Triple Collection",
-   "event": "gal gun triple collection announced for switch",
-   "msg": 865
-  },
   {
    "id": "bd3e12a735d6",
    "ts": 1796206636.9642048,
@@ -12877,5 +12867,5 @@
    "msg": 1804
   }
  },
- "updated_at": "2026-12-16T05:16:06Z"
+ "updated_at": "2026-12-16T05:58:48Z"
 }
