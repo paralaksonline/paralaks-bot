@@ -1,10 +1,6 @@
 {
  "telegram_offset": 990434166,
  "seen": {
-  "87e24c283885": 1796181846.0798004,
-  "21ef70611f48": 1796181891.3232272,
-  "74be3c879f99": 1796181892.9986699,
-  "a1257666d2b6": 1796181894.5774927,
   "6bb13d915678": 1796189809.620478,
   "cf595a66d6cd": 1796189940.4139965,
   "342cfd24de2d": 1796206414.912429,
@@ -2092,33 +2088,6 @@
   "df68f971f4ad": 1797390292.851576
  },
  "sent": [
-  {
-   "id": "21ef70611f48",
-   "ts": 1796181891.7985895,
-   "source": "Gematsu",
-   "title": "Bullet hell platformer Dream of Limbo launches in March 2027",
-   "game": "Dream of Limbo",
-   "event": "dream of limbo launches march 2027",
-   "msg": 862
-  },
-  {
-   "id": "74be3c879f99",
-   "ts": 1796181893.3774154,
-   "source": "Polygon",
-   "title": "Diablo 4’s Best Replacement Is Officially Out in 2 Weeks",
-   "game": "Path of Exile 2",
-   "event": "path of exile 2 releases in two weeks",
-   "msg": 863
-  },
-  {
-   "id": "a1257666d2b6",
-   "ts": 1796181895.044714,
-   "source": "Polygon",
-   "title": "Zelda: Ocarina of Time owes everything to a neglected GameCube masterpiece",
-   "game": "The Legend of Zelda: Ocarina of Time",
-   "event": "zelda ocarina of time gamecube visual design retrospective",
-   "msg": 864
-  },
   {
    "id": "cf595a66d6cd",
    "ts": 1796189940.8406625,
@@ -12907,5 +12876,5 @@
    "msg": 1804
   }
  },
- "updated_at": "2026-12-16T03:08:48Z"
+ "updated_at": "2026-12-16T03:48:16Z"
 }
