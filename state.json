@@ -2088,7 +2088,8 @@
   "0010823809ca": 1797385165.9339242,
   "f37e4e7e7f38": 1797385165.9339547,
   "d2b7f4f231cf": 1797385167.4753187,
-  "4123b6c92f73": 1797387837.8511014
+  "4123b6c92f73": 1797387837.8511014,
+  "df68f971f4ad": 1797390292.851576
  },
  "sent": [
   {
@@ -9893,19 +9894,18 @@
    "game": "The Witcher 4",
    "event": "the witcher 4 switch 2 release undecided",
    "msg": 1803
+  },
+  {
+   "id": "df68f971f4ad",
+   "ts": 1797390293.246899,
+   "source": "Gematsu",
+   "title": "PRAGMATA sales top three million",
+   "game": "Pragmata",
+   "event": "pragmata sales surpass three million units",
+   "msg": 1804
   }
  ],
  "pending": {
-  "2569abbdaf29": {
-   "url": "https://www.gamesradar.com/games/rpg/fittingly-star-wars-knights-of-the-old-republic-remake-calls-on-a-mass-effect-and-dragon-age-veteran-to-bring-the-iconic-bioware-rpgs-protagonist-to-life/",
-   "source": "GamesRadar",
-   "title": "Fittingly, Star Wars: KOTOR Remake calls on a Mass Effect and Dragon Age actor to voice its protagonist",
-   "summary": "The male protagonist isn't half bad either, voiced by Final Fantasy and Clair Obscur: Expedition 33 actor Ben Starr",
-   "content": "<p>I joined GamesRadar+ in May 2022 following stints at PCGamesN and PocketGamer.Biz, with some freelance for Kotaku UK, RockPaperShotgun, and VG24/7 thrown in for good measure. When I'm not running the news team on the games side, you'll find me putting News Editor duties to one side to play the hottest JRPG of 20 years ago or pillaging the depths of Final Fantasy 14 for a swanky new cloak – the more colourful, the better.</p> The Star Wars: Knights of the Old Republic remake has resurfaced, and this time we actually have some exciting details to chew over. Namely, who is bringing the RPG's beloved characters to life. When it comes to our protagonists, you'll hear the voice of Final Fantasy 16 and Clair Obscur: Expedition 33 star Ben Starr if you decide to create a male lead. If you go with the female option, you'll hear BioWare veteran Alix Wilton Regan, who has appeared as both Dragon Age Inquisition's Inquisitor and Mass Effect's Sam Traynor. \"I'm beyond excited to reveal that I play the legendary protagonist of Star Wars: Knights of the Old Republic Remake,\" Starr says online . \"Alongside Alix Wilton-Regan. We're doing something special here. See you in a galaxy far, far away… Meatbags.\" (Image credit: Saber Interactive) The BioWare connections don't stop there either. Jennifer Hale returns to voice Bastila Shan, a Jedi who mentors your character. It looks like she's not the only returning character, either. Game director Ivan Zorkic explains to the official Star Wars website that the majority of the original cast is returning to provide fresh voice work for the OG RPG's companions. \"For fans of the original, our goal is to recapture the experience and the magic of playing it for the first time. We don't want to change the essence of the story,\" Zorkic says. \"We're staying true to who these beloved characters are and we're really honored to have the original voice actors for our companion characters return to their roles, with the sole exception of John Cygan, who sadly passed away.\" It's been an interesting ride for the KOTOR remake so far. We first saw it back in 2021, though reports point to a troubled development. We still don't have a release date, though the latest trailer at least offers some hope that we're back on track and the wait won't be too long. As ever, we need only wait and see. BioWare is dead, but it had a huge presence at The Game Awards' best RPG category thanks to multiple tributes: \"Their games were milestones in the genre.\"",
-   "image": "https://cdn.mos.cms.futurecdn.net/GtHSCeqZQ34EDfa9i3sM8C-1920-80.jpg",
-   "ts": 1796992334.2437057,
-   "msg": 1481
-  },
   "143dac8bd7f9": {
    "url": "https://www.ign.com/articles/bioshock-memento-mori-five-major-details-from-the-trailer-explained",
    "source": "IGN",
@@ -12895,7 +12895,17 @@
    "image": "https://cdn.mos.cms.futurecdn.net/b8nyaGhHxxyrYLuenzgzej-1920-80.jpg",
    "ts": 1797385167.8157089,
    "msg": 1803
+  },
+  "df68f971f4ad": {
+   "url": "https://www.gematsu.com/2026/12/pragmata-sales-top-three-million",
+   "source": "Gematsu",
+   "title": "PRAGMATA sales top three million",
+   "summary": "Total sales for science-fiction hacking action adventure game PRAGMATA have surpassed three million units, Capcom …",
+   "content": "Total sales for science-fiction hacking action adventure game PRAGMATA have surpassed three million units, Capcom … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/PRAGMATA-Sales_12-15-26_Artwork.jpg",
+   "ts": 1797390293.2469049,
+   "msg": 1804
   }
  },
- "updated_at": "2026-12-16T02:28:02Z"
+ "updated_at": "2026-12-16T03:08:48Z"
 }
