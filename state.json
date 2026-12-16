@@ -2095,7 +2095,17 @@
   "6ac9cc406b97": 1797419767.073512,
   "7c0b2477ffe6": 1797419767.0735493,
   "b502d1d06633": 1797419772.4816546,
-  "da2a6230a10e": 1797419772.4817228
+  "da2a6230a10e": 1797419772.4817228,
+  "5b62c2d73c94": 1797422310.8972418,
+  "85489d5ba90d": 1797422310.8972418,
+  "8d5470a0c1d8": 1797422439.9743342,
+  "24fb2b3e13b3": 1797422439.9743638,
+  "19a9acc75e16": 1797422439.97437,
+  "6e866ef2c4f9": 1797422441.7430062,
+  "9efaff576c4a": 1797422441.743074,
+  "0897c802bb10": 1797422441.7430844,
+  "a4ebd45dbfab": 1797422443.5721807,
+  "105664140eb7": 1797422445.3292265
  },
  "sent": [
   {
@@ -9882,39 +9892,36 @@
    "game": "Gray Zone Warfare",
    "event": "gray zone warfare festive update operation jingle shells",
    "msg": 1808
+  },
+  {
+   "id": "19a9acc75e16",
+   "ts": 1797422440.5428867,
+   "source": "Eurogamer",
+   "title": "Until Dawn 2 isn't going to run at 60fps even on PS5 Pro, though it should at least look better",
+   "game": "Until Dawn 2",
+   "event": "until dawn 2 30fps ps5 pro",
+   "msg": 1809
+  },
+  {
+   "id": "0897c802bb10",
+   "ts": 1797422442.3720555,
+   "source": "Eurogamer",
+   "title": "Witcher 4 devs don't just cast celebrities for the sake of it: CDPR starts with the writing then attaches talent to \"elevate it even more\"",
+   "game": "The Witcher 4",
+   "event": "the witcher 4 celebrity casting process",
+   "msg": 1810
+  },
+  {
+   "id": "a4ebd45dbfab",
+   "ts": 1797422444.129141,
+   "source": "Eurogamer",
+   "title": "Between the recording-breaking launch of GTA 6 and a renewed love for single-player, CD Projekt Red feels confident in The Witcher 4",
+   "game": "The Witcher 4",
+   "event": "cd projekt red confident in the witcher 4",
+   "msg": 1811
   }
  ],
  "pending": {
-  "94e7031e1b98": {
-   "url": "https://www.ign.com/articles/final-fantasy-7-revelation-level-4-limit-breaks-omnislash-knights-of-the-round",
-   "source": "IGN",
-   "title": "Final Fantasy 7 Revelation Brings Back Level 4 Limit Breaks Like Omnislash As Well As Iconic Summon Knights of the Round Table",
-   "summary": "The Final Fantasy 7 remake series is finally coming to an end soon with Final Fantasy 7 Revelation, launching on April 8, 2027. Expanding on the open zones of the previous game, this one allows you to explore an entire open world map aboard your airship, The Highwind, as Cloud and co explore the world from Wutai to Midgar.",
-   "content": "The Final Fantasy 7 remake series is finally coming to an end soon with Final Fantasy 7 Revelation , launching on April 8, 2027. Expanding on the open zones of the previous game, this one allows you to explore an entire open world map aboard your airship, The Highwind, as Cloud and co explore the world from Wutai to Midgar. If you played Final Fantasy 7 on the original PlayStation, you know how this might end, and you know what the party will need to get there. The new trailer at The Game Awards teased Knights of the Round Table (previously know as Knights of Round), the ultimate summon from the original game that you got by breeding chocobos who can cross sea, mountain, and thick forest to reach a secret place in the map’s corner. There’s no word on whether the acquisition method for Knights of the Round Table is the same in Revelation, but the summon itself sounds as powerful as it was in the original game. Unlike other summons, which bring in one deity to help, Knights of the Round Table boasts a chivalric order of 12 proud knights, which pummel your enemies before Arthur the Peacemaker arrives to cleave them in two. Square Enix has also confirmed Level 4 Limit Breaks return, including Cloud’s Omnislash, which sees him swing a flurry of strikes while flipping, spinning, and flourishing. Tifa will also get access to Final Heaven, allowing her to end her Limit Break combo with a decisive finisher. Meanwhile Yuffie gets Totality of Existence — this Level 4 Limit Break freezes the enemy before finishing them off with devastating ninjitsu techniques. The game will take players to Yuffie’s hometown of Wutai, to Cid’s stomping grounds in Rocket Town, and to The Forgotten Capital, where Aerith gave her life. According to Square Enix, a new breed of white chocobo will help you get around as you explore the birthplace of the Cetra. Final Fantasy Revelation continues the story as the party hunts for Sephiroth, while facing off against the planet’s hulking antibodies, called Weapons. These turn up whenever the planet is in peril, and like the original game, fighting them will probably require you get those Limit Breaks and that powerful summon beforehand. Ultimate, Ruby and Emerald Weapon were all optional fights in the original game that took plenty of strategising to take down in the turn-based battles. I’m excited to see how the developers translate that into this new real-time battle system — especially with the new job system introduced in Revelation. As well as teasing Knights of the Round Table, we got a quick glimpse at how the new Zack story will progress in the remake series’ meta story layer, and it seems like he’s going to be facing off against Kadaj from the animated movie Final Fantasy VII: Advent Children. Kadaj is the embodiment of Sephiroth’s will, who wishes to bring about the end of the world by ushering in the return of Sephiroth’s alien mum, Jenova. Square Enix really wants to tie all its Final Fantasy 7 projects together with this one. We went hands-on with Final Fantasy 7 Revelation and it’s pretty sweet — especially Cid’s snappy, spear-focused combat style.",
-   "image": "https://assets-prd.ignimgs.com/2026/12/11/ff-1796988124658.png",
-   "ts": 1796999027.4471564,
-   "msg": 1486
-  },
-  "b203193baf36": {
-   "url": "https://www.ign.com/articles/star-wars-kotor-remake-not-canon-legends",
-   "source": "IGN",
-   "title": "Knights of the Old Republic's Story Remains Part of Star Wars Legends, Despite Remake",
-   "summary": "The KOTOR Remake is finally happened, but its story and characters are still relegated to the Star Wars Legends universe.",
-   "content": "The Star Wars: Knights of the Old Republic Remake was re-revealed last night , finally giving us a proper look at the return of this fan-favourite RPG. We got a ton of new details too, such as the confirmation that the protagonist will be fully voiced (played by Ben Starr and Alix Wilton Regan), and that the story and combat have been expanded from the original. However, there is one thing about KOTOR that remains unchanged: it still isn't canon, at least to the main Star Wars timeline. Speaking after the announcement, the KOTOR Remake devs confirmed that the events of the game are still part of the Star Wars Legends universe and won't be upgraded to the main canon. \"Like the original, the remake is a Legends story, but that doesn't mean the story isn't authentic,\" insisted KOTOR Remake game director Uros Banjesevic. Banjesevic went on to explain that developer Saber Interactive pictured KOTOR as a story being told by someone within the Star Wars canon, rather than something that actually happened beat for beat. \"Imagine someone living in, say, the New Republic era, telling a tale of a long-forgotten age,\" he said. \"And this is exactly how we're approaching the remake: as if it were an authentic, believable myth within the canon Star Wars universe. \"We're working closely with Lucasfilm Games to ensure consistency with existing lore. Everything needs to feel like it could have genuinely happened in the Star Wars galaxy. And maybe some of it did. Only time will tell.\" There is a glimmer of hope there for Star Wars fans who have long wanted to see KOTOR and the entire Old Republic era enter Star Wars canon. Essentially, it sounds like Saber Interactive is making it so Lucasfilm and Disney could , in theory, retroactively canonise the events of KOTOR Remake. It just won't automatically be the case once the remake drops. Despite an initial deal with PlayStation back when it was revealed in 2021, the KOTOR Remake will now launch on PS5, Xbox Series X/S, Nintendo Switch 2, and PC. The version of the trailer that leaked ahead of The Game Awards stated that it would be available on Xbox Game Pass from day one, although this is yet to be officially confirmed. In case you need a catch up, check out The Game Awards 2026 Winners: The Full List , and The Game Awards 2026: Everything Announced .",
-   "image": "https://assets-prd.ignimgs.com/2026/12/11/ss-91e601dc08b303256d8d042d6929eeea4d0b6ac8-1920x1080-1796990904145.jpg",
-   "ts": 1796999029.0232186,
-   "msg": 1487
-  },
-  "3d51d4888a46": {
-   "url": "https://www.pcgamer.com/games/moba/valve-is-giving-coal-to-toxic-players-for-deadlocks-christmas-update-santas-gifts-only-come-to-those-who-wound-up-on-the-nice-list/",
-   "source": "PC Gamer",
-   "title": "Valve is giving coal to toxic players for Deadlock's Christmas update: 'Santa's gifts only come to those who wound up on the Nice List'",
-   "summary": "I'm on the Nice List btw.",
-   "content": "<p>Elie is a news writer with an unhealthy love of horror games—even though their greatest fear is being chased. When they're not screaming or hiding, there's a good chance you'll find them testing their metal in metroidvanias or just admiring their Pokemon TCG collection. Elie has previously worked at TechRadar Gaming as a staff writer and studied at JOMEC in International Journalism and Documentaries – spending their free time filming short docs about Smash Bros. or any indie game that crossed their path.</p> It's officially Christmas time, and Deadlock has just released its festive update. Valve has gone pretty hard for previous holidays like Thanksgiving and Halloween, but I wasn't expecting the devs to do so much for Christmas—and I'm loving it. You'll see what I'm talking about straight away, as the hideout is covered head to toe in Christmas decorations. There are piles of snow (which may or may not be asbestos), a steam train making its way around the tracks, presents, snowmen, a Christmas tree, hell, even Rabies Ronnie has a candy cane. (Image credit: Valve) But the most exciting part of the latest update isn't all the festive cheer, it's the presents, because isn't that what the holiday season is all about? Deadlock has a reward track. For every game you win in standard or comp, you get a point. This will count towards unlocking a gift, which are \"unique Hideout decorations\". Street Brawls also count, but you need to win two games to get a point, so that may be your fastest way to complete the track depending on how solid your game is. There are three gifts up for grabs. The small present needs five points, the medium present needs 15 points, and the large present needs 35 points. You do have until January 12, 2027, to complete it, though, so it's not massively time sensitive. (Image credit: Valve) Presents will unlock on Christmas day, so you'll be able to see what's under the tree then. Well, almost everyone will, 99.5% of Deadlock players can take part in this event, because we've all been so nice, but 0.5% of players have been put on the Naughty List and will be getting no presents from Santa this year. \"Hopefully, you've been good this year, as Santa's gifts only come to those who wound up on the Nice List, and those who have been naughty might find nothing but coal under their tree,\" the official blog post explains. Valve Valve Valve One YouTuber also found a line in the game's files called Xmas2026_Naughty_Desc1, which explains: \"Due to bad behaviour, your account is not eligible to earn holiday presents this year, and is on Santa's Naughty list. Over 99.5% of player accounts this year are on Santa's Nice List, and will be able to participate and earn presents\" Getting on the Naughty list isn't easy, though. You'd likely need multiple offences of leaving matches, going AFK, mutes, toxicity, and slurs to end up without any presents this year. I highly doubt that over 99.5% of Deadlock players have a squeaky clean slate, so the 0.5% must've done something quite bad. For the few who are identifying themselves as naughty listers, by coming out against this, I have one thing to tell you: You're not being discriminated against—this is legitimately funny. Your actions have consequences, and not getting pixel decorations is a pretty low consequence at that. Do better, and maybe next year you won't get coal. 2026 games : All the upcoming games Best PC games : Our all-time favorites Free PC games : Freebie fest Best FPS games : Finest gunplay Best RPGs : Grand adventures Best co-op games : Better together",
-   "image": "https://cdn.mos.cms.futurecdn.net/K2TSUWpLFLpJy4rwarhbFQ-1920-80.png",
-   "ts": 1796999040.7825835,
-   "msg": 1488
-  },
   "a2a98cbacd24": {
    "url": "https://insider-gaming.com/k-pop-group-ive-kick-off-pubg-mobile-global-championship/",
    "source": "Insider Gaming",
@@ -12884,7 +12891,37 @@
    "image": null,
    "ts": 1797419771.2815592,
    "msg": 1808
+  },
+  "19a9acc75e16": {
+   "url": "https://www.eurogamer.net/until-dawn-2-frame-rate-graphics-modes-ps5-pro",
+   "source": "Eurogamer",
+   "title": "Until Dawn 2 isn't going to run at 60fps even on PS5 Pro, though it should at least look better",
+   "summary": "Until Dawn 2, the sequel to 2015's Until Dawn, is only going to run at 30fps, it seems - on both PlayStation 5 and PS5 Pro . The game's PlayStation Store page confirmed it does not offer graphic mode options on either console. Read more",
+   "content": "",
+   "image": "https://assetsio.gnwcdn.com/until-dawn-2-screen-chicken-1.jpeg?width=690&quality=85&format=jpg&auto=webp",
+   "ts": 1797422440.5428925,
+   "msg": 1809
+  },
+  "0897c802bb10": {
+   "url": "https://www.eurogamer.net/witcher-4-zayin-celebrity-characters",
+   "source": "Eurogamer",
+   "title": "Witcher 4 devs don't just cast celebrities for the sake of it: CDPR starts with the writing then attaches talent to \"elevate it even more\"",
+   "summary": "The Game Awards ended up being a big night for the developers at CD Projekt Red, who showed off a new cinematic trailer ahead of The Witcher 4's tentative 2028 release . Fans of the series were drawn in by celebrities such as musician Lady Gaga and actor Travis Fimmel, who will play central roles to the first step in an altogether new Witcher saga. Read more",
+   "content": "",
+   "image": "https://assetsio.gnwcdn.com/Witcher-4-Kapuscinski.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "ts": 1797422442.372059,
+   "msg": 1810
+  },
+  "a4ebd45dbfab": {
+   "url": "https://www.eurogamer.net/the-witcher-4-grand-theft-auto-6-impact",
+   "source": "Eurogamer",
+   "title": "Between the recording-breaking launch of GTA 6 and a renewed love for single-player, CD Projekt Red feels confident in The Witcher 4",
+   "summary": "The Game Awards 2026 showed that there's still a big appetite for single-player games. With Grand Theft Auto 6 taking home the vast majority of awards it was nominated for - and multiple developers speaking on the continued appeal of single player experiences - it felt like a rallying cry for developers watching in the crowd and watching from home. Read more",
+   "content": "",
+   "image": "https://assetsio.gnwcdn.com/Witcher-4-Ma%C5%82gorzata.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "ts": 1797422444.1291447,
+   "msg": 1811
   }
  },
- "updated_at": "2026-12-16T11:20:07Z"
+ "updated_at": "2026-12-16T12:04:39Z"
 }
