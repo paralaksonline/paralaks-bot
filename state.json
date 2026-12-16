@@ -2113,7 +2113,17 @@
   "ffbcd3d09875": 1797428421.7129476,
   "c792fa61614a": 1797428540.204242,
   "ab1b67312bcb": 1797428540.2042718,
-  "d3262c2e5ff5": 1797428542.054379
+  "d3262c2e5ff5": 1797428542.054379,
+  "50c97b71dcae": 1797431343.1272423,
+  "c278091c7209": 1797431492.2188022,
+  "af48edb342f9": 1797431492.218835,
+  "3d3a7f8eb200": 1797431492.2188418,
+  "ccde643ac027": 1797431493.9289362,
+  "5d8b0c53792d": 1797431495.6016915,
+  "453ed59cc753": 1797431497.4290931,
+  "867c95f108d4": 1797431499.1322956,
+  "98393b87ec27": 1797431499.1324172,
+  "5bf4aa4a67ed": 1797431581.7876031
  },
  "sent": [
   {
@@ -9954,49 +9964,54 @@
    "game": "Palworld: Palfarm",
    "event": "palworld palfarm new details revealed interview",
    "msg": 1828
+  },
+  {
+   "id": "3d3a7f8eb200",
+   "ts": 1797431492.7288132,
+   "source": "PC Gamer",
+   "title": "Vampire Survivors has announced what its final update will be because 'we're stupid enough to announce something like this'",
+   "game": "Vampire Survivors",
+   "event": "vampire survivors announces final update",
+   "msg": 1834
+  },
+  {
+   "id": "ccde643ac027",
+   "ts": 1797431494.4015782,
+   "source": "Polygon",
+   "title": "Palworld’s Side By Side Update Officially Arrives With Big Changes",
+   "game": "Palworld",
+   "event": "palworld side by side update released",
+   "msg": 1835
+  },
+  {
+   "id": "5d8b0c53792d",
+   "ts": 1797431496.2289822,
+   "source": "Gematsu",
+   "title": "DokeV launches in 2028 for PS5, Xbox Series, and PC; gameplay trailer",
+   "game": "DokeV",
+   "event": "dokev launches 2028 gameplay trailer",
+   "msg": 1836
+  },
+  {
+   "id": "453ed59cc753",
+   "ts": 1797431497.932157,
+   "source": "PC Gamer",
+   "title": "Path of Exile 2 dev details post launch fixes as players complain that its endgame is too hard: 'There were quite a few things in the endgame that didn't get enough balance attention before launch'",
+   "game": "Path of Exile 2",
+   "event": "path of exile 2 endgame balance fixes",
+   "msg": 1837
+  },
+  {
+   "id": "5bf4aa4a67ed",
+   "ts": 1797431582.4959693,
+   "source": "Insider Gaming",
+   "title": "Team Liquid Confirms Valorant 2027 Roster",
+   "game": "Valorant",
+   "event": "team liquid confirms valorant 2027 roster",
+   "msg": 1838
   }
  ],
  "pending": {
-  "a9cad77cf82b": {
-   "url": "https://www.ign.com/articles/the-witcher-4s-game-director-on-a-gta-5-to-gta-6-style-generation-leap-for-sure-the-scale-the-fidelity",
-   "source": "IGN",
-   "title": "The Witcher 4’s Game Director on a GTA 5 to GTA 6-Style Generation Leap: ‘For Sure the Scale, the Fidelity’",
-   "summary": "The Witcher 4's game director discusses the GTA 5 to GTA 6-like generational leap between Wild Hunt and Ciri's upcoming adventure.",
-   "content": "The latest trailer for The Witcher 4, revealed at The Game Awards 2026 , is stunning to say the least. Pre-rendered in Unreal Engine 5, the game’s assets and animations were used to create the cinematic, and so it’s a glimpse at just how impressively detailed CD Projekt Red’s next RPG is. What’s clear is that it’s a huge leap beyond The Witcher 3, which launched 11 years ago. By the time The Witcher 4 arrives in 2028, it will have been 13 years – the exact same duration between GTA 5 and GTA 6. And so it makes sense that CDPR joint-CEO Michał Nowakowski recently told the company’s investors that \"We believe there's going to be a comparable leap between The Witcher 3 and The Witcher 4” when quizzed on the generation leap between Rockstar’s games. That quote was made public the day before I met with The Witcher 4’s game director, Sebastian Kalemba, to discuss the new trailer. And so I couldn’t not ask him for his own take: will this be a similar kind of generational leap? “Oh, for sure the scale, for sure the fidelity,” he confirmed. “For example, performance capture allows us to bring even more emotions to the screen, even more compelling moments. Just referring to the Orlando Tech demo [that was showcased at Unreal Fest in 2025], that actually was on PS5 in 60 fps. This is the scale and the look. The detailed world – this is something that we want to evolve a lot, by scale and by fidelity, for sure. “And when it comes to gameplay, it's something that definitely we want to push a lot,” he added. I asked Kalemba what kind of gameplay advancements the team is looking at. We’d previously discussed back in 2024 the importance of player choice , not just in dialogue but in all forms of the RPG experience, but I was interested to know what topics had come up during the subsequent two years of development. “ The way we're working on The Witcher 4 is like a combination of everything we've learned through the development of The Witcher 3, its expansions, and obviously Cyberpunk,” he explained. “In Cyberpunk, we pushed a lot the way we create cities, for example, and how we approach encounter design, level design. So when we look at that, we actually combine all these lessons and want to actually make them even better in The Witcher 4.” Our conversation covered more than just technology: our visit to CD Projekt Red also saw us talk about Geralt’s role in the trailer , the strange magical storms we see across The Continent’s skies , and the previously unseen areas of the world that we’ll be exploring .",
-   "image": "https://assets-prd.ignimgs.com/2026/12/11/witcher-4-zayin-1796996273036.jpg",
-   "ts": 1797004763.2720606,
-   "msg": 1500
-  },
-  "cec885ae58ac": {
-   "url": "https://www.gamesradar.com/games/platformer/spyro-a-realm-beyond-pre-order-guide/",
-   "source": "GamesRadar",
-   "title": "Spyro: A Realm Beyond pre-orders are live, with 10 exclusive skins up for grabs",
-   "summary": "Spyro: A Realm Beyond pre-orders are now live in the US and UK with a massive 10-skin Digital Deluxe edition on the table.",
-   "content": "null Spyro: A Realm Beyond pre-orders are now live, with PS5, Xbox, Nintendo Switch 2, and PC copies up for grabs ahead of that April 2 release date announced at The Game Awards . Spyro's brand-new adventure takes everyone's favorite purple dinosaur on an open world jaunt with two pre-order editions to take note of. Quick pre-order US: $59.99 at Best Buy UK: £49.99 at Amazon Standard edition pre-orders ($59.99 / £49.99) will kick off your flight with a \"Chonky Spyro\" skin, while the Digital Deluxe edition ($69.99 / £54.99) throws in ten additional skins and three-day early access. Those looking to secure their copies early will notice a little strangeness with US retailers at the moment. In these early pre-order days, all the stores currently stocking Spyro: A Realm Beyond pre-orders have delayed shipping dates. It's an issue that will likely be resolved by the time April comes around, but to be on the safe side, Best Buy is the quickest at the moment. There you'll find shipping options available for April 4, while Amazon and others won't start until April 5. In the UK, pre-orders are all sorted for release day delivery via Amazon , though The Game Collection has a slightly reduced rate for those willing to wait a few days. Pre-order Spyro: A Realm Beyond on PS5 Spyro: A Realm Beyond (PS5): $59.99 Best Buy has the fastest shipping on Spyro: A Realm Beyond right now, citing April 4 for both delivery and collection. Keep an eye out here, though, because all retailers are currently a little off with their release estimates. Amazon: $59.99 GameStop: $59.99 Target: $59.99 Digital Deluxe | $69.99 at PS Store View Deal Spyro: A Realm Beyond (PS5): £49.99 In the UK, you'll find free release day delivery at Amazon, though the absolute lowest price on PS5 Spyro: A Realm Beyond pre-orders sits at The Game Collection. The Game Collection: £47.95 Very: £49.99 Smyths Toys: £49.99 Digital Deluxe | £54.99 at PS Store View Deal Pre-order Spyro: A Realm Beyond on Nintendo Switch 2 Spyro: A Realm Beyond (Switch 2): $59.99 Once again, Best Buy is looking like the fastest Spyro: A Realm Beyond pre-order at the moment, with an April 4 shipping date. That's behind Amazon's April 5 estimate, though that could change as we get closer to launch. The good news here is that this is a full cart release in the US. Amazon: $59.99 GameStop: $59.99 Target: $59.99 Digital Deluxe | $69.99 at Nintendo View Deal Spyro: A Realm Beyond (Switch 2): £49.99 Over in the UK, Amazon is once again your best bet for release-day delivery, though The Game Collection also has a slightly lower price on the Switch 2 version. Just be wary of longer lead times here, though. Unfortunately, Spyro is a game key card in the UK. The Game Collection: £47.95 Very: £49.99 Smyths Toys: £49.99 Digital Deluxe | £54.99 at Nintendo View Deal Pre-order Spyro: A Realm Beyond on Xbox Spyro: A Realm Beyond (Xbox): $59.99 Just like other platforms, Amazon's delivery estimate is a day behind Best Buy's for Spyro: A Realm Beyond pre-orders on Xbox. That means we're sticking with the yellow-label store here, at least until those dates get themselves in order. Amazon: $59.99 GameStop: $59.99 Target: $59.99 Digital Deluxe | $69.99 at Xbox View Deal Spyro: A Realm Beyond (Xbox): £49.99 You can now pre-order Spyro: A Realm Beyond on Xbox at Amazon UK, with speedy release day delivery on Friday April 2. Stock is also available across the web, including a cheaper option without release day shipping. The Game Collection: £47.95 Very: £49.99 Smyths Toys: £49.99 Digital Deluxe | £54.99 at Xbox View Deal Every Spyro: A Realm Beyond Deluxe Edition Skin Digital Deluxe Spyro: A Realm Beyond pre-orders come with that Chonky Spyro standard skin as well as ten additional cosmetics for our dragon buddy: Dark Spyro Cobbled Dream Weaver Prism Gunnar Smoldering Dude Lucas The Classic Ornate Jarvis When does Spyro: A Realm Beyond launch? Spyro: A Realm Beyond launches on April 2, 2027 across PS5, Xbox, Nintendo Switch 2 ",
-   "image": "https://cdn.mos.cms.futurecdn.net/b8FQj3nVqNWbNqCdfsNzXB-1920-80.jpg",
-   "ts": 1797004802.9660032,
-   "msg": 1501
-  },
-  "97be891b7bde": {
-   "url": "https://www.polygon.com/video/denshattack-team-teases-no-denshattack-2/",
-   "source": "Polygon",
-   "title": "Denshattack! team teases no Denshattack! 2...",
-   "summary": "...because they're working on something big for Denshattack!",
-   "content": "...because they're working on something big for Denshattack!",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/screenshot-2026-12-11-at-9-06-29-am.png",
-   "ts": 1797004804.5965352,
-   "msg": 1502
-  },
-  "1a62258cbaf2": {
-   "url": "https://www.videogameschronicle.com/news/fanaticals-winter-sale-has-started-including-big-discounts-on-the-entire-ace-attorney-series/",
-   "source": "VGC",
-   "title": "Fanatical’s Winter Sale has started, including big discounts on the entire Ace Attorney series",
-   "summary": "Prepare for the upcoming return of Phoenix Wright by catching up on the games you missed",
-   "content": "Prepare for the upcoming return of Phoenix Wright by catching up on the games you missed… Source",
-   "image": "https://www.videogameschronicle.com/files/2026/12/Winter-Sale-2026-1920x1080-1.jpg",
-   "ts": 1797004816.712773,
-   "msg": 1503
-  },
   "cc1b9d59d08e": {
    "url": "https://insider-gaming.com/details-the-lord-of-the-rings-legolas/",
    "source": "Insider Gaming",
@@ -12946,7 +12961,57 @@
    "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Palworld-Palfarm_2026_12-16-26_003.jpg",
    "ts": 1797428542.559537,
    "msg": 1828
+  },
+  "3d3a7f8eb200": {
+   "url": "https://www.pcgamer.com/games/action/vampire-survivors-has-announced-what-its-final-update-will-be-because-were-stupid-enough-to-announce-something-like-this/",
+   "source": "PC Gamer",
+   "title": "Vampire Survivors has announced what its final update will be because 'we're stupid enough to announce something like this'",
+   "summary": "\"This time we're not even trying to hide how much content we packed into the expansion.\"",
+   "content": "<p>Elie is a news writer with an unhealthy love of horror games—even though their greatest fear is being chased. When they're not screaming or hiding, there's a good chance you'll find them testing their metal in metroidvanias or just admiring their Pokemon TCG collection. Elie has previously worked at TechRadar Gaming as a staff writer and studied at JOMEC in International Journalism and Documentaries – spending their free time filming short docs about Smash Bros. or any indie game that crossed their path.</p> All good things must come to an end—a Colin the Caterpillar cake, that one season of True Detective, and now Vampire Survivors . I woke up today to see poncle's announcement that, five years since its release, it's preparing its last update for February of next year. \"Aren't you all surprised by our Final Update?\" Luca Galante, aka the Poncle and creator of Vampire Survivors, says in an update post . \"Honestly, I think that by now you should know we're stupid enough to announce something like this, so I'm actually not expecting to surprise anyone.\" (Image credit: poncle) You're right, I'm not very surprised, not even at the fact that Vampire Survivors' last update will be none other than a Terraria collab—that's just like a right of passage for indie games. \"This time we're not even trying to hide how much content we packed into the expansion: an outrageous amount. From the silliest to the most legendary weapon, from the most humble to the most epic character armour: it was just impossible to hold back creativity when the source material is so vast and well-loved. Keep an eye on our socials or Discord if you want to know in advance what makes every new weapon unique and how exploration will play a major role in Final Update.\" This update will add over 30 new characters from Terraria, each with their own benefits, such as: Lion Pines: Gold boosts his MoveSpeed and Verdant Souls increases his luck Guide Massimo: Gains luck from Gold and Growth from Verdant Souls Nurse Lisa: She can share her healing with nearby allies, gains Growth from Verdant Souls, and Luck from Gold Dryad Rosalva: Verdant Souls boosts Rosalva's Thorns, and Corrupt and Flesh Souls increases her Curse (Image credit: poncle) There are also over 80 new weapons—such as the legendary Meowmere and the Stardust Dragon Staff—new music tracks, and an Everchanging Stage. \"Journey from the Forest to the Underworld through jungles, deserts, snowfields, and caverns. Biomes shift position between runs, and the terrain within them reshuffles too.\" But while this is indeed the final update, Poncle is going to kit Vampire Survivors out with plenty of quality-of-life changes before the end of next year. There'll be \"hundreds of new achievements\" and all the current achievements from post 1.0 updates are now \"in their own group, which will keep expanding until the update cycles are over,\" Poncle explains. \"If you already had unlocked them in-game, it might take some 15 minutes to get through the Steam notification for all of them, sorry.\" Poncle is also getting started on official modding support for Vampire Survivors: \"We now have a small dedicated team that will work on mods in parallel with the updates team, which also works in parallel with the expansions team, which works in parallel with the porting team. There are a lot of us.\" There'll also be a few more patches after the final update: 1.19 Pyroclasm will complete the Pickup cycle, 1.20 is the fourth Poncle expansion, and 1.21 Final Fight will complete the Recycled and Darkanas cycles. After that, Poncle will finally be finished with Vampire Survivors: \"That's it, nothing more after that. Absolutely nothing. Niente. Rien. Nada.\" 2026 games : All the upcoming games Best PC games : Our all-time favorites Free PC games : Freebie fest Best FPS games : Finest gunplay Best RPGs : Grand adventures Best co-op games : Better together",
+   "image": "https://cdn.mos.cms.futurecdn.net/X9yXbHMLjxpGzH46Tkohy-1920-80.png",
+   "ts": 1797431492.7288177,
+   "msg": 1834
+  },
+  "ccde643ac027": {
+   "url": "https://www.polygon.com/palworld-v1-1-side-by-side-update-patch-notes/",
+   "source": "Polygon",
+   "title": "Palworld’s Side By Side Update Officially Arrives With Big Changes",
+   "summary": "The Side by Side update for Palworld adds recruitable Tower Bosses, Extreme difficulty, and quality-of-life upgrades for bases and exploration.",
+   "content": "Pocketpair has released Palworld's long-awaited Side by Side update, the first major update since the game's full release. Palworld burst onto the scene in early access in January 2024, when its mix of creature collecting, survival crafting, and base building earned it the shorthand \" Pokémon with guns.\" Since then, it has grown into a sprawling sandbox where you capture Pals, put them to work on your base, and take on bigger and bigger bosses across the Palpagos Islands.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/palworld-treasure.png",
+   "ts": 1797431494.4015834,
+   "msg": 1835
+  },
+  "5d8b0c53792d": {
+   "url": "https://www.gematsu.com/2026/12/dokev-launches-in-2028-for-ps5-xbox-series-and-pc-gameplay-trailer",
+   "source": "Gematsu",
+   "title": "DokeV launches in 2028 for PS5, Xbox Series, and PC; gameplay trailer",
+   "summary": "Open-world action adventure game DokeV will launch for PlayStation 5, Xbox Series, and PC in …",
+   "content": "Open-world action adventure game DokeV will launch for PlayStation 5, Xbox Series, and PC in … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/DokeV_2026_12-16-26_002.jpg",
+   "ts": 1797431496.2289863,
+   "msg": 1836
+  },
+  "453ed59cc753": {
+   "url": "https://www.pcgamer.com/games/rpg/path-of-exile-2-dev-details-post-launch-fixes-as-players-complain-that-its-endgame-is-too-hard-there-were-quite-a-few-things-in-the-endgame-that-didnt-get-enough-balance-attention-before-launch/",
+   "source": "PC Gamer",
+   "title": "Path of Exile 2 dev details post launch fixes as players complain that its endgame is too hard: 'There were quite a few things in the endgame that didn't get enough balance attention before launch'",
+   "summary": "Changes will be implemented \"over the coming days\".",
+   "content": "<p>Rick has been fascinated by PC gaming since he was seven years old, when he used to sneak into his dad's home office for covert sessions of Doom. He grew up on a diet of similarly unsuitable games, with favourites including Quake, Thief, Half-Life and Deus Ex. Between 2013 and 2022, Rick was games editor of Custom PC magazine and associated website <a href=\"http://bit-tech.net/\" target=\"_blank\">bit-tech.net</a>. But he's always kept one foot in freelance games journalism, writing for publications like Edge, Eurogamer, the Guardian and, naturally, PC Gamer. While he'll play anything that can be controlled with a keyboard and mouse, he has a particular passion for first-person shooters and immersive sims.</p> Path of Exile 2 stomped into 1.0 earlier this month, and what a monster launch it was. Grinding Gear's sequel reached a new peak concurrent of 682,000 players over the weekend according to SteamDB, while only Valve staples Dota 2 and Counter-Strike 2 beat it in terms of daily active users. Yet while it was a big launch, it wasn't a perfect one, and Grinding Gear has already identified numerous areas where the 1.0 version could do with some sprucing up. Chief among these is Path of Exile 2's 'Conquerors of Wraeclast' endgame mode, which essentially turns Path of Exile 2 into an RTS with army recruitment, tactical battles and sieges. As digital digestifs go, it's wildly ambitious. But in a blog posted on its website, Grinding Gear concedes that it arrived in a less-than-ideal state: \"There were quite a few things in the endgame that didn't get enough balance attention before launch,\" Grinding Gear writes. \"So there are a lot of changes happening here.\" Basically, players have reported that the endgame is too hard, so Grinding Gear is implementing numerous changes to make it easier. For starters, the cost of purchasing and upgrading units has been halved, while Grinding Gear has added several tougher variants of troops that can be recruited as you progress. In addition, the endgame's final battle is being made less punishing by nerfing its vampiric foes. \"Vampires implicitly gain more power the more Vampires you have placed on the battlefield,\" the developer writes. \"This no longer applies to vampires in the enemy army, but still applies to any in your army.\" I always thought growing more powerful in numbers was typically a zombie trait. But I suppose two vampires are more dangerous than one. On top of this, the endgame is also getting some new maps. Or rather, maps that were supposed to be in the 1.0 launch, but weren't because Grinding Gear says they suffered from \"significant problems\". Grinding Gear doesn't specify what these problems were. But presumably they've been resolved, because these maps are now being introduced into the ARPG. Outside of the endgame, Grinding Gear is making some tweaks to its new Shadow and Duelist classes. The former has been given various buffs to make it better at fighting multiple targets, while the latter's Cyclone ability has been made more damaging and quicker to channel. Grinding Gear notes that it plans further adjustments for the Duelist, but it has \"not yet fully investigated\" what needs to be done to improve the class, so I imagine we'll see a more radical overhaul in a later update. But these initial tweaks, plus all the endgame changes, will be implemented \"over the coming days\", so you can expect Path of Exile 2's endgame to be a little less brutal by the time Christmas rolls around. 2026 games : All the upcoming games Best PC games : Our all-time favorites Free PC games : Freebie fest Best FPS games : Finest gunplay Best RPGs : Grand adventures Best co-op games : Better together",
+   "image": "https://cdn.mos.cms.futurecdn.net/PhVjZbGy2wt3kcRcFUPNc7-1920-80.jpg",
+   "ts": 1797431497.9321616,
+   "msg": 1837
+  },
+  "5bf4aa4a67ed": {
+   "url": "https://insider-gaming.com/team-liquid-confirms-valorant-2027-roster/",
+   "source": "Insider Gaming",
+   "title": "Team Liquid Confirms Valorant 2027 Roster",
+   "summary": "Team Liquid has confirmed its full roster for the Valorant Champions Tour 2027, where they soon compete in VCT EMEA Kickoff 2027. The post Team Liquid Confirms Valorant 2027 Roster appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1797431582.4959743,
+   "msg": 1838
   }
  },
- "updated_at": "2026-12-16T13:46:18Z"
+ "updated_at": "2026-12-16T14:36:58Z"
 }
