@@ -1,24 +1,6 @@
 {
- "telegram_offset": 990434166,
+ "telegram_offset": 990434167,
  "seen": {
-  "d6c6c04281f2": 1796214448.6301072,
-  "81418d130c61": 1796214448.6301072,
-  "f781a10ed348": 1796214448.6301072,
-  "b72b88e530fe": 1796214448.6301072,
-  "8b4aa799c6c8": 1796214448.6301072,
-  "62342d2b06b2": 1796214448.6301072,
-  "b4e1b5d9c2a7": 1796214593.8112,
-  "a3610a12f09f": 1796214596.1840658,
-  "aec849008a95": 1796214597.7933402,
-  "558a00ee09d0": 1796214599.389658,
-  "d987a913b184": 1796214602.152188,
-  "1e874fd7ac65": 1796214616.870574,
-  "c89d316ecae1": 1796214616.8706582,
-  "bde789e15b59": 1796214616.8706675,
-  "151bfad9a49a": 1796214668.4916568,
-  "c50c188b69f4": 1796214671.283574,
-  "f2ba7587d948": 1796214671.2836785,
-  "20fdd2343afe": 1796214672.9349854,
   "97bbd286f5b6": 1796223006.9406025,
   "f78decc9dd29": 1796223031.9489977,
   "26a0d662184f": 1796223031.9495673,
@@ -2105,90 +2087,22 @@
   "9efaff576c4a": 1797422441.743074,
   "0897c802bb10": 1797422441.7430844,
   "a4ebd45dbfab": 1797422443.5721807,
-  "105664140eb7": 1797422445.3292265
+  "105664140eb7": 1797422445.3292265,
+  "5e17acbc1d76": 1797425081.9237576,
+  "9814473c4193": 1797425130.5855415,
+  "aeaea890df26": 1797425130.5855753,
+  "eb9a4898d4bb": 1797425130.5855815,
+  "e11130c53ce2": 1797425132.2195241,
+  "cb2cf70fcf54": 1797425132.219608,
+  "40f252b69797": 1797425132.2196152,
+  "519c9e5c6f03": 1797425132.219623,
+  "cd7819a7d4ce": 1797425133.8450966,
+  "4fcba0184e0e": 1797425156.622021,
+  "aeecf503afc8": 1797425156.622058,
+  "b945ff00c46c": 1797425158.3338811,
+  "c6492a061f52": 1797425159.958926
  },
  "sent": [
-  {
-   "id": "b4e1b5d9c2a7",
-   "ts": 1796214594.9839253,
-   "source": "Gematsu",
-   "title": "My Hero Ultra Rumble Mobile now available",
-   "game": "My Hero Ultra Rumble Mobile",
-   "event": "my hero ultra rumble mobile released",
-   "msg": 869
-  },
-  {
-   "id": "a3610a12f09f",
-   "ts": 1796214596.5932403,
-   "source": "Gematsu",
-   "title": "Mirth Island launches January 28, 2027",
-   "game": "Mirth Island",
-   "event": "mirth island release date announced",
-   "msg": 870
-  },
-  {
-   "id": "aec849008a95",
-   "ts": 1796214598.189482,
-   "source": "Gematsu",
-   "title": "Console Archives Heavy Barrel launches December 3",
-   "game": "Console Archives Heavy Barrel",
-   "event": "console archives heavy barrel launch date",
-   "msg": 871
-  },
-  {
-   "id": "558a00ee09d0",
-   "ts": 1796214600.952087,
-   "source": "Eurogamer",
-   "title": "Steam has just recorded its first-ever November revenue drop, and it looks like GTA 6 is to blame",
-   "game": "",
-   "event": "steam november revenue drop gta 6 blame",
-   "msg": 872
-  },
-  {
-   "id": "d987a913b184",
-   "ts": 1796214615.6704664,
-   "source": "Polygon",
-   "title": "Rayman Legends Retold Is Exactly What We Don’t Want From Remakes",
-   "game": "Rayman Legends Retold",
-   "event": "rayman legends retold review",
-   "msg": 873
-  },
-  {
-   "id": "bde789e15b59",
-   "ts": 1796214617.410928,
-   "source": "Gematsu",
-   "title": "Panzer Dragoon II Zwei: Remake launches January 21, 2027 for PS5, Xbox Series, Switch 2, and PC",
-   "game": "Panzer Dragoon II Zwei: Remake",
-   "event": "panzer dragoon ii zwei remake release date",
-   "msg": 874
-  },
-  {
-   "id": "151bfad9a49a",
-   "ts": 1796214670.0834527,
-   "source": "VGC",
-   "title": "The Sims 4 gets a free update adding clothes and items for disabled and neurodiverse characters",
-   "game": "The Sims 4",
-   "event": "the sims 4 free update adds disability items",
-   "msg": 875
-  },
-  {
-   "id": "f2ba7587d948",
-   "ts": 1796214671.734875,
-   "source": "Eurogamer",
-   "title": "GTA 6 seems to be hinting at holiday-themed content, as players spot Thanksgiving-themed radio ad",
-   "game": "Grand Theft Auto 6",
-   "event": "gta 6 holiday themed content radio ad spotted",
-   "msg": 876
-  },
-  {
-   "id": "20fdd2343afe",
-   "ts": 1796214673.5912175,
-   "source": "VGC",
-   "title": "The next batch of Xbox Game Pass titles includes a number of paid DLC expansions for Bethesda games",
-   "game": "",
-   "event": "xbox game pass adds bethesda dlc expansions",
-   "msg": 877
-  },
   {
    "id": "26a0d662184f",
    "ts": 1796223032.4706225,
@@ -9919,69 +9833,63 @@
    "game": "The Witcher 4",
    "event": "cd projekt red confident in the witcher 4",
    "msg": 1811
+  },
+  {
+   "id": "eb9a4898d4bb",
+   "ts": 1797425131.0194254,
+   "source": "Gematsu",
+   "title": "Muramasa: Revenant Blades ‘The Tale of Kisuke’ gameplay",
+   "game": "Muramasa: Revenant Blades",
+   "event": "muramasa revenant blades kisuke gameplay trailer",
+   "msg": 1812
+  },
+  {
+   "id": "519c9e5c6f03",
+   "ts": 1797425132.6449559,
+   "source": "IGN",
+   "title": "Rockstar Releases GTA 6's NSFW Real Dimez Song With a Fun Easter Egg That Makes One Version of the Lyrics Official Canon",
+   "game": "Grand Theft Auto VI",
+   "event": "rockstar releases gta 6 real dimez song officially",
+   "msg": 1813
+  },
+  {
+   "id": "cd7819a7d4ce",
+   "ts": 1797425134.2817268,
+   "source": "Polygon",
+   "title": "All DC Comics Characters Officially Confirmed in Injustice 3 (So Far)",
+   "game": "Injustice 3",
+   "event": "injustice 3 confirmed dc characters list",
+   "msg": 1814
+  },
+  {
+   "id": "aeecf503afc8",
+   "ts": 1797425157.1337802,
+   "source": "PC Gamer",
+   "title": "World of Warcraft: Forever will continue to nerf its 'prohibitively expensive' raids, as pricey consumables could also see further adjustments",
+   "game": "World of Warcraft",
+   "event": "world of warcraft forever raid nerfs announced",
+   "msg": 1815
+  },
+  {
+   "id": "b945ff00c46c",
+   "ts": 1797425158.7587914,
+   "source": "Polygon",
+   "title": "The Witcher 4 Director Officially Confirms the Game Will Address Ciri's Big Controversy",
+   "game": "The Witcher 4",
+   "event": "the witcher 4 director addresses ciri trial of grasses controversy",
+   "msg": 1816
+  },
+  {
+   "id": "c6492a061f52",
+   "ts": 1797425160.3848944,
+   "source": "GamesRadar",
+   "title": "Mass Effect veterans promise not to forget the feedback as new RPG Exodus hits 1 million wishlists",
+   "game": "Exodus",
+   "event": "exodus hits one million wishlists",
+   "msg": 1817
   }
  ],
  "pending": {
-  "a2a98cbacd24": {
-   "url": "https://insider-gaming.com/k-pop-group-ive-kick-off-pubg-mobile-global-championship/",
-   "source": "Insider Gaming",
-   "title": "K-pop Group IVE Kick Off PUBG Mobile Global Championship",
-   "summary": "The K-pop Group IVE have kicked off the PUBG Mobile Global Championships in front of a jubilant young crowd in Istanbul. The post K-pop Group IVE Kick Off PUBG Mobile Global Championship appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1796999042.4386759,
-   "msg": 1489
-  },
-  "efed078ef494": {
-   "url": "https://www.gamesradar.com/games/resident-evil/after-a-year-of-non-stop-hits-for-capcom-the-publisher-went-home-empty-handed-at-the-game-awards-despite-13-nominations-between-resident-evil-requiem-pragmata-and-more/",
-   "source": "GamesRadar",
-   "title": "After a banner year for Capcom, the publisher went home empty-handed at The Game Awards",
-   "summary": "Grand Theft Statue",
-   "content": "null Capcom went home empty-handed at The Game Awards 2026 despite the publisher led the pack with 13 nominations. GTA 6 was unsurprisingly the big winner at The Game Awards 2026, winning every category it was nominated for except for Best Art Direction (which went to The Legend of Zelda: Ocarina of Time remake). The show saw GTA 6 shut out Resident Evil Requiem's nominations for Game of the Year, Narrative, Audio Design, Performance, Players' Voice, as well as it and Pragmata's shared nominations for Action Adventure and Game Direction. Meanwhile Onimusha: Way of the Sword and Monster Hunter Stories 3: Twisted Reflection lost Best Action Game to Phantom Blade 0 and Best RPG to The Blood of Dawnwalker, respectively. Not even Resident Evil Veronica was safe, with The Witcher 4 picking up Most Anticipated. So despite 13 nominations – the most of any publisher at the show – Capcom did not pick up a single award. The only Capcom-related win was Zach Cregger's Resident Evil picking up Best Adaptation, but that film was produced by Sony, rather than Capcom itself. Even though Onimusha was the best Capcom game of 2026 in my eyes, I reckon this would've been the year that Resident Evil (and by extension, Capcom) finally picked up a Game of the Year award at the show with Requiem had GTA 6 not been eligible. As was the case with the Golden Joystick Awards this year, where Requiem took home Ultimate Game of the Year I don't really think anyone can argue that Capcom has been the single best publisher of 2026. Resident Evil Requiem, Pragmata, and Onimusha: Way of the Sword are all brilliant game of the year contenders, Dragon's Dogma 2: Dark Arisen and Monster Hunter Stories 3 are excellent RPGs, Street Fighter 6 continues to crush it as one of the best fighting games ever made, and the publisher filled the Switch 2 with excellent ports of the Resident Evil games and Monster Hunter Wilds. On top of that, the publisher had an excellent night at The Game Awards 2026 as far as new announcements were concerned, with the returns of Dead Rising and Ace Attorney as well as the reveal of the Resident Evil Requiem DLC and a new look at Resident Evil Veronica . But it had a pretty rough night as far as awards are concerned. Clair Obscur: Expedition 33 director asks Capcom what we've all been thinking – \"Still no Devil May Cry 6?\"",
-   "image": "https://cdn.mos.cms.futurecdn.net/hmMWkUoTMHUo8pAkn2p8M8-1920-80.jpg",
-   "ts": 1796999044.217662,
-   "msg": 1490
-  },
-  "706763302007": {
-   "url": "https://insider-gaming.com/tarkov-gray-zone-collaboration-event-allied-ops/",
-   "source": "Insider Gaming",
-   "title": "Gray Zone Warfare and Tarkov Launch Landmark Collaboration",
-   "summary": "Escape from Tarkov and Gray Zone Warfare have joined forces in the Allied Ops collaboration, bringing gamers great benefits. The post Gray Zone Warfare and Tarkov Launch Landmark Collaboration appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1796999045.9658856,
-   "msg": 1491
-  },
-  "cd36c2c3cb55": {
-   "url": "https://www.pcgamer.com/hardware/unreal-engine-5-9-is-here-and-surprise-surprise-its-stuffed-with-generative-ai-tools-although-games-can-run-in-web-browsers-now-so-thats-pretty-cool/",
-   "source": "PC Gamer",
-   "title": "Unreal Engine 5.9 is here, and surprise surprise, it's stuffed with generative AI tools—although games can run in web browsers now, so that's pretty cool",
-   "summary": "All in on the experimental AI.",
-   "content": "null Epic has released Unreal Engine 5.9, presumably the last major iteration before Unreal Engine 6 releases into early access at some point in 2027. And those familiar with Epic CEO Tim Sweeney's AI-defending ways will be unsurprised to learn that the latest version is full of artificial intelligence integrations. Unreal Engine 5.8 debuted an MCP plugin for LLM integration, but the UE 5.9 release page goes all-in on the experimental AI bells and whistles. Unreal MCP now launches automatically with the editor and keeps AI agents connected across restarts, while linked agents can see viewport screenshots and use \"expended toolsets\" to \"render scenes, profile performance, debug and test gameplay, and build levels.\" Then there's the Unreal Assistant, which allows devs to prompt Claude Code, Codex, Cursor, or OpenCode in a side window directly in the Unreal Editor. Should they so wish . Epic says that Materials and Blueprints edited by the AI come with deep links to modified nodes, presumably so you can double check for yourself it hasn't done anything... hallucinate-y. On the generative AI front, Unreal Canvas means devs can now use text prompts, reference images, or their own scenes to generate \"concept art, images, 3D meshes and video\" within the editor. The generated assets can then be pulled into existing projects, with an example showing a crudely-drawn tree being iteratively turned into an in-engine rendering. Given the controversy surrounding AI-generated art in games , though, it does feel like a rubicon-crossing moment. Hold on to your AI-assisted butts. Epic Epic Epic The AI list, it goes on. MetaHuman Animator now allows for automated workflows in the editor using an AI agent. Epic gives the example of asking an agent to \"process every take from today’s shoot and apply the resulting animations to this MetaHuman,\" which reads like a line taken straight from cyberpunk fiction. Putting aside my scepticism for a second, the AI-assisted animation generation does look pretty cool, albeit still an experimental feature. You know, if it means animators have less busy work to do while still retaining their jobs, of course. Naïve? Moi? (Image credit: Epic) The Guided Animation plugin uses Nvidia Kimono as a pose generator, and allows devs to use text prompts to \"describe the motion style, set a spline for your character to follow, or specify target poses at keyframes,\" although Epic does specify that the generated animation can be refined by hand within Sequencer. Or in my opinion, should be, wherever possible. The two most interesting features, though, come in the form of experimental web browser support, and native 3D gaussian splat integration. The former uses WebAssembly and WebGPU for installation-free browser-based gaming, albeit with UE 5's mobile renderer. Epic says that it currently requires a source build and C++ project, with \"Chrome offering the best experience.\" Still, more browser-based, Unreal Engine-powered gaming? I'm intrigued. (Image credit: Epic) And gaussian splatting is a tech showing real promise these days. Our Jess interviewed an ex-Epic artist about the technique earlier this year, after a free, browser-based photorealistic FPS using said splats caught our attention. Essentially, gaussian splatting involves combining multiple images of real-world environments alongside camera positioning data to create virtual spaces, and the results are quite impressive. Unreal Engine 5.9 gives devs the ability to pull these files into the Content Browser alongside existing assets, and Niagara support means they can be animated and manipulated, too. (Image credit: Epic) However, Unreal Engine 5 in all its iterations has continually caught backlash from many gamers regarding performance , and it wouldn't be a UE5 update without some sort of concession towards frame rates. This time it's faster Nanite culling, which Epic says means dense scenes spend less time on geometry that's not visible while handling simple and comp",
-   "image": "https://cdn.mos.cms.futurecdn.net/a9XUeRihaQM2NW5a7UrFWj-1920-80.jpg",
-   "ts": 1796999047.5825496,
-   "msg": 1492
-  },
-  "1bc71ead3ebd": {
-   "url": "https://insider-gaming.com/injustice-3-roster-all-characters-fighters/",
-   "source": "Insider Gaming",
-   "title": "Injustice 3 Roster—All Characters & Fighters",
-   "summary": "Here's every character set to appear in the Injustice 3 roster, including both confirmed and rumored appearances. The post Injustice 3 Roster—All Characters & Fighters appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1796999049.215788,
-   "msg": 1493
-  },
-  "039a297ae1ab": {
-   "url": "https://www.ign.com/articles/the-witcher-4-narrative-director-interview-evolving-ciri-lady-gaga",
-   "source": "IGN",
-   "title": "CD Projekt Red on Making The Witcher 4’s Ciri Distinct From Geralt: ‘She Has the Capacity to Sometimes Be a Little Bit Cruel’",
-   "summary": "We've learned a lot about how The Witcher 4 is handling choice and consequence, building Ciri as a true lead, and why Lady Gaga's role is so important to the game.",
-   "content": "CD Projekt Red is without a doubt a titan in the RPG space. That's due in large part to the stories it tells, ascending to great heights with The Witcher 3: Wild Hunt in 2015 and then building upon Cyberpunk 2077 post-release with the brilliant Phantom Liberty. So, there's naturally a lot of expectation for The Witcher 4, which is due out sometime in 2028, and the story it will tell. But even this far off from launch, there's already a ton to dig into, and details on how this story can evolve the greater Witcher universe. Hot off of a new cinematic trailer shown during The Game Awards 2026, I spoke with narrative director Philipp Weber about how he's leading a new Witcher story – elevating Ciri as the main protagonist and balancing Geralt's presence, treating the lore and books as gospel, making choice and consequence more impactful, and creating side quests that also matter to the main story. Additionally, we talked about the creation of Aurelia, the new character played by the legendary Lady Gaga, and how she embodies exactly what the team wanted for the role and story, as well as the importance of intentionally using celebrity star power. We have CD Projekt Red's next game covered from every angle, so be sure to check out our stories on the new characters in The Witcher 4 , how Geralt's voice actor took to doing performance capture for the first time, and a beloved character from The Witcher 2 returning . And don't forget, we still have The Witcher 3: Songs of the Past expansion coming in 2027. Below, you can read my interview, which has been edited for clarity and readability. IGN: I want to talk a little bit about building a story around Ciri. Of course, Geralt's an icon, but Ciri's also a very important part of The Witcher's universe. Now that she is the main protagonist, tell me about what's different about building a Witcher story around her. Philipp Weber: I would say Ciri's a pretty complicated character, specifically because she has such a rich backstory. There's so much to take from both from the books of Andrzej Sapkowski and also The Witcher 3 where she was a second playable protagonist. For us, it was really interesting to say, \"Okay, if she's our new protagonist, how does that story even start? That story of her becoming a Witcher?\" Because there's so much to her. She was once trained to be a sorceress. She was a lady of space and time, a chosen one, hunted by the Wild Hunt, all of these different things. How do we bring that to a story that's emotional and grounded? I would say that was a pretty big challenge, but I'm pretty proud of what we're doing now. IGN: One of the key things about Ciri is that I feel like she has a wider range of emotions whereas Geralt's very stoic and very sure of himself. That's going to be something new for a main protagonist in The Witcher games. Can you speak to how Ciri is through all these trials and tribulations? PW: That's very interesting for us because our games are about choice and consequence. And if you know Ciri's character, also as an example from the books, she has the capacity to sometimes be a little bit cruel or more emotional than Geralt. Sometimes being hotheaded and really getting into a [tough] situation, maybe sometimes even too fast. For us, it's very nice to then sometimes give the player certain additional choices where maybe Geralt may have held back a bit because he's cool, stoic. With Ciri, we allow you to sometimes just really go for it, which is quite fun. IGN: Do you feel like that opens more avenues for storytelling, now that you're working with her? PW: I wouldn't say more avenues because I think with Geralt, we could do many, many different things. Instead, I would say, like, different kinds of avenues. We really had to find out what her tone was because we didn't want her to be completely removed from Geralt because she is Geralt's daughter, she's a Witcher, she learned a lot from him. So, there will be certain similarities with Geralt. As an examp",
-   "image": "https://assets-prd.ignimgs.com/2026/12/11/the-witcher-4-ciri-1796986236753.jpg",
-   "ts": 1797004750.2808576,
-   "msg": 1494
-  },
   "089d501cf2e9": {
    "url": "https://www.ign.com/articles/ans-react-to-the-persona-6-tease-velvet-room",
    "source": "IGN",
@@ -12921,7 +12829,57 @@
    "image": "https://assetsio.gnwcdn.com/Witcher-4-Ma%C5%82gorzata.jpg?width=690&quality=85&format=jpg&auto=webp",
    "ts": 1797422444.1291447,
    "msg": 1811
+  },
+  "eb9a4898d4bb": {
+   "url": "https://www.gematsu.com/2026/12/muramasa-revenant-blades-the-tale-of-kisuke-gameplay",
+   "source": "Gematsu",
+   "title": "Muramasa: Revenant Blades ‘The Tale of Kisuke’ gameplay",
+   "summary": "Publisher Marvelous and developer Vanillaware have released a new gameplay video of side-scrolling action RPG …",
+   "content": "Publisher Marvelous and developer Vanillaware have released a new gameplay video of side-scrolling action RPG … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Muramasa-Gameplay-Kisuke_12-16-26.jpg",
+   "ts": 1797425131.0194294,
+   "msg": 1812
+  },
+  "519c9e5c6f03": {
+   "url": "https://www.ign.com/articles/gta-6-real-dimez-song-released-easter-egg-jason-credits",
+   "source": "IGN",
+   "title": "Rockstar Releases GTA 6's NSFW Real Dimez Song With a Fun Easter Egg That Makes One Version of the Lyrics Official Canon",
+   "summary": "The song that we help write in GTA 6 has finally been released, and the credits include a nod to Jason's contributions to the very NSFW lyrics.",
+   "content": "One of GTA 6 's best series of side quests is a complete change of pace. Rather than ingratiating themselves with Vice City's criminal underworld, Jason and Lucia can take a break to help out their buddy Dre'Quan , as he tries to get his record label off the ground. Warning! GTA 6 spoilers follow. The first act he's signed is the rap duo Real Dimez , made up of the endlessly entertaining Bae-Luxe and Roxy Rashad. When you first meet the pair, they're recording their debut. For whatever reason, Jason is trusted to help them choose between two sets of lyrics for their would-be hit, 'F*** These Hoes'. Even though we are free to choose from one of two options, it seems that we were all in agreement and chose the same lyrics, because they get posted everywhere. Now, it looks like Rockstar has noticed this, because the song has finally been released on streaming, and it includes those lyrics we all know and love by now (big NSFW warning!): Use me like a groupie ho Finger in my booty hole Fuck me 'til my coochie swole Make me cum, I lose control Thumb in, thumb out Ass up, tongue in, tongue out Thumb in, thumb out Ass up, tongue in, tongue out If you're wondering about the other version of the song, here are the lyrics ( once again, big NSFW warning! ): Wet lips, juicy kitty Ass fat, big ole' titties Wet lips, juicy kitty Ass fat, big ole' titties Honestly, I think when we were presented with the choice, most of us couldn't resist hearing Jason talk about booty hole. It pays off, because we get an absolute banger verse in a song that we'll go on to hear throughout the rest of the game, whether it's in the Real Dimez side quests or just on the radio. Now, the song is available on Apple Music , with Rockstar finally adding it to the GTA 6 offerings on the platform. No luck with Spotify yet, but hopefully it's not too far behind. The best part is that there's a little Easter Egg tucked away in the song's credits. Here, we can see that the in-universe characters get shoutouts — including Jason Duval himself, who is credited as a 'creative director' and 'lyricist.' Now, technically, Jason didn't write the lyrics, but he did step in to resolve a creative dispute regarding the lyrics, which I suppose is just as good. He and Lucia also move heaven and earth to help Dre'Quan and the Dimez, so they definitely deserve their flowers. In any case, it's good to see Rockstar canonize this version of the song. No sign of the other being release, I'm afraid. We’ve got the Official Grand Theft Auto 6 guide here on IGN, complete with comprehensive walkthroughs for every chapter and mission. No matter where you are in the story, you’ll want to check our guides to Chapter 1 Missables , Chapter 2 Missables , Chapter 3 Missables , and Chapter 4 Missables before moving on. Our guides and interactive map can also help you track down Standout Vehicles and Unique Weapon Variants , plus animals for Fishing and Hunting , collectibles like Discovered Styles , 1010 Murals , WAiNK Locations , and much more.",
+   "image": "https://assets-prd.ignimgs.com/2026/12/16/gta-6-real-dimez-1797418518258.jpg",
+   "ts": 1797425132.644962,
+   "msg": 1813
+  },
+  "cd7819a7d4ce": {
+   "url": "https://www.polygon.com/injustice-3-character-list-cameos/",
+   "source": "Polygon",
+   "title": "All DC Comics Characters Officially Confirmed in Injustice 3 (So Far)",
+   "summary": "Injustice 3 is coming out April 2027. Its reveal trailer showcased several characters new to the DC fighting game franchise.",
+   "content": "After too many years of waiting, fans of superhero fighting games finally got their wish: Injustice 3 was announced at The Game Awards 2026 . It will be released on April 27, 2027, or a whole decade after Injustice 2 dropped. Evil Superman returns (with a beard) to battle Batman and every other hero still on the side of good.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/injustice-3-batman-special-move.jpg",
+   "ts": 1797425134.28173,
+   "msg": 1814
+  },
+  "aeecf503afc8": {
+   "url": "https://www.pcgamer.com/games/world-of-warcraft/world-of-warcraft-forever-will-continue-to-nerf-its-prohibitively-expensive-raids-as-pricey-consumables-could-also-see-further-adjustments/",
+   "source": "PC Gamer",
+   "title": "World of Warcraft: Forever will continue to nerf its 'prohibitively expensive' raids, as pricey consumables could also see further adjustments",
+   "summary": "\"The launch difficulty of the raids missed the mark.\"",
+   "content": "<p><br></p> 2026 games : All the upcoming games Best PC games : Our all-time favorites Free PC games : Freebie fest Best FPS games : Finest gunplay Best RPGs : Grand adventures Best co-op games : Better together",
+   "image": "https://cdn.mos.cms.futurecdn.net/75gfSa2X3T2SC7CGCZCi6D-1920-80.png",
+   "ts": 1797425157.1337833,
+   "msg": 1815
+  },
+  "b945ff00c46c": {
+   "url": "https://www.polygon.com/the-witcher-4-ciri-trial-of-the-grasses-women-witchers-explained/",
+   "source": "Polygon",
+   "title": "The Witcher 4 Director Officially Confirms the Game Will Address Ciri's Big Controversy",
+   "summary": "Contrary to common belief, women can become witchers, and The Witcher 4 will explain Ciri's choice to undergo the Trial of the Grasses.",
+   "content": "When gamers first saw The Witcher 4 in Dec. 2024, the internet exploded — and not entirely in a good way. While most of us were hyped at the thought of returning to the Continent and embarking on new adventures with Ciri , others bemoaned the idea of Ciri becoming a full-fledged witcher as an affront to “canon” and “book lore.”",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/ciri-the-witcher-4-eyes.jpg",
+   "ts": 1797425158.7587948,
+   "msg": 1816
   }
  },
- "updated_at": "2026-12-16T12:04:39Z"
+ "updated_at": "2026-12-16T12:49:56Z"
 }
