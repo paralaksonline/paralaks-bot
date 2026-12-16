@@ -1,9 +1,6 @@
 {
  "telegram_offset": 990434169,
  "seen": {
-  "16cfaa136624": 1796250667.0107596,
-  "0cfee563868c": 1796250715.0821545,
-  "8481c12f02cc": 1796250716.777944,
   "6acf1e4b8bbf": 1796258190.1443827,
   "b7261c4f7840": 1796258190.1444354,
   "3743d4368d64": 1796258191.8784664,
@@ -2164,27 +2161,12 @@
   "61b491a6a4b7": 1797457427.102666,
   "5d862f818455": 1797457439.1649728,
   "d277cb8e0e00": 1797457439.1650372,
-  "48bfbe5e1d73": 1797459697.872691
+  "48bfbe5e1d73": 1797459697.872691,
+  "2e0aed64cad0": 1797461798.2287536,
+  "cbc39aae3b7c": 1797461800.071897,
+  "b162637f7593": 1797461800.0719821
  },
  "sent": [
-  {
-   "id": "0cfee563868c",
-   "ts": 1796250715.5777829,
-   "source": "IGN",
-   "title": "GTA 6's Music Licensing Costs Have Reportedly Leaked, Rockstar Estimated to Have Spent as Much as $16 Million On Songs",
-   "game": "GTA 6",
-   "event": "gta 6 music licensing costs leaked",
-   "msg": 905
-  },
-  {
-   "id": "8481c12f02cc",
-   "ts": 1796250717.2491627,
-   "source": "IGN",
-   "title": "This Skyrim Mod Manages to Make Killing NPCs Uncomfortably Awkward",
-   "game": "Skyrim",
-   "event": "skyrim mod makes killing npcs awkward",
-   "msg": 906
-  },
   {
    "id": "b7261c4f7840",
    "ts": 1796258190.6783524,
@@ -9978,6 +9960,15 @@
    "game": "Mega Man: Dual Override",
    "event": "mega man dual override release date announced",
    "msg": 1857
+  },
+  {
+   "id": "2e0aed64cad0",
+   "ts": 1797461798.8717718,
+   "source": "PC Gamer",
+   "title": "Activision's new Halo studio brings back an old Halo veteran to help 'shape the next Halo game'",
+   "game": "Halo",
+   "event": "cj cowan returns to help shape next halo game",
+   "msg": 1863
   }
  ],
  "pending": {
@@ -12970,7 +12961,17 @@
    "image": null,
    "ts": 1797457437.964847,
    "msg": 1856
+  },
+  "2e0aed64cad0": {
+   "url": "https://www.pcgamer.com/games/halo/activisions-new-halo-studio-brings-back-an-old-halo-veteran-to-help-shape-the-next-halo-game/",
+   "source": "PC Gamer",
+   "title": "Activision's new Halo studio brings back an old Halo veteran to help 'shape the next Halo game'",
+   "summary": "CJ Cowan worked on several early Halo games, and also held a key narrative role on Destiny and The Taken King.",
+   "content": "null Activision announced earlier this month that the Halo franchise will be carried into the future by Methodical Games , which is stepping in for Halo Studios following its gutting in the big Xbox \" reset \" that saw 3,200 people put out of work and four studios cut loose. Today Activision revealed that it's bringing back an old-time Halo guy to serve as Methodical's new narrative design director: CJ Cowan, who joined Bungie in 2003 and worked on early Halo games and the original Destiny. \"CJ Cowan is now narrative design director at Methodical Games, where he is helping shape the next Halo game for Activision. A 13-year veteran of Bungie, Cowan joined the studio in 2003 and was an early member of the team that brought the Halo universe to life,\" Activision said. \"He contributed to Halo 2, Halo 3, Halo 3: ODST and Halo: Reach, serving as director of cinematics on the latter three titles. He later led story development on Destiny and Destiny: The Taken King.\" Halo isn't Destiny, but even so it's the last credit in that list that might have people particularly excited. \"Long before Destiny 2 hit the high points of Forsaken, The Witch Queen, or The Final Shape—hell, before there was even a Destiny 2—The Taken King was peak Destiny,\" PC Gamer's Lincoln Carpenter wrote in 2025 . \"Aboard the Dreadnought, the titanic flagship spacecraft of the Hive God Oryx, the first game finally hit its stride, providing a compelling villain, an imminently repeatable public event in the Court of Oryx, and the Book of Sorrows: An in-game lore tome that turned Destiny's melange of proper nouns into a proper mythology.\" Obviously that was a team effort at Bungie, but Cowan's LinkedIn indicates he was story lead at Bungie for most of 2015, eventually becoming creative lead for story, a role he held until his departure in April 2016. That's a key storytelling position through, as Lincoln put it, a period of peak Destiny. \"Going back to the world of Halo after all these years is not something I planned on or anticipated until very recently, but these characters are dear to my heart, and I know they still have stories to tell,\" Cowan wrote in a LinkedIn update. \"I'm honored to help tell them.\" Unfortunately, the future isn't so bright for Halo Studios, which continues to suffer fallout from those Xbox cuts. A Variety report says studio chief Pierre Hintze is leaving; in his place, the studio will be led by executive producer Damon Conn and director of operations Angela Hession. Kwizly poll: How many games did you finish this year? Grand Theft Auto 6 GTA 6 guide : One-stop info shop GTA 6 cars : The fastest and flashest GTA 6 unique weapons : The best to grab early Criminal profiles : GTA 6's honor system How to steal cars : All the ways to boost a ride",
+   "image": "https://cdn.mos.cms.futurecdn.net/SLGMFExnW498xQC6pKYE6L-1920-80.jpg",
+   "ts": 1797461798.87178,
+   "msg": 1863
   }
  },
- "updated_at": "2026-12-16T22:26:44Z"
+ "updated_at": "2026-12-16T23:00:35Z"
 }
