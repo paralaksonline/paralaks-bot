@@ -2126,7 +2126,13 @@
   "7e440d3550dc": 1797434184.0658321,
   "4b773859b53b": 1797434184.065909,
   "ec0efb121e08": 1797434184.065926,
-  "43baf204a4b0": 1797434184.0659323
+  "43baf204a4b0": 1797434184.0659323,
+  "36c09b38041d": 1797436529.6253178,
+  "da0c49433ea4": 1797436529.6253474,
+  "14c5fd078f28": 1797436531.388239,
+  "f716fb640c53": 1797436531.3883126,
+  "117921f5b148": 1797436531.3883307,
+  "a6f34d046588": 1797436531.3883371
  },
  "sent": [
   {
@@ -9994,19 +10000,18 @@
    "game": "Star Wars: Knights of the Old Republic",
    "event": "kotor remake almost pulled from game awards",
    "msg": 1840
+  },
+  {
+   "id": "da0c49433ea4",
+   "ts": 1797436530.1881208,
+   "source": "Polygon",
+   "title": "Steam Replay 2026 Is Officially Live, and Here’s How to See Your Year in Games",
+   "game": "",
+   "event": "steam replay 2026 is officially live",
+   "msg": 1841
   }
  ],
  "pending": {
-  "052ad03040de": {
-   "url": "https://www.gematsu.com/2026/12/honkai-star-rail-version-4-8-update-traveler-from-the-film-reel-launches-december-23",
-   "source": "Gematsu",
-   "title": "Honkai: Star Rail version 4.8 update ‘Traveler from the Film Reel’ launches December 23",
-   "summary": "The version 4.8 update for Honkai: Star Rail, dubbed “Traveler from the Film Reel,” will …",
-   "content": "The version 4.8 update for Honkai: Star Rail, dubbed “Traveler from the Film Reel,” will … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Honkai-Star-Rail_2026_12-11-26_009.jpg",
-   "ts": 1797009368.681602,
-   "msg": 1506
-  },
   "f7a91e91ec78": {
    "url": "https://www.gematsu.com/2026/12/wuthering-waves-version-4-0-update-embers-of-the-everbright-launches-december-22",
    "source": "Gematsu",
@@ -12996,7 +13001,17 @@
    "image": null,
    "ts": 1797434182.8657174,
    "msg": 1840
+  },
+  "da0c49433ea4": {
+   "url": "https://www.polygon.com/steam-replay-2026-games-summary-spotify-wrapped/",
+   "source": "Polygon",
+   "title": "Steam Replay 2026 Is Officially Live, and Here’s How to See Your Year in Games",
+   "summary": "Steam just released its Replay 2026 letting users see their playing habits for the last year.",
+   "content": "It’s the end of the year, a time for self-reflection as we look back on how we spent our ephemeral existence in 2026; most importantly, it's time to find out which v ideo games we played the most. Valve just released its Steam Replay 2026, a year-end summary that lets users see their play habits on the platform. The wrap-up can be accessed in the Steam launcher, the mobile app, or directly at the Steam website .",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/06/polygon-steam-stock-art-bloom-v2.jpg",
+   "ts": 1797436530.1881254,
+   "msg": 1841
   }
  },
- "updated_at": "2026-12-16T15:20:18Z"
+ "updated_at": "2026-12-16T15:59:26Z"
 }
