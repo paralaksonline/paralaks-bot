@@ -1,9 +1,6 @@
 {
  "telegram_offset": 990434169,
  "seen": {
-  "d2118b8f1b2a": 1796293963.120129,
-  "2ed76e8281fa": 1796294097.5450597,
-  "d9e5d4b30cae": 1796294097.5450888,
   "9063d821df2f": 1796302505.8683972,
   "f902a8174b1e": 1796302505.8683972,
   "71c8927c0b1a": 1796302548.8592708,
@@ -2176,18 +2173,14 @@
   "f07ee6dd461e": 1797502404.5862358,
   "3384d573dff5": 1797502497.5118585,
   "3a9a5773fc52": 1797502497.5118904,
-  "acab58edaa17": 1797502499.0284293
+  "acab58edaa17": 1797502499.0284293,
+  "bc02d528b742": 1797504983.0006032,
+  "91ec3f8fdd63": 1797505049.4029155,
+  "66f811fe8b2d": 1797505049.4029489,
+  "c7d8d8315746": 1797505049.4029572,
+  "d5412d00f095": 1797505051.0348153
  },
  "sent": [
-  {
-   "id": "d9e5d4b30cae",
-   "ts": 1796294098.1208894,
-   "source": "VGC",
-   "title": "GameStop is selling Game Informer’s entire vault of nearly 15,000 items and its former editor is angry",
-   "game": "Game Informer",
-   "event": "gamestop is selling game informer vault items",
-   "msg": 917
-  },
   {
    "id": "71c8927c0b1a",
    "ts": 1796302549.3328364,
@@ -9945,19 +9938,18 @@
    "game": "Vampire Survivors",
    "event": "vampire survivors final update expansion announced",
    "msg": 1869
+  },
+  {
+   "id": "c7d8d8315746",
+   "ts": 1797505049.8347216,
+   "source": "Eurogamer",
+   "title": "World of Warcraft: Forever's raids have been made significantly easier after the vast majority of players couldn't handle them",
+   "game": "World of Warcraft",
+   "event": "world of warcraft forever raids nerfed",
+   "msg": 1870
   }
  ],
  "pending": {
-  "d27971a65e4f": {
-   "url": "https://insider-gaming.com/rocket-league-esports-hall-of-fame-announced/",
-   "source": "Insider Gaming",
-   "title": "Rocket League Esports Hall of Fame Announced",
-   "summary": "Psyonix has announced the creation of a Rocket League hall of fame to celebrate esports pros and other community members The post Rocket League Esports Hall of Fame Announced appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1797019361.3688133,
-   "msg": 1529
-  },
   "bb2d075d5992": {
    "url": "https://www.gamesradar.com/games/open-world/god-of-war-lead-says-gta-6-is-a-masterpiece-that-didnt-have-to-be-and-you-almost-wonder-how-it-was-achievable/",
    "source": "GamesRadar",
@@ -12947,7 +12939,17 @@
    "image": "https://assetsio.gnwcdn.com/vampire-survivors-final-update-trailer-grab-2.jpeg?width=690&quality=85&format=jpg&auto=webp",
    "ts": 1797502497.8282928,
    "msg": 1869
+  },
+  "c7d8d8315746": {
+   "url": "https://www.eurogamer.net/world-of-warcraft-forever-raids-nerfed",
+   "source": "Eurogamer",
+   "title": "World of Warcraft: Forever's raids have been made significantly easier after the vast majority of players couldn't handle them",
+   "summary": "World of Warcraft: Forever's developers have introduced widespread nerfs across its new raids: the Barrow Deeps and Hyjal Summit. All bosses have had their health and damage dropped by double-digit percentages, as the vast majority of players struggled to clear them. Read more",
+   "content": "",
+   "image": "https://assetsio.gnwcdn.com/world-of-warcraft-forever-dwarf-shaman-jpg.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "ts": 1797505049.834727,
+   "msg": 1870
   }
  },
- "updated_at": "2026-12-17T10:18:53Z"
+ "updated_at": "2026-12-17T11:01:25Z"
 }
