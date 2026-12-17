@@ -2206,7 +2206,17 @@
   "893da0a78f06": 1797520932.6493237,
   "e2b6d03ab95a": 1797520932.649343,
   "6869b5b0008d": 1797520932.6493504,
-  "ae458434daf7": 1797520932.6493542
+  "ae458434daf7": 1797520932.6493542,
+  "10631b82e113": 1797523401.3930821,
+  "41c8be1ef15b": 1797523440.1658444,
+  "3deac4f33188": 1797523440.1658764,
+  "b7251d6f8d37": 1797523441.684209,
+  "4b4beb89472d": 1797523441.6842952,
+  "6629579165f2": 1797523441.6843033,
+  "9b320af0fb24": 1797523443.2620175,
+  "9436873b8882": 1797523444.9485464,
+  "1441494e3b8f": 1797523446.5109308,
+  "e2801d71be6b": 1797523507.1849456
  },
  "sent": [
   {
@@ -9975,59 +9985,54 @@
    "game": "Marathon",
    "event": "marathon free edition announced for 2027",
    "msg": 1896
+  },
+  {
+   "id": "3deac4f33188",
+   "ts": 1797523440.4840937,
+   "source": "IGN",
+   "title": "Stage Fright, From the Overcooked Team, Is My New Favorite 2-Player-Mandatory Co-op Game | IGN Preview",
+   "game": "Stage Fright",
+   "event": "stage fright overcooked creators preview revealed",
+   "msg": 1897
+  },
+  {
+   "id": "6629579165f2",
+   "ts": 1797523442.0619123,
+   "source": "PC Gamer",
+   "title": "Thief VR developer entered administration after making £100,000 instead of the £2 million it expected",
+   "game": "Thief VR",
+   "event": "thief vr developer maze theory enters administration",
+   "msg": 1898
+  },
+  {
+   "id": "9b320af0fb24",
+   "ts": 1797523443.7484365,
+   "source": "GamesRadar",
+   "title": "First big update for Path of Exile 2 1.0 makes the final boss even harder and mercifully fixes co-op",
+   "game": "Path of Exile 2",
+   "event": "path of exile 2 first big update released",
+   "msg": 1899
+  },
+  {
+   "id": "9436873b8882",
+   "ts": 1797523445.3107946,
+   "source": "GamesRadar",
+   "title": "\"We're still alive\": The Witcher 4 lead says GTA 6 wins are \"really good\" for single-player games",
+   "game": "The Witcher 4",
+   "event": "the witcher 4 lead praises gta 6 success",
+   "msg": 1900
+  },
+  {
+   "id": "e2801d71be6b",
+   "ts": 1797523508.0824614,
+   "source": "Polygon",
+   "title": "Atomic Heart's Destiny Alternative Is a Radical Departure For Multiplayer Shooters",
+   "game": "Atomic Heart: The CUBE",
+   "event": "atomic heart the cube hands on preview",
+   "msg": 1901
   }
  ],
  "pending": {
-  "ddfae2872690": {
-   "url": "https://insider-gaming.com/roger-craig-smith-batman-injustice-3-april-27/",
-   "source": "Insider Gaming",
-   "title": "Roger Craig Smith Is Batman in Injustice 3, Succeeding Kevin Conroy",
-   "summary": "Roger Craig Smith voices Batman in Injustice 3, taking over from Kevin Conroy, he confirmed. The DC fighting game launches April 27, 2027. The post Roger Craig Smith Is Batman in Injustice 3, Succeeding Kevin Conroy appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1797035605.5935812,
-   "msg": 1549
-  },
-  "33adb8cfdaf8": {
-   "url": "https://www.gamesradar.com/games/world-of-warcraft/blizzard-nerfs-all-enemies-in-wow-forever-raids-to-make-them-approachable-for-a-wide-variety-of-raid-groups/",
-   "source": "GamesRadar",
-   "title": "Blizzard nerfs Wow: Forever raids to make them \"approachable for a wide variety of raid groups\"",
-   "summary": "\"Earlier bosses are too hard\"",
-   "content": "null I wrote just this week that Blizzard was probably going to nerf World of Warcraft: Forever's new raids, and now it's done exactly that. Don't give me too much credit for that prediction – senior game designer Josh Greenfield came right out and said they \"were a bit harder than we expected,\" and frankly, I'm surprised it all happened so fast. A little more than 24 hours after the raids went live, they've already been significantly nerfed. Blizzard explains its thinking and approach to raid difficulty generally in a new forum post , with community manager Kaivax saying: \"We want WoW Forever raids to have a steady and satisfying difficulty curve. Raid encounters should generally be approachable for a wide variety of raid groups, particularly those who are experiencing success in endgame dungeons such as Upper Blackrock Spire, Stratholme, Scholomance, and Shaper's Terrace. Being able to make appreciable progress through a large raid like Hyjal Summit or Barrow Deeps in your first foray into the dungeon should be the goal for those groups.\" Talking specifically about the two new raids, Blizzard says \"a lot of the early bosses in the raids simply do too much damage or have too much health, and the healing requirements are higher than we'd like,\" and thus, a sweeping list of nerfs has been implemented, including a 25% decrease in damage across all enemies in both raids and big reductions in many bosses' health. The whole lost of changes is available in the post I linked in the previous paragraph, but suffice it to say, this is no minor nerf, but instead a massive correction in response to clear feedback that the raids were too difficult. Of course, if you spend any time online reading reactions to the nerfs, you'll see lots of negative pushback claiming the raids were just fine how they were, and that Blizzard risks removing too much friction from WoW: Forever, but such quick and decisive action tells me the studio received an overwhelming number of complaints about raid difficulty. Blizzard \"argued constantly\" over Diablo 3's skill system, says former lead, and half the team just wanted to \"do it like Diablo 2\"",
-   "image": "https://cdn.mos.cms.futurecdn.net/nkoDL8pKYUbrHob5RHUzD9-1920-80.jpg",
-   "ts": 1797042205.169386,
-   "msg": 1550
-  },
-  "3ef738bdbb46": {
-   "url": "https://www.gamesradar.com/games/playstation-exec-thinks-ai-could-be-the-cure-to-the-games-industrys-budget-problem/",
-   "source": "GamesRadar",
-   "title": "PlayStation exec thinks AI could be the cure to the games industry's budget problem",
-   "summary": "The CTO also believes future games could be scoped down",
-   "content": "null Over the past few years, it’s become quite apparent that gaming companies big and small are betting pretty heavily on AI to fix the modern gaming industry’s ails. Among the greatest problems it is currently facing is a budget crisis: games are making tons of money still, but it increasingly takes tremendous budgets and timelines to produce a modern game, especially at the AAA scale. It’s a problem everyone’s facing, even PlayStation, which has produced many hits and also stumbled more often than not throughout the PS5's lifecycle to put out titles with long tails that justify and make good on the investments made in them. Now, PlayStation’s CTO Luis Villegas is claiming that AI can help remedy this issue per a report from PC Gamer . At a recent showcase, Villegas states that PlayStation is trying to tackle the problem of games \"too big to fail\" from a variety of angles, including deploying AI to \"amplify creative throughput\" and save on time and resources devoted to repetitive tasks for workers and management alike. Besides banking on AI more heavily, Villegas suggests that studios at PlayStation are also scoping their games down. He says that many teams are assessing whether or not trying to make \"200, 300 hour games\" is worth it at what has come to be a perilous time for the games industry. \"We're looking at that data. We're looking at like, what is the sweet spot? What is the right level of scoping for the games? A lot of studios are actually scoping down as they think about what is the best way to give more entertainment without creating more content,\" Villegas says. Across the board it seems, many companies are attempting to hedge the risks that have become commonplace with modern game development. It's a refrain that many have heard as teams have been cut over the years and execs increasingly double down on the dubious and still early tech. PlayStation devs have until December 2027 to make their final physical games, according to new report",
-   "image": "https://cdn.mos.cms.futurecdn.net/fNUCmWqgp2ruCe3AxC9HqE-1920-80.jpg",
-   "ts": 1797042206.7969756,
-   "msg": 1551
-  },
-  "5d7fedd7a886": {
-   "url": "https://www.ign.com/articles/professor-layton-and-the-new-world-of-steam-review",
-   "source": "IGN",
-   "title": "Professor Layton and the New World of Steam Review So Far",
-   "summary": "A brain teasing revival with a cautiously optimistic start.",
-   "content": "No one loves a brain-tickling puzzle more than beloved top-hat-wearing archaeologist Professor Layton and his witty apprentice, Luke. Across the series, the duo has unearthed hidden artefacts, solved murders, and examined spectres through a gauntlet of logical and mathematical head-scratchers that have made me sweat more than I care to admit. 13 years after the last mainline game, Professor Layton and the New World of Steam now reunites them to solve a fresh mystery in a rapidly expanding steampunk city. Developer Level 5 didn’t give anyone review access ahead of launch, so I’m only three chapters in so far, but there's already a comforting familiarity to the charming dialogue and tricksy, mind-bending problems. While the story hasn't grabbed me quite as hard as I'd hoped early on, I'm cautiously optimistic that there's still plenty more intrigue to unpack before the credits roll, and I'm eager to push on and solve the duo's latest conundrum. The New World of Steam kicks off with Professor Layton flying across the ocean to the New World – AKA Steam Bison, America – after receiving an eager invite from his former protégé. In a bustling frontier of machinery and modernisation, one of the twin daughters of a well-connected family has been kidnapped by a phantom gunslinger hell-bent on halting the city’s technological innovations. This chaotic metropolis is teeming with eccentric inventors, humble townsfolk, and greedy investors, and Layton can't resist lending a hand on Luke’s peculiar, if somewhat sluggish, investigation to find the missing girl. I appreciate that the series is known for its slow burn, but I was hoping for a tad more conspiracy in the first six hours I’ve played to really hook me. Here's hoping that some midgame twists raise the stakes. Thankfully, while the story seems to be taking its time, the process of unpicking Steam Bison's unusual atmosphere is absorbing nonetheless. Playing like a classic point-and-click adventure, you explore areas of the city by tapping through busy locations, gawking at the architecture and gabbing with locals who are often willing to trade clues and gossip for help with their quirky problems. Catalogued by number in typical Layton fashion, the puzzles vary in both style and complexity. The process of unpicking this city's unusual atmosphere is absorbing. One moment you'll be recalling geometry to cut up irregular steaks or stack gems in an awkwardly shaped suitcase. Next, you'll be using memory tricks to help an old lady recall a phone number or rewire broken electronics with only a mechanic's vague instructions. The variety is constant and often quite funny, which helped significantly when I wanted to smack my head against a wall during the more testing conundrums. I curse the man who hid his bank vault code on a scrap of paper I had to mentally fold to figure out; it’s a wonder a city built on technological advancements and fancy robots is filled with such disorganised people. A returning feature for The New World of Steam is the in-game difficulty rating system. Every brainteaser you encounter has an associated Picarats rating, which is essentially a numerical score based on how challenging it's supposed to be to solve. The goal is to complete each puzzle cleanly on your first try so the full Picarats payout goes into your running total. Miss an attempt, however, and the reward continues to shrink. As of writing, it's unclear exactly what Picarats are used for, though if it’s replicating the previous games, they'll likely be linked to some post-game content. Regardless, it's worth noting that the real difficulty level of a puzzle ultimately reflects your own strengths and weaknesses – a dilemma rated as brutal might feel effortless to you, and vice versa. Incidentally, while that kind of inconsistency could be a drawback, the perception-warping effect actually helps maintain momentum as new problems appear. Nothing feels quite as good as smashing through a challenge touted as sup",
-   "image": "https://assets-prd.ignimgs.com/2026/12/12/layton-br-1797036824394.jpg",
-   "ts": 1797047847.237063,
-   "msg": 1552
-  },
-  "d3776fc54a72": {
-   "url": "https://www.gematsu.com/2026/12/vivid-world-coming-to-switch-2-and-switch-on-december-24-in-japan-and-asia-december-28-in-the-west",
-   "source": "Gematsu",
-   "title": "Vivid World coming to Switch 2 and Switch on December 24 in Japan and Asia, December 28 in the west",
-   "summary": "Asobism will release party-building roguelike auto-battler Vivid World for Switch 2 and Switch on December …",
-   "content": "Asobism will release party-building roguelike auto-battler Vivid World for Switch 2 and Switch on December … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Vivid-World-Switch_12-11-26.webp",
-   "ts": 1797052358.4626737,
-   "msg": 1553
-  },
   "3685a2e2dccf": {
    "url": "https://www.eurogamer.net/007-first-light-5-million-copies-sold",
    "source": "Eurogamer",
@@ -12977,7 +12982,57 @@
    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/symbiosis_sunken_reservoir.jpg",
    "ts": 1797520931.4491336,
    "msg": 1896
+  },
+  "3deac4f33188": {
+   "url": "https://www.ign.com/articles/stage-fright-from-the-overcooked-team-is-my-new-favorite-2-player-mandatory-co-op-game-ign-preview",
+   "source": "IGN",
+   "title": "Stage Fright, From the Overcooked Team, Is My New Favorite 2-Player-Mandatory Co-op Game | IGN Preview",
+   "summary": "For the past year or so, my teenage daughter and I have been on a co-op kick together. We’ve run through all three of Hazelight’s co-op games, and we’re currently working our way through Reanimal. And now that I’ve had the privilege of playing a delightful hour of Stage Fright, the new two-players-required co-op puzzle/adventure from Ghost Town Games, the makers of Overcooked, I know exactly what my daughter and I will be playing next.",
+   "content": "Key Preview Takeaways: Puzzles are a bit more in-depth than what's found in Hazelight's two-player-mandatory co-op games. The visual style is charming, like a mix between Wallace & Gromit and The Peanuts. It's only launching on Switch and PC to start with. Hopefully Xbox and PlayStation will be along soon after. For the past year or so, my teenage daughter and I have been on a co-op kick together. We’ve run through all three of Hazelight’s co-op games, and we’re currently working our way through Reanimal. And now that I’ve had the privilege of playing a delightful hour of Stage Fright, the new two-players-required co-op puzzle/adventure from Ghost Town Games, the makers of Overcooked, I know exactly what my daughter and I will be playing next. Stage Fright is a coming-of-age story about two childhood friends who are now teenagers that have just spent their first school year apart after they went to different colleges. When they reconvene in the summer, Drew (the posh one) brings a new friend, Charlie, along for their adventures with Blake. All is well…momentarily, anyway. Until Charlie ends up locked in a different dimension, leaving old friends Drew and Blake to rescue him. That other-dimensionality factors heavily into gameplay, as you’ll find doors that take you between our dimension and the spirit realm. You’ll play in split-screen nearly all the time, even if you’re both in the same dimension, as you’ll frequently need to split up to tackle Stage Fright’s myriad puzzles. Ah yes, those puzzles. They’re not at The Witness level or anything, but they are definitely a step up above what you’d find in the likes of Split Fiction or It Takes Two. It’s a mix of escape room-style challenges and more physical sync-up-your-movements scenarios. My hour focused more on the former, as my co-op partner and I had to solve a series of locked-door and item-related puzzles to try and get our hands on a press pass that a reporter was hoarding. Ultimately, she wanted us to essentially do her job for her, figuring out which suspects to match with a handful of crimes. To do that, we needed to get through an entire floor’s worth of locked doors to get to the items and talk to the people behind them. The trick, though, was that every lock was different. One was a straight four-digit number. Another required us to “draw” a specific picture using one continuous line. One involved doing actual math. Another had us decipher a series of directional clues. I was courteously provided a notepad by the developers, and I took advantage of it! I certainly found it useful to help work through some of the trickier puzzles, and if the rest of the game is anything like the section I played – and it may or may not be, as the trailer shows off quite the montage of different scenarios – then you might want to keep a notepad handy too. Visually, Stage Fright has a very adorable art style, with characters that remind me of a cross between Wallace & Gromit and The Peanuts. And, no doubt by virtue of its British development team, its world and characters have an easygoing British charm to them too. Honestly, I was sold after my hour. While a release date hasn’t been announced yet, the good news is that we shouldn’t have long to wait, as Ghost Town told me that Stage Fright will be out in early 2027. It’s only coming to PC and Nintendo Switch at launch, but I got the sense from the developers that it might find its way to PS5 and/or Xbox as well. My daughter and I will play it wherever we can on day-one. I can’t wait to play more. While you're here, check out these recent previews of other big upcoming games we've checked out recently! Subnautica 2's 2.0 \"Tar Trek\" update Vampire: The Masquerade – Eternal Whispers Exodus",
+   "image": "https://assets-prd.ignimgs.com/2026/12/17/stagefright-1797474315345.jpg",
+   "ts": 1797523440.4841015,
+   "msg": 1897
+  },
+  "6629579165f2": {
+   "url": "https://www.pcgamer.com/games/vr/thief-vr-developer-entered-administration-after-making-gbp100-000-instead-of-the-gbp2-million-it-expected/",
+   "source": "PC Gamer",
+   "title": "Thief VR developer entered administration after making £100,000 instead of the £2 million it expected",
+   "summary": "Maze Theory Limited sold its business and assets for just £40,000 …. to another company called Maze Theory.",
+   "content": "<p>Rick has been fascinated by PC gaming since he was seven years old, when he used to sneak into his dad's home office for covert sessions of Doom. He grew up on a diet of similarly unsuitable games, with favourites including Quake, Thief, Half-Life and Deus Ex. Between 2013 and 2022, Rick was games editor of Custom PC magazine and associated website <a href=\"http://bit-tech.net/\" target=\"_blank\">bit-tech.net</a>. But he's always kept one foot in freelance games journalism, writing for publications like Edge, Eurogamer, the Guardian and, naturally, PC Gamer. While he'll play anything that can be controlled with a keyboard and mouse, he has a particular passion for first-person shooters and immersive sims.</p> Back in May, Thief VR: Legacy of Shadow developer Maze Theory entered administration after one of its games made just £100,000 of a forecasted £2 million in revenue. Now, Maze Theory's holding company, Maze Theory Games Group, has entered voluntary liquidation. Despite this, Maze Theory the studio is still open, with its assets purchased for just £40,000 by another company sharing the Maze Theory name. As reported by talkesport , Maze Theory borrowed £800,000 (approx. $1.03 million), against forecasted revenue of one of its own games (likely Thief VR, but the game in question is not specifically named). But this unnamed game's publishers reported that revenue was \"materially below expectations\", specifically generating £100,000—far less than the anticipated £2 million. Repayment of the loan was supposed to start in February and March 2026, but the revenue shortfall seemingly made this unviable. Maze Theory attempted to raise funds from its shareholders to keep the company afloat, but failed to do so and issued a notice of default on March 25. Maze Theory Games Ltd entered administration in May. But the business and assets were sold on the same day to Maze Theory Games Studio Ltd—which was incorporated on April 23—for £40,000. According to the administrators, this new company was formed by the old company's secured lenders and connected by directors James Moore and Philip White. This new company is continuing operations, having released the VR tie-in Project Hail Mary: Journey Among the Stars on Meta Quest and other VR platforms last month, with a PC release due in January next year. This isn't Maze Theory's first administrative rodeo. Another company, Maze Theory Ltd, entered administration in December 2023, which led to the creation of Maze Theory Games—the company which had its business and assets acquired in May this year. According to talkesport, the current iteration of Maze Theory has carried over the 16 staff that were employed and taken on the previous company debt, but it owes over £100,000 to the UK's tax authority, and while preferential creditors will receive some money, unsecured creditors are not expected to receive a dividend from the process. Thief VR was released in December last year, published by Vertigo Games. While not an entirely uninteresting idea, it wasn't really what Thief fans wanted from the series. Luckily, this year brought us Thief: The Dark Project Remastered , which gave us a brilliant overhaul of the original game plus four new, quintessentially Thief-y levels to explore. 2027 games : All the upcoming games Best PC games : Our all-time favorites Free PC games : Freebie fest Best FPS games : Finest gunplay Best RPGs : Grand adventures Best co-op games : Better together",
+   "image": "https://cdn.mos.cms.futurecdn.net/DEtwXBC52NCfatbvHrc2RG-1920-80.jpg",
+   "ts": 1797523442.0619166,
+   "msg": 1898
+  },
+  "9b320af0fb24": {
+   "url": "https://www.gamesradar.com/games/action-rpg/first-big-update-for-path-of-exile-2-1-0-makes-the-final-boss-even-harder-and-mercifully-fixes-co-op/",
+   "source": "GamesRadar",
+   "title": "First big update for Path of Exile 2 1.0 makes the final boss even harder and mercifully fixes co-op",
+   "summary": "Grinding Gear Games wants to make sure you're sweating",
+   "content": "<p>Anthony is an Irish entertainment and games journalist, now based in Glasgow. He previously served as Senior Anime Writer at Dexerto and News Editor at The Digital Fix, on top of providing work for Variety, IGN, Den of Geek, PC Gamer, and many more. Besides Studio Ghibli, horror movies, and The Muppets, he enjoys action-RPGs, heavy metal, and pro-wrestling. He interviewed Animal once, not that he won’t stop going on about it or anything.</p> The first major Path of Exile 2 patch post-release of 1.0 is here, and it's actually making a climactic encounter harder. A number of changes heralded by Grinding Gear Games are included, amid a host of fixes for the popular action-RPG. In what definitely feels like a rarity among updates for games like this, the biggest change is actually that the final battle is being made harder, per the patch notes . Two phases, the second and third, of the last boss of the sixth act have been tweaked to \"be more challenging,\" because apparently it wasn't tough enough. At the same time, issues within the battle have been remedied to make it fairer, since there were incidents of \"invisible damage\" happening to the player and one of the attacks had no cooldown. Just rude, frankly, and the kind of things that can be supremely frustrating, especially if they cost you a run that was going well otherwise. By the same token, several moves from Lumerius have been nerfed for the second phase of that battle. His cannon fire and beam barrage moves won't zero straight in on you any more. I'd expect them to still be relatively hard to avoid, but you should find dodging them a little easier now. On the more technical side, the power to log into multiple accounts for local co-op on PS5 has been switched back on. Honestly, the fact this is a feature makes me happy, and I'm willing to bet a decent chunk of the community is enjoying the game this way. Several things that were listed in a recent post from Grinding Gear Games are implemented here too. The two new, stronger kinds of troops are added, and the price for recruiting any has been halved. Ten, count them, ten maps for the endgame that were taken off for the launch of 1.0 to make some adjustments have been re-added. They join three new hideouts that'll be spread randomly across the world. Naturally, there are a bunch of fixes and more minor adjustments as well. There were a couple of patches between the release of 1.0 and this, but they were quite a bit smaller and more predicated on hotfixes. It's all go in Wraeclast right now, that's for sure. After 4 days, Path of Exile 2 martyr wins race to get a 1.0 character to level 100 and sacrifice them so everyone else in the RPG gets a free skill point: \"Legend behavior\"",
+   "image": "https://cdn.mos.cms.futurecdn.net/47eUjFs2QS7yY4LBQuUXqm-1920-80.jpg",
+   "ts": 1797523443.74844,
+   "msg": 1899
+  },
+  "9436873b8882": {
+   "url": "https://www.gamesradar.com/games/open-world/were-still-alive-the-witcher-4-lead-says-gta-6-proves-there-is-still-a-desire-for-a-really-good-story-in-single-player-games/",
+   "source": "GamesRadar",
+   "title": "\"We're still alive\": The Witcher 4 lead says GTA 6 wins are \"really good\" for single-player games",
+   "summary": "Rockstar is a rockstar to CD Projekt Red, it seems",
+   "content": "<p>Jasmine is a Senior Staff Writer at GamesRadar+. Raised in Hong Kong and having graduated with an English Literature degree from Queen Mary, University of London, she started her games journalism career as a freelancer with TheGamer and Tech Radar Gaming before joining GamesRadar+ full-time in 2023. (You might also have seen a few of her shorter reviews printed in SFX Magazine!)</p><p>As part of the Features team, her duties include attending game previews and key international conferences such as Gamescom and Digital Dragons in between regular interviews, opinion pieces, and the occasional news or guides stint. In her spare time, you'll likely find Jasmine thinking/talking about Resident Evil, purchasing another book she's unlikely to read, or complaining about the weather.</p> GTA 6 's monumental success at The Game Awards 2026 was a victory for single-player games in general, according to The Witcher 4 production director Małgorzata Mitręga. Speaking to Eurogamer after the show, Mitręga described her emotional response to the moment: \"Words were said about the value of single-player games. It was like, 'ah my heart, we're still alive'!\" With CD Projekt Red's The Witcher 4 being not only a most-wanted upcoming PS5 game of the next two years, but a similar solo experience through a massive open world, Rockstar Games' \"success is really important\" to her. \"It was really good,\" said Mitręga; \"you could tell from the audience and community that there is still a desire for a really good story you can jump into,\" as well as excitement for \"everything around the story. The side quests, the world, gameplay choices you make.\" She's not wrong there; Rockstar came away from The Game Awards with eight of its nine nominations, including the coveted Game of the Year trophy. In a time where the validity of single-player games seems constantly in question, it's certainly heartening to see how one studio's victories inspire others not to give up hope. Not every game needs a live service battle pass element to stand the test of time, kids! The Witcher 4 devs couldn't wait to bring \"red flag\" Iorveth out of Witcher 2 retirement, but he \"needed a bigger stage\" to shine on first",
+   "image": "https://cdn.mos.cms.futurecdn.net/c65cfk95Vcc6eGXEWCtAK7-1920-80.jpg",
+   "ts": 1797523445.3107986,
+   "msg": 1900
+  },
+  "e2801d71be6b": {
+   "url": "https://www.polygon.com/atomic-heart-the-cube-hands-on-preview/",
+   "source": "Polygon",
+   "title": "Atomic Heart's Destiny Alternative Is a Radical Departure For Multiplayer Shooters",
+   "summary": "Atomic Heart: The Cube is an upcoming multiplayer shared-world shooter set in the Atomic Heart universe. Read our hands-on preview for more.",
+   "content": "Atomic Heart: The Cube , the multiplayer shooter that took home the 2026 Game Award for Most Butt Shots in a Single Trailer , takes a radical stance for its genre: The story is the most important part here.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/22.png",
+   "ts": 1797523508.0824656,
+   "msg": 1901
   }
  },
- "updated_at": "2026-12-17T15:26:07Z"
+ "updated_at": "2026-12-17T16:09:03Z"
 }
