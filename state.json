@@ -1,9 +1,6 @@
 {
  "telegram_offset": 990434169,
  "seen": {
-  "6acf1e4b8bbf": 1796258190.1443827,
-  "b7261c4f7840": 1796258190.1444354,
-  "3743d4368d64": 1796258191.8784664,
   "d6d49df58d65": 1796267470.290637,
   "ba9b9d379e98": 1796267529.9569972,
   "77884f130cbf": 1796267531.5144482,
@@ -2167,27 +2164,14 @@
   "b162637f7593": 1797461800.0719821,
   "675876b2757a": 1797463376.4011467,
   "0ef321d08630": 1797463467.6562972,
-  "c1b443e167db": 1797463467.6563275
+  "c1b443e167db": 1797463467.6563275,
+  "f3e0009fc717": 1797468111.2334023,
+  "7a51dbfd172a": 1797468111.233438,
+  "ce9853e52b47": 1797468111.2334454,
+  "ecb8041d1c11": 1797468111.2334495,
+  "4ff40cb9266d": 1797468111.2334526
  },
  "sent": [
-  {
-   "id": "b7261c4f7840",
-   "ts": 1796258190.6783524,
-   "source": "IGN",
-   "title": "103-Year-Old Woman Competes in Tekken 8 Tournament Against Fellow Senior Citizens",
-   "game": "Tekken 8",
-   "event": "103 year old woman competes tekken 8 tournament",
-   "msg": 907
-  },
-  {
-   "id": "3743d4368d64",
-   "ts": 1796258192.4169312,
-   "source": "IGN",
-   "title": "Turtle Beach Is Doing a Scavenger Hunt Inside GTA 6, And You Can Win $25,000 IRL",
-   "game": "Grand Theft Auto VI",
-   "event": "turtle beach gta 6 scavenger hunt 25k prize",
-   "msg": 908
-  },
   {
    "id": "ba9b9d379e98",
    "ts": 1796267530.314326,
@@ -12976,5 +12960,5 @@
    "msg": 1863
   }
  },
- "updated_at": "2026-12-17T00:00:39Z"
+ "updated_at": "2026-12-17T00:45:46Z"
 }
