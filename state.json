@@ -2185,7 +2185,14 @@
   "cb209b70cf3a": 1797506884.360408,
   "69d6f2ac2eae": 1797506919.0186915,
   "20aca53a0aff": 1797506920.7958066,
-  "d9ec30e865bf": 1797506922.9802513
+  "d9ec30e865bf": 1797506922.9802513,
+  "e8a722a6dbc8": 1797509125.723299,
+  "a2db59c4b9b9": 1797509172.5449712,
+  "1d542a8271d2": 1797509172.5450058,
+  "8baea7731a51": 1797509174.409012,
+  "94d4710dfcdf": 1797509174.4090836,
+  "b8d11905b14b": 1797509174.4090924,
+  "f91267ff128b": 1797509176.164876
  },
  "sent": [
   {
@@ -9972,29 +9979,27 @@
    "game": "Fortnite",
    "event": "lord of the rings coming to fortnite leak",
    "msg": 1872
+  },
+  {
+   "id": "1d542a8271d2",
+   "ts": 1797509173.2088737,
+   "source": "Polygon",
+   "title": "WoW: Forever's Permadeath Mode Gets a Release Date",
+   "game": "World of Warcraft: Forever",
+   "event": "world of warcraft forever hardcore mode release date",
+   "msg": 1873
+  },
+  {
+   "id": "b8d11905b14b",
+   "ts": 1797509174.9647343,
+   "source": "VGC",
+   "title": "Original Halo veteran joins Activision’s new Halo studio for franchise revival",
+   "game": "Halo",
+   "event": "original halo veteran joins new halo studio",
+   "msg": 1874
   }
  ],
  "pending": {
-  "8fbd71fd0cdf": {
-   "url": "https://www.ign.com/articles/until-dawn-2-ps5-where-to-buy",
-   "source": "IGN",
-   "title": "Until Dawn 2 Is Coming to PS5 in January – Here’s Where You Can Preorder It",
-   "summary": "Preorders are live for Until Dawn 2, which is coming to PS5 on January 28. Here's where it's available to preorder right now and what comes in each edition.",
-   "content": "Until Dawn 2 got a brand new trailer at The Game Awards , and if it sold you on this spooky sequel, preorders are live for both its physical and digital editions so you can secure a copy. Releasing on PS5, the standard edition is currently listed for $49.99 across a few different retailers, while the Digital Deluxe Edition at PlayStation costs $59.99 (and comes with a couple of bonus in-game items). With its release date coming up in the new year on January 28, now is a great time to buy your preferred version of the game to have ready to boot up on launch day. Below, you can learn more about where each edition is available to preorder right now, alongside what bonuses you'll get for ordering early. Preorder Until Dawn 2 (PS5) Physical See at Amazon - $49.99 See at Best Buy - $49.99 See at Walmart - $49.99 See at GameStop - $49.99 Digital See at PlayStation Store - $49.99 Priced at $49.99, Until Dawn 2's standard edition is the only version of the game getting a physical release. If you decide to preorder it before it's out in January, you'll get some fun in-game collectibles as a bonus alongside the base game, too. Until Dawn 2 Preorder Bonus No matter if you preorder the standard or Digital Deluxe Edition of Until Dawn 2, you'll get exclusive outfits and collectibles for Dr. Hill: Until Dawn classic outfit Akishima Island holiday outfit Dr. Hill in-game bobblehead collectibles Preorder Until Dawn 2 Digital Deluxe Edition See here at PlayStation Store - $59.99 If you want to splash out on the Digital Deluxe Edition - which costs $10 more at $59.99 - you'll get even more goodies for your characters and playthrough alongside the preorder bonus above: Y2K Neon Vibes Pack – Themed costumes for all eight playable characters Dioramas of Death – A gallery to view each death in gruesome detail What Is Until Dawn 2? Revealed back in June of this year and developed by Firesprite, Until Dawn 2 is a standalone sequel to 2015's Until Dawn from Supermassive Games. According to a PlayStation Blog post from when it was first announced, Firesprite's Creative Director, Stu Tilley, said the game follows a group of ghost hunters who are \"the faces behind the wildly popular paranormal channel, Dead True .\" However, this crew has \"never actually seen anything supernatural. The scares they are known for are, let’s say, a little staged.\" This all changes when they sign \"a deal with a big TV network,\" and get \"shipped off to an abandoned tropical island for their first fully funded episode.\" That's when the real trouble begins. In true Until Dawn fashion, the game is full of big choices to make that will affect you and the characters you're with. If you're excited to jump in, make sure to get a preorder in today before it's out on January 28. More Preorder Guides",
-   "image": "https://assets-prd.ignimgs.com/2026/12/11/until-dawn-2-preorder-1797000587509.jpg",
-   "ts": 1797023603.841438,
-   "msg": 1532
-  },
-  "ad6d1193c745": {
-   "url": "https://insider-gaming.com/fnatic-cyberattack-data-stolen-users/",
-   "source": "Insider Gaming",
-   "title": "Fnatic Confirms Personal Data Stolen During Recent Cyber Attack",
-   "summary": "Fnatic has reached out on social media to confirm that fans' data was accessed and stolen during a recent cyber attack on the organization. The post Fnatic Confirms Personal Data Stolen During Recent Cyber Attack appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1797023605.573343,
-   "msg": 1533
-  },
   "c1dfb1d0cde2": {
    "url": "https://www.pcgamer.com/games/gogs-winter-sale-has-more-than-600-games-on-sale-for-less-than-usd2/",
    "source": "PC Gamer",
@@ -12974,7 +12979,27 @@
    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/image-4.png",
    "ts": 1797506921.7801518,
    "msg": 1872
+  },
+  "1d542a8271d2": {
+   "url": "https://www.polygon.com/wow-forever-hardcore-release-date/",
+   "source": "Polygon",
+   "title": "WoW: Forever's Permadeath Mode Gets a Release Date",
+   "summary": "Blizzard announced that World of Warcraft: Forever's Hardcore Ruleset will go live in February",
+   "content": "World of Warcraft: Forever is about to get much harder (if you want it to). Blizzard has announced that the Hardcore ruleset , in which character death is permanent, will go live on Feb. 4.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/wow_forever_forsaken_paladin_launchart.png",
+   "ts": 1797509173.2088788,
+   "msg": 1873
+  },
+  "b8d11905b14b": {
+   "url": "https://www.videogameschronicle.com/news/original-halo-veteran-joins-activisions-new-halo-studio-for-franchise-revival/",
+   "source": "VGC",
+   "title": "Original Halo veteran joins Activision’s new Halo studio for franchise revival",
+   "summary": "Halo Studios has also seen a regime change",
+   "content": "Halo Studios has also seen a regime change… Source",
+   "image": "https://www.videogameschronicle.com/files/2021/08/Halo-3-master-chief.jpg",
+   "ts": 1797509174.9647386,
+   "msg": 1874
   }
  },
- "updated_at": "2026-12-17T11:32:38Z"
+ "updated_at": "2026-12-17T12:10:10Z"
 }
