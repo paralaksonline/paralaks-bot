@@ -2248,7 +2248,13 @@
   "ec9bce2ce88d": 1797537328.1656716,
   "b39383998589": 1797537328.1656823,
   "52222857002d": 1797539193.278393,
-  "1673a512cd76": 1797539235.215011
+  "1673a512cd76": 1797539235.215011,
+  "f8ee1b3774ee": 1797541494.5709987,
+  "3a9a3c5b2774": 1797541585.100034,
+  "e41db41fa6a3": 1797541586.9190814,
+  "01ebb1de38e7": 1797541588.7531333,
+  "cc878887fcdf": 1797541590.5889237,
+  "b362eaed033d": 1797541590.5890045
  },
  "sent": [
   {
@@ -10197,39 +10203,36 @@
    "game": "The Duskbloods",
    "event": "fromsoftware the duskbloods preview details",
    "msg": 1927
+  },
+  {
+   "id": "3a9a3c5b2774",
+   "ts": 1797541585.718963,
+   "source": "GamesRadar",
+   "title": "Onimusha: Way of the Sword director says \"if we do make another game\" it should keep \"core elements\"",
+   "game": "Onimusha",
+   "event": "onimusha director talks about core elements for potential sequel",
+   "msg": 1928
+  },
+  {
+   "id": "e41db41fa6a3",
+   "ts": 1797541587.5530078,
+   "source": "Insider Gaming",
+   "title": "Injustice 3 Teases New Reveal for January 2027",
+   "game": "Injustice 3",
+   "event": "injustice 3 new reveal teased for january 2027",
+   "msg": 1929
+  },
+  {
+   "id": "01ebb1de38e7",
+   "ts": 1797541589.388804,
+   "source": "Insider Gaming",
+   "title": "Guild Wars 3 Unveils New Playable Species",
+   "game": "Guild Wars 3",
+   "event": "guild wars 3 unveils new playable species vahti",
+   "msg": 1930
   }
  ],
  "pending": {
-  "bd0f93ba19f6": {
-   "url": "https://www.polygon.com/switchboard-game-awards-zelda-ocarina-of-time-art-direction/",
-   "source": "Polygon",
-   "title": "Nintendo Always Gets Snubbed at the Game Awards",
-   "summary": "But at TGA 2026, The Legend of Zelda: Ocarina of Time's one win in Art Direction made an emphatic point",
-   "content": "Switchboard is Polygon's weekly newsletter for all things Nintendo, sent on Thursdays and published on the site on Saturdays. You can subscribe here .",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/zelda_2-1.jpg",
-   "ts": 1797100754.0208523,
-   "msg": 1580
-  },
-  "be45f71623e8": {
-   "url": "https://www.pcgamer.com/games/rpg/cd-projekt-red-adds-modders-to-cyberpunk-2077-credits-who-contributed-to-foundations-tooling-or-documentation-of-modding-our-game/",
-   "source": "PC Gamer",
-   "title": "CD Projekt Red adds modders to Cyberpunk 2077 credits 'who contributed to foundations, tooling, or documentation of modding our game'",
-   "summary": "A classy gesture.",
-   "content": "<p><br></p> As reported by GamesRadar , CD Projekt Red has added 18 modders to Cyberpunk 2077's credits in the game's latest update, 2.51. Cyberpunk 2077 designer Paweł Sasko, who is now associate game director on Cyberpunk's sequel, explained the reasoning behind the inclusions over on X, \"The Everything App.\" \"Choomfs, in the patch 2.51 we have updated the credits for Cyberpunk 2077 to honor our most dedicated and deserving modders, who contributed to foundations, tooling or documentation of modding our game,\" Sasko wrote, including a screenshot of the new section of the credits. \"My deepest gratitude and respect.\" Here's a full list of the modders thanked: Oxsombra Octavian \"WopsS\" Dima Leon \"keanuwheeze\" Frensch Fuzzo Akhil \"MisterChedda\" Gangadharan Jekky Rick \"RMK\" Kelly Manavortex Fabio \"Seijax\" Marangoni Łucja \"Cybervesna\" Matusiak Noladreamer Psiberx Marcel \"Seberoth\" Richter Traderain Veegee Phil \"Deceptious\" Wright Wssdude Yamashi Looking up some of the names, I got a better sense of what Sasko was talking about. Octavian \"WopsS\" Dima is the author of REDext , a script extender for Cyberpunk's iteration of the REDengine. Script extenders give modders greater flexibility for more ambitious projects, and are a ubiquitous requirement for playing many mods of Bethesda games. Leon \"keanuwheeze\" Frensch is the developer of Native Interactions Framework , which allows modders to easily place points for interactive animations like sitting, smoking, or looking in the mirror⁠—those little touches that really add a lot of texture to Cyberpunk's base game. MisterChedda has an extensive library of fun tweaks, and their Responsive V mod is featured on our very own list of the best Cyberpunk 2077 mods . It's a classy and fun move from CD Projekt, and one I would love to see more developers embrace. I've always been impressed at the way remaster specialist Nightdive Studios cultivates a relationship of mutual respect with the mod communities around classic games. The recent Thief: The Dark Project Remastered , for example, built on improvements from modders and credited them for it. Thief's new Tarnished Mirror expansion was developed by the all-star modding team behind 2023's unofficial sequel, The Black Parade. 2026 games : All the upcoming games Best PC games : Our all-time favorites Free PC games : Freebie fest Best FPS games : Finest gunplay Best RPGs : Grand adventures Best co-op games : Better together",
-   "image": "https://cdn.mos.cms.futurecdn.net/E8bY4gZmrGBt6YyBv7f8wc-1920-80.jpg",
-   "ts": 1797100755.8199406,
-   "msg": 1581
-  },
-  "85c08334d1fc": {
-   "url": "https://www.eurogamer.net/crimson-desert-patch-2-07-00-greymanes-wedding-castle",
-   "source": "Eurogamer",
-   "title": "Crimson Desert's latest update lets you hire 100 Greymanes and finally fills your wedding with guests",
-   "summary": "Crimson Desert's latest update raises the number of Honorary Greymanes you can hire from 30 to 100, and finally lets NPCs join you on your wedding day. Read more",
-   "content": "",
-   "image": "https://assetsio.gnwcdn.com/crimson-desert-dlc-header-lightened.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "ts": 1797100757.585216,
-   "msg": 1582
-  },
   "a4a5ce37b986": {
    "url": "https://insider-gaming.com/team-falcons-and-dplus-lead-the-way-at-pubg-united-2026-day-2/",
    "source": "Insider Gaming",
@@ -13199,7 +13202,37 @@
    "image": "https://assets-prd.ignimgs.com/2026/12/16/lookback-lookforward-theduskbloods-blogroll-1797423453869.jpg",
    "ts": 1797537326.965458,
    "msg": 1927
+  },
+  "3a9a3c5b2774": {
+   "url": "https://www.gamesradar.com/games/action/onimusha-way-of-the-sword-director-says-if-we-do-make-another-game-it-should-keep-the-core-elements-of-the-ip-but-build-some-new-experience-around-them/",
+   "source": "GamesRadar",
+   "title": "Onimusha: Way of the Sword director says \"if we do make another game\" it should keep \"core elements\"",
+   "summary": "\"More regular releases would also be great from my point of view\"",
+   "content": "null Onimusha: Way of the Sword has already sold over 2 million copies, putting the long-sleeping series in what certainly seems like a strong position for more full-fat installments. Way of the Sword director Satoru Nihei, speaking with GamesRadar+ (via interpreter), reckons potential future Onimusha games should simultaneously preserve and build on what defined the series up to this point. As part of our big Onimusha: Way of the Sword interview , Nihei examines his personal hopes for the future of Onimusha, joined by producer Akihito Kadowaki. \"If we do make another game,\" Nihei begins, \"it would be important, personally, for us to keep the core elements of the IP intact. For instance, the gauntlet, those mechanics. But also to try and create some new experience for players that builds around that kind of stuff. That's something to hope to see in future titles, and hopefully it won't take another 20 years before we see that.\" Nihei also agrees with Kadowaki on one key point: \"More regular releases would also be great from my point of view.\" Kadowaki specified that he would also be happy to see Onimusha go beyond games with potential \"films or animation or something\" to keep the IP more \"on the forefront regularly.\" However, he says \"there's not necessarily anything in the works at the moment.\" Regarding a new game specifically, Kadowaki adds: \"Game development does take a long time. But next time, if we do have regular releases, we would hope not to take another six years to release the next title.\" Onimusha: Way of the Sword ended up among the gilded ranks of Phantom Blade Zero and Nioh 3 – masterworks, all, you can't go wrong – on Metacritic, right in line with the rest of Capcom's stellar 2026. Our Onimusha: Way of the Sword review praised its satisfying, reborn combat system, which stands out during this Soulslike-heavy time. Check out our best of 2026 coverage for more deep dives on all the year's best games",
+   "image": "https://cdn.mos.cms.futurecdn.net/zSzRuGjaskTLUkU4kC38j-1920-80.jpg",
+   "ts": 1797541585.7189748,
+   "msg": 1928
+  },
+  "e41db41fa6a3": {
+   "url": "https://insider-gaming.com/injustice-3-teases-january-2027-reveal/",
+   "source": "Insider Gaming",
+   "title": "Injustice 3 Teases New Reveal for January 2027",
+   "summary": "NetherRealm Studios shared a Brother Eye teaser for Injustice 3, confirming the next transmission and game details arrive in January 2027. The post Injustice 3 Teases New Reveal for January 2027 appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1797541587.5530128,
+   "msg": 1929
+  },
+  "01ebb1de38e7": {
+   "url": "https://insider-gaming.com/guild-wars-3-unveils-new-playable-species/",
+   "source": "Insider Gaming",
+   "title": "Guild Wars 3 Unveils New Playable Species",
+   "summary": "The vahti have been announced as the fourth playable species for Guild Wars 3, and upcoming MMORPG coming to PC and PS5 in 2027. The post Guild Wars 3 Unveils New Playable Species appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1797541589.3888083,
+   "msg": 1930
   }
  },
- "updated_at": "2026-12-17T20:31:15Z"
+ "updated_at": "2026-12-17T21:10:25Z"
 }
