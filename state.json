@@ -2216,7 +2216,21 @@
   "9b320af0fb24": 1797523443.2620175,
   "9436873b8882": 1797523444.9485464,
   "1441494e3b8f": 1797523446.5109308,
-  "e2801d71be6b": 1797523507.1849456
+  "e2801d71be6b": 1797523507.1849456,
+  "35cd992609b6": 1797525926.9236374,
+  "80128470f493": 1797525926.9236374,
+  "7c4e327efb46": 1797525976.179771,
+  "8ab8eab16014": 1797525976.1798034,
+  "d2111ac41365": 1797525976.1798165,
+  "9acd8ef6c812": 1797525976.1798217,
+  "2d2b9cc2693b": 1797525976.1798282,
+  "d8bec0d635a1": 1797525976.1798334,
+  "f83143293192": 1797525976.1798394,
+  "ca4499d8c10e": 1797525980.542988,
+  "dc16fd406b10": 1797526232.1059446,
+  "6be635c8f0a7": 1797526233.8037264,
+  "b46f21f0f231": 1797526235.5108385,
+  "63c80c8bfa9f": 1797526237.1134984
  },
  "sent": [
   {
@@ -10030,59 +10044,54 @@
    "game": "Atomic Heart: The CUBE",
    "event": "atomic heart the cube hands on preview",
    "msg": 1901
+  },
+  {
+   "id": "f83143293192",
+   "ts": 1797525979.3427858,
+   "source": "Polygon",
+   "title": "Mega Man: Dual Override Officially Gets Release Date and New Trailer",
+   "game": "Mega Man: Dual Override",
+   "event": "mega man dual override release date trailer",
+   "msg": 1902
+  },
+  {
+   "id": "dc16fd406b10",
+   "ts": 1797526232.6036096,
+   "source": "GamesRadar",
+   "title": "\"Your head is up your ass\" if you think GTA 5's story is better than GTA 6, Michael actor says",
+   "game": "Grand Theft Auto VI",
+   "event": "gta 5 story compared to gta 6 by actor",
+   "msg": 1903
+  },
+  {
+   "id": "6be635c8f0a7",
+   "ts": 1797526234.310718,
+   "source": "GamesRadar",
+   "title": "Palworld farming sim lets you romance and marry islanders Stardew Valley-style, Pocketpair reveals",
+   "game": "Palworld",
+   "event": "palworld farming sim adds romance features",
+   "msg": 1904
+  },
+  {
+   "id": "b46f21f0f231",
+   "ts": 1797526235.913383,
+   "source": "Polygon",
+   "title": "GTA 6 and Ocarina of Time Officially Save a Brutal Year for Console Sales",
+   "game": "Grand Theft Auto VI",
+   "event": "gta 6 and ocarina remake boost console sales",
+   "msg": 1905
+  },
+  {
+   "id": "63c80c8bfa9f",
+   "ts": 1797526237.5077407,
+   "source": "PC Gamer",
+   "title": "The Witcher 4 won't ignore the The Witcher 3's multiple endings: 'we have a solution to that'",
+   "game": "The Witcher 4",
+   "event": "the witcher 4 handles witcher 3 multiple endings",
+   "msg": 1906
   }
  ],
  "pending": {
-  "3685a2e2dccf": {
-   "url": "https://www.eurogamer.net/007-first-light-5-million-copies-sold",
-   "source": "Eurogamer",
-   "title": "007 First Light tops 5 million sales",
-   "summary": "007 First Light has sold more than 5 million copies. Read more",
-   "content": "",
-   "image": "https://assetsio.gnwcdn.com/Screenshot-2026-12-12-at-10.45.28.png?width=690&quality=85&format=jpg&auto=webp",
-   "ts": 1797076784.5276752,
-   "msg": 1554
-  },
-  "c2a85f0e5e28": {
-   "url": "https://www.gamesradar.com/games/the-witcher/the-witcher-4-devs-tease-some-truly-humongous-choices-and-cd-projekt-red-even-tracks-how-you-play-too/",
-   "source": "GamesRadar",
-   "title": "The Witcher 4 devs tease \"some truly humongous choices,\" and CD Projekt even \"tracks how you play\"",
-   "summary": "\"We also have choices you might not even be aware you're making.\"",
-   "content": "<p>Kaan freelances for various websites including Rock Paper Shotgun, Eurogamer, and this one, Gamesradar. He particularly enjoys writing about spooky indies, throwback RPGs, and anything that's vaguely silly. Also has an English Literature and Film Studies degree that he'll soon forget.</p> The Witcher 3: Wild Hunt already had some huge and hugely difficult choices for players to mull over (and maybe regret), but it sounds like developer CD Projekt Red is taking things a step further with The Witcher 4 . Expect \"humungous\" decisions that you \"might not even be aware you're making.\" The new tidbit comes from the sequel's narrative director, Philipp Weber, who said the studio \"want to go far\" with the game's choice and consequence system in an interview with IGN . \"We want to really make sure that small choices matter, as well as big choices. You're going to make some truly humongous choices in The Witcher 4 that you will feel throughout the game and really keep coming back,\" Weber says. Past CD Projekt Red games already deploy a \"nice trick,\" as Weber calls it, where the consequences of your actions don't become clear until many hours later, so players can't save scum and immediately load up an older state. \"But if it's a real delayed consequence, now it's part of your story and now you have to live with it. There is a certain art to writing a good choice because for us, it really is a 50/50 scenario if it's good/bad and we don't want to give an obviously good and an obviously bad choice,\" he adds. While some roleplaying games encourage save scumming with their endlessly branching narratives - looking at you, Baldur's Gate 3 - CDPR isn't \"making educational games where we're trying to teach you a lesson.\" Weber says the studio's approach is instead giving players \"very difficult scenarios\" that \"touch your mind, touch your heart, that are about your own morals.\" Delayed consequence isn't the only way CDPR is making players live with their actions. Weber also says the game might track your actions outside of dialogue, too: \"One thing we can say as an example is that since Ciri has such a wide toolkit, we also want to make sure that sometimes choices you make on gameplay, how you act in certain situations, also affect the story. So, it's not just choices you make in dialogue, but also sometimes the game actually tracks how you play, how you act, if you kill someone, if you don't kill someone. We also have choices you might not even be aware you're making.\" The Witcher 4 director wants to top legendary Bloody Baron questline in CD Projekt Red's new RPG with even better writing – and I'm so ready",
-   "image": "https://cdn.mos.cms.futurecdn.net/2arKpozr7NFhMwhRwsFLW5-1920-80.jpg",
-   "ts": 1797076786.2370524,
-   "msg": 1555
-  },
-  "0214d1bea078": {
-   "url": "https://www.eurogamer.net/xbox-internal-signals-survey-belonging-leadership-confidence",
-   "source": "Eurogamer",
-   "title": "Xbox employees' confidence in leadership is falling, according to leaked internal survey",
-   "summary": "Xbox employees feel less like they belong at the company and have less confidence in its leadership than they did earlier this year, according to the results of an internal Microsoft survey. Read more",
-   "content": "",
-   "image": "https://assetsio.gnwcdn.com/xbox-logo_OJRhRlL.png?width=690&quality=85&format=jpg&auto=webp",
-   "ts": 1797076787.953613,
-   "msg": 1556
-  },
-  "9653eeb713a3": {
-   "url": "https://www.pcgamer.com/games/rpg/the-developers-of-exodus-are-sad-about-biowares-closure-but-want-to-think-of-it-as-more-of-an-opportunity-we-would-love-someday-to-be-a-titan-in-the-industry/",
-   "source": "PC Gamer",
-   "title": "The developers of Exodus are 'sad' about BioWare's closure, but want to think of it as more of an 'opportunity': 'We would love someday to be a titan in the industry'",
-   "summary": "\"Exodus is our first attempt and first step towards hopefully doing that.\"",
-   "content": "<p>Rick has been fascinated by PC gaming since he was seven years old, when he used to sneak into his dad's home office for covert sessions of Doom. He grew up on a diet of similarly unsuitable games, with favourites including Quake, Thief, Half-Life and Deus Ex. Between 2013 and 2022, Rick was games editor of Custom PC magazine and associated website <a href=\"http://bit-tech.net/\" target=\"_blank\">bit-tech.net</a>. But he's always kept one foot in freelance games journalism, writing for publications like Edge, Eurogamer, the Guardian and, naturally, PC Gamer. While he'll play anything that can be controlled with a keyboard and mouse, he has a particular passion for first-person shooters and immersive sims.</p> EA's closure of BioWare is one of the sadder events to hit the games industry in 2026, but the spirit of the legendary RPG studio hasn't been completely snuffed out. Two projects coming in 2027 draw heavily from BioWare's Mass Effect lineage, namely Owlcat's The Expanse: Osiris Reborn and Archetype Entertainment's Exodus . Indeed, the latter studio was actually founded by former BioWare developers, and while they're sad to see their old company shut its doors, they also see it as an opportunity to fill the gap left by the Mass Effect creators. In a chat with Eurogamer , Archetype co-founder Chad Robertson and Exodus lead writer Drew Karpysyn discussed their feelings around BioWare's closure, and whether Archetype felt more pressure on its shoulders with one of its main competitors suddenly gone. \"We were both at BioWare for very significant parts of our career,\" Robertson responded. \"[We're] very proud and humbled to have been part of that super-talented development studio. So how do we feel about it? We probably have a little bit more insider information having been there for so long, but we're sad as gamers that BioWare isn't going to be making games anymore.\" On the subject of feeling additional pressure, Robertson said, \"I don't know that we do personally, but I'd characterise it more as an opportunity.\" He stressed that Archetype wasn't \"trying to take advantage of the demise of a long, storied, and stellar developer like BioWare\", but pointed out that \"we love these kinds of games; there's one less titan in the industry making these kinds of games. We would love someday to be a titan in the industry, but we know we have to earn that with players. Exodus is our first attempt and first step toward hopefully doing that.\" Karpyshyn, meanwhile, addressed the comparisons between Mass Effect and Exodus specifically. He acknowledged the similarities but emphasised that Archetype is \"trying to make [its] own thing.\" Regardless, he admitted that BioWare being out of the picture leaves a space which Exodus might be in position to take advantage of. \"There's now going to be a bit of a demand for that,\" he said. \"A bit of a void, and we're going to try to hopefully fill that in some way.\" Whether Exodus has what it takes to fill the Mass Effect-shaped hole in the market remains to be seen. PC Gamer's Joshua Wolens recently took the sci-fi RPG's demo for a quick spacewalk , and while he liked its visual style and combat, he thought its writing missed the mark. \"Everyone feels more like they are serving a purpose than embodying a character. Your advisors and party-members are fountains of proper nouns who are there to tell-not-show you exposition at breakneck speed, and when there isn't information to emit they fall back into well-worn tropes.\" Hopefully, this is just a consequence of it being a demo, and the full game's dialogue will be better paced. We'll find out which it is in a few months' time, as Exodus is scheduled to launch on April 7, 2027. 2026 games : All the upcoming games Best PC games : Our all-time favorites Free PC games : Freebie fest Best FPS games : Finest gunplay Best RPGs : Grand adventures Best co-op games : Better together",
-   "image": "https://cdn.mos.cms.futurecdn.net/aSASjp7mnwjmMinZhFEuBc-1920-80.jpg",
-   "ts": 1797080954.3542593,
-   "msg": 1557
-  },
-  "69fd37babca7": {
-   "url": "https://www.eurogamer.net/ali-a-fortnite-infinite-token-video-taken-down-epic",
-   "source": "Eurogamer",
-   "title": "Ali-A video claiming his creator code would unlock Fortnite's rumoured Infinite Token pulled after Epic calls it \"misleading\"",
-   "summary": "A video from YouTuber Ali-A that suggested Fortnite players could unlock the rumoured Infinite Token by entering his creator code in the item shop has been taken down, after Epic Games said it was \"misleading\" players. Read more",
-   "content": "",
-   "image": "https://assetsio.gnwcdn.com/Screenshot-2026-12-12-at-12.22.53.png?width=690&quality=85&format=jpg&auto=webp",
-   "ts": 1797080956.084403,
-   "msg": 1558
-  },
   "c0c42cf96967": {
    "url": "https://www.polygon.com/denshattack-sequel-talks-future-plans/",
    "source": "Polygon",
@@ -13032,7 +13041,57 @@
    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/22.png",
    "ts": 1797523508.0824656,
    "msg": 1901
+  },
+  "f83143293192": {
+   "url": "https://www.polygon.com/mega-man-dual-override-release-date-2027/",
+   "source": "Polygon",
+   "title": "Mega Man: Dual Override Officially Gets Release Date and New Trailer",
+   "summary": "Mega Man: Dual Override just got its official release date and the next major entry in the series is right around the corner",
+   "content": "Mega Man fans, rejoice. It’s been eight years since the last major installment in the iconic platformer series, but Capcom has finally locked in a release date for Mega Man: Dual Override . The game will be out in the first half of next year, and the latest trailer shows what’s in store.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/mega-man-dual-override.png",
+   "ts": 1797525979.3427918,
+   "msg": 1902
+  },
+  "dc16fd406b10": {
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/your-head-is-up-your-ass-if-you-think-gta-5s-story-is-better-than-gta-6-michael-actor-ned-luke-says/",
+   "source": "GamesRadar",
+   "title": "\"Your head is up your ass\" if you think GTA 5's story is better than GTA 6, Michael actor says",
+   "summary": "\"We kind of had a plot\" in Grand Theft Auto 5, \"but not really\"",
+   "content": "null Ned Luke, who plays Michael De Santa in Grand Theft Auto 5, says there's absolutely no contest: GTA 6 's story is way better than GTA 5's. Even when he was just a few hours into Rockstar's latest, he believed that the plot of GTA 6 is inherently more gripping than the largely comedic game he starred in. Luke responded to a comment suggesting that \"the story of GTA 5 is far better than GTA 6\" in a video for Partychat . \"OK, your head is up your ass,\" he responds. \"First of all, we don't have a plot. We kind of had a plot, but not really. Our plot was just to make chaos and be funny as fuck, because we were the funniest video game in history, without question. Their story is going to be much better than our story.\" The setup of GTA 6 alone is inherently more compelling than GTA 5, which was going for something much different, he reckons. \"It'll be more of a Red Dead type story. Bonnie and Clyde type story. You got romance. You got relationships. You got all this stuff. We had that – I'm not saying our story was bad. It was satirical. It was not a documentary.\" In a longer version of the interview , Luke gives an \"eight out of ten\" rating to the GTA 6 story through his first five hours. \"My gut tells me – and just knowing Rockstar – the story is going to end up being nine and a half,\" he says. Perhaps even a \"ten out of ten.\" I wish I could speak directly to the specific weaknesses of GTA 5's plot but, well… I don't remember it. I do have very specific memories of the events of GTA 4 and both Red Dead Redemption games, all of which I loved, but GTA 5? It's by far my least favorite Rockstar game of the HD era, largely because its story left so little impression on me. After well over 100 hours, I just reached the end of GTA 6 myself. No spoilers here, but it's likely Rockstar's second-strongest storytelling effort – it's just hard to top Red Dead Redemption 2, you know? Still, I expect Luke won't be disappointed by what he finds as he gets deeper into the game – a journey he happens to be documenting on YouTube . If you want a more in-depth take on Rockstar's latest, check out our full GTA 6 review – or dig into all our GTA 6 guides if you need help surviving Leonida",
+   "image": "https://cdn.mos.cms.futurecdn.net/6wkBw7S8q9nKY7VCzXrD3L-1920-80.jpg",
+   "ts": 1797526232.6036139,
+   "msg": 1903
+  },
+  "6be635c8f0a7": {
+   "url": "https://www.gamesradar.com/games/simulation/palworld-farming-sim-lets-you-romance-and-marry-islanders-stardew-valley-style-pocketpair-reveals-or-even-a-pal/",
+   "source": "GamesRadar",
+   "title": "Palworld farming sim lets you romance and marry islanders Stardew Valley-style, Pocketpair reveals",
+   "summary": "Yes, even a Pal",
+   "content": "<p><br></p> With work on the full release of Palworld and its recent 1.1 update , Side by Side, wrapping up, Pocketpair is looking to some of its other projects – like, you know, its Stardew Valley -esque farming sim… a farming sim that apparently boasts romance as one of its features. Yes, that's right – romance. Pocketpair reveals as much as part of its latest community update on Steam , teasing \"romance and marriage\" in its Palworld farming sim spin-off: \"Zoe and other familiar faces from Palworld will be making an appearance in Palfarm, alongside a whole new cast of characters! Get to know the island's residents, build relationships with them, and maybe even find someone you'd like to marry!\" And, before you ask, this probably includes Pals ( shudder ) – not just Palworld bosses like Zoe. A short teaser on the official Palworld: Palform website implies as much, reading, \"Build connections with Pals and Islanders. Improve your relationships with Pals and residents through conversation, teamwork, and gifts. Your Pals might just help you bridge the gap with that special someone.\" Or… with themselves? \"Who knows? If you play your cards right, you might even forge a 'special relationship' with an islander… or even a Pal!?\" Oh boy. Even a Pal. That's, uh, not exactly my cup of tea, but it's good to know (and unsurprising, honestly), I guess – especially considering the whole Sekhmet maid skin situation and the literal Palworld dating sim . There's certainly an audience out there waiting to get together with Lovander. There's more to Palworld: Palfarm than romance, however, of course. Other highlights from Pocketpair's update on the game – which sadly still has no solid release date – include talking to Pals Animal Crossing-style, home decoration and customization, and more. It's shaping up to be quite a Stardew Valley competitor, it seems, and I suppose there's no better time for it than the golden ear of cozy gaming. Here's hoping Palworld: Palfarm delivers on all of its promises, whenever it does finally release. For now, there's always Pocketpair's original survival gem to enjoy – Side by Side did practically just launch, after all. Palworld communications lead reacts to Pocketpair not receiving any award nominations in 2026: \"I'd have loved to see the team recognized\"",
+   "image": "https://cdn.mos.cms.futurecdn.net/WhrREyuRFEcTg5TfgRdt9C-1920-80.jpg",
+   "ts": 1797526234.3107219,
+   "msg": 1904
+  },
+  "b46f21f0f231": {
+   "url": "https://www.polygon.com/gta-6-ocarina-of-time-driving-console-sales/",
+   "source": "Polygon",
+   "title": "GTA 6 and Ocarina of Time Officially Save a Brutal Year for Console Sales",
+   "summary": "Grand Theft Auto 6 and the Ocarina of Time remake helped juice up a bad year for game hardware sales.",
+   "content": "The video game console market has struggled throughout most of 2026, largely due to rising prices driven by an AI-fueled chip shortage . For example, July 2026 had the lowest console sales for that month in the U.S. since 2020 , when game console manufacturing and distribution were impeded by global supply chain issues. It’s hardly surprising that game console sales have struggled, given that the PlayStation 5 costs $150 more than it did at launch six years ago, while the Xbox Series X costs $300 more .",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/jason_and_lucia_02.jpg",
+   "ts": 1797526235.9133873,
+   "msg": 1905
+  },
+  "63c80c8bfa9f": {
+   "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4-wont-ignore-the-the-witcher-3s-multiple-endings-we-have-a-solution-to-that/",
+   "source": "PC Gamer",
+   "title": "The Witcher 4 won't ignore the The Witcher 3's multiple endings: 'we have a solution to that'",
+   "summary": "CD Projekt isn't ready to talk about it just now, but the conjunction of the spheres may play a role.",
+   "content": "<p>Rick has been fascinated by PC gaming since he was seven years old, when he used to sneak into his dad's home office for covert sessions of Doom. He grew up on a diet of similarly unsuitable games, with favourites including Quake, Thief, Half-Life and Deus Ex. Between 2013 and 2022, Rick was games editor of Custom PC magazine and associated website <a href=\"http://bit-tech.net/\" target=\"_blank\">bit-tech.net</a>. But he's always kept one foot in freelance games journalism, writing for publications like Edge, Eurogamer, the Guardian and, naturally, PC Gamer. While he'll play anything that can be controlled with a keyboard and mouse, he has a particular passion for first-person shooters and immersive sims.</p> The Witcher 4 is all about protagonist Ciri striking out on her own on the path as a professional monster hunter, inspired by her adoptive dad Geralt of Rivia. But if you've played its predecessor The Witcher 3: Wild Hunt , you may know that this is not necessarily the fate the game has in store for the errant heiress to Cintra's throne. There are multiple ways Ciri's story can conclude, and CD Projekt could only pick one of them as the canonical ending. At least, that's how things seemed . But according to The Witcher 4's game director Sebastian Kalemba, the sequel will not simply ignore the alternative conclusions to Wild Hunt. Speaking to PC Gamer's Joshua Wolens, Kalemba revealed the studio has a plan in mind to factor in The Witcher 3's branching endings. \"We have many discussions about actually how to relate to endings. And we have a solution for that.\" Sadly, Kalemba wasn't willing to discuss exactly what this solution was. But he did infer that it's related to the conjunction of the spheres—a cataclysmic event that occurred 1,500 years before the events of the Witcher novels, and which returns in The Witcher 4's story. \"When it comes to [The] Witcher 3 endings and conjunction, you cannot simply stop—or at least that's the state of their knowledge right? People living in this world—you cannot stop a cosmic event as a conjunction, and it will always come with cycles. And it was the most important motivator for forming Witchers at some point by mages, because [of the] monsters that were connected to it,\" Kalemba says. \"You can maybe pause it for some time, but you cannot fully stop it. Like a poem, right? It has its own rhymes, and it repeats.\" The conjunction is a destabilising event that can alter the entire world of The Witcher, reshaping countries, spewing forth new monsters, and more. So will this give CD Projekt the excuse it needs to make all three of The Witcher 3's endings viable? Kalemba doesn't say. But he does say that the conjunction is important for defining her character in another sense. \"The way we perceive Ciri in [the cinematic] trailer is not that we're actually picturing her like she's a messiah who's going to stop [the conjunction]. No, it's actually about finding out [her] place in that very moment.\" Another important aspect of The Witcher 4's story, according to Kalemba, is showing that treading the path of a witcher comes with a price. \"One of the themes is becoming the Witcher and that will be heavy,\" he says. \"For example, you notice in the trailer when there's the moment of eye transformation? How painful it is? So there is a cost, obviously, in this world, right? There's nothing for free, and you will have to pay the cost for becoming one.\" CD Projekt might not yet be ready to explain precisely how The Witcher 4 will account for the third game's endings. But we do know a lot more about the sequel than we did only a few weeks ago. Since The Game Awards, we've learned that The Witcher 2's Iorveth is coming back and the different Witcher schools will play a major role in the sequel. Oh, and Lady Gaga is in it . No big deal. 2027 games : All the upcoming games Best PC games : Our all-time favorites Free PC games : Freebie fest Best FPS games : Finest gunplay Best RPGs : Grand adventures Best",
+   "image": "https://cdn.mos.cms.futurecdn.net/eEB2SePjUz5osfXraU5HwA-1920-80.jpg",
+   "ts": 1797526237.5077553,
+   "msg": 1906
   }
  },
- "updated_at": "2026-12-17T16:09:03Z"
+ "updated_at": "2026-12-17T16:54:33Z"
 }
