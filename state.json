@@ -1,23 +1,6 @@
 {
  "telegram_offset": 990434171,
  "seen": {
-  "c8661ebc2dd9": 1796318455.9781373,
-  "f216bc7a2383": 1796318455.9781373,
-  "2fa5aa958483": 1796318455.9781373,
-  "a8a66fe6229b": 1796318455.9781373,
-  "afc8a7d8b522": 1796318455.9781373,
-  "04351f5c7838": 1796318499.7668114,
-  "ba94f23eb48f": 1796318502.524229,
-  "8a8ace405ebc": 1796318504.2328427,
-  "84da0447e795": 1796318504.2329266,
-  "337534ad422a": 1796318504.2329397,
-  "dc2a6be2b7b2": 1796318504.232949,
-  "688fc09e20e8": 1796318504.2329557,
-  "824a1080c823": 1796318504.232962,
-  "d6085617d60a": 1796318543.2605681,
-  "32c5b1454a4b": 1796318544.9646223,
-  "a6c7e10ba929": 1796318546.5038257,
-  "bb287fbc0878": 1796318546.503918,
   "90a064ed4153": 1796325637.3030472,
   "90e2e725e8fd": 1796325637.3030472,
   "866502b570dc": 1796325637.3030472,
@@ -2230,54 +2213,24 @@
   "dc16fd406b10": 1797526232.1059446,
   "6be635c8f0a7": 1797526233.8037264,
   "b46f21f0f231": 1797526235.5108385,
-  "63c80c8bfa9f": 1797526237.1134984
+  "63c80c8bfa9f": 1797526237.1134984,
+  "e35c8467bb59": 1797528006.324431,
+  "34651fbc524d": 1797528006.324431,
+  "ccfc8ee10385": 1797528006.324431,
+  "31dac4b28872": 1797528250.6839514,
+  "a49d60fac5c2": 1797528252.5119193,
+  "da7cc73254be": 1797528254.273101,
+  "8d69bf01fa30": 1797528254.2731779,
+  "462393fd3b61": 1797528254.2732,
+  "13ac7dc055d5": 1797528254.2732053,
+  "d861e28266fe": 1797528256.0170586,
+  "862be882a690": 1797528256.0171447,
+  "f3ee45f9ba72": 1797528328.8817925,
+  "0174bee87e17": 1797528328.881827,
+  "28430209b520": 1797528330.6563346,
+  "49933a666e9b": 1797528332.4299061
  },
  "sent": [
-  {
-   "id": "04351f5c7838",
-   "ts": 1796318501.3241067,
-   "source": "VGC",
-   "title": "GTA 6: How to meet the Cool Jet Ski Dog, all rewards",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 cool jet ski dog guide",
-   "msg": 938
-  },
-  {
-   "id": "ba94f23eb48f",
-   "ts": 1796318503.0327291,
-   "source": "Polygon",
-   "title": "Marvel’s Iron Man Game Looks Spectacular in First Official Trailer",
-   "game": "Marvel's Iron Man",
-   "event": "marvels iron man first official trailer released",
-   "msg": 939
-  },
-  {
-   "id": "d6085617d60a",
-   "ts": 1796318543.7645051,
-   "source": "Polygon",
-   "title": "Mewgenics Officially Adds 100+ Hours of Gameplay in Free Update",
-   "game": "Mewgenics",
-   "event": "mewgenics free update adds 100 hours gameplay",
-   "msg": 940
-  },
-  {
-   "id": "32c5b1454a4b",
-   "ts": 1796318545.3037374,
-   "source": "Gematsu",
-   "title": "Europa coming to PS5, Xbox Series",
-   "game": "Europa",
-   "event": "europa announced for ps5 xbox series",
-   "msg": 941
-  },
-  {
-   "id": "bb287fbc0878",
-   "ts": 1796318546.8498206,
-   "source": "Gematsu",
-   "title": "Activision acquires Methodical Games to develop next Halo game",
-   "game": "",
-   "event": "activision acquires methodical games for next halo",
-   "msg": 942
-  },
   {
    "id": "3c7a569b8386",
    "ts": 1796325913.825074,
@@ -10089,79 +10042,72 @@
    "game": "The Witcher 4",
    "event": "the witcher 4 handles witcher 3 multiple endings",
    "msg": 1906
+  },
+  {
+   "id": "31dac4b28872",
+   "ts": 1797528251.3118038,
+   "source": "IGN",
+   "title": "China Outright Bans GTA 6 From Livestreaming Sites, But Players Are Still Finding Workarounds",
+   "game": "Grand Theft Auto VI",
+   "event": "gta 6 banned from china livestreams",
+   "msg": 1907
+  },
+  {
+   "id": "a49d60fac5c2",
+   "ts": 1797528253.0729954,
+   "source": "IGN",
+   "title": "How Metro 2039’s Post-Apocalyptic Guns Are Built to Actually Work – IGN First",
+   "game": "Metro 2039",
+   "event": "metro 2039 weapon design details revealed",
+   "msg": 1908
+  },
+  {
+   "id": "13ac7dc055d5",
+   "ts": 1797528254.8168643,
+   "source": "GamesRadar",
+   "title": "OG KOTOR star says the remake is \"like the original, only way deeper, way more detailed\"",
+   "game": "Star Wars: Knights of the Old Republic Remake",
+   "event": "kotor remake bastila actress shares details",
+   "msg": 1909
+  },
+  {
+   "id": "862be882a690",
+   "ts": 1797528256.7184556,
+   "source": "Insider Gaming",
+   "title": "Sony in No Rush to Push Next-Gen PlayStation 6, CEO Says",
+   "game": "",
+   "event": "sony ceo no rush for playstation 6",
+   "msg": 1910
+  },
+  {
+   "id": "0174bee87e17",
+   "ts": 1797528329.4562352,
+   "source": "Eurogamer",
+   "title": "Clutch is a triple-threat: three racing games in one eccentric, story-led, open-world racing game - but is that enough to stand out from the pack?",
+   "game": "Clutch",
+   "event": "maverick games reveals clutch racing game details",
+   "msg": 1911
+  },
+  {
+   "id": "28430209b520",
+   "ts": 1797528331.229788,
+   "source": "Polygon",
+   "title": "The Game Awards 2026 Officially Set Massive New Viewership Record",
+   "game": "",
+   "event": "the game awards 2026 sets viewership record",
+   "msg": 1912
+  },
+  {
+   "id": "49933a666e9b",
+   "ts": 1797528337.727581,
+   "source": "Polygon",
+   "title": "Clutch’s Developers Want to Do Something Forza Horizon ‘Never’ Could",
+   "game": "Clutch",
+   "event": "maverick games explains clutch ambition interview",
+   "msg": 1913
   }
  ],
  "pending": {
-  "c0c42cf96967": {
-   "url": "https://www.polygon.com/denshattack-sequel-talks-future-plans/",
-   "source": "Polygon",
-   "title": "Denshattack! Director Shuts Down Sequel Talk, Teases Something New for 2027",
-   "summary": "Denshattack! director David Jaumandreu said the studio isn’t planning a sequel, but has more on the way for the base game.",
-   "content": "Denshattack! proved itself to be one of 2026’s most pleasant surprises. For those who haven’t heard of it, it’s more or less a rail-based skateboarding game where you play as a train. Heavily inspired by Japanese culture and early 2000s titles like Jet Set Radio and Tony Hawk’s Pro Skater , the game earned rave reviews for its vibrant presentation and unique, well-executed premise .",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/03/denshattack.jpg",
-   "ts": 1797085955.2123656,
-   "msg": 1559
-  },
-  "7bff97e01c2f": {
-   "url": "https://www.pcgamer.com/games/fps/one-of-the-bioshock-remakes-starting-points-was-to-ask-ken-levine-what-do-you-wish-you-could-have-done-better-in-the-original-game/",
-   "source": "PC Gamer",
-   "title": "One of the BioShock remake's 'starting points' was to ask Ken Levine 'What do you wish you could have done better in the original game?'",
-   "summary": "\"Having that information from Ken has really allowed us to be able to move forward.\"",
-   "content": "<p>Rick has been fascinated by PC gaming since he was seven years old, when he used to sneak into his dad's home office for covert sessions of Doom. He grew up on a diet of similarly unsuitable games, with favourites including Quake, Thief, Half-Life and Deus Ex. Between 2013 and 2022, Rick was games editor of Custom PC magazine and associated website <a href=\"http://bit-tech.net/\" target=\"_blank\">bit-tech.net</a>. But he's always kept one foot in freelance games journalism, writing for publications like Edge, Eurogamer, the Guardian and, naturally, PC Gamer. While he'll play anything that can be controlled with a keyboard and mouse, he has a particular passion for first-person shooters and immersive sims.</p> We got two helpings of BioShock at The Game Awards this week. Not only has the long-anticipated BioShock 4 been revealed as BioShock: Memento Mori (a name which, I'll be honest, I'm not thrilled by) but 2K games has also announced that a remake of the original BioShock is in the works. Built by Certain Affinity in collaboration with Memento Mori developers Lightspeed Studio, the remake aims to be a 'ground-up' redux of the acclaimed FPS, with an overhauled Rapture, modernised combat, and even a deeper narrative. Yet while the studio working on the remake is very different from the team that built the original BioShock, it does have at least one connection to Irrational Games. During the early stages of the remake's development, Certain Affinity and Lightspeed consulted with Ken Levine, BioShock's original creative director, to ask him how he would approach remaking the game if he had the chance. \"One of the starting points for the remake was to talk to Ken and say, 'Hey, if you had modern technology, if you had the resources you needed, what do you wish you could have done better in the original game?\" Rod Fergusson, head of Lightkeeper, told IGN . \"And having that information from Ken has really allowed us to be able to move forward and go like. 'Oh, there are things we can do with the story, things we can do with the gameplay, things we can do with the spaces, and then build our own ideas and inspirations on top of that.'\" Fergusson describes the team's discussion with Levine as \"A great starting point to go back and say, 'What do you wish you could have done better'. Interestingly, he then returns to the subject of BioShock's story, stating that it is \"at its heart, the same story, but it has sort of new ways for it to be expressed as well, whether through lore or through how it plays out.\" It's intriguing that Fergusson refers specifically to the telling of BioShock's story. As mentioned by PC Gamer's Andy Chalk yesterday, one of the most heavily criticised elements of BioShock is its ending. Levine himself has previously described BioShock's final boss encounter as \"terrible\", while the third act of BioShock more broadly is a bit wayward, throwing several gimmicky stages at you that simply aren't as interesting as its earlier levels. I'm curious to see how bold Certain Affinity will be in reworking these areas, and in revamping Rapture more broadly. We do know that the remake is getting BioShock 2-style dual-wielding, as this was shown in the trailer and seems like a smart revision to the original design. We also know that's going to be a while before we get to dive in, as the remake isn't due to be released until sometime in 2028. 2026 games : All the upcoming games Best PC games : Our all-time favorites Free PC games : Freebie fest Best FPS games : Finest gunplay Best RPGs : Grand adventures Best co-op games : Better together",
-   "image": "https://cdn.mos.cms.futurecdn.net/8pNgFy5D7EwxPoGj2YTirY-1920-80.jpg",
-   "ts": 1797085956.8570862,
-   "msg": 1560
-  },
-  "6590bee9fd50": {
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-left-rockstar-boss-rob-nelson-slightly-frustrated-during-playthroughs-because-even-after-100-hours-he-couldnt-do-everything-he-wanted/",
-   "source": "GamesRadar",
-   "title": "GTA 6 left Rob Nelson \"frustrated\" during 100-hour playthroughs as he couldn't do or see everything",
-   "summary": "\"Some people have been waiting a long time for this, and it isn't something that's meant to be rushed through.\"",
-   "content": "<p>Kaan freelances for various websites including Rock Paper Shotgun, Eurogamer, and this one, Gamesradar. He particularly enjoys writing about spooky indies, throwback RPGs, and anything that's vaguely silly. Also has an English Literature and Film Studies degree that he'll soon forget.</p> GTA 6 is a game so GTA 6 is a game so massive, it almost becomes overwhelming if you're trying to see everything Leonida has to offer. Rockstar Games previously said no one developer at the company knew absolutely everything about the open world, and studio boss Rob Nelson says he even felt \"slightly frustrated\" during internal playtests. Speaking to GamesRadar+, Rockstar North's studio lead and joint head of development hoped that players \"just really enjoy the experience of being in the world and just going through it.\" That's because Nelson had to leave a lot unfinished during his in-development runs, despite sometimes sinking 100 hours into them. \"My own playthroughs were getting so long, like well over 100 hours, and [I was] still feeling slightly frustrated that I couldn't do as much as I wanted to. Just because of internal time pressure, just to get through things. So making sure that people looking at the game and evaluating it had ample time so you don't feel like you're force feeding yourself something that is meant to take some time,\" Nelson explains. With a game as hyped and long-awaited as GTA 6, there's a danger that some players might have been tempted to binge the entire story as fast as possible. But what really makes GTA 6 special unfolds slowly, I think - the revealing conversations between Jason and Lucia during late night drives, the optional puzzles you'd need to pull out a pen and paper for, the random open-world strangers who might spontaneously take you on a multi-hour side journey. \"Some people have been waiting a long time for this, and it isn't something that's meant to be rushed through. I hope people enjoy being within the world and that they feel like it's been designed in such a way that things complement each other,\" Nelson says. After turning down Rockstar, one GTA 6 radio host took the role once he could block bands he didn't like: \"I would never pick that song. I hate this f**king band\"",
-   "image": "https://cdn.mos.cms.futurecdn.net/CevWitg9Hm9wpqsxxTNTUV-1920-80.jpg",
-   "ts": 1797085958.5132985,
-   "msg": 1561
-  },
-  "73c5b7e527ca": {
-   "url": "https://www.polygon.com/control-resonant-protagonist-switch-planned/",
-   "source": "Polygon",
-   "title": "Control Resonant Director Reveals Remedy Planned Its Major Protagonist Switch From the Beginning",
-   "summary": "Control Resonant director Mikael Kasurinen revealed in an interview with Polygon that they always planned for this sequel to switch protagonists.",
-   "content": "When planning a story, authors frequently fall into one of two buckets: planners or pantsers. Planners are those who methodically lay out an entire narrative before writing, while pantsers approach their story “by the seat of their pants,” changing endings and character fates on the fly. In some respects, the folks at Control and Alan Wake developer Remedy Entertainment seem to lean toward being planners.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/control-resonant-key-art.png",
-   "ts": 1797085960.1569054,
-   "msg": 1562
-  },
-  "69fd0cfc42ad": {
-   "url": "https://www.ign.com/articles/gta-6-is-nothing-like-gta-5-and-i-love-it-for-that",
-   "source": "IGN",
-   "title": "GTA 6 Is Nothing Like GTA 5 – and I Love It for That",
-   "summary": "GTA 6 feels nothing like GTA 5, and that's just one of the reasons why we love it.",
-   "content": "This is an opinion piece from writer Tim Brinkhof. IGN's opinion columns represent the personal viewpoints of the writer, drawing on their own experiences and research to explore the exciting world of video games. There’s been a lot of discussion about how GTA 6 compares to GTA 5 , just as there once was a lot of discussion about how GTA 5 compared to GTA 4 . As then, opinions are polarized – largely because GTA 5 was itself a highly polarizing game. People either love it and are sad to see Grand Theft Auto 6 move into a radically different direction, or hate it and are happy for the exact same reason. Personally, I’m with the second group, though not because I have a bone to pick with GTA 5. Actually, there’s a lot about the game I really like – especially now that I have played GTA 6. I like the idea of Trevor being this character that thinks and acts like a typical GTA player, and while Los Santos and the surrounding San Andreas area often feels more like a playground for GTA Online than a real, lived-in place, the game itself is fun and full of personality. I also believe GTA 5 may have been even more impressive from a technical standpoint when it first debuted in 2013 than its sequel feels in 2026. I still remember how amazed I was, sitting on my friend’s couch and noticing Michael’s feet make contact with individual steps as he went up and down staircases at different speeds. It’s a feeling I haven’t really experienced with GTA 6, despite the hair physics and night lighting. Not because the game doesn’t look good, but because the competition has gotten tougher. Instead, my enjoyment with GTA 6 has less to do with how different it is from GTA 5 and more with how similar it is to the game Rockstar made after it: Red Dead Redemption 2 . Rather than throwing away everything that made GTA special, as some critical voices are saying, I’d argue GTA 6 is a culmination of everything the developers at Rockstar have learned up to this point. If it’s not beyond a doubt the best Grand Theft Auto game – which is? – it’s still a great follow-up with its own identity, and well worth the wait because of that. The first lesson GTA 6 learns from Red Dead 2 relates to the relationship between story progression and open-world exploration. In both games, the main campaign is divided into numbered chapters, each of which headquarters the player in a different location on the map. This setup not only makes that map more manageable to explore in its entirety, but also assists the development of the narrative. The opening chapter takes place in the Leonida Keys, an area where buildings are low and life relatively uneventful. This is the design equivalent of a kiddy pool: a safe, low-stakes environment where players can stretch their muscles and ease into the experience. As in Red Dead 2, story and gameplay start off slow and simple, but gradually ramp up in intensity, variety, and complexity in subsequent chapters as Jason and Lucia move first to Port Gellhorn and then to Vice City itself. In GTA 5, one epic set-piece follows another, and the game quickly loses its wow-factor as a result. This gradual progression is largely absent from GTA 5, in which an adrenaline-fueled cold open heist gives way to an equally high-speed first mission that sees you racing stolen sports cars through the heart of Los Santos. While the action-packed early game does not hold your hand the way that GTA 6 and Red Dead 2 do, payoff is proportional to setup. In GTA 5, one epic set-piece follows another, and the game quickly loses its wow-factor as a result, leaving the player desensitized. In GTA 6, not so. Another great thing about these Read Dead 2-style chapters is that each ends in a climactic event that drastically shakes up the status quo up to that point. Sure, painting Jason and Lucia’s bedroom walls and feeding that pet snake aren’t super interesting in themselves, but they add to the experience in chapter two, when you’re stuck in that run-down motel room in G",
-   "image": "https://assets-prd.ignimgs.com/2026/12/12/gta6-is-nothing-like-gta5-blogroll-1797067632553.jpg",
-   "ts": 1797089987.7319562,
-   "msg": 1563
-  },
-  "f611c04e4777": {
-   "url": "https://www.gamesradar.com/games/the-witcher/the-witcher-4-reaches-1-million-wishlists-in-under-24-hours-since-its-lady-gaga-reveal-cd-projekt-red-says/",
-   "source": "GamesRadar",
-   "title": "The Witcher 4 reaches 1 million wishlists in under 24 hours since its Lady Gaga reveal",
-   "summary": "\"We're overwhelmed by all the love\"",
-   "content": "<p>Kaan freelances for various websites including Rock Paper Shotgun, Eurogamer, and this one, Gamesradar. He particularly enjoys writing about spooky indies, throwback RPGs, and anything that's vaguely silly. Also has an English Literature and Film Studies degree that he'll soon forget.</p> The Witcher 4 has been wishlisted by more than one million people, just under 24 hours after CD Projekt Red debuted a brand new trailer for the game and revealed that Lady Gaga will play a central role . CD Projekt Red showed up to The Game Awards 2026 in full force. A snazzy trailer for The Witcher 4 showed our new lead protagonist Ciri dealing with dark creatures, it let us take a brief peak at good old Geralt, and it ended with a massive surprise - Lady Gaga portraying a bloodthirsty, regal ruler who's still chewing on her fleshy dinner. Storefront listings on all platforms went live shortly after the reveal. \"1 MILLION wishlists in under 24 hours,\" the studio said on social media. \"Thank you all for your trust and support! We're overwhelmed by all the love we've been receiving.\" There's no word on how those wishlists are split between Steam, the Xbox Store and the PlayStation Store, but the figure is impressive regardless. It didn't take long at all for the much-hyped RPG to shoot up Steam's chart of the most-wishlisted upcoming games, either. After a few short days, The Witcher 4 is already the 22nd most-wishlisted game on the PC storefront, passing heavy hitters such as State of Decay 3, Persona 6 and Final Fantasy 7 Revelation . (Thanks, SteamDB .) CDPR also assured that The Witcher 4's gameplay will look just as good as the gorgeous cinematic trailers we've seen so far, and the team is even trying to top The Witcher 3's most famous questline , the Bloody Baron, in its 2028 RPG. The Witcher 4 devs tease \"some truly humongous choices,\" and CD Projekt Red even \"tracks how you play\" too",
-   "image": "https://cdn.mos.cms.futurecdn.net/pVC8CLGsxtD7u4ZFGLm2Tg-1920-80.jpg",
-   "ts": 1797089989.3530102,
-   "msg": 1564
-  },
-  "948043a66fb5": {
-   "url": "https://www.pcgamer.com/games/life-sim/mandrake-is-the-only-rural-life-sim-in-which-the-rivers-will-loudly-object-to-overfishing-it-rather-resents-the-whole-affair/",
-   "source": "PC Gamer",
-   "title": "Mandrake is the only rural life sim in which the rivers will loudly object to overfishing: 'It rather resents the whole affair'",
-   "summary": "Britain’s best roguelike writers are taking on Stardew Valley.",
-   "content": "null The Mandrake team has doubled. Mind you, that only means 12 people, rather than the six that have been cultivating the gardening sim for some time now. \"It feels like a hive of industry at the moment,\" says narrative director Chris Gardiner. \"I'm aware of lots of things going on that I'm not super involved in, but every now and again, something like a fishing system will appear.\" Failbetter Games is one of Britain's finest cottage developers—with the emphasis on cottage, since Mandrake aims to conjure a feeling of fireside menace: sitting by the grate on a dark, stormy evening, logs crackling in conversation with the branches that beat against the windows. (Image credit: Failbetter Games) The studio is well known for Sunless Sea and Sunless Skies , two of the best roguelikes to ever rob your life and leave you wanting more. It also runs Fallen London —the browser game that shares both a universe with the Sunless games, and a yawning well of compelling mysteries. But Mandrake is the first fresh world the Failbetter team has spun into being since the noughties. It represents a chance to beguile old and new fans with strange things in the woods: smiling revenants, long-armed grannies, the timid whistling thing in the abandoned mine. The village of Chandley is saturated with magic, and you are a truffle pig for secrets. \"There is definitely a priority of creating a world that can be unfolded,\" Gardiner says. Failbetter even has a dedicated term—'domain mysteries'—for secrets that its games never explicitly answer, but which can be intuited by observant players. In Mandrake, there will absolutely be mysteries of this kind. Enigmas you can just-about make out the silhouette of, if you're dogged enough in exploration and side activities. (Image credit: Failbetter Games) But Mandrake's everyday activity is just that—day-by-day routine. \"This isn't a super in-depth RPG that will have vast sprawling consequence,\" Gardiner says. \"The narrative in Mandrake fits between and around the mechanics and the routine and the rhythms. The story provides a wrapper for the horticulture systems and helps say what's different about these horticulture systems than in other rural life sims.\" While the Mandrake team has broadly followed the path set by Stardew Valley, it has evidently been tempted from the trail on numerous occasions into wilder territory. As a sorcerous gardener, you'll be growing turnips and runner beans, encouraging green life to spread through the grounds of the derelict castle that belonged to your ancestors. You'll be planting trees that grow geese as well as cherries, and seeds that bring forth the thunder. \"It felt right to me that the player should gradually deepen their understanding of the world and the plants that they're growing,\" says game director Adam Myers. \"And that be a path to in-game mastery.\" In general, Mandrake is designed to be less about \"obligatory arithmetic\"—needing X number of plants to produce Y effect—and more about the organic acquisition of knowledge. For that reason, its interface is not constantly pinging with reminders. Instead, it leaves space for you to draw on your own memory. (Image credit: Failbetter Games) \"Learning that a particular plant is good for fertility in some way, and then reasoning about how you can use that to achieve your goals, hopefully makes you feel like you're more embedded in what your character is doing and in the operations of the world,\" Myers says. \"Part of the fun of a rural life sim is feeling immersed in the seasonality, the rhythms of the natural world. Finding that your patterns of life adapt based on the weather, the time of year and the time of day. It's of a piece with that, I hope.\" Where some rural life sims ask you to rearrange the land into gridded lines, without pondering how that might impact local ecosystems, Mandrake encourages greater harmony with the natural world. \"Most of us are very conscious that the way our society is structured results in quite",
-   "image": "https://cdn.mos.cms.futurecdn.net/6xBQjAyU3r29bvq6QETiLD-1920-80.jpg",
-   "ts": 1797089990.9593487,
-   "msg": 1565
-  },
   "7043ac9bb3bc": {
    "url": "https://www.gamesradar.com/games/rpg/star-wars-knights-of-the-old-republic-remake-builds-upon-the-original-but-devs-assure-the-rpg-isnt-here-to-take-the-narrative-in-a-new-direction/",
    "source": "GamesRadar",
@@ -13091,7 +13037,77 @@
    "image": "https://cdn.mos.cms.futurecdn.net/eEB2SePjUz5osfXraU5HwA-1920-80.jpg",
    "ts": 1797526237.5077553,
    "msg": 1906
+  },
+  "31dac4b28872": {
+   "url": "https://www.ign.com/articles/china-bans-gta-6-livestreaming",
+   "source": "IGN",
+   "title": "China Outright Bans GTA 6 From Livestreaming Sites, But Players Are Still Finding Workarounds",
+   "summary": "China bans plenty of games, but players often find workarounds to get hold of them. Meanwhile, livestreaming banned games on services like Bilibili and Douyin generally aren’t policed. For GTA 6, this changed on December 12 when an outright ban on showing the game on streaming services kicked in.",
+   "content": "China bans plenty of games, but players often find workarounds to get hold of them. Meanwhile, livestreaming banned games on services like Bilibili and Douyin generally aren’t policed. For GTA 6 , this changed on December 12 when an outright ban on showing the game on streaming services kicked in. There was no official reason given for the ban, but it coincided with players finding a Taiwan flag in GTA 6, a country whose sovereignty China fails to recognize. Some Chinese gamers called for boycotts and reported the content, noting that the flag of the People’s Republic of China isn’t included in the game. Since the ban kicked in on December 12, cunning players are still finding workarounds. A Niko Partners report said: “Both prior to and after the ban, you can still find livestreams where players have tried workarounds such as covering risky on-screen segments and switching camera angles during streams, though this method doesn’t always work given the unpredictability of the game and an improvement in platform enforcement since the 12th.” Some were using wordplay to get around Chinese censors. Searching for “Gei Ta Ai 6,” a phrase that roughly translates to “Give Him Love 6,” revealed streams for the game on certain platforms. Grand Theft Auto has never been officially distributed in China. Even so, GTA 5 is one of the best-selling premium games of all time in the region, with players importing discs on console and using the international version of Steam to evade bans. Steam is popular in China because it opens up a library of games that are difficult to get otherwise. Surprisingly, GTA 6 has already sold 1.6 million copies in China, despite only being available on console, and with PC gaming the predominant platform in the country, according to Niko Partners. Chinese players have been using the Hong Kong Xbox Store to download and play, while internet cafes are still advertising hourly play sessions for the open-world crime game. When GTA 6’s PC port finally happens, the ban likely won’t stop it from selling millions of copies on Steam. China isn't the only country where GTA 6 is having issues. Earlier this month, Iraq outright banned GTA 6 , issuing an official warning not to sell the game. Reuters reported that Iraq's media regulator, the Communications and Media Commission, had banned the game citing “harmful digital content,” according to state media. As a result of the ban, GTA 6 cannot be officially sold in the country. GTA 6, like all the Grand Theft Auto games, contains depictions of violence, drugs, drink, sex, and crime and is rated M for mature by the ESRB accordingly. We’ve got the Official Grand Theft Auto 6 guide here on IGN, complete with comprehensive walkthroughs for every chapter and mission. No matter where you are in the story, you’ll want to check our guides to Chapter 1 Missables , Chapter 2 Missables , Chapter 3 Missables , and Chapter 4 Missables before moving on. Our guides and interactive map can also help you track down Standout Vehicles and Unique Weapon Variants , plus animals for Fishing and Hunting , collectibles like Discovered Styles , 1010 Murals , WAiNK Locations , and much more.",
+   "image": "https://assets-prd.ignimgs.com/2026/11/23/gta-6-secret-blogroll-1795445757736.jpg",
+   "ts": 1797528251.311809,
+   "msg": 1907
+  },
+  "a49d60fac5c2": {
+   "url": "https://www.ign.com/articles/how-metro-2039s-post-apocalyptic-guns-are-built-to-actually-work-ign-first",
+   "source": "IGN",
+   "title": "How Metro 2039’s Post-Apocalyptic Guns Are Built to Actually Work – IGN First",
+   "summary": "In a shooter that’s as focused on story as Metro 2039, you might think you’d run the risk of the actual weapons you get to play with taking a backseat. But per their pedigree for being absolutely obsessed with guns, 4A Games is poised to once again create some of the most memorable and meticulously well thought out boomsticks in the business. In my time at their studio, I sat down with numerous members of their weapons development team to discuss their process for creating post-apocalyptic tools of destruction that feel both practical and extremely satisfying to let loose on the faces of humanimals and other hideous horrors. The takeaway from these discussions gave me a newfound appreciation for the nerdy depths 4A Games has gone to in designing what feel like some of the Metro series’ mos",
+   "content": "In a shooter that’s as focused on story as Metro 2039, you might think you’d run the risk of the actual weapons you get to play with taking a backseat. But per their pedigree for being absolutely obsessed with guns, 4A Games is poised to once again create some of the most memorable and meticulously well thought out boomsticks in the business. In my time at their studio, I sat down with numerous members of their weapons development team to discuss their process for creating post-apocalyptic tools of destruction that feel both practical and extremely satisfying to let loose on the faces of humanimals and other hideous horrors. The takeaway from these discussions gave me a newfound appreciation for the nerdy depths 4A Games has gone to in designing what feel like some of the Metro series’ most interesting weapons yet, from their engineering-first approach to weapon design, the MacGyver-style of building weapons from scavenged parts, or how weapons can be customized and evolve as you progress through the adventure. One of the most standout features of Metro 2039’s weapons is how they were drawn from the engineering chops of their design team. As one member of their team told me, 4A Games has access to a wealth of developers who have expertise in mechanical engineering due to how many of them come from a part of Eastern Europe where that skillset is common. Ukraine has long produced engineers at a remarkable rate (a legacy of the Soviet education system’s emphasis on technical disciplines), and they’ve put these skills to inspired use when designing the weapons of Metro. Instead of working on the concept art first when the team needs a new weapon, they send it to one of these mechanically-minded developers to work through how a weapon of this kind would physically be able to operate in the setting. They might ask questions like, “What parts could be used as a barrel of a shotgun?” or “What could be used as a firing mechanism absent adequate resources?” They use this engineering approach to design how these weapons would function and what materials the builder would have easy access to before they ever start work on the concept art. The result is a bevy of weapons that really feel like they were slapped together in the aftermath of the apocalypse. One weapon I saw was a rifle that had the tire of a bicycle nailed onto the handguard to act as a grip – a detail you’d only notice if you inspected the weapon closely to make sense of how it was put together. Every gun in Metro 2039’s arsenal has this same improvised feel, and while this certainly isn’t new to the series, it feels like they’ve outdone themselves this time, as nearly every weapon they showed me had at least two or three details like that I might never have noticed on my own. Compare this to fellow post-nuclear apocalypse peer Fallout, where weapons mostly run off vibes as they shoot plasma, lasers, and bullets with almost no regard to how any part of the weapon actually functions, and it’s easy to see how that attention to detail sets the Metro series apart. One weapon I saw was a rifle that had the tire of a bicycle nailed onto the handguard to act as a grip. As one 4A developer explained to me, much of their team grew up in a time and place where improvisation of this kind was necessary, which makes their minds a natural fit for this kind of creative thinking. From the fall of the Soviet Union and the Independence of Ukraine in 1991 to the wartime blackouts much of the team faces today, many of those on the development team are used to making do with the resources you’ve got around you, and that certainly shows up in their work. In other words, their process for creating weapons in Metro is a perfect fusion of their engineering brains and collective trauma, and I really can’t think of anything more appropriate for designing in this grim, oddly inspiring world. What’s especially interesting is that every one of these weapons fully functions mechanically under the hood, me",
+   "image": "https://assets-prd.ignimgs.com/2026/12/16/ignfirst-metro2039-5-weaponcraftingtips-blogroll-1797462743236.jpg",
+   "ts": 1797528253.0730045,
+   "msg": 1908
+  },
+  "13ac7dc055d5": {
+   "url": "https://www.gamesradar.com/games/rpg/og-star-wars-knights-of-the-old-republic-actor-jennifer-hale-says-the-kotor-remake-is-like-the-original-only-way-deeper-way-more-detailed/",
+   "source": "GamesRadar",
+   "title": "OG KOTOR star says the remake is \"like the original, only way deeper, way more detailed\"",
+   "summary": "She's discovered new aspects of Bastila",
+   "content": "<p>Anthony is an Irish entertainment and games journalist, now based in Glasgow. He previously served as Senior Anime Writer at Dexerto and News Editor at The Digital Fix, on top of providing work for Variety, IGN, Den of Geek, PC Gamer, and many more. Besides Studio Ghibli, horror movies, and The Muppets, he enjoys action-RPGs, heavy metal, and pro-wrestling. He interviewed Animal once, not that he won’t stop going on about it or anything.</p> Now the Star Wars: Knights of the Old Republic Remake is back on track, with a new teaser and all, it feels like we can actually get excited for it. One of the returning voice actors from the original RPG says they've gotten to see new depths of their character through the scripting, and the whole production is elevating the base game. \"It's like the original, only way deeper, way more detailed, like you never even imagined,\" Jennifer Hale, who reprises the role of Bastila Shan from the original game, tells GamesRadar+. \"We've gone from level, you know, 2.0, which is where the original was, to level 572, in terms of the depth,\" she continues. \"I've gotten to know Bastila in so much more detail and so much deeper through these scripts that we have for this project.\" Lofty words, but this is the kind of approach you would imagine for a remake of a game that's now over 20 years old. I know I know, I hate hearing it too, but the medium has changed substantially since Knights of the Old Republic first graced our consoles, and that leaves a lot of room for Saber Interactive to expand on the foundations BioWare laid down over two decades ago. Hale gives a shout out to Josh Whedon, the voice director, who handled the expanded cast and helped bring all the characters to life. There are some pretty big changes within the scripting, since the protagonist is now speaking too, Ben Starr handling the male version while Alix Wilson Regand does the female side. It's all in service of revisiting a classic for modern audiences and fans who were there back in the early 2000s alike. \"Between all of these elements and the fact that I've hopefully gotten to be a bit better than I was 20 some years ago, it's like a whole new level of Bastila that I never even imagined,\" Hale finishes. \"It's just beautiful.\" KOTOR Remake leak reportedly almost led to its developer having to pay a fee to keep the Star Wars RPG in The Game Awards",
+   "image": "https://cdn.mos.cms.futurecdn.net/4m4krhDxqYqGFUS8aMeDBK-1920-80.jpg",
+   "ts": 1797528254.8168678,
+   "msg": 1909
+  },
+  "862be882a690": {
+   "url": "https://insider-gaming.com/sony-in-no-rush-to-push-next-gen-playstation-6-ceo-says/",
+   "source": "Insider Gaming",
+   "title": "Sony in No Rush to Push Next-Gen PlayStation 6, CEO Says",
+   "summary": "In a new interview, Sony CEO Hiroki Totoki says that the company is in no rush to push the next-generation PlayStation 6. The post Sony in No Rush to Push Next-Gen PlayStation 6, CEO Says appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1797528256.7184591,
+   "msg": 1910
+  },
+  "0174bee87e17": {
+   "url": "https://www.eurogamer.net/clutch-forza-horizon-devs-preview",
+   "source": "Eurogamer",
+   "title": "Clutch is a triple-threat: three racing games in one eccentric, story-led, open-world racing game - but is that enough to stand out from the pack?",
+   "summary": "Clutch is bringing story to racing games. I'd say it's bringing story back to racing games but I'm scratching my head to remember any racing games with stories in. The Need for Speed series, maybe? They had some bad ones. But Maverick Games - a studio founded by Forza Horizon developers - has recognised a hole in racing games for a good story and made an open-world story-led game to fill it. \"One of the biggest requests from [the Forza] community was to go big on narrative, to give them something to emotionally care about,\" Maverick co-founder and game director Mike Brown tells me at a Clutch preview event. \"It was a constant, constant ask. And it was something that was never going to happen on Forza.\" Read more",
+   "content": "",
+   "image": "https://assetsio.gnwcdn.com/Clutch-header-preview.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "ts": 1797528329.456239,
+   "msg": 1911
+  },
+  "28430209b520": {
+   "url": "https://www.polygon.com/game-awards-tga-2026-viewers-numbers/",
+   "source": "Polygon",
+   "title": "The Game Awards 2026 Officially Set Massive New Viewership Record",
+   "summary": "The Game Awards 2026 racked up more than 205 million global livestreams of the full broadcast. That's an increase of 20% over 2025's show.",
+   "content": "From the opening duet between The Weeknd and Michael McDonald, to Lady Gaga's role in The Witcher 4 , and the final reveal of Ace Attorney: Next Chapter , the 2026 edition of The Game Awards was full of surprises. And those surprises are still coming. According to the organizers of the event, the Dec. 10 show shattered previous viewership records with an astonishing 205 million global livestreams of the full broadcast. That's an increase of 20% over 2025's show.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/goty-lorne-balfe-orchestra-1.JPG",
+   "ts": 1797528331.2297916,
+   "msg": 1912
+  },
+  "49933a666e9b": {
+   "url": "https://www.polygon.com/clutch-maverick-games-interview/",
+   "source": "Polygon",
+   "title": "Clutch’s Developers Want to Do Something Forza Horizon ‘Never’ Could",
+   "summary": "Clutch's art director told Polygon how Maverick Games is looking to shake up a homogenized racing genre with its debut game.",
+   "content": "“When she joined, she didn’t have a driver’s license,” Penrose told Polygon. “She now does have a driver’s license, and she’s also eyeing up her first JDM sports car! She’s a complete convert now. When you’re around other people that are as enthusiastic about that world as we are, it’s super contagious.”",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/clutch-red-car.png",
+   "ts": 1797528337.7275856,
+   "msg": 1913
   }
  },
- "updated_at": "2026-12-17T16:54:33Z"
+ "updated_at": "2026-12-17T17:29:33Z"
 }
