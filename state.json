@@ -1,13 +1,6 @@
 {
  "telegram_offset": 990434171,
  "seen": {
-  "90a064ed4153": 1796325637.3030472,
-  "90e2e725e8fd": 1796325637.3030472,
-  "866502b570dc": 1796325637.3030472,
-  "c9c25751e642": 1796325637.3030472,
-  "b0bbb2d8c980": 1796325637.3030472,
-  "99604fabab9f": 1796325637.3030472,
-  "e16ae0246568": 1796325637.3030472,
   "3c7a569b8386": 1796325913.3003979,
   "ad4a2ccc3552": 1796325915.0252,
   "6744c0261ed4": 1796325916.751912,
@@ -2245,7 +2238,16 @@
   "7db6cda8f1e1": 1797532161.0786898,
   "128804874215": 1797532162.8861778,
   "442aeda20012": 1797532164.525086,
-  "70872ca350fa": 1797532166.095195
+  "70872ca350fa": 1797532166.095195,
+  "368bf07dec98": 1797535019.8432767,
+  "adb7446601c8": 1797535019.8432767,
+  "4911cd0f2dbe": 1797535019.8432767,
+  "9ce1abcd9d46": 1797535143.973573,
+  "e9d82e613aef": 1797535145.8521676,
+  "60af717c6920": 1797535145.8522477,
+  "356c92abe5eb": 1797535147.4943519,
+  "82756cd0e75c": 1797535147.4944649,
+  "5e2b180d7d7f": 1797535147.494481
  },
  "sent": [
   {
@@ -10203,29 +10205,27 @@
    "game": "Noita",
    "event": "noita 7 year puzzle solved using ai",
    "msg": 1922
+  },
+  {
+   "id": "9ce1abcd9d46",
+   "ts": 1797535144.652073,
+   "source": "Insider Gaming",
+   "title": "Until Dawn 2 Out of Development, Getting Ready for Physical Release",
+   "game": "Until Dawn 2",
+   "event": "until dawn 2 goes gold",
+   "msg": 1923
+  },
+  {
+   "id": "60af717c6920",
+   "ts": 1797535146.29424,
+   "source": "GamesRadar",
+   "title": "In the age of AI, Sony CEO knows \"people are drawn to the stories of the artists themselves\"",
+   "game": "",
+   "event": "sony ceo on ai and creators",
+   "msg": 1924
   }
  ],
  "pending": {
-  "53bbb1813a19": {
-   "url": "https://www.polygon.com/marvels-wolverine-playstation-ending-sequel-potential-liam-mcintyre/",
-   "source": "Polygon",
-   "title": "Wolverine’s Ending Was Filmed Multiple Ways, Leaving Narrative Room for a Sequel",
-   "summary": "Marvel’s Wolverine actor reveals the ending was shot multiple ways to leave the door open for a potential sequel should PlayStation want it",
-   "content": "There is a moment at the very end of Marvel's Wolverine where the game's titular hero shares one last tender farewell with Jean Grey before choosing to go off on his own once again in search of his past. It's a melancholy note as the credits roll, leaving players with one last question to mull over while waiting for PlayStation and Insomniac to announce a sequel. The ambiguity of the game's ending is intentional: Liam McIntyre (Wolverine himself) revealed that the scene was filmed in several ways, leaving players unsure whether Logan was lying to Jean — or to them — in the game's final minutes. That's exactly how the door is being kept open for Logan's story to continue.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/07/wolvtop.JPG",
-   "ts": 1797093714.1957407,
-   "msg": 1575
-  },
-  "aa5fc1e3e824": {
-   "url": "https://insider-gaming.com/navi-furia-pgl-singapore-major-grand-final/",
-   "source": "Insider Gaming",
-   "title": "NAVI and FURIA to Contest PGL Singapore Major Grand Final",
-   "summary": "NAVI and FURIA will be the teams contesting the Grand Final of the PGL Singapore Counter-Strike 2 Major 2026. The post NAVI and FURIA to Contest PGL Singapore Major Grand Final appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1797097549.1324418,
-   "msg": 1576
-  },
   "ab70efba6fcd": {
    "url": "https://www.pcgamer.com/gaming-industry/house-house-pulls-untitled-goose-game-from-xbox-store-donates-revenue-to-bds-movement/",
    "source": "PC Gamer",
@@ -13205,7 +13205,27 @@
    "image": "https://cdn.mos.cms.futurecdn.net/hdSiuYBDAzk6Bo3VDpxYLD-1920-80.jpg",
    "ts": 1797532166.6248496,
    "msg": 1922
+  },
+  "9ce1abcd9d46": {
+   "url": "https://insider-gaming.com/until-dawn-2-out-of-development-getting-ready-for-physical-release/",
+   "source": "Insider Gaming",
+   "title": "Until Dawn 2 Out of Development, Getting Ready for Physical Release",
+   "summary": "Until Dawn 2 has officially gone gold and is getting ready for the physical release as the January 28 release date gets closer. The post Until Dawn 2 Out of Development, Getting Ready for Physical Release appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1797535144.6520803,
+   "msg": 1923
+  },
+  "60af717c6920": {
+   "url": "https://www.gamesradar.com/games/sony-ceo-knows-its-easy-to-believe-ai-will-disrupt-the-content-industry-but-people-are-drawn-to-the-stories-of-the-artists-themselves/",
+   "source": "GamesRadar",
+   "title": "In the age of AI, Sony CEO knows \"people are drawn to the stories of the artists themselves\"",
+   "summary": "\"I think that's very encouraging for people who create content\"",
+   "content": "null Where some media CEOs seem to believe that generative AI is a magic wand that can conjure free content that generates infinite money, Sony CEO Hiroki Totoki is more cautious in his estimation of the technology. While he's interested in AI's potential to streamline the creative process, he knows that gamers, filmgoers, and music listeners are already drowning in media and eager to see the human touch. \"There's no doubt that AI is a transformative technology,\" Totoki says in an interview with financial group Mizuho Securities. \"Many songwriters, artists and entertainment production teams are already using AI to create content more efficiently and creatively. But whether everything made with AI catches on or becomes popular is a different question altogether. People won't love the content unless it has something special.\" Content made by AI \"tends to become similar and lose what makes it distinctive,\" Totoki argues. \"Take a step back and there's already more than enough content. There's an enormous amount of music, games, films and shows out there. Out of all of that, our content has to be chosen. In order for it to be chosen, there has to be something special.\" Totoki says that \"we need to understand where that value comes from, then ask whether AI can help us create it more efficiently or give people room to be creative.\" Note that he's asking \" whether AI can help,\" and not \" how AI can help.\" He's not starting with the assumption that AI is absolutely helpful in creative fields – only that it might be. Look, I'm grasping at optimism here, but that's at least a more nuanced take than you see from a lot of CEOs of creative companies. \"It's easy to follow the logic that AI will disrupt the content industry,\" Totoki says. \"But for now, that strikes me as a little too simplistic. Take the Music business. Catalog recordings have continued to account for a growing share of total streaming. The music itself is certainly a factor, but it is also because of the stories behind them. People are drawn to the stories of the artists themselves. I think that's very encouraging for people who create content.\" Sony is a multimedia and technology company that reaches across a wide array of fields. Its gaming division has certainly acted more bullish on AI this year, with Sony Interactive Entertainment president and CEO Hideaki Nishino calling AI an \"important foundational technology supporting our strategy.\" The exact degree to which AI is affecting PlayStation's game creation is essentially invisible to us as players, but Totoki's comments suggest that the company is, at least, being cautious about deploying it in creative fields. Don't take that to mean Sony won't deploy generative AI anywhere if it feels there's some financial benefit, of course. \"We've been talking about music,\" Totoki says, \"but with AI, I think parts of the content production process could start to look similar, whether in music, film or games. That could let us create different kinds of content from a single IP and expand its touchpoints with audiences in various ways, more efficiently and at a lower cost. I think that could be a major benefit of using AI.\" AI matching GTA 6 is a question of when, not if, Tim Sweeney says as fellow Epic Games exec sparks controversy: \"A few weeks or a few months?\"",
+   "image": "https://cdn.mos.cms.futurecdn.net/Ew9bQTUUihnM5rx7nh6UHD-1920-80.jpg",
+   "ts": 1797535146.2942457,
+   "msg": 1924
   }
  },
- "updated_at": "2026-12-17T18:33:22Z"
+ "updated_at": "2026-12-17T19:23:02Z"
 }
