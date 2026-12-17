@@ -1,14 +1,6 @@
 {
  "telegram_offset": 990434169,
  "seen": {
-  "d6d49df58d65": 1796267470.290637,
-  "ba9b9d379e98": 1796267529.9569972,
-  "77884f130cbf": 1796267531.5144482,
-  "571bf84c3e44": 1796267533.121223,
-  "f87a6fbb8d03": 1796267534.6674502,
-  "361ad7de3ba7": 1796267536.1914861,
-  "f1960f423d09": 1796267538.4811459,
-  "7d77beb0e8aa": 1796267540.0724506,
   "31f61c1a766c": 1796276049.1812189,
   "d2118b8f1b2a": 1796293963.120129,
   "2ed76e8281fa": 1796294097.5450597,
@@ -2173,72 +2165,11 @@
   "f7cee3dc44ee": 1797471518.9570246,
   "b455c01972c3": 1797471562.1304064,
   "75abe94ec633": 1797471563.7890744,
-  "05da64834069": 1797474172.1209126
+  "05da64834069": 1797474172.1209126,
+  "ab06721e1e76": 1797477071.1419532,
+  "d6fa9044d911": 1797477071.141987
  },
  "sent": [
-  {
-   "id": "ba9b9d379e98",
-   "ts": 1796267530.314326,
-   "source": "IGN",
-   "title": "‘It Felt Like a Gut Punch’ — Former id Software Devs Say Devastating Xbox Layoffs Were Completely Unexpected Due to Team’s Small Size",
-   "game": "",
-   "event": "former id software devs comment on xbox layoffs",
-   "msg": 909
-  },
-  {
-   "id": "77884f130cbf",
-   "ts": 1796267531.921082,
-   "source": "IGN",
-   "title": "Rockstar Games Considered a Third Protagonist for GTA 6, and Fans Have Apparently Discovered References to It",
-   "game": "Grand Theft Auto VI",
-   "event": "rockstar considered third protagonist for gta 6",
-   "msg": 910
-  },
-  {
-   "id": "571bf84c3e44",
-   "ts": 1796267533.467331,
-   "source": "VGC",
-   "title": "GTA 6 Janjak’s Garage safe code: How to find and open the safe",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 janjaks garage safe code guide",
-   "msg": 911
-  },
-  {
-   "id": "f87a6fbb8d03",
-   "ts": 1796267534.9913669,
-   "source": "VGC",
-   "title": "GTA 6 Nova Auto Junkyard safe code: How to find and open the safe",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 nova auto junkyard safe code guide",
-   "msg": 912
-  },
-  {
-   "id": "361ad7de3ba7",
-   "ts": 1796267537.28104,
-   "source": "Polygon",
-   "title": "PowerWash Simulator 2 Deserves a Place in the Cozy Gaming Hall of Fame",
-   "game": "PowerWash Simulator 2",
-   "event": "powerwash simulator 2 cozy gaming feature review",
-   "msg": 913
-  },
-  {
-   "id": "f1960f423d09",
-   "ts": 1796267538.8723354,
-   "source": "Gematsu",
-   "title": "Funghi Days launches April 22, 2027 for Switch 2",
-   "game": "Funghi Days",
-   "event": "funghi days release date announced switch 2",
-   "msg": 914
-  },
-  {
-   "id": "7d77beb0e8aa",
-   "ts": 1796267540.4027789,
-   "source": "Gematsu",
-   "title": "Kuro Games announces multiplayer action game Burn Nor Blaze",
-   "game": "Burn Nor Blaze",
-   "event": "kuro games announces burn nor blaze",
-   "msg": 915
-  },
   {
    "id": "31f61c1a766c",
    "ts": 1796276049.7241492,
@@ -12973,5 +12904,5 @@
    "msg": 1864
   }
  },
- "updated_at": "2026-12-17T02:26:47Z"
+ "updated_at": "2026-12-17T03:15:05Z"
 }
