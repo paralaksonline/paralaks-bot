@@ -2169,7 +2169,10 @@
   "7a51dbfd172a": 1797468111.233438,
   "ce9853e52b47": 1797468111.2334454,
   "ecb8041d1c11": 1797468111.2334495,
-  "4ff40cb9266d": 1797468111.2334526
+  "4ff40cb9266d": 1797468111.2334526,
+  "f7cee3dc44ee": 1797471518.9570246,
+  "b455c01972c3": 1797471562.1304064,
+  "75abe94ec633": 1797471563.7890744
  },
  "sent": [
   {
@@ -9956,19 +9959,18 @@
    "game": "Halo",
    "event": "cj cowan returns to help shape next halo game",
    "msg": 1863
+  },
+  {
+   "id": "b455c01972c3",
+   "ts": 1797471562.5889382,
+   "source": "GamesRadar",
+   "title": "CD Projekt Red \"would have had to rewrite\" The Witcher 4's Aurelia if Lady Gaga didn't accept",
+   "game": "The Witcher 4",
+   "event": "cd projekt red lady gaga aurelia witcher 4",
+   "msg": 1864
   }
  ],
  "pending": {
-  "6546376f341f": {
-   "url": "https://www.polygon.com/critical-role-video-game-update-adhoc-studio-dispatch/",
-   "source": "Polygon",
-   "title": "Critical Role’s Long-Awaited Video Game Is More Than a Dream: ‘We’re Deep in the Laboratory'",
-   "summary": "Critical Role and Dispatch developer AdHoc Studios’ Exandria video game is still in development and will share updates soon",
-   "content": "The last we heard about Critical Role's first video game was in 2025, when the project was first announced. About a year and a half later, we finally have an exciting update on the project. While it isn't a trailer or release window, the news does assure fans that the project is still alive, and they may not need to wait long for more concrete updates.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/06/vxma_s4_fg_00031723_still039.jpg",
-   "ts": 1797014577.6296518,
-   "msg": 1523
-  },
   "d94ce7dda326": {
    "url": "https://www.pcgamer.com/games/rpg/exodus-might-not-be-the-mass-effect-successor-im-looking-for/",
    "source": "PC Gamer",
@@ -12958,7 +12960,17 @@
    "image": "https://cdn.mos.cms.futurecdn.net/SLGMFExnW498xQC6pKYE6L-1920-80.jpg",
    "ts": 1797461798.87178,
    "msg": 1863
+  },
+  "b455c01972c3": {
+   "url": "https://www.gamesradar.com/games/the-witcher/cd-projekt-red-would-have-had-to-rewrite-the-witcher-4s-aurelia-vanderhoff-if-lady-gaga-didnt-accept-because-the-villain-was-designed-around-her-persona/",
+   "source": "GamesRadar",
+   "title": "CD Projekt Red \"would have had to rewrite\" The Witcher 4's Aurelia if Lady Gaga didn't accept",
+   "summary": "\"Lady Gaga is an extremely talented person, and she's even more picky\"",
+   "content": "null One of the biggest highlights, surprisingly, of The Witcher 4's new trailer from The Game Awards 2026 was the reveal of none other than Lady Gaga as one of the RPG sequel's central antagonists, Aurelia Vanderhoff. Right from the jump, the casting made perfect sense. Lady Gaga is a talented and acclaimed actor outside of her chart-topping career in music, and Aurelia's duality as a sophisticated, intelligent maneater is the perfect match for the artist behind the iconic pop album The Fame Monster. Talking to Game Informer , The Witcher 4 game director Sebastian Kalemba says Lady Gaga's persona was so influential to the conception of Aurelia that the character would've had to have been re-written if the singer turned down the role. \"Lady Gaga is an extremely talented person, and she's even more picky, so we were designing the character in a way that fits her presence and the way she senses the world and shapes the world around her,\" says Kalemba. \"It was an extremely crafted character. Like, we would have had to rewrite it if Lady Gaga hadn't accepted.\" Not a whole lot is known about Aurelia at this point, but CDPR has confirmed that she's an original character being introduced in The Witcher 4, never before seen or mentioned in previous games, comics, or books. As the Nilfgaardian governor of Cintra, she's a major foil to new protagonist Ciri and presumably is one of the main bad guys of the game. What can I say? She's got quite the poker face. The Witcher 4 devs say Geralt's story isn't done, but \"his role is changing\" as Ciri takes over",
+   "image": "https://cdn.mos.cms.futurecdn.net/b8nyaGhHxxyrYLuenzgzej-1920-80.jpg",
+   "ts": 1797471562.5889487,
+   "msg": 1864
   }
  },
- "updated_at": "2026-12-17T00:45:46Z"
+ "updated_at": "2026-12-17T01:43:18Z"
 }
