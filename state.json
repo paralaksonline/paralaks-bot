@@ -2199,7 +2199,23 @@
   "541b4f8fe85a": 1797515446.0190148,
   "eaebd98a445c": 1797515446.0190241,
   "6bf45c962188": 1797515448.6129804,
-  "10051c48bfdd": 1797515448.6130795
+  "10051c48bfdd": 1797515448.6130795,
+  "238ec155cba5": 1797517956.4671762,
+  "cc5441c56daa": 1797517996.9046564,
+  "8bc7bc0d4503": 1797517996.9046926,
+  "8ef5dbbdb6ec": 1797517998.754462,
+  "18083020ba2f": 1797517998.7545412,
+  "cead66bfdca5": 1797517998.7545493,
+  "2c9025bcbfd4": 1797518000.5826375,
+  "410881fda08d": 1797518003.4926984,
+  "d7b2c6722c5f": 1797518003.492777,
+  "1f6585f3b617": 1797518078.0601063,
+  "4441b2694cc2": 1797518078.0601416,
+  "8a547e7ef4a9": 1797518078.060152,
+  "cdad6681a0d4": 1797518078.0601597,
+  "f2257cb86cbb": 1797518079.8174136,
+  "1bdcadfb612f": 1797518081.5774198,
+  "ed6baba1e00a": 1797518081.5775263
  },
  "sent": [
   {
@@ -10004,69 +10020,63 @@
    "game": "Overwatch 2",
    "event": "overwatch ranked 6v6 mode popularity stats",
    "msg": 1889
+  },
+  {
+   "id": "8bc7bc0d4503",
+   "ts": 1797517997.5543344,
+   "source": "IGN",
+   "title": "Tabletop Simulator Just Went From 'Very Positive' To 'Overwhelmingly Negative' Steam Reviews — Here's Why",
+   "game": "Tabletop Simulator",
+   "event": "tabletop simulator ai controversy steam review bomb",
+   "msg": 1890
+  },
+  {
+   "id": "cead66bfdca5",
+   "ts": 1797517999.3824873,
+   "source": "Gematsu",
+   "title": "Toxic Crusaders launches April 1, 2027",
+   "game": "Toxic Crusaders",
+   "event": "toxic crusaders release date announced",
+   "msg": 1891
+  },
+  {
+   "id": "2c9025bcbfd4",
+   "ts": 1797518002.292563,
+   "source": "Eurogamer",
+   "title": "Surprising no one, GTA 6 had the biggest video game launch in US history - and it lifted up every other segment of the industry along with it, too",
+   "game": "Grand Theft Auto VI",
+   "event": "gta 6 biggest US launch in history",
+   "msg": 1892
+  },
+  {
+   "id": "d7b2c6722c5f",
+   "ts": 1797518004.137876,
+   "source": "Gematsu",
+   "title": "Disgaea 7: Vows of the Virtueless DLC ‘Even More Bonus Stories’ and Ultimate Edition announced",
+   "game": "Disgaea 7: Vows of the Virtueless",
+   "event": "disgaea 7 ultimate edition and dlc announced",
+   "msg": 1893
+  },
+  {
+   "id": "cdad6681a0d4",
+   "ts": 1797518078.6172469,
+   "source": "Gematsu",
+   "title": "Bloodstained: The Scarlet Engagement ‘ArtPlay Presents Episode 1: Story and Characters’ video",
+   "game": "Bloodstained: The Scarlet Engagement",
+   "event": "bloodstained the scarlet engagement story video",
+   "msg": 1894
+  },
+  {
+   "id": "f2257cb86cbb",
+   "ts": 1797518080.377268,
+   "source": "Gematsu",
+   "title": "STRANGER THAN HEAVEN ‘Prologue Demo’ now available for PS5, Xbox Series",
+   "game": "STRANGER THAN HEAVEN",
+   "event": "stranger than heaven prologue demo released",
+   "msg": 1895
   }
  ],
  "pending": {
-  "0b66b75fe4b2": {
-   "url": "https://insider-gaming.com/vejrgang-deducted-all-points-in-fc-pro-open-27-group-stages/",
-   "source": "Insider Gaming",
-   "title": "Vejrgang Deducted All Points in FC Pro Open 27 Group Stages",
-   "summary": "EA Sports has deducted all of Vejrgang's points from the first round of the FC Pro Open Group Stages for violating official rules The post Vejrgang Deducted All Points in FC Pro Open 27 Group Stages appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1797023635.912904,
-   "msg": 1542
-  },
-  "5d11c9ea7df6": {
-   "url": "https://www.ign.com/articles/spyro-a-realm-beyond-where-to-buy",
-   "source": "IGN",
-   "title": "Spyro: A Realm Beyond - Here’s What Comes in Each Edition",
-   "summary": "",
-   "content": "Spyro: A Realm Beyond is set to release on PS5, Switch 2, Xbox Series X|S, and PC on April 2 . It’s a 3D platformer made by developer Toys for Bob, which also made Crash Bandicoot 4 and the Spyro Reignited Trilogy. It’s the first original Spyro game in nearly 20 years. It’s available to preorder now in various editions ( see it at Amazon ). Let’s get into the details to see what comes in each version. Spyro: A Realm Beyond (Standard Edition) PS5 Amazon | Best Buy | GameStop | Target | PS Store (digital) Switch 2 Amazon | Best Buy | GameStop | Target | eShop (digital) Xbox Amazon | Best Buy | GameStop | Target | Xbox Store (digital) PC Steam If all you want is the game, the standard edition is the one for you. Preorder on your platform of choice. Spyro: A Realm Beyond - Digital Deluxe Edition Get it for PS5 - $69.99 Get it for Switch 2 - $69.99 Get it for Xbox - $69.99 Get it for PC (Steam) - $69.99 The digital deluxe edition costs $10 more than the standard edition. It comes with the game, plus the following digital extras: 3 days early access (starting March 30) 10 skins for Spyro (Dark Spyro, Cobbled, Dream Weaver, Prism, Gunnar, Smoldering Dude, Lucas, The Classic, Ornate and Jarvis) Spyro: Realms and Reignited Bundle Get it for PS5 - $79.99 Get it for Xbox - $79.99 Get it for PC - $79.99 If you don't own the Reignited trilogy, which contains remasters of the original Spyro trilogy, you can get it bundled with the deluxe edition of the new game for $79.99. Note that, because the trilogy is not available on Switch 2, this bundle is also not available on that particular platform. Preorder Bonus Preorder any version of Spyro: A Realm Beyond by April 2, and you’ll get the following in-game extra: Chonky Spyro Skin What Is Spyro: A Realm Beyond? Spyro: A Realm Beyond is the first original Spyro game since 2008’s Spryo: Dawn of the Dragon. It’s a colorful platformer that kicks off when Spyro gets stranded far from home in the enchanted land of Emestria just as “an ancient darkness” returns to the land “to drain the world of its magic.” Once again, you control the titular purple dragon, running and flying through big, open environments, collecting gems, navigating obstacles, and fighting the invading enemies. It looks like a really fun platformer, the kind we don’t get many of anymore. I for one am looking forward to it. More Preorder Guides",
-   "image": "https://assets-prd.ignimgs.com/2026/12/11/untitled-design-1797016934400.png",
-   "ts": 1797027897.8000574,
-   "msg": 1543
-  },
-  "853b965b3880": {
-   "url": "https://www.ign.com/articles/this-awesome-duskbloods-themed-switch-2-is-now-available-to-preorder",
-   "source": "IGN",
-   "title": "This Awesome Duskbloods-Themed Switch 2 Is Now Available to Preorder",
-   "summary": "",
-   "content": "FromSoft’s upcoming Switch 2-exclusive game The Duskbloods is out on March 18, and releasing right alongside is Nintendo Switch 2 - The Duskbloods Limited Edition. This is a stylish black-and-red variant of the Nintendo Switch 2 hardware, all decked out in Duskbloods imagery. It’s glorious, and it’s available to preorder now for $519.99 at Best Buy and the Nintendo Store . Nintendo Switch 2: The Duskbloods Limited Edition Get it at Best Buy - $519.99 Get it at Nintendo Store - $519.99 Before we dive in, I want to state right here in bold letters: the game does NOT come with the console . If you’re interested in actually playing The Duskbloods on your limited-edition Switch 2 hardware, you’ll need to buy the game separately. Thankfully, here’s everything you need to know to preorder The Duskbloods , including what comes in each edition, where it’s available, how much it costs, and much more. Now back to this limited-edition Switch 2. This Duskbloody take (if I may) on the Switch 2 hardware is black and maroon, and all kinds of moody. The dock is black, just like the standard one, but the front of it has a dark red wheel pattern, and the back has a bloody moon design, both inspired by the game. The back of the Switch 2 itself (the back side of the screen) is also etched in red imagery. Finally, the Joy-Cons 2 that come with the console are blood-red and look pretty great if you ask me. I haven’t played the game myself (I missed the beta), but the red-and-black hardware looks really sharp. Let’s hope the game lives up to the stylish design. Other than the designs on the hardware, this is a standard Switch 2 console and can play any games the non-Duskbloody version can. These limited-edition consoles tend to sell out pretty quickly, so I’d lock in a preorder if I wanted one. I’ll keep updating this page as the console rolls out at other retailers, so check back if they’re already sold out when you read this.",
-   "image": "https://assets-prd.ignimgs.com/2026/12/11/switch-2-duskbloods-limited-edition-preorder-1797021326563.jpeg",
-   "ts": 1797027899.3327022,
-   "msg": 1544
-  },
-  "7e8f617d8732": {
-   "url": "https://www.gamesradar.com/games/survival/state-of-decay-3-head-says-surviving-xbox-departure-was-like-catching-falling-knives-every-day/",
-   "source": "GamesRadar",
-   "title": "State of Decay 3 head says surviving Xbox departure was \"like catching falling knives every day\"",
-   "summary": "Undead Labs had a rougher summer than most, but lives to tell the tale",
-   "content": "null It’s no small miracle that Undead Labs and State of Decay 3 are still standing. After a drastic shift in leadership at Xbox earlier this year, the studio and upcoming zombie survival game were among the first on the chopping block as Microsoft cut its losses and many of its teams. Philip Holt, who serves as studio head at Undead Labs, spoke to Knowledge , an industry newsletter from our friends at Edge, about the transition away from Xbox and, predictably, it sounds like things were a little touch and go for a while. \"So much of the summer was spent just trying to ensure that we survived,\" Holt says. \"At one point I told somebody it was like catching falling knives every day.\" Eventually the team did make it, becoming a worker-owned independent studio in a managed buyout and securing the future of State of Decay 3 through a publishing agreement with Secret Mode, which just secured a win at The Game Awards with Star Wars: Galactic Racer. Until then though, Holt says a bit of bullishness went a long way, admitting, \"I had a sort of naive optimism that no matter what, there was going to be a good outcome...I think that helped as we navigated each of the steps, because it was like trying to find a pathway through a forest.\" Unfortunately, the team did not come out unscathed, weathering layoffs as many other teams leaving the Microsoft umbrella similarly experienced. Now that the studio's survived the immediate fallout of Xbox's departure and had the ability to reset, it's heads down on State of Decay 3, which will now be launching into PC early access in 2027 before eventually coming to multiple platforms. This marks a pretty massive shift from before, where it was expected that State of Decay 3 would launch day one on Xbox Game Pass whenever it was finished. Now, thankfully it sounds like the days of catching knives are behind the studio, which can devote itself to making State of Decay 3 alongside its community in the months and years to come. These are the 10 best survival games to play right now",
-   "image": "https://cdn.mos.cms.futurecdn.net/7jEQKJCKcfQLgrom3hQjX3-1920-80.jpg",
-   "ts": 1797027900.8601227,
-   "msg": 1545
-  },
-  "5957ceff0215": {
-   "url": "https://www.ign.com/articles/path-of-exile-2-review",
-   "source": "IGN",
-   "title": "Path of Exile 2 Review So Far",
-   "summary": "The 1.0 version of this deep ARPG already feels like it's fulfilled a whole lot of its potential.",
-   "content": "When Path of Exile 2’s Early Access debut first devoured my life in 2024, even though it only had half of its story, incomplete skill trees, and an endgame that needed fleshing out, it quickly became one of my favorite ARPGs. Now, at its 1.0 launch two years later, it’s downright impressive just how much this incredibly dense adventure has grown. The new acts revisit familiar Path of Exile regions in interesting ways, the new character classes and ascendancy subclasses offer a dozen different and compelling ways to play, and the absurdly cool seasonal content that has us storming castles and waging war against our fellow nerds. I’m only just starting fresh with a new 1.0 character alongside everyone else today, but I’ve also put around 10 hours into this final version at various preview events leading up to launch, and everything I’ve seen so far has already made me feel like this might just be one of the best ARPGs of all time. To be crystal clear, I wasn’t given advance access to grind through the story and endgame ahead of the 1.0 release. For a game this sprawling and deep, that means you should probably take these early impressions with a grain of salt – I’ve gone hands on with some of the big highlights of this update already, but it’s going to take dozens (and probably hundreds) of hours before I can see the full shape of them clearly. That said, given the hundreds of hours I’ve already sunk into various iterations of PoE2 over the years, it’s also not a stretch for me to draw at least some conclusions based on what I have played so far. For starters, the new Shadow and Duelist classes are both incredibly unique and fresh, more than enough of a reason to play through the campaign yet again to try them out. The Shadow’s surprisingly cohesive stealth playstyle that has you diving into darkness, laying down a bunch of traps, then setting them all off once you jump in for the kill is a high risk/high reward loop that I absolutely love (even if I’ve only succeeded at fumbling my way through it so far). Meanwhile, the Duelist, who parries enemy attacks like he’s straight out of Phantom Blade Zero then unleashes his fury upon staggered enemies, brings a really satisfying dynamic that I didn’t know I wanted in my ARPG. Combined with the already impressive number of classes to choose from, PoE2 is without question the most diverse game in the genre, making it insanely replayable. I want to take the time to do this review right and give Path of Exile 2 the attention it deserves. The 1.0 version has also properly completed the campaign now, and from what I’ve played of its later chapters, I’m pretty impressed by how much it has leveled up the number of optional objectives to take on, puzzles to solve, and just the general vibe of the areas you blast your way through. For any fans of the first Path of Exile, you’ll probably be pleased to hear that Act 5 has us returning to Oriath to battle our way through its gladiatorial colosseum and loot its creepy, ancient Rome-inspired halls. It remains to be seen if it will nail the overarching story (and as one of the rare few who cares about story in my ARPGs, I’ve got my fingers crossed), but at the very least developer Grinding Gear Games has proved to me that it really improved its level design skills in the years since PoE2 entered early access. I’m nowhere near ready to speak definitively about this massive game, and frankly, I don’t suspect I’ll be able to do so anytime soon. I want to take the time to do this review right and give Path of Exile 2 the attention it deserves, so expect regular updates here as I make my way through the story, endgame, and seasonal content over the course of what will surely be weeks of unhealthy (but blissful) marathons. I don’t plan to put a score on this game until I feel I’ve played and experienced as much as I possibly can – in the meantime, I’m happy to report that I’ve never felt better about Path of Exile 2’s future than I do today, and I look for",
-   "image": "https://assets-prd.ignimgs.com/2026/12/11/path-of-exile-2-review-blogroll-1797023942382.jpg",
-   "ts": 1797031943.4184213,
-   "msg": 1546
-  },
-  "f69531cf0167": {
-   "url": "https://www.gamesradar.com/games/diablo/blizzard-argued-constantly-over-diablo-3s-skill-system-says-former-lead-and-half-the-team-just-wanted-to-do-it-like-diablo-2/",
-   "source": "GamesRadar",
-   "title": "Blizzard \"argued constantly\" over Diablo 3's skill system, says ex-lead: \"Just do it like Diablo 2\"",
-   "summary": "\"Both sides had a point\"",
-   "content": "null After the universally loved and genre-defining releases that were Diablo 1 and 2, Blizzard stepped in it a bit with Diablo 3, which was a near-constant well of controversy in the 11 years it spent as the series' mainline offering before Diablo 4. And while things like the real-money auction house, always-online requirement, and brighter visual stylings sparked the loudest backlash, the ARPG's skill system is one its most fiercely debated elements. Diablo 3's skill system marked a big departure from the first two games by tossing out manual skill-point assigning and permanent skills altogether in favor of swappable skills and skill runes that change the way abilities work. However, according to former Diablo design director Wyatt Cheng, Diablo 3's skill system very nearly looked just like Diablo 2's. \"On Diablo 3 we argued constantly about how our skill system should work,\" Cheng says in an Instagram reel . \"Should skill runes be items? Are there skill points? Should skill choices be permanent? When can I swap skills? Half the team argued that permanent choices felt meaningful, and it was a good reason to roll an alt. \"'Just do it like Diablo 2' they'd say. The other half of the team wanted to try a skill out before committing. They felt permanent choices just sent them to website guides and said playing with all of the cool skills as you level up was part of the fun. Both sides had a point,\" says Cheng. I definitely don't envy anyone having to make these kinds of decisions on any big game project, but specifically one that has a community as passionate and vocal as Diablo's. I'm something of a traditionalist and find myself returning to the first two games more often than Diablo 3 or 4 these days, and thus would've preferred a more permanent skill system like Diablo 2, but I can definitely understand why other ARPG players would bristle at the thought. \"Both sides had a point,\" is how Cheng puts it. \"A common trap in game dev is to lock horns and just see who tires out first. How do you move forward?\" In the Diablo 3 team's case, they fell back on the Thomas-Kilman conflict resolution model, which in so many words champions collaboration. Because skill systems are \"foundational\" to ARGPs, Cheng says it was crucial for everyone to assert their point of view and to cooperate on a solution. (Image credit: Blizzard) A few options were considered during development, including a \"try before you buy\" model that would've given players a trial period before locking in skills, but that \"still left players with a feeling of regret\" during testing. They also toyed with a limited respec option and even added respec to Diablo 2 in a 2010 update \"so we could see how it affected the game.\" There was also an in-development skill system that would've allowed you to swap skills freely, but only in town. That option \"felt like too much friction during the single-player campaign,\" Cheng says. Instead, what Cheng calls a \"permissive ruleset\" is what shipped, but even that \"introduced a problem. Is the most min-max way of playing the game to swap skills between encounters?\" Probably not, so Blizzard launched Diablo 3 with an endgame buff called Nephalem Valor that gave you stat bonuses that would wipe if you swapped skills. \"Honestly, that was kind of a trainwreck. My bad,\" Cheng says, adding that the buff felt \"more like a burden than a blessing,\" so it was eventually patched out before Reaper of Souls launched in 2014. From that point on, skills could still be swapped at will, \"but your final build is intertwined tightly with your equipped items, so there's enough friction that you don't swap skills during combat,\" Cheng says. Seeing as how Diablo 4's skill system is fundamentally much closer to Diablo 3's than it is a return to Diablo 2's way of doing things, offering plenty of options to modify skills and respec trees, it seems Blizzard was generally satisfied with where they landed in Diablo 3. Frankly, there's enough freedom in Diablo 4 t",
-   "image": "https://cdn.mos.cms.futurecdn.net/NJz4XPFFiXJH79vd8HgF9k-1920-80.jpg",
-   "ts": 1797031945.1711755,
-   "msg": 1547
-  },
   "3902128b2675": {
    "url": "https://store.steampowered.com/news/298873/",
    "source": "Steam",
@@ -13006,7 +13016,67 @@
    "image": "https://cdn.mos.cms.futurecdn.net/i27PyGR5WU687a7sDyMJq5-1920-80.jpg",
    "ts": 1797515448.9758372,
    "msg": 1889
+  },
+  "8bc7bc0d4503": {
+   "url": "https://www.ign.com/articles/tabletop-simulator-controversy-review-bombing-ai-allegations",
+   "source": "IGN",
+   "title": "Tabletop Simulator Just Went From 'Very Positive' To 'Overwhelmingly Negative' Steam Reviews — Here's Why",
+   "summary": "Tabletop Simulator is the latest game to be accused of using AI, and has been review bombed into 'overwhelmingly negative' reviews on Steam.",
+   "content": "Tabletop Simulator has been around for over a decade, letting players create and share their own board games, and then play them together in an interactive virtual world. It's amassed a dedicated following over the years and an active modding scene. Then, earlier this week, developer Berserk Games dropped the huge version 2.0 update to all players. As with any update, this broke mods and other fan creations, with the player base complaining that they couldn't access their favourite games within Tabletop Simulator. Version 2.0 is essentially a complete overhaul, with a new UI, game editing tools, and improved multiplayer. As with any major change to a long-running game, it was immediately met with detractors. But if that's where the story ended, then it would just be a matter of the devs waiting it out until everyone was on board with the changes. That is not the case here. The Tabletop Simulator community dislikes the update so much that they have review-bombed it on Steam, sending it from 'Very Positive' to 'Overwhelmingly Negative' recent reviews. Many of the negative reviews now accuse Tabletop Simulator of being \"AI slop,\" as they suspect that AI was used in the creation of the version 2.0 update. \"Weird to pivot to vibecoding slop after more than 10 years of a successful, community/artist driven game,\" reads one recent user review. \"Guess just break a stable running game with AI slop... That's a way to say F U to the community who created such amazing mods,\" said another. But where have these AI allegations come from, and is there any merit to them? It's hard to say. A lot of the allegations are based around the look of some art assets and the new UI, with many arguing that they look AI-generated. Others point to issues they are experiencing with the new update as proof that AI was used in the code. The developers have partially responded to this, denying that the art assets were made with AI. \"Tabletop Simulator has zero AI assets in the game or outside of it,\" reads a note on the game's Steam page. \"That's why you won't see an AI disclosure on our Steam store page. Everything you see, touch, and play with was made by talented human hands.\" However, fans believe that the wording here is intentional. Rather than using AI assets, they believe that AI assistance was used in the code for the new update. More specifically, they claim that the new UI is AI-made. The evidence being pointed to here is that the UI now, arguably, resembles a lot of vibecoded websites that have popped up in recent months. Tabletop Simulator's creator, Knil, appears to have denied this. \"I don't know if you guys used the old UI, but it's unfortunately the same human slop hands that made this UI,\" reads a message in the game's Discord. \"Would love to get feedback to make it better though.\" And yet, across Steam and the Discord, it doesn't seem that the devs have specifically denied that AI was used in the code. Instead, their statements focus on denying that any of the art is AI generated. All in all, much of the backlash revolves around the issues players are facing when trying to boot up their games. There's no proof that AI caused this, but many are running with the idea that it has. \"I've come to accept that AI tools are a necessary part of coding nowadays, and as much as I'm not a fan of that it's never going to change,\" said one frustrated player. \"But pushing through a '2.0' update that breaks almost every workshop item, that your entire game revolves around, is irresponsible and unacceptable. I'm glad you all are working on the issues but it will take a lot to earn back the trust of the community.\" There is a very real chance that Tabletop Simulator didn't use any AI, whether in its art or code, and that the update simply isn't comptatible with fan-created content because it changes so much. In which case, it will be a matter of waiting until fans have updated their mods, or the develeopers have intervened. This distinction between using AI a",
+   "image": "https://assets-prd.ignimgs.com/2026/12/17/tabletop-simulator-1797511545714.jpg",
+   "ts": 1797517997.5543406,
+   "msg": 1890
+  },
+  "cead66bfdca5": {
+   "url": "https://www.gematsu.com/2026/12/toxic-crusaders-launches-april-1-2027",
+   "source": "Gematsu",
+   "title": "Toxic Crusaders launches April 1, 2027",
+   "summary": "Side-scrolling beat ’em up game Toxic Crusaders will launch for PlayStation 5, Xbox Series, Switch …",
+   "content": "Side-scrolling beat ’em up game Toxic Crusaders will launch for PlayStation 5, Xbox Series, Switch … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Toxic-Crusaders-Date_12-16-26.jpg",
+   "ts": 1797517999.3824914,
+   "msg": 1891
+  },
+  "2c9025bcbfd4": {
+   "url": "https://www.eurogamer.net/grand-theft-auto-6-biggest-launch-in-us-history-circana-november-report",
+   "source": "Eurogamer",
+   "title": "Surprising no one, GTA 6 had the biggest video game launch in US history - and it lifted up every other segment of the industry along with it, too",
+   "summary": "Grand Theft Auto 6 was not only the best-selling video in the US in November 2026 - and the best-selling title released in 2026 altogether - it also broke industry records by claiming the biggest video game launch in US history , based on dollar sales. Read more",
+   "content": "",
+   "image": "https://assetsio.gnwcdn.com/GTA-6-All-Points-Of-No-Return---Header.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "ts": 1797518002.2925663,
+   "msg": 1892
+  },
+  "d7b2c6722c5f": {
+   "url": "https://www.gematsu.com/2026/12/disgaea-7-vows-of-the-virtueless-dlc-even-more-bonus-stories-and-ultimate-edition-announced",
+   "source": "Gematsu",
+   "title": "Disgaea 7: Vows of the Virtueless DLC ‘Even More Bonus Stories’ and Ultimate Edition announced",
+   "summary": "Nippon Ichi Software and NIS America have released new content for Disgaea 7: Vows of the …",
+   "content": "Nippon Ichi Software and NIS America have released new content for Disgaea 7: Vows of the … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Disgaea-7-Bonus-DLC_12-17-26.jpg",
+   "ts": 1797518004.1378796,
+   "msg": 1893
+  },
+  "cdad6681a0d4": {
+   "url": "https://www.gematsu.com/2026/12/bloodstained-the-scarlet-engagement-artplay-presents-episode-1-story-and-characters-video",
+   "source": "Gematsu",
+   "title": "Bloodstained: The Scarlet Engagement ‘ArtPlay Presents Episode 1: Story and Characters’ video",
+   "summary": "Publisher 505 Games and developer ArtPlay have released the first video in the the “ArtPlay …",
+   "content": "Publisher 505 Games and developer ArtPlay have released the first video in the the “ArtPlay … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Bloodstained-2_12-17-26.jpg",
+   "ts": 1797518078.6172504,
+   "msg": 1894
+  },
+  "f2257cb86cbb": {
+   "url": "https://www.gematsu.com/2026/12/stranger-than-heaven-prologue-demo-now-available-for-ps5-xbox-series",
+   "source": "Gematsu",
+   "title": "STRANGER THAN HEAVEN ‘Prologue Demo’ now available for PS5, Xbox Series",
+   "summary": "A “Prologue Demo” for 50-year action adventure saga STRANGER THAN HEAVEN is now available for …",
+   "content": "A “Prologue Demo” for 50-year action adventure saga STRANGER THAN HEAVEN is now available for … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/STRANGER-HEAVEN-Demo_12-17-26.jpg",
+   "ts": 1797518080.377271,
+   "msg": 1895
   }
  },
- "updated_at": "2026-12-17T13:54:44Z"
+ "updated_at": "2026-12-17T14:38:36Z"
 }
