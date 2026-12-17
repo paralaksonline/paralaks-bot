@@ -2168,7 +2168,9 @@
   "05da64834069": 1797474172.1209126,
   "ab06721e1e76": 1797477071.1419532,
   "d6fa9044d911": 1797477071.141987,
-  "f64be130ab1f": 1797481923.1951897
+  "f64be130ab1f": 1797481923.1951897,
+  "6c6cba1925e5": 1797484705.6291807,
+  "f6bb60e3eba6": 1797484707.683736
  },
  "sent": [
   {
@@ -9910,29 +9912,27 @@
    "game": "Melty Blood: Type Lumina",
    "event": "melty blood type lumina sales surpass 700000 units",
    "msg": 1865
+  },
+  {
+   "id": "6c6cba1925e5",
+   "ts": 1797484706.4836144,
+   "source": "Gematsu",
+   "title": "The Legend of Heroes: Trails beyond the Horizon II announced for PS5, Switch 2, and PC",
+   "game": "The Legend of Heroes: Trails beyond the Horizon II",
+   "event": "the legend of heroes trails beyond the horizon ii announced",
+   "msg": 1866
+  },
+  {
+   "id": "f6bb60e3eba6",
+   "ts": 1797484708.297023,
+   "source": "Gematsu",
+   "title": "The Legend of Heroes: Trails in the Sky the 3rd and The Legend of Heroes: Trails from Zero remakes announced",
+   "game": "The Legend of Heroes",
+   "event": "trails in the sky 3rd and trails from zero remakes announced",
+   "msg": 1867
   }
  ],
  "pending": {
-  "5dd2af0f8e6e": {
-   "url": "https://www.ign.com/articles/path-of-exile-2-servers-arent-even-up-yet-but-it-already-has-over-200000-concurrent-players",
-   "source": "IGN",
-   "title": "Path of Exile 2 Servers Aren't Even Up Yet, But It Already Has Over 200,000 Concurrent Players",
-   "summary": "Path of Exile 2's full launch happens in just over half an hour, but there are already hundreds of thousands of players queued up to log in when the game goes live.",
-   "content": "Path of Exile 2 's full launch happens in just under half an hour, but there are already hundreds of thousands of players queued up to log in when the game goes live. According to SteamDB , there are currently around 200,946 players playing Path of Exile 2 right now, and the only thing you can really do in the game is sit in login screen and change your language settings. I've been sitting in the login queue myself for about an hour, and even though I got in pretty early, there are still around 23,000 people in front of me in line. It's not that surprising that people are quite literally lining up to play this new version of Path of Exile 2, either. While the game originally launched in early access back in December 2024, this full 1.0 release adds two new story acts, along with two new classes and a whole host of balancing changes that should completely change up the meta. It also helps that this will be the first Path of Exile 2 league where the game is completely free to play, where early access players had to buy a $30 bundle to join in on the action. Even when the game was still in its infancy, with just three acts two years ago, Path of Exile 2 was already one of the best ARPGs on the market. In IGN's early access review, we gave it an 8, with reviewer Travis Northup saying \"Path of Exile 2’s redefined action and surprisingly fleshed-out endgame have gotten this sequel off to an exciting start, even in its predictably rocky early access state.\" Travis has since been able to get his hands on the 1.0 build of the game at an event, and in his first look of the game , he says \"Developer Grinding Gear has clearly leveled up its game when it comes to level design, particularly when it comes to optional activities to find.\" But, keep in mind that Path of Exile 2 is a massive game, and it's going to take a lot of time for anyone to fully wrap their heads around. But, if there are already this many people just waiting to log in when the servers go live, there's a very real chance that they're going to buckle under the weight of it. Luckily, even in early access, Path of Exile 2 had some pretty heavy League starts, so hopefully developer Grinding Gear Games is ready for the increased load on the servers.",
-   "image": "https://assets-prd.ignimgs.com/2026/11/06/paththumb-1794004255776.png",
-   "ts": 1797019342.0225134,
-   "msg": 1525
-  },
-  "93cb05f9ead9": {
-   "url": "https://insider-gaming.com/phasmophobia-double-xp-weekends-start-december-11/",
-   "source": "Insider Gaming",
-   "title": "Phasmophobia Double XP Weekends Start December 11",
-   "summary": "Jump in on Winter's Jest and a Double XP weekend starting on December 11 in the ghost hunting game, Phasmophobia. The post Phasmophobia Double XP Weekends Start December 11 appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1797019343.81478,
-   "msg": 1526
-  },
   "e482c0a5c142": {
    "url": "https://www.polygon.com/patch-notes-game-awards-2026-reveals-nostalgia/",
    "source": "Polygon",
@@ -12912,7 +12912,27 @@
    "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Melty-Blood-Tpe-Lumina-Sales_12-16-26.jpg",
    "ts": 1797481923.6406174,
    "msg": 1865
+  },
+  "6c6cba1925e5": {
+   "url": "https://www.gematsu.com/2026/12/the-legend-of-heroes-trails-beyond-the-horizon-ii-announced-for-ps5-switch-2-and-pc",
+   "source": "Gematsu",
+   "title": "The Legend of Heroes: Trails beyond the Horizon II announced for PS5, Switch 2, and PC",
+   "summary": "Falcom has announced The Legend of Heroes: Trails beyond the Horizon II for PlayStation 5, …",
+   "content": "Falcom has announced The Legend of Heroes: Trails beyond the Horizon II for PlayStation 5… Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Trails-Beyond-Horizon-2-Ann_12-17-26.jpg",
+   "ts": 1797484706.483622,
+   "msg": 1866
+  },
+  "f6bb60e3eba6": {
+   "url": "https://www.gematsu.com/2026/12/the-legend-of-heroes-trails-in-the-sky-the-3rd-and-the-legend-of-heroes-trails-from-zero-remakes-announced",
+   "source": "Gematsu",
+   "title": "The Legend of Heroes: Trails in the Sky the 3rd and The Legend of Heroes: Trails from Zero remakes announced",
+   "summary": "Falcom has greenlit full-scale remakes of The Legend of Heroes: Trails in the Sky the …",
+   "content": "Falcom has greenlit full-scale remakes of The Legend of Heroes: Trails in the Sky the … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Trails-3rd-Zero-Remakes-Ann_12-17-26.jpg",
+   "ts": 1797484708.2970276,
+   "msg": 1867
   }
  },
- "updated_at": "2026-12-17T04:35:59Z"
+ "updated_at": "2026-12-17T05:22:24Z"
 }
