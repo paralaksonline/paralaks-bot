@@ -1,7 +1,6 @@
 {
  "telegram_offset": 990434169,
  "seen": {
-  "31f61c1a766c": 1796276049.1812189,
   "d2118b8f1b2a": 1796293963.120129,
   "2ed76e8281fa": 1796294097.5450597,
   "d9e5d4b30cae": 1796294097.5450888,
@@ -2173,15 +2172,6 @@
   "f6bb60e3eba6": 1797484707.683736
  },
  "sent": [
-  {
-   "id": "31f61c1a766c",
-   "ts": 1796276049.7241492,
-   "source": "Gematsu",
-   "title": "Zaleste delayed to 2027 in Japan",
-   "game": "Zaleste",
-   "event": "zaleste delayed to 2027 in japan",
-   "msg": 916
-  },
   {
    "id": "d9e5d4b30cae",
    "ts": 1796294098.1208894,
@@ -12934,5 +12924,5 @@
    "msg": 1867
   }
  },
- "updated_at": "2026-12-17T05:22:24Z"
+ "updated_at": "2026-12-17T06:00:29Z"
 }
