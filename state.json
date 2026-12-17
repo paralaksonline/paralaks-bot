@@ -2178,7 +2178,14 @@
   "91ec3f8fdd63": 1797505049.4029155,
   "66f811fe8b2d": 1797505049.4029489,
   "c7d8d8315746": 1797505049.4029572,
-  "d5412d00f095": 1797505051.0348153
+  "d5412d00f095": 1797505051.0348153,
+  "5e1c983c948f": 1797506884.360408,
+  "1ed176578fe5": 1797506884.360408,
+  "221be332c37b": 1797506884.360408,
+  "cb209b70cf3a": 1797506884.360408,
+  "69d6f2ac2eae": 1797506919.0186915,
+  "20aca53a0aff": 1797506920.7958066,
+  "d9ec30e865bf": 1797506922.9802513
  },
  "sent": [
   {
@@ -9947,29 +9954,27 @@
    "game": "World of Warcraft",
    "event": "world of warcraft forever raids nerfed",
    "msg": 1870
+  },
+  {
+   "id": "69d6f2ac2eae",
+   "ts": 1797506919.5956836,
+   "source": "PC Gamer",
+   "title": "GameMaker announces layoffs as it says it needs 'to change our business model and restructure the company'",
+   "game": "",
+   "event": "gamemaker announces layoffs business model restructure",
+   "msg": 1871
+  },
+  {
+   "id": "20aca53a0aff",
+   "ts": 1797506921.7801464,
+   "source": "Polygon",
+   "title": "The Lord of the Rings Is Coming to Fortnite, According to Leaks",
+   "game": "Fortnite",
+   "event": "lord of the rings coming to fortnite leak",
+   "msg": 1872
   }
  ],
  "pending": {
-  "bb2d075d5992": {
-   "url": "https://www.gamesradar.com/games/open-world/god-of-war-lead-says-gta-6-is-a-masterpiece-that-didnt-have-to-be-and-you-almost-wonder-how-it-was-achievable/",
-   "source": "GamesRadar",
-   "title": "God of War lead calls GTA 6 a \"masterpiece that didn’t have to be\"",
-   "summary": "Well when you put it like that, I understand all the hype",
-   "content": "null As GTA 6 continues racking up accolades, including our own GOTY 2026 list, other developers who are constantly stunned by the game are continuing to sing its praises where they can. In an article for GQ , numerous developers were asked for their thoughts Rockstar Games' latest and greatest crime epic, which follows Jason and Lucia – a Bonnie-and-Clyde-like couple – as they try and hit big and maybe even lead a normal life. Of course, there's much more to GTA 6, which accurately simulates seemingly hundreds of small details to make the newest incarnation of Vice City feel like the most well crafted world in the medium of video games. Jason MacDonald, a Studio Design Director at Sony Santa Monica working on the God of War series, perhaps captures the awe that GTA 6 inspires best, calling it a \"masterpiece that didn't have to be\" when speaking to GQ. MacDonald continues, \"Rockstar pushed the quality in every category and has created a landmark title. There are moments where the combination of creativity and systems on display is just staggering. As a game developer, you almost wonder how it was achievable.\" Pretty high praise from someone who has worked on another of the most critically lauded franchises of the last twenty years, especially since the 2018 installment of the God of War series. Developers far and wide have chimed in on the many successes of GTA 6 since its long-awaited release just last month. From its subtlest animations to its numerous systems which seem to work in concert with far more ease than other developers and teams are used, devs and fans alike have been studying every last detail about the game since launch and come away stunned at the craftsmanship on display across many disciplines. Of course, not everyone has the luxury of the time and money that Rockstar Games has historically had at its disposal, which the team has argued was integral to the success of the game. But it's good that the team frequently calls that fact out as people continue look to Rockstar and GTA 6 for inspiration and motivation at such a turbulent time in the games industry. GTA 6 boss says players still want \"single-player experiences of all shapes and sizes\" as Rockstar steamrolls The Game Awards and bags GOTY",
-   "image": "https://cdn.mos.cms.futurecdn.net/LYy5s8t5ZGbsasdySVPchD-1920-80.jpg",
-   "ts": 1797019362.9937332,
-   "msg": 1530
-  },
-  "400d4527f9d8": {
-   "url": "https://www.polygon.com/gta-6-dslr-camera-how-to-get-grand-theft-auto/",
-   "source": "Polygon",
-   "title": "GTA 6 Players Can Officially Get a DSLR Camera In-Game, Here's How",
-   "summary": "You can steal a DSLR camera in GTA 6 from a tourist, but it's missing one key feature: the ability to take photos.",
-   "content": "In Grand Theft Auto 6 , you start the game with a camera on your phone. You can take photos with it as you'd expect, use a variety of filters, take selfies, and zoom in up to five times. But did you know it's possible to get a DSLR camera too?",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta-6-dslr-camera-zoom.jpg",
-   "ts": 1797019376.4571083,
-   "msg": 1531
-  },
   "8fbd71fd0cdf": {
    "url": "https://www.ign.com/articles/until-dawn-2-ps5-where-to-buy",
    "source": "IGN",
@@ -12949,7 +12954,27 @@
    "image": "https://assetsio.gnwcdn.com/world-of-warcraft-forever-dwarf-shaman-jpg.jpg?width=690&quality=85&format=jpg&auto=webp",
    "ts": 1797505049.834727,
    "msg": 1870
+  },
+  "69d6f2ac2eae": {
+   "url": "https://www.pcgamer.com/gaming-industry/gamemaker-announces-layoffs-as-it-says-it-needs-to-change-our-business-model-and-restructure-the-company/",
+   "source": "PC Gamer",
+   "title": "GameMaker announces layoffs as it says it needs 'to change our business model and restructure the company'",
+   "summary": "YoYoGames revealed it was shifting to a new licensing model earlier this year.",
+   "content": "<p>Rick has been fascinated by PC gaming since he was seven years old, when he used to sneak into his dad's home office for covert sessions of Doom. He grew up on a diet of similarly unsuitable games, with favourites including Quake, Thief, Half-Life and Deus Ex. Between 2013 and 2022, Rick was games editor of Custom PC magazine and associated website <a href=\"http://bit-tech.net/\" target=\"_blank\">bit-tech.net</a>. But he's always kept one foot in freelance games journalism, writing for publications like Edge, Eurogamer, the Guardian and, naturally, PC Gamer. While he'll play anything that can be controlled with a keyboard and mouse, he has a particular passion for first-person shooters and immersive sims.</p> GameMaker is laying off a number of staff as it restructures the company for a \"more sustainable future.\" Russel Kay, Head of GameMaker and senior product director at developer YoYoGames' parent company Opera, announced the job cuts in a statement posted to the GameMaker website. \"Our industry has faced serious challenges in recent years, and we have not been immune. It has been concluded that we need to change our business model and restructure the company to give GameMaker a more sustainable future and allow it to continue serving the developer community.\" Kay went on to explain that the restructure had resulted in the loss of \"several brilliant colleagues.\" The scale of these layoffs is not mentioned in Kay's statement, but on Bluesky, game developer Daniel J. Menezes pointed out that \"at least five\" employees at YoYoGames and Opera had changed their LinkedIn statuses to \"open to work.\" In the same post, Menezes noted these internal job cuts arrive \"just a few weeks after all external contractors were laid off.\" The specific nature of the challenges GameMaker has faced is not mentioned. But earlier this year, GameMaker announced that its \"next generation runtime\", GMRT, would be available on a commercially free license, including access to the GMRT source code. It looks like internal layoffs are happening at GameMaker today, just a few weeks after all external contractors were laid off. At least five staffers have changed their status to open for work on LinkedIn, with three posting about it.10 days before Christmas. A really, really sad situation. — @danjohnston.uk ( @danjohnston.uk.bsky.social ) 2026-12-17T11:04:01.244Z Previously, commercial projects required users to purchase a professional license—a one-time fee of $99.99. GameMaker explained the goal was to create a \"streamlined licensing model\". The software restricts certain functions, like exporting to consoles, to an Enterprise license, which has a monthly subscription fee of $79.99. Relatedly, GameMaker also implemented stringent guidelines surrounding AI-generated contributions—inspired by similar guidelines for the open-source engine Godot—stating expressly that it does not believe in \"forcing AI-assisted workflows onto GameMaker users\". This is contrary to many other game creation software like Unreal and Unity, which have eagerly embraced AI in their toolkits. While both changes are admirable, it's easy to see how they might create short-term challenges in the current economic climate. Kay says the decision to lay off staff \"has not been made lightly\" and \"while it is a necessary step, I'm genuinely sad to say goodbye to so many talented people and friends.\" He adds that GameMaker is committed to pressing on \"with a smaller core team, which will focus on building our products, collaborating with the community, and forging ahead.\" 2027 games : All the upcoming games Best PC games : Our all-time favorites Free PC games : Freebie fest Best FPS games : Finest gunplay Best RPGs : Grand adventures Best co-op games : Better together",
+   "image": "https://cdn.mos.cms.futurecdn.net/9fdcac4b56f642b31b2b4cb17fdd63f6-1920-80.jpg",
+   "ts": 1797506919.5956895,
+   "msg": 1871
+  },
+  "20aca53a0aff": {
+   "url": "https://www.polygon.com/fortnite-the-lord-of-the-rings-lotr-collab-leak/",
+   "source": "Polygon",
+   "title": "The Lord of the Rings Is Coming to Fortnite, According to Leaks",
+   "summary": "Epic Games could bring Lord of the Rings, one of the most beloved fantasy worlds, to Fortnite this Winterfest.",
+   "content": "Despite being an epic fantasy set in Middle-earth, a universe totally different from ours, many still see The Lord of the Rings trilogy as Christmas movies. Perhaps it is because the movies premiered in theaters close to the festive season, or because of the cozy atmosphere in their calmer scenes. Therefore, it only makes sense for Fortnite to collaborate with this franchise for Winterfest — the Battle Royale's holiday update — and that might actually be the case, at least according to dataminers.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/image-4.png",
+   "ts": 1797506921.7801518,
+   "msg": 1872
   }
  },
- "updated_at": "2026-12-17T11:01:25Z"
+ "updated_at": "2026-12-17T11:32:38Z"
 }
