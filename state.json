@@ -2172,7 +2172,11 @@
   "f6bb60e3eba6": 1797484707.683736,
   "b51802396037": 1797493474.9988947,
   "8f544b60d5d7": 1797493611.3573353,
-  "60046521d450": 1797499508.1790516
+  "60046521d450": 1797499508.1790516,
+  "f07ee6dd461e": 1797502404.5862358,
+  "3384d573dff5": 1797502497.5118585,
+  "3a9a5773fc52": 1797502497.5118904,
+  "acab58edaa17": 1797502499.0284293
  },
  "sent": [
   {
@@ -9932,19 +9936,18 @@
    "game": "Gungrave G.O.R.E: Blood Heat",
    "event": "gungrave gore blood heat release date announced",
    "msg": 1868
+  },
+  {
+   "id": "3a9a5773fc52",
+   "ts": 1797502497.8282871,
+   "source": "Eurogamer",
+   "title": "Vampire Survivors announces Final Update that's not actually its final update because it's going to keep getting new stuff throughout 2027",
+   "game": "Vampire Survivors",
+   "event": "vampire survivors final update expansion announced",
+   "msg": 1869
   }
  ],
  "pending": {
-  "c65415ae1adc": {
-   "url": "https://www.gamesradar.com/games/fps/bioshock-remake-includes-new-areas-enemies-and-choices-with-greater-weight-that-the-original-game-couldnt-handle-there-were-so-many-places-where-we-scaled-back-our-ambitions/",
-   "source": "GamesRadar",
-   "title": "BioShock remake includes new areas, enemies, and choices with \"greater weight\"",
-   "summary": "\"BioShock is the reason we exist\"",
-   "content": "null BioShock: Memento Mori has taken up the mantle of BioShock 4, the original BioShock is getting a full-fat remake , and the existing trilogy just got a fancy new collection . The Game Awards 2026 was a pretty good time for the series after years in hibernation, and that's largely thanks to some of the people who helped build the original BioShock nearly 20 years ago, who are now part of dedicated caretaker studio Lightkeeper. Rod Fergusson, former Diablo boss and executive VP of development on BioShock Infinite, is now studio head at Lightkeeper, and he kicks off a new \"message to BioShock fans\" in a recent video from owner 2K. \"I'm excited to return to BioShock and help lead it into its next era alongside a team whose credits span the entire series, from the original BioShock through BioShock 2 and Infinite,\" he says. \"Lightkeeper is a studio built for one purpose: to carry BioShock forward. Our focus is singular. BioShock is the reason we exist, and the name means something to us ... We're the keepers of that light now, the standard bearers for everything this franchise means, and we don't take that job lightly.\" Lightkeeper creative director Jono Pelling has worked on all three existing BioShock games. \"It's now been more than 20 years since I first started blocking out levels for the original game, and back then, none of us could predict the impact the series would have on the industry and for players around the world,\" Pelling says. It's encouraging to see the people who laid the foundations now steering the ship. Even at BioShock remake partner Certain Affinity, veterans are at the helm. Art director Laura Davila worked on BioShock and Infinite. \"Back then, there were so many places where we scaled back our ambitions to fit what the technology could handle,\" she says of the first game. \"And now, we can bring that vision fully to life.\" The BioShock remake promises \"the sheer grandeur of the city and the story of its collapse,\" with \"a Rapture that looks the way you remember it, even if it never quite did.\" Additionally, Davila says \"it's also our chance to update the gameplay for today's players with modernized combat. Dual wielding with weapons in one hand and Plasmids in the other. Smarter enemies. More freedom in how you fight them.\" She also expands on some brief teasers from the remake's Steam page, which mentions new discoveries unique to the remake. Davila says \"this is more than just a one-to-one recreation,\" as you'll also \"explore expanded areas of Rapture and face enemies the original never showed you.\" The narrative has gotten a similar update, it seems, ensuring \"the choices you make carry even greater weight.\" The ultimate challenge may be improving BioShock's ending, widely regarded as the weakest part of the experience – certainly on a gameplay level, and arguably in narrative as well. This might be a rare case where fans won't complain about a new ending to an old favorite. Meanwhile, the next game from BioShock mastermind Ken Levine, Judas, is finally nearing release after a GTA 6 -rivaling wait. Everything announced at The Game Awards 2026",
-   "image": "https://cdn.mos.cms.futurecdn.net/nsBqws2x7HnKkRo9Uj7T65-1920-80.jpg",
-   "ts": 1797019348.2177205,
-   "msg": 1528
-  },
   "d27971a65e4f": {
    "url": "https://insider-gaming.com/rocket-league-esports-hall-of-fame-announced/",
    "source": "Insider Gaming",
@@ -12934,7 +12937,17 @@
    "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Gungrave-GORE-Date_12-17-26.jpg",
    "ts": 1797493611.82547,
    "msg": 1868
+  },
+  "3a9a5773fc52": {
+   "url": "https://www.eurogamer.net/vampire-survivors-final-update-expansion-details",
+   "source": "Eurogamer",
+   "title": "Vampire Survivors announces Final Update that's not actually its final update because it's going to keep getting new stuff throughout 2027",
+   "summary": "Vampire Survivors is embarking on the path to end its years of support, starting with one final expansion called Final Update. This is actually not the last piece of content in development for the roguelite auto-shooter, and in typical fashion, it has an absurd amount of stuff. Read more",
+   "content": "",
+   "image": "https://assetsio.gnwcdn.com/vampire-survivors-final-update-trailer-grab-2.jpeg?width=690&quality=85&format=jpg&auto=webp",
+   "ts": 1797502497.8282928,
+   "msg": 1869
   }
  },
- "updated_at": "2026-12-17T09:29:03Z"
+ "updated_at": "2026-12-17T10:18:53Z"
 }
