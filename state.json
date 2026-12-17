@@ -2240,7 +2240,11 @@
   "7ac70dde2d11": 1797543755.6203704,
   "81b26216800e": 1797543757.1891184,
   "d24d176f6857": 1797543757.1892066,
-  "f4b75fadab35": 1797543757.1892173
+  "f4b75fadab35": 1797543757.1892173,
+  "e15e45be8c7b": 1797545912.0715969,
+  "c03cef7933a5": 1797545912.0716276,
+  "b6d6fab99d6f": 1797545913.78664,
+  "cebb42522780": 1797545915.4678357
  },
  "sent": [
   {
@@ -10144,39 +10148,36 @@
    "game": "",
    "event": "paradox mandates ai usage for employees",
    "msg": 1932
+  },
+  {
+   "id": "c03cef7933a5",
+   "ts": 1797545912.5865152,
+   "source": "GamesRadar",
+   "title": "Epic COO who said AI could make a game like GTA doubles down, says it would take \"3 to 4 months\"",
+   "game": "Grand Theft Auto VI",
+   "event": "epic coo claims ai could make gta in months",
+   "msg": 1933
+  },
+  {
+   "id": "b6d6fab99d6f",
+   "ts": 1797545914.2677147,
+   "source": "GamesRadar",
+   "title": "Yakuza boss doesn't care if women drop the series \"as long as men were able to take their place\"",
+   "game": "Like a Dragon",
+   "event": "yakuza boss controversial comment on female players",
+   "msg": 1934
+  },
+  {
+   "id": "cebb42522780",
+   "ts": 1797545916.004886,
+   "source": "GamesRadar",
+   "title": "Pragmata producer agrees \"it has the possibility to continue\" as Capcom ponders a sequel",
+   "game": "Pragmata",
+   "event": "capcom ponders pragmata sequel possibilities",
+   "msg": 1935
   }
  ],
  "pending": {
-  "e3140dd94100": {
-   "url": "https://www.pcgamer.com/games/rpg/before-queens-domain-its-devs-released-a-free-cursed-scatological-legend-of-zelda-parody-and-theres-weirdly-a-lot-here-for-qd-fans/",
-   "source": "PC Gamer",
-   "title": "Before Queen's Domain, its devs released a free, cursed, scatological Legend of Zelda parody⁠—and there's weirdly a lot here for QD fans",
-   "summary": "I'm telling you, The Legend of Melda has Lore Implications.",
-   "content": "<p><br></p> Weird Weekend Weird Weekend is our regular Saturday column where we celebrate PC gaming oddities: peculiar games, strange bits of trivia, forgotten history. Pop back every weekend to find out what Jeremy, Josh, Ted, and Rick have become obsessed with this time, whether it's the canon height of Thief's Garrett or that time someone in the Vatican pirated Football Manager . I remember seeing The Legend of Melda: The Frogophone of Corruption when it first came out last year. It won the Shroomjam , a Vinesauce -themed game jam, and it just generally seemed like a droll little affair. I thought it was neat, but I just didn't have the time to check it out. Then its developers, Bradley Boothe and Eric Berger, made my personal game of the year in Queen's Domain . Speaking to Berger recently, the developer pointed me in Melda's direction, intimating that there was a connection between the two games. Loading into The Legend of Melda for the first time, I was struck by two things: One, it looks quite good, particularly for a game jam game, with a distinctive variation on the same art and rendering style Freshly Baked Games deployed in Queen's Domain. Second: Its music is only a slight variation on the theme for a late game area in Queen's Domain. The plot thickens. \" Deep Mire \" plays while you explore the Rotting Cavern, an area associated with the setting's god of rot, Jigeki. Guess whose symbol adorns the houses of Melda's villagers? Mother of god. But that about exhausts my lines of inquiry in my lore YouTuber pivot. Melda is a gag game, and Berger told me that FBG doesn't want to get overly bogged down in Lore and Continuity. Berger and Boothe gesture at a shared world between their games, but they want players to do the work of making connections and feeling like they're on the precipice of some grand mystery. Straight shroomin' Freshly Baked Games Freshly Baked Games Freshly Baked Games Freshly Baked Games Freshly Baked Games As for the rest of Melda, it's a great little free game on its own. It presents a bite-sized open world where you have to find four frogs and play a little ditty for them on your Frogophone (of Corruption). Once you've got all four, that summons the titular \"princess\" herself. Melda (the game, not the monarch) has a madcap, anarchic sensibility⁠—it's giving Xavier Renegade Angel thrown offcourse by a gravitational pull of Discord/Twitch culture. The awful little villagers of this mushroom town are thinly-veiled Nintendo caricatures, like the stinky off brand Mario named \"Vincent.\" Some are just fully unveiled Nintendo caricatures, like the unsettling Princess Peach tulpa named \"Peach.\" Even though it's a small, joke game, Melda still carries the design sensibility that made Queen's Domain so great, an emphasis on exploration and rewarding the player. The Hero's Rope is a hookshot-type-deal that can latch onto any surface, offering a preview of the vertically-oriented design we'd see in Queen's Domain. I love that the bombs blast a hole through the entire level, letting you fall through the skybox to your death. Your sword leaves a temporary trail of glitched textures on every surface and enemy it strikes. As you perform for more of the frogs, the world gets progressively more messed up , culminating in a crescendo of glitched out, fourth wall-breaking weirdness before the game just crashes. Freshly Baked Games Freshly Baked Games Freshly Baked Games Freshly Baked Games Freshly Baked Games More than anything, going back through Freshly Baked Games' free experiments like this or The New Flesh is making me excited for what's next. The studio has effectively proven that it can bring Queen's Domain's magic to wildly different settings and styles of game. When we spoke shortly after the launch of Queen's Domain, Berger was already gesturing toward the pair's planned future projects. I can't wait to play them. 2026 games : All the upcoming games Best PC games : Our all-time favorites Free PC games : Freeb",
-   "image": "https://cdn.mos.cms.futurecdn.net/dg33nQjuFTf4VpkPxTP83b-1920-80.jpg",
-   "ts": 1797112642.525468,
-   "msg": 1585
-  },
-  "9f19099ea60e": {
-   "url": "https://www.polygon.com/gta-6-boat-chases/",
-   "source": "Polygon",
-   "title": "GTA 6’s Boat Chases Do Not Need to Be So Annoying",
-   "summary": "The thrilling boat chases in Rockstar's latest lose just a bit of their shine thanks to some button-mapping shenanigans",
-   "content": "In the months before Grand Theft Auto 6 actually came out, I assumed it couldn't possibly live up to more than a decade of breathless hype. I'm delighted to be wrong — GTA 6 is a staggering achievement, and I've joyfully spent more than 70 hours getting a taste for all the lawbreaking pleasures Leonida has to offer. It is essentially the Sistine Chapel in video game form, and even so, it is not quite perfect. Case in point: the many boat chases (both mandatory and optional) that require you to catch up to one watercraft and jump onto another. While I would imagine this is extraordinarily difficult to do in real life, it should not feel quite so difficult to pull off in a video game where you can withstand several gunshots, get hit by a truck, and still sprint at full speed.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta-6-boat-chase.jpg",
-   "ts": 1797116179.3935654,
-   "msg": 1586
-  },
-  "64bd5b27cae2": {
-   "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4s-narrative-director-says-the-books-are-our-bible/",
-   "source": "PC Gamer",
-   "title": "The Witcher 4's narrative director says, 'The books are our Bible'",
-   "summary": "Thou shalt not.",
-   "content": "<p>Jody's first computer was a Commodore 64, so he remembers having to use a code wheel to play Pool of Radiance. A former music journalist who interviewed everyone from Giorgio Moroder to Trent Reznor, Jody also co-hosted Australia's first radio show about videogames, <a href=\"https://zedgamesau.net/tag/jody-macgregor\" target=\"_blank\">Zed Games</a>. He's written for <a href=\"https://www.rockpapershotgun.com/authors/jody-macgregor\" target=\"_blank\">Rock Paper Shotgun</a>, The Big Issue, <a href=\"https://www.gamesradar.com/author/jody-macgregor/\" target=\"_blank\">GamesRadar</a>, <a href=\"http://www.zam.com/author/jody-macgregor\" target=\"_blank\">Zam</a>, <a href=\"https://web.archive.org/web/20170606042647/http://www.glixel.com/contributor/jody-macgregor\" target=\"_blank\">Glixel</a>, <a href=\"https://fiveoutoftenmagazine.com/downloads/issue-16-identity/\" target=\"_blank\">Five Out of Ten Magazine</a>, and <a href=\"https://web.archive.org/web/20171009125722/https://www.playboy.com/authors/jody-macgregor\" target=\"_blank\">Playboy.com</a>, whose cheques with the bunny logo made for fun conversations at the bank. Jody's first article for PC Gamer was about the <a href=\"https://www.pcgamer.com/the-audio-of-alien-isolation/\">audio of Alien Isolation</a>, published in 2015, and since then he's written about <a href=\"https://www.pcgamer.com/why-silent-hill-belongs-on-pc/\">why Silent Hill belongs on PC</a>, <a href=\"https://www.pcgamer.com/10-years-on-recettear-an-item-shops-tale-is-still-the-best-fantasy-shopkeeper-tycoon-game/\">why Recettear: An Item Shop's Tale is the best fantasy shopkeeper tycoon game</a>, and <a href=\"https://www.pcgamer.com/there-is-so-so-much-weird-shit-in-lost-ark/\">how weird Lost Ark can get</a>. Jody edited PC Gamer Indie from 2017 to 2018, and he eventually lived up to his promise to play every Warhammer videogame.</p> CD Projekt's first Witcher game felt like it was made with the understanding a sizable chunk of the audience wouldn't be familiar with the books it was based on, or even know they existed. But by the time The Witcher 3 rolled around, book characters like Ciri and Yennefer had become central and the plot was built directly on events from Andrzej Sapkowski's novels. Our US editor-in-chief Tyler Wilde got to speak to some of the people behind The Witcher 4 at The Game Awards, and he asked whether the new game would be moving outside the territory of the books, or whether it was still drawing from the them. \"The books are our Bible,\" said narrative director Philipp Weber. \"We're doing it like the first three Witcher games, where everything that happened in the books is canon to our games. As an example, King Tankred , that you saw in the trailer played by Matthew Lewis, he is a character from the books as an example. So there are still many things that we draw from these books that inspire us. You know, we always want to do justice to Andrzej Sapkowski's work, and we want to continue that with The Witcher 4 as well.\" Ciara Berkeley, who plays Ciri in The Witcher 4, said she hadn't read the books before being cast. \"I knew of the game, but that was about it, to be honest. It's been such a treat reading the books. I was going in there, being like, right, this is my research. It's so great to have such extensive research to draw on already, but it ended up just being so much fun, and I enjoyed every minute of it.\" Ciri was played by Jo Wyatt in The Witcher 3, and by Freya Allan in the Netflix show, and while those portrayals informed hers, Berkeley said the books were her central text. \"I had watched a bit of the show after I was cast,\" she said, \"but I was thinking, to respect another actor's interpretation of it, and to also respect everything that CDPR had offered already in terms of the brilliant writing and the brilliant character development, I was trying to keep it to what's on the page and what I can see. I was mostly drawing inspiration from the books because at the end of the day that's what we're ",
-   "image": "https://cdn.mos.cms.futurecdn.net/i4bJsyGY7yuSfNnvpyTxQj-1920-80.jpg",
-   "ts": 1797131225.7628481,
-   "msg": 1587
-  },
   "538819ee09af": {
    "url": "https://www.pcgamer.com/gaming-industry/sega-wants-you-to-vote-on-which-games-will-be-brought-back-into-the-spotlight-in-the-sega-universe/",
    "source": "PC Gamer",
@@ -13146,7 +13147,37 @@
    "image": "https://cdn.mos.cms.futurecdn.net/Pqk6BtPGwLE966WgdENbad-1920-80.jpg",
    "ts": 1797543755.989,
    "msg": 1932
+  },
+  "c03cef7933a5": {
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/epic-coo-who-said-ai-could-make-a-game-like-gta-doubles-down-in-2-000-word-post-my-bet-is-they-could-ship-a-large-single-player-open-world-game-in-3-to-4-months/",
+   "source": "GamesRadar",
+   "title": "Epic COO who said AI could make a game like GTA doubles down, says it would take \"3 to 4 months\"",
+   "summary": "\"The role of the people on the team is to set the direction and inject taste and judgment\"",
+   "content": "null Epic Games chief operating officer Daniel Vogel, who stoked headlines and controversy with recent claims that generative AI tools could produce a game like GTA 6 , has now posted a near-2,000-word argument doubling down. \"My recent remarks have gotten quite a bit of attention, and certainly their fair share of misinterpretation and misrepresentation,\" Vogel observes . \"So let’s answer the question of how AI could help us build a game like GTA. I’m picking GTA because I consider it the pinnacle of technological achievement and ambition.\" The post was shared by Epic CEO Tim Sweeney. Initially, Vogel reasoned that devs looking to use AI tools to build their own GTA would want to start in March, based on projected exponential improvements in frontline AI models, and partly anchored in the advancements demonstrated by OpenAI's GPT 6.3 Astra release. \"You want a small AI-pilled core team of people who deeply understand their respective domains, like engineering, design, animation, level design, art, writing, infrastructure, etc,\" he specifies in his diatribe. \"The role of the people on the team is to set the direction and inject taste and judgment,\" he adds, quietly reducing creators to shepherds guiding AI. \"I don’t think there’s a fundamental reason why AI can’t develop taste, I just don’t think it’s likely to happen in that timeframe.\" It really is hard to read Vogel's vision for game development as anything but a grim, product-above-all factory stamping out same-y versions of existing ideas. \"The human’s job changes,\" he reiterates. \"AI can take out everything that looks like a mistake. Taste is knowing which 'mistakes' to keep, the few risks worth taking. And the craft is protecting them so the AI doesn’t smooth them away.\" The implication here is that AI could, without human intervention, control and therefore optimize out anything interesting, so it would become the job of people to occasionally have a say. Whereas the entire history of human creativity up until a few years ago was about making new things – the same things that AI tools were trained on without permission. \"The craft\" was also in the crafting, not protecting the product from generative AI. (Image credit: Rockstar Games) And yet, Vogel argues, gen AI could be used to make \"a large, single-player, open-world sandbox built around a story and missions\" in a fraction of the eight years that thousands of developers under Rockstar Games spent in full production on GTA 6. But that estimate comes with some qualifiers. \"Give a small team of world-class developers a clear design, working infrastructure and playtesters in March 2027, and my bet is they could ship a large, single-player open-world game in three to four months,\" Vogel adds. \"Maybe I’m off by a few months on the start date or the duration, but I don’t think I’m off by a year.\" How could this not be an insult to the people who made GTA 6? The idea that they aren't In a reply, Vogel says \"no disrespect was intended\" toward Rockstar. \"The opposite actually as I consider GTA VI to be a masterpiece.\" Here it comes: the but. \"That doesn't change the fact though that I believe that AI in the future will allow dramatic acceleration of development of similar games,\" Vogel adds. \"And that future looking development is the topic of my posts.\" Indeed, he reckons AI can handle \"hard-surface modeling, character modeling, animation, world building / level design, 3Cs (character, camera, controls), combat, driving, physics, minigames and world interaction, story, missions and dialogue, voice performances, rendering, streaming, horizontal scaling, playtesting\" with varying degrees of efficacy. (Image credit: Rockstar Games) Vogel does concede that his timeline \"implicitly bakes in knowing what you want to build, which is often more than half of the battle.\" This is where would-be slop merchants often hit a wall. It turns out that when you make a game, you have to make the whole thing . That holds true even when you pay ",
+   "image": "https://cdn.mos.cms.futurecdn.net/DjHygAvVxq5SRXiCL2bj3i-1920-80.jpg",
+   "ts": 1797545912.5865276,
+   "msg": 1933
+  },
+  "b6d6fab99d6f": {
+   "url": "https://www.gamesradar.com/games/yakuza/yakuza-boss-doesnt-care-if-women-drop-the-series-as-long-as-men-were-able-to-take-their-place-and-sales-dont-decline/",
+   "source": "GamesRadar",
+   "title": "Yakuza boss doesn't care if women drop the series \"as long as men were able to take their place\"",
+   "summary": "\"If they were to all disappear it would be fine\"",
+   "content": "null Yakuza, now Like a Dragon, has been one of my favorite gaming franchises for years, but sadly it's been moving more and more toward guilty pleasure territory since series creator Toshihiro Nagoshi was replaced as Ryu Ga Gotoku studio head by Masayoshi Yokoyama in 2021. Don't get me wrong, the series' abysmal representation of women and the LGBTQ+ community has always been uncomfortable for even its most diehard fans, but for a while it seemed RGG was moving in the right direction, retroactively removing transphobic questlines, creating dynamic and powerful female characters, and improving depictions of marginalized communities. It was a little like being a Dragon Ball fan. You knew some of that early stuff was messed up, but you let it slide because the newer stuff is A-OK. Since Yokoyama took over, it's been one indefensible controversy after the next, including the abhorrent casting of a man accused by several women of sexual assault (he publicly admitted to and apologized for one of the incidents), and the apparent removal of a substory that portrayed a transgender woman in a positive light. I can't in good conscious say this latest kerfuffle we're talking about today is the most egregious of the Yokoyama-led RGG, but it is the most bewildering. It does not seem to be an exaggeration or mistranslation to say, during a recent interview, Yokoyama quite literally said he doesn't care if women stop playing Yakuza games, just as long as men replace them and sales don't decline. Again, as a longtime fan of the series, I've tried to find any possible alternate interpretation of this quote, but it seems to be reflective of Yokoyama's genuine intention. (Image credit: Ryu Ga Gotoku Studio) Thanks to Kotaku which obtained an independent, non-machine translation of recent comments first reported by The Nerd Stash , we can reliably report Yokoyama as saying the following in response to a question about whether Yakuza would begin catering more toward women: \"I don't pay it any mind; even now, if they were to all disappear it would be fine – as long as men were able to take their place, right? My real concern is sales declining in general.\" As Kotaku also points out, Japanese-fluent social media users aren't just backing up the earlier, machine-generated translation making the rounds, some of them are saying it might be a little generous. One Reddit user going by AnxiousTerminator , who claims to be fluent in written Japanese, says Yokoyama was talking about \"not wanting to attract women to the game and how all the women could leave right now and it'd be doing him a favour if it meant men would come instead and his sales wouldn't drop.\" Assuming these are accurate reads, this is a shocking and incredibly disappointing admission from Yokoyama, but it's also just downright confusing. Why in the world would the head of a game studio exclude half of the world's population so explicitly? It just doesn't make business sense. I'll be real eager to see what the response from RGG PR looks like, but in the meantime I'm not super proud of that Yakuza poster hanging in my office. I've reached out to Sega for comment, and will update this story if I hear back. Here are the best games of 2026 .",
+   "image": "https://cdn.mos.cms.futurecdn.net/wqjLQDJgoWa2kv4RVmFm8B-1920-80.jpg",
+   "ts": 1797545914.2677202,
+   "msg": 1934
+  },
+  "cebb42522780": {
+   "url": "https://www.gamesradar.com/games/action/pragmata-producer-agrees-it-has-the-possibility-to-continue-beyond-this-one-game-as-capcom-ponders-a-sequel/",
+   "source": "GamesRadar",
+   "title": "Pragmata producer agrees \"it has the possibility to continue\" as Capcom ponders a sequel",
+   "summary": "\"I don't know if there's going to be a sequel or not\"",
+   "content": "null The long road to a Pragmata sequel looks increasingly bright with producer Naoto Oyama now echoing company remarks regarding its franchise potential. Oyama spoke to GamesRadar+ (via interpreter) for our big year-end interview , and touched on the possibility of – whisper it – Pragmata 2. This follows multiple, increasingly definitive nods from other Capcom staff and bigwigs, including Pragmata director Yonghee Cho . In July, Yoshikazu Shimauchi, Capcom's head of finance, accounting, IT, PR, and IR, reasoned that the odds of a sequel are high . \"I definitely think it has the possibility to continue beyond just this one game,\" Oyama agrees. \"One thing I can personally state of my own opinion is that, if a sequel is made, I hope there won't be six years between the initial reveal and the actual release.\" \"I don't know if there's going to be a sequel or not, so I want everyone to imagine on their own, and enjoy imagining,\" he adds. \"I'm aware that many players who have cleared the game are wondering what happens after that ending.\" Having finished (and quite enjoyed) Pragmata myself, I did ask if there are any regrets regarding the ending to Pragmata. Oyama is quick to say that \"the development team had a very clear vision of what they wanted to do, what they wanted players to feel after completing the game that they made, and so they put everything into that, and that ending aligns with it. So, in that sense, I feel that they delivered what they wanted to deliver, so in that sense, again, no regrets there. If a sequel were to be made, I think that would be its own separate thing. So yeah, no regrets.\" For more on our favorite games of the year, check out our full list of the best games of 2026 .",
+   "image": "https://cdn.mos.cms.futurecdn.net/LckdF6Pg3UDLmUfFdwGLZC-1920-80.jpg",
+   "ts": 1797545916.0048914,
+   "msg": 1935
   }
  },
- "updated_at": "2026-12-17T21:46:31Z"
+ "updated_at": "2026-12-17T22:22:32Z"
 }
