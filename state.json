@@ -2169,7 +2169,9 @@
   "d6fa9044d911": 1797477071.141987,
   "f64be130ab1f": 1797481923.1951897,
   "6c6cba1925e5": 1797484705.6291807,
-  "f6bb60e3eba6": 1797484707.683736
+  "f6bb60e3eba6": 1797484707.683736,
+  "b51802396037": 1797493474.9988947,
+  "8f544b60d5d7": 1797493611.3573353
  },
  "sent": [
   {
@@ -9920,19 +9922,18 @@
    "game": "The Legend of Heroes",
    "event": "trails in the sky 3rd and trails from zero remakes announced",
    "msg": 1867
+  },
+  {
+   "id": "8f544b60d5d7",
+   "ts": 1797493611.8254635,
+   "source": "Gematsu",
+   "title": "Gungrave G.O.R.E: Blood Heat launches March 25, 2027",
+   "game": "Gungrave G.O.R.E: Blood Heat",
+   "event": "gungrave gore blood heat release date announced",
+   "msg": 1868
   }
  ],
  "pending": {
-  "e482c0a5c142": {
-   "url": "https://www.polygon.com/patch-notes-game-awards-2026-reveals-nostalgia/",
-   "source": "Polygon",
-   "title": "The Game Awards Reveals Traded an Exciting Future for a Glorious Past",
-   "summary": "At TGA 2026, trailers and announcements focused on remakes and revivals including BioShock, KOTOR, Tomb Raider, and more",
-   "content": "Patch Notes is a weekly newsletter bringing you the best of Polygon, sent on Fridays and published on the site on Sundays. You can subscribe here .",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/training_logo.png",
-   "ts": 1797019346.660199,
-   "msg": 1527
-  },
   "c65415ae1adc": {
    "url": "https://www.gamesradar.com/games/fps/bioshock-remake-includes-new-areas-enemies-and-choices-with-greater-weight-that-the-original-game-couldnt-handle-there-were-so-many-places-where-we-scaled-back-our-ambitions/",
    "source": "GamesRadar",
@@ -12922,7 +12923,17 @@
    "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Trails-3rd-Zero-Remakes-Ann_12-17-26.jpg",
    "ts": 1797484708.2970276,
    "msg": 1867
+  },
+  "8f544b60d5d7": {
+   "url": "https://www.gematsu.com/2026/12/gungrave-gore-blood-heat-launches-march-25-2027",
+   "source": "Gematsu",
+   "title": "Gungrave G.O.R.E: Blood Heat launches March 25, 2027",
+   "summary": "Gungrave G.O.R.E: Blood Heat, the fully rebuilt version of Gungrave G.O.R.E, will launch for PlayStation …",
+   "content": "Gungrave G.O.R.E: Blood Heat, the fully rebuilt version of Gungrave G.O.R.E, will launch for PlayStation … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Gungrave-GORE-Date_12-17-26.jpg",
+   "ts": 1797493611.82547,
+   "msg": 1868
   }
  },
- "updated_at": "2026-12-17T06:46:13Z"
+ "updated_at": "2026-12-17T07:50:47Z"
 }
