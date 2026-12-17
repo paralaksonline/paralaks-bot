@@ -1,18 +1,6 @@
 {
  "telegram_offset": 990434171,
  "seen": {
-  "3c7a569b8386": 1796325913.3003979,
-  "ad4a2ccc3552": 1796325915.0252,
-  "6744c0261ed4": 1796325916.751912,
-  "0f943d1fc666": 1796325916.7519903,
-  "ebc5ff603b31": 1796325916.7520022,
-  "4601b7f22627": 1796325918.4497528,
-  "fd98ca8821da": 1796325918.4498348,
-  "5263a0d513ed": 1796325918.449843,
-  "3385280553b7": 1796325999.4060323,
-  "c0cc966f07d8": 1796326001.154995,
-  "69e42f1f6455": 1796326001.1550632,
-  "67e6018fe8f0": 1796326002.9205043,
   "5b5b2f610d3f": 1796332838.1047902,
   "4123992bb150": 1796332838.1047902,
   "8b7710845c1f": 1796332838.1047902,
@@ -2247,63 +2235,20 @@
   "60af717c6920": 1797535145.8522477,
   "356c92abe5eb": 1797535147.4943519,
   "82756cd0e75c": 1797535147.4944649,
-  "5e2b180d7d7f": 1797535147.494481
+  "5e2b180d7d7f": 1797535147.494481,
+  "1ab66f1c2438": 1797537188.5892563,
+  "ce5c122922d4": 1797537188.5892563,
+  "1db343dc2406": 1797537188.5892563,
+  "0dd5cc03c1c2": 1797537322.9338555,
+  "fbc3453c1844": 1797537324.7968493,
+  "d1fa68d47beb": 1797537326.4598532,
+  "edfd112d2fe7": 1797537326.4600184,
+  "366db86d11da": 1797537326.4600291,
+  "70853dd73a11": 1797537328.1655712,
+  "ec9bce2ce88d": 1797537328.1656716,
+  "b39383998589": 1797537328.1656823
  },
  "sent": [
-  {
-   "id": "3c7a569b8386",
-   "ts": 1796325913.825074,
-   "source": "IGN",
-   "title": "Arc Raiders Shadow-Drops on Xbox Game Pass",
-   "game": "Arc Raiders",
-   "event": "arc raiders shadow drops on xbox game pass",
-   "msg": 956
-  },
-  {
-   "id": "ad4a2ccc3552",
-   "ts": 1796325915.5517967,
-   "source": "IGN",
-   "title": "Baldur's Gate 3 'The Most Perfect Video Game Representation' of D&D, Wizards of the Coast Boss Teases Announcements 'In the Not Too Distant Future'",
-   "game": "Baldur's Gate 3",
-   "event": "baldurs gate 3 is perfect dnd representation",
-   "msg": 957
-  },
-  {
-   "id": "ebc5ff603b31",
-   "ts": 1796325917.2496455,
-   "source": "Polygon",
-   "title": "Can you save Yago in GTA 6?",
-   "game": "Grand Theft Auto VI",
-   "event": "can you save yago in gta 6",
-   "msg": 958
-  },
-  {
-   "id": "3385280553b7",
-   "ts": 1796325999.9548743,
-   "source": "Polygon",
-   "title": "GTA 6's Cut Third Protagonist Is Real, and Fans Are Already Piecing Together the Clues",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 cut third protagonist confirmed by rockstar",
-   "msg": 959
-  },
-  {
-   "id": "69e42f1f6455",
-   "ts": 1796326001.7203958,
-   "source": "Polygon",
-   "title": "All makeup magazine locations for Lucia in GTA 6",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 lucia makeup magazine locations guide",
-   "msg": 960
-  },
-  {
-   "id": "67e6018fe8f0",
-   "ts": 1796326003.4327075,
-   "source": "Polygon",
-   "title": "The Game Awards 2026: All the Confirmed Game Announcements at This Year’s Show",
-   "game": "",
-   "event": "the game awards 2026 confirmed game announcements",
-   "msg": 961
-  },
   {
    "id": "6950b3219a68",
    "ts": 1796332924.5848196,
@@ -10223,39 +10168,36 @@
    "game": "",
    "event": "sony ceo on ai and creators",
    "msg": 1924
+  },
+  {
+   "id": "0dd5cc03c1c2",
+   "ts": 1797537323.59672,
+   "source": "IGN",
+   "title": "Inspired by Red Dead Redemption 2, CD Projekt Built a Team Just to Make Side Content in The Witcher 4",
+   "game": "The Witcher 4",
+   "event": "cdpr creates witcher 4 side content team",
+   "msg": 1925
+  },
+  {
+   "id": "fbc3453c1844",
+   "ts": 1797537325.2597299,
+   "source": "IGN",
+   "title": "World First Path of Exile 2 Level 100 Character Comes After 92 Hours of Grinding and Hundreds of Exalted Orbs",
+   "game": "Path of Exile 2",
+   "event": "path of exile 2 first level 100",
+   "msg": 1926
+  },
+  {
+   "id": "366db86d11da",
+   "ts": 1797537326.965444,
+   "source": "IGN",
+   "title": "The Duskbloods Will Be Fortnite for Goths (and Deep-Sea Divers)",
+   "game": "The Duskbloods",
+   "event": "fromsoftware the duskbloods preview details",
+   "msg": 1927
   }
  ],
  "pending": {
-  "ab70efba6fcd": {
-   "url": "https://www.pcgamer.com/gaming-industry/house-house-pulls-untitled-goose-game-from-xbox-store-donates-revenue-to-bds-movement/",
-   "source": "PC Gamer",
-   "title": "House House pulls Untitled Goose Game from Xbox store, donates revenue to BDS movement",
-   "summary": "This comes after House House dev Jake Strasser spoke in support of BDS at The Game Awards.",
-   "content": "<p><br></p> Australian developer House House confirmed to The Verge that it has pulled its second game, 2019's Untitled Goose Game, from sale on the Xbox store. The move is in line with House House's avid support of the Boycott, Divestment, and Sanctions (BDS) movement against Israel over the genocide of Palestinians in Gaza and illegal settlement of the West Bank. BDS has designated Xbox as a priority boycott target in response to parent company Microsoft's extensive business dealings with the Israeli military. House House refused to put its latest game , Big Walk, on the Xbox store for the same reason. Untitled Goose Game remained on sale on the Xbox Store following the publisher's 2025 designation as a BDS priority target. House House developer Jake Strasser told The Verge that the studio will donate to BDS \"all revenue the game generated on Xbox from the date it was made a priority target.\" Strasser made waves at the 2026 Game Awards last week by using his acceptance speech to declare \"Free Palestine,\" and to call on viewers to \"cancel your Game Pass subscription, boycott Xbox games.\" Microsoft provided the following statement in response: \"We respect the right of creators and players to express their views. We take human rights seriously, including how our technology is used around the world. Following an investigation into the use of Microsoft technology by the Israeli Ministry of Defense, Microsoft discontinued certain cloud storage and AI services to the Ministry and has strengthened its oversight and safeguards. \"The findings and actions Microsoft is taking are available at https://aka.ms/2025InvestigationSummary \" Microsoft's statement references a specific contract between itself and Israeli intelligence services. Microsoft's Azure cloud services were used to store data intercepted from telecommunications in the West Bank, supporting surveillance of Palestinians by the Israeli government. This data was stored on servers in Europe, potentially in violation of EU law. Joint reporting by The Guardian , +972 Magazine , and Local Call pressured Microsoft to internally investigate the relationship, then pull out of this contract and shake up management at its Israeli subsidiary . Microsoft maintains other contracts with the Israeli government, and BDS has not removed the company from its boycott list. 2026 games : All the upcoming games Best PC games : Our all-time favorites Free PC games : Freebie fest Best FPS games : Finest gunplay Best RPGs : Grand adventures Best co-op games : Better together",
-   "image": "https://cdn.mos.cms.futurecdn.net/xKT9SfKYH4LgBeupNcFLfW-1920-80.png",
-   "ts": 1797097550.7279992,
-   "msg": 1577
-  },
-  "c794dc75669d": {
-   "url": "https://www.pcgamer.com/games/grand-theft-auto/grand-theft-auto-vice-city-review-2003/",
-   "source": "PC Gamer",
-   "title": "Grand Theft Auto: Vice City review (2003)",
-   "summary": "Viva anarchy - it's the finest, Day-Glo-est hour yet for the Grand Theft Auto series",
-   "content": "null Special commentary on this classic PC Gamer review provided by: From the archives: The review below appears as originally rwritten, with only minor changes in formatting and screenshots. By Alec Meer. Grand Theft Auto: Vice City review - PC Gamer #124 (July 2003) I've been naughty. I've been bad. I've even been evil. I've lied to parents and I've lied to girlfriends. I've stolen, I've threatened, I've cheated. I even once tried to beat up the one boy in the school (and probably the nation) smaller and weaker than me with a Tupperware lunchbox full of Dairylea sandwiches. Now I regret everything and nothing. But in Vice City, at least I have an excuse for being a terrible, horrible person. I see a yellow car - surely the rarest, and in my needy, materialistic world view, therefore the most coveted automobile colour - and I can't help but lightly brush against the door handle as I pass, testing it gently with tremulous, questing fingers, smiling slightly and just... wondering. And I know why. Why I feel the urge to impassively beat to a pulp with her own handbag the woman with the pushchair impeding my progress through WHSmith. And. I. Feel. Good. Because not only can I mercifully go home and safely live out every single violent fantasy that my head has space for on my PC, but now I can do it while hollering in baritone insanity, “THERE'S NOTHING THAT A HUNDRED MEN OR MORE COULD EVER DO, I BLESS THE RAINS DOWN IN AFRICA, GONNA TAKE SOME TIME TO DO THE THINGS WE NEVER HAD.\" The Property Ladder (Image credit: Rockstar Games) The ability to buy property is one of Vice City's biggest new features. Gain enough money (through missions and killings) and you can snap up buildings around the city, where you can save the game and store cars. Later, you can buy businesses, such as porn studios and strip joints, which unlock more missions and earn you daily cash. You are Tommy Vercetti, recently released from stir and making his way in Vice City. Various employers offer you work in a non-linear fashion, with individual missions leading into short story arcs. Typically, these stories ultimately end with you taking over an opposing crim’s estates and business in Scarface fashion. To not like this game is to hate videogames. To like it means you're a twisted little individual, and a blasé, massmarket conformist like the rest and best of us. But don't worry, that's fine. I'm fully aware that this is, after all, a game in which you can kill a lot of people and do some driving and shooting - but in a more entertaining way than anywhere else. Granted, it's not without its flaws: repetitive missions, some dodgy Al and physics, and city interactivity is limited by its PS2 origins. Most prominently, it’s a repeat performance of a show we've seen four times before, albeit one that's light years ahead of its predecessors. But then Vice City really is spectacular, and possibly the most polished game you're likely to see this side of a Brasso factory. The production values alone are insanely high. The presumable cost of all the Hollywood actors, from the so-so (Ray Liotta) to the legendary (Dennis Hopper) and the sublime Tourettism of Luis Guzman, together with the 100-plus tracks of ‘80s hits, is mindboggling, and a harsh reminder of just how populist Grand Theft Auto IlI was, no matter how much it felt like it was yours, heart and soul. (Image credit: Future) This review was originally published in PC Gamer #124 (UK, June 2003) . You can still subscribe to PC Gamer to get new issues of the magazine (in print!) every month. But that's irrelevant. Almost. The lurking, irrepressible problem that dogged the grimy but alluring heels of GTA Ill and held it back from real greatness is now gone. The last game would seemingly only run on one in three PCs, and probably only if it had been built by the screwdriver of the gods. Now it's almost impossible to recall the jerking and stuttering, the screwed-up fogging or the illegible text — Vice City runs smooth",
-   "image": "https://cdn.mos.cms.futurecdn.net/MpG4sq4nhSBfgJKr5qJzrT-1920-80.jpg",
-   "ts": 1797100750.4813929,
-   "msg": 1578
-  },
-  "af1e41a00f4c": {
-   "url": "https://www.gamesradar.com/games/rpg/star-wars-knights-of-the-old-republic-2-lead-would-be-very-sad-if-the-kotor-remake-messed-around-with-the-bioware-rpgs-dialogue/",
-   "source": "GamesRadar",
-   "title": "Star Wars: Knights of the Old Republic 2 lead \"would be very sad\" if the KOTOR Remake messed around with the dialogue",
-   "summary": "\"There wasn't a moment in KOTOR 1 where I was taken out of the experience by the dialogue,\" says Chris Avellone",
-   "content": "<p>I joined GamesRadar+ in May 2022 following stints at PCGamesN and PocketGamer.Biz, with some freelance for Kotaku UK, RockPaperShotgun, and VG24/7 thrown in for good measure. When I'm not running the news team on the games side, you'll find me putting News Editor duties to one side to play the hottest JRPG of 20 years ago or pillaging the depths of Final Fantasy 14 for a swanky new cloak – the more colourful, the better.</p> The lead designer of Star Wars: Knights of the Old Republic 2 says news of a KOTOR remake initially made him \"uncomfortable\" because of suggestions that the dialogue would be changed. As part of a developer roundtable (below), former Obsidian Entertainment lead Chris Avellone recalls his initial reaction to Star Wars: Knights of the Old Republic Remake in a clip that's making the rounds on social media. For Avellone, suggestions the dialogue might be changed to sound more contemporary threw up a \"red flag\" because BioWare's iconic RPG is good enough as it is. \"There wasn't a moment in KOTOR 1 where I was taken out of the experience by the dialogue,\" he says. \"So, the fact that someone would feel the need to change it bothered me a little bit, where I'm like, 'I don't see what needs to be changed about this.' And I really enjoyed playing KOTOR 1 the way it is. \"Like, I thought it hit all the touchstones of what makes Star Wars Star Wars and then elevated it to a really great story in addition. I would be very sad if someone messed around with that formula and tried to put their brand new spin on things because I just don't think it would be appropriate.\" Avellone goes on to say that freshening up the dialogue for KOTOR 3 would be \"great,\" as would doing so for any future Star Wars product. As a fan, though, he hopes KOTOR remains the same as he remembered it. While the video went up yesterday, it's worth noting that it was likely recorded before the Knights of the Old Republic Remake resurfaced at The Game Awards. Since then, we've gotten some details about how the KOTOR remake handles the events of the OG RPG. \"In retelling this story, we saw opportunities to reinforce the original narrative by recontextualizing certain events and giving more depth to others,\" game director Ivan Zorkic tells the official Star Wars website. \"The intention was not to take the narrative in a new direction, but to stay true to the intent of the original. We call this 'the campfire principle,' comparing it to people gathering around a fire and listening to someone retell a beloved tale. It is the same legend, but a different storyteller.\" It looks like Star Wars: Knights of the Old Republic Remake will be broadly faithful to the OG RPG, though some elements might be expanded beyond what you remember. Mind you, this doesn't quite address how the dialogue will be handled, though I imagine there will be some freshening up. As for how it impacts the experience, I'm happy to wait and see how the KOTOR remake feels when I get my hands on it before passing judgment. It sounds like some changes are being made to bring this one in line with what you'd expect from a modern RPG, though only time will tell if it'll stick the landing. Fittingly, Star Wars: Knights of the Old Republic Remake calls on a Mass Effect and Dragon Age veteran to bring the iconic BioWare RPG's protagonist to life.",
-   "image": "https://cdn.mos.cms.futurecdn.net/R8dDZJkPisoftjfm7Xgz7K-1920-80.jpg",
-   "ts": 1797100752.3037245,
-   "msg": 1579
-  },
   "bd0f93ba19f6": {
    "url": "https://www.polygon.com/switchboard-game-awards-zelda-ocarina-of-time-art-direction/",
    "source": "Polygon",
@@ -13225,7 +13167,37 @@
    "image": "https://cdn.mos.cms.futurecdn.net/Ew9bQTUUihnM5rx7nh6UHD-1920-80.jpg",
    "ts": 1797535146.2942457,
    "msg": 1924
+  },
+  "0dd5cc03c1c2": {
+   "url": "https://www.ign.com/articles/inspired-by-red-dead-redemption-2-the-witcher-4-side-content",
+   "source": "IGN",
+   "title": "Inspired by Red Dead Redemption 2, CD Projekt Built a Team Just to Make Side Content in The Witcher 4",
+   "summary": "CD Projekt Red built an entire team just to make The Witcher 4’s side activities as exciting and rewarding as the main quests. It’s all thanks to a certain cowboy.",
+   "content": "CD Projekt Red built an entire team just to make The Witcher 4 ’s side activities as exciting and rewarding as the main quests — and it’s all thanks to a certain cowboy. Red Dead Redemption 2 was a big influence on CDPR. Inspired by the way it rewards players who explore, the Polish developer splintered off a team to work on The Witcher 4’s side content. With a team of 500 compared to Rockstar’s 4,700, CDPR knows it can’t do everything. But a stronger sense of exploration is something that could really elevate its RPG series, and something that was lacking in The Witcher 3, which peppered its map with question marks and repeatable content. For us, it’s about picking our battles, choosing the right things,” narrative director Philipp Weber told Bloomberg . “We can’t do everything, so let’s do the things that are most important.\" Game director Sebastian Kalemba called Red Dead Redemption 2 one of his favorite games of all time, proving he has immaculate taste. “The game motivates me enough to not use any fast travel, just roam the world, because I know I’ll encounter something interesting,” Kalemba said. That’s the kind of feeling CDPR wants to bring to The Witcher 4, which features a similarly sweeping open world, where large swathes of natural landscape stretch for miles between towns and cities. Making a team dedicated to side content means they can fill that landscape with more organic encounters and discoveries, rather than relying on map markers, monsters, and Ubisoft-style clean-up activities. “In 2022, when we released the ‘Complete Edition’ of The Witcher 3, I pushed very hard that the default option on our map would turn off all of those question marks,” Weber said. “So maybe that’s a bit of a hint to where the journey is going.” Back in 2025, CDPR showed off a tech demo for The Witcher 4 , which highlighted bespoke tech the team was adding to Unreal Engine, as well as showing a hint of the kind of game the team was making. At one point, protagonist Ciri knocked into an NPC, spilling their basket of fruit on the ground. This prompted pigs to leave their pen to eat the fruit, and a couple of children ran over to grab some before running away. It should be a more reactive and surprising world for players to explore. If you want to know more about the game, check out IGN’s interview with Lady Gaga , who’s playing a monster in The Witcher 4. We also spoke to CDPR about The Witcher 4’s quest design , narrative, and how Ciri’s personality impacts what choices you can make.",
+   "image": "https://assets-prd.ignimgs.com/2026/12/17/ss-437540cf4ea0035d10614c90fade34233132dcb1-1920x1080-1797525899261.jpg",
+   "ts": 1797537323.5967278,
+   "msg": 1925
+  },
+  "fbc3453c1844": {
+   "url": "https://www.ign.com/articles/world-first-path-of-exile-2-level-100-character-comes-after-92-hours-of-grinding-and-hundreds-of-exalted-orbs",
+   "source": "IGN",
+   "title": "World First Path of Exile 2 Level 100 Character Comes After 92 Hours of Grinding and Hundreds of Exalted Orbs",
+   "summary": "Path of Exile 2 hasn't even been out a week, but the race to be the \"Herald of the First Edict\" finally ended last night as ResurrectEndlessFlame, piloted by heygyus#0416, became the first level 100 character at the tail end of a 24-hour stream.",
+   "content": "Path of Exile 2 hasn't even been out a week, but the race to be the \"Herald of the First Edict\" finally ended last night as ResurrectEndlessFlame, piloted by heygyus#0416, became the first level 100 character at the tail end of a 24-hour stream. In just around 5 days, player heygyus#0416 put in a little over 92 hours into his character, hitting level 100 on an Acolyte of Chayula Monk. And, while that would usually be a badge of honor in any ARPG or MMO, in Path of Exile 2, the first character to hit max level is given the option to sacrifice their character to give everyone else in the league a free skill point. And, of course, heygyus did just that. Once you become the first level 100 character in a given league, you can go to the Site of the Chosen and step into a big central chamber. Then, the game will greet you with a choice to become the 'Martyr of the First Edict,' giving you a dialogue box that says \"Your strength is unquestioned. Your resolve unbreakable. Are you ready, Martyr?\" Then, your character gets permanently destroyed and everyone else can then go to the Site of the Chosen and claim a free skill point. Heygyus streamed the event over on Twitch , and he hit max level about 23 hours into a marathon stream. However, he didn't throw himselves into the vat straight away, instead waiting for that 24th hour to tick over. In the meantime he stripped off all of his incredibly powerful gear and either stowed it in his stash or gave it away to his friends. He also took the time to strip all of his ability gems, shoving those in his stash as well, likely so that he could level another seasonal character with a bit less of the grind. Once that was all done, he invited a bunch of friends to his party so that they could warp to the same instance of the Site of the Chosen where he would ultimately sacrifice his character. By the time he actually stepped into the chamber it looked like there were dozens of characters running around in there, and they took the time to organize themselves to take screenshots, and some players even traded him some robes so that he looked like a proper martyr when he stepped into the chamber. But, scrolling back through the VOD, it's impressive just how expensive racing to max level is. Heygyus got there by grinding maps, which is to be expected, but he specifically stacked experience bonuses to do it. Near the end he was running out of the materials to guarantee that affix on his waystones and tablets, and so he went to the market to buy them from other players – and they were expensive . From what I could tell, some players were charging up to 120 Exalted Orbs for each stack, and heygyus was buying stacks of the things. To put that into perspective, I just beat the campaign last night and I have 26 Exalted Orbs. Though, I guess that's the difference between 92 hours of focused grinding and 30 hours of listening to the Hooded One repeatedly tell me that the world is doomed so I can soak up the lore. After heygyus hit max level, he checked his play time, deaths and kills, and it's surprising how many times he died in the process of his feat. Over the 92 hours he clocked so far this league, he died 190 times and killed 1,051,161 monsters. So, if you're playing through PoE 2 and you're worried that you're dying alot, that's just proof that everyone does. Path of Exile 2's full release is off to an excellent start. The game hit almost a million concurrent players when it first dropped, and even at the time of writing, it's holding strong at 467,976 concurrents on Steam alone . That makes it the third-most played game on Steam right now, right under Dota 2 and beating out PUBG. So, while there are some players who might be dreading replaying the campaign over and over in future seasons, things are looking good for Grinding Gear Games' huge ARPG. It doesn't hurt that the developer is already releasing huge fixes for the game .",
+   "image": "https://assets-prd.ignimgs.com/2026/11/06/pathofexile2areturntooriathacts5and6trailer-ign-blogroll-1794004065810.jpg",
+   "ts": 1797537325.2597353,
+   "msg": 1926
+  },
+  "366db86d11da": {
+   "url": "https://www.ign.com/articles/the-duskbloods-will-be-fortnite-for-goths-and-deep-sea-divers",
+   "source": "IGN",
+   "title": "The Duskbloods Will Be Fortnite for Goths (and Deep-Sea Divers)",
+   "summary": "The Duskbloods is FromSoftware's second go at a dedicated PvPvE game, but this time it looks much more full-blooded than Elden Ring Nightreign - will it be 2027's Fortnite for goths?",
+   "content": "FromSoftware is a dab hand at kicking players from all sides – a pastime we now call PvPvE. Demon’s Souls featured a boss controlled by a real person. Dark Souls and Elden Ring players still swap messages of encouragement ( among other things ). Some go further, visiting other worlds to kill their host or help them beat a boss. Elden Ring Nightreign embraced multiplayer entirely, putting players on the same side to face a gnarly roguelike – and although upcoming Switch 2 exclusive The Duskbloods shares many similarities to Nightreign’s ramping power fantasy, friendship is entirely optional. In The Duskbloods’ 30-minute matches, up to eight players compete to earn Virtue whilst hunting for gear and experience. There are plenty of avenues for gaining Virtue, as we found while playing : the PvP-inclined can target other players, whilst shyer folk can earn Virtue through exploration and taking on computer-controlled baddies. Whichever you prefer, what matters is staying ahead – players who fall behind on Virtue are eliminated until just three remain to duke it out, although director Hidetaka Miyazaki has teased an unseen co-operative finale . By embracing that broader spectrum, The Duskbloods promises to be more full-blooded than Nightreign. Git Gun Still, The Duskbloods leans much further into PvP than past FromSoftware titles. The two trailers we’ve seen so far have been packed with clashes between playable Bloodsworn; their vampire-esque powers allowing for lightning-fast dodges, blood magic, and gravity-defying fights above cobbled city streets. “As a general concept, they’re similar to vampires, but they are not portrayed as the horrifying monsters you might associate with traditional vampirism,” Miyazaki told Nintendo . “We tried to extract the sort of romantic aspects we found interesting from concepts such as vampires and ‘blood’ and reinterpreted them as the Bloodsworn [...] Their actions are more dramatic than anything seen in our previous titles.” By embracing a broader spectrum of playstyles, The Duskbloods promises to be more full-blooded than Nightreign. ‘Interesting’ is a heavy-lifter. There’s an old man who can transform into a dinosaur, a deep-sea diver with an old-timey jetpack, and an assassin with a giant snake. Each has their own unique abilities – the diver, Zork, can launch himself as a human missile – and can be customized further by dabbling in their ‘blood history’ to tweak abilities and appearance. They also offer a fair representation of FromSoftware’s looser PvP style, in which there is sometimes only so much you can do about a hitbox bigger than god. Each character could all have been plucked from Bloodborne’s Victorian Gothic style, but their range of archetypes suggest Nightreign was once again a springboard. I spent 40+ hours obsessed with Nightreign’s Raider, sharing a penchant for colossal weapons and poise-parrying bosses ten times his size, and adored the way these heroes squeezed end-game build fantasies into 30-odd minutes of hectic fun. The Duskbloods has an opportunity for all-new fantasies – Miyazaki is partial to Zork, whereas I already have my eye on dino-daddy Senator Samir Patres. By doubling down on player combat in that fresher setting – where players don’t risk being sent back to a distant bonfire or losing hours-worth of Runes – The Duskbloods will likely introduce whole new crowds to the silly thrills of PvP. I’m selfishly glad. I’ve spent hours ambushing players in Marathon, sneaking through Escape from Tarkov raids, and brawling in Dark Souls 3’s unofficial fight clubs. For me, PvPvE requires every letter of its convoluted initials to thrive – not because I want to engage with it every match, but because the unpredictability of real people adds an underlying thrill. FromSoftware knows the value of these mutual spaces like few others, but has rarely committed to them so entirely before – making The Duskbloods a real treat for newcomers and sickos alike. Toothless? If I still can’",
+   "image": "https://assets-prd.ignimgs.com/2026/12/16/lookback-lookforward-theduskbloods-blogroll-1797423453869.jpg",
+   "ts": 1797537326.965458,
+   "msg": 1927
   }
  },
- "updated_at": "2026-12-17T19:23:02Z"
+ "updated_at": "2026-12-17T19:59:23Z"
 }
