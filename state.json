@@ -2228,7 +2228,18 @@
   "f3ee45f9ba72": 1797528328.8817925,
   "0174bee87e17": 1797528328.881827,
   "28430209b520": 1797528330.6563346,
-  "49933a666e9b": 1797528332.4299061
+  "49933a666e9b": 1797528332.4299061,
+  "0be36ddb84ba": 1797530520.0840664,
+  "2bba22f051a8": 1797530520.0840998,
+  "f836d1d37ac6": 1797530563.119086,
+  "9510b843d472": 1797530563.1191611,
+  "37818a59ae2b": 1797530564.821449,
+  "21f8e389a783": 1797530564.821522,
+  "25565ca6801c": 1797530566.52748,
+  "316b46a67346": 1797530566.527539,
+  "be1477360cf3": 1797530650.6445775,
+  "3b48562ff3b2": 1797530652.3592548,
+  "62570eefe040": 1797530652.3593152
  },
  "sent": [
   {
@@ -10105,59 +10116,54 @@
    "game": "Clutch",
    "event": "maverick games explains clutch ambition interview",
    "msg": 1913
+  },
+  {
+   "id": "2bba22f051a8",
+   "ts": 1797530561.918977,
+   "source": "Polygon",
+   "title": "After 3 Hours, Clutch Isn’t Quite the Forza Horizon Replacement We Expected Yet",
+   "game": "Clutch",
+   "event": "clutch preview impressions racing game",
+   "msg": 1914
+  },
+  {
+   "id": "9510b843d472",
+   "ts": 1797530563.6213398,
+   "source": "Eurogamer",
+   "title": "Following the reveal of Injustice 3, fighting game players are reminiscing about the series' best - and wackiest - moments",
+   "game": "Injustice 3",
+   "event": "injustice 3 fans reminisce best moments",
+   "msg": 1915
+  },
+  {
+   "id": "21f8e389a783",
+   "ts": 1797530565.3273983,
+   "source": "GamesRadar",
+   "title": "RPGs like Baldur's Gate 3 \"stand on the shoulders of what BioWare helped build,\" says Mass Effect and Dragon Age star",
+   "game": "Baldur's Gate 3",
+   "event": "bioware legacy discussed by rpg star",
+   "msg": 1916
+  },
+  {
+   "id": "316b46a67346",
+   "ts": 1797530567.2820485,
+   "source": "GamesRadar",
+   "title": "FF7 Revelation lead has 1 regret about the remake, even if the plot \"would have completely changed\"",
+   "game": "Final Fantasy VII Remake",
+   "event": "ff7 remake lead talks about plot regret",
+   "msg": 1917
+  },
+  {
+   "id": "be1477360cf3",
+   "ts": 1797530651.1591654,
+   "source": "GamesRadar",
+   "title": "The Witcher 4 is sticking with schools despite book author Andrzej Sapkowski's opinion, CDPR says",
+   "game": "The Witcher 4",
+   "event": "the witcher 4 keeps witcher schools",
+   "msg": 1918
   }
  ],
  "pending": {
-  "7043ac9bb3bc": {
-   "url": "https://www.gamesradar.com/games/rpg/star-wars-knights-of-the-old-republic-remake-builds-upon-the-original-but-devs-assure-the-rpg-isnt-here-to-take-the-narrative-in-a-new-direction/",
-   "source": "GamesRadar",
-   "title": "Star Wars Knights of the Old Republic Remake isn't here to \"take the narrative in a new direction\"",
-   "summary": "\"It is the same legend, but a different storyteller.\"",
-   "content": "<p>Kaan freelances for various websites including Rock Paper Shotgun, Eurogamer, and this one, Gamesradar. He particularly enjoys writing about spooky indies, throwback RPGs, and anything that's vaguely silly. Also has an English Literature and Film Studies degree that he'll soon forget.</p> The Star Wars: Knights of the Old Republic remake is giving the beloved OG Xbox RPG a fresh new coat of paint more than two decades after its landmark release, but the developers behind this new KOTOR promise they're not taking \"the narrative in a new direction.\" \"For fans of the original, our goal is to recapture the experience and the magic of playing it for the first time,\" co-game director Ivan Zorkic says in a chat with the official Star Wars website , following the remake's re-debut at The Game Awards . \"We don't want to change the essence of the story. We're staying true to who these beloved characters are.\" Developer Saber Interactive is holding on to KOTOR's special sauce by casting each of the companion's original voice actors , except for John Cygan, \"who sadly passed away.\" But that mindset also extends to the game's narrative. Zorkic explains that players might have different expectations thanks to 20 years of hindsight, so there's also an opportunity to expand on what made Knights of the Republic so brilliant all those years ago: \"In retelling this story, we saw opportunities to reinforce the original narrative by recontextualizing certain events and giving more depth to others. The intention was not to take the narrative in a new direction, but to stay true to the intent of the original. We call this 'the campfire principle,' comparing it to people gathering around a fire and listening to someone retell a beloved tale. It is the same legend, but a different storyteller.\" As for the classic game's sometimes brutal RPG choices, the team is preserving all of the most memorable decisions while adding a few new ones. \"We don't want to diminish their weight or soften their consequences,\" fellow game director Uros Banjesevic adds. \"Through your decisions, you forge your own path toward the light or the dark side. As different as these two philosophies are, we want the choices that lead you down either path to feel believable and meaningful.\" Older games had the benefit of leaving things to the players' imaginations more often, in similar ways to books - not everything is on the page, so your brain colours in the blanks. But with a highly-detailed cinematic game of this ilk, Banjesevic explains that \"less is left to the imagination than it was two decades ago\" and \"you need to fill in some gaps and reconcile some details.\" However, he adds, \"we didn't change anything for the sake of change.\" Fittingly, Star Wars: Knights of the Old Republic Remake calls on a Mass Effect and Dragon Age veteran to bring the iconic BioWare RPG's protagonist to life",
-   "image": "https://cdn.mos.cms.futurecdn.net/MGtajybgCrzrtgXtxwwx5m-1920-80.jpg",
-   "ts": 1797089992.5638516,
-   "msg": 1566
-  },
-  "8febd064a607": {
-   "url": "https://www.polygon.com/fortnite-future-plans-wonk-style-ui-overhaul-2027/",
-   "source": "Polygon",
-   "title": "Fortnite Officially Reveals Big Plans for the Future",
-   "summary": "Epic Games is working on a \"wonky\" overhaul for Fortnite, changing its style and UI to return it to its roots.",
-   "content": "Despite the changes each chapter and season, Fortnite has followed the same formula for years. Now, with Fortnite Infinite, the game is headed in a different direction, and a major overhaul of key features appears to be in the works.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/one-piece-luffy-and-zoro.jpg",
-   "ts": 1797089994.178043,
-   "msg": 1567
-  },
-  "1c7eb1a2630d": {
-   "url": "https://www.gematsu.com/2026/12/digimon-story-time-stranger-expansion-a-heros-eternal-legacy-story-trailer",
-   "source": "Gematsu",
-   "title": "Digimon Story: Time Stranger expansion ‘A Hero’s Eternal Legacy’ – ‘Story’ trailer",
-   "summary": "Publisher Bandai Namco and developer Media.Vision have released the story trailer for Digimon Story: Time …",
-   "content": "Publisher Bandai Namco and developer Media.Vision have released the story trailer for Digimon Story: Time … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Digimon-Story-DLC_12-12-26.jpg",
-   "ts": 1797093702.0874104,
-   "msg": 1568
-  },
-  "9c17158ab56d": {
-   "url": "https://www.gematsu.com/2026/12/romance-of-the-three-kingdoms-xv-announced",
-   "source": "Gematsu",
-   "title": "Romance of the Three Kingdoms XV announced",
-   "summary": "Publisher Koei Tecmo and developer Kou Shibusawa have announced Romance of the Three Kingdoms XV, …",
-   "content": "Publisher Koei Tecmo and developer Kou Shibusawa have announced Romance of the Three Kingdoms XV… Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Sangokushi-15-Ann_12-12-26.jpg",
-   "ts": 1797093703.769171,
-   "msg": 1569
-  },
-  "0a01f626a856": {
-   "url": "https://www.pcgamer.com/games/survival-crafting/undead-labs-studio-head-says-that-surviving-the-summer-after-xboxs-departure-was-like-catching-falling-knives-every-day/",
-   "source": "PC Gamer",
-   "title": "Undead Labs studio head says that surviving the summer after Xbox's departure 'was like catching falling knives every day'",
-   "summary": "\"I had mentally prepared for the situation that we found ourselves in.\"",
-   "content": "<p>Rick has been fascinated by PC gaming since he was seven years old, when he used to sneak into his dad's home office for covert sessions of Doom. He grew up on a diet of similarly unsuitable games, with favourites including Quake, Thief, Half-Life and Deus Ex. Between 2013 and 2022, Rick was games editor of Custom PC magazine and associated website <a href=\"http://bit-tech.net/\" target=\"_blank\">bit-tech.net</a>. But he's always kept one foot in freelance games journalism, writing for publications like Edge, Eurogamer, the Guardian and, naturally, PC Gamer. While he'll play anything that can be controlled with a keyboard and mouse, he has a particular passion for first-person shooters and immersive sims.</p> State of Decay 3 developer Undead Labs was one of numerous studios to be cast adrift during Xbox's \"reset\" that began earlier this year . It could easily have been the end of the road for Undead Labs, but the studio has managed, for the moment at least, to secure its future through a new publishing deal and an employee-owned structure. Yet according to studio head Philip Holt, the road to becoming (mostly) self-sufficient has been far from easy. In an interview for Edge Magazine's Knowledge newsletter, Holt revealed that he was informed of Xbox's decision to divest from Undead Labs \"a matter of weeks\" before the public announcement. Despite this sudden change in fortunes—and the subsequent falling through of a potential buyout by a still-unnamed publisher—Holt remained hopeful about Undead Labs' future. \"I had sort of naïve optimism that no matter what, there was going to be a good outcome,\" Holt explained. \"I wasn't entirely sure of what the shape of the outcome was going to be, but I knew there was a solution to be found.\" Holt also said that he had \"mentally prepared for the situation we found ourselves in\" prior to Xbox's decision, and \"taken some initial steps of educating myself on what a management buyout would look like.\" This didn't make going through the experience any less challenging, however. \"So much of the summer was spent just trying to ensure that we survived,\" Holt said. \"At one point I told somebody it was like catching falling knives every day.\" After speaking to several publishers, Undead Labs eventually made a deal with UK outfit Secret Mode. \"They met our timelines without exploiting them, when they easily could have,\" Holt noted. The deal seems to have assisted in Undead Labs' transition to become employee-owned, with no additional investors. \"Publishing money is, in many regards, the best money you can get in the industry,\" Holt explained. \"You give up revenue for it, but you don't give up equity or control of your business.\" But this change came with a cost. In September, Undead Labs announced \"significant\" layoffs at the company, a subject Holt addressed a little during his chat with Edge. \"We had to come to terms with our own cost basis and make decisions about employees that couldn't make the journey.\" It's unfortunate that Undead Labs was unable to keep all of its employees with the studio. But it does appear to have spared State of Decay 3 from cancellation. The sequel's due to be released on March 3 next year, promising a new threat to fight within its simulation-heavy interpretation of a zombie survivalism. It doesn't look radically different from previous State of Decay games, but then, the series has never been the most daring of zombie survival sims, and that hasn't stopped it from being hugely popular in the past. 2026 games : All the upcoming games Best PC games : Our all-time favorites Free PC games : Freebie fest Best FPS games : Finest gunplay Best RPGs : Grand adventures Best co-op games : Better together",
-   "image": "https://cdn.mos.cms.futurecdn.net/QRtkHyqE2jDm6nwbNrUkbV-1920-80.jpg",
-   "ts": 1797093705.4870706,
-   "msg": 1570
-  },
   "a0fadd2ee971": {
    "url": "https://www.polygon.com/fortnite-winterfest-2026-reveal-trailer/",
    "source": "Polygon",
@@ -13107,7 +13113,57 @@
    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/clutch-red-car.png",
    "ts": 1797528337.7275856,
    "msg": 1913
+  },
+  "2bba22f051a8": {
+   "url": "https://www.polygon.com/clutch-hands-on-preview/",
+   "source": "Polygon",
+   "title": "After 3 Hours, Clutch Isn’t Quite the Forza Horizon Replacement We Expected Yet",
+   "summary": "Clutch, Maverick Games' take on the Forza Horizon formula, is a promising racing game that needs a bit of tuning before launch.",
+   "content": "With a series as successful as Forza Horizon , there’s not much need to change. Developer Playground Games has found consistency repeating its winning open-world driving formula in new locations every few years. But a little competition is healthy every now and then to keep a series from stalling out. In that way, Clutch might just be the friendly rival Forza has always needed.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/clutch-racing-cars.png",
+   "ts": 1797530561.9189832,
+   "msg": 1914
+  },
+  "9510b843d472": {
+   "url": "https://www.eurogamer.net/injustice-3-fighting-game-players-look-back-at-series",
+   "source": "Eurogamer",
+   "title": "Following the reveal of Injustice 3, fighting game players are reminiscing about the series' best - and wackiest - moments",
+   "summary": "One of the biggest reveals during The Game Awards 2026 was, of course, Injustice 3 , with NetherRealm chief creative officer Ed Boon walking on stage and giving the world the first official look at the studio's next DC fighter. In the wake of this announcement, fighting game fans are looking back at the series' most wild and madcap moments. Read more",
+   "content": "",
+   "image": "https://assetsio.gnwcdn.com/injustice-3-looking-back-custom-header.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "ts": 1797530563.6213453,
+   "msg": 1915
+  },
+  "21f8e389a783": {
+   "url": "https://www.gamesradar.com/games/rpg/rpgs-like-baldurs-gate-3-stand-on-the-shoulders-of-what-bioware-helped-build-says-mass-effect-and-dragon-age-star/",
+   "source": "GamesRadar",
+   "title": "RPGs like Baldur's Gate 3 \"stand on the shoulders of what BioWare helped build,\" says Mass Effect and Dragon Age star",
+   "summary": "She calls the EA studio's closure \"anticlimactic\" in the wake of its legacy",
+   "content": "<p>Jasmine is a Senior Staff Writer at GamesRadar+. Raised in Hong Kong and having graduated with an English Literature degree from Queen Mary, University of London, she started her games journalism career as a freelancer with TheGamer and Tech Radar Gaming before joining GamesRadar+ full-time in 2023. (You might also have seen a few of her shorter reviews printed in SFX Magazine!)</p><p>As part of the Features team, her duties include attending game previews and key international conferences such as Gamescom and Digital Dragons in between regular interviews, opinion pieces, and the occasional news or guides stint. In her spare time, you'll likely find Jasmine thinking/talking about Resident Evil, purchasing another book she's unlikely to read, or complaining about the weather.</p> Alix Wilton Regan of Tomb Raider, Mass Effect , and Dragon Age fame has spoken out on the unfortunate shuttering of BioWare, calling the studio's closure \"anti-climactic\", yet nevertheless influential. \"Studios like Larian and Remedy stand on the shoulders of what BioWare helped to build,\" she tells IGN in an interview . The actress says she \"genuinely cried\" when she heard the news, immediately calling up fellow Mass Effect alumni pals Alli Hillis (Liara) and Jennifer Hale (Commander Shepard) in shock. The trio were \"really gutted, really sad\", but she seemed to have mostly felt a profound sense of loss. \"It just felt like such an anticlimactic ending, such an anticlimactic ousting, of a studio that has been so important to video game culture,\" Wilton Regan said, specifically when it comes to its storylines. \"BioWare has been an absolute titan of the industry for the last 30 years, and studios like [ Baldur's Gate 3 developer] Larian or studios like [ Alan Wake 2 developer] Remedy stand on the shoulders of what BioWare helped to build. \"Of course they stand there on their own right,\" she clarifies, \"but BioWare really helped to build something in terms of narrative, in terms of player choice, in terms of the storyline, in terms of the depth and the quality on the Mass Effect games and the Dragon Age games.\" The loss was twofold; \"For me, a part of it was about losing [...] the incredible devs, those incredible minds, [but] it was also about the way they were shut[down]. It just seems so unjust.\" Wilton Regan is far from the only one who feels that way. BioWare's closure came with the dual sting of the cancellation of Mass Effect 5 , making for one of the year's biggest heartbreaks in the gaming industry. It's fair to point out the connective tissue between Larian and BioWare, too, considering that BioWare developed Baldur's Gate 2 and laid the foundation for Larian to work from. Mass Effect actor wants \"someone to buy\" the IP and bring the OG cast back, just like the KOTOR Remake: \"We would all step back in a heartbeat\"",
+   "image": "https://cdn.mos.cms.futurecdn.net/sNVjsSTFAEaGhD6nTpGSJT-1920-80.jpg",
+   "ts": 1797530565.3274024,
+   "msg": 1916
+  },
+  "316b46a67346": {
+   "url": "https://www.gamesradar.com/games/final-fantasy/final-fantasy-7-revelation-lead-has-1-regret-about-the-remake-trilogy-even-if-it-would-have-completely-changed-the-storyline/",
+   "source": "GamesRadar",
+   "title": "FF7 Revelation lead has 1 regret about the remake, even if the plot \"would have completely changed\"",
+   "summary": "Ultimately, he stands by his decision",
+   "content": "<p>Anthony is an Irish entertainment and games journalist, now based in Glasgow. He previously served as Senior Anime Writer at Dexerto and News Editor at The Digital Fix, on top of providing work for Variety, IGN, Den of Geek, PC Gamer, and many more. Besides Studio Ghibli, horror movies, and The Muppets, he enjoys action-RPGs, heavy metal, and pro-wrestling. He interviewed Animal once, not that he won’t stop going on about it or anything.</p> We're rapidly approaching Final Fantasy 7 Revelation right now, and the climax to Square Enix's mammoth redux of the genre-defining PS1 JRPG. It marks the end of what's been a decade of work for the development team, and although he's proud of everything they've accomplished, one lead has a particular area he'd revisit again if he could. Naoki Hamaguchi, co-director of Revelation and overseer of the new Final Fantasy 7 trilogy, talked about his regrets involving the three releases with French outlet JeuxVideo . An aspect he admits to wrestling with is putting \"more freedom in Remake's Midgar,\" where the first entry is largely set. \"You are a bit short on time [in Midgar] because it's essentially a race,\" he explains. \"So while I think it would have been good to give more freedom to players, if we had done that, it would have completely changed the storyline.\" It's somewhat of a surprising response, since Final Fantasy 7 Remake actually gives Midgar a lot more room in the overall story than in the original release. This is in large part due to, as Hamaguchi alludes to, the fact that you're hot-stepping through that entire portion. You've got Barrett, Cloud and Tifa destroying the Mako reactor, before Aerith is introduced in the slums, only to be kidnapped by the Turks. Cloud and the other two rescue her and they hightail it out of the dystopian metropolis before Shinra catches up to them again. There's a particular urgency to it that's less pronounced in Remake, letting it all breathe. Hamaguchi believes he \"made the right choice,\" in maintaining some sense of urgency and still pulling players away from the metal city for Rebirth and now Revelation. Perhaps we'll get to go back for the finale, even if it'll never quite be the same. Final Fantasy 7 Remake trilogy was so risky that it \"sends shivers down my spine,\" lead says, but he wouldn't change the JRPG's 3-part split: \"We would have had to cut too much\"",
+   "image": "https://cdn.mos.cms.futurecdn.net/u4VJrdiLWTwGdLq4vS9STK-1920-80.jpg",
+   "ts": 1797530567.2820518,
+   "msg": 1917
+  },
+  "be1477360cf3": {
+   "url": "https://www.gamesradar.com/games/the-witcher/the-witcher-4-is-sticking-with-schools-despite-book-author-andrzej-sapkowskis-opinion-on-them-cd-projekt-red-says-the-concept-of-schools-is-extremely-valuable/",
+   "source": "GamesRadar",
+   "title": "The Witcher 4 is sticking with schools despite book author Andrzej Sapkowski's opinion, CDPR says",
+   "summary": "Developers \"want to make schools a real thing\"",
+   "content": "<p><br></p> The Witcher 4 isn't shying away from the concept of schools – a concept that The Witcher books from Andrzej Sapkowski, CD Projekt Red's source material, don't actually include themselves. Well, not by the author's intention, anyway. Sapkowski himself has spoken out on the matter before , explaining that a line about the \"school of the wolf\" – Geralt's own, if you will – made its way into his book, The Last Wish, but it wasn't correct. That's why no other book mentions schools… but the games certainly do, and The Witcher 4 is shining the spotlight on witchers from various such schools. CD Pojekt Red doubles down on that choice in a new interview with PC Gamer . \"Introducing a new Witcher from School of Griffin is a big thing for us because we want to make schools a real thing,\" game director Sebastian Kalemba says. \"A school is not only a medallion, but it's everything else, too.\" It's a distinction – a marker of background, personality, and place within The Witcher's lore. For the Griffin school, which is tied with royalty and \"supported by the king, this means a royal duty. Their style of fighting depends on this unique background, too. As the Witchers under the Griffin school hail from Kovir, \"a hazardous place\" with formidable foes, their combat (and weaponry) reflects their experience. CD Projekt Red isn't put off by Sapkowski's opinion on schools in the series, either. Kalemba states as much, describing how the studio's canon is just that – its established canon, founded on the books, but not necessarily the same. \"Andrzej, I adore him, and he created an amazing world, but the way we approach the books and our games for us is canon,\" as Kalemba details. \"So, when Andrzej leaves us some breadcrumbs, it's great.\" What CD Projekt Red does with said breadcrumbs is up to the developers producing The Witcher RPGs – and when it boils down to the whole concept of schools, it's one they'd prefer to expand on. In fact, Kalemba concludes, \"The concept of schools is extremely valuable.\" There's plenty of world-building opportunity and more within it, so they're keen to work with it – and honestly, I'm excited to see where they take it in The Witcher 4 myself. The Witcher 4 star Lady Gaga \"actually played\" CD Projekt Red's RPG series before taking the role: \"I already knew the storytelling and the feeling of the world\"",
+   "image": "https://cdn.mos.cms.futurecdn.net/TZmf6q8XLhiK7EqdTm2zW5-1920-80.jpg",
+   "ts": 1797530651.159169,
+   "msg": 1918
   }
  },
- "updated_at": "2026-12-17T17:29:33Z"
+ "updated_at": "2026-12-17T18:08:07Z"
 }
