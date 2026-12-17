@@ -1,16 +1,6 @@
 {
  "telegram_offset": 990434169,
  "seen": {
-  "9063d821df2f": 1796302505.8683972,
-  "f902a8174b1e": 1796302505.8683972,
-  "71c8927c0b1a": 1796302548.8592708,
-  "b977f57d3763": 1796302550.5329626,
-  "affa7a2b349b": 1796302552.221456,
-  "ce184e5bb2ab": 1796302553.965323,
-  "699364265d07": 1796302555.781178,
-  "d2cf64f84cbe": 1796302557.4799054,
-  "7e30c3322f67": 1796302559.1614344,
-  "c013e0126b4a": 1796302559.1615422,
   "4301fc570448": 1796302772.4792025,
   "ffb09a3cce44": 1796302774.177317,
   "15a9b5475e1c": 1796302775.860023,
@@ -2192,72 +2182,14 @@
   "8baea7731a51": 1797509174.409012,
   "94d4710dfcdf": 1797509174.4090836,
   "b8d11905b14b": 1797509174.4090924,
-  "f91267ff128b": 1797509176.164876
+  "f91267ff128b": 1797509176.164876,
+  "dceac8f9b731": 1797512022.981941,
+  "9b3ae4889d52": 1797512058.2245977,
+  "fdd30b1802d3": 1797512058.2246268,
+  "e273c43b5d68": 1797512059.837522,
+  "6be675d185bb": 1797512073.947617
  },
  "sent": [
-  {
-   "id": "71c8927c0b1a",
-   "ts": 1796302549.3328364,
-   "source": "IGN",
-   "title": "GTA 6 Players Want More Things to Spend Money on, but What They Really Want Is a Totally Different Game",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 players discuss in game economy and money",
-   "msg": 918
-  },
-  {
-   "id": "b977f57d3763",
-   "ts": 1796302551.0213585,
-   "source": "Gematsu",
-   "title": "PlayStation Partner Awards 2026 Japan Asia winners announced",
-   "game": "",
-   "event": "playstation partner awards 2026 japan asia winners announced",
-   "msg": 919
-  },
-  {
-   "id": "affa7a2b349b",
-   "ts": 1796302552.765204,
-   "source": "IGN",
-   "title": "Yet Another PS5 System Software Update Goes Live as Sony's War on Jailbreaks Continues",
-   "game": "PlayStation 5",
-   "event": "ps5 system software update 14 40 released",
-   "msg": 920
-  },
-  {
-   "id": "ce184e5bb2ab",
-   "ts": 1796302554.5810573,
-   "source": "Gematsu",
-   "title": "Fate/EXTRA Record characters trailer – Leo Faction",
-   "game": "Fate/EXTRA Record",
-   "event": "fate extra record leo faction characters trailer released",
-   "msg": 921
-  },
-  {
-   "id": "699364265d07",
-   "ts": 1796302556.2797983,
-   "source": "IGN",
-   "title": "New Call of Duty: Modern Warfare 4 Map is Just a Single Hallway of Quick-Scope Death",
-   "game": "Call of Duty: Modern Warfare 4",
-   "event": "call of duty modern warfare 4 gets tiny maps",
-   "msg": 922
-  },
-  {
-   "id": "d2cf64f84cbe",
-   "ts": 1796302557.9613025,
-   "source": "VGC",
-   "title": "83% of Steam games released last month failed to hit 10 concurrent players, analysis finds",
-   "game": "",
-   "event": "most steam games fail to reach ten concurrent players",
-   "msg": 923
-  },
-  {
-   "id": "c013e0126b4a",
-   "ts": 1796302559.6508124,
-   "source": "Eurogamer",
-   "title": "Rockstar employees reportedly \"spooked\" by fears their GTA 6 bonuses could be impacted by voting to recognise union",
-   "game": "Grand Theft Auto VI",
-   "event": "rockstar employees spooked over gta 6 bonuses and union vote",
-   "msg": 924
-  },
   {
    "id": "4301fc570448",
    "ts": 1796302772.9771798,
@@ -9997,29 +9929,27 @@
    "game": "Halo",
    "event": "original halo veteran joins new halo studio",
    "msg": 1874
+  },
+  {
+   "id": "fdd30b1802d3",
+   "ts": 1797512058.6373954,
+   "source": "Eurogamer",
+   "title": "After being snubbed in The Witcher 3, CD Projekt Red is doing Iorveth justice and making him a key character in The Witcher 4",
+   "game": "The Witcher 4",
+   "event": "the witcher 4 iorveth key character",
+   "msg": 1875
+  },
+  {
+   "id": "e273c43b5d68",
+   "ts": 1797512072.7475078,
+   "source": "PC Gamer",
+   "title": "Hinterland just released the first gameplay footage of The Long Dark 2, and building a fire looks so complicated that I'm definitely going to freeze to death",
+   "game": "The Long Dark 2",
+   "event": "the long dark 2 first gameplay footage",
+   "msg": 1876
   }
  ],
  "pending": {
-  "c1dfb1d0cde2": {
-   "url": "https://www.pcgamer.com/games/gogs-winter-sale-has-more-than-600-games-on-sale-for-less-than-usd2/",
-   "source": "PC Gamer",
-   "title": "GOG's Winter Sale has more than 600 games on sale for less than $2",
-   "summary": "You might be surprised by what you can get for a toonie. You know what a toonie is, right?",
-   "content": "null If you ever hear a Canadian mention a \" toonie ,\" they're talking about our $2 coin, a common piece of currency that's so named for two reasons: First, because it's a two dollar coin, and second, because it followed the loonie, which is what we call our $1 coin. We're clever with the wordplay around these parts, eh. I tell you all this because GOG's Winter Sale kicked off today, and I've always enjoyed GOG's sales for their impressive selection of really cheap games they put up. Maybe it's perception more than reality, but if I've got five bucks and I want to squeeze as many games out of it as I can, a GOG sale is always my first destination. So with the GOG Winter Sale underway, I asked myself: What can I get for a toonie? GOG says it has 1,709 games for less than $2—and remember, that's $2 Canadian, so the list is going to be even longer if you're using US currency. That includes DLC, soundtracks, skins, and other sorts of non-game content, but it's a big pile of games too, and some good ones. Obviously your mileage will vary, but if I was recommending videogames that you can score for less than two bucks, these would be on the list: Far: Lone Sails Darkwood Freedom Fighters (worth it for the soundtrack alone, really) Battlefleet Gothic: Armada A Golden Wake The Council The Long Journey Home Escape Goat X2: The Threat This is really just a list of cheap games I like , fair enough, but there are hundreds more just like them, and the point is that if you want a new game and have a budget that's approximately 'one big bag of Doritos,' you should be able to score at least a couple here. And if you can push that allowable expenditure to a fiver, it's going to be like the gates of Heaven opening unto you. The gates of cheap videogame Heaven, anyway. GOG's Winter Sale is live now and runs until January 1, 2027. Grand Theft Auto 6 GTA 6 guide : One-stop info shop GTA 6 cars : The fastest and flashest GTA 6 unique weapons : The best to grab early Criminal profiles : GTA 6's honor system How to steal cars : All the ways to boost a ride",
-   "image": "https://cdn.mos.cms.futurecdn.net/5ksqqteshZoFah4KsLm8Vo-1920-80.jpg",
-   "ts": 1797023607.1922255,
-   "msg": 1534
-  },
-  "ced8cfa915b6": {
-   "url": "https://www.gamesradar.com/games/action-rpg/lords-of-the-fallen-2-boss-says-a-boxed-copy-pays-a-studio-about-half-of-what-a-digital-one-does-but-we-ship-the-disc-anyway/",
-   "source": "GamesRadar",
-   "title": "Lords of the Fallen 2 boss says \"a boxed copy pays a studio about half of what a digital one does\"",
-   "summary": "How generous of him",
-   "content": "null As generative AI threatens to upend the entire industry, and as exorbitant hardware prices show no signs of dropping, and as layoffs continue, some folks just want to be able to keep their games on the shelf with physical discs. It's certainly not the industry's most existential crisis, but the seemingly inevitable trend toward digital-only games does carry some concerning implications for game preservation and what it means to actually own a video game. That's why it's always important to listen carefully when a prominent game developer talks about digital versus physical releases, even though in this case it isn't easy to hear. Over on Twitter, Marek Tyminski, CEO of Lords of the Fallen 2 studio CI Games, shares his insights into the financial reality of releasing a game via the hybrid model of disc and digital compared to strictly digital. Unfortunately, he points out the unsurprising fact that digital-only releases are much easier on the wallet for developers and publishers, presumably because they eliminate physical manufacturing, production, and distribution costs. Tyminski says Lords of the Fallen 2 is getting a few retail editions: \"Physical: Standard Edition only. Disc in the box,\" with pre-orders opening \"store by store,\" and of course, the digital variant, which will include \"Standard, Deluxe, and Ultimate\" versions. \"No Collector's Edition at launch,\" he adds. \"Maybe something we look at later next year.\" \"The reality,\" he says, is that \"a boxed copy pays a studio about half of what a digital one does,\" and, \"An industry living mostly on physical sales could not fund today's games.\" Regardless, \"We ship the disc anyway,\" Tyminski says. Lords of the Fallen II editions:Physical: Standard Edition only. Disc in the box. Retail pre-orders are opening store by store. Not everywhere yet, more shortly.Digital: Standard, Deluxe and Ultimate.No Collector's Edition at launch. Maybe something we look at later next year.The reality: a boxed copy pays a studio about half of what a digital one does. An industry living mostly on physical sales could not fund today's games. We ship the disc anyway. December 11, 2026 Lords of the Fallen 2 had a big showing at this year's Game Awards , revealing an April 29, 2027 release date alongside a wickedly gruesome, but nonetheless stunning, gameplay trailer highlighting the Soulslike's aggressive combat, grapple mechanics, and brutal executions. As a known Soulslike hater , I'm not sure it's enough to convince me to pay money for one, but the fact that CI Games is continuing with physical releases despite the financial headwinds is certainly a point in its favor. Lords of the Fallen 2 lead says \"we're not FromSoftware\" as fans make Dark Souls comparisons: \"Love them but we're making our own thing\"",
-   "image": "https://cdn.mos.cms.futurecdn.net/tGYEmBPtYwPiW5J7rGY7rQ-1920-80.jpg",
-   "ts": 1797023608.8045812,
-   "msg": 1535
-  },
   "b6edc0f02b18": {
    "url": "https://www.pcgamer.com/games/the-6-biggest-no-shows-of-the-game-awards/",
    "source": "PC Gamer",
@@ -12999,7 +12929,27 @@
    "image": "https://www.videogameschronicle.com/files/2021/08/Halo-3-master-chief.jpg",
    "ts": 1797509174.9647386,
    "msg": 1874
+  },
+  "fdd30b1802d3": {
+   "url": "https://www.eurogamer.net/the-witcher-4-iorveth-returns-cd-projekt-red",
+   "source": "Eurogamer",
+   "title": "After being snubbed in The Witcher 3, CD Projekt Red is doing Iorveth justice and making him a key character in The Witcher 4",
+   "summary": "Aside from Lady Gaga's reveal as Orellia , arguably the biggest The Witcher 4 news from The Game Awards 2026 was the return of Iorveth (Iorweth), the Elven rebel who played a major role in The Witcher 2: Assassins of Kings . Read more",
+   "content": "",
+   "image": "https://assetsio.gnwcdn.com/Iorveth-witcher-4.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "ts": 1797512058.6374028,
+   "msg": 1875
+  },
+  "e273c43b5d68": {
+   "url": "https://www.pcgamer.com/games/survival-crafting/hinterland-just-released-the-first-gameplay-footage-of-the-long-dark-2-and-building-a-fire-looks-so-complicated-that-im-definitely-going-to-freeze-to-death/",
+   "source": "PC Gamer",
+   "title": "Hinterland just released the first gameplay footage of The Long Dark 2, and building a fire looks so complicated that I'm definitely going to freeze to death",
+   "summary": "It's a bit chilly outside in Hinterland's survival sequel.",
+   "content": "<p>Rick has been fascinated by PC gaming since he was seven years old, when he used to sneak into his dad's home office for covert sessions of Doom. He grew up on a diet of similarly unsuitable games, with favourites including Quake, Thief, Half-Life and Deus Ex. Between 2013 and 2022, Rick was games editor of Custom PC magazine and associated website <a href=\"http://bit-tech.net/\" target=\"_blank\">bit-tech.net</a>. But he's always kept one foot in freelance games journalism, writing for publications like Edge, Eurogamer, the Guardian and, naturally, PC Gamer. While he'll play anything that can be controlled with a keyboard and mouse, he has a particular passion for first-person shooters and immersive sims.</p> Three years on since it announced Blackfrost: The Long Dark 2 , Hinterland Studio has finally shown off an extended chunk of gameplay for its highly anticipated survival sequel. Echoing how the original game was revealed, the twenty-minute showcase focuses almost exclusively on building a fire in the sequel's picturesque, frozen wilderness. And after watching it, I feel like I need to take some sort of degree in survivalism, because building a fire in The Long Dark 2 looks seriously complicated. The video takes us through the step-by-step process of fire construction in the sequel, which is set five years after the first game in an even colder post-apocalyptic wilderness. In this frigid landscape, fire-starting begins with some good old fashioned wood collection. You need sticks, kindling and tinder for a basic fire, but warming up properly will require logs, which means chopping down trees. As a veteran digital lumberjack, The Long Dark 2's tree-felling looks impressively involved. You can chop down saplings and small trees with a hatchet, but larger trees will require a two-handed axe to fell efficiently. Once felled, you can cut the tree into smaller logs and split the logs into firewood. All these interactions seem very physical and nuanced, which is a good start for any survival game. So far, so straightforward. But then comes the process of building your fire. Every stick, log, pinecone etc is placed individually into the fire, producing a different amount of heat and burning at a separate rate. Fires also have a limited number of fuel slots, which you can increase by building a rock ring with individual stones. But building your fire too large and too hot risks making you sweat (which can lead to hypothermia), while standing too close to a fire for too long could singe your clothes. This system also means you can build different types of fires, like smoke signal fires and \"scout fires\". These give off low heat but also low light, meaning you're less likely to attract dangerous wildlife. Heat and cold are fully simulated too, with fires generating pools of warmth that are affected by factors like ambient temperature and surrounding insulation. If you're holding up in a cabin and you open the door, for example, you'll make the interior temperature of the cabin drop, shrinking the pool of warmth the fire produces and making it less fuel efficient. There's even a minigame for starting a fire in particularly damp or cold conditions, which requires your character to \"blow\" on the fire to help it get going. To be clear, I am 100% here for such an obsessive level of detail, and it's a great way to introduce the sequel's design philosophy. At the same time, I am definitely going to freeze to death within half an hour of launching this game. Simply watching the video, I had to scrub back several times because I lost track of the details. If I don't freeze to death, I'm going to get eaten by a bear or something because I'm so distracted calculating the burn rate of my campfire. Hinterland says it will be revealing more ideas and mechanics of The Long Dark 2 in future videos—including a \"safehouse\" system that is apparently an important part of the sequel. Based on the mechanics mentioned in this video, it sounds like having ",
+   "image": "https://cdn.mos.cms.futurecdn.net/tZV9pWJmDPWcQTbL6fZ9f9-1920-80.jpg",
+   "ts": 1797512072.7475135,
+   "msg": 1876
   }
  },
- "updated_at": "2026-12-17T12:10:10Z"
+ "updated_at": "2026-12-17T12:58:28Z"
 }
