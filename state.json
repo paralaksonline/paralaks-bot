@@ -2239,7 +2239,13 @@
   "316b46a67346": 1797530566.527539,
   "be1477360cf3": 1797530650.6445775,
   "3b48562ff3b2": 1797530652.3592548,
-  "62570eefe040": 1797530652.3593152
+  "62570eefe040": 1797530652.3593152,
+  "5eab6282acd9": 1797532103.368412,
+  "b4f66c4de9f5": 1797532103.368412,
+  "7db6cda8f1e1": 1797532161.0786898,
+  "128804874215": 1797532162.8861778,
+  "442aeda20012": 1797532164.525086,
+  "70872ca350fa": 1797532166.095195
  },
  "sent": [
   {
@@ -10161,49 +10167,45 @@
    "game": "The Witcher 4",
    "event": "the witcher 4 keeps witcher schools",
    "msg": 1918
+  },
+  {
+   "id": "7db6cda8f1e1",
+   "ts": 1797532161.6860383,
+   "source": "PC Gamer",
+   "title": "Phantom Blade Zero made me feel like a martial arts badass in a way few other games have—a panacea for any boss-battered soul",
+   "game": "Phantom Blade Zero",
+   "event": "phantom blade zero hands on preview impressions",
+   "msg": 1919
+  },
+  {
+   "id": "128804874215",
+   "ts": 1797532163.3249562,
+   "source": "GamesRadar",
+   "title": "Witcher 4 dev on Lady Gaga: \"She is Aurelia, she is, on all the layers, amazing\"",
+   "game": "The Witcher 4",
+   "event": "lady gaga character aurelia in the witcher 4",
+   "msg": 1920
+  },
+  {
+   "id": "442aeda20012",
+   "ts": 1797532164.8950744,
+   "source": "PC Gamer",
+   "title": "The Steam Winter Sale returns for 2026",
+   "game": "",
+   "event": "steam winter sale 2026 begins",
+   "msg": 1921
+  },
+  {
+   "id": "70872ca350fa",
+   "ts": 1797532166.62484,
+   "source": "PC Gamer",
+   "title": "A notorious puzzle stumped this roguelike's community for seven years, then it was solved using AI: 'It's like running a marathon 90% of the way and then I pick you up with a golf cart'",
+   "game": "Noita",
+   "event": "noita 7 year puzzle solved using ai",
+   "msg": 1922
   }
  ],
  "pending": {
-  "a0fadd2ee971": {
-   "url": "https://www.polygon.com/fortnite-winterfest-2026-reveal-trailer/",
-   "source": "Polygon",
-   "title": "Fortnite Officially Reveals Winterfest 2026 with 2-Minute Trailer",
-   "summary": "Fortnite's yearly festive event is nearly here, and it's shaping up to be the biggest on yet.",
-   "content": "Fortnite hosts several events throughout the year, letting fans celebrate their favorite seasons and holidays in-game. The biggest and most anticipated events are Fortnitemares and Winterfest. This year's Halloween-themed event was great — it introduced an array of franchises to Fortnite — but it's now behind us, so it's time to think about what's next.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/fortnite-winterfest-art-2026.jpg",
-   "ts": 1797093707.187572,
-   "msg": 1571
-  },
-  "10b51e11b557": {
-   "url": "https://www.pcgamer.com/games/resident-evil/resident-evil-fragments-is-the-lore-drop-ive-been-craving-from-capcom-heres-what-i-think-well-see-in-the-anthology-series/",
-   "source": "PC Gamer",
-   "title": "Resident Evil Fragments is the lore drop I've been craving from Capcom—here's what I think we'll see in the anthology series",
-   "summary": "Good news evil residents, we're going back to Arklay Mansion.",
-   "content": "<p>Elie is a news writer with an unhealthy love of horror games—even though their greatest fear is being chased. When they're not screaming or hiding, there's a good chance you'll find them testing their metal in metroidvanias or just admiring their Pokemon TCG collection. Elie has previously worked at TechRadar Gaming as a staff writer and studied at JOMEC in International Journalism and Documentaries – spending their free time filming short docs about Smash Bros. or any indie game that crossed their path.</p> I'm all caught up on everything we saw at The Game Awards , or should I call it Resident Evil showtime? Because, holy moly, did we get a lot of Umbrella action. There was another trailer for the Code: Veronica remake, which looked incredible, a peek at what Requiem's DLC will look like (finally), and the announcement of a new Resident Evil anthology series . Resident Evil Fragments is an animated anthology series with nine episodes, each with a different director and studio working on it. They are all based on events in and around the numbered mainline games, from Resident Evil 0 to Resident Evil 8 . This is amazing news. Not only will we be getting a shiny new look at some of the older games like Resident Evil 0 and Resident Evil 1, but it's all canon, so we'll also get some lore to add to the huge history of Resident Evil. We know the episodes will follow the order of the mainline games, and therefore can infer what they'll be about loosely at least. Here's a small rundown of what I think we'll be able to expect from this anthology: (Image credit: Capcom) (Image credit: Capcom) (Image credit: Capcom) (Image credit: Capcom) (Image credit: Capcom) (Image credit: Capcom) 2026 games : All the upcoming games Best PC games : Our all-time favorites Free PC games : Freebie fest Best FPS games : Finest gunplay Best RPGs : Grand adventures Best co-op games : Better together",
-   "image": "https://cdn.mos.cms.futurecdn.net/va6UY9AGPYQD7qnRfZFYuK-1920-80.png",
-   "ts": 1797093708.9147186,
-   "msg": 1572
-  },
-  "00ab793ea29a": {
-   "url": "https://www.polygon.com/crossfire-gta-6-interview-taylor-kurosaki/",
-   "source": "Polygon",
-   "title": "Naughty Dog Veteran on GTA 6: ‘They’re Skating to Where We’ve Been for a Very Long Time’",
-   "summary": "Naughty Dog veteran sees a link between his new studio's debut game, Crossfire, and Grand Theft Auto 6.",
-   "content": "Crossfire , the debut game from That’s No Moon, is built around the relationship between two diametrically opposed heroes. Layla, a mercenary looking to bring institutions down, has to work with Cross, a security guard who protects those institutions, in order to stop a monstrous outbreak caused by rogue xenobots. This dynamic is central to Crossfire ’s story, and That’s No Moon is aiming to build that relationship through play, not cutscenes.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta61.JPG",
-   "ts": 1797093710.59241,
-   "msg": 1573
-  },
-  "d272d0d1fab4": {
-   "url": "https://insider-gaming.com/valorant-extraction-shooter-leaks-exclusive/",
-   "source": "Insider Gaming",
-   "title": "EXCLUSIVE: New Details on ‘VALORANT Extraction Shooter’ Revealed",
-   "summary": "Riot Games has been working silently on a VALORANT extraction shooter, and Insider Gaming Esports has secured exclusive information about it. The post EXCLUSIVE: New Details on ‘VALORANT Extraction Shooter’ Revealed appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1797093712.4296408,
-   "msg": 1574
-  },
   "53bbb1813a19": {
    "url": "https://www.polygon.com/marvels-wolverine-playstation-ending-sequel-potential-liam-mcintyre/",
    "source": "Polygon",
@@ -13163,7 +13165,47 @@
    "image": "https://cdn.mos.cms.futurecdn.net/TZmf6q8XLhiK7EqdTm2zW5-1920-80.jpg",
    "ts": 1797530651.159169,
    "msg": 1918
+  },
+  "7db6cda8f1e1": {
+   "url": "https://www.pcgamer.com/games/action/phantom-blade-zero-made-me-feel-like-a-martial-arts-badass-in-a-way-few-other-games-have-a-panacea-for-any-boss-battered-soul/",
+   "source": "PC Gamer",
+   "title": "Phantom Blade Zero made me feel like a martial arts badass in a way few other games have—a panacea for any boss-battered soul",
+   "summary": "The rule of cool.",
+   "content": "null I played a lot of games in 2026—a pretty standard state of affairs as PC Gamer's primary writer of guides. From Zero Company, to The Blood of Dawnwalker, to Halo: Campaign Evolved, to Black Flag Resynced, to Palworld… you get the picture. But out of all the games I played this year, none impressed my action-loving sensibilities quite so much as Phantom Blade Zero. Personal Pick (Image credit: Future) In addition to our main Game of the Year Awards 2026 , each member of the PC Gamer team is shining a spotlight on a game they loved this year. We'll post new personal picks each day throughout the rest of the month. You can find them all here . It wowed me so much that after guiding the game and completing it, I also took on our review , feeling that it would, frankly, be a crime to let such a strong GOTY contender's praises go unsung. And when the site outvoted me and gave the action crown to Onimusha in our GOTY awards , I once again decided to go to bat. What makes Phantom Blade Zero so worthy of praise? For me it comes down to the idea of feel gud, not git gud. It's easy to make a hard action game. What's far more challenging is creating one that makes you feel skillful even when you're not: that conjures a skin-of-your-teeth fantasy where you just about drag yourself through each boss, taking everything it throws at you, before (usually) emerging triumphant. It's a game that recognises the value of momentum, and rather than insisting in that often boresome soulslike fashion that you bash your head against every encounter, it maintains pace, simply adding more bosses instead. Bosses with fun concepts, dramatic spectacle, plus cool weapons and tools to claim, each a delicious morsel for you to sample as you explore and push on through the game's world platter. S-Game Studios S-Game Studios S-Game Studios S-Game Studios S-Game Studios S-Game Studios S-Game Studios S-Game Studios S-Game Studios S-Game Studios Fundamentally, Phantom Blade Zero is a bloody good action game. And it's made even better for all the ways it isn't soulslike. You've got bells (bonfires), remnant echoes (souls), and Phantom Edges (Sekiro's shinobi tools), but it smartly does away with much of the tired old furniture. You don't lose remnant echoes when you die, enemies don't respawn if you rest, and bosses don't return to their first phase, to name a few. Phantom Blade Zero is a bloody good action game. And it's made even better for all the ways it isn't soulslike. And I was surprised by how excising these sacrosanct soulslike elements from the action formula makes for a better game. As someone who's played all Dark Souls, has over 850 hours in Elden Ring, and is even replaying Dark Souls 2 via Yui's excellent seamless co-op mod at the moment (because I like pain I guess), it made me ponder if perhaps Souls' influence on the action genre has gotten a little out of hand. For me, Phantom Blade Zero does what Black Myth Wukong failed to: It carves its own space in the action genre notably distinct from Souls and Sekiro. It also has a story that's significantly more parsable than Wukong ever was. While that game definitely had its moments of spectacle (and even some that PBZ cribs, like the animated cutscenes), I was barely able to comprehend what was going on, and I'm not someone unfamiliar with Chinese mythology. By comparison, Phantom Blade Zero is a classic kung fu revenge story. Soul, the protagonist, is betrayed by his sworn brother and the order he serves, so travels to the town of Pangzhen to confront them. Along the way, he learns the story of the region's martial sects trading their humanity for power, the mysterious cosmic entity known as the Lady of the Veil, and why everyone is also being turned into living puppets. It makes for a much darker, pulpier version of Wuxia than Black Myth Wukong, what the developer calls kungfupunk, channeling influence from kung fu movies and elements of wild west into a far dirtier yet more digestible form of the",
+   "image": "https://cdn.mos.cms.futurecdn.net/GfQp6tyYRLedtwVgd6u2gn-1920-80.jpg",
+   "ts": 1797532161.6860442,
+   "msg": 1919
+  },
+  "128804874215": {
+   "url": "https://www.gamesradar.com/games/the-witcher/quote-of-the-day-from-witcher-4-dev-on-lady-gaga-she-is-aurelia-she-is-on-all-the-layers-amazing/",
+   "source": "GamesRadar",
+   "title": "Witcher 4 dev on Lady Gaga: \"She is Aurelia, she is, on all the layers, amazing\"",
+   "summary": "Ooh la la",
+   "content": "null This is Quote of the Day, a daily column exclusive to GamesRadar+ members, highlighting the biggest talking points from major industry trends and our extensive magazine archive. Lady Gaga's presence in The Witcher 4 was arguably the moment of The Game Awards last week, but CD Projekt has spent the intervening days making it clear that this is no simple bit of stunt casting. Much like Keanu Reeves and Idris Elba before her, Gaga is set to play a significant part in the RPG - and it sounds as though she's determined to make her own mark on the character of Aurelia. Speaking with GamesRadar+ after the reveal, CDPR cinematic director Kajetan Kapuscinski explained that while you can never be sure how working with a big name actor will go, Lady Gaga was \"instantly\" invested in Aurelia; \"She started to ask questions, to put in her ideas,\" very early on, \"and from that moment, it just became a cool collaboration of how to make Aurelia Vanderhoff the best character we can.\" For production director Malgorzata Mitrega, that investment paid off quickly: \"She was doing the feedback for both the human form - the profile of the character, but then on the visual of the character, and then on the creature that is behind the character and some background for it.\" That feedback, Mitrega says \"was really amazing - a few times, we were like 'oh, this is actually a good question.\" So good, in fact, were Gaga's probing queries about Aurelia, that Mitrega says it made the developers \"think about the character a bit more as well.\" For Mitrega, the true moment of realization as to just how effective the casting was came when Lady Gaga stepped on stage at The Game Awards; \"She was so powerful on the stage, I though 'oh my god, she is Aurelia. She is, on all the layers, amazing. It's a really powerful character, and the creature part is something we tease, but it became more than that, and she's really nailing it down.\" Perhaps for long-time fans, that's the kind of behavior that's just expected of Lady Gaga. A consummate performer who seems to have thrown herself into her acting career as much as her music career, perhaps it's no real surprise that she'd so successfully embody a role in this new medium. But it's far from a guarantee - even from experienced actors, there have certainly been cameo roles that feel cheap, or expose their relative lack of experience working in performance capture or in the dialogue format of a game. I don't particularly care to name names, but I'll say there's at least one 'big' casting in 007: First Light that really didn't work for me, and that's a game that requires a lot less buy-in when it comes to understanding the lore of the world you're working in. As a big Witcher fan, I think Mitrega's effusive praise is a very good sign. I'm a little disappointed that we'll be waiting at least 12 more months to get a chance to see most of Gaga's performance for ourselves, but hey - at least there's Songs of the Past to look forward to in the meantime.",
+   "image": "https://cdn.mos.cms.futurecdn.net/LrR4yUNpygotVwyvxwoVoS-1920-80.jpg",
+   "ts": 1797532163.32496,
+   "msg": 1920
+  },
+  "442aeda20012": {
+   "url": "https://www.pcgamer.com/games/steam-winter-sale-2026-live/",
+   "source": "PC Gamer",
+   "title": "The Steam Winter Sale returns for 2026",
+   "summary": "Big discounts on thousands of games, plus Steam Award voting and more.",
+   "content": "null It's December 17, and you know what that means—at least, you do if you've been following along with our always-fresh, never-frozen guide to Steam sale dates : That's right, the 2026 Steam Winter Sale is live! All due respect to GOG and Epic , but this is the big one: Discounts on thousands of games, some of them very deep, on the biggest PC gaming store on the planet. It's downright discounty! (That will make more sense once you've watched the video.) We'll be cooking up a list of recommended dealios to help you get the ball rolling, once the inevitable opening-bell crush dies down. In the meantime, don't forget that the start of the Steam Winter Sale also means that Steam Awards voting is open, so you can go cast your ballots for your faves. Winners will be announced on January 2. For more amusements while you wait, be sure to check out your Steam Replay: PC Gamer's Jody Macgregor warned earlier this week that it will \"shame us with the number of hours we spent in idle and incremental games ,\" and hoo boy, he wasn't kidding: (Image credit: Steam) In my defense, this was for work. Mostly. You can't prove otherwise. A bigger-picture review of the year on Steam will be shared on December 29 with \"a by-the-numbers look at 2026\" on the platform: The most played games, top new releases, and \"a closer look at what everyone on Steam seemed to be playing across all different genres and themes, as well as how they played those games and which ones stood out.\" The 2026 Steam Winter Sale is live now and runs until 10 am PT/1 pm ET on January 4. Kwizly poll: How many games did you finish this year? Steam sale dates : When's the next event? Epic Store free games : What's free right now? Free PC games : The best freebies you can grab 2026 games : This year's upcoming releases Free Steam games : No purchase necessary",
+   "image": "https://cdn.mos.cms.futurecdn.net/G7NbZ2yghHahJFD5etbckd-1920-80.jpg",
+   "ts": 1797532164.895078,
+   "msg": 1921
+  },
+  "70872ca350fa": {
+   "url": "https://www.pcgamer.com/games/roguelike/a-notorious-puzzle-stumped-this-roguelikes-community-for-seven-years-then-it-was-solved-using-ai-its-like-running-a-marathon-90-percent-of-the-way-and-then-i-pick-you-up-with-a-golf-cart/",
+   "source": "PC Gamer",
+   "title": "A notorious puzzle stumped this roguelike's community for seven years, then it was solved using AI: 'It's like running a marathon 90% of the way and then I pick you up with a golf cart'",
+   "summary": "Noita's furiously complex Eye cipher has apparently been broken with the aid of LLMs.",
+   "content": "<p>Rick has been fascinated by PC gaming since he was seven years old, when he used to sneak into his dad's home office for covert sessions of Doom. He grew up on a diet of similarly unsuitable games, with favourites including Quake, Thief, Half-Life and Deus Ex. Between 2013 and 2022, Rick was games editor of Custom PC magazine and associated website <a href=\"http://bit-tech.net/\" target=\"_blank\">bit-tech.net</a>. But he's always kept one foot in freelance games journalism, writing for publications like Edge, Eurogamer, the Guardian and, naturally, PC Gamer. While he'll play anything that can be controlled with a keyboard and mouse, he has a particular passion for first-person shooters and immersive sims.</p> Noita , the 2020 roguelike where every pixel is simulated, is a game that's full of mysteries. Most of those mysteries boil down to saying \"Ooh, what does this wand do?\" before blowing yourself up. But others are much more involved. One of the most complex series of conundrums in Noita are its \"Eye\" puzzles, where patterns of pixel-y eyes can be found lining the walls in various locations. The patterns clearly represent some form of code. But figuring it out has proved tricky. So tricky, in fact, that the Noita community has spent years trying to solve it. The good news is, the puzzles now appear to have been solved. The, er, other news is—well, it's AI isn't it? It's always bloody AI now. The solution was detailed in a video by YouTuber Yapsome . I'm not going to give you the specifics, because the solution is preposterously complicated and my fingers would fall off trying to type it all out. But to give you the summary of the summary, each direction any given eye is looking represents a number from 1 to 4. These eyes are then separated into groups of three, from which point you [insert absurd cryptographic calculation process here]. This eventually reveals a bunch of philosophical sayings about knowledge and God, such as \"What is more valuable? Gold or the knowledge to make gold? The knowledge to make gold, of course.\" It's truly wild, the kind of thing that would seem impossible for a person to solve, were it not the fact that it took a person to come up with it in the first instance. And the community apparently came pretty close to solving it, working together in an exhaustive Google doc over the course of seven years. But then someone came along and threw an LLM at it, and the AI just farted out the answer. The Noita community is, shall we say, divided on how the puzzle was eventually solved. Some have interpreted AI cracking the puzzle as proof that it is \"miracle tech\", while others have pointed out that the community had already got most of the way there, and the tech had merely cribbed off this work to arrive at the final solution (a behaviour which generative AI certainly has precedent for). Another viewpoint, one described in detail by Reddit user FlakyMidnight5526, is that the solution to the puzzle wasn't really the point. It was the act of engaging with that puzzle in the first place. Using AI to solve it is like looking up the answers to a cryptic crossword. You can do that, but then why bother with the puzzle at all? User Uggroyahigi puts it another way. \"It's like running a marathon 90% of the way and then I pick you up with a golf cart.\" As FlakyMidnight points out, the apparent solutions to Noita's Eye puzzle are strangely apposite here—what is more valuable, gold, or the knowledge to make gold? The knowledge to make gold, of course. One perspective that's missing here is that of the developers—Nolla Games. Do they feel this is an appropriate method for solving their puzzle? Did they expect it to be solved? Is the solution actually accurate? I've sent them a request for comment and will update this article if I receive a response. 2027 games : All the upcoming games Best PC games : Our all-time favorites Free PC games : Freebie fest Best FPS games : Finest gunplay Best RPGs : Grand adventures Best co-",
+   "image": "https://cdn.mos.cms.futurecdn.net/hdSiuYBDAzk6Bo3VDpxYLD-1920-80.jpg",
+   "ts": 1797532166.6248496,
+   "msg": 1922
   }
  },
- "updated_at": "2026-12-17T18:08:07Z"
+ "updated_at": "2026-12-17T18:33:22Z"
 }
