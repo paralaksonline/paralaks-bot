@@ -1,24 +1,6 @@
 {
  "telegram_offset": 990434171,
  "seen": {
-  "145ab86315a4": 1796310871.448052,
-  "690d66e1fcfc": 1796310871.448052,
-  "41db0aa6f5b3": 1796310871.448052,
-  "862f2cd8bede": 1796310871.448052,
-  "575c8bf523fa": 1796310871.448052,
-  "5c859bd2e00a": 1796310871.448052,
-  "d7a54a5445f3": 1796310946.490059,
-  "10d6440ba1f2": 1796310948.3260882,
-  "86691e30c5d3": 1796310950.1030874,
-  "debd4b672dc6": 1796310954.6316183,
-  "241df9a466bb": 1796310956.4667265,
-  "54c58f6cc068": 1796310958.24893,
-  "abb01d37f4b9": 1796310959.9944072,
-  "a67637fcaa0f": 1796310962.985518,
-  "e5847de112b7": 1796310973.9009633,
-  "06061e20f536": 1796310975.6808355,
-  "046184c94927": 1796310977.4524515,
-  "eea2027b10b0": 1796310979.1874983,
   "c8661ebc2dd9": 1796318455.9781373,
   "f216bc7a2383": 1796318455.9781373,
   "2fa5aa958483": 1796318455.9781373,
@@ -2215,108 +2197,18 @@
   "cdad6681a0d4": 1797518078.0601597,
   "f2257cb86cbb": 1797518079.8174136,
   "1bdcadfb612f": 1797518081.5774198,
-  "ed6baba1e00a": 1797518081.5775263
+  "ed6baba1e00a": 1797518081.5775263,
+  "b864682dea70": 1797520874.056272,
+  "386312c8bdde": 1797520874.056272,
+  "6f0129d0f738": 1797520930.7569916,
+  "5230e019e403": 1797520930.7570415,
+  "0c9eb3becc82": 1797520932.6492476,
+  "893da0a78f06": 1797520932.6493237,
+  "e2b6d03ab95a": 1797520932.649343,
+  "6869b5b0008d": 1797520932.6493504,
+  "ae458434daf7": 1797520932.6493542
  },
  "sent": [
-  {
-   "id": "d7a54a5445f3",
-   "ts": 1796310947.125963,
-   "source": "VGC",
-   "title": "GTA 6 tops Japan’s physical charts for the second week in a row, as Switch 2 replaces PS5 in the hardware chart",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 tops japan physical charts second week",
-   "msg": 927
-  },
-  {
-   "id": "10d6440ba1f2",
-   "ts": 1796310948.902974,
-   "source": "Gematsu",
-   "title": "Sea of Solitude: The Director’s Cut coming to PS5, Xbox Series, and PC in spring 2027",
-   "game": "Sea of Solitude: The Director’s Cut",
-   "event": "sea of solitude directors cut coming 2027",
-   "msg": 928
-  },
-  {
-   "id": "86691e30c5d3",
-   "ts": 1796310953.4314988,
-   "source": "Gematsu",
-   "title": "Broken Sword: The Smoking Mirror – Reforged launches January 21, 2027",
-   "game": "Broken Sword: The Smoking Mirror – Reforged",
-   "event": "broken sword the smoking mirror reforged release date",
-   "msg": 929
-  },
-  {
-   "id": "debd4b672dc6",
-   "ts": 1796310955.2666388,
-   "source": "Gematsu",
-   "title": "STRANGER THAN HEAVEN ‘Act 3: Minami’ story trailer",
-   "game": "STRANGER THAN HEAVEN",
-   "event": "stranger than heaven act 3 minami story trailer",
-   "msg": 930
-  },
-  {
-   "id": "241df9a466bb",
-   "ts": 1796310957.0488179,
-   "source": "Eurogamer",
-   "title": "Amid on-going legal troubles, Build a Rocket Boy quietly removes controversial influencer-hunting mission from MindsEye",
-   "game": "MindsEye",
-   "event": "mindseye removes controversial influencer hunting mission",
-   "msg": 931
-  },
-  {
-   "id": "54c58f6cc068",
-   "ts": 1796310958.7942836,
-   "source": "VGC",
-   "title": "Resident Evil Requiem producer says story DLC is going smoothly as it picks up a PlayStation Partner Award",
-   "game": "Resident Evil Requiem",
-   "event": "resident evil requiem story dlc development smoothly",
-   "msg": 932
-  },
-  {
-   "id": "abb01d37f4b9",
-   "ts": 1796310961.78538,
-   "source": "Gematsu",
-   "title": "Arctic Eggs for PS5, Switch launches December 10",
-   "game": "Arctic Eggs",
-   "event": "arctic eggs ps5 and switch release date",
-   "msg": 933
-  },
-  {
-   "id": "e5847de112b7",
-   "ts": 1796310974.4807222,
-   "source": "Polygon",
-   "title": "The Witcher 4 Officially Set for Big Reveal at The Game Awards",
-   "game": "The Witcher 4",
-   "event": "the witcher 4 big reveal at the game awards",
-   "msg": 934
-  },
-  {
-   "id": "06061e20f536",
-   "ts": 1796310976.2523358,
-   "source": "Eurogamer",
-   "title": "One of GTA 6's best missions has two dramatically different outcomes, and nobody seems to know what causes them",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 mission outcomes confuse players",
-   "msg": 935
-  },
-  {
-   "id": "046184c94927",
-   "ts": 1796310977.9873912,
-   "source": "VGC",
-   "title": "Disney Dreamlight Valley will soon let players turn their house into the one from Home Alone",
-   "game": "Disney Dreamlight Valley",
-   "event": "disney dreamlight valley home alone dlc",
-   "msg": 936
-  },
-  {
-   "id": "eea2027b10b0",
-   "ts": 1796310979.744745,
-   "source": "Polygon",
-   "title": "Epic Games Store Officially Makes Cozy Detective Game Free for a Limited Time",
-   "game": "",
-   "event": "epic games store offers free cozy detective game",
-   "msg": 937
-  },
   {
    "id": "04351f5c7838",
    "ts": 1796318501.3241067,
@@ -10074,19 +9966,18 @@
    "game": "STRANGER THAN HEAVEN",
    "event": "stranger than heaven prologue demo released",
    "msg": 1895
+  },
+  {
+   "id": "5230e019e403",
+   "ts": 1797520931.4491286,
+   "source": "Polygon",
+   "title": "Bungie’s Marathon Officially Gets a Free Edition in 2027",
+   "game": "Marathon",
+   "event": "marathon free edition announced for 2027",
+   "msg": 1896
   }
  ],
  "pending": {
-  "3902128b2675": {
-   "url": "https://store.steampowered.com/news/298873/",
-   "source": "Steam",
-   "title": "Team Fortress 2 Update Released",
-   "summary": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include: Security and stability improvements Updated the Celestial Aegis, Celestial Dial, and Celestial Gyre Unusual effects to fix position and jittering issues",
-   "content": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include: Security and stability improvements Updated the Celestial Aegis, Celestial Dial, and Celestial Gyre Unusual effects to fix position and jittering issues",
-   "image": null,
-   "ts": 1797035603.9790149,
-   "msg": 1548
-  },
   "ddfae2872690": {
    "url": "https://insider-gaming.com/roger-craig-smith-batman-injustice-3-april-27/",
    "source": "Insider Gaming",
@@ -13076,7 +12967,17 @@
    "image": "https://www.gematsu.com/wp-content/uploads/2026/12/STRANGER-HEAVEN-Demo_12-17-26.jpg",
    "ts": 1797518080.377271,
    "msg": 1895
+  },
+  "5230e019e403": {
+   "url": "https://www.polygon.com/marathon-free-edition-release-2027-bungie/",
+   "source": "Polygon",
+   "title": "Bungie’s Marathon Officially Gets a Free Edition in 2027",
+   "summary": "PlayStation extraction shooter Marathon is getting a free edition in 2027 to celebrate the game’s first anniversary",
+   "content": "Marathon has been undergoing some major changes since its release earlier this year, most recently with the Symbiosis update . The update added new PvE elements to Bungie's extraction shooter and sparked renewed interest in the game. An Open Play Week during the update's launch further boosted interest, letting players try Marathon for free for a limited time. Bungie now plans to extend that opportunity with a free edition of the game coming in 2027.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/symbiosis_sunken_reservoir.jpg",
+   "ts": 1797520931.4491336,
+   "msg": 1896
   }
  },
- "updated_at": "2026-12-17T14:38:36Z"
+ "updated_at": "2026-12-17T15:26:07Z"
 }
