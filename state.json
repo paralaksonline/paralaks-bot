@@ -1,29 +1,6 @@
 {
  "telegram_offset": 990434171,
  "seen": {
-  "9af31d539065": 1796339212.2589452,
-  "2a1956f0a22f": 1796339212.2589452,
-  "ed2e712e707c": 1796339212.2589452,
-  "22aa9e8359ac": 1796339212.2589452,
-  "7926c423fe73": 1796339212.2589452,
-  "511d78ade383": 1796339212.2589452,
-  "6cb6b5f31198": 1796339212.2589452,
-  "2e308febbb6b": 1796339212.2589452,
-  "e3abc42bd3c2": 1796339212.2589452,
-  "cecbabe57eb6": 1796339212.2589452,
-  "ed6bc7038c14": 1796339212.2589452,
-  "c400ac14a9ba": 1796339296.6694438,
-  "29c4cd8ca5fc": 1796339298.2110293,
-  "5150fa811730": 1796339299.7507062,
-  "3b4c97041c1b": 1796339301.309387,
-  "fae8f0dfa917": 1796339302.8905308,
-  "4f8573bede39": 1796339302.8905983,
-  "bb6baede8214": 1796339304.4338777,
-  "ea0f336f3831": 1796339305.980138,
-  "6d30ae6ffc97": 1796339394.3406138,
-  "5d86b83f6f4e": 1796339395.9128377,
-  "42505e68b5b9": 1796339395.913038,
-  "ce74cccbb816": 1796339397.4484591,
   "044944b67643": 1796347125.072035,
   "99bbcf241bda": 1796347252.8518922,
   "840ff7f8790e": 1796347254.5383422,
@@ -2246,99 +2223,10 @@
   "b6d6fab99d6f": 1797545913.78664,
   "cebb42522780": 1797545915.4678357,
   "3afe8e42da85": 1797547809.372402,
-  "7bba30a0f985": 1797548040.2867048
+  "7bba30a0f985": 1797548040.2867048,
+  "c2460b2ddb02": 1797549478.5371938
  },
  "sent": [
-  {
-   "id": "c400ac14a9ba",
-   "ts": 1796339297.010905,
-   "source": "Gematsu",
-   "title": "Wardens of Avalon launches February 9, 2027",
-   "game": "Wardens of Avalon",
-   "event": "wardens of avalon launches february 2027",
-   "msg": 979
-  },
-  {
-   "id": "29c4cd8ca5fc",
-   "ts": 1796339298.5505884,
-   "source": "Gematsu",
-   "title": "Maximum Thunderness launches January 12, 2027",
-   "game": "Maximum Thunderness",
-   "event": "maximum thunderness launches january 2027",
-   "msg": 980
-  },
-  {
-   "id": "5150fa811730",
-   "ts": 1796339300.109272,
-   "source": "Gematsu",
-   "title": "First-person narrative horror thriller Breathless announced for PS5, Xbox Series, and PC",
-   "game": "Breathless",
-   "event": "breathless horror thriller announced for consoles and pc",
-   "msg": 981
-  },
-  {
-   "id": "3b4c97041c1b",
-   "ts": 1796339301.6903875,
-   "source": "Eurogamer",
-   "title": "One of the prettiest and deepest retro RPGs in recent years, Roadwarden, is getting a spiritual sequel",
-   "game": "Roadwarden",
-   "event": "roadwarden spiritual sequel roadless announced",
-   "msg": 982
-  },
-  {
-   "id": "4f8573bede39",
-   "ts": 1796339303.23377,
-   "source": "Polygon",
-   "title": "Dishonored's Best Replacement Officially Returns as a Slay the Spire Clone",
-   "game": "Thief: Reign of Ash",
-   "event": "thief reign of ash card based roguelike announced",
-   "msg": 983
-  },
-  {
-   "id": "bb6baede8214",
-   "ts": 1796339304.780021,
-   "source": "Gematsu",
-   "title": "Match-3 mining adventure game Basalt: The Cursed Vein to be published by Devolver Digital",
-   "game": "Basalt: The Cursed Vein",
-   "event": "basalt the cursed vein published by devolver digital",
-   "msg": 984
-  },
-  {
-   "id": "ea0f336f3831",
-   "ts": 1796339306.3916838,
-   "source": "Gematsu",
-   "title": "Studio Ghibli-inspired monster-hunting cozy Soulslike game Apomo District to be published by Devolver Digital",
-   "game": "Apomo District",
-   "event": "apomo district published by devolver digital",
-   "msg": 985
-  },
-  {
-   "id": "6d30ae6ffc97",
-   "ts": 1796339394.7127087,
-   "source": "Gematsu",
-   "title": "‘Weird’ physics-based pool game Snailshock: Grand Supreme Tournament to be published by Devolver Digital",
-   "game": "Snailshock: Grand Supreme Tournament",
-   "event": "snailshock grand supreme tournament published by devolver digital",
-   "msg": 986
-  },
-  {
-   "id": "42505e68b5b9",
-   "ts": 1796339396.2483413,
-   "source": "Gematsu",
-   "title": "Steampunk kunai action platformer INARI: The Seven Daughters to be published by Devolver Digital",
-   "game": "INARI: The Seven Daughters",
-   "event": "inari the seven daughters published by devolver digital",
-   "msg": 987
-  },
-  {
-   "id": "ce74cccbb816",
-   "ts": 1796339397.781821,
-   "source": "Gematsu",
-   "title": "Supernatural ice skating adventure game North Shore to be published by Devolver Digital",
-   "game": "North Shore",
-   "event": "north shore ice skating adventure published by devolver digital",
-   "msg": 988
-  },
   {
    "id": "99bbcf241bda",
    "ts": 1796347253.3382308,
@@ -13181,5 +13069,5 @@
    "msg": 1935
   }
  },
- "updated_at": "2026-12-17T22:57:54Z"
+ "updated_at": "2026-12-17T23:21:52Z"
 }
