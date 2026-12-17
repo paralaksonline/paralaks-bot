@@ -1,26 +1,6 @@
 {
  "telegram_offset": 990434171,
  "seen": {
-  "5b5b2f610d3f": 1796332838.1047902,
-  "4123992bb150": 1796332838.1047902,
-  "8b7710845c1f": 1796332838.1047902,
-  "be4c03440437": 1796332838.1047902,
-  "a684240bc34c": 1796332838.1047902,
-  "6039afd3ef00": 1796332838.1047902,
-  "0e7f88fa42b9": 1796332838.1047902,
-  "e517df95ce79": 1796332838.1047902,
-  "6950b3219a68": 1796332924.2414646,
-  "a2aab192a46d": 1796332925.7850504,
-  "5506a1bb788b": 1796332927.31071,
-  "2cc777d0bf6e": 1796332928.8733501,
-  "558dd743a5e7": 1796332930.3926356,
-  "c3dc51de7e11": 1796332931.9010746,
-  "fadf3c2dac38": 1796332933.4274619,
-  "6ad6848753d0": 1796332934.9409165,
-  "9d41ef397b0c": 1796332954.45436,
-  "dd96e92da675": 1796332956.0084903,
-  "49740d2efccd": 1796332958.8674736,
-  "33316b46a5ce": 1796332958.8675523,
   "9af31d539065": 1796339212.2589452,
   "2a1956f0a22f": 1796339212.2589452,
   "ed2e712e707c": 1796339212.2589452,
@@ -2254,99 +2234,15 @@
   "e41db41fa6a3": 1797541586.9190814,
   "01ebb1de38e7": 1797541588.7531333,
   "cc878887fcdf": 1797541590.5889237,
-  "b362eaed033d": 1797541590.5890045
+  "b362eaed033d": 1797541590.5890045,
+  "fe599f508bde": 1797543754.048473,
+  "4bb73e57d014": 1797543755.6202936,
+  "7ac70dde2d11": 1797543755.6203704,
+  "81b26216800e": 1797543757.1891184,
+  "d24d176f6857": 1797543757.1892066,
+  "f4b75fadab35": 1797543757.1892173
  },
  "sent": [
-  {
-   "id": "6950b3219a68",
-   "ts": 1796332924.5848196,
-   "source": "Polygon",
-   "title": "Path of Exile 2's Brand-New Classes Are Both Amazing For Completely Different Reasons",
-   "game": "Path of Exile 2",
-   "event": "path of exile 2 new classes preview",
-   "msg": 962
-  },
-  {
-   "id": "a2aab192a46d",
-   "ts": 1796332926.110558,
-   "source": "Gematsu",
-   "title": "Frostrail launches in Early Access on January 21, 2027",
-   "game": "Frostrail",
-   "event": "frostrail early access release date january 2027",
-   "msg": 963
-  },
-  {
-   "id": "5506a1bb788b",
-   "ts": 1796332927.6731772,
-   "source": "Gematsu",
-   "title": "SlashZero – STELLAR reveal trailer, screenshots",
-   "game": "SlashZero",
-   "event": "slashzero stellar reveal trailer released",
-   "msg": 964
-  },
-  {
-   "id": "2cc777d0bf6e",
-   "ts": 1796332929.1925094,
-   "source": "Gematsu",
-   "title": "Story-driven job simulation game Corporeal: Fulfilment announced for PC",
-   "game": "Corporeal: Fulfilment",
-   "event": "corporeal fulfilment announced for pc",
-   "msg": 965
-  },
-  {
-   "id": "558dd743a5e7",
-   "ts": 1796332930.7009318,
-   "source": "Gematsu",
-   "title": "Blighted launches in spring 2027",
-   "game": "Blighted",
-   "event": "blighted release date spring 2027",
-   "msg": 966
-  },
-  {
-   "id": "c3dc51de7e11",
-   "ts": 1796332932.2273135,
-   "source": "Polygon",
-   "title": "Amazon Prime Officially Makes 6 Games Free to Keep Forever in December",
-   "game": "",
-   "event": "amazon prime gaming december free games lineup",
-   "msg": 967
-  },
-  {
-   "id": "fadf3c2dac38",
-   "ts": 1796332933.7407465,
-   "source": "Gematsu",
-   "title": "Wild Wild Eden – PC Gaming Show 2026: Most Wanted trailer",
-   "game": "Wild Wild Eden",
-   "event": "wild wild eden new trailer released",
-   "msg": 968
-  },
-  {
-   "id": "6ad6848753d0",
-   "ts": 1796332935.2620978,
-   "source": "Gematsu",
-   "title": "Post-apocalyptic action adventure game Perfect Hosts announced for consoles, PC",
-   "game": "Perfect Hosts",
-   "event": "perfect hosts action adventure game announced",
-   "msg": 969
-  },
-  {
-   "id": "9d41ef397b0c",
-   "ts": 1796332954.8084028,
-   "source": "Gematsu",
-   "title": "Open-world crafting survival sandbox game Reboop announced for PC",
-   "game": "Reboop",
-   "event": "reboop open world survival sandbox game announced",
-   "msg": 970
-  },
-  {
-   "id": "dd96e92da675",
-   "ts": 1796332957.6673372,
-   "source": "Gematsu",
-   "title": "MOUSE: P.I. for Hire DLC ‘The Invincible Trio’ announced",
-   "game": "MOUSE: P.I. for Hire",
-   "event": "mouse pi for hire the invincible trio dlc announced",
-   "msg": 971
-  },
   {
    "id": "c400ac14a9ba",
    "ts": 1796339297.010905,
@@ -10230,29 +10126,27 @@
    "game": "Guild Wars 3",
    "event": "guild wars 3 unveils new playable species vahti",
    "msg": 1930
+  },
+  {
+   "id": "fe599f508bde",
+   "ts": 1797543754.4201744,
+   "source": "IGN",
+   "title": "Path of Exile 2 Patch Should Make Your Armies Much Less Expensive",
+   "game": "Path of Exile 2",
+   "event": "path of exile 2 patch reduces army costs",
+   "msg": 1931
+  },
+  {
+   "id": "7ac70dde2d11",
+   "ts": 1797543755.9889958,
+   "source": "PC Gamer",
+   "title": "Paradox employees told to embrace AI or else: 'Be ready to show where AI is part of your work and to explain where it is not'",
+   "game": "",
+   "event": "paradox mandates ai usage for employees",
+   "msg": 1932
   }
  ],
  "pending": {
-  "a4a5ce37b986": {
-   "url": "https://insider-gaming.com/team-falcons-and-dplus-lead-the-way-at-pubg-united-2026-day-2/",
-   "source": "Insider Gaming",
-   "title": "Team Falcons and Dplus Lead the Way at PUBG United 2026 Day 2",
-   "summary": "The PUBG United 2026 Grand Finals progresses to its final day of action with Team Falcons and Dplus KIA leading their respective fields. The post Team Falcons and Dplus Lead the Way at PUBG United 2026 Day 2 appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1797105425.9781704,
-   "msg": 1583
-  },
-  "37169b8133e8": {
-   "url": "https://www.pcgamer.com/games/the-witcher/cd-projekt-says-everything-you-experience-in-its-games-will-continue-to-be-created-by-people-though-it-is-working-on-ai-tools-for-development/",
-   "source": "PC Gamer",
-   "title": "CD Projekt says everything you experience in its games will continue to be 'created by people,' though it is working on AI tools for development",
-   "summary": "It's also considering options for a potential acquisition, as a treat.",
-   "content": "<p><br></p> In a recent interview with Reuters (via GamesIndustry.biz ), CD Projekt Red chief financial officer Piotr Nielubowicz shared some details about the studio's immediate plans—for one, it expects to up its headcount from around 1,500 to over 1,800 by the end of 2027. But it's also weighing its options for the future, both as it works on AI-based gamedev tools and looks at new intellectual properties it could acquire for future games. Of course, AI tools remain as contentious as ever, with estimates suggesting that around 40% of developers use them and over half of developers don't think their impact is positive. Nielubowicz stated in the interview that the creative side of CDPR's games won't be compromised by the new tools: \"Essentially ​everything the player sees and ​experiences, that is, the ⁠storyline, graphics, animations and music, is created by people for people.\" It isn't the first time we've gotten wind of the studio's AI use. For the Polish version of the Witcher 3 expansion Songs of the Past, it worked with AI company Respeecher to modify Geralt's voice to sound more in line with past recordings after his voice actor, Jacek Rozenek, suffered a stroke which altered his speech. That said, localization producer Mikołaj Szwed did clarify back then that this was \"a special case.\" As for the new characters or settings it might be looking at for future games, Nielubowicz didn't announce anything, merely saying that \"whenever such opportunities arise, we consider them and evaluate how they might ​fit into CD ⁠Projekt RED.\" But still, it's notable that the option is on CDPR's radar given that it's already working on the original Project Hadar, which we still know very little about . \"On the other hand, ​we certainly do not want to become an acquisition target ourselves,\" Nielubowicz told Reuters. We believe we have everything we need to conquer the world, and we ​want to conquer it on our own.\" 2026 games : All the upcoming games Best PC games : Our all-time favorites Free PC games : Freebie fest Best FPS games : Finest gunplay Best RPGs : Grand adventures Best co-op games : Better together",
-   "image": "https://cdn.mos.cms.futurecdn.net/69FAzum5KPHLTGYbwUciL3-1920-80.jpg",
-   "ts": 1797108873.798549,
-   "msg": 1584
-  },
   "e3140dd94100": {
    "url": "https://www.pcgamer.com/games/rpg/before-queens-domain-its-devs-released-a-free-cursed-scatological-legend-of-zelda-parody-and-theres-weirdly-a-lot-here-for-qd-fans/",
    "source": "PC Gamer",
@@ -13232,7 +13126,27 @@
    "image": null,
    "ts": 1797541589.3888083,
    "msg": 1930
+  },
+  "fe599f508bde": {
+   "url": "https://www.ign.com/articles/path-of-exile-2-patch-should-make-your-armies-much-less-expensive",
+   "source": "IGN",
+   "title": "Path of Exile 2 Patch Should Make Your Armies Much Less Expensive",
+   "summary": "Path of Exile 2 is fresh off of a monumental launch, peaking at nearly a million concurrent players. After teasing some of the things it was working on, Grinding Gear Games released its first major patch of the 1.0 release late last night.",
+   "content": "Path of Exile 2 is fresh off of a monumental launch, peaking at nearly a million concurrent players. And after teasing some of the things it was working on , Grinding Gear Games released its first major patch of the 1.0 release late last night. Right off the bat, some of the biggest changes are coming to the league mechanic, where you recruit troops and use them for quasi-RTS battles that typically lead to mini dungeons. When 1.0 launched, some players noticed that recruiting troops was expensive, especially if they lost any battles. Grinding Gear Games responded by cutting the gold cost for recruiting and upgrading troops in half, also increasing the gold rewards at the end of each mission. Beyond the league mechanic, GGG has also re-enabled some of the maps it had to take out of the 1.0 launch due to various bugs, including the Cabaret, the Mezzanine, and a ton more. The developer has also added more enemies from acts five and six to various maps. Of course, there are a swath of bug fixes coming to the game, which is to be expected; while it's technically been in early access since December 2024, the 1.0 release added around 50% more content, most of which hasn't been tested nearly as much as everything in the first four acts. Path of Exile 2 is off to a great start, and if Grinding Gear Games keeps up its approach of listening to the community and fixing problems as they come up, it has a bright future, even if some players are dreading replaying the campaign every time a league launches . We don't have a full review of the game quite yet, as it's quite large, but our review in progress is quite positive. Reviewer Travis Northup says , \"I’m only just starting fresh with a new 1.0 character alongside everyone else today, but I’ve also put around 10 hours into this final version at various preview events leading up to launch, and everything I’ve seen so far has already made me feel like this might just be one of the best ARPGs of all time.\" Path of Exile 2 1.0.0c Patch Notes Conquerors of Wraeclast Changes Halved the Gold cost for recruiting and upgrading Troops in Endgame. Added a cache at the end of every Endgame Conquerors Mission that rewards a good chunk of Gold exclusively to the Map Owner to make up for units lost during the battle. Added \"Veteran\" and \"Elite\" troops that can be found at Recruitment Outposts on the Atlas. Veteran Units have 50% more Army Power, and Elites have 100% more. Conquerors of Wraeclast Reforging currencies have been renamed to distinguish the difference in behaviours in Reforging currencies between Acts 2 and 3: Crimson Copper has been renamed to Sanguar Resin. Crimson Leather has been renamed to Sanguar Thread. Crimson Silver has been renamed to Sanguar Oil. These have also received updated art. Supplies are now revealed alongside other content in an Endgame Map when the boss is defeated and checkpoints are found. Supplies chests now grant the full amount of supplies to all players up to the end of Act 5. Previously players who were not the owner of the area only received half of the supplies. Other areas still have this penalty. Commanders can now get Verisium Alloys from completing Maps while using Expedition Tablets. Conquerors Missions that require a Siege Weapon to attack now display this on their popups. Added info alerts to the Commanders UI to indicate when you are out of Troops. Adjusted the layout of buildings in Ezomyte's Last Bastion. This is just a display change. The Blood Marked Modifier that granted Physical Attack Damage Leeched as Life on Opening Blow now has a value of 30%, instead of 1%. Fixed a bug where Sevira, Sovereign of Silas did not grant credit for The Reaper challenge when killed. Speaking to Doryani in your Hideout will grant you the challenge of defeating Sevira for The Reaper Challenge, if you have previously defeated her. Alternatively you can use the chat-command /recheck_achievements to do so also. Fixed a bug with party play in the Sevira, Sovereign of Sila",
+   "image": "https://assets-prd.ignimgs.com/2026/12/16/poe-br-1797400418647.png",
+   "ts": 1797543754.4201825,
+   "msg": 1931
+  },
+  "7ac70dde2d11": {
+   "url": "https://www.pcgamer.com/software/ai/paradox-employees-told-to-embrace-ai-or-else-be-ready-to-show-where-ai-is-part-of-your-work-and-to-explain-where-it-is-not/",
+   "source": "PC Gamer",
+   "title": "Paradox employees told to embrace AI or else: 'Be ready to show where AI is part of your work and to explain where it is not'",
+   "summary": "Strategy publisher doubles down on AI use following recent controversy, mandating it company-wide.",
+   "content": "null Paradox Interactive is making AI usage mandatory for all employees, according to a Vertical Slice report, and warned that there will be \"consequences\" for employees who don't get in line: \"We will not let anyone opt out.\" The new Paradox policy was shared with employees during a town hall, which included a presentation slide viewed by the site and corroborated by multiple sources that said generative AI is \"a company direction, not a personal choice.\" The slide not just sanctions the use of AI by Paradox employees, but goes as far as to say that Paradox workers will need to \"be ready to show where AI is part of your work and to explain where it is not.\" Responding to employees who took the new marching orders as threatening, Serge de Gosson de Varennes, Paradox's vice president of data, analytics, and AI clarified in Paradox's Slack chat server that AI use would be treated as any other workplace expectation; he also acknowledged that \"the tone landed badly\" for some employees, which he said was \"useful feedback,\" but added that \"it would be dishonest not to make it clear that these expectations come with consequences.\" Understandably, some Paradox employees are not happy with the new mandate. One told Vertical Slice that the AI policy could be used \"to deny promotions and pay bumps,\" while another said they know employees \"who have asked Claude to just create absolutely useless stuff that is never implemented, just so there’s some token usage on their record.\" The use of generative AI at Paradox has been in the spotlight recently thanks to the discovery that AI tools were used extensively in the writing for Crusader King 3's Silk and Silver DLC , which it did not disclose until after the DLC was released and fans began to suspect the presence of gen AI writing. Other Paradox teams subsequently began admitting that, yes, they too are using gen AI for various purposes . Overall, that's gone about as you'd expect: The Silk and Silver DLC has been mauled with more than 1,000 negative Steam user reviews in December, following game director Alexander Oltner's admission that he used used AI to write events for it, which were then crammed into the game without further checks because, well, he's the game director . Crusader Kings 3 itself has seen a comparable influx of negative reviews over the same span, also resulting from the company's embrace of AI. Sources told Vertical Slice that there's been some pushback from employees, but management apparently isn't interested. \"The only thing the company cares about is the bottom line—review-bombing means nothing if people are still buying the games,\" one source said. Another added that responses from Paradox management to AI concerns \"have been extremely patronizing toward the employees asking them.\" Paradox, whose stock was approved for trading on Nasdaq Stockholm in June, played down its AI mandate in a statement provided to the site, saying, \"regrettably, some of the language and tone used in parts of the presentation was unnecessarily aggressive.\" The company said AI is \"a valuable tool,\" and employees are expected to explore how it can be used to \"add value to their work and benefit our players.\" Paradox teams have \"flexibility and freedom\" in how they go about that, but \"we do want them to utilize AI and have a plan for it, as we believe it is a tool that can support us.\" Kwizly poll: How many games did you finish this year? 2027 games : All the upcoming games Best PC games : Our all-time favorites Free PC games : Freebie fest Best FPS games : Finest gunplay Best RPGs : Grand adventures Best co-op games : Better together",
+   "image": "https://cdn.mos.cms.futurecdn.net/Pqk6BtPGwLE966WgdENbad-1920-80.jpg",
+   "ts": 1797543755.989,
+   "msg": 1932
   }
  },
- "updated_at": "2026-12-17T21:10:25Z"
+ "updated_at": "2026-12-17T21:46:31Z"
 }
