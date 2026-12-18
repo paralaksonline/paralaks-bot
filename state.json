@@ -1,10 +1,6 @@
 {
- "telegram_offset": 990434171,
+ "telegram_offset": 990434172,
  "seen": {
-  "94c926781339": 1796376642.5533516,
-  "ddddef1a6789": 1796376677.8589187,
-  "ecf26dc7b132": 1796376677.858952,
-  "101d2ed4866b": 1796376677.8589602,
   "099fb436d07d": 1796380526.857739,
   "c36e98419c24": 1796380533.3863416,
   "57a932e86c53": 1796380534.9488807,
@@ -2225,7 +2221,10 @@
   "1cd2c0147076": 1797579496.6035476,
   "2fbf01be7242": 1797579498.3976016,
   "7d5dccbe84c0": 1797582383.750289,
-  "f5ab6d06ec31": 1797585237.5132947
+  "f5ab6d06ec31": 1797585237.5132947,
+  "20b7f1798ae6": 1797587947.9545987,
+  "99463f618132": 1797588025.8089807,
+  "fa763d42107b": 1797588027.3514044
  },
  "sent": [
   {
@@ -9976,29 +9975,27 @@
    "game": "Dragon Quest Monsters: The Withered World",
    "event": "dragon quest monsters the withered world free update announced",
    "msg": 1939
+  },
+  {
+   "id": "99463f618132",
+   "ts": 1797588026.1512854,
+   "source": "Eurogamer",
+   "title": "Guild Wars 3's fourth and final playable species has been revealed, and it's an entirely new addition to the series",
+   "game": "Guild Wars 3",
+   "event": "guild wars 3 fourth playable species revealed",
+   "msg": 1940
+  },
+  {
+   "id": "fa763d42107b",
+   "ts": 1797588027.8536139,
+   "source": "VGC",
+   "title": "Sony president and CEO says there’s no need to aggressively push PS6 yet, as memory shortages continue to raise costs",
+   "game": "",
+   "event": "sony ceo no need to push ps6 aggressively",
+   "msg": 1941
   }
  ],
  "pending": {
-  "a3a1122f087f": {
-   "url": "https://www.eurogamer.net/witcher-4-1-million-wishlists-lady-gaga",
-   "source": "Eurogamer",
-   "title": "The Witcher 4 racks up 1 million wishlists in less than a day after Lady Gaga reveal",
-   "summary": "The Witcher 4 has passed 1 million wishlists in less than 24 hours following the debut of its new trailer at The Game Awards. Read more",
-   "content": "",
-   "image": "https://assetsio.gnwcdn.com/the-witcher-4-lady-gaga-1183862562.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "ts": 1797162154.8912268,
-   "msg": 1592
-  },
-  "77c411ba2a96": {
-   "url": "https://www.eurogamer.net/phasmophobia-42-edgefield-road-rework-winters-jest-2026",
-   "source": "Eurogamer",
-   "title": "Phasmophobia's final update of 2026 reworks 42 Edgefield Road and brings back Krampus",
-   "summary": "Phasmophobia 's final update of 2026 is out now, giving 42 Edgefield Road a makeover, overhauling how Player Characters look, and bringing Krampus back for the game's annual festive event, Winter's Jest. Read more",
-   "content": "",
-   "image": "https://assetsio.gnwcdn.com/download_INfCDDN.jpeg?width=690&quality=85&format=jpg&auto=webp",
-   "ts": 1797165769.1301062,
-   "msg": 1593
-  },
   "6671027846a8": {
    "url": "https://www.gamesradar.com/games/grand-theft-auto/red-dead-redemption-2s-overproduced-random-encounters-taught-rockstar-that-everything-has-to-rise-to-a-certain-level-in-gta-6/",
    "source": "GamesRadar",
@@ -12978,7 +12975,17 @@
    "image": "https://www.gematsu.com/wp-content/uploads/2026/12/DQM4-Update-Ann_12-17-26_Top.jpg",
    "ts": 1797579497.1974626,
    "msg": 1939
+  },
+  "99463f618132": {
+   "url": "https://www.eurogamer.net/guild-wars-3-fourth-species-revealed-vahti",
+   "source": "Eurogamer",
+   "title": "Guild Wars 3's fourth and final playable species has been revealed, and it's an entirely new addition to the series",
+   "summary": "The fourth and final playable species coming to Guild Wars 3 at launch has been revealed, as the build up to the upcoming MMO has started to pick up steam. Read more",
+   "content": "",
+   "image": "https://assetsio.gnwcdn.com/guild-wars-3-vahti.png?width=690&quality=85&format=jpg&auto=webp",
+   "ts": 1797588026.1512916,
+   "msg": 1940
   }
  },
- "updated_at": "2026-12-18T09:17:52Z"
+ "updated_at": "2026-12-18T10:04:55Z"
 }
