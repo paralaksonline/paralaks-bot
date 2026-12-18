@@ -1,11 +1,6 @@
 {
  "telegram_offset": 990434172,
  "seen": {
-  "099fb436d07d": 1796380526.857739,
-  "c36e98419c24": 1796380533.3863416,
-  "57a932e86c53": 1796380534.9488807,
-  "2d63883b8478": 1796380534.9489598,
-  "2ce2250d9dcb": 1796380534.9489665,
   "897058ac14bb": 1796384143.8676612,
   "6f364248a16e": 1796384145.5605261,
   "f0fd2df5a11a": 1796384145.5605931,
@@ -2224,18 +2219,16 @@
   "f5ab6d06ec31": 1797585237.5132947,
   "20b7f1798ae6": 1797587947.9545987,
   "99463f618132": 1797588025.8089807,
-  "fa763d42107b": 1797588027.3514044
+  "fa763d42107b": 1797588027.3514044,
+  "9e44924edb72": 1797590376.5305753,
+  "39371d5bb4b1": 1797590378.0703464,
+  "3826ab019802": 1797590378.070415,
+  "ce1c14a9ba57": 1797590380.8216622,
+  "cc2541fd77bf": 1797590380.8217378,
+  "4b7728c75df5": 1797590380.821753,
+  "087872aaf8bc": 1797590382.4624867
  },
  "sent": [
-  {
-   "id": "c36e98419c24",
-   "ts": 1796380533.7487662,
-   "source": "VGC",
-   "title": "Classic PS1 shooter Alien Trilogy is getting a remaster by Nightdive Studios",
-   "game": "Alien Trilogy",
-   "event": "alien trilogy remaster announced nightdive studios",
-   "msg": 1003
-  },
   {
    "id": "897058ac14bb",
    "ts": 1796384144.3603897,
@@ -9993,29 +9986,36 @@
    "game": "",
    "event": "sony ceo no need to push ps6 aggressively",
    "msg": 1941
+  },
+  {
+   "id": "9e44924edb72",
+   "ts": 1797590376.870187,
+   "source": "IGN",
+   "title": "GTA 6 Exploit Lets You Permanently Register a Tank, Or Any Other Restricted Vehicle of Your Choice",
+   "game": "Grand Theft Auto VI",
+   "event": "gta 6 vehicle exploit discovered",
+   "msg": 1947
+  },
+  {
+   "id": "3826ab019802",
+   "ts": 1797590379.6215317,
+   "source": "Insider Gaming",
+   "title": "Atomic Heart: The CUBE Previews Reveal Promising Extraction-Based PvE-First Experience",
+   "game": "Atomic Heart: The CUBE",
+   "event": "atomic heart the cube previews released",
+   "msg": 1948
+  },
+  {
+   "id": "4b7728c75df5",
+   "ts": 1797590381.2623613,
+   "source": "Insider Gaming",
+   "title": "BLAST Confirms Las Vegas Counter-Strike 2028 Major; Playoffs at 33,000-Capacity Ballpark",
+   "game": "Counter-Strike 2",
+   "event": "blast confirms las vegas counter strike major",
+   "msg": 1949
   }
  ],
  "pending": {
-  "6671027846a8": {
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/red-dead-redemption-2s-overproduced-random-encounters-taught-rockstar-that-everything-has-to-rise-to-a-certain-level-in-gta-6/",
-   "source": "GamesRadar",
-   "title": "Red Dead Redemption 2 taught Rockstar to be \"really clear\" in GTA 6",
-   "summary": "\"At that level of fidelity, it was jarring.\"",
-   "content": "<p>Kaan freelances for various websites including Rock Paper Shotgun, Eurogamer, and this one, Gamesradar. He particularly enjoys writing about spooky indies, throwback RPGs, and anything that's vaguely silly. Also has an English Literature and Film Studies degree that he'll soon forget.</p> Red Dead Redemption 2 was and still is a stunningly beautiful game, but developers at Rockstar Games had one nitpick with the open-world epic: random encounters were so detailed, they were almost \"jarring\" next to the game's regular pedestrians. So, for GTA 6 , the studio knew everything had to \"rise to a certain level.\" \"Even on Red Dead 2, it started to become apparent that, as we started to put in that game's version of random events, they are fine but they felt overproduced and of a higher quality than just the general NPC systems,\" Rockstar North studio head Rob Nelson says in a chat with GamesRadar+. \"And at that level of fidelity, it was jarring.\" Nelson explains that random encounters were often entirely mo-capped, so two drunk guys spontaneously having a punch up in front of a bar would look oddly high-quality against all the other NPCs walking past. \"They stuck out quite badly because there's this beautiful, intricate mo-cap performance over here, fine, but then there's this fairly simple pedestrian over here with fairly simple behaviors.\" Rockstar's solution came in two parts - pull back on some of those intricately animated encounters, but also raise the bar on every single NPC in GTA 6's open world to effectively close that gap. \"You have to actually have to simplify that crazy intricate mo-cap scrap, it can't feel so much more detailed than when I get in a fight with an NPC, because they are gameplay animations. And then you have to raise the level of the NPCs, their behaviours, and their animations, and then hopefully by doing that you can kind of level out the content and get the thing to feel like it has some consistency,\" Nelson adds. \"So that's been our goal for a while now, since GTA 5 and really on Red Dead 2. We talk about 'lifting the floor' during development, and that's the idea that everything has to rise to a certain level. So that's a big challenge, and it takes a long time to get all of those systems working in a way that feels consistent.\" If Red Dead Redemption 3 really is next for Rockstar after GTA 6, a former Grand Theft Auto lead \"would be surprised\"",
-   "image": "https://cdn.mos.cms.futurecdn.net/2vDiAZxqVvWPPTJHqgEk6U-1920-80.jpg",
-   "ts": 1797165770.7992773,
-   "msg": 1594
-  },
-  "b2d6ba6a55e3": {
-   "url": "https://www.pcgamer.com/games/mmo/eve-online-suffers-data-breach-with-player-identities-compromised-and-the-community-worries-this-may-put-in-game-spy-networks-at-risk-someone-could-use-this-information-to-work-out-which-characters-are-yours/",
-   "source": "PC Gamer",
-   "title": "EVE Online suffers data breach with player identities compromised, and the community worries this may put in-game spy networks at risk: 'someone could use this information to work out which characters are yours'",
-   "summary": "Passwords and payment information remain secure, according to developer Fenris Creations.",
-   "content": "<p>Rick has been fascinated by PC gaming since he was seven years old, when he used to sneak into his dad's home office for covert sessions of Doom. He grew up on a diet of similarly unsuitable games, with favourites including Quake, Thief, Half-Life and Deus Ex. Between 2013 and 2022, Rick was games editor of Custom PC magazine and associated website <a href=\"http://bit-tech.net/\" target=\"_blank\">bit-tech.net</a>. But he's always kept one foot in freelance games journalism, writing for publications like Edge, Eurogamer, the Guardian and, naturally, PC Gamer. While he'll play anything that can be controlled with a keyboard and mouse, he has a particular passion for first-person shooters and immersive sims.</p> Fenris Creations, developer of EVE Online , has revealed it has suffered a data breach earlier this month, one which may allow those with the data to link players to their identities within the long-running space MMO. \"On Saturday 5 December, a third party obtained an internal credential for our login service from one of our websites and used it to collect account information at scale,\" Fenris Creations (formerly CCP Games) wrote on its website on Friday . \"We identified the incident on Wednesday 9 December, and our teams closed the vulnerability and replaced the credential across our systems that same day.\" According to Fenris Creations, the breach affected account usernames and character names for \"most accounts\", as well as the full names and date of birth given for \"some accounts\"—primarily accounts created before June 2019. The company says that passwords, payment information, and access to characters and other in-game assets were not affected. Fenris cautions players to be watchful for potential phishing scams, but there's another potential problem here, one more specific to EVE Online. Within the MMO's distinctive ecosystem of war, politics and trade, players often have multiple characters running at any one time. These characters may operate in opposing factions, or act as spies for rival corporations. Fenris notes that \"because this information was taken together, it links characters to each other and to the account and email address they belong to. For some accounts, it also links them to the real name of the person behind them.\" Consequently, this means that \"someone could use this information to work out which characters are yours by connecting them through your email address.\" (Image credit: CCP Games) Consequently, the community is concerned that this information could compromise whole networks of in-game espionage and duplicity: \"People do have years invested in this game. Hidden identities, specialised alts, neutral alts, spy alts, content alts … you can just add ways and ways people used alts,\" writes Reddit user GruuMasterofMinions . \"All those alts that people invested years of time in will be burned instantly.\" In a separate Reddit thread , user GrassWaterDirtHorse responds to a similar concern by point out that \"A lot of expert spies will intentionally use false names and DOBs, as well as creating fresh emails, which is standard operating procedure afaik.\" But they nonetheless concede that it is \"entirely possible\" the data could be used to reveal in-game spies. In its post detailing the breach, Fenris Creations urges players to take the usual precautions, such as switching on two-factor authentication and changing their EVE passwords if they use them for any other logins. But it also cautions players to \"be careful with anyone who uses your character names or real name to seem trustworthy,\" as \"knowing who you are doesn't mean someone is from Fenris Creations, or that they know you.\" I have contacted Fenris Creations for further information regarding the breach and will update this story if I receive a response. For now, there is no sign that the data has been released publicly, and Fenris says that it has closed the vulnerability, added further protections and blocked the accounts and network addre",
-   "image": "https://cdn.mos.cms.futurecdn.net/NRnZEzkyvdXudjAyoY9aXY-1920-80.jpg",
-   "ts": 1797165772.4700816,
-   "msg": 1595
-  },
   "f690869a66cd": {
    "url": "https://www.ign.com/articles/one-of-gta-6s-best-side-quest-could-not-happen-without-lucia-in-the-drivers-seat",
    "source": "IGN",
@@ -12985,7 +12985,37 @@
    "image": "https://assetsio.gnwcdn.com/guild-wars-3-vahti.png?width=690&quality=85&format=jpg&auto=webp",
    "ts": 1797588026.1512916,
    "msg": 1940
+  },
+  "9e44924edb72": {
+   "url": "https://www.ign.com/articles/gta-6-how-to-register-a-tank-forbidden-vehicles-exploit",
+   "source": "IGN",
+   "title": "GTA 6 Exploit Lets You Permanently Register a Tank, Or Any Other Restricted Vehicle of Your Choice",
+   "summary": "GTA 6 accidentally gives players a brief window to register any vehicle they want, even a tank.",
+   "content": "This week, clips began to surface of GTA 6 players somehow registering tanks, boats, and other vehicles that are usually banned from garages. This means that they can now call upon them whenever they want through Scooter Bros, even if that vehicle is a military-grade killing machine. Well, since it didn't seem quite right, we tested it out ourselves... and it absolutely works. But — and this is a big but — it will only work once. So, choose your forbidden vehicle wisely, because until another exploit is found, this is the only way you'll be able to register something you normally can't. Warning! Spoilers for GTA 6 follow. To pull this off, you have to be in Chapter 2, and you have to have not finished your first quest for Moses yet (the quest where you meet him). You do have to progress through it a little, though. As usual, steal any vehicle for Moses, and drive it into his garage. Then, the usual cutscene will play out. Lucia hops out, and Moses gives you a tutorial on how to steal cars with a Slim Jim. After this, follow him back into the store. He will give you the option to register whatever car you brought him earlier for free, but do not do this. Instead, say that you'll bring him another vehicle for your one-time free registration. This is your brief window to bring Moses whatever vehicle you want, even ones he would not usually accept. To make the most of this, some players are bringing him the Hauners Ridgway tank that you gain access to after beating the secret President Bunker quest line (which you can do by following our guide here ). Whatever vehicle you want, grab it, and drive it back to Moses' garage. Once you get there, the door will not open, but don't worry — we're going to make it open. Park up your desired vehicle, and then rush off to grab one that Moses will accept. This means grabbing any car without a tracker, and one that's parked far enough away from his garage. You should get a pop-up if you enter a car that's applicable. Then, bring that car back to the garage too. This is when we pull off the exploit. Carefully drive up to the garage door until it opens. Angle it just right to knock over the nearby pile of tires, so they get in the way of the door. When you exit the car, the garage door will close again. But if the tires are in place, the door cannot close all the way. Don't worry if it didn't work the first time; just keep trying, as you only need a small gap for this to work. Once you can see a gap in the garage door, hop back into the vehicle you actually want to register. Drive it into the partially closed door, and it will trigger a cutscene that shows Lucia driving it in, and Moses offering to register it. Un joueur sur GTA 6 a réussi à faire immatriculer un tank à son nom avec un glitch complètement lunaire. Regardez comment ce fou a procédé 😭 https://t.co/RbY7TuQ4My — 𓃵 (@Themalickwrld) December 16, 2026 If done correctly, you should then be brought to the same screen you would if you were registering any other vehicle. Amusingly, you'll still have to recolour it, so you could be leaving the garage with a bright red tank — one which you can now call upon for the rest of the game. Something I learned the hard way when testing this is that trying this trick outside of the brief window you have will just lock you in Moses' garage. In one instace, the only thing I could do was reload the game so I was teleported out again. In any case, there is a good chance that Rockstar will try and patch this out, so it's worth making the most of this while you can. That is, assuming you are early enough in the game to pull this off. If not, keep it in mind for a replay, as it could make missions a hell of a lot easier... and chaotic. We’ve got the Official Grand Theft Auto 6 guide here on IGN, complete with comprehensive walkthroughs for every chapter and mission. No matter where you are in the story, you’ll want to check our guides to Chapter 1 Missables , Chapter 2 Missables , Chapter 3 Missables , and ",
+   "image": "https://assets-prd.ignimgs.com/2026/12/17/gta-6-car-1797505820480.jpg",
+   "ts": 1797590376.870207,
+   "msg": 1947
+  },
+  "3826ab019802": {
+   "url": "https://insider-gaming.com/atomic-heart-the-cube-previews-promising-pve-shooter/",
+   "source": "Insider Gaming",
+   "title": "Atomic Heart: The CUBE Previews Reveal Promising Extraction-Based PvE-First Experience",
+   "summary": "Mundfish has facilitated a slew of previews for Atomic Heart: The CUBE, and it's shaping up very nicely indeed. The post Atomic Heart: The CUBE Previews Reveal Promising Extraction-Based PvE-First Experience appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1797590379.6215386,
+   "msg": 1948
+  },
+  "4b7728c75df5": {
+   "url": "https://insider-gaming.com/blast-confirms-las-vegas-counter-strike-2028-major-playoffs-at-33000-capacity-ballpark/",
+   "source": "Insider Gaming",
+   "title": "BLAST Confirms Las Vegas Counter-Strike 2028 Major; Playoffs at 33,000-Capacity Ballpark",
+   "summary": "BLAST has confirmed that it will host the second Major of the 2028 Counter-Strike calendar, the BLAST Las Vegas 2027 Major. The post BLAST Confirms Las Vegas Counter-Strike 2028 Major; Playoffs at 33,000-Capacity Ballpark appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1797590381.2623665,
+   "msg": 1949
   }
  },
- "updated_at": "2026-12-18T10:04:55Z"
+ "updated_at": "2026-12-18T10:43:37Z"
 }
