@@ -2252,7 +2252,20 @@
   "1ea9f3eb2887": 1797606475.879003,
   "8fb2a8006e58": 1797606475.8790133,
   "dbfc2972ea7a": 1797606475.8790185,
-  "0500c963521a": 1797606475.8790233
+  "0500c963521a": 1797606475.8790233,
+  "8b3db0f65021": 1797608544.8090227,
+  "b87cf80ca04f": 1797608544.8090227,
+  "ed7d544e2ee3": 1797608544.8090227,
+  "fe46a52b7667": 1797608544.8090227,
+  "54f846c37e2f": 1797608617.656667,
+  "9bb0b73d4ded": 1797608617.6567075,
+  "4350c5242064": 1797608619.4246092,
+  "8430580ef7b2": 1797608619.424736,
+  "39db7054d64f": 1797608619.4247506,
+  "e907ab6796b1": 1797608619.424757,
+  "57a4e7c160f4": 1797608621.300191,
+  "94e6da76c3cb": 1797608621.300305,
+  "1f69f285e325": 1797609033.8451717
  },
  "sent": [
   {
@@ -10021,39 +10034,36 @@
    "game": "Grand Theft Auto VI",
    "event": "michael actor says gta 6 story better",
    "msg": 1961
+  },
+  {
+   "id": "9bb0b73d4ded",
+   "ts": 1797608618.22442,
+   "source": "IGN",
+   "title": "IO Interactive CEO Says ‘Zero AI’ Was Used in 007: First Light",
+   "game": "007: First Light",
+   "event": "io interactive zero ai in 007 first light",
+   "msg": 1962
+  },
+  {
+   "id": "e907ab6796b1",
+   "ts": 1797608620.1000948,
+   "source": "Insider Gaming",
+   "title": "GG for OG: OG’s CS Division Files for Bankruptcy",
+   "game": "Counter-Strike 2",
+   "event": "og counter strike division files for bankruptcy",
+   "msg": 1963
+  },
+  {
+   "id": "1f69f285e325",
+   "ts": 1797609034.2859235,
+   "source": "Polygon",
+   "title": "Lies of P Sequel’s Leaked Title Seemingly Points to Its Setting",
+   "game": "Lies of P",
+   "event": "lies of p sequel title leaked revealing setting",
+   "msg": 1964
   }
  ],
  "pending": {
-  "ed6322fd82b2": {
-   "url": "https://insider-gaming.com/lck-midlaner-showmaker-announces-hell-retire-in-2027/",
-   "source": "Insider Gaming",
-   "title": "LCK Midlaner ShowMaker Announces He’ll Retire in 2027",
-   "summary": "LCK midlaner and former LoL Worlds winner ShowMaker revealed he is planning to retire in 2027 to fulfil his mandatory military service The post LCK Midlaner ShowMaker Announces He’ll Retire in 2027 appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1797186621.54457,
-   "msg": 1608
-  },
-  "9f252e67e7be": {
-   "url": "https://www.pcgamer.com/games/gta-6s-star-studded-album-has-topped-the-charts-but-its-original-score-is-just-as-deserving-of-praise/",
-   "source": "PC Gamer",
-   "title": "GTA 6's star-studded album has topped the charts, but its original score is just as deserving of praise",
-   "summary": "Doing Leonida Justice.",
-   "content": "null Critical Hit (Image credit: Future) Welcome to Critical Hit , where I (or someone else on the PC Gamer team) celebrate and lament all things videogame music, audio design, and the ways our favourite games make our ears tingle. Rockstar has done something with Grand Theft Auto 6 that I don't think we'll see in a videogame again for a very long time. It's managed to craft tons of bespoke songs from some of this century's top artists, licence a bunch more tracks beyond that, and enlist an excellent French musical duo (Justice, not Daft Punk) to create a soundtrack that doesn't feel like stereotypical videogame music—something which makes sense when you look at GQ's interview with the artist where they say Rockstar \"did not intend for the music to sound like videogame music. It was quite the opposite.\" It's no surprise, then, that Grand Theft Auto 6: The Album is the first videogame soundtrack to ever top the US Billboard chart . As of writing it's been at number one for two weeks, ending popstar Olivia Rodrigo's five-week streak and out-performing the assorted Christmas-related albums climbing up as the festive season approaches. (Image credit: Rockstar Games) It's essentially a package containing the who's-who of pop, hip-hop, and electronica over the last decade. Travis Scott, Dua Lipa, Don Toliver, Cardi B, Zara Larsson, and Lana Del Rey are just some of the names who've penned new tracks or dug up old demos to bring Leonida to life. It's genuinely mind-boggling to me seeing so many big names across two discs—and even more shocking to me to discover (via The Ankler ) that Rockstar seems to have only shelled out approximately $16 million for both its original stuff and the hundreds of other songs it licensed. I've spent around 150 hours in Leonida at this point, taking in its sights and its sounds. While I've been loving the radio—and the huge surge in popularity for Carly Rae Jepsen's 2015 song Run Away With Me—undeniably my favourite part of GTA 6's music has come from Justice's unconventional score. Despite, by their own admittance, being rookies in the videogame scoring scene (and their apparent distaste for the looping nature of game music as children) the sound the duo has curated feels so utterly perfect. From the thumping electronic beats that play during the big, heart-pounding mission that closes out Chapter 1; to the quieter, tense pulsing that plays while you're sneaking around a gang compound or back offices of a jewellery store; to the layered intensity that ramps up as your wanted level increases into a something that feels like a thrilling '80s cop chase. (Image credit: Rockstar Games) Several moments while playing I've had to take a quick break just because Justice has so excellently nailed the tension and anxiety that all this crime-committing is bound to be causing Jason and Lucia that it's actually stressing me out. But like, in a good way, you know? It's strange, because often when videogame music doesn't feel \"videogamey,\" I can usually pinpoint it as feeling more cinematic/theatrical instead. Yet, this doesn't feel like the kinda stuff I would regularly hear in a movie score either. It's in this strange limbo that feels wonderfully distinct but also carefully placed—right where it needs to be. Grand Theft Auto 6: Original Score has been out on streaming services and available to purchase for two days now. Do I think it's going to be topping the charts the same way as its star-studded sibling? No, but I really do believe it deserves its flowers for how meticulously crafted the whole thing is. Nailing the '80s vibe while elevating it with a modern flair isn't an easy thing to do, but Justice has put together one of the most impressive soundtracks of the year.",
-   "image": "https://cdn.mos.cms.futurecdn.net/tLSMqadpch44gnK34XX8MG-1920-80.jpg",
-   "ts": 1797186623.1046286,
-   "msg": 1609
-  },
-  "39154332ecfa": {
-   "url": "https://www.gamesradar.com/games/rpg/ex-bioware-legends-and-exodus-developers-want-to-fill-the-void-left-by-mass-effect-studio-closure-we-want-to-prove-ourselves/",
-   "source": "GamesRadar",
-   "title": "Ex-BioWare legends and Exodus developers want to fill the void left by Mass Effect studio closure",
-   "summary": "\"We don't feel pressure, it's more just an opportunity to fill a void that's now a bit bigger maybe because BioWare's gone,\" says Chad Robertson, Archetype GM",
-   "content": "<p><br></p> The industry is pretty much still in shock over the BioWare closure, and the developers making Exodus at Archetype Entertainment – some of whom are former BioWare Legends themselves – \"feel it like the rest of the community.\" I spoke to Chad Robertson, general manager of Archetype Entertainment, and narrative director Drew Karpyshyn in the lead-up to the Game Awards, where the studio dropped an epic trailer – and a playable demo – for its upcoming sci-fi RPG. \"We both worked at BioWare, so we always knew there were going to be some comparisons given our history and our legacy,\" explains Karpyshyn. \"We're not going to shy away from that, but we're also not going to rely on it. We want to prove ourselves, and that's part of what this demo is about.\" The Exodus demo, which is available now on PS5, Xbox Series X, and PC (via Steam and Epic Games Store), is a 90-120 minute slice of gameplay a few hours into the game. Although your save won't carry over into the final game, it does showcase some of the powerful choice-based narrative, one of the companions (Suliman Tenjin), and some of the incredible species you'll discover on your journey through the game. \"But it's really about making the type of game we love. We love these deep story RPG experiences set in an amazing sci-fi universe, and BioWare was one of the companies that made that type of game, there are other companies, and we want to be part of that. Obviously we still know a lot of people at BioWare, and it was such surprising news, and we feel it like the rest of the community. But we are focused on making an incredible experience with Exodus, and we really do believe that fans are going to just embrace it.\" The game is dropping in April next year, and it's well worth watching the new trailer that just dropped at the Game Awards. As a life-long Mass Effect fan, it's such an emotionally poignant trailer, while also teasing the impact of the game's core time dilation mechanic, that it immediately made me pine for what Mass Effect 5 could have been. (Image credit: Archetype Entertainment) \"Drew and I were fortunate enough to spend significant parts of our careers there at BioWare, and we're very proud and humbled to have been a part of that,\" says Robertson. \"For me personally, I don't feel extra pressure from [BioWare's closure], and I don't think the team does in general. We view it more as an opportunity – we love these kinds of games as gamers, and that's why we've made Exodus.\" \"So still being in a situation where we have the opportunity to fill that hole for gamers, and hopefully make something that resonates really strongly with them. Our long-term goal is that we'd love to be considered at the echelon of a BioWare, those top-tier developers, someday, with Exodus and the games we're making. But we also know we have to earn that, we have to earn it by making a great game, and we hope players love it.\" Exodus drops April 7, 2027 on PS5, Xbox Series X, and PC. My Christmas play list is just the 10 best BioWare games for a big ol' nostalgia hit",
-   "image": "https://cdn.mos.cms.futurecdn.net/pHeoMwx7ddYV3zPBRQ3eK4-1920-80.jpg",
-   "ts": 1797186624.6522624,
-   "msg": 1610
-  },
   "5a8665546ad1": {
    "url": "https://insider-gaming.com/simpsons-hit-and-run-gameplay-reveal-april-19-2027/",
    "source": "Insider Gaming",
@@ -13023,7 +13033,37 @@
    "image": null,
    "ts": 1797606474.6788256,
    "msg": 1961
+  },
+  "9bb0b73d4ded": {
+   "url": "https://www.ign.com/articles/io-interactive-ceo-says-zero-ai-was-used-in-007-first-light",
+   "source": "IGN",
+   "title": "IO Interactive CEO Says ‘Zero AI’ Was Used in 007: First Light",
+   "summary": "Hakan Abrak, CEO of IO Interactive, told us that 007: First Light was made without any AI whatsoever, though its potential for speeding up workflows is a source of constant conversation internally.",
+   "content": "Hakan Abrak, CEO of IO Interactive, told us that 007: First Light was made without any AI whatsoever, though its potential for speeding up workflows is a source of constant conversation internally. 007: First Light is officially getting a sequel. We got the chance to chat with IO Interactive CEO Hakan Abrak about the exciting news, who told us the foundation created for the first game is helpful in refining the studio’s development processes for the second one. To that end, the subject of AI was raised. It’s a hot topic in the gaming industry; some studios are using it to improve their workflows or take care of tedious coding tasks, while others, like Epic Games, are going all-in on the AI craze to the point of vibe-coding their own launchers . When asked about IO’s stance on artificial intelligence, Abrak confirmed without hesitation that no AI was used in the making of 007: First Light — but its potential to speed up the development pipeline isn’t lost on them. “On 007: First Light, we used zero AI. That was completely done without AI,” he told us. “With that said, it's difficult to underestimate or ignore the boosts for workflows. This is something we continuously talk about internally. We are R&Ding a lot of workflows and figuring out how we can boost some workflows, but it's extremely important for us that everything we do is with a soul and is original. I mean, we haven't always been successful with everything we've done. We've taken some crazy bets, because we felt in our hearts to do that. Kane & Lynch, a story about two old men with bellies, wasn't necessarily a commercially good idea, but there was an itch to try something different. I think that originality, that nerve, that soul, humanity, is something that's very ingrained in who we are.” Ultimately, Abrak told us that whatever happens, human-made games will always be at the heart of IO’s development strategy. In fact, it’s a big reason why they decided against making an adaptation of an existing Bond movie and went with their own original narrative, instead. “Some people also said, ‘Why not just do a gamification of a movie, or why not go for Daniel Craig?’ And I'm sure we could have done a really good game, but while we are super, super happy that we were entrusted with the IP to do a game with Bond, it was also very important that it be a good game that we could put our fingerprints on, a part of ourselves into it. We’re very privileged and happy that we got entrusted with doing an original Bond story. So I think if you're going to use AI to boost workflows and whatnot, it's still going to be very important for us that it's [made] with a human heart,” he said. (There's something to be said about the plot of First Light here, which involves a rogue AI.) As previously mentioned, several major game developers have spoken out about their AI strategy; in October, Capcom laid out its plans to use artificial intelligence with the intention of speeding up processes and making its developers more efficient, though the use of Generative AI, specifically, is completely off the table. In comparison, Paradox Games has reportedly told its employees that AI use is “mandatory” and even measured in performance evaluations. 007: First Light is available on PS5, Xbox X|S, PC, and Nintendo Switch 2. The game’s You Only Live Once DLC is free and available for download now, with a second story-driven DLC featuring Lenny Kravitz and Doja Cat coming in February 2027.",
+   "image": "https://assets-prd.ignimgs.com/2025/11/21/ss-a840c903dd0431a24509454787dcb0a565b56d31-1920x1080-1763729435847.jpg",
+   "ts": 1797608618.2244346,
+   "msg": 1962
+  },
+  "e907ab6796b1": {
+   "url": "https://insider-gaming.com/gg-for-og-ogs-cs-division-files-for-bankruptcy/",
+   "source": "Insider Gaming",
+   "title": "GG for OG: OG’s CS Division Files for Bankruptcy",
+   "summary": "The legal entity of OG's Counter-Strike division has filed for bankruptcy, Danish court documentation has revealed. The post GG for OG: OG’s CS Division Files for Bankruptcy appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1797608620.1001005,
+   "msg": 1963
+  },
+  "1f69f285e325": {
+   "url": "https://www.polygon.com/lies-of-p-sequel-title-leak-wizard-of-oz-setting-seemingly-confirmed/",
+   "source": "Polygon",
+   "title": "Lies of P Sequel’s Leaked Title Seemingly Points to Its Setting",
+   "summary": "Bloodborne-like Lies of P leaks sequel title that seemingly confirms long-rumored focus on Wizard of Oz",
+   "content": "Soulslike fans have been eager to return to the world of Lies of P since the original game ended with a pretty wild post-credits scene in 2023. After years of waiting and a few leaks, it seems like we know where developer Neowiz will take the series next.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/23966374/liesofp.jpg",
+   "ts": 1797609034.2859302,
+   "msg": 1964
   }
  },
- "updated_at": "2026-12-18T15:11:50Z"
+ "updated_at": "2026-12-18T15:54:30Z"
 }
