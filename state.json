@@ -1,13 +1,6 @@
 {
  "telegram_offset": 990434172,
  "seen": {
-  "f059bda9769c": 1796396324.1527476,
-  "5b2e1acb3dd1": 1796396327.0149708,
-  "e5214f805497": 1796396341.2055438,
-  "bb139f48dbf3": 1796396342.7841954,
-  "dac633a9a336": 1796396344.3832648,
-  "3d6b44471fb4": 1796396348.5210435,
-  "b7794a1f6aa4": 1796396350.090973,
   "c16d60f74a9a": 1796399855.0873845,
   "cf9cfb13d4d5": 1796399855.0873845,
   "738b264c1a4f": 1796399865.7856762,
@@ -2250,72 +2243,18 @@
   "ff6d8b516d1b": 1797603975.7893414,
   "e3ea85cec06b": 1797603975.789348,
   "f520c3f27a93": 1797603977.5390553,
-  "4dd3380db249": 1797604128.9979112
+  "4dd3380db249": 1797604128.9979112,
+  "8f97359b00bc": 1797606440.5186272,
+  "1d32dc5bd7ae": 1797606440.5186272,
+  "65da427410b0": 1797606474.0693066,
+  "2bd62a2473b5": 1797606474.0693355,
+  "cc0b03c9661e": 1797606475.8789241,
+  "1ea9f3eb2887": 1797606475.879003,
+  "8fb2a8006e58": 1797606475.8790133,
+  "dbfc2972ea7a": 1797606475.8790185,
+  "0500c963521a": 1797606475.8790233
  },
  "sent": [
-  {
-   "id": "f059bda9769c",
-   "ts": 1796396325.814883,
-   "source": "Polygon",
-   "title": "'World’s First Soulslike FPS' Misses the Mark in Nearly Every Way",
-   "game": "Guns of Eschaton",
-   "event": "guns of eschaton impressions disappointed",
-   "msg": 1011
-  },
-  {
-   "id": "5b2e1acb3dd1",
-   "ts": 1796396340.0054193,
-   "source": "VGC",
-   "title": "Amazon Prime’s six ‘free’ games for December include Warhammer 40,000 Space Marine",
-   "game": "",
-   "event": "amazon prime gaming december free games",
-   "msg": 1012
-  },
-  {
-   "id": "e5214f805497",
-   "ts": 1796396341.584075,
-   "source": "VGC",
-   "title": "Podcast: The Game Informer vault belongs in a museum",
-   "game": "",
-   "event": "vgc podcast game informer vault discussion",
-   "msg": 1013
-  },
-  {
-   "id": "bb139f48dbf3",
-   "ts": 1796396343.1831489,
-   "source": "Eurogamer",
-   "title": "Dressmaker review",
-   "game": "Dressmaker",
-   "event": "dressmaker review published",
-   "msg": 1014
-  },
-  {
-   "id": "dac633a9a336",
-   "ts": 1796396347.3209202,
-   "source": "Polygon",
-   "title": "Genshin Impact version 7.3 livestream codes",
-   "game": "Genshin Impact",
-   "event": "genshin impact version 7 3 livestream promo codes",
-   "msg": 1015
-  },
-  {
-   "id": "3d6b44471fb4",
-   "ts": 1796396348.8908339,
-   "source": "Gematsu",
-   "title": "Sanitarium Enhanced launches December 15 for PS5, Xbox Series, PS4, and PC, shortly after for Switch",
-   "game": "Sanitarium Enhanced",
-   "event": "sanitarium enhanced release date announced",
-   "msg": 1016
-  },
-  {
-   "id": "b7794a1f6aa4",
-   "ts": 1796396350.4751914,
-   "source": "VGC",
-   "title": "Fanatical’s Build Your Own Mega Bento Bundle lets you pick up to 30 anime-inspired games for as low as $0.95 each",
-   "game": "",
-   "event": "fanatical build your own mega bento bundle",
-   "msg": 1017
-  },
   {
    "id": "738b264c1a4f",
    "ts": 1796399866.2863317,
@@ -10073,19 +10012,18 @@
    "game": "007 First Light",
    "event": "007 first light sequel in development",
    "msg": 1960
+  },
+  {
+   "id": "2bd62a2473b5",
+   "ts": 1797606474.6788216,
+   "source": "Insider Gaming",
+   "title": "GTA 5’s Story Not As Good As GTA 6’s, Michael’s Actor Says",
+   "game": "Grand Theft Auto VI",
+   "event": "michael actor says gta 6 story better",
+   "msg": 1961
   }
  ],
  "pending": {
-  "9f9bbac55060": {
-   "url": "https://www.polygon.com/post-malone-sundown-announcement-context/",
-   "source": "Polygon",
-   "title": "Post Malone's Weird Card Game Announcement Actually Makes A Lot Of Sense",
-   "summary": "Post Malone is bringing his love for Magic: The Gathering to a game with cowboy robots",
-   "content": "Sundown was one of the weirder and more surprising announcements at The Game Awards 2026 . Musician Post Malone and Gylee Games CEO Chris Bergman came on stage to tease a new game they claimed Post Malone had wanted to make for a long time.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/sundown-post-malone.jpg",
-   "ts": 1797186619.844103,
-   "msg": 1607
-  },
   "ed6322fd82b2": {
    "url": "https://insider-gaming.com/lck-midlaner-showmaker-announces-hell-retire-in-2027/",
    "source": "Insider Gaming",
@@ -13075,7 +13013,17 @@
    "image": "https://www.gematsu.com/wp-content/uploads/2026/12/007-First-Light-Sequel_12-18-26.jpg",
    "ts": 1797603976.3389525,
    "msg": 1960
+  },
+  "2bd62a2473b5": {
+   "url": "https://insider-gaming.com/gta-5s-story-not-as-good-as-gta-6s-michaels-actor-says/",
+   "source": "Insider Gaming",
+   "title": "GTA 5’s Story Not As Good As GTA 6’s, Michael’s Actor Says",
+   "summary": "The actor who plays Michael in GTA 5 has stated that their story is not as good as GTA 6's. Here are more details. The post GTA 5’s Story Not As Good As GTA 6’s, Michael’s Actor Says appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1797606474.6788256,
+   "msg": 1961
   }
  },
- "updated_at": "2026-12-18T14:32:43Z"
+ "updated_at": "2026-12-18T15:11:50Z"
 }
