@@ -1,8 +1,6 @@
 {
  "telegram_offset": 990434172,
  "seen": {
-  "260cfbe3e2b4": 1796388207.3519356,
-  "b47ab405fee7": 1796388212.597464,
   "c0e7a3be8f55": 1796392646.267767,
   "ddb4c3154873": 1796392646.267767,
   "e921d25ddea5": 1796392646.267767,
@@ -2242,18 +2240,17 @@
   "64794fdd07d9": 1797597487.3377898,
   "50c0670cd7e5": 1797597487.3377988,
   "323255d58db6": 1797597488.941386,
-  "4ed0355d3f29": 1797597488.9414587
+  "4ed0355d3f29": 1797597488.9414587,
+  "1d4787eb3b65": 1797600784.4716003,
+  "60730900878e": 1797600784.4716003,
+  "a135539018d0": 1797600846.938123,
+  "a4acb7e46f1b": 1797600848.7070868,
+  "a41bba3db955": 1797600850.462896,
+  "6fddb931b0d0": 1797600850.4629736,
+  "d5bacbc5c65a": 1797600850.4629908,
+  "52914585feb4": 1797600850.4630005
  },
  "sent": [
-  {
-   "id": "b47ab405fee7",
-   "ts": 1796388213.2740183,
-   "source": "Eurogamer",
-   "title": "UK government: games industry \"must strengthen protections around loot boxes\" because it's not been protecting children",
-   "game": "",
-   "event": "uk government demands stronger loot box protections",
-   "msg": 1005
-  },
   {
    "id": "1a5d6cedf8cf",
    "ts": 1796392655.3451068,
@@ -10074,39 +10071,36 @@
    "game": "",
    "event": "paradox interactive mandatory ai use report",
    "msg": 1955
+  },
+  {
+   "id": "a135539018d0",
+   "ts": 1797600847.506967,
+   "source": "PC Gamer",
+   "title": "Destiny 2 restoration projects cease development after meeting with Bungie to discuss the game's future: 'This is something we have chosen to do out of our own volition'",
+   "game": "Destiny 2",
+   "event": "destiny 2 fan restoration projects cancelled after bungie meeting",
+   "msg": 1956
+  },
+  {
+   "id": "a4acb7e46f1b",
+   "ts": 1797600849.2627885,
+   "source": "GamesRadar",
+   "title": "Amid soaring piracy of games, anime, and manga, Japan government plans crackdown on digital theft",
+   "game": "",
+   "event": "japan government plans crackdown on digital game piracy",
+   "msg": 1957
+  },
+  {
+   "id": "52914585feb4",
+   "ts": 1797600851.0725622,
+   "source": "PC Gamer",
+   "title": "Epic Games exec doubles down on an AI-generated GTA 6-tier game taking only a few months to make by early 2027: 'You want a small AI-pilled core team of people'",
+   "game": "",
+   "event": "epic games exec claims ai generated AAA games soon",
+   "msg": 1958
   }
  ],
  "pending": {
-  "7ae2bde081d2": {
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6s-earnest-love-story-is-actually-very-grand-theft-auto-rockstar-boss-says-because-its-a-rebellious-act-in-a-world-so-polarized-and-so-angry/",
-   "source": "GamesRadar",
-   "title": "GTA 6's earnest love story is \"actually very Grand Theft Auto,\" Rockstar boss says",
-   "summary": "\"Where was there for us to go?\"",
-   "content": "<p>Kaan freelances for various websites including Rock Paper Shotgun, Eurogamer, and this one, Gamesradar. He particularly enjoys writing about spooky indies, throwback RPGs, and anything that's vaguely silly. Also has an English Literature and Film Studies degree that he'll soon forget.</p> Rockstar North studio head Rob Nelson reckons the intimate love story holding GTA 6 together is \"actually very Grand Theft Auto,\" despite the series' knack for biting satire and violent stakes. The Grand Theft Auto series has long been defined by how it pokes fun at modern American life. In GTA 5's case, that satire was sometimes overwhelmingly cynical. Fast forward 13 years, and the world at large also sometimes seems to carry that pessimistic attitude. For Nelson and the team at Rockstar Games, creating an earnest romance was perhaps the most GTA way to tackle the climate we find ourselves in, then. \"People ask us, how do you satirize a world that's gone beyond satire? How do you handle a world that's so polarised and so angry? Where was there for us to go? So putting an earnest love story at the centre of it, in some ways, feels like a bit of a rebellious act. Which is actually very Grand Theft Auto,\" Nelson says in an interview with GamesRadar+. Asked how he wants the open-world crime fest to be remembered in the future, Nelson hopes people appreciate how the game's disparate parts \"complement\" one another. \"That the systems complimented the narrative, and the tuning and the design of it – making money was really important. Not giving you too much money for missions, making it so you have to go out and utilize the open world mechanic in the way that you want to get money,\" he goes on. \"Just playing with those ideas, selfishness versus selflessness, and giving a sort of chance to have some emotional resonance which we haven't maybe had in a GTA before, and so, I think, looking back, it made me feel something, it made me emotional, and it make me care about these characters in a way that I didn't expect but I really enjoyed. That's what I hope.\" GTA 6 left Rockstar boss Rob Nelson \"slightly frustrated\" during playthroughs, because even after 100 hours he couldn't do everything he wanted",
-   "image": "https://cdn.mos.cms.futurecdn.net/wbHUESLuprZGDdT4t55WzQ-1920-80.jpg",
-   "ts": 1797175102.8639584,
-   "msg": 1602
-  },
-  "8e012132dee1": {
-   "url": "https://www.eurogamer.net/roger-craig-smith-batman-arkham-rocksteady-injustice-3",
-   "source": "Eurogamer",
-   "title": "Injustice 3's new Batman, Roger Craig Smith, will reportedly voice the Dark Knight in Rocksteady's next Arkham game, too",
-   "summary": "Roger Craig Smith, who has just been confirmed as Batman in Injustice 3 , will reportedly also voice the Caped Crusader in Rocksteady's next Batman: Arkham game. Read more",
-   "content": "",
-   "image": "https://assetsio.gnwcdn.com/HZOqoBnbcAAzzvT.jpeg?width=690&quality=85&format=jpg&auto=webp",
-   "ts": 1797179051.1218345,
-   "msg": 1603
-  },
-  "bd6265f5c0ed": {
-   "url": "https://www.pcgamer.com/games/fps/marathon-is-getting-pve-cryo-archive-later-this-month-and-a-new-map-in-march-next-year-this-ones-definitely-leaning-more-into-the-alien-and-weird/",
-   "source": "PC Gamer",
-   "title": "Marathon is getting PvE Cryo Archive later this month and a new map in March next year: 'This one's definitely leaning more into the \"alien and weird\"'",
-   "summary": "A new upgrade system for shells is also coming in 2027.",
-   "content": "<p>Rick has been fascinated by PC gaming since he was seven years old, when he used to sneak into his dad's home office for covert sessions of Doom. He grew up on a diet of similarly unsuitable games, with favourites including Quake, Thief, Half-Life and Deus Ex. Between 2013 and 2022, Rick was games editor of Custom PC magazine and associated website <a href=\"http://bit-tech.net/\" target=\"_blank\">bit-tech.net</a>. But he's always kept one foot in freelance games journalism, writing for publications like Edge, Eurogamer, the Guardian and, naturally, PC Gamer. While he'll play anything that can be controlled with a keyboard and mouse, he has a particular passion for first-person shooters and immersive sims.</p> Marathon 's recent Symbiosis update has been a much-needed hit for developer Bungie, with the addition of PvE bringing in the largest influx of players since the extraction shooter was released back in March. While Marathon is still a long way from reaching the popularity of Destiny 2 in its heyday, it's still a promising end to the year for Bungie's stylish FPS. It probably helps that Marathon is free to play for the next few days, but Bungie is nonetheless keen to carry this recent momentum forward. On Friday, two days after Symbiosis' launch, Bungie published a new Steam blog detailing its plans around Marathon for the end of this year and the first part of 2027. The post starts with Bungie announcing that Cryo Archive will arrive in Marathon's Expeditions mode on December 15, meaning players will be able to explore Marathon's incredible endgame map in pure PvE. In fact, it sounds like Cryo Archive has been significantly retooled for Expeditions, with Bungie saying players should expect \"new challenges and opportunities\" within the generation ship's icy data vault. Unless Bungie has another surprise in store, the addition of Cryo Archive to Expeditions will mark the end of Marathon's journey in 2026. But another big update is planned for March 2027, one that will see Marathon get something it desperately needs—a new map. (Image credit: Bungie) This new area of Tau Ceti IV doesn't have a name yet, but Bungie says it is \"definitely leaning more into the 'alien and weird'\" with its design. The studio shared a work-in-progress image collage from the map, which shows a lot of strange blue and black growths stuck to the walls of wherever it is set. Given Marathon's latter maps are already pretty weird, I'm excited to see how this new environment ups the ante in that department. Bungie says the new map will also bring \"a new suite of events, new crew objectives, new enemies to fight, and a new challenge run\". Progression will be revamped alongside it too, as Bungie says it wants players \"to feel like they're really growing their Cybernetic Mercenary in Expedition, in a way that the Cradle isn't quite hitting for us.\" To put it plainly, Marathon is getting dedicated upgrade trees that will let players customise shells toward specific playstyles. Beyond March, Bungie wants to bring back its Daytime Marsh map variant, add more ways to interact and socialise with players, and introduce \"new endgame activities\" alongside Cryo Archive. On top of what Bungie has added lately, it all sounds pretty exciting and I will definitely be checking out the Symbiosis update over the holidays. 2026 games : All the upcoming games Best PC games : Our all-time favorites Free PC games : Freebie fest Best FPS games : Finest gunplay Best RPGs : Grand adventures Best co-op games : Better together",
-   "image": "https://cdn.mos.cms.futurecdn.net/oSkZFntjoJSp2WERSC49od-1920-80.jpg",
-   "ts": 1797179052.8309097,
-   "msg": 1604
-  },
   "6058fb6abe8d": {
    "url": "https://www.pcgamer.com/games/rpg/streamer-finally-free-from-her-torment-after-799-consecutive-days-of-trashing-the-same-armored-core-6-boss/",
    "source": "PC Gamer",
@@ -13076,7 +13070,37 @@
    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/crusader-kings-3-1.jpg",
    "ts": 1797597489.4305246,
    "msg": 1955
+  },
+  "a135539018d0": {
+   "url": "https://www.pcgamer.com/games/fps/destiny-2-restoration-projects-cease-development-after-meeting-with-bungie-to-discuss-the-games-future-this-is-something-we-have-chosen-to-do-out-of-our-own-volition/",
+   "source": "PC Gamer",
+   "title": "Destiny 2 restoration projects cease development after meeting with Bungie to discuss the game's future: 'This is something we have chosen to do out of our own volition'",
+   "summary": "\"This is actually the best possible outcome.\"",
+   "content": "<p>Rick has been fascinated by PC gaming since he was seven years old, when he used to sneak into his dad's home office for covert sessions of Doom. He grew up on a diet of similarly unsuitable games, with favourites including Quake, Thief, Half-Life and Deus Ex. Between 2013 and 2022, Rick was games editor of Custom PC magazine and associated website <a href=\"http://bit-tech.net/\" target=\"_blank\">bit-tech.net</a>. But he's always kept one foot in freelance games journalism, writing for publications like Edge, Eurogamer, the Guardian and, naturally, PC Gamer. While he'll play anything that can be controlled with a keyboard and mouse, he has a particular passion for first-person shooters and immersive sims.</p> Several restoration projects for Destiny and Destiny 2 have halted development after meetings with Bungie to discuss the game's future. In all cases, these projects say the shut down was their own decision and not due to pressure or legal threats from the studio. As reported by GamesRadar+ , the three projects in question are Project Golden Age , Project Sunrise , and Project Dawn . Golden Age was a PC port of the original Destiny, while Sunrise and Dawn both sought to restore archived campaigns from Destiny 2. Specifically, Dawn wanted to bring back Destiny 2's Red War campaign, while Sunrise originally focused on seasonal events, before switching to custom content earlier this year. In all cases, it appears these teams were persuaded by Bungie that their efforts were not in the series' best interests. In a statement shared on X , the Dawn dev said that it was \"recently flown out to meet with Bungie, alongside the Sunrise and Project Golden Age teams. We spoke about unvaulting and the future of Destiny, and we are happy to say it is looking incredibly bright.\" 'Unvaulting' here refers to the restoration of Destiny 2 campaigns and other game elements that have been cut from the game during its live-service operations. It's long been a controversial process, justified by Bungie as a means of dealing with bloat. But it has caused frustration among fans as it renders large chunks of paid expansions inaccessible and makes the game difficult for new players to get into. Destiny 2 actually ended service completely earlier this year, with a sudden and underwhelming send-off. Then, in a surprising move, Bungie swiftly un-cancelled it and promised to restore a decade's worth of vaulted stuff . It even hinted that the original Destiny would come to PC, after more than a decade languishing on last generation's consoles. It appears the modding teams were convinced by Bungie's plans. In its statement, the Dawn team said it \"will be ceasing all of our work on Dawn and related projects effective immediately. This is something we have chosen to do out of our own volition and respect for Bungie's IP.\" Both the Sunrise and Golden Age projects issued similar statements. \"We are stopping development of Sunrise, and this is actually the best possible outcome,\" the Sunrise team said, adding that it \"came to the realisation that what we are doing may be hurting the game and its developers more than I ever thought.\" The Project Golden Age lead, meanwhile, said he had an \"amicable conversation\" with Bungie, and \"would be stopping work on Project Golden Age, Destiny 1, and the franchise in general.\" It'll be some time before Destiny 2 fully unlocks its vault. Bungie said that pre-production won't be finished until January next year at the earliest, while the actual process of fully restoring Destiny 2 will take a further 12 months after that. Assuming those timelines are accurate, it means that full fat Destiny 2 will become available sometime in early 2028. 2027 games : All the upcoming games Best PC games : Our all-time favorites Free PC games : Freebie fest Best FPS games : Finest gunplay Best RPGs : Grand adventures Best co-op games : Better together",
+   "image": "https://cdn.mos.cms.futurecdn.net/bV3F7nx2W39gwhYQHBNvCi-1920-80.jpg",
+   "ts": 1797600847.5069718,
+   "msg": 1956
+  },
+  "a4acb7e46f1b": {
+   "url": "https://www.gamesradar.com/games/as-piracy-of-japanese-games-anime-and-manga-soars-government-reveals-plan-to-form-legal-operation-to-crack-down-on-digital-theft-globally/",
+   "source": "GamesRadar",
+   "title": "Amid soaring piracy of games, anime, and manga, Japan government plans crackdown on digital theft",
+   "summary": "Walk the plank (digitally)",
+   "content": "<p>Jasmine is a Senior Staff Writer at GamesRadar+. Raised in Hong Kong and having graduated with an English Literature degree from Queen Mary, University of London, she started her games journalism career as a freelancer with TheGamer and Tech Radar Gaming before joining GamesRadar+ full-time in 2023. (You might also have seen a few of her shorter reviews printed in SFX Magazine!)</p><p>As part of the Features team, her duties include attending game previews and key international conferences such as Gamescom and Digital Dragons in between regular interviews, opinion pieces, and the occasional news or guides stint. In her spare time, you'll likely find Jasmine thinking/talking about Resident Evil, purchasing another book she's unlikely to read, or complaining about the weather.</p> Better think twice before pirating any of the best JRPGs , because the Japanese government is planning to lawyer up to protect its entertainment exports. A legal organization could be created by \"next fiscal year\", as reported by major Japanese newspaper The Yomiuri Shimbun (translated by Automaton ), in an effort to support five areas of industrial growth: games, anime, manga, music, and live-action (video). This comes amid growing concerns over digital piracy and rights infringements as key Japanese industries expand. Proposals will be laid out in a draft report, alongside other plans to help Japanese entertainment industries manage the surging popularity of the country's pop cultural exports in the West. The piracy and copyright crackdown is just part of the picture, with the report championing \"strengthened public-private partnerships to address four challenges that individual companies cannot handle on their own\". These other three areas of interest include assistance with international trade fairs and \"contract procedures\" for expansion in the West, support for company management, and support for internal growth through \"human resources development\". Once the report has been finalized, writes The Yomiuri, the government will begin active planning to establish the organization as a \"command center for supporting the content industry.\" Part of the process is expected to include the forming of an \"audit committee\", tasked with preventing \"conflicts of interest\", as well as a central support team working across various \"ministries and agencies\". JRPG dev Falcom cracks down on \"unofficial translations,\" telling fans to quit it with the \"unauthorized distribution of copyrighted materials\"",
+   "image": "https://cdn.mos.cms.futurecdn.net/kRVmac8tEaUAguFYsWVFN4-1920-80.jpg",
+   "ts": 1797600849.262792,
+   "msg": 1957
+  },
+  "52914585feb4": {
+   "url": "https://www.pcgamer.com/software/ai/epic-games-exec-doubles-down-on-an-ai-generated-gta-6-tier-game-taking-only-a-few-months-to-make-by-early-2027-you-want-a-small-ai-pilled-core-team-of-people/",
+   "source": "PC Gamer",
+   "title": "Epic Games exec doubles down on an AI-generated GTA 6-tier game taking only a few months to make by early 2027: 'You want a small AI-pilled core team of people'",
+   "summary": "\"The best time to adjust as a game developer was a year or two ago, and the second best time is now.\"",
+   "content": "<p><br></p> A few days ago, Epic Games COO Daniel Vogel argued that \"GTA is a masterpiece of decomposable features, but none of them are out of reach of AI\"—based in the idea that OpenAI's GPT 6.3 Astra is very impressive, and a concept that these models are growing exponentially in power. Yesterday, he doubled down on this position, taking to X to write a 2,000-word long post on the matter, claiming that he'd been hit by a \"fair share of misinterpretation and misrepresentation\" before more-or-less extrapolating on exactly what he said. Vogel then proceeded to lay out a timeline that starts in March of 2027: \"Why March? Compare the models from December 2025 to those from December 2026 and their utility for game development. An insane leap in capability. And if the current exponential trajectory continues, we’re probably going to see the same kind of delta again by March. Exponents gonna exponent.\" What's the A-team (or the AI-team, one might say) who might put this thing together? \"You want a small AI-pilled core team of people who deeply understand their respective domains, like engineering, design, animation, level design, art, writing, infrastructure, etc. And a framework to support them.\" I feel obligated to point out that the venn diagram of \"AI pilled\" and an expert in almost any creative field like art or writing don't tend to overlap often; and they seem exceedingly rare in other areas. Generally speaking, people with vision don't tend to be super enthusiastic about becoming a glorified editor for a robot. \"The role of the people on the team is to set the direction and inject taste and judgment. I don’t think there’s a fundamental reason why AI can’t develop taste, I just don’t think it’s likely to happen in that timeframe. That’s an entirely different topic.\" Vogel seems to believe that the real problem (aside from the fact that making anything involves hundreds of small decisions by a real human along the process, decisions that AI eliminates) is in filtering out the genericisms of artificially-generated content: \"The writing comes out polished and safe, but also potentially boring. Being the least objectionable on every individual axis doesn’t mean the end result is something a lot of people are going to love … Look at real mass-market hits. A Pixar film or a Taylor Swift song can play it safe almost everywhere. Familiar, clean, easy to get into. Then it really commits in one or two places. That’s where the hook is. \"So the human’s job changes. AI can take out everything that looks like a mistake. Taste is knowing which “mistakes” to keep, the few risks worth taking. And the craft is protecting them so the AI doesn’t smooth them away.\" I won't pick apart Vogel's 2,000 word essay on this stuff—though I find his presentation of story in an open world game, something that's defined by a \"few key moments\" whose interstitial parts can be substituted with randomly-generated missions based on a \"few marquee missions\", to be… well, insulting. The whole picture matters. 'If you didn't bother to write it, why should I bother to read it' applies here. I will, however, note that this vision of what it means to make anything is really goddamn depressing. The idea that a videogame like Grand Theft Auto 6, which took over a decade to make and has a lot of clearly-dedicated human creation poured into it, could be replicated in under a year by a team of developers simply tweaking generated outputs? I doubt it's possible to make something with the same craft with the process Vogel is outlining, here. But even if it was, I'm not sure I'd want to play it on principle. There's a pattern in Vogel's words here that views the act of creation as a product to be brought within a pipeline. It's falsely equating ease of use with freedom of expression. That if you give people the ability to simply make art faster, that they're somehow 'liberated' from the busywork of creating. And in some areas, sure, that's true. I'm not going to extol the art",
+   "image": "https://cdn.mos.cms.futurecdn.net/ES9NvVXjpt4UmbiVEGDhkd-1920-80.jpg",
+   "ts": 1797600851.0725667,
+   "msg": 1958
   }
  },
- "updated_at": "2026-12-18T12:42:05Z"
+ "updated_at": "2026-12-18T13:38:07Z"
 }
