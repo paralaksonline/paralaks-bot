@@ -2226,7 +2226,11 @@
   "ce1c14a9ba57": 1797590380.8216622,
   "cc2541fd77bf": 1797590380.8217378,
   "4b7728c75df5": 1797590380.821753,
-  "087872aaf8bc": 1797590382.4624867
+  "087872aaf8bc": 1797590382.4624867,
+  "b7a391b4ef93": 1797592640.4118543,
+  "96c7ba4b00b2": 1797592640.4118543,
+  "d2edb1431e0b": 1797592698.7396464,
+  "416ba4f43c8c": 1797592700.3278217
  },
  "sent": [
   {
@@ -10013,19 +10017,18 @@
    "game": "Counter-Strike 2",
    "event": "blast confirms las vegas counter strike major",
    "msg": 1949
+  },
+  {
+   "id": "d2edb1431e0b",
+   "ts": 1797592699.1276886,
+   "source": "Polygon",
+   "title": "Palworld Has Been Indefinitely Removed from the Epic Games Store Ahead of Fortnite Collab",
+   "game": "Palworld",
+   "event": "palworld removed from epic games store",
+   "msg": 1950
   }
  ],
  "pending": {
-  "f690869a66cd": {
-   "url": "https://www.ign.com/articles/one-of-gta-6s-best-side-quest-could-not-happen-without-lucia-in-the-drivers-seat",
-   "source": "IGN",
-   "title": "One of GTA 6’s Best Side Quest Could Not Happen Without Lucia in the Driver’s Seat",
-   "summary": "One of GTA 6's greatest side quests is manifested because it puts Lucia in the driver's seat.",
-   "content": "This is an opinion piece from writer Jess Kinghorn. IGN's opinion columns represent the personal viewpoints of the writer, drawing on their own experiences and research to explore the exciting world of video games. Vice City is no stranger to car jacking, drug running, and bank robbery, but a new, insidious scheme hits the streets in Grand Theft Auto 6: multi-level marketing. Anyone can fall victim to this sort of scheme, but I appreciate how GTA 6’s Cellerica side quests really hone in on the insidious way these scams can target women specifically. Warning: this article contains spoilers for Andy’s chapter three quest line. We first hear about wellness company Cellerica from Lucia’s best friend Andy, saying it's been a great source of supplemental income alongside bar work. Jason may not hear the sirens as he picks up clothes for Lucia, but I certainly do. For those unfamiliar, a multi-level marketing company typically works like this: rather than being paid a contractually agreed upon amount every month like a traditional employee, they instead make money on a commission basis, both from their direct sales of the company’s merchandise – which they usually have had to pay out of pocket for – and the sales of other sellers they have personally recruited into the fold. By chapter 3, Andy has ditched the night shifts and apparently bought a house. It’s the get rich quick refrain I know is just too good to be true, but impossible to resist for someone lacking legit alternatives – and that desperation is just what those at the top of the chain are counting on. For single mums, or those otherwise having to juggle care commitments in the real world, joining an MLM and working direct sales offers an appealingly flexible schedule. Making a little extra cash in the process doesn’t hurt either. The problem is that, while some folks high up the chain do make bank, the majority of MLM sellers at the bottom do not make back even the upfront cost of merchandise. Don’t call it a ‘pyramid scheme,’ because those at the top of the structure really hate that, but the lop-sided nature is obvious – the only way to come out on top is to ensure there are plenty of layers beneath you. Andy wastes no time attempting to recruit Lucia into her down-line, with her and her up-line mentor Bailey alternating between ‘it’s totally chill, babe’ cop, and ‘You’re wasting your potential to be a millionaire’ cop. This disorienting social pressure typifies many modern MLMs – and, coincidentally, cults. Cellerica has a strict hierarchical structure, with new sellers at the bottom of the chain not being considered full members until they make a certain number of sales – and pay the $5,000 initiation fee, of course. An MLM scam can represent hope of a better future to the desperate, and guaranteed community to the isolated. As Andy says, who can put a price on that? After all, Lucia and Jason are already chasing get rich quick schemes in the form of stick-ups and heists due to their own desperation – so, what's one more con? But there’s one more hurdle for Lucia to clear before she’s a full Cellerica member, or ‘Whisper’, and that’s the initiation ritual. In addition to donning athleisure garb, Lucia’s hair is cut to resemble Cellerica CEO Cecilia Richardson. Looking around the initiation circle, she’s not the only one sporting a fresh bob either. Between that, all the athleisure, and the colour-coded Manifestick vape that identifies where a member sits in the Cellerichain, it’s an obvious in-group uniform –- and for the isolated, an aesthetic marker of belonging. Personally, I’d prefer something featuring dramatic yards of fabric, but the sisters of Cellerica keep insisting they are not a cult, so swishy robes and cloaks are out of the question. The Cellerica side quests are peppered with all the cringey, girlboss buzz words that make my skin crawl. Now, if you’ve ever been friends with an MLM seller, you’ll already know the frustration of every interaction becoming",
-   "image": "https://assets-prd.ignimgs.com/2026/12/12/gta-6-cellerica-1797068867499.webp",
-   "ts": 1797170970.3129773,
-   "msg": 1596
-  },
   "32b5099a9c2f": {
    "url": "https://www.gamesradar.com/games/the-witcher/the-witcher-4-dev-says-it-was-really-important-to-prop-up-ciri-without-pushing-geralt-down-in-cd-projekt-reds-next-rpg/",
    "source": "GamesRadar",
@@ -13015,7 +13018,17 @@
    "image": null,
    "ts": 1797590381.2623665,
    "msg": 1949
+  },
+  "d2edb1431e0b": {
+   "url": "https://www.polygon.com/palworld-epic-games-store-removed-fortnite-skin-delayed/",
+   "source": "Polygon",
+   "title": "Palworld Has Been Indefinitely Removed from the Epic Games Store Ahead of Fortnite Collab",
+   "summary": "Just a few hours before the Palworld x Fortnite collab was supposed to drop, the game was removed from the Epic Games Store, seemingly out of nowhere.",
+   "content": "Pocketpair's open-world survival game Palworld became incredibly popular when it launched in early access in 2024. Now that it's fully launched, it continues to thrive, and it has claimed the top spot as the most-played single-player game on Steam this year. Palworld was released on the Epic Games Store on Dec. 15 ahead of a Fortnite collaboration. To promote the launch on its platform, Epic Games promised the Depresso skin in Fortnite to anyone who purchased Palworld on the Epic Games Store.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/palworld.jpg",
+   "ts": 1797592699.1276946,
+   "msg": 1950
   }
  },
- "updated_at": "2026-12-18T10:43:37Z"
+ "updated_at": "2026-12-18T11:22:14Z"
 }
