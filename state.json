@@ -1,11 +1,6 @@
 {
  "telegram_offset": 990434172,
  "seen": {
-  "b9a6ad816552": 1796406696.783023,
-  "967a90dc08df": 1796406696.783023,
-  "e14a2cc48ecb": 1796406696.783023,
-  "cb4f059153dd": 1796406732.9637103,
-  "5dffc30115fe": 1796406734.5594819,
   "49de1789df20": 1796410401.4259574,
   "6668035ba3d2": 1796410428.8816907,
   "ba88c78a666e": 1796410428.8817232,
@@ -2269,27 +2264,18 @@
   "1a0b56e6915e": 1797615326.88925,
   "8c29e0674eab": 1797615328.5224943,
   "ab552eaab089": 1797615328.5225978,
-  "8b4e2999a551": 1797615330.0720296
+  "8b4e2999a551": 1797615330.0720296,
+  "e79b271dd2a8": 1797617207.0546148,
+  "d4111fff43a5": 1797617208.78637,
+  "68aeb9f222d2": 1797617210.5175629,
+  "8ae718a23745": 1797617210.5176396,
+  "21c568aea4dc": 1797617210.5176492,
+  "1f03674d9928": 1797617212.3252656,
+  "71f050ad0881": 1797617214.154591,
+  "06c0353640d0": 1797617214.154861,
+  "dafb07ca7e9c": 1797617510.6292582
  },
  "sent": [
-  {
-   "id": "cb4f059153dd",
-   "ts": 1796406733.3593664,
-   "source": "Eurogamer",
-   "title": "Invention that makes Lego PlayStation sets play actual PlayStation games reaches goal on Kickstarter",
-   "game": "",
-   "event": "brickstation lego playstation kickstarter funded",
-   "msg": 1030
-  },
-  {
-   "id": "5dffc30115fe",
-   "ts": 1796406734.9581325,
-   "source": "Polygon",
-   "title": "GTA 6 Officially Gets a Brand New Release in March 2027",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 circoloco records album release march 2027",
-   "msg": 1031
-  },
   {
    "id": "ba88c78a666e",
    "ts": 1796410429.39243,
@@ -10029,59 +10015,54 @@
    "game": "The Witcher 4",
    "event": "the witcher 4 new and redesigned monsters detailed",
    "msg": 1972
+  },
+  {
+   "id": "e79b271dd2a8",
+   "ts": 1797617207.5862663,
+   "source": "IGN",
+   "title": "Fans Split as The Witcher 4 Doubles Down on Witcher Schools, Despite Book Author Andrzej Sapkowski Retconning Them",
+   "game": "The Witcher 4",
+   "event": "witcher 4 to feature witcher schools",
+   "msg": 1973
+  },
+  {
+   "id": "d4111fff43a5",
+   "ts": 1797617209.3174615,
+   "source": "IGN",
+   "title": "Doom Devs Tight-Lipped About Next Project, But Say 'There’s a Ton of Stuff We Could Still Do in Doom, Absolutely'",
+   "game": "Doom",
+   "event": "id software hints at future doom projects",
+   "msg": 1974
+  },
+  {
+   "id": "21c568aea4dc",
+   "ts": 1797617211.12517,
+   "source": "GamesRadar",
+   "title": "GTA 6 DLC clues point toward 3 possible new locations, Rockstar sleuths reckon",
+   "game": "Grand Theft Auto VI",
+   "event": "gta 6 dlc clues point to new locations",
+   "msg": 1975
+  },
+  {
+   "id": "1f03674d9928",
+   "ts": 1797617212.9543495,
+   "source": "Insider Gaming",
+   "title": "Dplus Kia Players Reportedly Owed Several Months of Wages",
+   "game": "League of Legends",
+   "event": "dplus kia esports players owed wages",
+   "msg": 1976
+  },
+  {
+   "id": "dafb07ca7e9c",
+   "ts": 1797617511.209921,
+   "source": "GamesRadar",
+   "title": "Quote of the Day from Spyro: A Realm Beyond creative director: \"Spyro is kind of like David Bowie\"",
+   "game": "Spyro: A Realm Beyond",
+   "event": "spyro a realm beyond creative director compares spyro to david bowie",
+   "msg": 1977
   }
  ],
  "pending": {
-  "a28215392bc2": {
-   "url": "https://insider-gaming.com/rocket-league-hall-of-fame-kaydop-turbopolsa-jstn/",
-   "source": "Insider Gaming",
-   "title": "Rocket League Hall of Fame Adds Kaydop, Turbopolsa, and jstn.",
-   "summary": "Psyonix has inducted three RLCS icons and former World Champions, Kaydop, Turbopolsa, and jstn, into the Rocket League Hall of Fame The post Rocket League Hall of Fame Adds Kaydop, Turbopolsa, and jstn. appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1797198190.808769,
-   "msg": 1619
-  },
-  "6ccdeb5d2c74": {
-   "url": "https://insider-gaming.com/watch-valkyrae-tournament-valorant-free-gun-buddy/",
-   "source": "Insider Gaming",
-   "title": "Get a Free VALORANT Gun Buddy For Watching Valkyrae’s Tournament",
-   "summary": "You can earn a free VALORANT Gun Buddy this week for spending 30 minutes watching Valkyrae's esports event. The post Get a Free VALORANT Gun Buddy For Watching Valkyrae’s Tournament appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1797198192.6568897,
-   "msg": 1620
-  },
-  "9bed88537159": {
-   "url": "https://insider-gaming.com/cdpr-lady-gaga-witcher-4-character-comes-first/",
-   "source": "Insider Gaming",
-   "title": "The Witcher 4 Director: Lady Gaga Wasn’t Stunt Casting",
-   "summary": "CDPR narrative director Philipp Weber says the studio wrote Aurelia before casting Lady Gaga, prioritizing story over sheer star power. The post The Witcher 4 Director: Lady Gaga Wasn’t Stunt Casting appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1797198194.5166328,
-   "msg": 1621
-  },
-  "69f90f5d3392": {
-   "url": "https://insider-gaming.com/gta-6-drove-red-dead-2-gta-4-new-peak/",
-   "source": "Insider Gaming",
-   "title": "GTA 6 Drove Red Dead Redemption 2, GTA 4 to New Peak Player Counts",
-   "summary": "GTA 6's release was so impactful that it drove player count boosts across Rockstar Games' GTA and Red Dead estates on Steam. The post GTA 6 Drove Red Dead Redemption 2, GTA 4 to New Peak Player Counts appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1797198196.3829615,
-   "msg": 1622
-  },
-  "0d4621c746b2": {
-   "url": "https://insider-gaming.com/tarkov-down-indefinitely-as-maintenance-battlestate/",
-   "source": "Insider Gaming",
-   "title": "Escape from Tarkov Down ‘Indefinitely’ As Battlestate Prepares Compensation",
-   "summary": "Battlestate Games is having maintenance issues with Escape from Tarkov, and the game is offline indefinitely. The post Escape from Tarkov Down ‘Indefinitely’ As Battlestate Prepares Compensation appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1797202028.252576,
-   "msg": 1623
-  },
   "959b44d7dc57": {
    "url": "https://www.polygon.com/fortnite-avengers-doomsday-trailer/",
    "source": "Polygon",
@@ -13031,7 +13012,57 @@
    "image": "https://cdn.mos.cms.futurecdn.net/uAaTrQeHXSVafVGgj2FFuA-1920-80.jpg",
    "ts": 1797615328.8719254,
    "msg": 1972
+  },
+  "e79b271dd2a8": {
+   "url": "https://www.ign.com/articles/fans-split-as-the-witcher-4-doubles-down-on-witcher-schools",
+   "source": "IGN",
+   "title": "Fans Split as The Witcher 4 Doubles Down on Witcher Schools, Despite Book Author Andrzej Sapkowski Retconning Them",
+   "summary": "The concept of Witcher schools has been expanded on with each new game in CD Projekt Red’s RPG series. Book author Andrzej Sapkowski went on record to say he doesn’t recognize schools as canonical to his novels, but The Witcher 4 will build on the idea regardless.",
+   "content": "The concept of Witcher schools has been expanded on with each new game in CD Projekt Red’s RPG series. Book author Andrzej Sapkowski has gone on record to say he doesn’t recognize schools as canonical to his novels, but The Witcher 4 will build on the idea regardless. The first Witcher game only mentioned the School of the Wolf, which is where Geralt graduated as a monster hunter, hence his wolf medallion. The second game introduced the School of the Viper through antagonist Letho of Gulet. The third game expanded on this even more — across the base game and DLC expansions, it formalized the School of the Cat, the School of the Griffin, the School of the Bear, and the School of the Manticore. Unlike The Witcher 2, which featured characters from the School of the Viper, you mostly only find remnants of dead Witchers from the other schools in The Witcher 3. Though, there is a DLC quest where you hunt down a Witcher from the School of the Cat, and Letho from the Viper School makes a return if you didn’t kill him in The Witcher 2. Sapkowski was pretty ruthless in stating his dislike for the concept. “A single sentence about some 'school of the Wolf' mysteriously made its way into The Last Wish,” he said. “I later deemed it unworthy of development and narratively incorrect, even detrimental to the plot. Therefore, later I never included or referenced any Witcher Gryffindors or Slytherins again. Never. However, that one sentence was enough. Adaptors, particularly video game people, have clung to the idea with remarkable tenacity and have wonderfully multiplied these 'Witcher schools.'\" Now CDPR has explained why it will explore the schools more in The Witcher 4, with the introduction of Zayin (played by Travis Fimmel), a new monster hunter from the School of the Griffin. \"Introducing a new Witcher from School of the Griffin is a big thing for us because we want to make schools a real thing,\" game director Sebastian Kalemba said to PC Gamer . \"A school is not only a medallion, but it's everything else, too.\" According to Kalemba, the School of the Griffin works with support from the king, which is an interesting twist considering Witchers usually try their best to stay out of politics. Griffin School Witchers are duty bound to kill monsters in more ways than one. \"You know, Andrzej, I adore him, and he created an amazing world, but the way we approach the books and our games for us is canon. So when Andrzej leaves us some breadcrumbs, it's great,\" Kalemba said. Fans are split. While there’s narrative merit to exploring Witcher schools in video games — it’s an easy shorthand to show Witchers with different codes, fighting styles, and methods — the previous games showed Witchers as a profession on the downturn, like cowboys at the turn of the century being replaced by the civilized world. Like the death of the samurai. “Sapowski is right to an extent,” said one commenter . “His intent is that Witchers are an old and dying institution and the world is moving on. The idea of schools is fine but it was clear in Witcher 1-3 they were all dead or on the verge of dying too.” Another had a different viewpoint : “I like the books and respect Sapkowski as an author, but I really don't give a s**t about his opinion on Witcher Schools when it's an interesting concept in itself and I think its [sic] worth exploring.” One poster added: “It’s very hard to take Sapkowski seriously when he gets mad at CDPR for just expanding what he already wrote and gave little explanation for and then comparing them to Harry Potter houses which is such a misread of what Witcher Schools represent.” Let’s end it with the most level-headed take so far, though: \"I think there's room for both visions. Sapkowski himself once said that creators adapting literary works have the right to creative freedom, adding ‘My books are not the Bible.’ CDPR has taken the world he created and expanded it through a different medium. The Witcher schools are a good example of that. What wo",
+   "image": "https://assets-prd.ignimgs.com/2026/12/11/witcher-4-zayin-1796996273036.jpg",
+   "ts": 1797617207.586271,
+   "msg": 1973
+  },
+  "d4111fff43a5": {
+   "url": "https://www.ign.com/articles/doom-devs-tight-lipped-about-next-project-but-say-theres-a-ton-of-stuff-we-could-still-do-in-doom-absolutely",
+   "source": "IGN",
+   "title": "Doom Devs Tight-Lipped About Next Project, But Say 'There’s a Ton of Stuff We Could Still Do in Doom, Absolutely'",
+   "summary": "I had the chance to talk to id Software studio head Marty Stratton and Doom game director Hugo Martin recently to see where their minds are at following such a successful run over the past decade. I tried to get some kind of hint about where they're heading, so I asked Martin if he has anything left to say with Doom after doing three quite distinct and not-at-all-samey Doom games.",
+   "content": "It is our nature as gamers – or at least my nature as a gamer – to always be curious about what's next. I suppose it's why I'm the previews editor at IGN, but I digress...Ever since Doom developer id Software shipped its third Doom game of the past decade last year in the form of the excellent prequel Doom: The Dark Ages (not to mention the outstanding Revelations expansion earlier this year), I've been eager to find out what id Software will make next . More Doom? Reboot Quake, like they did with Doom back in 2016? Something entirely new? I had the chance to talk to id Software studio head Marty Stratton and Doom game director Hugo Martin recently to see where their minds are at following such a successful run. I tried to get some kind of hint about where they're heading, so I asked Martin if he has anything left to say with Doom after doing three quite distinct and not-at-all-samey Doom games. \"Not to say that this is what we're working on, but as far as could we do anything new in the Doom space, you're speaking specifically about the combat systems, the gameplay loop?\" Martin answered. \"One-hundred percent. I've talked about this on my stream. Multiple, honestly, two specifically that come to mind, but one in particular, absolutely. Yeah. Another iteration on a new combat loop inside of the Doom universe. We have something in mind in particular, and we've talked about it on stream, different ways we could approach it now because we did the high-flying stuff, we did the run-and-gun, the jump-and-shoot, the stand-and-fight. There's definitely another one in there for sure, probably two or six.\" That [multiplayer community energy] definitely was missing from Dark Ages. He continued: \"I think the brand is so user-friendly, right? It's so wide open. I mean, the founding fathers of the studio, their primary sources of inspiration were Aliens and Evil Dead. You couldn't cook with two better ingredients. Those two ingredients right there, you're going to be able to do a ton of stuff. And I've always said that working on Doom, it feels like you're making a sequel to Evil Dead II with Michael Bay's Transformers budget. Tell me a group, a creative or a group of creatives who wouldn't leap at that chance. It's really awesome. So there's a ton of stuff we could still do in Doom, absolutely.\" It's pure speculation on my part, but my read-between-the-lines on that would be that id will stick with Doom for its next project. This was only reinforced when I asked about multiplayer, and specifically The Dark Ages's lack of it. Perhaps id has some unfinished business in the multiplayer department with Doom? \"[Multiplayer] was a heavy consideration that we were starting that game in COVID,\" Stratton explained. \"We didn't know how long we were going to be like that. We develop a very specific way with people in person playing right over each other's shoulders, the multiplayer pit [in the studio], all that kind of stuff. So that was a heavy influence. It wasn't the only thing, but it was a heavy influence in that decision. We're obviously not in that space anymore. It's been a big piece of it. And I think we talk about it all the time, even looking back at Dark Ages post-launch, even relative to Doom Eternal with Battlemode post-launch, it felt different. And I think we both feel like Dark Ages is missing a little something. \"Battlemode wasn't anything that blew the doors off of anybody, but it was really fun. It was really solid. It was super unique. It was made by a very small team within the Doom Eternal team, a very small team. People don't realize actually how small that group was that made Battlemode. And it added just a lot of post-launch energy to the title that we think translated to even just purchase intent and people wanting the game and all of that because we were releasing those really cool skin packs every month. We were doing updates to the game and it just generates a lot of fun and energy. Hugo and Josh on their stream were doi",
+   "image": "https://assets1.ignimgs.com/2019/06/10/e32019-bethesda-doom-eternal-screenshot-46-1560133178369.jpg",
+   "ts": 1797617209.3174682,
+   "msg": 1974
+  },
+  "21c568aea4dc": {
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-dlc-clues-point-toward-3-possible-new-locations-rockstar-sleuths-reckon/",
+   "source": "GamesRadar",
+   "title": "GTA 6 DLC clues point toward 3 possible new locations, Rockstar sleuths reckon",
+   "summary": "Leonida's version of NASA is among them",
+   "content": "<p>Anthony is an Irish entertainment and games journalist, now based in Glasgow. He previously served as Senior Anime Writer at Dexerto and News Editor at The Digital Fix, on top of providing work for Variety, IGN, Den of Geek, PC Gamer, and many more. Besides Studio Ghibli, horror movies, and The Muppets, he enjoys action-RPGs, heavy metal, and pro-wrestling. He interviewed Animal once, not that he won’t stop going on about it or anything.</p> The map in GTA 6 is pretty big. It's a large game, and despite only being out one month, players have managed to put together details of how Rockstar may be intending to expand the epic sandbox in future. Continuing to earn their keep within the community at large, GTAWiki has managed to compile a list of areas that seems to have been suspiciously left out of the released version, despite being teased in promotional materials. Their findings have been compiled by YouTuber Saukko550, who provides handy visual aids so you can see where these places would be in Leonida. Saukko550's video starts in one of the more obvious locales, GTA 6's version of Key West. In real life, that's an incredibly popular coastal island not far from Miami, and you can see a road heading somewhere that looks suspiciously like it in the first trailer. It even had a name, Abismo Key City. What we have now is a much smaller spot, making it seem likely it was taken out for DLC purposes. Camp Enos, the equivalent of the NASA Kennedy Space Centre, is actually referenced in-game on a roadsign. There are nods toward Sundown Beach too, the symbol for which is suspiciously like world-renowned racetrack Daytona Beach. An early leak of Leonida actually had Sundown Beach too, raising the question of why it was cut, if there's still an intentional mention for Jason and Lucia to find. Potential expansion is a likely answer. These things may not be set in stone for upcoming updates, but Rockstar seems to have kept room for them just in case. I'd imagine there are others, strewn across the game's world, waiting for people to discover them. The only question is what'll get added first. I'd love for it to be Camp Enos, but I'm not sure I want to know what the devs will have us get up to in there if it is. Epic Games exec insists \"no disrespect\" to GTA 6 devs as he argues computers can replace them, doubling down on AI building a Grand Theft Auto in just months",
+   "image": "https://cdn.mos.cms.futurecdn.net/YStK3kAiQWgxho33L4VjMA-1920-80.jpg",
+   "ts": 1797617211.1251736,
+   "msg": 1975
+  },
+  "1f03674d9928": {
+   "url": "https://insider-gaming.com/dplus-kia-players-owed-months-of-wages/",
+   "source": "Insider Gaming",
+   "title": "Dplus Kia Players Reportedly Owed Several Months of Wages",
+   "summary": "It has been reported that five months after failing to pay its LCK players, Dplus Kia players are still owed several months of wages The post Dplus Kia Players Reportedly Owed Several Months of Wages appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1797617212.9543529,
+   "msg": 1976
+  },
+  "dafb07ca7e9c": {
+   "url": "https://www.gamesradar.com/games/action/quote-of-the-day-from-spyro-a-realm-beyond-creative-director-spyro-is-kind-of-like-david-bowie/",
+   "source": "GamesRadar",
+   "title": "Quote of the Day from Spyro: A Realm Beyond creative director: \"Spyro is kind of like David Bowie\"",
+   "summary": "Thin purple duke",
+   "content": "null This is Quote of the Day, a daily column exclusive to GamesRadar+ members, highlighting the biggest talking points from major industry trends and our extensive magazine archive. Spyro the Dragon is returning next year, as A Realm Beyond introduces us to the little purple dragon's answer to open-world and open-sky gameplay. If that marks a switch in terms of what you might expect from the character, that's by design - and part of a shift between games that A Realm Beyond's associate creative director, Lou Stoddard, says is the result of different \"eras\" of the character, which he likens to one of the greatest musicians of all-time. Speaking to GamesRadar+, Stoddard was asked about Spyro's new appearance. He's still a young, feisty dragon, but he's a little bigger, with a few embellishments to mark his return. It's not a complete overhaul of the character so much as a minor reimagination - Stoddard says the team \"came back to\" Spyro's \"feisty personality,\" but says that his changing faces over the years mean that \"Spyro is kind of like David Bowie.\" If that sounds like a bizarre comparison to draw - well, I'd agree with you, but Stoddard actually does a good job of selling his interpretation of Spyro's \"different phases and different personalities and representations;\" [...] \"he has his Skylanders era, his Legend Of era, his original era.\" It makes sense, right up until Stoddard pulls out the line \"thin purple duke,\" but frankly, that's a Spyro game I'd definitely play. Getting back a little closer to the reality of the character, Stoddard says that his studio's attachment to both Skylanders and the Reignited Trilogy mean that you'll probably see quite a lot of the 90s/early 00s version of Spyro in this new game. But he also says there's a desire to see the character \"evolve, and to push at the edges, and to go, what if that character took on an enemy that wasn't played for laughs?\" You might look at today's Quote of the Day and think it's just a silly line that I've pulled for laughs, and to some extent that's true - it's always fun to find a slightly unhinged line in what can often be very rehearsed press interviews, and to highlight those more organic moments. But there's also something in Stoddard's long-standing appreciation for the character that I think is worth highlighting. For a game like this, that's aimed across generations - those people who played Spyro 20 years ago, but possibly their children as well - it can feel easy to gloss over the work and thought that goes into that complicated balancing act. Is Spyro actually like Bowie? Possibly not. But the character has been forced to change and adapt to plenty of different circumstances over the years, and that constant reinvention is no mean feat.",
+   "image": "https://cdn.mos.cms.futurecdn.net/q7QCZA7wztCADqWUnepWpY-1920-80.jpg",
+   "ts": 1797617511.2099247,
+   "msg": 1977
   }
  },
- "updated_at": "2026-12-18T17:39:24Z"
+ "updated_at": "2026-12-18T18:15:47Z"
 }
