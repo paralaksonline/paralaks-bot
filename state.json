@@ -2224,7 +2224,8 @@
   "af911d5975de": 1797556777.8828146,
   "49ba8dd978a9": 1797556777.8828208,
   "2f5c79c41639": 1797556779.6312203,
-  "bf11306b2a6e": 1797556779.6313052
+  "bf11306b2a6e": 1797556779.6313052,
+  "fb89138955b8": 1797559582.5207577
  },
  "sent": [
   {
@@ -9993,19 +9994,18 @@
    "game": "Ace Combat 8: Wings of Theve",
    "event": "ace combat 8 demo released",
    "msg": 1936
+  },
+  {
+   "id": "fb89138955b8",
+   "ts": 1797559582.9961493,
+   "source": "Gematsu",
+   "title": "Touhou Project fighting game Touhou Niku Danmaku announced for PC",
+   "game": "Touhou Niku Danmaku",
+   "event": "touhou niku danmaku fighting game announced for pc",
+   "msg": 1937
   }
  ],
  "pending": {
-  "f4aacc084963": {
-   "url": "https://insider-gaming.com/team-falcons-pubg-global-championship-interview/",
-   "source": "Insider Gaming",
-   "title": "Team Falcons PUBG: “We’re limit testing a bit more and not being scared of making mistakes”",
-   "summary": "Insider Gaming spoke to Team Falcons at the PUBG Global Championship 2026, where the North American roster secured a 71 points Day 2. The post Team Falcons PUBG: “We’re limit testing a bit more and not being scared of making mistakes” appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1797152088.472429,
-   "msg": 1589
-  },
   "926a483b074d": {
    "url": "https://insider-gaming.com/godlike-pubg-global-championship-interview/",
    "source": "Insider Gaming",
@@ -12995,7 +12995,17 @@
    "image": "https://www.gematsu.com/wp-content/uploads/2026/12/AC8-Demo_12-17-26.jpg",
    "ts": 1797556778.4311142,
    "msg": 1936
+  },
+  "fb89138955b8": {
+   "url": "https://www.gematsu.com/2026/12/touhou-project-fighting-game-touhou-niku-danmaku-announced-for-pc",
+   "source": "Gematsu",
+   "title": "Touhou Project fighting game Touhou Niku Danmaku announced for PC",
+   "summary": "Areazero has announced Touhou Niku Danmaku, a fighting game featuring muscled-up versions of Touhou Project …",
+   "content": "Areazero has announced Touhou Niku Danmaku, a fighting game featuring muscled-up versions of Touhou Project … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Touhou-Niku-Danmaku-Ann_12-17-26.jpg",
+   "ts": 1797559582.99616,
+   "msg": 1937
   }
  },
- "updated_at": "2026-12-18T01:23:34Z"
+ "updated_at": "2026-12-18T02:10:19Z"
 }
