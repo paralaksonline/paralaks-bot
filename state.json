@@ -1,16 +1,6 @@
 {
  "telegram_offset": 990434172,
  "seen": {
-  "49de1789df20": 1796410401.4259574,
-  "6668035ba3d2": 1796410428.8816907,
-  "ba88c78a666e": 1796410428.8817232,
-  "c835e25598e0": 1796410430.5925624,
-  "ccb529bce6fa": 1796410432.392328,
-  "4b551b17345c": 1796410434.1682448,
-  "f01ce42230c2": 1796410434.1683102,
-  "85a9326fc282": 1796410434.1683185,
-  "55cebaad4c43": 1796410435.8850572,
-  "f78856e43214": 1796410464.6925206,
   "2b5f0cafb802": 1796414434.081625,
   "1d1ab668cd6a": 1796414434.0816615,
   "9cd41e0015fa": 1796414435.828724,
@@ -2273,45 +2263,19 @@
   "1f03674d9928": 1797617212.3252656,
   "71f050ad0881": 1797617214.154591,
   "06c0353640d0": 1797617214.154861,
-  "dafb07ca7e9c": 1797617510.6292582
+  "dafb07ca7e9c": 1797617510.6292582,
+  "8407276c9690": 1797619815.2065535,
+  "5e5e8f456fd6": 1797619815.2065535,
+  "c29700455cee": 1797619815.2065535,
+  "4f104da82965": 1797619878.6724143,
+  "5c7335956e1b": 1797619878.672448,
+  "3b3fefac917c": 1797619880.2690735,
+  "6362ed4e50c9": 1797619881.8354437,
+  "85ec3984081f": 1797619881.835547,
+  "72633335aa92": 1797619884.0288603,
+  "730fbec77787": 1797619884.0289254
  },
  "sent": [
-  {
-   "id": "ba88c78a666e",
-   "ts": 1796410429.39243,
-   "source": "IGN",
-   "title": "WoW Forever Gets Pirate Raid Teaser — Check Out a First Look",
-   "game": "World of Warcraft",
-   "event": "wow forever pirate raid teased",
-   "msg": 1032
-  },
-  {
-   "id": "c835e25598e0",
-   "ts": 1796410431.1922162,
-   "source": "IGN",
-   "title": "GTA 6 PC Release Date: Everything We Know So Far",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 pc release date details",
-   "msg": 1033
-  },
-  {
-   "id": "ccb529bce6fa",
-   "ts": 1796410432.9681284,
-   "source": "Polygon",
-   "title": "PS5 Shortages Are So Bad, Sony Is Putting Up Pre-Orders for Used Consoles",
-   "game": "",
-   "event": "sony accepts refurbished ps5 slim preorders due to shortages",
-   "msg": 1034
-  },
-  {
-   "id": "85a9326fc282",
-   "ts": 1796410434.6849403,
-   "source": "Polygon",
-   "title": "Star Wars Galactic Racer Update Officially Brings Iconic Legends to The Game",
-   "game": "Star Wars: Galactic Racer",
-   "event": "star wars galactic racer speed legends update released",
-   "msg": 1035
-  },
   {
    "id": "1d1ab668cd6a",
    "ts": 1796414434.628644,
@@ -10060,39 +10024,36 @@
    "game": "Spyro: A Realm Beyond",
    "event": "spyro a realm beyond creative director compares spyro to david bowie",
    "msg": 1977
+  },
+  {
+   "id": "5c7335956e1b",
+   "ts": 1797619879.0689423,
+   "source": "Gematsu",
+   "title": "poncle announces four-player party game Vampire Party for PC, now available",
+   "game": "Vampire Party",
+   "event": "poncle announces vampire party game",
+   "msg": 1978
+  },
+  {
+   "id": "3b3fefac917c",
+   "ts": 1797619880.6353188,
+   "source": "GamesRadar",
+   "title": "KOTOR Remake has a \"couple of things\" the fandom imagined that \"didn't even exist\" in BioWare's RPG",
+   "game": "Star Wars: Knights of the Old Republic Remake",
+   "event": "kotor remake details shared by devs",
+   "msg": 1979
+  },
+  {
+   "id": "85ec3984081f",
+   "ts": 1797619882.8287435,
+   "source": "Insider Gaming",
+   "title": "Call of Duty: Modern Warfare 4 Free Trial December 18-21",
+   "game": "Call of Duty: Modern Warfare 4",
+   "event": "call of duty modern warfare 4 free trial",
+   "msg": 1980
   }
  ],
  "pending": {
-  "959b44d7dc57": {
-   "url": "https://www.polygon.com/fortnite-avengers-doomsday-trailer/",
-   "source": "Polygon",
-   "title": "Fortnite Officially Teams Up With Avengers: Doomsday for Exclusive Trailer",
-   "summary": "Fortnite reveals exclusive sneak peek at Avengers: Doomsday ahead of new in-game crossover event with Marvel.",
-   "content": "Epic Games and Marvel have worked together many times over the years in Fortnite . It all started with the Infinity Gauntlet limited-time mode back in Chapter 1 Season 4. A player would pick up the Infinity Gauntlet and become Thanos, an overpowered beast that became everyone's target. Since then, there have been dozens of crossover events and cosmetic collabs.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/magneto-doomsday.jpg",
-   "ts": 1797202029.931889,
-   "msg": 1624
-  },
-  "47f44cfc253e": {
-   "url": "https://insider-gaming.com/tarkov-arena-esports-open-letter-battlestate-games/",
-   "source": "Insider Gaming",
-   "title": "Tarkov’s Esports Fans Pen Open Letter to Battlestate Games Amid Arena Silence",
-   "summary": "Walker, a representative of the Tarkov Arena esports community, has penned a disappointed open letter to Battlestate Games. The post Tarkov’s Esports Fans Pen Open Letter to Battlestate Games Amid Arena Silence appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1797202032.1989403,
-   "msg": 1625
-  },
-  "004c65066311": {
-   "url": "https://www.ign.com/articles/fortnite-dev-calls-ali-a-infinite-token-video-misleading-confirms-it-has-been-taken-down",
-   "source": "IGN",
-   "title": "Fortnite Dev Calls Ali-A Infinite Token Video 'Misleading,' Confirms It Has Been Taken Down",
-   "summary": "Fortnite developer Epic Games has called an Ali-A video referencing a rumored Infinite Token \"misleading\" and confirmed it has been taken down following community outcry.",
-   "content": "Fortnite developer Epic Games has called an Ali-A video referencing a rumored Infinite Token \"misleading\" and confirmed it has been taken down following community outcry. The longtime YouTuber and Epic partner came under fire after a recent video showing him covering the unconfirmed existence of a collectible known as the Infinite Token started making the rounds online (via Dexerto ). The backlash mostly came from how Ali-A phrased portions of the video, as he can be heard directing those looking for the token to use his partner creator code to prepare for the rumored token to drop in 2027. \"But how do you even find the new Infinite Token? Well, it's actually quite simple,\" the video showed him saying. \"Just head to your shop and enter code: ALIA, and get ready, as the new, rumored Infinite Token will be dropping soon in 2027!\" The issue is that players accused the creator of encouraging them to use a code that benefits him in order to find a collectible that isn't real, at least not officially. It's worth noting that Ali-A does refer to the collectible as \"rumored\" here, but this comment only arrived toward the end of the video in question. Earlier moments in the upload saw him make statements like \"the Pirate Token returns but as the Infinite Token.\" Coupled with his promise that the rumored token would be launching next year, it didn't take long for players to make their grievances known. One popular post covering the topic said, \"Is it really meta to just lie to a younger impressionable audience?\" Epic caught wind of the backlash, and although what, if any, action was taken is unclear, it did confirm that the original video is no longer live. \"Misleading players about the benefits of using a Support-A-Creator code is not OK,\" the official Fortnite Developers X/Twitter account said. \"The video is now down.\" IGN has reached out to Ali-A for comment. @CODE_barrybee Misleading players about the benefits of using a Support-A-Creator code is not ok. The video is now down. — Fortnite Developers (@FNCreate) December 11, 2026 Ali-A is one of many content creators who has partnered with Epic in the past. He has an official Icon Series Fortnite skin that was released during Chapter 3 in 2022. Meanwhile, you can see how Epic defines the benefit of a Support-A-Creator code below: \"A Creator Code, this can be used in the item shop by supporters, whenever they make a purchase using V-bucks or real money using your code, you will receive some earnings.\" The Fortnite community fell into turmoil after Chapter 7 brought the reign of the fabled Pirate Token to an end and ushered in the Infinite era earlier this month. If you're unfamiliar with the token, you should know that, with excruciatingly slim odds of finding it, it unlocked access to a treasure trove of free shop items to claim. Rumors that the developers may bring it back in the form of a new Infinite Token have already sent players into a frenzy, but as of now, there is no official confirmation that any such system will make a return. The Pirate Token, Fortnite Infinite , and even Drake helped Epic reach record-breaking numbers when the Out of Time event launched a few weeks ago. For more, you can read about how fans have responded to CEO Tim Sweeney's recent comments on AI .",
-   "image": "https://assets-prd.ignimgs.com/2026/12/05/fortinfi-vcms-1796483595082.jpg",
-   "ts": 1797209361.297942,
-   "msg": 1626
-  },
   "138fd3d7666e": {
    "url": "https://insider-gaming.com/gentle-mates-win-rlcs-club-championship-2027-kick-off/",
    "source": "Insider Gaming",
@@ -13062,7 +13023,37 @@
    "image": "https://cdn.mos.cms.futurecdn.net/q7QCZA7wztCADqWUnepWpY-1920-80.jpg",
    "ts": 1797617511.2099247,
    "msg": 1977
+  },
+  "5c7335956e1b": {
+   "url": "https://www.gematsu.com/2026/12/poncle-announces-four-player-party-game-vampire-party-for-pc-now-available",
+   "source": "Gematsu",
+   "title": "poncle announces four-player party game Vampire Party for PC, now available",
+   "summary": "poncle has announced Vampire Party, a four-player couch party game about throwing rocks at each …",
+   "content": "poncle has announced Vampire Party, a four-player couch party game about throwing rocks at each … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Vampire-Party_2026_12-18-26_012.jpg",
+   "ts": 1797619879.0689523,
+   "msg": 1978
+  },
+  "3b3fefac917c": {
+   "url": "https://www.gamesradar.com/games/rpg/kotor-remake-has-a-couple-of-things-the-fandom-imagined-over-the-years-that-didnt-even-exist-in-biowares-star-wars-rpg-lead-says/",
+   "source": "GamesRadar",
+   "title": "KOTOR Remake has a \"couple of things\" the fandom imagined that \"didn't even exist\" in BioWare's RPG",
+   "summary": "You might have already seen some of them in the first trailer",
+   "content": "null Star Wars: Knights of the Old Republic Remake is just what the name implies: a full-on remake of BioWare's beloved RPG. The devs at Saber Interactive are keen to note that they're staying true to the spirit and storytelling of the original, but they're also expanding the game by showing bits of the story that fans have only been able to imagine up until now. You might have even seen a few of them in the debut trailer. \"Every single decision that we made that's different from the original was actually thinking about the intent of the original, just in modern fidelity with what we have now,\" Uroš Banješević, one of the game directors on KOTOR Remake, tells GamesRadar+. \"Within our vision of the game, what old BioWare actually wanted to achieve with that specific event, location, character, dialogue, whatever. Every decision that was made was made to follow the same intent and not to change anything for the sake of change. \"The good thing is that there's been 20 years of fandom growing and building stuff, actually forming their opinion on what actually was true although it might have not [existed] in the original. If you look closely at the trailer that we've shown, there's a couple of things that are imagined by the fandom over the course of years that didn't even exist in the original.\" My memory is not photographic enough to tell you every new detail in the trailer with 100% confidence, but a few bits stand out. The scene of the Endar Spire's destruction, for example, is vastly expanded, and Darth Malak's dialog there appears to be all new. Master Vrook's speech to the Jedi council – RIP Ed Asner – on the Sith's approach toward the Republic capital is also new. \"Just taking the original as a blueprint and making a game that looks a little bit more beautiful – that's an easy part,\" Banješević argues. \"But that's not what people would like to see. People actually want to feel that nostalgia all over again. That nostalgia is not by giving them the same thing all over again. It's by actually remaking it.\" Some fans will bristle at the notion that the remake isn't just the same game but prettier. For me, even as someone who's played through KOTOR a half-dozen times and loves every inch of it, I'm glad they're taking this approach. The original is always there – let me play through something new that captures the game's spirit. Banješević concludes that the team has been looking closely at \"everything\" the community has created over the past few decades for inspiration. \"Look at the mods of the game. Look at the cosplays. Look at the statues of characters and how they evolved over time compared to the original game. We made decisions that are not based just on the original game, but on the original game, what came after, and what we as players actually imagine 20 years later.\" OG Star Wars: Knights of the Old Republic actor Jennifer Hale says the KOTOR Remake is \"like the original, only way deeper, way more detailed\"",
+   "image": "https://cdn.mos.cms.futurecdn.net/MGtajybgCrzrtgXtxwwx5m-1920-80.jpg",
+   "ts": 1797619880.6353228,
+   "msg": 1979
+  },
+  "85ec3984081f": {
+   "url": "https://insider-gaming.com/call-of-duty-modern-warfare-4-free-trial-december-18-21/",
+   "source": "Insider Gaming",
+   "title": "Call of Duty: Modern Warfare 4 Free Trial December 18-21",
+   "summary": "Anyone who has been waiting to pick up Call of Duty: Modern Warfare 4 can now enjoy a free trial until December 21, and even get a discount. The post Call of Duty: Modern Warfare 4 Free Trial December 18-21 appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1797619882.8287473,
+   "msg": 1980
   }
  },
- "updated_at": "2026-12-18T18:15:47Z"
+ "updated_at": "2026-12-18T18:55:18Z"
 }
