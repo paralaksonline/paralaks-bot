@@ -1,8 +1,6 @@
 {
  "telegram_offset": 990434171,
  "seen": {
-  "cf9a3b374645": 1796366764.2261362,
-  "2229ee3c0ca7": 1796366765.7784235,
   "94c926781339": 1796376642.5533516,
   "ddddef1a6789": 1796376677.8589187,
   "ecf26dc7b132": 1796376677.858952,
@@ -2222,27 +2220,12 @@
   "fb89138955b8": 1797559582.5207577,
   "000d21c98d3f": 1797567554.2790911,
   "dff2e6259c49": 1797570366.4939332,
-  "770113a97d58": 1797575182.366675
+  "770113a97d58": 1797575182.366675,
+  "3e431f4b74d3": 1797579389.8399887,
+  "1cd2c0147076": 1797579496.6035476,
+  "2fbf01be7242": 1797579498.3976016
  },
  "sent": [
-  {
-   "id": "cf9a3b374645",
-   "ts": 1796366764.5782945,
-   "source": "Gematsu",
-   "title": "Dispatch Season 2 announced",
-   "game": "Dispatch Season 2",
-   "event": "dispatch season 2 announced by adhoc studio",
-   "msg": 1001
-  },
-  {
-   "id": "2229ee3c0ca7",
-   "ts": 1796366766.1280382,
-   "source": "Gematsu",
-   "title": "Doom Breaker roguelike action game announced for PS5, Xbox Series, Switch 2, and PC",
-   "game": "Doom Breaker",
-   "event": "doom breaker roguelike action game announced",
-   "msg": 1002
-  },
   {
    "id": "c36e98419c24",
    "ts": 1796380533.7487662,
@@ -9982,19 +9965,18 @@
    "game": "Persona 3 Reload",
    "event": "persona 3 reload sales surpass four million units",
    "msg": 1938
+  },
+  {
+   "id": "1cd2c0147076",
+   "ts": 1797579497.1974592,
+   "source": "Gematsu",
+   "title": "Dragon Quest Monsters: The Withered World free update announced for early January 2027",
+   "game": "Dragon Quest Monsters: The Withered World",
+   "event": "dragon quest monsters the withered world free update announced",
+   "msg": 1939
   }
  ],
  "pending": {
-  "e47fd690a81e": {
-   "url": "https://insider-gaming.com/virtus-pro-pubg-global-championship-2026/",
-   "source": "Insider Gaming",
-   "title": "Virtus.pro PUBG Roster Speak About their Dominance, Meta Changes, and Overcoming RNG",
-   "summary": "Insider Gaming speaks to the Virtus.pro PUBG roster about building to greatness, meta changes, and overcoming RNG to find consistency. The post Virtus.pro PUBG Roster Speak About their Dominance, Meta Changes, and Overcoming RNG appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1797162153.0674393,
-   "msg": 1591
-  },
   "a3a1122f087f": {
    "url": "https://www.eurogamer.net/witcher-4-1-million-wishlists-lady-gaga",
    "source": "Eurogamer",
@@ -12984,7 +12966,17 @@
    "image": "https://www.gematsu.com/wp-content/uploads/2026/12/P3R-Sales_12-18-26.jpg",
    "ts": 1797575182.7366776,
    "msg": 1938
+  },
+  "1cd2c0147076": {
+   "url": "https://www.gematsu.com/2026/12/dragon-quest-monsters-the-withered-world-free-update-announced-for-early-january-2027",
+   "source": "Gematsu",
+   "title": "Dragon Quest Monsters: The Withered World free update announced for early January 2027",
+   "summary": "Square Enix will release a free update for Dragon Quest Monsters: The Withered World in …",
+   "content": "Square Enix will release a free update for Dragon Quest Monsters: The Withered World in … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/DQM4-Update-Ann_12-17-26_Top.jpg",
+   "ts": 1797579497.1974626,
+   "msg": 1939
   }
  },
- "updated_at": "2026-12-18T06:30:18Z"
+ "updated_at": "2026-12-18T07:42:13Z"
 }
