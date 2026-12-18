@@ -1,14 +1,6 @@
 {
  "telegram_offset": 990434172,
  "seen": {
-  "95acc046ffce": 1796403265.6120272,
-  "86aa075e1c57": 1796403265.6120586,
-  "5957cd326a5e": 1796403267.2977104,
-  "893133093eff": 1796403268.9823976,
-  "cbfef78b8630": 1796403270.8029652,
-  "106d3609f147": 1796403272.3614495,
-  "5a53ddd86b37": 1796403273.931665,
-  "e1a386f5696d": 1796403273.9317758,
   "b9a6ad816552": 1796406696.783023,
   "967a90dc08df": 1796406696.783023,
   "e14a2cc48ecb": 1796406696.783023,
@@ -2263,63 +2255,17 @@
   "bbf0a33fafeb": 1797610984.9598339,
   "91f125d7982c": 1797610984.959876,
   "7308b82b682a": 1797610984.9598901,
-  "dca20e199088": 1797610986.9131792
+  "dca20e199088": 1797610986.9131792,
+  "ddb9f0a11d86": 1797613220.91647,
+  "6e70b5c2e1fa": 1797613220.91647,
+  "5f9c96ef3250": 1797613246.1174226,
+  "df310e7926fd": 1797613246.117458,
+  "116690974f7a": 1797613247.9367528,
+  "77b835d8704a": 1797613249.5711813,
+  "a31f44189230": 1797613249.5713,
+  "2d7566cff8a2": 1797613249.5713089
  },
  "sent": [
-  {
-   "id": "86aa075e1c57",
-   "ts": 1796403266.0975506,
-   "source": "IGN",
-   "title": "The Game Awards 2026 to Feature Live Musical Set From GTA 6",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 live music performance the game awards 2026",
-   "msg": 1024
-  },
-  {
-   "id": "5957cd326a5e",
-   "ts": 1796403267.782278,
-   "source": "VGC",
-   "title": "GTA 6 Frampton Islands Bunker Code: How to open the bunker and Easter egg explained",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 frampton islands bunker guide",
-   "msg": 1025
-  },
-  {
-   "id": "893133093eff",
-   "ts": 1796403269.6028166,
-   "source": "Gematsu",
-   "title": "Marvel’s Wolverine update now available, adds new suit, expanded combat options, Permadeath mode, and more",
-   "game": "Marvel's Wolverine",
-   "event": "marvels wolverine update released",
-   "msg": 1026
-  },
-  {
-   "id": "cbfef78b8630",
-   "ts": 1796403271.16136,
-   "source": "Polygon",
-   "title": "Divinity’s Choices ‘Make Baldur’s Gate 3 Look Like It Was a Linear Game,’ Teases Larian",
-   "game": "Divinity",
-   "event": "larian studios next divinity game choices",
-   "msg": 1027
-  },
-  {
-   "id": "106d3609f147",
-   "ts": 1796403272.7315295,
-   "source": "Eurogamer",
-   "title": "Two years after losing its developer and being indefinitely delayed, Prison Architect 2 resurfaces with a new release window - and yet another developer",
-   "game": "Prison Architect 2",
-   "event": "prison architect 2 release window and new developer",
-   "msg": 1028
-  },
-  {
-   "id": "e1a386f5696d",
-   "ts": 1796403274.477168,
-   "source": "Polygon",
-   "title": "Fortnite's Captain X Has Been Unmasked",
-   "game": "Fortnite",
-   "event": "fortnite captain x identity revealed",
-   "msg": 1029
-  },
   {
    "id": "cb4f059153dd",
    "ts": 1796406733.3593664,
@@ -10041,29 +9987,27 @@
    "game": "Queen's Domain",
    "event": "queens domain reaches half a million sales",
    "msg": 1968
+  },
+  {
+   "id": "df310e7926fd",
+   "ts": 1797613246.7366068,
+   "source": "Insider Gaming",
+   "title": "BioShock Remake Hits Over 1 Million Wishlists",
+   "game": "BioShock Remake",
+   "event": "bioshock remake reaches 1 million wishlists",
+   "msg": 1969
+  },
+  {
+   "id": "116690974f7a",
+   "ts": 1797613248.3710551,
+   "source": "Polygon",
+   "title": "James Bond Sequel May Change Approach to Using AI, Dev Says",
+   "game": "007 First Light",
+   "event": "io interactive may use ai in 007 sequel",
+   "msg": 1970
   }
  ],
  "pending": {
-  "6d1130a22b06": {
-   "url": "https://www.gematsu.com/2026/12/this-weeks-japanese-game-releases-silver-palace-sunsoft-is-back-retro-game-selection-2-more",
-   "source": "Gematsu",
-   "title": "This Week’s Japanese Game Releases: Silver Palace, SUNSOFT is Back! Retro Game Selection 2, more",
-   "summary": "Silver Palace for PlayStation 5, PC, iOS, and Android, and SUNSOFT is Back! Retro Game …",
-   "content": "Silver Palace for PlayStation 5, PC, iOS, and Android, and SUNSOFT is Back! Retro Game … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Weekly-Japanese-Game-Releases_12-13-26.jpg",
-   "ts": 1797191293.2844803,
-   "msg": 1615
-  },
-  "4a30db196b17": {
-   "url": "https://www.videogameschronicle.com/guide/gta-6-gliding-man-mystery-all-fire-tower-locations-clues-and-shed-code-explained/",
-   "source": "VGC",
-   "title": "GTA 6 Gliding Man mystery: All fire tower locations, clues and shed code explained",
-   "summary": "We explain The Gliding Man mystery in GTA 6",
-   "content": "We explain The Gliding Man mystery in GTA 6… Source",
-   "image": "https://www.videogameschronicle.com/files/2026/12/gta-6-the-gliding-man-4.jpg",
-   "ts": 1797191294.964681,
-   "msg": 1616
-  },
   "e79eae84ade9": {
    "url": "https://www.pcgamer.com/games/fps/was-doom-really-3d-or-was-it-2-5d-the-creators-of-the-most-influential-fps-ever-discuss-their-bold-promise-to-create-the-biggest-pc-breakthrough-ever/",
    "source": "PC Gamer",
@@ -13043,7 +12987,27 @@
    "image": "https://cdn.mos.cms.futurecdn.net/xBvMyyTKsr7tJFmSV7naRn-1920-80.jpg",
    "ts": 1797610988.7083216,
    "msg": 1968
+  },
+  "df310e7926fd": {
+   "url": "https://insider-gaming.com/bioshock-remake-hits-over-1-million-wishlists/",
+   "source": "Insider Gaming",
+   "title": "BioShock Remake Hits Over 1 Million Wishlists",
+   "summary": "The BioShock Remake has hit 1 million wishlists within a week of the announcement made at The Game Awards. The post BioShock Remake Hits Over 1 Million Wishlists appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1797613246.7366138,
+   "msg": 1969
+  },
+  "116690974f7a": {
+   "url": "https://www.polygon.com/james-bond-007-first-light-ai-use/",
+   "source": "Polygon",
+   "title": "James Bond Sequel May Change Approach to Using AI, Dev Says",
+   "summary": "James Bond developer IO Interactive says it could use AI in 007 First Light sequel, despite not using it for the first game",
+   "content": "It's official—we are getting a sequel to this year's phenomenal James Bond game , 007 First Light . Amazon MGM Studios and IO Interactive made the announcement on Dec. 18, confirming that, despite a brief moment of uncertainty , IO Interactive will return to develop the sequel. As part of the announcement, IO shared some fascinating insights into First Light' s development, touching on the hot topic of generative AI .",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/06/007-first-light-ending-header.jpg",
+   "ts": 1797613248.3710594,
+   "msg": 1970
   }
  },
- "updated_at": "2026-12-18T16:27:05Z"
+ "updated_at": "2026-12-18T17:04:44Z"
 }
