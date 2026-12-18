@@ -1,15 +1,6 @@
 {
  "telegram_offset": 990434172,
  "seen": {
-  "c0e7a3be8f55": 1796392646.267767,
-  "ddb4c3154873": 1796392646.267767,
-  "e921d25ddea5": 1796392646.267767,
-  "1a5d6cedf8cf": 1796392654.8206544,
-  "4476b2796e1b": 1796392656.545237,
-  "4bf8633ac7e1": 1796392658.226407,
-  "a5d61c6543ea": 1796392659.901017,
-  "b8e396ef4dc4": 1796392659.9010947,
-  "0cf851011ad7": 1796392661.615301,
   "f059bda9769c": 1796396324.1527476,
   "5b2e1acb3dd1": 1796396327.0149708,
   "e5214f805497": 1796396341.2055438,
@@ -2248,54 +2239,20 @@
   "a41bba3db955": 1797600850.462896,
   "6fddb931b0d0": 1797600850.4629736,
   "d5bacbc5c65a": 1797600850.4629908,
-  "52914585feb4": 1797600850.4630005
+  "52914585feb4": 1797600850.4630005,
+  "6294283ad5df": 1797603895.934524,
+  "a4752eaf2a55": 1797603895.934524,
+  "97d9fe651479": 1797603973.9921246,
+  "3ef3d21d6352": 1797603975.7892165,
+  "406c9a684fcf": 1797603975.7892857,
+  "7e66c843ba15": 1797603975.7892985,
+  "1c5bbfc4f8f4": 1797603975.7893343,
+  "ff6d8b516d1b": 1797603975.7893414,
+  "e3ea85cec06b": 1797603975.789348,
+  "f520c3f27a93": 1797603977.5390553,
+  "4dd3380db249": 1797604128.9979112
  },
  "sent": [
-  {
-   "id": "1a5d6cedf8cf",
-   "ts": 1796392655.3451068,
-   "source": "IGN",
-   "title": "The Home Alone House Is Coming to Disney Dreamlight Valley",
-   "game": "Disney Dreamlight Valley",
-   "event": "home alone house coming to disney dreamlight valley",
-   "msg": 1006
-  },
-  {
-   "id": "4476b2796e1b",
-   "ts": 1796392657.0263,
-   "source": "IGN",
-   "title": "Some GTA 6 Players Are Confused About How to Get the Various Chapter 3 Final Mission Endings — Here's How It Actually Works",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 chapter 3 endings guide",
-   "msg": 1007
-  },
-  {
-   "id": "4bf8633ac7e1",
-   "ts": 1796392658.7009137,
-   "source": "Eurogamer",
-   "title": "No Man's Sky boss assures eager fans planet sim Light No Fire is still on the way, but the studio isn't showing \"anything new just yet\"",
-   "game": "Light No Fire",
-   "event": "light no fire development update",
-   "msg": 1008
-  },
-  {
-   "id": "b8e396ef4dc4",
-   "ts": 1796392660.4152005,
-   "source": "Eurogamer",
-   "title": "Guilty Gear Strive takes a leaf out of Street Fighter 6's book, reintroduces its own version of Capcom's controversial 'Modern Controls'",
-   "game": "Guilty Gear -Strive-",
-   "event": "guilty gear strive nexus controls announced",
-   "msg": 1009
-  },
-  {
-   "id": "0cf851011ad7",
-   "ts": 1796392662.1122417,
-   "source": "Gematsu",
-   "title": "Genshin Impact Version version 7.3 update ‘The World She Loves’ launches December 16",
-   "game": "Genshin Impact",
-   "event": "genshin impact version 7 3 update release date",
-   "msg": 1010
-  },
   {
    "id": "f059bda9769c",
    "ts": 1796396325.814883,
@@ -10098,29 +10055,27 @@
    "game": "",
    "event": "epic games exec claims ai generated AAA games soon",
    "msg": 1958
+  },
+  {
+   "id": "97d9fe651479",
+   "ts": 1797603974.5891,
+   "source": "Gematsu",
+   "title": "Muramasa: Revenant Blades ‘The Tale of the Rebellion / the Devil’s Daughter’ gameplay",
+   "game": "Muramasa: Revenant Blades",
+   "event": "muramasa revenant blades gameplay video released",
+   "msg": 1959
+  },
+  {
+   "id": "e3ea85cec06b",
+   "ts": 1797603976.3389473,
+   "source": "Gematsu",
+   "title": "007 First Light sequel in development",
+   "game": "007 First Light",
+   "event": "007 first light sequel in development",
+   "msg": 1960
   }
  ],
  "pending": {
-  "6058fb6abe8d": {
-   "url": "https://www.pcgamer.com/games/rpg/streamer-finally-free-from-her-torment-after-799-consecutive-days-of-trashing-the-same-armored-core-6-boss/",
-   "source": "PC Gamer",
-   "title": "Streamer finally free from her torment after 799 consecutive days of trashing the same Armored Core 6 boss",
-   "summary": "\"YOU CAN REST.\"",
-   "content": "<p><br></p> How dedicated are you to a bit? I know the answer: Nowhere near as dedicated as YouTuber and streamer Lilie, who, in her bravery (or madness, either one) destroyed Balteus for 799 consecutive days until Armored Core 7 came out. While it's not technically called Armored Core 7, Armored Core Prisoner's Vigil isn't some piddly add-on or expansion pack; announced at this year's Game Awards, it's going to be \"the largest entry in the Armored Core franchise\", so if that doesn't constitute a sequel, I don't know what does. Lilie herself has spent over two entire years killing Balteus , widely considered to be the game's proper first major wall—I, myself, had to change up my build to defeat this guy. And boy howdy has Lilie changed up her build, seemingly rocking up to Balteus with a different mech every single time. Sometimes they're user-submitted builds, too, like the \" LIE TO GOD \" mech. She even went ahead and rocked Balteus with \" MAD STOMP \", the absolute gigachad who screams out his own name when you blow him up in the campaign, a level of in-death aura I can only aspire to when my own mech is inevitably destroyed. My favorite touch from Lilie? The first mech she used is also the last mech she used . I can only assume because she felt it in her bones, with the episode prior holding the pure poetry of \"as night falls, the world dreams of tomorrow\" in its description. The circle is complete. Mecha Sisyphus has pushed her boulder so far into the heavens that she has emerged in Hades once more. The mountain is now an eternal chain, a serpent wrapped around the world. It's pretty neat is what I'm saying. That last video is filled with congratulations. \"YOU CAN REST,\" writes one commenter. \"ENDING THE SERIES ON A RUBICONIAN HANDSHAKE,\" adds another—a lot of these are in all-caps. Deservedly, I might add. I love nonsense (and I use that term affectionately) like this; it's one thing to love a game, it's another to love a game so much that you forge a daily routine around it—like that one guy who posted Silksong news for 1,700 days . I can rest easy, knowing I will never be as committed to a joke as Lilie is. The angels fly in heaven that I might walk the earth, unburdened. 2026 games : All the upcoming games Best PC games : Our all-time favorites Free PC games : Freebie fest Best FPS games : Finest gunplay Best RPGs : Grand adventures Best co-op games : Better together",
-   "image": "https://cdn.mos.cms.futurecdn.net/W5734Y9sbGgVqVEejKtj9a-1920-80.jpg",
-   "ts": 1797179055.7351022,
-   "msg": 1605
-  },
-  "1d7a8a200d7c": {
-   "url": "https://www.pcgamer.com/gaming-industry/anthony-gallegos-creative-director-of-subnautica-2-has-1-200-hours-in-rainbow-six-siege-because-i-work-on-subnautica-people-are-like-oh-that-dude-must-be-some-pacifist-or-something/",
-   "source": "PC Gamer",
-   "title": "Anthony Gallegos, creative director of Subnautica 2, has 1,200 hours in Rainbow Six Siege: 'Because I work on Subnautica, people are like, oh, that dude must be some pacifist or something'",
-   "summary": "The aquatic survival sim's captain sails us through the waters of his Steam library.",
-   "content": "<p>Rick has been fascinated by PC gaming since he was seven years old, when he used to sneak into his dad's home office for covert sessions of Doom. He grew up on a diet of similarly unsuitable games, with favourites including Quake, Thief, Half-Life and Deus Ex. Between 2013 and 2022, Rick was games editor of Custom PC magazine and associated website <a href=\"http://bit-tech.net/\" target=\"_blank\">bit-tech.net</a>. But he's always kept one foot in freelance games journalism, writing for publications like Edge, Eurogamer, the Guardian and, naturally, PC Gamer. While he'll play anything that can be controlled with a keyboard and mouse, he has a particular passion for first-person shooters and immersive sims.</p> Disk Cleanup (Image credit: Future) Welcome to Disk Cleanup , our regular weekend feature delving into the PCs of PC gaming luminaries. Come back every weekend to read a new interview, digging into the important questions, like \"How tidy is your desktop?\" and \"What game will you never uninstall?\" Anthony Gallegos grew up playing games like Pitfall and Kung Fu on the family PC, but the first PC game to truly capture his imagination was 1993's Star Wars: X-Wing . \"I spent hours playing that without a joystick, and also no mouse back then, so you'd just be using all the keyboard controls,\" he says. \"I was horrid at it as a child ... but the power distribution system, and the sense of actually being in the X-Wing was so cool to me.\" Gallegos initially worked as a journalist for sites like GameSpy and IGN, before joining the games industry as a designer in 2013. After working for companies like Zombie Studios and Echtra Games, Gallegos joined Unknown Worlds Entertainment in 2021, serving as creative director on the survival-sim sequel Subnautica 2 . Following Subnautica 2's successful early access debut in May, Unknown Worlds recently released its first major update for the game— Tar Trek . \"It's the first thing that adds a whole new biome with playable story content and progression,\" Gallegos says. \"The updates we do, it's not about selling more copies. It's more about, five million people bought the game, so we need to show them that we're going to deliver cool updates for them over and over again.\" Alongside his game design career, Gallegos is the host of RebelFM , the popular gaming podcast which has been running since 2009. But he took a break from both roles as we donned our digital diving suits and delved into the depths of his Steam library. What game are you currently playing? (Image credit: Rafoli) Lately, I've been splitting my time between a couple things. I've been playing Crack … the game where you're the scientist breaking the egg. It's another one of those so-called friendslop games. That's a bit derisive. It's a good one, though. It's a really good one, and it's just a fun co-op thing that I can play with friends. I've been playing quite a bit of that, and then I am still a regular, like several hours a week, Hunt: Showdown player. I didn't get into it until after the pandemic. But now I have roughly 1,000 hours in it. I think most people these days have a [live] service game that they tend to play a lot of times on PC, and that's definitely the one. I have a small group of friends and that's the one we always come back to. What was the previous game you played, and is it still installed? (Image credit: Nicolás G. Cid Delgado) It was a game called Funeral for the Sun , which is an adventure game that came out on Steam recently. It's only got 988 reviews, but it's a 99% positive [rating]. It's an excellent adventure deduction game that I would put up there with Return of the Obra Dinn , or the [Case] of the Golden Idol . It's an incredible game with such a unique vision and a cool story to tell about this town in South America. It's really interesting to see a game so rooted in Latin American history that is also about colonisation and stuff like that. I like deduction games quite a bit. I think a lot of games",
-   "image": "https://cdn.mos.cms.futurecdn.net/GBPaiGzXSukv6QpUYrPuSY-1920-80.png",
-   "ts": 1797183224.2317314,
-   "msg": 1606
-  },
   "9f9bbac55060": {
    "url": "https://www.polygon.com/post-malone-sundown-announcement-context/",
    "source": "Polygon",
@@ -13100,7 +13055,27 @@
    "image": "https://cdn.mos.cms.futurecdn.net/ES9NvVXjpt4UmbiVEGDhkd-1920-80.jpg",
    "ts": 1797600851.0725667,
    "msg": 1958
+  },
+  "97d9fe651479": {
+   "url": "https://www.gematsu.com/2026/12/muramasa-revenant-blades-the-tale-of-the-rebellion-the-devils-daughter-gameplay",
+   "source": "Gematsu",
+   "title": "Muramasa: Revenant Blades ‘The Tale of the Rebellion / the Devil’s Daughter’ gameplay",
+   "summary": "Publisher Marvelous and developer Vanillaware have released a new gameplay video of side-scrolling action RPG …",
+   "content": "Publisher Marvelous and developer Vanillaware have released a new gameplay video of side-scrolling action RPG … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Muramasa-Revenant-Gameplay_12-18-26.jpg",
+   "ts": 1797603974.5891085,
+   "msg": 1959
+  },
+  "e3ea85cec06b": {
+   "url": "https://www.gematsu.com/2026/12/007-first-light-sequel-in-development",
+   "source": "Gematsu",
+   "title": "007 First Light sequel in development",
+   "summary": "A sequel to 007 First Light is underway at IO Interactive, the developer announced in …",
+   "content": "A sequel to 007 First Light is underway at IO Interactive, the developer announced in … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/007-First-Light-Sequel_12-18-26.jpg",
+   "ts": 1797603976.3389525,
+   "msg": 1960
   }
  },
- "updated_at": "2026-12-18T13:38:07Z"
+ "updated_at": "2026-12-18T14:32:43Z"
 }
