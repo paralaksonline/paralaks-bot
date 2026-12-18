@@ -2276,7 +2276,13 @@
   "f55bc392c7fb": 1797624818.3032417,
   "79824bef8ce4": 1797625068.161143,
   "e74b576eb221": 1797625068.1611762,
-  "0108dfe20c0c": 1797625069.827749
+  "0108dfe20c0c": 1797625069.827749,
+  "a233a988e304": 1797629088.857027,
+  "9f7eb29d2deb": 1797629088.857027,
+  "4f0228a2067b": 1797629304.8723302,
+  "052f25ee4cfc": 1797629304.8723652,
+  "6a518c07d2b0": 1797629304.8723702,
+  "90da5dd336af": 1797629304.8723745
  },
  "sent": [
   {
@@ -10045,19 +10051,18 @@
    "game": "Onimusha",
    "event": "capcom on future of onimusha series",
    "msg": 1982
+  },
+  {
+   "id": "90da5dd336af",
+   "ts": 1797629305.42761,
+   "source": "GamesRadar",
+   "title": "Hacker turns GTA 6's in-game console into a real PS2 emulator so Jason can play Vice City Stories",
+   "game": "Grand Theft Auto VI",
+   "event": "hacker turns gta 6 in game console into ps2 emulator",
+   "msg": 1983
   }
  ],
  "pending": {
-  "7febb0d77b2d": {
-   "url": "https://www.videogameschronicle.com/guide/should-you-shoot-halifax-in-gta-6-kill-or-spare-him-in-dubious-provenance/",
-   "source": "VGC",
-   "title": "Should you kill or spare Halifax in GTA 6?",
-   "summary": "What happens if you shoot Benjamin Halifax?",
-   "content": "What happens if you shoot Benjamin Halifax? Source",
-   "image": "https://www.videogameschronicle.com/files/2026/11/GTA-6-Dubious-Provenance-Mission-Walkthrough-6.jpg",
-   "ts": 1797216202.4090645,
-   "msg": 1629
-  },
   "d44728346773": {
    "url": "https://www.pcgamer.com/games/sim/thiefs-light-touch-steampunk-works-because-it-makes-industrialization-and-technology-seem-threatening-its-an-invasion-from-the-future/",
    "source": "PC Gamer",
@@ -13047,7 +13052,17 @@
    "image": "https://cdn.mos.cms.futurecdn.net/w5pgQTBQE4F4CrSPzqk8pV-1920-80.jpg",
    "ts": 1797625068.627652,
    "msg": 1982
+  },
+  "90da5dd336af": {
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/hacker-turns-gta-6s-in-game-console-into-a-real-ps2-emulator-so-jason-can-play-grand-theft-auto-vice-city-stories/",
+   "source": "GamesRadar",
+   "title": "Hacker turns GTA 6's in-game console into a real PS2 emulator so Jason can play Vice City Stories",
+   "summary": "PS6SX2 is coming to JoySystem",
+   "content": "null Of the myriad \"they didn't have to do this\" details in GTA 6, one of the most impressive is the in-game JoySystem console. It already features a selection of small games that Rockstar could probably have charged $10 a pop for on Steam, but leave it to the hackers – the console is now a real PS2 emulator that lets Jason take a trip through Grand Theft Auto history for a bit of Vice City Stories. PS6SX2 is a GTA 6-specific version of PS5SX2, which in turn is a port of PCSX2 that runs on jailbroken PS5s. All that alphabet soup boils down to this: it's a real PS2 emulator that runs \"beside\" GTA 6, playing over the JoySystem display in-game. From there, you can select from a list of installed PS2 games and simply play. Obviously, there's no practical purpose for this when PS5SX2 already lets you run PS2 games on PS5, but there's a certain charm to seeing Jason pick up the controller for some retro gaming. Naturally, the first game being shown running through the hack is the PS2 port of Vice City Stories, which was originally released on PSP. Vice City… inside Vice City. 🌴That's GTA: Vice City Stories running on the in-game console in GTA VI. It's not a video file: it's a real PS2 emulator, PS6SX2, playing the real disc while you play as Jason.Jason has been a PS6SX2 fan since day one, and now he finally has something to do between missions.🎮 How it works• Our PS2 core runs beside GTA VI on a jailbroken PS5 Pro• The PS2's graphics are drawn on GTA's own GPU, straight onto the console's screen in the world• Your controller and the game's sound go through GTA itself📀 What you get• PS6SX2 on the in-game console's Games page• A shelf with your PS2 games and their covers: pick a disc, press X, it boots• Hold L2 + ↓ in a game to get back to the shelf, with the game paused• L2 + R2 + touchpad to put the controller down and get back to crime• Pause, resume, and memory card savesSpeed is still being tuned, so this is just the start.Rockstar gave us a console in GTA VI, so we gave it games. 🌴📼Coming soon... 👀#GTA6 #PS6SX2 December 12, 2026 \"Speed is still being tuned, so this is just the start,\" Sword, who created PS6SX2 \"with Claude,\" explains. Currently, the only other game tested is Ratchet & Clank: Up Your Arsenal. You can get the full details on the project via its GitHub page , and install it yourself if you've got a jailbroken PS5 Pro to run it on. New PS5 update drops days after hackers apparently jailbroke the previous firmware, amid dwindling motivation to keep up with Sony's patches",
+   "image": "https://cdn.mos.cms.futurecdn.net/4h7yFHUnFmZ9dYBmpQEMyP-1920-80.jpg",
+   "ts": 1797629305.4276202,
+   "msg": 1983
   }
  },
- "updated_at": "2026-12-18T20:55:41Z"
+ "updated_at": "2026-12-18T21:32:23Z"
 }
