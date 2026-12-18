@@ -1,11 +1,6 @@
 {
  "telegram_offset": 990434172,
  "seen": {
-  "2b5f0cafb802": 1796414434.081625,
-  "1d1ab668cd6a": 1796414434.0816615,
-  "9cd41e0015fa": 1796414435.828724,
-  "79944ebe0eea": 1796414435.8287952,
-  "53401c412e77": 1796414435.828807,
   "74736edd5302": 1796417412.7744625,
   "c69015997309": 1796417412.7744625,
   "f574860cb367": 1796417443.3530486,
@@ -2282,18 +2277,13 @@
   "800fdff65506": 1797622566.9254527,
   "90bc0a61eca7": 1797622566.9254577,
   "be1dd42e4eea": 1797622566.9254649,
-  "9d3948e78aeb": 1797622568.8470044
+  "9d3948e78aeb": 1797622568.8470044,
+  "f55bc392c7fb": 1797624818.3032417,
+  "79824bef8ce4": 1797625068.161143,
+  "e74b576eb221": 1797625068.1611762,
+  "0108dfe20c0c": 1797625069.827749
  },
  "sent": [
-  {
-   "id": "1d1ab668cd6a",
-   "ts": 1796414434.628644,
-   "source": "Eurogamer",
-   "title": "GTA 6 players manage to boundary break into the zombie minigame, and some fans reckon it looks a lot like Liberty City",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 players discover zombie minigame map",
-   "msg": 1036
-  },
   {
    "id": "f574860cb367",
    "ts": 1796417443.7937067,
@@ -10069,19 +10059,18 @@
    "game": "",
    "event": "1047 games shifts away from live service",
    "msg": 1981
+  },
+  {
+   "id": "e74b576eb221",
+   "ts": 1797625068.627646,
+   "source": "GamesRadar",
+   "title": "Capcom doesn't want you to wait so long for the next Onimusha: \"Hopefully it won't take another 20 years\"",
+   "game": "Onimusha",
+   "event": "capcom on future of onimusha series",
+   "msg": 1982
   }
  ],
  "pending": {
-  "fbdf1571798f": {
-   "url": "https://www.ign.com/articles/nway-dev-behind-power-rangers-battle-for-the-grid-is-shutting-down",
-   "source": "IGN",
-   "title": "nWay, Dev Behind Power Rangers: Battle for the Grid, Is Shutting Down",
-   "summary": "nWay, the game developer behind 2019's Power Rangers: Battle for the Grid, has announced it is shutting down.",
-   "content": "nWay, the game developer behind 2019's Power Rangers: Battle for the Grid , has announced it is shutting down. Studio CEO Steve Kuroki confirmed the news in a post on LinkedIn earlier this week. The decision to shutter the company follows news that its Power Rangers fighting game would be delisted and have its servers shut down earlier this month . \"We started out as a garage band of a few, and in a lot of ways, we never stopped being one,\" Kuroki said. \"At times our entire development team was just 14 people, one person per role. No backup and no extra hands, just a group of people who loved games and Power Rangers, and who figured it out together. \"That team kept Legacy Wars alive for nine years and nearly 120 million downloads. We took Battle for the Grid to every major console, and we loved watching the fighting game community embrace both the game and the team behind it. We brought Power Rangers, WWE, and the Olympics to life, teamed up with Capcom to bring Street Fighter into the Morphin Grid, and created original IPs of our own, from our very first game, Chronoblade, to Wreck League. But the thing I'm proudest of isn't a download number. It's that players could feel how much we cared.\" Power Rangers: Battle for the Grid didn't set the world on fire with its 3 vs. 3 tag-team gameplay but still managed to land among an audience of dedicated fans when it launched more than seven years ago. Its time on the market saw it supported with a few years of post-launch support, including DLC releases that brought Street Fighter's Ryu and Chun-Li as playable fighters . nWay announced December 4 of this year that online support for the Power Rangers game would cease starting December 31. It also announced that it would be delisted across all of its platforms – which include digital PC, Nintendo, PlayStation, and Xbox marketplaces – the same day as the announcement. However, that has not happened. Power Rangers: Battle for the Grid and its DLC remained available for purchase days after the December 4 cutoff. A Steam community post updated the deadline to December 11, but even at the time of this piece's publication, December 13, all content remains available to purchase. IGN has reached out to nWay for clarification. Kuroki encouraged publishers and developers looking to hire new staff to reach out to him for recommendations from the nWay team. He added, \"To the final crew, and to everyone who has ever been part of nWay: every game, every character, every release, and every late-night fix started with you. Whether you were here for 15 years or 15 months, you're part of this legacy. It's been the privilege of my career to build alongside you.\" Players who own Power Rangers: Battle for the Grid will still be able to access any single-player content after servers are taken offline. IGN gave it a 6.8/10 review at the time of its launch, saying that under its \"poor graphics, anemic content, and bugs is the beating heart of a mechanically sound 2D fighter.\"",
-   "image": "https://assets-prd.ignimgs.com/2026/12/14/nway-power-rangers-shutting-down-1797207496764.png",
-   "ts": 1797209364.7239347,
-   "msg": 1628
-  },
   "7febb0d77b2d": {
    "url": "https://www.videogameschronicle.com/guide/should-you-shoot-halifax-in-gta-6-kill-or-spare-him-in-dubious-provenance/",
    "source": "VGC",
@@ -13071,7 +13060,17 @@
    "image": null,
    "ts": 1797622567.6469154,
    "msg": 1981
+  },
+  "e74b576eb221": {
+   "url": "https://www.gamesradar.com/games/action/capcom-doesnt-want-you-to-wait-so-long-for-the-next-onimusha-hopefully-it-wont-take-another-20-years/",
+   "source": "GamesRadar",
+   "title": "Capcom doesn't want you to wait so long for the next Onimusha: \"Hopefully it won't take another 20 years\"",
+   "summary": "\"Having Onimusha on the forefront regularly would be really, really great for the series\"",
+   "content": "null Onimusha: Way of the Sword is one of the best games of 2026 and a triumphant return for Capcom's dark fantasy action-adventure series, but boy did it take its sweet time getting here. It's been 20 years since the last mainline Onimusha game before Way of the Sword, but thankfully it sounds like we won't have to wait until 2046 for the next one. Talking to GamesRadar+ via interpreter, Onimusha: Way of the Sword game director Satoru Nihei and producer Akihito Kadowaki say they want a more regular cadence of Onimusha releases, be it games, movies, or something else. Even the six years it took to make Way of the Sword is too long, says Kadowaki. \"For the Onimusha series or the brand, just having more regular releases would be fantastic,\" he says. \"Whether it's a game, film, animation, just having Onimusha on the forefront regularly would be really, really great for the series. Obviously there's not necessarily anything in the works at the moment, and in terms of the games as well, game development does take a long time. But next time, if we do have regular releases, we would hope not to take another six years.\" As Kadowaki points out, Capcom has yet to confirm plans for another Onimusha, and after the 20 year wait for Way of the Sword, it would be naive to assume we're definitely getting another one, but Nihei has very, very vague ideas for what a follow-up could look like . \"If we do make another game, it would be important, personally, for us to keep the core elements of the IP intact,\" he says. \"For instance, the gauntlet, those mechanics. But also to try and create some new experience for players that builds around that kind of stuff. \"That's something to hope to see in future titles, and hopefully it won't take another 20 years before we see that.\" Let's hope not. Capcom wanted \"another core pillar\" for its gaming franchises, and it's found one in Onimusha: Way of the Sword – \"Having more regular releases would be fantastic\"",
+   "image": "https://cdn.mos.cms.futurecdn.net/w5pgQTBQE4F4CrSPzqk8pV-1920-80.jpg",
+   "ts": 1797625068.627652,
+   "msg": 1982
   }
  },
- "updated_at": "2026-12-18T19:40:03Z"
+ "updated_at": "2026-12-18T20:21:44Z"
 }
