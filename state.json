@@ -1,9 +1,6 @@
 {
  "telegram_offset": 990434172,
  "seen": {
-  "897058ac14bb": 1796384143.8676612,
-  "6f364248a16e": 1796384145.5605261,
-  "f0fd2df5a11a": 1796384145.5605931,
   "260cfbe3e2b4": 1796388207.3519356,
   "b47ab405fee7": 1796388212.597464,
   "c0e7a3be8f55": 1796392646.267767,
@@ -2230,18 +2227,17 @@
   "b7a391b4ef93": 1797592640.4118543,
   "96c7ba4b00b2": 1797592640.4118543,
   "d2edb1431e0b": 1797592698.7396464,
-  "416ba4f43c8c": 1797592700.3278217
+  "416ba4f43c8c": 1797592700.3278217,
+  "d6baecac043e": 1797594992.7362182,
+  "44f61a3d2635": 1797595172.6786342,
+  "39f6c7ff84a2": 1797595172.6786687,
+  "14e5ae7e2a10": 1797595174.475398,
+  "34dd8867fa4d": 1797595174.475479,
+  "1773d132e2f0": 1797595176.265037,
+  "caa88ecc0b20": 1797595178.0464988,
+  "481a252b2617": 1797595178.046586
  },
  "sent": [
-  {
-   "id": "897058ac14bb",
-   "ts": 1796384144.3603897,
-   "source": "IGN",
-   "title": "From Picking Up Lucia to Becoming Irredeemable, Here Are All the Ways People Are Already Speedrunning GTA 6",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 speedrun categories practiced",
-   "msg": 1004
-  },
   {
    "id": "b47ab405fee7",
    "ts": 1796388213.2740183,
@@ -10026,39 +10022,36 @@
    "game": "Palworld",
    "event": "palworld removed from epic games store",
    "msg": 1950
+  },
+  {
+   "id": "39f6c7ff84a2",
+   "ts": 1797595173.2752416,
+   "source": "GamesRadar",
+   "title": "Path of Exile 2 devs smash hotfix button within hours of players finding hilariously simple invincibility build",
+   "game": "Path of Exile 2",
+   "event": "path of exile 2 invincibility build hotfix",
+   "msg": 1951
+  },
+  {
+   "id": "34dd8867fa4d",
+   "ts": 1797595175.064896,
+   "source": "PC Gamer",
+   "title": "Rand Miller, creator of Myst, is retiring from Cyan Worlds",
+   "game": "Myst",
+   "event": "myst creator rand miller retires cyan worlds",
+   "msg": 1952
+  },
+  {
+   "id": "1773d132e2f0",
+   "ts": 1797595176.8463695,
+   "source": "GamesRadar",
+   "title": "Heroes of Might and Magic: Olden Era adds dragons, classic maps, new cinematics, and so much more",
+   "game": "Heroes of Might and Magic: Olden Era",
+   "event": "heroes of might and magic olden era new features detailed",
+   "msg": 1953
   }
  ],
  "pending": {
-  "32b5099a9c2f": {
-   "url": "https://www.gamesradar.com/games/the-witcher/the-witcher-4-dev-says-it-was-really-important-to-prop-up-ciri-without-pushing-geralt-down-in-cd-projekt-reds-next-rpg/",
-   "source": "GamesRadar",
-   "title": "The Witcher 4 dev says it \"was really important\" to prop up Ciri \"without pushing Geralt down\"",
-   "summary": "\"And it was really important for us to not do some injustice to him.\"",
-   "content": "<p>Kaan freelances for various websites including Rock Paper Shotgun, Eurogamer, and this one, Gamesradar. He particularly enjoys writing about spooky indies, throwback RPGs, and anything that's vaguely silly. Also has an English Literature and Film Studies degree that he'll soon forget.</p> The Witcher 4 is properly putting the spotlight on Ciri this time around, but CD Projekt Red developers still think it's \"really important\" that Geralt also gets some love in the upcoming game . CD Projekt Red gave us another look at The Witcher 4's dark and dour world at The Game Awards 2026 . We got our first glimpse at Geralt, we saw Ciri confronting some monstrous foes, and in one of the most surprising moments of the night, Lady Gaga was confirmed to be in the game as well. As Ciri takes over as the game's main playable protagonist, narrative director Philipp Weber explains that Geralt won't be shoved to the side unceremoniously. The team is still treating him as a \"very important character.\" \"It was very important for us to actually have an important role for Geralt because he's the protagonist of the books and the first three games,\" Weber says in an interview with IGN . \"And it was really important for us to not do some injustice to him. Not taking him seriously enough or trying to prop up our protagonist by pushing our former protagonist down, I think that's very bad style, or immediately taking him out like, 'No, look at this new shiny protagonist.'\" CDPR wants its new main protagonist to prove herself \"by how interesting she is without pushing Geralt down,\" Weber continues. \"Geralt is still The Witcher. He's still this very important character and we're still treating him as that character in The Witcher 4. And I think after Blood and Wine, we wanted to give Geralt a nice evolution with where he would go as well.\" While Geralt is taking on a supporting role here, players might not miss him too much. Ciri is his daughter, after all, so she's adopting some of the iconic monster hunter's most loveable traits. \"We really had to find out what her tone was because we didn't want her to be completely removed from Geralt because she is Geralt's daughter, she's a Witcher, she learned a lot from him. So, there will be certain similarities with Geralt. As an example, having a certain sardonic dry humor sometimes and a little bit of sarcasm. This is something that felt natural, that she would take from Geralt. But of course, there are also very interesting differences and we're usually pretty excited to go there,\" Weber says. The Witcher 4 reaches 1 million wishlists in under 24 hours since its Lady Gaga reveal, CD Projekt Red says",
-   "image": "https://cdn.mos.cms.futurecdn.net/CKpUWctXoYvoiCnuLiN38J-1920-80.jpg",
-   "ts": 1797170971.9808414,
-   "msg": 1597
-  },
-  "d4f7c46c8c0f": {
-   "url": "https://insider-gaming.com/twisted-minds-win-pubg-global-championship-2026/",
-   "source": "Insider Gaming",
-   "title": "Twisted Minds win PUBG Global Championship 2026",
-   "summary": "Twisted Minds has won the PUBG Global Championship 2026, topping the 16-team Grand Finals with a surge of the last day of the event. The post Twisted Minds win PUBG Global Championship 2026 appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1797170973.695107,
-   "msg": 1598
-  },
-  "0404b8b65736": {
-   "url": "https://www.pcgamer.com/games/fps/gzdoom-is-officially-dead-github-page-for-the-popular-doom-sourceport-gets-archived-one-year-after-dramatic-community-split/",
-   "source": "PC Gamer",
-   "title": "'GZDoom is officially dead': GitHub page for the popular Doom sourceport gets archived one year after dramatic community split",
-   "summary": "The sourceport has largely been supplanted by UZDoom over the last twelve months.",
-   "content": "<p>Rick has been fascinated by PC gaming since he was seven years old, when he used to sneak into his dad's home office for covert sessions of Doom. He grew up on a diet of similarly unsuitable games, with favourites including Quake, Thief, Half-Life and Deus Ex. Between 2013 and 2022, Rick was games editor of Custom PC magazine and associated website <a href=\"http://bit-tech.net/\" target=\"_blank\">bit-tech.net</a>. But he's always kept one foot in freelance games journalism, writing for publications like Edge, Eurogamer, the Guardian and, naturally, PC Gamer. While he'll play anything that can be controlled with a keyboard and mouse, he has a particular passion for first-person shooters and immersive sims.</p> The most famous sourceport for id Software's legendary FPS may have ceased development completely. The GitHub page for GZDoom, upon which countless Doom mods were based, was archived by its owner yesterday, fourteen months after a major rift in the community caused many of its contributors to abandon the project. The rift emerged in October last year when GZDoom's creator Cristoph Oleckers, known online as Graf Zahl, returned from a long absence from the GZDoom community to issue several updates to the sourceport. These updates prompted complaints from other GitHub contributors, who claimed these updates had been vibe-coded, caused disruption among other updates, and likely violated GitHub's licensing agreement. Oleckers issued a brief response to the initial complaint, stating disgruntled contributors should \"feel free to fork the project\". 'Fork' in this instance means to create a separate code repository where users can make changes independent of the original. Many GZDoom contributors took this message to heart and created a new fork called UZDoom , which has largely supplanted GZDoom as the de-facto sourceport used by modders and developers. This year, UZDoom won a Cacoaward for its code. Indeed, it was the official Bluesky account for UZDoom that shared an image of GZDoom's freshly archived code repository, along with the comment \"R.I.P GZDoom.\" The archiving of the repository means that the code is read-only and can no longer be edited or receive contributions. R.I.P GZDoom 🙏 — @uzdoom.bsky.social ( @uzdoom.bsky.social.bsky.social ) 2026-12-13T14:15:40.032Z It's worth noting that, while the GitHub page now reads as \"archived by owner\", GitHub does not publicly list who owns a particular repository, only who contributes to it. It's also possible that the repository may be unarchived at some point in the future. Nonetheless, many within the Doom community have interpreted this as Oleckers finally calling time on GZDoom. The reaction from the community has been mixed. Some are holding it up as an example of how vibe-coding can destroy the reputation of software. Others are more reflective about GZDoom's impact over the years. \"GZDoom is officially dead,\" wrote Nexxtic , the lead developer of the excellent Doom-engine based FPS Selaco, on Bluesky. \"Whatever we think of how it was run, it still made Selaco possible. It let me start a studio. It gave us Hedon, Supplice, and so much more. I'm grateful for its existence, and it deserved a much better ending.\" I've reached out to Oleckers for comment on GZDoom's archiving and will update this article if I receive a response. UZDoom's functionality means that the Doom modding scene will be largely unaffected by GZDoom demise, but it is nonetheless the end of an era. 2026 games : All the upcoming games Best PC games : Our all-time favorites Free PC games : Freebie fest Best FPS games : Finest gunplay Best RPGs : Grand adventures Best co-op games : Better together",
-   "image": "https://cdn.mos.cms.futurecdn.net/hGepsyz5Aiffh5UJCnSbjN-1920-80.jpg",
-   "ts": 1797175085.364575,
-   "msg": 1599
-  },
   "2e131d76743a": {
    "url": "https://www.gamesradar.com/games/action-rpg/path-of-exile-2s-1-0-free-to-play-launch-reaches-almost-630-000-concurrent-players-on-steam-the-18th-highest-all-time-peak-of-any-game/",
    "source": "GamesRadar",
@@ -13028,7 +13021,37 @@
    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/palworld.jpg",
    "ts": 1797592699.1276946,
    "msg": 1950
+  },
+  "39f6c7ff84a2": {
+   "url": "https://www.gamesradar.com/games/action-rpg/grinding-gear-games-smashes-path-of-exile-2-hotfix-button-within-hours-of-players-discovering-hilariously-simple-invincibility-build/",
+   "source": "GamesRadar",
+   "title": "Path of Exile 2 devs smash hotfix button within hours of players finding hilariously simple invincibility build",
+   "summary": "Just one item was all it took",
+   "content": "<p>Anthony is an Irish entertainment and games journalist, now based in Glasgow. He previously served as Senior Anime Writer at Dexerto and News Editor at The Digital Fix, on top of providing work for Variety, IGN, Den of Geek, PC Gamer, and many more. Besides Studio Ghibli, horror movies, and The Muppets, he enjoys action-RPGs, heavy metal, and pro-wrestling. He interviewed Animal once, not that he won’t stop going on about it or anything.</p> Exploits are par for the course for games like Path of Exile 2, where character creation is so emphasized. The devs have just had to patch out a blinder, as someone figured out how to make their hero invincible by mixing one item and one skill. The concoction involves the Mercenary class. Within the skill tree, you can find Waters of Life, where you gain health back every time you use a mana potion. The Conquerors of Wraeclast league contains an MP recovery item named Cradle of Blood, that has - or had, rather - no cooldown. A free health bonus for recovering mana and a mana source that can be used repeatedly without waiting? You can probably see the formula here. This has been making its way around the community over the last day or so thanks to Reddit and the like, prompting a response from Grinding Gear Games. The latest hotfix is straight to the point , nerfing the item immediately. \"The Unique Flask Cradle of Blood now cannot be used more than once per second,\" read the patch notes. \"This will not be described on the Flask itself, the description will be updated when the next Restart patch occurs.\" This is, by definition, one of those break glass scenarios. Path of Exile 2 went 1.0 less than two weeks ago, creating a long list of changes and rebalances to make across the action-RPG involving all the new bosses, items, and locations. Immortality, or anything close to it, is the kind of game-breaking trick that needs to be stamped out swiftly and without hesitation. Thankfully, this doesn't appear to have caused too much hubbub. But you can bet some hilarious speedruns would've been clocked once it reached the wider playerbase. Expect more about this and the Cradle of Blood in the next proper patch, whenever that arrives. After 4 days, Path of Exile 2 martyr wins race to get a 1.0 character to level 100 and sacrifice them so everyone else in the RPG gets a free skill point: \"Legend behavior\"",
+   "image": "https://cdn.mos.cms.futurecdn.net/roqCkW6y6ZNKt2kL2dfpei-1920-80.jpg",
+   "ts": 1797595173.2752485,
+   "msg": 1951
+  },
+  "34dd8867fa4d": {
+   "url": "https://www.pcgamer.com/gaming-industry/rand-miller-creator-of-myst-is-retiring-from-cyan-worlds/",
+   "source": "PC Gamer",
+   "title": "Rand Miller, creator of Myst, is retiring from Cyan Worlds",
+   "summary": "Co-studio head Hannah Gamiel to become new CEO.",
+   "content": "<p>Rick has been fascinated by PC gaming since he was seven years old, when he used to sneak into his dad's home office for covert sessions of Doom. He grew up on a diet of similarly unsuitable games, with favourites including Quake, Thief, Half-Life and Deus Ex. Between 2013 and 2022, Rick was games editor of Custom PC magazine and associated website <a href=\"http://bit-tech.net/\" target=\"_blank\">bit-tech.net</a>. But he's always kept one foot in freelance games journalism, writing for publications like Edge, Eurogamer, the Guardian and, naturally, PC Gamer. While he'll play anything that can be controlled with a keyboard and mouse, he has a particular passion for first-person shooters and immersive sims.</p> Rand Miller, the creator of legendary first-person puzzlers Myst and Riven, is retiring from Cyan Worlds. Per Variety , Miller's final day at the studio will be January 1 next year, after which Hannah Gamiel will step into the role of company CEO. Gamiel is currently co-studio head of Cyan alongside newly appointed Chief Creative Officer Eric A. Anderson. Together, the pair have been running Cyan day-to-day since 2019. While Miller is retiring from his position, he told Variety that he's \"not going to go away\" completely. \"I've got like 5,000 books to sign for some Kickstarter, so I'll be doing that,\" he said wryly. On a more serious note, Miller assured fans that promoting Gamiel and Anderson was a deliberate move to maintain Cyan's values. \"I've seen a lot of companies that just hire somebody from the outside who doesn't know what's going on because they check some weird obscure box, and we didn't want to do that.\" Cyan Worlds was founded in 1987 as Cyan Productions by Rand, along with his brother Robyn. The studio released numerous games for younger children before striking it big with Myst. Released in 1993, Myst became the best-selling PC game ever, remaining for nine years until it was finally beaten by The Sims . Myst was followed by numerous sequels, most notably 1997's Riven, regarded by many as the apex of the series. (Image credit: Cyan Worlds) In more recent years, Cyan has designed glossy remakes of both Myst and Riven, as well as several new puzzle titles like 2016's Obduction and 2023's Firmament . While all these projects were received positively, they appear to have struggled commercially. In March last year, Cyan Worlds laid off half its staff as it weighed \"the future health of our studio against the month-to-month realities of game development in 2025.\" As Cyan approaches its 40 th anniversary, Miller says the studio is in a very different position compared to Myst's heyday. \"Believe me, this isn't a rich studio. We've joked over the years many times that we're in the employment business. We're not making a profit, but we didn't have to over those lean years. So finding people that weren't just a checked box, but that actually liked the games … that was, as far as I'm concerned, the most important thing.\" In taking Cyan forward, Anderson and Gamiel are focussed on Cyan's next project, a new game set in the Myst universe codenamed \"Mudfish\". Cyan was previously working on a different game codenamed \"Anglerfish\", but the studio couldn't convince publishers to back it, and as such it is now a \"dead project.\" Despite the choppy waters of the last few years, Anderson says he feels \"really good\" about Cyan's future, and would even like to see the company explore new ideas. For now, though, he says the focus is \"100% on Myst.\" 2027 games : All the upcoming games Best PC games : Our all-time favorites Free PC games : Freebie fest Best FPS games : Finest gunplay Best RPGs : Grand adventures Best co-op games : Better together",
+   "image": "https://cdn.mos.cms.futurecdn.net/huj3bmg98bbtawEbyaFioM-1920-80.jpg",
+   "ts": 1797595175.0649014,
+   "msg": 1952
+  },
+  "1773d132e2f0": {
+   "url": "https://www.gamesradar.com/games/strategy/heroes-of-might-and-magic-olden-eras-latest-update-adds-4-more-of-its-most-powerful-unit-type-classic-maps-new-cinematics-and-so-much-more/",
+   "source": "GamesRadar",
+   "title": "Heroes of Might and Magic: Olden Era adds dragons, classic maps, new cinematics, and so much more",
+   "summary": "Got me feeling like a Targaryen",
+   "content": "<p>Jasmine is a Senior Staff Writer at GamesRadar+. Raised in Hong Kong and having graduated with an English Literature degree from Queen Mary, University of London, she started her games journalism career as a freelancer with TheGamer and Tech Radar Gaming before joining GamesRadar+ full-time in 2023. (You might also have seen a few of her shorter reviews printed in SFX Magazine!)</p><p>As part of the Features team, her duties include attending game previews and key international conferences such as Gamescom and Digital Dragons in between regular interviews, opinion pieces, and the occasional news or guides stint. In her spare time, you'll likely find Jasmine thinking/talking about Resident Evil, purchasing another book she's unlikely to read, or complaining about the weather.</p> Heroes of Might and Magic: Olden Era is living up to its name, blending the familiar and the novelty as two classic maps, one new scenario, four new dragon types, and brand new artifacts land in the strategy-RPG. According to developer Unfrozen's official patch notes on Steam , the two returning maps are Beltway (last seen in Heroes of Might and Magic 2), Tale of Two Lands (from Heroes of Might and Magic 3), joined by a brand new scenario called Ghost of the Past that \"lifts the veil of mystery surrounding Schism just a little\". With Schism being one of the strangest new factions added in Olden Era, I can tell this is one for the lore-hounds, and old-school fans will rejoice in seeing some beloved maps revived from past games. I think I am most excited for the four brand new dragon types, though: the Fata Morgana, Temporal Dragon, Mystic Dragon, and Frost Dragon can be roaming the world of Jadame, ready to be challenged, defeated, and recruited. Each has unique abilities to add to your ranks; Much like its ghostly mirage namesame, Fata Morgana is \"a master of illusory magic, with poisonous breath\". The Temporal Dragon bends the fabric of time to \"unwind its wounds\" and \"delay damage\" dealt to it, and can even \"force the current round to end\". Finally, the Mystic and Frost dragons unleash elemental attacks, with the Mystic being an all-rounder \"storm, earth, fire, and ice\" wielder. Frost dragons sound a bit risky, according to developer Unfrozen's notes: \"driven by bloodlust, it falls into an endless rage, striking friend and foe alike.\" Ouch. I'm stoked to see Olden Era's most powerful unit type getting stronger by the day, each adding a devastating new toy to play with in the fastasy sandbox that is Heroes of Might and Magic. And if for some reason you aren't all about playing Khaleesi to hordes of fearsome dragons (explain yourself, please), the update adds 12 new Mythical Artifacts with \"increased rarity\" to the mix, \"including a brand new set: Divine Chosen One.\" I really should be used to Heroes of Might and Magic: Olden Era one-upping itself with each new update, but this latest one might be my favorite slew of changes so far. Now, if you'll excuse me, I'm off to create a dragon-only army to reclaim my throne as Queen of the Seven Kingdoms. \"There's no greater honor\": Heroes of Might and Magic: Olden Era lead on the strategy-RPG's community-led Early Access success",
+   "image": "https://cdn.mos.cms.futurecdn.net/9HF25eRhJN96KXgMf3KepP-1920-80.jpg",
+   "ts": 1797595176.8463736,
+   "msg": 1953
   }
  },
- "updated_at": "2026-12-18T11:22:14Z"
+ "updated_at": "2026-12-18T12:03:33Z"
 }
