@@ -2221,7 +2221,8 @@
   "bf11306b2a6e": 1797556779.6313052,
   "fb89138955b8": 1797559582.5207577,
   "000d21c98d3f": 1797567554.2790911,
-  "dff2e6259c49": 1797570366.4939332
+  "dff2e6259c49": 1797570366.4939332,
+  "770113a97d58": 1797575182.366675
  },
  "sent": [
   {
@@ -9972,19 +9973,18 @@
    "game": "Touhou Niku Danmaku",
    "event": "touhou niku danmaku fighting game announced for pc",
    "msg": 1937
+  },
+  {
+   "id": "770113a97d58",
+   "ts": 1797575182.7366707,
+   "source": "Gematsu",
+   "title": "Persona 3 Reload shipments and digital sales top four million",
+   "game": "Persona 3 Reload",
+   "event": "persona 3 reload sales surpass four million units",
+   "msg": 1938
   }
  ],
  "pending": {
-  "926a483b074d": {
-   "url": "https://insider-gaming.com/godlike-pubg-global-championship-interview/",
-   "source": "Insider Gaming",
-   "title": "GodLike PUBG Interview: “We will keep surprising you guys”",
-   "summary": "Insider Gaming spoke to GodLike about their journey at PGC and how it feels to now be the faces of Brazilian PUBG. The post GodLike PUBG Interview: “We will keep surprising you guys” appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1797157156.609294,
-   "msg": 1590
-  },
   "e47fd690a81e": {
    "url": "https://insider-gaming.com/virtus-pro-pubg-global-championship-2026/",
    "source": "Insider Gaming",
@@ -12974,7 +12974,17 @@
    "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Touhou-Niku-Danmaku-Ann_12-17-26.jpg",
    "ts": 1797559582.99616,
    "msg": 1937
+  },
+  "770113a97d58": {
+   "url": "https://www.gematsu.com/2026/12/persona-3-reload-shipments-and-digital-sales-top-four-million",
+   "source": "Gematsu",
+   "title": "Persona 3 Reload shipments and digital sales top four million",
+   "summary": "Total shipments and digital sales for Persona 3 Reload have surpassed four million units worldwide, …",
+   "content": "Total shipments and digital sales for Persona 3 Reload have surpassed four million units worldwide… Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/P3R-Sales_12-18-26.jpg",
+   "ts": 1797575182.7366776,
+   "msg": 1938
   }
  },
- "updated_at": "2026-12-18T05:49:01Z"
+ "updated_at": "2026-12-18T06:30:18Z"
 }
