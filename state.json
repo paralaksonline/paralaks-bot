@@ -2235,7 +2235,14 @@
   "34dd8867fa4d": 1797595174.475479,
   "1773d132e2f0": 1797595176.265037,
   "caa88ecc0b20": 1797595178.0464988,
-  "481a252b2617": 1797595178.046586
+  "481a252b2617": 1797595178.046586,
+  "65f04349ccdb": 1797597407.8568835,
+  "baef9e6420c2": 1797597487.3377535,
+  "70d63e396842": 1797597487.3377848,
+  "64794fdd07d9": 1797597487.3377898,
+  "50c0670cd7e5": 1797597487.3377988,
+  "323255d58db6": 1797597488.941386,
+  "4ed0355d3f29": 1797597488.9414587
  },
  "sent": [
   {
@@ -10049,29 +10056,27 @@
    "game": "Heroes of Might and Magic: Olden Era",
    "event": "heroes of might and magic olden era new features detailed",
    "msg": 1953
+  },
+  {
+   "id": "50c0670cd7e5",
+   "ts": 1797597487.741284,
+   "source": "GamesRadar",
+   "title": "Konami shuts online store down as it investigates security breach potentially leaking PC games",
+   "game": "",
+   "event": "konami shuts online store security breach",
+   "msg": 1954
+  },
+  {
+   "id": "4ed0355d3f29",
+   "ts": 1797597489.4305208,
+   "source": "Polygon",
+   "title": "Crusader Kings Studio Reportedly Makes AI Use Mandatory for Employees",
+   "game": "",
+   "event": "paradox interactive mandatory ai use report",
+   "msg": 1955
   }
  ],
  "pending": {
-  "2e131d76743a": {
-   "url": "https://www.gamesradar.com/games/action-rpg/path-of-exile-2s-1-0-free-to-play-launch-reaches-almost-630-000-concurrent-players-on-steam-the-18th-highest-all-time-peak-of-any-game/",
-   "source": "GamesRadar",
-   "title": "Path of Exile 2's 1.0 free to play launch reaches almost 630,000 concurrent players on Steam",
-   "summary": "Just shy of Marvel Rivals' record",
-   "content": "<p>Kaan freelances for various websites including Rock Paper Shotgun, Eurogamer, and this one, Gamesradar. He particularly enjoys writing about spooky indies, throwback RPGs, and anything that's vaguely silly. Also has an English Literature and Film Studies degree that he'll soon forget.</p> Path of Exile 2 's early access tenure came to an end this past week, ushering in a free-to-play model and wrapping up the game's story with two new acts. That one-two punch sent Grinding Gears' ARPG soaring past the Steam peaks of several high-profile games, including Hollow Knight Silksong and Apex Legends. Just yesterday, Path of Exile 2 smashed its own previous peak and reached nearly 630,000 Steam players at the same time - that's without counting players across PS5 and Xbox Series X/S, mind you. (Thanks, SteamDB .) The Diablo-like's old concurrent record tapped out at around 580,000, back when it first came out in early access almost two years ago. Huge numbers across the board. If that's not impressive enough, Path of Exile 2's new peak is also the 18th highest for any game in Steam's entire history - it managed to court more concurrent players than Apex Legends, Hollow Knight Silksong, Slay the Spire 2, Fallout 4, Arc Raiders, and Terraria. It still lags slightly behind fellow free-to-play hit Marvel Rivals, though. And for context, PUBG still holds the all-time record with 3.2 million players logged on at the same time, which seems pretty untouchable right now. Path of Exile 2's 1.0 launch came with a novella's worth of changes . Really. The patch notes were over 35,000 words long, detailing the 24 new areas to explore, 18 new bosses to beat, over 20 Champion encounters and more than 120 fresh items in the game. And alongside the console launch, Path of Exile 2 also received a very welcome couch co-op mode. \"Blizzard, I'm looking at you\" - Path of Exile 2 boss calls out AAA studios' lackluster game announcements, implores devs to stop trying to have a \"'one more thing' moment\"",
-   "image": "https://cdn.mos.cms.futurecdn.net/v9sMmG7w9nkb9jvfKRHoCi-1920-80.jpg",
-   "ts": 1797175098.4720254,
-   "msg": 1600
-  },
-  "d7f27ab323ff": {
-   "url": "https://www.pcgamer.com/games/rts/dawn-of-war-4-has-made-me-embrace-evil-immortal-machines/",
-   "source": "PC Gamer",
-   "title": "Dawn of War 4 has made me embrace evil, immortal machines",
-   "summary": "These cold, uncaring automatons have wormed their way into my heart.",
-   "content": "null Play This Right Now Welcome to Play This Right Now, the site version of our weekly newsletter in which we celebrate a new game, update, or DLC that we think is well worth checking out. You can subscribe to the newsletter at the link if you want to get our thoughts about a new videogame happening direct to your inbox every Thursday. Warhammer 40,000: Dawn of War 4 is the best RTS I have played in the last 15 years—and I've played a lot of them. This is the RTS I've been waiting for: one that offers up a banquet of singleplayer campaigns (four of them!) with one of the strongest asymmetric faction lineups I've ever seen. At launch, Dawn of War 4 is more generous and full featured than most games get after a bunch of expansions and DLC. And while the singleplayer portion is its standout feature, developer King Art hasn't half-arsed the multiplayer. It's dense . And! We've also got a sequel to the excellent Last Stand mode from DoW2, which feels less like a cherry on top and more like a cake being stuck on another cake. So I'm smitten, if my 93% review hadn't already made it incredibly obvious. But I've gushed plenty about the game, so right now I want to focus specifically on the cold, calculating faction of evil machines that stole my heart: the necrons. Going into Dawn of War 4, I was eager to get stuck into the Adeptus Mechanicus, since this is the first time they've appeared in the series, and I'm always down for mucking around with Space Marines, but King Art has made me a necron boy, through and through. (Image credit: Deep Silver) Dawn of War 4's necron army perfectly captures the character of these horrible machines, and even when their mechanics differ from the tabletop game, they reinforce what makes them so damn cool. Take their complete lack of interest in cover, for example. In the tabletop game, necron armies can take advantage of cover like everyone else, but in Dawn of War 4 they have absolutely no use for cover—they can't build it and they can't use it. But this makes sense for a couple of reasons. It's very in keeping with the whole necron vibe, for one. These are indefatigable machines attempting to reignite their ancient empire. For an unstoppable force of corrupt souls encased in living metal, what use is cover? And ignoring this mechanic meant King Art was able to go all-in when it came to designing their reanimation protocols. In the tabletop game, necron units can recover wounds and even bring back destroyed models on a successful roll. In Dawn of War 4, there are no rolls, and necron units are constantly regenerating health and lost troops. Every faction can heal and reinforce their units, but it costs resources. Necrons do it for free. And they can heal more effectively when in their dominion, which is expanded by plonking down more buildings—again tying into that expansionist theme. (Image credit: Deep Silver) Great strategy game factions need some points of friction, and for the necrons this comes in the form of their less-than-ideal mobility. The backbone of your army, the Necron Warriors, are agonisingly slow. And they aren't alone. This is not a nimble faction. But like Michael Myers in Halloween, they don't need to run to successfully hunt their prey. Necrons love fucking with space and time, resulting in the faction mastering teleportation technology. Some units can teleport independently, as can some structures; teleporting turrets, for instance, is a great way to maintain map control or shore up gaps in your base defenses. Even better: one of the necron stratagems lets you teleport whole armies anywhere on the map, as long as it's not behind the fog of war. This is huge. Send a single unit into an enemy base as a scout and you can summon your whole army—no more long, drawn out sieges. Naturally this is just as handy if your own base is attacked and your main host is on the other side of the map. And while most necron units are incredibly slow, there are some, like the Canoptek Scarabs and t",
-   "image": "https://cdn.mos.cms.futurecdn.net/9ZdJLJHqcnovjeEtN5r7hJ-1920-80.jpg",
-   "ts": 1797175101.2567751,
-   "msg": 1601
-  },
   "7ae2bde081d2": {
    "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6s-earnest-love-story-is-actually-very-grand-theft-auto-rockstar-boss-says-because-its-a-rebellious-act-in-a-world-so-polarized-and-so-angry/",
    "source": "GamesRadar",
@@ -13051,7 +13056,27 @@
    "image": "https://cdn.mos.cms.futurecdn.net/9HF25eRhJN96KXgMf3KepP-1920-80.jpg",
    "ts": 1797595176.8463736,
    "msg": 1953
+  },
+  "50c0670cd7e5": {
+   "url": "https://www.gamesradar.com/games/konami-shuts-online-store-down-as-the-metal-gear-and-silent-hill-maker-investigates-security-breach-potentially-leaking-pc-games-and-over-2-million-accounts-in-japan/",
+   "source": "GamesRadar",
+   "title": "Konami shuts online store down as it investigates security breach potentially leaking PC games",
+   "summary": "The third-party responsible remains unknown",
+   "content": "<p><br></p> Konami – the company behind video game franchises like Castlevania, Metal Gear, and Silent Hill – says its online store in Japan has suffered a massive security breach. A breach so big, in fact, that millions of accounts are apparently now in jeopardy. Konami announces as much over on its official website (as translated by Automaton ), revealing that the security breach has come from an unknown third party. More notably, though, it's likely resulted in users' personal information leaking – users who registered any time between July 2003 and December 16 of this year, as per the company. We're talking about a good 2.24 million accounts, or so, Konami estimates, with potential data leaks that could include addresses, emails, names, birth dates, phone numbers, purchase histories, and usernames. Surprisingly, however, credit card information and passwords aren't on the table (thankfully, considering everything that is leaking). Digital purchases are, though – Konami notes a good six million transactions are involved, in fact. According to the company, some digital codes for PC games and DLC may be part of the leak, including codes for content that its store has already sold to users. As a result, Konami has shut down its online store and will keep it under maintenance while it investigates. For now, it warns folks to remain vigilant and not share any personal information in emails or phone calls should people be attempting to impersonate Konami. This isn't the first security debacle we've seen this year, sadly. Capcom confirmed a breach of 11.7 million ID accounts in October, promising stronger defenses in the future. In November, D&D Beyond – the official Dungeons & Dragons online toolset – was hit with a major malware attack , too. There are also the Crunchyroll data breach claims from earlier on in 2026. Konami's seems Japan-specific, though. Here's hoping the company manages to sort things out behind the scenes and users are able to keep their information safe – as well as their purchases. Devil May Cry creator Hideki Kamiya wants to make a Castlevania game, urges Konami to reach out: \"We can make something truly insane\"",
+   "image": "https://cdn.mos.cms.futurecdn.net/n77vkrofRKhpHuApDBWaSX-1920-80.jpg",
+   "ts": 1797597487.741288,
+   "msg": 1954
+  },
+  "4ed0355d3f29": {
+   "url": "https://www.polygon.com/paradox-interactive-ai-use-mandatory/",
+   "source": "Polygon",
+   "title": "Crusader Kings Studio Reportedly Makes AI Use Mandatory for Employees",
+   "summary": "According to an insider report, Paradox Interactive no longer accepts opting out of AI for its employees.",
+   "content": "Silk and Silver , the latest expansion pack for Paradox Interactive's grand strategy game, Crusader Kings 3 , launched on Nov. 17. Fans quickly realized that much of its text was AI-generated, sparking controversy . Game director Alexander Oltner issued a statement confirming this and revealing Paradox used AI to support \"its developers in a wide range of their work, from engine code and automated tests to tracking down bugs, resolving OOS issues, and cutting time spent on basic organizational tasks.\"",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/crusader-kings-3-1.jpg",
+   "ts": 1797597489.4305246,
+   "msg": 1955
   }
  },
- "updated_at": "2026-12-18T12:03:33Z"
+ "updated_at": "2026-12-18T12:42:05Z"
 }
