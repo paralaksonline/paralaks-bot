@@ -1,11 +1,6 @@
 {
  "telegram_offset": 990434172,
  "seen": {
-  "74736edd5302": 1796417412.7744625,
-  "c69015997309": 1796417412.7744625,
-  "f574860cb367": 1796417443.3530486,
-  "3fc28949225e": 1796417444.9938314,
-  "b2101e46bc33": 1796417446.5948465,
   "05d68cb3b757": 1796420312.51749,
   "cc233ffb0d26": 1796420312.51749,
   "a0455ea7390e": 1796420320.5629063,
@@ -2284,24 +2279,6 @@
   "0108dfe20c0c": 1797625069.827749
  },
  "sent": [
-  {
-   "id": "f574860cb367",
-   "ts": 1796417443.7937067,
-   "source": "Polygon",
-   "title": "GTA 6's Locked Casinos Are Frustrating Fans, but There's a Simple Explanation",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 locked casinos explained",
-   "msg": 1037
-  },
-  {
-   "id": "3fc28949225e",
-   "ts": 1796417445.3947253,
-   "source": "Eurogamer",
-   "title": "Crusader Kings 3 game director admits he used AI to help write new scenes that \"did not meet our quality standards\"",
-   "game": "Crusader Kings III",
-   "event": "crusader kings 3 ai text controversy",
-   "msg": 1038
-  },
   {
    "id": "a0455ea7390e",
    "ts": 1796420321.0737264,
@@ -13072,5 +13049,5 @@
    "msg": 1982
   }
  },
- "updated_at": "2026-12-18T20:21:44Z"
+ "updated_at": "2026-12-18T20:55:41Z"
 }
