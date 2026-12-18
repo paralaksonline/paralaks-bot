@@ -1,9 +1,6 @@
 {
  "telegram_offset": 990434172,
  "seen": {
-  "05d68cb3b757": 1796420312.51749,
-  "cc233ffb0d26": 1796420312.51749,
-  "a0455ea7390e": 1796420320.5629063,
   "7ceb33553099": 1796423645.9949934,
   "1eb95551435f": 1796423657.1037729,
   "2d67d40e84fb": 1796423658.6234412,
@@ -2282,18 +2279,10 @@
   "4f0228a2067b": 1797629304.8723302,
   "052f25ee4cfc": 1797629304.8723652,
   "6a518c07d2b0": 1797629304.8723702,
-  "90da5dd336af": 1797629304.8723745
+  "90da5dd336af": 1797629304.8723745,
+  "7889bc0eb2da": 1797631382.8434508
  },
  "sent": [
-  {
-   "id": "a0455ea7390e",
-   "ts": 1796420321.0737264,
-   "source": "Polygon",
-   "title": "Audacity stock mission location and best time to sell in GTA 6",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 audacity stock mission guide",
-   "msg": 1039
-  },
   {
    "id": "1eb95551435f",
    "ts": 1796423657.4233227,
@@ -10060,19 +10049,18 @@
    "game": "Grand Theft Auto VI",
    "event": "hacker turns gta 6 in game console into ps2 emulator",
    "msg": 1983
+  },
+  {
+   "id": "7889bc0eb2da",
+   "ts": 1797631383.4430048,
+   "source": "Insider Gaming",
+   "title": "Valve Won’t Accept Demo Events Post-Next Fest Cancellation",
+   "game": "Steam",
+   "event": "valve wont accept demo events post next fest cancellation",
+   "msg": 1984
   }
  ],
  "pending": {
-  "d44728346773": {
-   "url": "https://www.pcgamer.com/games/sim/thiefs-light-touch-steampunk-works-because-it-makes-industrialization-and-technology-seem-threatening-its-an-invasion-from-the-future/",
-   "source": "PC Gamer",
-   "title": "Thief's light-touch steampunk works because it makes industrialization and technology seem threatening: 'It's an invasion from the future'",
-   "summary": "\"The technology part became the noose that's tightening,\" as Daniel Thron said.",
-   "content": "<p>Jody's first computer was a Commodore 64, so he remembers having to use a code wheel to play Pool of Radiance. A former music journalist who interviewed everyone from Giorgio Moroder to Trent Reznor, Jody also co-hosted Australia's first radio show about videogames, <a href=\"https://zedgamesau.net/tag/jody-macgregor\" target=\"_blank\">Zed Games</a>. He's written for <a href=\"https://www.rockpapershotgun.com/authors/jody-macgregor\" target=\"_blank\">Rock Paper Shotgun</a>, The Big Issue, <a href=\"https://www.gamesradar.com/author/jody-macgregor/\" target=\"_blank\">GamesRadar</a>, <a href=\"http://www.zam.com/author/jody-macgregor\" target=\"_blank\">Zam</a>, <a href=\"https://web.archive.org/web/20170606042647/http://www.glixel.com/contributor/jody-macgregor\" target=\"_blank\">Glixel</a>, <a href=\"https://fiveoutoftenmagazine.com/downloads/issue-16-identity/\" target=\"_blank\">Five Out of Ten Magazine</a>, and <a href=\"https://web.archive.org/web/20171009125722/https://www.playboy.com/authors/jody-macgregor\" target=\"_blank\">Playboy.com</a>, whose cheques with the bunny logo made for fun conversations at the bank. Jody's first article for PC Gamer was about the <a href=\"https://www.pcgamer.com/the-audio-of-alien-isolation/\">audio of Alien Isolation</a>, published in 2015, and since then he's written about <a href=\"https://www.pcgamer.com/why-silent-hill-belongs-on-pc/\">why Silent Hill belongs on PC</a>, <a href=\"https://www.pcgamer.com/10-years-on-recettear-an-item-shops-tale-is-still-the-best-fantasy-shopkeeper-tycoon-game/\">why Recettear: An Item Shop's Tale is the best fantasy shopkeeper tycoon game</a>, and <a href=\"https://www.pcgamer.com/there-is-so-so-much-weird-shit-in-lost-ark/\">how weird Lost Ark can get</a>. Jody edited PC Gamer Indie from 2017 to 2018, and he eventually lived up to his promise to play every Warhammer videogame.</p> The Thief games get called steampunk, though they lack some of the genre's hallmarks. I don't just mean because Garrett doesn't wear goggles and a top hat with cogs glued on, or fly around in a zeppelin. There's none of the Victoriana, no analogues of the British Empire. Instead it's closer to noir than a gaslamp London. The steampunk elements of Thief are just one ingredient in the gumbo, alongside noir, horror, and fantasy. Speaking to Locke Vincent for an episode of Nightdive's Deep Dive series, Daniel Thron—artist and cutscene director on the original Thief, as well as a voice actor who played everything from The Eye to apebeasts—talked about what makes Thief feel coherent rather than \"a crazy quilt of all these different ideas.\" Thron gave lead artist Mark Lizotte \"all the credit\" for making sure steampunk didn't overwhelm the other parts of Thief. \"I love steampunk,\" Thron said, \"but it's very, very difficult. You have to have a really light touch with that, like a little goes a long, long way. And for me it can overstate itself and it becomes more novelty than story.\" \"Look how tall our top hats are!\" as interviewer Vincent put it. Thron agreed, going on to explain how Thief's prophesied Metal Age isn't something you're supposed to look forward to. \"That stuff is totally fun, but for the kind of storytelling Thief wanted to be doing it's a delicate thing to pull off, and I think that Mark had such a mastery over how much was too much and just putting in enough that it seemed a natural part of the world. Then as we grew that together we developed—especially into Thief 2 and beyond—we landed on a sensibility that the best way to have things like steampunk work isn't, 'Let's take a modern thing and make it a radio but it's made of pipes,' this kind of thing, but rather it's more like in the Industrial Revolution. When you see all those old photos, technology feels like an encumbrance on the people there. It's not fun. It's an invasion from the future. This is what's coming and it's going to eat you alive, and it will crawl into everything.\" Early on in Thief you find flashbang grenades and explosi",
-   "image": "https://cdn.mos.cms.futurecdn.net/43ATXJSV5JVwRRBRSQBBYN-1920-80.jpg",
-   "ts": 1797216204.0096548,
-   "msg": 1630
-  },
   "3f6c60523a72": {
    "url": "https://www.ign.com/articles/microsoft-issues-statement-after-ai-moderation-incorrectly-banned-xbox-users-for-unlocking-profanity-riddled-gta-6-achievement",
    "source": "IGN",
@@ -13062,7 +13050,17 @@
    "image": "https://cdn.mos.cms.futurecdn.net/4h7yFHUnFmZ9dYBmpQEMyP-1920-80.jpg",
    "ts": 1797629305.4276202,
    "msg": 1983
+  },
+  "7889bc0eb2da": {
+   "url": "https://insider-gaming.com/valve-not-accepting-steam-demo-events/",
+   "source": "Insider Gaming",
+   "title": "Valve Won’t Accept Demo Events Post-Next Fest Cancellation",
+   "summary": "In the wake of the Steam Next Fest cancellation, Valve has shared more news. Third-party demo events won't be accepted. The post Valve Won’t Accept Demo Events Post-Next Fest Cancellation appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1797631383.4430094,
+   "msg": 1984
   }
  },
- "updated_at": "2026-12-18T21:32:23Z"
+ "updated_at": "2026-12-18T22:06:59Z"
 }
