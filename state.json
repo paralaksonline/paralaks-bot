@@ -1,14 +1,6 @@
 {
  "telegram_offset": 990434172,
  "seen": {
-  "7ceb33553099": 1796423645.9949934,
-  "1eb95551435f": 1796423657.1037729,
-  "2d67d40e84fb": 1796423658.6234412,
-  "394f9f320f30": 1796423660.1505687,
-  "a401c828e46a": 1796423660.15064,
-  "d4d725dd83a6": 1796423661.6813767,
-  "83490d57e215": 1796423661.6814444,
-  "c4d9ccce804a": 1796423661.6814547,
   "d0c54e4f3248": 1796427123.3592937,
   "0af266ac6814": 1796427127.4975402,
   "7954e842decb": 1796436331.4437037,
@@ -2284,45 +2276,11 @@
   "ac20472dbf43": 1797632930.4380221,
   "b016d7a9db57": 1797632930.438058,
   "d21163ba593f": 1797632930.4380698,
-  "8a71763c4a82": 1797632930.438078
+  "8a71763c4a82": 1797632930.438078,
+  "46bdba8573a2": 1797634928.831933,
+  "8c2dce53c7a9": 1797634928.831962
  },
  "sent": [
-  {
-   "id": "1eb95551435f",
-   "ts": 1796423657.4233227,
-   "source": "IGN",
-   "title": "Fortnite Confirms Extended Treasure Hours After Fans Campaign for the Pirate Token at Season's End",
-   "game": "Fortnite",
-   "event": "fortnite extended treasure hours announced",
-   "msg": 1046
-  },
-  {
-   "id": "2d67d40e84fb",
-   "ts": 1796423658.9504466,
-   "source": "IGN",
-   "title": "Arkham Horror: The Card Game Is Coming to PC and Mac in 2027",
-   "game": "Arkham Horror: The Card Game",
-   "event": "arkham horror the card game announced for pc",
-   "msg": 1047
-  },
-  {
-   "id": "a401c828e46a",
-   "ts": 1796423660.4812558,
-   "source": "IGN",
-   "title": "Carly Rae Jepsen Plays GTA 6 in New Video Featuring One of the Game's Best Missions",
-   "game": "Grand Theft Auto VI",
-   "event": "carly rae jepsen plays gta 6 mission",
-   "msg": 1048
-  },
-  {
-   "id": "c4d9ccce804a",
-   "ts": 1796423662.0175705,
-   "source": "Polygon",
-   "title": "The Rise of Cozy Driving",
-   "game": "",
-   "event": "cozy driving games genre analysis",
-   "msg": 1049
-  },
   {
    "id": "0af266ac6814",
    "ts": 1796427128.0427594,
@@ -10062,19 +10020,18 @@
    "game": "Steam",
    "event": "valve wont accept demo events post next fest cancellation",
    "msg": 1984
+  },
+  {
+   "id": "8c2dce53c7a9",
+   "ts": 1797634929.5205574,
+   "source": "Insider Gaming",
+   "title": "Steam Goes Down Globally as Winter Sale Kicks Off",
+   "game": "Steam",
+   "event": "steam goes down globally as winter sale kicks off",
+   "msg": 1985
   }
  ],
  "pending": {
-  "3f6c60523a72": {
-   "url": "https://www.ign.com/articles/microsoft-issues-statement-after-ai-moderation-incorrectly-banned-xbox-users-for-unlocking-profanity-riddled-gta-6-achievement",
-   "source": "IGN",
-   "title": "Microsoft Issues Statement After AI Moderation Incorrectly Banned Xbox Users for Unlocking Profanity-Riddled GTA 6 Achievement",
-   "summary": "Microsoft has admitted its AI moderation tools incorrectly banned Xbox users for unlocking a profanity-riddled GTA 6 achievement after trolls hunted public profiles to report.",
-   "content": "Microsoft has admitted its AI moderation tools incorrectly banned Xbox users for unlocking a profanity-riddled GTA 6 achievement after trolls hunted public profiles to report. Xbox players of Rockstar’s game found themselves inexplicably banned after unlocking the “T**s Ass Drug Money” achievement , which is awarded for completing all Chapter 2 main missions. It turns out that this achievement was being automatically shared online when, by default, it created a public activity feed item on the Xbox network. Seeing the achievement title, some players — or trolls — reacted by reporting player accounts. Microsoft’s AI moderation tools, seemingly incapable of telling the difference between a genuine report of profanity and a simple achievement unlock, automatically issued bans. As you’d expect, this sparked a vociferous backlash online, and a race to lock down profiles in a bid to avoid an automatic ban from the AI moderation tools. \"Anyone can go on your profile and report it resulting in a 2-day suspension,\" one affected Xbox user said in a post on reddit with 8,900 upvotes. \"Once reported, it seems Xbox are using an automated system which detects the words and instantly suspends you for two days. Because It’s a 2-day suspension there is no ability to appeal it either and it counts as a strike on your account (multiple strikes = perm ban). I would highly recommend deleting this achievement from your activity feed. \"From a user perspective this is ridiculous that I’m getting a 2-day suspension because I completed a mission on a game. For context: This foolishness is on Instagram with many doing it and I’ve just fallen victim to it… Thought I’d save you all the time as I spent over an hour trying to find out why I’ve been suspended.\" It seems trolls picked up on the issue and had their fun with it, seeking out public Xbox profiles that had automatically shared the GTA 6 achievement and reporting it. One person even admitted to doing this to their brother's account just to \"see if it works.\" Now, Microsoft has held its hands up, and in a statement published on social media promised to lift all the bans it dished out for this reason. Here’s the statement in full: Some XBOX accounts were incorrectly suspended by our systems after achievements containing profanity were automatically shared online and reported by other players. We've since issued a fix and began removing any suspensions that were given for this reason. The issue raises further questions about the reliability of AI tools for things like moderation, and that lack of humans involved in the process as video game companies — indeed pretty much all companies that require online moderation of some kind — attempt to cut costs through AI-powered automation. \"Automatic AI banning systems need to be outlawed, it's not just gaming but this shit is causing people to be banned everywhere for stupid reasons,\" one angry Xbox user said . \"So they allow the achievement on their platform then ban anyone for getting it. Hilariously dumb,\" another added . It’s also put the Xbox activity feed under the microscope, with some players calling on Microsoft to ditch it entirely due to a perceived lack of use and the threat of automatic bans for uploading clips, screenshots, and now unlocking achievements from video games. The situation with GTA 6 has rekindled memories of trouble some Baldur's Gate 3 players got into for sharing screenshots and clips of its sex scenes through the Xbox activity feed. \"I found a glitch where Jason was showering, Lucia walked in and started talking to him, and Jason clothes reappeared while he continued to shower,\" another banned Xbox player said . \"I captured the video to show my friends and it automatically uploaded to the Xbox network. 10 minutes later my account was suspended two days for uploading graphic content (Jason’s ass lol).\" We’ve got the Official Grand Theft Auto 6 guide here on IGN, complete with comprehensive walkthroughs for every chapter and missi",
-   "image": "https://assets-prd.ignimgs.com/2023/12/07/gta6-trailer-4k-00-00-38-29-still001-1701962524689.png",
-   "ts": 1797239801.0319633,
-   "msg": 1639
-  },
   "d06f027d2cec": {
    "url": "https://www.eurogamer.net/escape-from-tarkov-servers-down-indefinitely",
    "source": "Eurogamer",
@@ -13064,7 +13021,17 @@
    "image": null,
    "ts": 1797631383.4430094,
    "msg": 1984
+  },
+  "8c2dce53c7a9": {
+   "url": "https://insider-gaming.com/steam-down-globally-winter-sale-starts/",
+   "source": "Insider Gaming",
+   "title": "Steam Goes Down Globally as Winter Sale Kicks Off",
+   "summary": "Steam has dropped offline globally, impacting potentially millions of users as the platform's huge winter sale starts. The post Steam Goes Down Globally as Winter Sale Kicks Off appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1797634929.5205612,
+   "msg": 1985
   }
  },
- "updated_at": "2026-12-18T22:32:45Z"
+ "updated_at": "2026-12-18T23:06:06Z"
 }
