@@ -1,18 +1,6 @@
 {
  "telegram_offset": 990434172,
  "seen": {
-  "c16d60f74a9a": 1796399855.0873845,
-  "cf9cfb13d4d5": 1796399855.0873845,
-  "738b264c1a4f": 1796399865.7856762,
-  "6a72d1261c58": 1796399867.4864252,
-  "f48dfb7f14bb": 1796399870.3405516,
-  "ade9ae3a1579": 1796399872.1291106,
-  "780cef68ae6f": 1796399873.856009,
-  "752b05fa5a17": 1796399873.8560746,
-  "4d4e8c9f212e": 1796399873.8560858,
-  "e8bd452ce129": 1796399873.8560953,
-  "6d6d1bc1a2a9": 1796399883.2041066,
-  "e072ee41250c": 1796399884.9407945,
   "95acc046ffce": 1796403265.6120272,
   "86aa075e1c57": 1796403265.6120586,
   "5957cd326a5e": 1796403267.2977104,
@@ -2265,63 +2253,19 @@
   "e907ab6796b1": 1797608619.424757,
   "57a4e7c160f4": 1797608621.300191,
   "94e6da76c3cb": 1797608621.300305,
-  "1f69f285e325": 1797609033.8451717
+  "1f69f285e325": 1797609033.8451717,
+  "a2873aab7bae": 1797610891.3259778,
+  "c3e04e1b6ab2": 1797610891.3259778,
+  "b20b38ea8811": 1797610891.3259778,
+  "6b360c0052c2": 1797610981.4720962,
+  "49781981e163": 1797610983.2008429,
+  "49fd1914293e": 1797610984.9597685,
+  "bbf0a33fafeb": 1797610984.9598339,
+  "91f125d7982c": 1797610984.959876,
+  "7308b82b682a": 1797610984.9598901,
+  "dca20e199088": 1797610986.9131792
  },
  "sent": [
-  {
-   "id": "738b264c1a4f",
-   "ts": 1796399866.2863317,
-   "source": "IGN",
-   "title": "'This Is the New Benchmark for All of Us' — Video Game Developers Explain Why GTA 6 Is So Special",
-   "game": "Grand Theft Auto VI",
-   "event": "developers praise gta 6 technological achievements",
-   "msg": 1018
-  },
-  {
-   "id": "6a72d1261c58",
-   "ts": 1796399869.1404383,
-   "source": "IGN",
-   "title": "Rockstar's Rob Nelson on How GTA 6 Makes Money Matter More Than GTA 5 And Red Dead Redemption 2 Ever Did",
-   "game": "Grand Theft Auto VI",
-   "event": "rockstar explains gta 6 in game economy design",
-   "msg": 1019
-  },
-  {
-   "id": "f48dfb7f14bb",
-   "ts": 1796399870.9289806,
-   "source": "IGN",
-   "title": "Path of Exile 2: First Impressions of the Big 1.0 Release",
-   "game": "Path of Exile 2",
-   "event": "path of exile 2 version 10 hands on impressions",
-   "msg": 1020
-  },
-  {
-   "id": "ade9ae3a1579",
-   "ts": 1796399872.6558766,
-   "source": "Polygon",
-   "title": "One of Gaming's Best Trilogies Officially Ends Next Year",
-   "game": "The Talos Principle 3",
-   "event": "the talos principle 3 announced for spring launch",
-   "msg": 1021
-  },
-  {
-   "id": "6d6d1bc1a2a9",
-   "ts": 1796399883.7406738,
-   "source": "Eurogamer",
-   "title": "PUBG creator Brendan Greene's studio PlayerUnknown Productions has filed for bankruptcy",
-   "game": "",
-   "event": "playerunknown productions files for bankruptcy",
-   "msg": 1022
-  },
-  {
-   "id": "e072ee41250c",
-   "ts": 1796399885.5529232,
-   "source": "Polygon",
-   "title": "All active Petit Planet codes list",
-   "game": "Petit Planet",
-   "event": "petit planet active promo redeem codes",
-   "msg": 1023
-  },
   {
    "id": "86aa075e1c57",
    "ts": 1796403266.0975506,
@@ -10061,49 +10005,45 @@
    "game": "Lies of P",
    "event": "lies of p sequel title leaked revealing setting",
    "msg": 1964
+  },
+  {
+   "id": "6b360c0052c2",
+   "ts": 1797610982.0007138,
+   "source": "IGN",
+   "title": "Judas Director Ken Levine on AI in Game Development: 'It Has No F*cking Idea What Fun Is'",
+   "game": "Judas",
+   "event": "ken levine criticizes ai in game development",
+   "msg": 1965
+  },
+  {
+   "id": "49781981e163",
+   "ts": 1797610983.7596304,
+   "source": "GamesRadar",
+   "title": "OG Halo dev says new devs do \"not seem to want help from those who know the heart and soul of Halo\"",
+   "game": "Halo",
+   "event": "former halo dev criticizes new halo developers",
+   "msg": 1966
+  },
+  {
+   "id": "7308b82b682a",
+   "ts": 1797610985.713071,
+   "source": "Eurogamer",
+   "title": "After flying high this year, the first four missions of Ace Combat 8 are free to play in a new demo",
+   "game": "Ace Combat 8",
+   "event": "ace combat 8 gets free demo with four missions",
+   "msg": 1967
+  },
+  {
+   "id": "dca20e199088",
+   "ts": 1797610988.708318,
+   "source": "PC Gamer",
+   "title": "Queen's Domain, 2026's best metroidvania, has sold half a million copies",
+   "game": "Queen's Domain",
+   "event": "queens domain reaches half a million sales",
+   "msg": 1968
   }
  ],
  "pending": {
-  "5a8665546ad1": {
-   "url": "https://insider-gaming.com/simpsons-hit-and-run-gameplay-reveal-april-19-2027/",
-   "source": "Insider Gaming",
-   "title": "Simpsons: Hit & Run Gameplay Reveal Set for April 19, 2027",
-   "summary": "Activision will reveal The Simpsons: Hit & Run remaster gameplay on World Simpsons Day, April 19, 2027, ahead of its Summer 2027 launch. The post Simpsons: Hit & Run Gameplay Reveal Set for April 19, 2027 appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1797186626.299313,
-   "msg": 1611
-  },
-  "0160e9102a80": {
-   "url": "https://www.gamesradar.com/games/action/pragmata-was-so-bad-in-early-play-tests-that-capcoms-own-qa-team-said-give-back-the-development-time-you-used/",
-   "source": "GamesRadar",
-   "title": "Pragmata was so bad early that Capcom's own QA team said, \"Give back the development time you used\"",
-   "summary": "\"When you get comments like that, the only path is to rise up to them\"",
-   "content": "null Our Pragmata review was glowing, the game placed highly on our best games of 2026 list, and it generally ended up being a critical and commercial hit for Capcom. That said, this game also faced serious struggles in development, and I'm not just talking about its production consuming six years. In an interview with GamesRadar+ , producer Naoto Oyama explains (via interpreter) that early play tests for Pragmata yielded brutal feedback, including from Capcom's own QA team. \"There was a lot of feedback about small details about the game, but in the very early play tests, the major feedback was that the game just wasn't fun,\" Oyama recalls, now able to laugh about the situation. \"Actually, this is something that was said at other places as well. But even Capcom's own internal QA department, their feedback on some early versions of the game was that it just wasn't fun at all and they wanted that development time back. They're like, 'Give back the development time you used.'\" Pragmata's central hacking mechanic, which sees players weaken robotic enemies by navigating and manipulating visualized mazes, was difficult to set up and even more difficult to blend with combat, and this seems to have contributed to those rough early versions. It's not unusual for video games to come together pretty late in production, but an early, barebones version feeling fun, or at least showing solid embers of fun, is always a good sign. What do you do when your game is getting grilled? (Image credit: Capcom) \"When you get comments like that, the only path is to rise up to them,\" says Oyama. \"One thing that is good about the QA team at Capcom is they will give you very honest feedback, and a lot of their feedback is in line with how a user would experience the game. So if they're giving you that kind of feedback, I feel you can be pretty confident that if you were to release the game that way, you'd be getting the same feedback in reviews. So yeah, really all you can do is rise to meet that kind of feedback.\" Oyama also touches on the right way to interpret feedback – essentially, separating symptoms from causes. I'm reminded of some evergreen game dev advice that I see shared regularly: players are very good at telling you when there's a problem, but very bad at solving those problems. (Last year, we spoke to dozens of game devs about lots of other things people get wrong about games .) \"With the comments like that, like the game isn't fun or the game is too difficult, really what you need to do is kind of dig a little bit deeper and examine why you might be getting that kind of comment,\" he observes. \"For instance, if someone says, 'Oh, this game's too difficult,' there could actually be a lot of different elements that are contributing to that experience. Is the enemy too fast? Maybe the enemy has too much HP? Are there not enough options for the player? Really, what you need to do before you take that feedback and try to implement something into the game is to examine what is behind that comment that's driving that impression. Finding what it is and then making balances to that is key.\" Check out our best of 2026 coverage for more deep dives on all the year's best games",
-   "image": "https://cdn.mos.cms.futurecdn.net/2B5u8VpcPdy8yuZrfpqmoe-1920-80.jpg",
-   "ts": 1797191287.5464957,
-   "msg": 1612
-  },
-  "ba10d86cac78": {
-   "url": "https://www.pcgamer.com/games/sim/if-youre-having-trouble-navigating-thief-remastered-one-modder-already-has-a-great-qol-compass-mod/",
-   "source": "PC Gamer",
-   "title": "If you're having trouble navigating Thief Remastered, one modder already has a great QoL compass mod",
-   "summary": "One of the best ideas they had for Deadly Shadows.",
-   "content": "<p><br></p> I was raised on quest markers, but as I've matured, I've come to appreciate a game that just leaves you to figure stuff out on your own. The Thief series is peak figuring stuff out on your own, and I'm glad Nightdive's remaster doesn't change that. But I'm always open to quality of life tweaks, particularly from modders, and I really dig the approach Athlon-x64 has taken with TDS HUD - Deadly Shadows Style Light Gem Compass . The whole thing is in the name: It adds an unobtrusive compass to the Thief remaster's HUD, anchored to the light gem and emulating the one in Thief 3: Deadly Shadows. (Image credit: Nightdive, Athlon-x64 ) The two classic Thief games do already have an in-game compass that's been carried forward to the remaster. But it takes the form of an item in your inventory that you have to select, examine, then put away when you're done. I think I might still prefer this for my own gameplay⁠—I'm extremely vulnerable to \"friction is good\" arguments about crusty old games, and I like that this mechanic simulates actually pulling out a compass to look at it. I also just find myself too attached to Thief's hyper-minimalist UI to append something so significant to it. But Thief is admittedly a game that already has a lot of friction in it, and it wasn't until I started really paying attention to the in-game compass that I really felt my mastery of Thief gameplay level up⁠—I could see this QoL tweak really helping someone get over the initial intimidation factor of Thief's massive levels, lack of objective markers, and gestural, deliberately unhelpful maps. I really appreciate that Athlon-x64 emulated the design language of Thief's remaster, rather than trying to copy Deadly Shadows' implementation wholesale. Thief: Deadly Shadows has been more warmly reappraised in the years since it came out, much like Ion Storm stablemate Deus Ex: Invisible War. Its consolidation of the compass into the light gem has been regarded by fans as one of its strongest innovations on the Thief formula. You can access Athlon-x64's mod via the Steam Workshop or the modder's GitHub page . At the time of writing, the Steam Workshop route does require two extra steps after subscribing: You have to copy the mod file from the workshop folder in your Steam directory and place it in the mods folder of your Thief Remastered installation. You then have to change a line in one of Thief Remastered's configuration files⁠—Athlon-x64 has the full instructions on the compass mod's Steam Workshop page. Thankfully, fan mission support is already much smoother sailing in Thief Remastered: One click to subscribe, and they just show up in your in-game campaign list. If you're not playing the Steam version, or otherwise want to play FMs that haven't yet made it to the workshop, I put together a guide to installing FMs in Thief Remastered the old fashioned way⁠—even that is actually still easier than it was with the original game. 2026 games : All the upcoming games Best PC games : Our all-time favorites Free PC games : Freebie fest Best FPS games : Finest gunplay Best RPGs : Grand adventures Best co-op games : Better together",
-   "image": "https://cdn.mos.cms.futurecdn.net/eZ69WpBNhLFmTUtDaEafA3-1920-80.jpg",
-   "ts": 1797191289.2344828,
-   "msg": 1613
-  },
-  "8b9f157b7278": {
-   "url": "https://insider-gaming.com/tekkz-crowned-ea-sports-fc-27-uefa-eeuro-2026-champion/",
-   "source": "Insider Gaming",
-   "title": "Tekkz Crowned EA Sports FC 27 UEFA eEURO 2026 Champion",
-   "summary": "Tekkz recorded his biggest result in years, winning the EA Sports FC 27 UEFA eEURO Championship 2026 by defeating Jafonso in the final The post Tekkz Crowned EA Sports FC 27 UEFA eEURO 2026 Champion appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1797191291.5764768,
-   "msg": 1614
-  },
   "6d1130a22b06": {
    "url": "https://www.gematsu.com/2026/12/this-weeks-japanese-game-releases-silver-palace-sunsoft-is-back-retro-game-selection-2-more",
    "source": "Gematsu",
@@ -13063,7 +13003,47 @@
    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/23966374/liesofp.jpg",
    "ts": 1797609034.2859302,
    "msg": 1964
+  },
+  "6b360c0052c2": {
+   "url": "https://www.ign.com/articles/judas-director-ken-levine-on-ai-in-game-development-it-has-no-fcking-idea-what-fun-is",
+   "source": "IGN",
+   "title": "Judas Director Ken Levine on AI in Game Development: 'It Has No F*cking Idea What Fun Is'",
+   "summary": "Ken Levine has been working on his next game, the \"narrative Lego\" first-person shooter/RPG Judas, for a long time now. It was officially announced in 2022, and I got to play it and interview him in early 2024. But he's been working on it far longer than that – ever since Irrational Games was drastically shrunk after completing BioShock Infinite's second and final DLC in 2014, later renaming as Campfire Games and then Ghost Story Games with the remaining team. After long stretches of silence, Judas reemerged at The Game Awards earlier this month, revealing a new trailer and a release year of 2027. I caught up with Levine the week after to check in on Judas's progress and get his take on the big changes in the games industry since Judas has been in development, starting with his thoughts on",
+   "content": "Ken Levine has been working on his next game, the \"narrative Lego\" first-person shooter/RPG Judas, for a long time now . It was officially announced in 2022, and I got to play it and interview him in early 2024. But he's been working on it far longer than that – ever since Irrational Games was drastically shrunk after completing BioShock Infinite's second and final DLC in 2014, later renaming as Campfire Games and then Ghost Story Games with the remaining team. After long stretches of silence, Judas reemerged at The Game Awards earlier this month, revealing a new trailer and a release year of 2027. I caught up with Levine the week after to check in on Judas's progress and get his take on the big changes in the games industry since Judas has been in development, starting with his thoughts on AI. He's not opposed to it to assist with testing and bug tracking, but he's not interested in trying to use it for any creative purpose. \"What's interesting is, how do you test a video game?\" Levine began. \"How do you QA a game that can end up in so many states that no human, 20,000 QA testers couldn't get into all the states? We've developed something that can play the game even in a headless mode. It doesn't even render the game when it's playing. So it can play a level 20 times an hour, 50 times an hour potentially, and find some types of bugs. \"The thing it can never tell you, like a QA tester can tell you, 'Is this fun?' It has no f*cking idea what fun is. And how can it? It can't experience the game because we don't know what fun is.\" He elaborated, making his line-in-the-sand position clear: \"What you can do is if you [the AI] see an objective bug, try to write a bug [report], try to find the root cause analysis for it, then try to assign the bug, and that removes all these incredibly tedious steps – let alone being able to put the game in that many states and find it. We have a tool that has read the entire story. So if it's 2:00 in the morning and I'm writing something and I forget what happened in the previous script, I don't need to go reread the previous script. I can just say, 'Hey, summarize the previous script that humans wrote.' It's not writing anything for us. The thing it can never tell you, like a QA tester can tell you, 'Is this fun?' It has no f*cking idea what fun is. \"That's really useful. For research, it's really useful, but I don't want its opinion about my writing. I give instructions. Do not suggest anything. Do not tell me I'm a good writer. Do not be human at all. Just be a tool that can soak up massive amounts of data that a human can't keep in their brain and help me at 2:00 in the morning when I need something summarized.\" For more on Judas, stay tuned for additional excerpts from our latest interview with Levine. In the meantime, don't miss our IGN Icons interview with Levine from earlier this year, which looks back on the game design legend's decorated career, as well as our recent video looking at the question, \" Will Judas solve one of BioShock's biggest problems? \"",
+   "image": "https://assets-prd.ignimgs.com/2026/12/17/ss-e9927eea07ac57dc512aa87a5cc525864d77d1d9-1920x1080-1797534571951.jpg",
+   "ts": 1797610982.0007176,
+   "msg": 1965
+  },
+  "49781981e163": {
+   "url": "https://www.gamesradar.com/games/halo/halo-co-creator-worries-activision-does-not-seem-to-want-help-from-those-who-know-the-heart-and-soul-of-halo/",
+   "source": "GamesRadar",
+   "title": "OG Halo dev says new devs do \"not seem to want help from those who know the heart and soul of Halo\"",
+   "summary": "Marcus Lehto won't be involved in the next entry, it seems",
+   "content": "<p>Anthony is an Irish entertainment and games journalist, now based in Glasgow. He previously served as Senior Anime Writer at Dexerto and News Editor at The Digital Fix, on top of providing work for Variety, IGN, Den of Geek, PC Gamer, and many more. Besides Studio Ghibli, horror movies, and The Muppets, he enjoys action-RPGs, heavy metal, and pro-wrestling. He interviewed Animal once, not that he won’t stop going on about it or anything.</p> A lot of uncertainty surrounds the Halo franchise right now. While, yes, we had Halo: Campaign Evolved this year, Activision is now the custodian of the universe after a major reshuffle at Microsoft led to sizable layoffs at Halo Studios. Whatever emerges in the coming years, don't expect the original creators to be involved, given the words of a veteran developer about Master Chief's exploits. Marcus Lehto, a co-creator of the original Halo, was asked by a fan on Twitter if he thinks he'd be a good fit at whatever team is working on the next game at Activision. \"No, the leaders there do not seem to want help from those who know the heart and soul of Halo,\" Lehto responds . That seems definitive, then. It sounds like he's already been in contact with the publisher, but the conversation didn't go anywhere. A pity, because CJ Cowan, cinematic director on Halo 3 who also contributed to Halo 2, is the narrative design director on Activision's upcoming Halo game . @MalikLabz No, the leaders there do not seem to want help from those who know the heart and soul of Halo. December 17, 2026 He joined Methodical Games, the outfit constructing Master Chief's next outing , just this month. The team contains people who helped ship Titanfall, Destiny, Call of Duty games, and more, making a new Halo from them a formidable proposition. Job listings have provided some details , including an emphasis on both single-player and co-op gameplay and vehicular combat - all fundamental aspects of Halo. I don't think it's controversial to say that the franchise could use a shot in the arm. Halo: Infinite, the last mainline entry, was entertaining enough, and I put a fair number of hours into the multiplayer, but the lack of any follow-up has since killed the momentum. Campaign Evolved is fine and dandy, but it's not pushing anything forward. Halo is just another of Xbox's IP that's languished in recent years, Gears of War and Fable both also suffering long wait times between sequels. A longtime creative in the FPS space, Lehto most recently served as studio general manager for Ridgeline Games, part of Battlefield Studios, on Battlefield 6. He helped build Combat Evolved from the ground up and has extensive institutional knowledge of the genre's trappings. It would be nice to see him involved in Halo's future in some way, but it seems like that's not happening for the time being. A Halo extraction shooter and battle royale hybrid game was reportedly scrapped during the development of Campaign Evolved",
+   "image": "https://cdn.mos.cms.futurecdn.net/bLifwCsbcE4bcVjpzSAnTM-1920-80.jpg",
+   "ts": 1797610983.7596347,
+   "msg": 1966
+  },
+  "7308b82b682a": {
+   "url": "https://www.eurogamer.net/ace-combat-8-demo-first-four-missions-free",
+   "source": "Eurogamer",
+   "title": "After flying high this year, the first four missions of Ace Combat 8 are free to play in a new demo",
+   "summary": "If you're looking for something new to try out this holiday season, something that perhaps could lift you out of an end-of-year stupor, then Ace Combat 8's new demo may be worth taking a look at. Read more",
+   "content": "",
+   "image": "https://assetsio.gnwcdn.com/ace-combat-8_mcMTaoQ.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "ts": 1797610985.7130756,
+   "msg": 1967
+  },
+  "dca20e199088": {
+   "url": "https://www.pcgamer.com/games/rpg/queens-domain-2026s-best-metroidvania-has-sold-half-a-million-copies/",
+   "source": "PC Gamer",
+   "title": "Queen's Domain, 2026's best metroidvania, has sold half a million copies",
+   "summary": "\"Thank you so much for all the support!\"",
+   "content": "<p>Rick has been fascinated by PC gaming since he was seven years old, when he used to sneak into his dad's home office for covert sessions of Doom. He grew up on a diet of similarly unsuitable games, with favourites including Quake, Thief, Half-Life and Deus Ex. Between 2013 and 2022, Rick was games editor of Custom PC magazine and associated website <a href=\"http://bit-tech.net/\" target=\"_blank\">bit-tech.net</a>. But he's always kept one foot in freelance games journalism, writing for publications like Edge, Eurogamer, the Guardian and, naturally, PC Gamer. While he'll play anything that can be controlled with a keyboard and mouse, he has a particular passion for first-person shooters and immersive sims.</p> It's remarkable that, in the avalanche of games during the run-up to Grand Theft Auto 6 , one that stood out the most is a game nobody was talking about beforehand. That game is Queen's Domain, a lo-fi RPG throwback made by just two developers that sneaked onto Steam right at the end of October. Queen's Domain couldn't have arrived at a less ideal time, yet it captured the imaginations of players and the PC Gamer crew alike. That widespread fascination has converted into financial success for developer Freshly Baked Games, which just announced that Queen's domain has sold half a million copies. \"We're dropping by to celebrate a major milestone with you,\" Freshly Baked Games said in a short but sweet Steam post. \"We've officially sold 500,000 copies! Thank you so much for your support!\" The announcement was accompanied by an 'accolades trailer', with Freshly Baked Games showing off all its lofty review scores.\" As for why Queen's Domain has stolen players' hearts, it's basically a giant fantasy rabbit hole that you go tumbling and tumbling and tumbling down, its strange, lo-fi world crammed with secrets, shortcuts, alternate pathways all connecting countless places to explore. It's a feature that PC Gamer's Ted Litchfield highlighted in his Queen's Domain review: \"Queen's Domain isn't concerned if players see every cool thing it has to offer, but it has so many moments of serendipitous discovery, this potential for surprise and wonder, you have strong odds of stumbling across at least a few organically,\" he wrote. \"This is my favourite part of Queen's Domain, its sense of pure, unadulterated adventure.\" Little wonder it was named PC Gamer's best metroidvania of 2026. Queen's Domain is also on sale over the holiday season, with Freshly Baked Games dropping the price to $16 (£11.51). The discount ends on January 4 next year. 2027 games : All the upcoming games Best PC games : Our all-time favorites Free PC games : Freebie fest Best FPS games : Finest gunplay Best RPGs : Grand adventures Best co-op games : Better together",
+   "image": "https://cdn.mos.cms.futurecdn.net/xBvMyyTKsr7tJFmSV7naRn-1920-80.jpg",
+   "ts": 1797610988.7083216,
+   "msg": 1968
   }
  },
- "updated_at": "2026-12-18T15:54:30Z"
+ "updated_at": "2026-12-18T16:27:05Z"
 }
