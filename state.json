@@ -1,16 +1,6 @@
 {
  "telegram_offset": 990434171,
  "seen": {
-  "044944b67643": 1796347125.072035,
-  "99bbcf241bda": 1796347252.8518922,
-  "840ff7f8790e": 1796347254.5383422,
-  "e43b1dde1c77": 1796347256.0979464,
-  "4c913eec2542": 1796347257.6753407,
-  "428cb15f1bcc": 1796347259.3047752,
-  "2ff6195f5dd6": 1796347260.8618393,
-  "d65453a1ded5": 1796347262.493352,
-  "2311c2354265": 1796347264.0472262,
-  "2bcef1241579": 1796347386.137003,
   "bee9b4781045": 1796353895.4680474,
   "f30e071c22b5": 1796353897.0402944,
   "04c9ba686ad2": 1796353898.6205332,
@@ -2229,90 +2219,14 @@
   "1a8e7e35325b": 1797553028.172944,
   "d54b36ac945a": 1797553028.1729805,
   "f347b134a52e": 1797553028.1729949,
-  "3129788888ea": 1797553028.1730003
+  "3129788888ea": 1797553028.1730003,
+  "84624d226f00": 1797556777.8827858,
+  "af911d5975de": 1797556777.8828146,
+  "49ba8dd978a9": 1797556777.8828208,
+  "2f5c79c41639": 1797556779.6312203,
+  "bf11306b2a6e": 1797556779.6313052
  },
  "sent": [
-  {
-   "id": "99bbcf241bda",
-   "ts": 1796347253.3382308,
-   "source": "Gematsu",
-   "title": "God Save Birmingham launches in Early Access in March 2027",
-   "game": "God Save Birmingham",
-   "event": "god save birmingham early access launch march 2027",
-   "msg": 989
-  },
-  {
-   "id": "840ff7f8790e",
-   "ts": 1796347254.897812,
-   "source": "Gematsu",
-   "title": "Y2K London-set eight-player sandbox party game BOTSU re-revealed as ROBOBASH",
-   "game": "ROBOBASH",
-   "event": "botsu re revealed as robobash by devolver digital",
-   "msg": 990
-  },
-  {
-   "id": "e43b1dde1c77",
-   "ts": 1796347256.4751964,
-   "source": "Gematsu",
-   "title": "Post-apocalyptic farming survival game Echoranch announced for PC",
-   "game": "Echoranch",
-   "event": "echoranch post apocalyptic farming survival announced for pc",
-   "msg": 991
-  },
-  {
-   "id": "4c913eec2542",
-   "ts": 1796347258.10462,
-   "source": "IGN",
-   "title": "Vampire: The Masquerade — Eternal Whispers Is a Disco Elysium-Inspired RPG with Fangs | IGN Preview",
-   "game": "Vampire: The Masquerade — Eternal Whispers",
-   "event": "vampire the masquerade eternal whispers disco elysium inspired rpg",
-   "msg": 992
-  },
-  {
-   "id": "428cb15f1bcc",
-   "ts": 1796347259.661724,
-   "source": "IGN",
-   "title": "Larian Studios Share New Divinity Details With Promises That It Will Be Even More Massive and Interactive Than Baldur's Gate 3",
-   "game": "Divinity",
-   "event": "larian studios shares new divinity details massive interactive",
-   "msg": 993
-  },
-  {
-   "id": "2ff6195f5dd6",
-   "ts": 1796347261.2932222,
-   "source": "IGN",
-   "title": "Here's Why GTA 6's Casinos Are Locked and Prohibit You From Gambling",
-   "game": "GTA 6",
-   "event": "gta 6 casinos locked prohibit players from gambling",
-   "msg": 994
-  },
-  {
-   "id": "d65453a1ded5",
-   "ts": 1796347262.8470294,
-   "source": "Polygon",
-   "title": "10 beginner's tips to help your planet flourish in Petit Planet",
-   "game": "Petit Planet",
-   "event": "petit planet beginner tips guide to help planet flourish",
-   "msg": 995
-  },
-  {
-   "id": "2311c2354265",
-   "ts": 1796347264.4053402,
-   "source": "Polygon",
-   "title": "Should you start in the Hexia or Taffeh Galaxy in Petit Planet?",
-   "game": "Petit Planet",
-   "event": "petit planet hexia or taffeh galaxy differences guide",
-   "msg": 996
-  },
-  {
-   "id": "2bcef1241579",
-   "ts": 1796347386.5321438,
-   "source": "Gematsu",
-   "title": "Palworld version 1.1 update ‘Side by Side’ launches December 15",
-   "game": "Palworld",
-   "event": "palworld update 1.1 release date",
-   "msg": 997
-  },
   {
    "id": "bee9b4781045",
    "ts": 1796353895.8401523,
@@ -10070,19 +9984,18 @@
    "game": "Pragmata",
    "event": "capcom ponders pragmata sequel possibilities",
    "msg": 1935
+  },
+  {
+   "id": "49ba8dd978a9",
+   "ts": 1797556778.4311023,
+   "source": "Gematsu",
+   "title": "Ace Combat 8: Wings of Theve demo now available",
+   "game": "Ace Combat 8: Wings of Theve",
+   "event": "ace combat 8 demo released",
+   "msg": 1936
   }
  ],
  "pending": {
-  "538819ee09af": {
-   "url": "https://www.pcgamer.com/gaming-industry/sega-wants-you-to-vote-on-which-games-will-be-brought-back-into-the-spotlight-in-the-sega-universe/",
-   "source": "PC Gamer",
-   "title": "Sega wants you to vote on which games will be brought 'back into the spotlight' in the 'Sega Universe'",
-   "summary": "Vote for Ulala, you cowards.",
-   "content": "<p>Jody's first computer was a Commodore 64, so he remembers having to use a code wheel to play Pool of Radiance. A former music journalist who interviewed everyone from Giorgio Moroder to Trent Reznor, Jody also co-hosted Australia's first radio show about videogames, <a href=\"https://zedgamesau.net/tag/jody-macgregor\" target=\"_blank\">Zed Games</a>. He's written for <a href=\"https://www.rockpapershotgun.com/authors/jody-macgregor\" target=\"_blank\">Rock Paper Shotgun</a>, The Big Issue, <a href=\"https://www.gamesradar.com/author/jody-macgregor/\" target=\"_blank\">GamesRadar</a>, <a href=\"http://www.zam.com/author/jody-macgregor\" target=\"_blank\">Zam</a>, <a href=\"https://web.archive.org/web/20170606042647/http://www.glixel.com/contributor/jody-macgregor\" target=\"_blank\">Glixel</a>, <a href=\"https://fiveoutoftenmagazine.com/downloads/issue-16-identity/\" target=\"_blank\">Five Out of Ten Magazine</a>, and <a href=\"https://web.archive.org/web/20171009125722/https://www.playboy.com/authors/jody-macgregor\" target=\"_blank\">Playboy.com</a>, whose cheques with the bunny logo made for fun conversations at the bank. Jody's first article for PC Gamer was about the <a href=\"https://www.pcgamer.com/the-audio-of-alien-isolation/\">audio of Alien Isolation</a>, published in 2015, and since then he's written about <a href=\"https://www.pcgamer.com/why-silent-hill-belongs-on-pc/\">why Silent Hill belongs on PC</a>, <a href=\"https://www.pcgamer.com/10-years-on-recettear-an-item-shops-tale-is-still-the-best-fantasy-shopkeeper-tycoon-game/\">why Recettear: An Item Shop's Tale is the best fantasy shopkeeper tycoon game</a>, and <a href=\"https://www.pcgamer.com/there-is-so-so-much-weird-shit-in-lost-ark/\">how weird Lost Ark can get</a>. Jody edited PC Gamer Indie from 2017 to 2018, and he eventually lived up to his promise to play every Warhammer videogame.</p> Sega seems confused about what to do with its own legacy. Not that long ago Sega president Shuji Utsumi was saying it was not a retro company and delisting its classic games . Then Sega started bringing back its retro classics, releasing a new Shinobi game (fairly well-received) and announcing a Crazy Taxi remake (people seem cooler on that one, which is due out next year). Then Utsume said Sega's biggest fans were people who didn't actually play games , and told everyone to expect a Crazy Taxi movie . The whiplash is wild. As the next step in apparently becoming a company that's more about merchandise for people who don't play games, the definitely not a retro company is asking which of their classic videogame series you'd like to see drafted into something called the Sega Universe. \"SEGA has created countless titles in its storied history,\" it says. \"SEGA Universe brings these games back into the spotlight, leveraging them into new forms of entertainment beyond the realm of gaming. Our featured titles for 2027 will be decided by vote—your vote. The games you remember fondly. The games you still love. The games you want us to make more of. Your votes will send the 2027 SEGA Universe into motion.\" The bit about \"leveraging them into new forms of entertainment beyond the realm of gaming\" makes it clear this is mostly about which games will end up on Netflix or be turned into collectibles next, but with \"games you want us to make more of\" as a little tease to suggest that maybe if you're extra-excited about Space Harrier then Daddy Sega might do a new one. You can vote for three series from a list of 36, and the top 10 join the \"selected\" lineup for 2027, which already has nine games in it: Out Run, Streets of Rage, Nights into Dreams, Sakura Wars, Fantasy Zone, Rent a Hero, Guardian Heroes, Dynamite Cop, and Segagaga. The ones you can vote for include Alex Kidd, Shinobi, Space Harrier, Golden Axe, Ecco the Dolphin, Panzer Dragoon, Shenmue, Comix Zone, Space Channel 5, House of the Dead, and Rez. You can vote for your three picks on the Sega Universe website , and can vote again on subsequent days until",
-   "image": "https://cdn.mos.cms.futurecdn.net/tGP4ss3Zs7bmR9BVfRDa73-1920-80.jpg",
-   "ts": 1797137787.5872178,
-   "msg": 1588
-  },
   "f4aacc084963": {
    "url": "https://insider-gaming.com/team-falcons-pubg-global-championship-interview/",
    "source": "Insider Gaming",
@@ -13072,7 +12985,17 @@
    "image": "https://cdn.mos.cms.futurecdn.net/LckdF6Pg3UDLmUfFdwGLZC-1920-80.jpg",
    "ts": 1797545916.0048914,
    "msg": 1935
+  },
+  "49ba8dd978a9": {
+   "url": "https://www.gematsu.com/2026/12/ace-combat-8-wings-of-theve-demo-now-available",
+   "source": "Gematsu",
+   "title": "Ace Combat 8: Wings of Theve demo now available",
+   "summary": "A demo for Ace Combat 8: Wings of Theve is now available for PlayStation 5, …",
+   "content": "A demo for Ace Combat 8: Wings of Theve is now available for PlayStation 5… Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/AC8-Demo_12-17-26.jpg",
+   "ts": 1797556778.4311142,
+   "msg": 1936
   }
  },
- "updated_at": "2026-12-18T00:21:03Z"
+ "updated_at": "2026-12-18T01:23:34Z"
 }
