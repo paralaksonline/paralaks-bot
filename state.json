@@ -2273,7 +2273,16 @@
   "6362ed4e50c9": 1797619881.8354437,
   "85ec3984081f": 1797619881.835547,
   "72633335aa92": 1797619884.0288603,
-  "730fbec77787": 1797619884.0289254
+  "730fbec77787": 1797619884.0289254,
+  "65e965bbf85c": 1797622224.637793,
+  "139d6ca9d039": 1797622566.9253986,
+  "26b9cd1d0443": 1797622566.925428,
+  "fba009ca31dc": 1797622566.925441,
+  "fbaf83306f19": 1797622566.9254475,
+  "800fdff65506": 1797622566.9254527,
+  "90bc0a61eca7": 1797622566.9254577,
+  "be1dd42e4eea": 1797622566.9254649,
+  "9d3948e78aeb": 1797622568.8470044
  },
  "sent": [
   {
@@ -10051,19 +10060,18 @@
    "game": "Call of Duty: Modern Warfare 4",
    "event": "call of duty modern warfare 4 free trial",
    "msg": 1980
+  },
+  {
+   "id": "be1dd42e4eea",
+   "ts": 1797622567.6469078,
+   "source": "Insider Gaming",
+   "title": "1047 Games Shifts Away From Live-Service Shooters",
+   "game": "",
+   "event": "1047 games shifts away from live service",
+   "msg": 1981
   }
  ],
  "pending": {
-  "138fd3d7666e": {
-   "url": "https://insider-gaming.com/gentle-mates-win-rlcs-club-championship-2027-kick-off/",
-   "source": "Insider Gaming",
-   "title": "Gentle Mates Win RLCS Club Championship 2027 Kick-Off",
-   "summary": "Gentle Mates superteam of Zen, Vatira, and Atow, won its first LAN, defeating Twisted Minds in the RLCS Club Championship The post Gentle Mates Win RLCS Club Championship 2027 Kick-Off appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1797209363.1245017,
-   "msg": 1627
-  },
   "fbdf1571798f": {
    "url": "https://www.ign.com/articles/nway-dev-behind-power-rangers-battle-for-the-grid-is-shutting-down",
    "source": "IGN",
@@ -13053,7 +13061,17 @@
    "image": null,
    "ts": 1797619882.8287473,
    "msg": 1980
+  },
+  "be1dd42e4eea": {
+   "url": "https://insider-gaming.com/1047-games-shifts-away-from-live-service-shooters/",
+   "source": "Insider Gaming",
+   "title": "1047 Games Shifts Away From Live-Service Shooters",
+   "summary": "After sharing what was learned from the last year's events, 1047 Games has a new direction on where it is going with its games in the future. The post 1047 Games Shifts Away From Live-Service Shooters appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1797622567.6469154,
+   "msg": 1981
   }
  },
- "updated_at": "2026-12-18T18:55:18Z"
+ "updated_at": "2026-12-18T19:40:03Z"
 }
