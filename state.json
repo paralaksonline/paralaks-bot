@@ -2263,7 +2263,13 @@
   "116690974f7a": 1797613247.9367528,
   "77b835d8704a": 1797613249.5711813,
   "a31f44189230": 1797613249.5713,
-  "2d7566cff8a2": 1797613249.5713089
+  "2d7566cff8a2": 1797613249.5713089,
+  "32ff339f2de8": 1797615256.1978996,
+  "5d5ee3579b69": 1797615256.1978996,
+  "1a0b56e6915e": 1797615326.88925,
+  "8c29e0674eab": 1797615328.5224943,
+  "ab552eaab089": 1797615328.5225978,
+  "8b4e2999a551": 1797615330.0720296
  },
  "sent": [
   {
@@ -10005,29 +10011,27 @@
    "game": "007 First Light",
    "event": "io interactive may use ai in 007 sequel",
    "msg": 1970
+  },
+  {
+   "id": "1a0b56e6915e",
+   "ts": 1797615327.3223655,
+   "source": "GamesRadar",
+   "title": "Final Fantasy Tactics lead says FromSoft games help other RPGs because players want easier options",
+   "game": "Final Fantasy Tactics",
+   "event": "final fantasy tactics lead praises fromsoftware difficulty",
+   "msg": 1971
+  },
+  {
+   "id": "ab552eaab089",
+   "ts": 1797615328.8719203,
+   "source": "PC Gamer",
+   "title": "CD Projekt will introduce whole new monsters in The Witcher 4 and is redesigning the old ones: 'We've made the entire beauty pass over them'",
+   "game": "The Witcher 4",
+   "event": "the witcher 4 new and redesigned monsters detailed",
+   "msg": 1972
   }
  ],
  "pending": {
-  "e79eae84ade9": {
-   "url": "https://www.pcgamer.com/games/fps/was-doom-really-3d-or-was-it-2-5d-the-creators-of-the-most-influential-fps-ever-discuss-their-bold-promise-to-create-the-biggest-pc-breakthrough-ever/",
-   "source": "PC Gamer",
-   "title": "Was Doom really 3D or was it '2.5D'? The creators of the most influential FPS ever discuss their bold promise to create 'the biggest PC breakthrough ever'",
-   "summary": "In this excerpt from the new book Knee-Deep in the '90s: The First-Person Shooters That Defined a Decade, id Software's founders discuss the early days of Doom's development.",
-   "content": "null The following is an excerpt from chapter five of Knee-Deep in the '90s: The First-Person Shooter s That Defined a Decade by David L. Craddock, published here with permission from the author. The book, which is available now from Amazon and Books 2 Read , covers the origin of the FPS genre through to the classics that came just before the turn of the millennium, including Half-Life, Quake 3, and Unreal Tournament, and is based on over 50 interviews conducted by the author over the past decade. An excerpt from Knee-Deep in the '90s: The First-Person Shooters That Defined a Decade Hype has surrounded Doom since before its release. Excited to build their next game, id Software's developers put out a press release in early 1993 that oozed hyperbole. \"Heralding another technical revolution in PC programming, Doom promises to push back the boundaries of what was thought possible on a 386sx or better computer,\" id declared in the first line of the now-infamous press release. \"You are one of four off-duty soldiers suddenly thrown into the middle of an interdimensional war! Wave after wave of demonic creatures spread through the research base where you're stationed. You must eradicate the enemy and find out where they're coming from. When you find out the truth, your sense of reality may be shattered!\" The press release went on to rattle off groundbreaking features such as diminishing lighting; texture maps on every wall, floor, and ceiling (as opposed to Wolfenstein 3D's texture maps applied only to walls); \"incredible movie-like cinematic sequences\"; and a fully explorable, seamless world—1993 speak for open world design. Everything in the press release, including promises of a bold story and landmark multiplayer functionality, was astounding. But when id Software announced Doom to the world on January 1, 1993, they had one massive, glaring problem. Years later, John Romero reflected on broadcasting such lofty goals before writing so much as a single line of code. \"Incredibly, and perhaps a bit naively, we made a list of the technological wizardry we planned to create, and boldly stated in a press release in January 1993, that Doom would be a major source of productivity loss around the world. We truly believed it, and worked hard that year to make it happen. I don't recommend writing a press release at the start of your project, especially one like that.\" In defense of id's boisterous and young developers, it was hard not to be excited for Doom. Their plans for the game had been in the works since late in 1992. Tom Hall was intent on delivering a storytelling experience that went beyond shooting everything that moved, and John Romero and John Carmack wanted to build a game engine that made environments feel three dimensional in a way their previous efforts had not. (Image credit: id Software) Romero and Carmack divided their workload. Carmack's primary focus was the game engine, while Romero concentrated on writing the tools necessary to get the most performance out of Carmack's tech. When he had an idea for a feature, he would either write it into the engine himself, or talk about it with Carmack, who would get it up and running. While the two Johns immersed themselves in all things technology, Tom Hall dreamed up a futuristic world of marines, monsters, and a desperate struggle to save the galaxy. (Image credit: id Software) One of Romero's and Carmack's priorities was to determine what sort of view Doom would present. Yes, it would be first person, but the two Johns knew there were different \"flavors\" of first-person views. In September 2023, Romero hosted the first episode of his TikTok show, Archive Explorations, in which he dug into his treasure trove of materials to talk about their history. The premiere episode featured sketches of seven first-person viewpoints for Doom's engine to render; this let them consider the complexity and types of textures the engine would need to render. This preliminary research was crucial. A",
-   "image": "https://cdn.mos.cms.futurecdn.net/hGepsyz5Aiffh5UJCnSbjN-1920-80.jpg",
-   "ts": 1797191296.6520078,
-   "msg": 1617
-  },
-  "bd9106dfa6b4": {
-   "url": "https://insider-gaming.com/furia-fallen-win-cs2-pgl-major-singapore-2026/",
-   "source": "Insider Gaming",
-   "title": "FURIA and FalleN Crowned PGL Major Singapore 2026 Champions",
-   "summary": "FURIA has won its first ever Major and FalleN his first in over a decade after being crowned the PGL Major Singapore 2026 champions The post FURIA and FalleN Crowned PGL Major Singapore 2026 Champions appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1797191298.5402622,
-   "msg": 1618
-  },
   "a28215392bc2": {
    "url": "https://insider-gaming.com/rocket-league-hall-of-fame-kaydop-turbopolsa-jstn/",
    "source": "Insider Gaming",
@@ -13007,7 +13011,27 @@
    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/06/007-first-light-ending-header.jpg",
    "ts": 1797613248.3710594,
    "msg": 1970
+  },
+  "1a0b56e6915e": {
+   "url": "https://www.gamesradar.com/games/rpg/final-fantasy-tactics-creator-says-fromsoftware-games-make-other-rpgs-more-popular-because-people-who-cant-play-games-with-such-high-difficulty-look-for-easier-options/",
+   "source": "GamesRadar",
+   "title": "Final Fantasy Tactics lead says FromSoft games help other RPGs because players want easier options",
+   "summary": "If you can't beat Lordran, dial it down",
+   "content": "<p>Anthony is an Irish entertainment and games journalist, now based in Glasgow. He previously served as Senior Anime Writer at Dexerto and News Editor at The Digital Fix, on top of providing work for Variety, IGN, Den of Geek, PC Gamer, and many more. Besides Studio Ghibli, horror movies, and The Muppets, he enjoys action-RPGs, heavy metal, and pro-wrestling. He interviewed Animal once, not that he won’t stop going on about it or anything.</p> Much as I love FromSoftware game s, they can be prohibitively difficult. A lead developer on Final Fantasy Tactics shares my enjoyment and believes the high learning curve is helping filter players back toward old-school RPGs. In an interview with NoisyPixel, Yasumi Matsuno, the director of Final Fantasy Tactics, Tactics Ogre, and Vagrant Story, shares his views on Dark Souls and related works. \"One thing I can say is that I personally love FromSoftware’s games,\" he says . \"However, the difficulty is so high that while I’m able to play them, my wife can’t.\" He uses this as a way to then discuss how in the '80s, many games were too hard for people to finish, at least in Japan, but role-playing adventures could circumvent that because players could get through them at their own speed. \"The great thing about RPGs is that by taking your time and using your head, anyone can eventually reach the ending,\" he adds. Thus, the popularity of FromSoftware's output, where you have Elden Ring selling millions upon millions of copies and a whole subgenre of copycats in Soulslike, is nudging players toward scratching the same itch without the grind in RPGs. \"Even now, in the 2020s, there are plenty of people who enjoy incredibly difficult games,\" he muses. \"However, I think there are also plenty of people who simply can't play those games,\" he continues. \"RPGs have been gaining popularity recently. I think one possible reason for that is that people who can’t play games with such high difficulty are looking for RPGs.\" I can see the logic. If Bloodborne or even Lies of P or Nioh aren't for you, then the likes of Final Fantasy 7 Remake, Clair Obscur: Expedition 33 or the Yakuza series can provide the same immersion without the maddening encounters. Final Fantasy Tactics - Ivalice Chronicles and Baldur's Gate 3 are there if they want to go deeper on the stats element, too. Whatever's causing these communities to grow is a good thing. That said, if you bounced off a FromSoftware game before, do try a different release from the company, or even check out Metroidvanias like Hollow Knight: Silksong or Prince of Persia: The Lost Crown. There are many ways to have a grand ol' adventure nowadays, and you might be surprised what mechanics you can teach yourself. Final Fantasy 7 Revelation lead has 1 regret about the remake trilogy, even if \"it would have completely changed the storyline\"",
+   "image": "https://cdn.mos.cms.futurecdn.net/hH6Fn5kUuz4UtnEDeBgCfc-1920-80.jpg",
+   "ts": 1797615327.3223698,
+   "msg": 1971
+  },
+  "ab552eaab089": {
+   "url": "https://www.pcgamer.com/games/the-witcher/cd-projekt-will-introduce-whole-new-monsters-in-the-witcher-4-and-is-redesigning-the-old-ones-weve-made-the-entire-beauty-pass-over-them/",
+   "source": "PC Gamer",
+   "title": "CD Projekt will introduce whole new monsters in The Witcher 4 and is redesigning the old ones: 'We've made the entire beauty pass over them'",
+   "summary": "CD Projekt wants you to be fully immersed in \"being a professional monster hunter.\"",
+   "content": "<p>Rick has been fascinated by PC gaming since he was seven years old, when he used to sneak into his dad's home office for covert sessions of Doom. He grew up on a diet of similarly unsuitable games, with favourites including Quake, Thief, Half-Life and Deus Ex. Between 2013 and 2022, Rick was games editor of Custom PC magazine and associated website <a href=\"http://bit-tech.net/\" target=\"_blank\">bit-tech.net</a>. But he's always kept one foot in freelance games journalism, writing for publications like Edge, Eurogamer, the Guardian and, naturally, PC Gamer. While he'll play anything that can be controlled with a keyboard and mouse, he has a particular passion for first-person shooters and immersive sims.</p> The Witcher 4 's story has three key elements: Ciri, witcher schools , and the Conjunction of the Spheres. This latter feature is an astronomical phenomenon that reshaped the Witcher's world 1,500 years before the events of the novels, and will do so again in CD Projekt's latest fantasy adventure. This has all kinds of grand ramifications for the experiences we might have in The Witcher 4, but it also facilitates a far more pragmatic feature for CD Projekt's sequel—new monsters. The conjunction is partly responsible for all the weird critters Geralt fights in the original trilogy (and for the world needing witchers in the first place, to some extent), and according to The Witcher 4's game director Sebastian Kalemba, a second conjunction means there's gonna be all new monsters to deal with. \"[The conjunction] touches everything, including monsters, the way they behave, the way they populate the world. But obviously one of the goals was that, with new [world] hubs we also have to introduce new monsters,\" Kalemba explained. \"Even the monsters that are coming back from the previous games, these monsters like drowners … are completely reskinned, and we've made the entire beauty pass over them to make them even more visceral, to make them even more grounded.\" But CD Projekt isn't just expanding the series' bestiary and giving existing monsters a visual refresh. The studio also wants to make the experience of monster hunting feel more immersive. \"We really put a lot of attention to make sure that every single encounter with monsters will feel [like] this particular monster or monsters or habitat belong to that place,\" Kalemba explains. \"I would love to make sure that [the] player, after 10-15 hours of playing, will be a hunter, not play a hunter. \"By environmental awareness, by the sounds, by the scent, by the focus mode, you will be able to actually anticipate and foreshadow what's coming. Which is, in my opinion, great when it comes to the core of the fantasy of being a professional monster hunter.\" CD Projekt hasn't specified what new monsters are coming to The Witcher 4, although Lada Gaga looks pretty monstrous as she noshes on some unfortunate soul in the sequel's cinematic trailer. But the studio has confirmed that Iorveth is coming back , and that Ciri will be accompanied by a new Witcher pal called Zayin for at least part of her adventure. The Witcher 4 : What we know about Ciri's story Witcher 3 mods : Good hunting The Witcher books : Where to start Witcher 3 console commands : Cheat death",
+   "image": "https://cdn.mos.cms.futurecdn.net/uAaTrQeHXSVafVGgj2FFuA-1920-80.jpg",
+   "ts": 1797615328.8719254,
+   "msg": 1972
   }
  },
- "updated_at": "2026-12-18T17:04:44Z"
+ "updated_at": "2026-12-18T17:39:24Z"
 }
