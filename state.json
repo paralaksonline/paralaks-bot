@@ -2303,7 +2303,11 @@
   "127fc697a1f4": 1797712681.798733,
   "dd5eccc8cf9d": 1797714408.628167,
   "5d2ff254f27d": 1797714408.628202,
-  "0b3979fce177": 1797719862.8307457
+  "0b3979fce177": 1797719862.8307457,
+  "2ea85945b5dd": 1797721281.6536589,
+  "8f6216493f82": 1797721281.6536589,
+  "0459e891f263": 1797721493.341319,
+  "451a8a9de8cf": 1797721494.9645324
  },
  "sent": [
   {
@@ -10072,19 +10076,18 @@
    "game": "Lost Order",
    "event": "lost order live service rpg details",
    "msg": 2004
+  },
+  {
+   "id": "0459e891f263",
+   "ts": 1797721493.7643828,
+   "source": "PC Gamer",
+   "title": "The Witcher 4's game director is still grieving the death of BioWare: 'It's a big loss to me and to the industry'",
+   "game": "The Witcher 4",
+   "event": "witcher 4 director mourns bioware decline",
+   "msg": 2005
   }
  ],
  "pending": {
-  "e9e3d39385f6": {
-   "url": "https://www.gamesradar.com/games/rpg/star-wars-knights-of-the-old-republic-remake-lead-acknowledges-skepticism-over-the-rpgs-voiced-protagonists-but-we-really-think-we-made-the-right-choice/",
-   "source": "GamesRadar",
-   "title": "Star Wars: Knights of the Old Republic Remake having a voiced protagonist is \"the right choice,\" lead says",
-   "summary": "Game director Ivan Zorkić knows fans may be skeptical, but the change \"allows us to do so much more\"",
-   "content": "<p>I'm GamesRadar+'s Deputy News Editor, working alongside the rest of the news team to deliver cool gaming stories that we love. After spending more hours than I can count filling The University of Sheffield's student newspaper with Pokemon and indie game content, and picking up a degree in Journalism Studies, I started my career at GAMINGbible where I worked as a journalist for over a year and a half. I then became TechRadar Gaming's news writer, where I sourced stories and wrote about all sorts of intriguing topics. In my spare time, you're sure to find me on my Nintendo Switch or PS5 playing through story-driven RPGs like Xenoblade Chronicles and Persona 5 Royal, nuzlocking old Pokemon games, or going for a Victory Royale in Fortnite.</p> One of the big changes to the Star Wars: Knights of the Old Republic Remake is that the once-silent protagonist will be fully voiced – a change that both the actors and leads behind the game know fans might be \"skeptical\" about. Even so, they're confident that it works – and they're looking forward to fans realizing that, too. It's been confirmed that Final Fantasy 16 and Clair Obscur: Expedition 33 actor Ben Starr will be voicing the male protagonist in the remake, while Mass Effect and Dragon Age Inquisition star Alix Wilton-Regan voices the female protagonist . Two strong additions to any voice cast, to be sure, but making a change like this to a beloved 23-year-old RPG is always going to raise some questions – and Wilton-Regan gets it. Speaking to GamesRadar+, the actor says that joining the Star Wars universe \"is a very surreal, very beautiful experience, and also somewhat intimidating because I appreciate that we are stepping into a role with a lot of responsibility. \"I fully appreciate that some fans might have their doubts about either the player character being voiced, or perhaps Ben and I being those people to voice the character, and that's valid,\" she continues. \"But I want to reassure people it's a responsibility that Ben and I are taking extremely seriously, and talk about a lot, along with the dev team, who've provided reams and reams of information and background and so on and so forth.\" Game director Ivan Zorkić also acknowledges that \"we know that some people might be skeptical\" about the newly voiced protagonists, \"but we didn't do it just because we think, 'Oh, the silent protagonist is outdated,'\" he explains. \"No, it's not. There are some amazing games with silent protagonists, but the way we are doing the fidelity of the presentation, the dynamic nature of it, it was a natural fit, and we thought a lot about it, and we realized that it allows us to do so much more.\" Of course, this \"came with certain challenges of its own,\" but after Starr and Wilton-Regan were cast and the devs at Saber Interactive \"heard them talk to these beloved characters and had these natural conversations, we really think we made the right choice,\" Zorkić says. As such, the team, \"can't wait\" for fans to see more, \"and then even if they were skeptical, we hope to change their minds.\" Exactly when that'll be remains to be seen – despite its re-emergence at The Game Awards 2026, Star Wars: Knights of the Old Republic Remake still doesn't have a release date. However, after years of silence since its initial announcement back in 2021 , it's just nice to see it alive and well. Star Wars: Knights of the Old Republic Remake builds upon the original, but devs assure the RPG isn't here to \"take the narrative in a new direction.\"",
-   "image": "https://cdn.mos.cms.futurecdn.net/X6sRLbNDm6EcZ9cv4J6Ldn-1920-80.jpg",
-   "ts": 1797260337.6802356,
-   "msg": 1659
-  },
   "b5a6aef125a4": {
    "url": "https://www.polygon.com/star-wars-kotor-remake-bioware-interview/",
    "source": "Polygon",
@@ -13074,7 +13077,17 @@
    "image": "https://assets-prd.ignimgs.com/2026/12/19/lost-order-story-screen-2-1797710610678.png",
    "ts": 1797719863.3447955,
    "msg": 2004
+  },
+  "0459e891f263": {
+   "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4s-game-director-is-still-grieving-the-death-of-bioware-its-a-big-loss-to-me-and-to-the-industry/",
+   "source": "PC Gamer",
+   "title": "The Witcher 4's game director is still grieving the death of BioWare: 'It's a big loss to me and to the industry'",
+   "summary": "CD Projekt and BioWare have a lot of shared history.",
+   "content": "<p><br></p> PC Gamer news writer Joshua Wolens recently spoke to The Witcher 4 game director Sebastian Kalemba about the highly-anticipated RPG. While in Warsaw, Josh asked Kalemba about the recent death of BioWare: What it means, what lessons can be learned, and whether the studio can live on through the developers it inspired. CD Projekt's history is closely intertwined with that of BioWare, beyond the clear inspiration BioWare's RPGs have had on the Polish developer. Before The Witcher, CD Projekt's primary business was in localizing foreign games for the Polish market, including BioWare and Black Isle RPGs. Before CD Projekt was a tech powerhouse, it licensed BioWare's storied Aurora Engine (Neverwinter Nights) and heavily modified it to create the original Witcher game in 2007. I feel for Kalemba's refusal to deliver some practical takeaway about BioWare's demise. Whatever you're inclined to believe about acquisitions, staff retention, and project management as it regards BioWare's last ten years, it doesn't change the fact that the storied studio is gone, and it sucks. But BioWare will live on through its influence on RPG design, with modern titans like CDPR, Larian, and Owlcat all owing something to the Edmonton institution. That's to say nothing of indies like Esoteric Ebb or Skald , as well as individual developers working across disparate genres and disciplines who were inspired by BioWare. In the immediate aftermath of BioWare's closure, PCG lead SEO editor Lauren Morton spoke to 16 developers who joined the industry, at least in part, because of BioWare. 2027 games : All the upcoming games Best PC games : Our all-time favorites Free PC games : Freebie fest Best FPS games : Finest gunplay Best RPGs : Grand adventures Best co-op games : Better together",
+   "image": "https://cdn.mos.cms.futurecdn.net/AkFacW76y85sYo8Pq9Br5-1920-80.jpg",
+   "ts": 1797721493.7643883,
+   "msg": 2005
   }
  },
- "updated_at": "2026-12-19T22:41:39Z"
+ "updated_at": "2026-12-19T23:08:49Z"
 }
