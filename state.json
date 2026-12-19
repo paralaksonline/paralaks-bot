@@ -2283,7 +2283,9 @@
   "8b0003b200b0": 1797651298.2740653,
   "bf8ce0f3352b": 1797653969.2299097,
   "d0da0317e988": 1797653969.2299504,
-  "3298db90958f": 1797657898.7878394
+  "3298db90958f": 1797657898.7878394,
+  "ca6ac60fb7d1": 1797668127.2239885,
+  "5ce0f5db020e": 1797668153.3885548
  },
  "sent": [
   {
@@ -10025,19 +10027,18 @@
    "game": "Warframe",
    "event": "warframe best financial year of all time",
    "msg": 1987
+  },
+  {
+   "id": "5ce0f5db020e",
+   "ts": 1797668153.9729905,
+   "source": "Gematsu",
+   "title": "Jujutsu Kaisen Rumble: Survivaton adds Panda, Aoi Todo",
+   "game": "Jujutsu Kaisen Rumble: Survivaton",
+   "event": "jujutsu kaisen rumble survivaton adds panda aoi todo",
+   "msg": 1988
   }
  ],
  "pending": {
-  "e2bdc880fce7": {
-   "url": "https://www.eurogamer.net/knights-of-the-old-republic-remake-game-pay-day-one-deal-not-signed-yet",
-   "source": "Eurogamer",
-   "title": "Star Wars Knights of the Old Republic Remake has no 'Day One' Game Pass deal signed yet, says Saber CCO, despite what that leaked trailer says",
-   "summary": "Saber Interactive CCO Tim Willits has confirmed the Knights of the Old Republic remake will not launch in 2027 and hasn't yet got a 'Day One' Game Pass deal, despite leaked trailers indicating as much last week. Read more",
-   "content": "",
-   "image": "https://assetsio.gnwcdn.com/Game-Pass-Kotor.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "ts": 1797246929.847181,
-   "msg": 1642
-  },
   "5147b88eaf43": {
    "url": "https://www.eurogamer.net/path-of-exile-poe-2-launch-player-numbers-steam",
    "source": "Eurogamer",
@@ -13027,7 +13028,17 @@
    "image": "https://cdn.mos.cms.futurecdn.net/xeH5WwREN8xQuvEgGJcxV9-1920-80.jpg",
    "ts": 1797644260.6924188,
    "msg": 1987
+  },
+  "5ce0f5db020e": {
+   "url": "https://www.gematsu.com/2026/12/jujutsu-kaisen-rumble-survivaton-adds-panda-aoi-todo",
+   "source": "Gematsu",
+   "title": "Jujutsu Kaisen Rumble: Survivaton adds Panda, Aoi Todo",
+   "summary": "Panda and Aoi Todo will be playable characters in multiplayer survival game Jujutsu Kaisen Rumble: …",
+   "content": "Panda and Aoi Todo will be playable characters in multiplayer survival game Jujutsu Kaisen Rumble… Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Jujutsu-Kaisen-PV_12-19-26.jpg",
+   "ts": 1797668153.9729948,
+   "msg": 1988
   }
  },
- "updated_at": "2026-12-19T07:37:22Z"
+ "updated_at": "2026-12-19T08:19:49Z"
 }
