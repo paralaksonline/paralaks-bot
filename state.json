@@ -1,11 +1,6 @@
 {
  "telegram_offset": 990434172,
  "seen": {
-  "bd513d3567f7": 1796513004.0921707,
-  "52b829604b14": 1796513004.0922043,
-  "26072ad8eba3": 1796513004.0922105,
-  "84299603369b": 1796513004.092216,
-  "f9ab2c872e24": 1796513005.787046,
   "f9a27d56c3ea": 1796523823.3678555,
   "50f879b13514": 1796523823.3678555,
   "7ce7e0c72453": 1796523823.3678555,
@@ -2307,18 +2302,10 @@
   "2ea85945b5dd": 1797721281.6536589,
   "8f6216493f82": 1797721281.6536589,
   "0459e891f263": 1797721493.341319,
-  "451a8a9de8cf": 1797721494.9645324
+  "451a8a9de8cf": 1797721494.9645324,
+  "fdd3f39624ec": 1797723192.488376
  },
  "sent": [
-  {
-   "id": "84299603369b",
-   "ts": 1796513004.5869308,
-   "source": "Polygon",
-   "title": "GTA 6’s Soundtrack Falls Short in One Major Way",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 soundtrack lacks modern heavy bands",
-   "msg": 1067
-  },
   {
    "id": "1f0d54502c0a",
    "ts": 1796523879.2138011,
@@ -10085,19 +10072,18 @@
    "game": "The Witcher 4",
    "event": "witcher 4 director mourns bioware decline",
    "msg": 2005
+  },
+  {
+   "id": "fdd3f39624ec",
+   "ts": 1797723193.0328455,
+   "source": "Polygon",
+   "title": "Phantom Blade Zero Officially Getting Physical Release on PS5 in 2027",
+   "game": "Phantom Blade Zero",
+   "event": "phantom blade zero ps5 physical release 2027",
+   "msg": 2006
   }
  ],
  "pending": {
-  "b5a6aef125a4": {
-   "url": "https://www.polygon.com/star-wars-kotor-remake-bioware-interview/",
-   "source": "Polygon",
-   "title": "The Star Wars: KOTOR Remake Is Being Designed ‘The Way BioWare Thought 20 Years Ago’",
-   "summary": "The developers behind Star Wars: Knights of the Old Republic Remake reflect on the pressure of remaking a BioWare classic after the studio's closure.",
-   "content": "Knights of the Old Republic Remake will now feel some extra emotional heft to it when it launches, as fans still work through their grief. The team at Saber is in that same boat. In an interview with Polygon, the cast and crew behind the upcoming remake commented on the end of BioWare and the added responsibility that has been placed on what, just a few months ago, would have been a routine revisit.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/knights-of-the-old-republic-remake-droid-with-gun.jpg",
-   "ts": 1797260339.4413376,
-   "msg": 1660
-  },
   "20b4ba756013": {
    "url": "https://www.polygon.com/star-wars-kotor-remake-interview/",
    "source": "Polygon",
@@ -13087,7 +13073,17 @@
    "image": "https://cdn.mos.cms.futurecdn.net/AkFacW76y85sYo8Pq9Br5-1920-80.jpg",
    "ts": 1797721493.7643883,
    "msg": 2005
+  },
+  "fdd3f39624ec": {
+   "url": "https://www.polygon.com/phantom-blade-zero-physical-release-ps5-2027/",
+   "source": "Polygon",
+   "title": "Phantom Blade Zero Officially Getting Physical Release on PS5 in 2027",
+   "summary": "S-Game's Phantom Blade 0 will get a 2027 physical release, including a disc-based version for PlayStation 5.",
+   "content": "With an increasing number of video game publishers moving away from physical releases, fans were worried that this would be the case with Phantom Blade Zero . Well, there's good news and bad news. The good news is that Phantom Blade Zero will, in fact, get a physical release. However, it will only be available a few months after launch.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/phantom-blade-0.jpg",
+   "ts": 1797723193.0328536,
+   "msg": 2006
   }
  },
- "updated_at": "2026-12-19T23:08:49Z"
+ "updated_at": "2026-12-19T23:37:09Z"
 }
