@@ -1,11 +1,6 @@
 {
  "telegram_offset": 990434172,
  "seen": {
-  "bd599cd2516f": 1796492374.378227,
-  "b977c0e63bc4": 1796492374.378255,
-  "e9a01c605cb8": 1796492375.9420316,
-  "fd6a0815ce7b": 1796492377.5849965,
-  "4a6563c48add": 1796492379.3446014,
   "5474a4bf9e5a": 1796495200.6809728,
   "9dd42fb52467": 1796495206.8363695,
   "232edf7ee946": 1796495208.5689542,
@@ -2308,36 +2303,10 @@
   "e4f76b14521d": 1797699631.9970217,
   "0a4e4fa15f86": 1797699631.9970887,
   "6cdaae299007": 1797701322.4319654,
-  "203006865b2c": 1797701322.4320056
+  "203006865b2c": 1797701322.4320056,
+  "670b26f97090": 1797703144.6771808
  },
  "sent": [
-  {
-   "id": "b977c0e63bc4",
-   "ts": 1796492374.7419403,
-   "source": "Gematsu",
-   "title": "Yokai inn restoration game Mononoke Inn announced for PC",
-   "game": "Mononoke Inn",
-   "event": "mononoke inn announced for pc",
-   "msg": 1059
-  },
-  {
-   "id": "e9a01c605cb8",
-   "ts": 1796492376.3848782,
-   "source": "Gematsu",
-   "title": "Incremental city builder Forager: Kingdoms announced for PC",
-   "game": "Forager: Kingdoms",
-   "event": "forager kingdoms announced for pc",
-   "msg": 1060
-  },
-  {
-   "id": "fd6a0815ce7b",
-   "ts": 1796492378.1444905,
-   "source": "Gematsu",
-   "title": "Cozy mermaid adventure game Merky Bay announced for PC",
-   "game": "Merky Bay",
-   "event": "merky bay announced for pc",
-   "msg": 1061
-  },
   {
    "id": "9dd42fb52467",
    "ts": 1796495207.3688247,
@@ -13117,5 +13086,5 @@
    "msg": 2000
   }
  },
- "updated_at": "2026-12-19T17:32:39Z"
+ "updated_at": "2026-12-19T18:02:59Z"
 }
