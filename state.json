@@ -1,10 +1,6 @@
 {
  "telegram_offset": 990434172,
  "seen": {
-  "7954e842decb": 1796436331.4437037,
-  "fe9cff341772": 1796436331.4437037,
-  "059e4daca3d4": 1796436335.8604455,
-  "5cf9237f1084": 1796436337.3921764,
   "ee30993a1a70": 1796439717.6177492,
   "e65e146ffe8c": 1796447235.7707639,
   "b6bf9489fbae": 1796459184.250441,
@@ -2284,27 +2280,10 @@
   "02a7c17362c6": 1797644116.9544244,
   "e6af7b9d422b": 1797644260.3101408,
   "93d3ddf6c67b": 1797644261.892504,
-  "90f98d65cb59": 1797644261.8925548
+  "90f98d65cb59": 1797644261.8925548,
+  "7b01651538af": 1797646758.6603546
  },
  "sent": [
-  {
-   "id": "059e4daca3d4",
-   "ts": 1796436336.1920667,
-   "source": "IGN",
-   "title": "Brian's Voice Actor Recorded 15,000 Lines of Dialogue for GTA 6",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 brian voice actor 15000 lines",
-   "msg": 1051
-  },
-  {
-   "id": "5cf9237f1084",
-   "ts": 1796436337.7361808,
-   "source": "IGN",
-   "title": "Level 5 Boss Promises to Relax Professor Layton and the New World of Steam Streaming Restrictions Over Time Amid Backlash",
-   "game": "Professor Layton and the New World of Steam",
-   "event": "professor layton streaming restrictions relax level 5",
-   "msg": 1052
-  },
   {
    "id": "00afa3440ee8",
    "ts": 1796469691.485779,
@@ -13048,5 +13027,5 @@
    "msg": 1987
   }
  },
- "updated_at": "2026-12-19T01:41:37Z"
+ "updated_at": "2026-12-19T02:23:13Z"
 }
