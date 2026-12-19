@@ -2303,7 +2303,9 @@
   "26ccec22b36b": 1797704736.3050663,
   "e9104390ed82": 1797704736.3051004,
   "1503898ba557": 1797704736.3051114,
-  "094df4ef7ab1": 1797704736.3051186
+  "094df4ef7ab1": 1797704736.3051186,
+  "36ed8b911ffe": 1797707453.78488,
+  "4cd7993e51dd": 1797707453.78492
  },
  "sent": [
   {
@@ -10045,19 +10047,18 @@
    "game": "Grand Theft Auto III",
    "event": "shinji mikami begged capcom to localize gta 3",
    "msg": 2000
+  },
+  {
+   "id": "4cd7993e51dd",
+   "ts": 1797707454.1380854,
+   "source": "PC Gamer",
+   "title": "The Witcher 4 is still all about cool sidequests: 'This is something that people really like in our games'",
+   "game": "The Witcher 4",
+   "event": "the witcher 4 side quests focus interview",
+   "msg": 2001
   }
  ],
  "pending": {
-  "dc34b6c98538": {
-   "url": "https://www.gamesradar.com/games/action/armored-core-prisoners-vigil-designed-around-its-robust-single-player-experience-producer-says-fromsoftwares-new-approach-to-co-op-is-just-a-bonus/",
-   "source": "GamesRadar",
-   "title": "Armored Core Prisoner's Vigil designed around a \"robust single-player experience,\" producer says",
-   "summary": "It isn't just a rehash of Armored Core 6, either",
-   "content": "null Announced during The Game Awards last week, FromSoftware's next game is a brand-new Armored Core with a fresh approach to co-op – and, apparently, a fleshed-out singleplayer campaign to boot. Producer Yasunori Ogura teases as much in a new interview with Famitsu (as translated by Automaton ), revealing that Armored Core Prisoner's Vigil – FromSoftware's next big hit – isn't all about multiplayer action by any means. According to the developer, the studio actually designed the mech game around the premise of delivering a \"robust single-player experience\" with a solid, immersive story. The addition of two-player \"pilot and wingman\" style co-op, which has been quite the selling point for Prisoner's Vigil since its debut trailer at The Game Awards (with crossplay and the whole \"new approach to co-op\" that FromSoftware teased), adds variety to the upcoming Armored Core. But it doesn't replace its foundation, the singleplayer experience Ogura calls \"robust.\" That's great news for those of us more interested in riding solo. Armored Core Prisoner's Vigil sounds like it'll be downright massive, too, with director Masaru Yamamura admitting during the interview that there'll be more missions and options than there were in Armored Core 6 – although the playtime will be about the same, according to the lead. Still, that's quite a scale to look forward to. Plus, a hefty chunk of the new Armored Core is… well, new . It's not just Armored Core 6, the sequel. The campaign is entirely new, as are characters, so Yamamura and Ogura don't feel that any prior knowledge of Armored Core 6 is necessary. Heck, the protagonist is also original – so this might just be the best entry to lock into the series with if you've never dabbled in the more mech-y side of FromSoftware's challenging games. There's not long left to wait, either, thankfully, as Armored Core Prisoner's Vigil arrives sometime in 2027. Searching for even more to look forward to? Browse through our handy roundup of the best new games to wishlist right now.",
-   "image": "https://cdn.mos.cms.futurecdn.net/fHt9APJPjURQnExWz4K4Vg-1920-80.jpg",
-   "ts": 1797253488.3511436,
-   "msg": 1655
-  },
   "41f2aa389c1e": {
    "url": "https://www.gematsu.com/2026/12/they-are-here-alien-abduction-horror-launches-february-4-2027",
    "source": "Gematsu",
@@ -13047,7 +13048,17 @@
    "image": "https://cdn.mos.cms.futurecdn.net/CnJWdbuUXW9R6KxFBXdNef-1920-80.jpg",
    "ts": 1797701323.0314257,
    "msg": 2000
+  },
+  "4cd7993e51dd": {
+   "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4-is-still-all-about-cool-sidequests-this-is-something-that-people-really-like-in-our-games/",
+   "source": "PC Gamer",
+   "title": "The Witcher 4 is still all about cool sidequests: 'This is something that people really like in our games'",
+   "summary": "Like a Thanksgiving meal, the sides are the best part.",
+   "content": "<p><br></p> Speaking to PCG US editor-in-chief Tyler Wilde at The Game Awards, The Witcher 4 narrative director Philipp Weber spoke about the team's approach to side content and meeting the high standard CD Projekt Red set in its prior games. It sounds like we can expect more reactivity and agency even with TW4's next-gen production values, and Weber's words reminded me of one of my favorite quests the studio has done. Weber's words at the end made me think of Carnal Sins, a standout Witcher 3 quest where Geralt hunts down a serial killer. There comes a point where you encounter a man who may be the killer in flagrante delicto with his next victim, and you are presented with a snap decision to kill him on the spot or hear him out. Turns out, he's an unrelated serial killer, a professional peer of the guy you're actually hunting. If you paid close enough attention to the clues, you'll probably be more inclined to hear him out first, and be pointed toward your actual target. If you kill him on impulse, though, the quest will wrap up on a high note, as if you'd caught the actual guy. The real killer escapes the city to start over somewhere else, sending you a taunting letter later in the game. I love this twist to an already-great quest, and would appreciate seeing more like it from CDPR. Cyberpunk and The Witcher generally have great reactivity and variability in the overall arcs of their stories, but not within individual quests⁠—maybe just a binary choice at the end. I'm not knocking it: CDPR sidequests being great self-contained stories with minimal reactivity has resulted in some of my all-time favorites, like Sinnerman in Cyberpunk 2077, but I think it presents an area of growth for CDPR's quest designers. Prior experiments in more holistically reactive quests like Carnal Sins give me cause for great excitement. 2027 games : All the upcoming games Best PC games : Our all-time favorites Free PC games : Freebie fest Best FPS games : Finest gunplay Best RPGs : Grand adventures Best co-op games : Better together",
+   "image": "https://cdn.mos.cms.futurecdn.net/R2DAkfnnn9DAxm2iG8wjcA-1920-80.jpg",
+   "ts": 1797707454.1380932,
+   "msg": 2001
   }
  },
- "updated_at": "2026-12-19T18:29:31Z"
+ "updated_at": "2026-12-19T19:14:49Z"
 }
