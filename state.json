@@ -1,10 +1,6 @@
 {
  "telegram_offset": 990434172,
  "seen": {
-  "334f94346d83": 1796486451.406211,
-  "838004a4783d": 1796486460.9970741,
-  "434fe2318c9a": 1796486462.5676913,
-  "8878759e7c4c": 1796486464.1102383,
   "bd599cd2516f": 1796492374.378227,
   "b977c0e63bc4": 1796492374.378255,
   "e9a01c605cb8": 1796492375.9420316,
@@ -2303,36 +2299,13 @@
   "da12aa5e463c": 1797694193.3631077,
   "3092f1ac645b": 1797694195.0002315,
   "04cbf0f571eb": 1797694195.0003304,
-  "a732b7e92f39": 1797695808.7923243
+  "a732b7e92f39": 1797695808.7923243,
+  "c97f476d1f8a": 1797697592.0768852,
+  "fe53b49ef0e2": 1797697768.6001675,
+  "77da26133e44": 1797697768.6001973,
+  "73ef134524b4": 1797697768.6002126
  },
  "sent": [
-  {
-   "id": "838004a4783d",
-   "ts": 1796486461.367563,
-   "source": "Gematsu",
-   "title": "Silver Palace version 1.0 ‘Burned to Cinders’ launch trailer, details",
-   "game": "Silver Palace",
-   "event": "silver palace version 1.0 launch trailer",
-   "msg": 1056
-  },
-  {
-   "id": "434fe2318c9a",
-   "ts": 1796486462.9101117,
-   "source": "IGN",
-   "title": "Another 99 Incredible Details in GTA 6",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 incredible details breakdown",
-   "msg": 1057
-  },
-  {
-   "id": "8878759e7c4c",
-   "ts": 1796486464.5601132,
-   "source": "Polygon",
-   "title": "Rockstar Just Preserved GTA 6's Development In An Unprecedented Way",
-   "game": "Grand Theft Auto VI",
-   "event": "rockstar preserves gta 6 development materials",
-   "msg": 1058
-  },
   {
    "id": "b977c0e63bc4",
    "ts": 1796492374.7419403,
@@ -13112,5 +13085,5 @@
    "msg": 1997
   }
  },
- "updated_at": "2026-12-19T16:00:43Z"
+ "updated_at": "2026-12-19T16:33:23Z"
 }
