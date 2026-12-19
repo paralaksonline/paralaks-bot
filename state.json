@@ -1,8 +1,6 @@
 {
  "telegram_offset": 990434172,
  "seen": {
-  "00afa3440ee8": 1796469691.1151602,
-  "988900029b9b": 1796469692.685886,
   "fa7738a04faf": 1796473201.3553941,
   "6c06fb275c6b": 1796473206.360724,
   "56a17de4eab9": 1796477508.4720597,
@@ -2285,18 +2283,11 @@
   "19f8cb39b17f": 1797676149.867725,
   "60828a9686e7": 1797676149.867725,
   "9f7be9eebf45": 1797677959.3782349,
-  "2ee0c696ee2a": 1797678007.1375115
+  "2ee0c696ee2a": 1797678007.1375115,
+  "fb242a5ed7a2": 1797679658.3709624,
+  "f2dd5f956e05": 1797679676.7889426
  },
  "sent": [
-  {
-   "id": "00afa3440ee8",
-   "ts": 1796469691.485779,
-   "source": "Polygon",
-   "title": "Forget Silksong DLC, 2026's Best Metroidvania Is a Must-Play on Steam",
-   "game": "Monomoon",
-   "event": "monomoon metroidvania highlighted on steam",
-   "msg": 1053
-  },
   {
    "id": "6c06fb275c6b",
    "ts": 1796473206.7913666,
@@ -10036,19 +10027,18 @@
    "game": "Jujutsu Kaisen Rumble: Survivaton",
    "event": "jujutsu kaisen rumble survivaton adds panda aoi todo",
    "msg": 1988
+  },
+  {
+   "id": "f2dd5f956e05",
+   "ts": 1797679677.208876,
+   "source": "PC Gamer",
+   "title": "Vampire Survivors dev surprise launches a party game where you throw rocks as each other, and it's free until Sunday",
+   "game": "Vampire Party",
+   "event": "vampire survivors dev launches vampire party",
+   "msg": 1989
   }
  ],
  "pending": {
-  "5147b88eaf43": {
-   "url": "https://www.eurogamer.net/path-of-exile-poe-2-launch-player-numbers-steam",
-   "source": "Eurogamer",
-   "title": "Path of Exile 2 breaks player records as full 1.0 launch arrives, reaching nearly 1 million concurrent players across all platforms",
-   "summary": "Action-RPG heavyweight Path of Exile 2 has launched, in full 1.0 form, breaking its player records in doing so, reaching nearly 1 million people concurrently. Read more",
-   "content": "",
-   "image": "https://assetsio.gnwcdn.com/path-of-exile-2_SYf71x8.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "ts": 1797246931.7264411,
-   "msg": 1643
-  },
   "2ae7bf717408": {
    "url": "https://www.polygon.com/magic-arena-pro-tour-qualifiers-best-of-one-pay-to-win/",
    "source": "Polygon",
@@ -13038,7 +13028,17 @@
    "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Jujutsu-Kaisen-PV_12-19-26.jpg",
    "ts": 1797668153.9729948,
    "msg": 1988
+  },
+  "f2dd5f956e05": {
+   "url": "https://www.pcgamer.com/games/vampire-survivors-dev-surprise-launches-a-party-game-where-you-throw-rocks-as-each-other-and-its-free-until-sunday/",
+   "source": "PC Gamer",
+   "title": "Vampire Survivors dev surprise launches a party game where you throw rocks as each other, and it's free until Sunday",
+   "summary": "Toss your friends in Vampire Party.",
+   "content": "<p>Rick has been fascinated by PC gaming since he was seven years old, when he used to sneak into his dad's home office for covert sessions of Doom. He grew up on a diet of similarly unsuitable games, with favourites including Quake, Thief, Half-Life and Deus Ex. Between 2013 and 2022, Rick was games editor of Custom PC magazine and associated website <a href=\"http://bit-tech.net/\" target=\"_blank\">bit-tech.net</a>. But he's always kept one foot in freelance games journalism, writing for publications like Edge, Eurogamer, the Guardian and, naturally, PC Gamer. While he'll play anything that can be controlled with a keyboard and mouse, he has a particular passion for first-person shooters and immersive sims.</p> Vampire Survivors developer poncle has an early Christmas gift for players—a madcap multiplayer party game all about throwing stuff at one another, and it's free over the weekend. Dropping unexpectedly from Steam's rafters on Friday, Vampire Party is a couch-competitive party game in which up to four players battle brawl by proxy through chucking objects. Any object that litters the battlefield can be used, from garlic-shaped rocks to explosive rockets. The 18 playable characters also have special weapons and can even use other opponents as projectiles. In a Steam post , poncle explained the origins of this peculiar spinoff: \"As a fan of local and multiplayer couch co-op games, I've been wanting to make something like Vampire Party for over 20 years\" the developer wrote, citing PS1 party games like Crash Bash and Poy Poy as inspirations. Vampire Party started out as an experiment at the studio. But it was seemingly placed to one side as poncle focussed on bigger projects like Vampire Crawlers . The developer has grown enormously since the release of Vampire Survivors back in 2022. Having opened numerous satellite studios in countries like Italy and Japan, poncle had over 15 projects on the go as of April this year (including DLC and updates) as of April this year. At some point, poncle retrieved Vampire Party from the prototype bin and handed it to one of these studios. \"Over the years we've accumulated quite a few prototypes and rogue projects,\" poncle explained. \"With several large prototypes already in production, it seemed like a good opportunity for one of our new teams to pick up one of those prototypes and actually finish something relatively small and lighthearted.\" Poncle also hopes that Vampire Party will \"bring more attention to this kind of game\", especially the recently released Crushed Nuts , which was published by poncle presents early this week. Perhaps for this reason, Vampire Crawlers is available for free until Sunday 4:00 PM GMT, after which it will be priced at $2 (£1.50). 2027 games : All the upcoming games Best PC games : Our all-time favorites Free PC games : Freebie fest Best FPS games : Finest gunplay Best RPGs : Grand adventures Best co-op games : Better together",
+   "image": "https://cdn.mos.cms.futurecdn.net/UEAAbV2C5EhTD7AMrgpUm6-1920-80.jpg",
+   "ts": 1797679677.2088802,
+   "msg": 1989
   }
  },
- "updated_at": "2026-12-19T11:04:02Z"
+ "updated_at": "2026-12-19T11:31:53Z"
 }
