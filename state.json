@@ -1,8 +1,6 @@
 {
  "telegram_offset": 990434172,
  "seen": {
-  "d0c54e4f3248": 1796427123.3592937,
-  "0af266ac6814": 1796427127.4975402,
   "7954e842decb": 1796436331.4437037,
   "fe9cff341772": 1796436331.4437037,
   "059e4daca3d4": 1796436335.8604455,
@@ -2279,18 +2277,10 @@
   "8a71763c4a82": 1797632930.438078,
   "46bdba8573a2": 1797634928.831933,
   "8c2dce53c7a9": 1797634928.831962,
-  "a97ca4d55ae3": 1797636276.6606843
+  "a97ca4d55ae3": 1797636276.6606843,
+  "b67f5e81cfd3": 1797638221.357076
  },
  "sent": [
-  {
-   "id": "0af266ac6814",
-   "ts": 1796427128.0427594,
-   "source": "IGN",
-   "title": "Marvel's Iron Man Was Reportedly Removed From The Game Awards Following Gameplay Leak",
-   "game": "Marvel's Iron Man",
-   "event": "marvels iron man removed from game awards",
-   "msg": 1050
-  },
   {
    "id": "059e4daca3d4",
    "ts": 1796436336.1920667,
@@ -13034,5 +13024,5 @@
    "msg": 1985
   }
  },
- "updated_at": "2026-12-18T23:28:31Z"
+ "updated_at": "2026-12-19T00:00:55Z"
 }
