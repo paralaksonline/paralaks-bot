@@ -2306,7 +2306,9 @@
   "73ef134524b4": 1797697768.6002126,
   "cee9487d68a4": 1797699619.8307457,
   "e4f76b14521d": 1797699631.9970217,
-  "0a4e4fa15f86": 1797699631.9970887
+  "0a4e4fa15f86": 1797699631.9970887,
+  "6cdaae299007": 1797701322.4319654,
+  "203006865b2c": 1797701322.4320056
  },
  "sent": [
   {
@@ -10102,19 +10104,18 @@
    "game": "BioShock",
    "event": "bioshock remake passes 1 million wishlists",
    "msg": 1999
+  },
+  {
+   "id": "203006865b2c",
+   "ts": 1797701323.0314157,
+   "source": "GamesRadar",
+   "title": "Resident Evil's Shinji Mikami loved GTA 3 so much he \"begged\" Capcom to localize it for Japan",
+   "game": "Grand Theft Auto III",
+   "event": "shinji mikami begged capcom to localize gta 3",
+   "msg": 2000
   }
  ],
  "pending": {
-  "191f99a2f44c": {
-   "url": "https://www.videogameschronicle.com/news/sega-is-asking-fans-to-vote-for-its-10-selected-titles-for-2027-to-decide-which-classic-ips-get-new-merch-and-events/",
-   "source": "VGC",
-   "title": "Sega is asking fans to vote for its 10 ‘Selected Titles’ for 2027, to decide which classic IPs get new merch and events",
-   "summary": "2026's Selected Titles included Out Run, Streets of Rage and Nights",
-   "content": "2026's Selected Titles included Out Run, Streets of Rage and Nights… Source",
-   "image": "https://www.videogameschronicle.com/files/2026/12/sega-poll.jpg",
-   "ts": 1797253486.562031,
-   "msg": 1654
-  },
   "dc34b6c98538": {
    "url": "https://www.gamesradar.com/games/action/armored-core-prisoners-vigil-designed-around-its-robust-single-player-experience-producer-says-fromsoftwares-new-approach-to-co-op-is-just-a-bonus/",
    "source": "GamesRadar",
@@ -13104,7 +13105,17 @@
    "image": "https://assetsio.gnwcdn.com/Screenshot-2026-12-19-at-16.14.18.png?width=690&quality=85&format=jpg&auto=webp",
    "ts": 1797699632.4406362,
    "msg": 1999
+  },
+  "203006865b2c": {
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/resident-evil-creator-shinji-mikami-loved-gta-3-so-much-he-begged-capcoms-president-to-localize-it-for-japan/",
+   "source": "GamesRadar",
+   "title": "Resident Evil's Shinji Mikami loved GTA 3 so much he \"begged\" Capcom to localize it for Japan",
+   "summary": "\"I actually recorded gameplay footage onto a VHS tape and went directly to the company president\"",
+   "content": "null Grand Theft Auto 3 obviously wasn't the first GTA game – or the first open-world game – but its 2001 debut proved such a success that the entire industry took notice. Shinji Mikami, best known for leading development of the original Resident Evil, was one of the game's many fans, even before it got an official Japanese release. In fact, he loved GTA 3 so much that he begged Capcom leadership to localize it for Japan. \"Back when I was at Capcom, I imported Grand Theft Auto III from overseas to play it,\" Mikami said in a 2008 essay on the influence of Western games, which was recently translated by Shmuplations . \"It was so fun that I actually recorded gameplay footage onto a VHS tape and went directly to the company president to beg him to let us localize it.\" Mikami doesn't detail how that meeting went, but he must have made some impression, because Capcom did end up bringing GTA 3 to Japan in 2003, two years after its initial release in the US and Europe. Capcom's partnership with Rockstar and Take-Two would even continue for the Japanese releases of Vice City and San Andreas. In fact, GTA 3 may even be partly responsible for the creation of CERO, the Japanese equivalent of the ESRB or PEGI. Capcom founder Kenzo Tsujimoto was an advocate for self-regulation of content within the gaming industry, helping convince Sony that it should be third-party developers – not first-party platform holders – who dictate what content is released. As president of the Computer Entertainment Supplier's Associate, he presided over the creation of CERO shortly before the launch of GTA 3 in Japan. \"Before GTA 3 could be released, all this had to happen,\" Capcom localization producer Tetsu Takahashi said in an interview with Time Extension . \"So you could say that GTA 3, in part, helped shape the games industry in Japan into what it is today. We now have an independent rating board, much like the movies.\" There is, of course, another notable connection between Capcom and Rockstar. In 2000, Capcom began funding a cowboy game at a US developer called Angel Studios. Development seemingly went nowhere, and Capcom eventually pulled the plug – but Angel Studios was eventually bought by Take-Two Interactive, who rebranded the company as Rockstar San Diego. That cowboy game became Red Dead Revolver, which in turn spawned the Red Dead Redemption series, Rockstar's other multi-million selling open-world epic. I guess Rockstar and Capcom both owe a lot to each others' influence. Grand Theft Auto made Hideo Kojima \"appreciate how amazing Western games were,\" but he couldn't make his own GTA because \"my programmers would get furious with me!\"",
+   "image": "https://cdn.mos.cms.futurecdn.net/CnJWdbuUXW9R6KxFBXdNef-1920-80.jpg",
+   "ts": 1797701323.0314257,
+   "msg": 2000
   }
  },
- "updated_at": "2026-12-19T17:04:28Z"
+ "updated_at": "2026-12-19T17:32:39Z"
 }
