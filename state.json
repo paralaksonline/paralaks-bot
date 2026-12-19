@@ -1,7 +1,6 @@
 {
  "telegram_offset": 990434172,
  "seen": {
-  "750a9e22dc62": 1796501893.3526294,
   "d4ffd71dba20": 1796504985.496753,
   "3a80945131c8": 1796504985.4967823,
   "070043df30d0": 1796510262.5165453,
@@ -2303,7 +2302,8 @@
   "094df4ef7ab1": 1797704736.3051186,
   "36ed8b911ffe": 1797707453.78488,
   "4cd7993e51dd": 1797707453.78492,
-  "2f3763915c0d": 1797710919.743451
+  "2f3763915c0d": 1797710919.743451,
+  "127fc697a1f4": 1797712681.798733
  },
  "sent": [
   {
@@ -10063,19 +10063,18 @@
    "game": "Megabonk",
    "event": "megabonk creator reveals identity as dani",
    "msg": 2002
+  },
+  {
+   "id": "127fc697a1f4",
+   "ts": 1797712682.1695766,
+   "source": "PC Gamer",
+   "title": "Guild Wars 3 reveals final playable race: glowing elves with a 'sorrowful' history that ended 'well before the age of Guild Wars 1 and 2'",
+   "game": "Guild Wars 3",
+   "event": "guild wars 3 final playable race revealed",
+   "msg": 2003
   }
  ],
  "pending": {
-  "7a4eaf768596": {
-   "url": "https://www.pcgamer.com/games/rpg/knights-of-the-old-republic-remake-no-longer-based-on-d-and-d-mechanics-but-its-still-party-based-its-still-tactical/",
-   "source": "PC Gamer",
-   "title": "Knights of the Old Republic Remake no longer based on D&D mechanics, but 'it's still party-based, it's still tactical'",
-   "summary": "Unclear if I'll still be slamming the Power Attack button as much as I used to.",
-   "content": "<p><br></p> Speaking to PCG US editor-in-chief Tyler Wilde at The Game Awards, Knights of the Old Republic Remake game directors Ivan Zorkić and Uroš Banješević provided the first titbits of what we can expect from the revamped RPG's character building and combat. The original game's Dungeons & Dragons Third Edition-derived ruleset sounds like it's fully out. OG KotOR's skills, attributes, feats, and d20-based combat are immediately recognizable to anyone who's played Dungeons & Dragons. I actually had the opposite experience, being introduced to D&D through KotOR and BioWare's other games. But even with that mutual intelligibility, KotOR already made big changes to D&D mechanics to introduce more active gameplay for a console audience. Selecting between attack types like Flurry or Power Attack immediately springs to mind for me. So as much as KotOR is one of my all-time favorites, it's also an awkward midpoint in the evolution from BioWare's CRPGs to its explosively popular action-RPGs like Mass Effect or Dragon Age: Inquisition. KotOR's combat and character building strike me as prime candidates for modern reinterpretation. As for what Saber might be taking from KotOR 2, most discussion of Obsidian's cult classic sequel centers on its characters and dark sensibility, but it did take a ton of huge, underappreciated gameplay swings I could see Saber wanting to emulate. Here's the shortlist that immediately sprang to mind for me: Prestige classes like Jedi Watchman Feats to make blasters and unarmed fighting competitive with lightsabers Item crafting and deeper upgrades Companion influence tracking Of those, I think crafting, upgrades, and blaster balance are the most likely to get serious consideration by Saber. Nothing will ever replace the original game in my heart, but I am getting more and more excited to see Saber's interpretation of this story and world. 2026 games : All the upcoming games Best PC games : Our all-time favorites Free PC games : Freebie fest Best FPS games : Finest gunplay Best RPGs : Grand adventures Best co-op games : Better together",
-   "image": "https://cdn.mos.cms.futurecdn.net/YmkcyuuxhRBgPE8XbLp6Ci-1920-80.png",
-   "ts": 1797260334.0633426,
-   "msg": 1657
-  },
   "a0fd8dae94b9": {
    "url": "https://www.pcgamer.com/games/rpg/the-kotor-remake-wont-be-word-for-word-retelling-the-original-its-the-same-characters-its-the-same-story-but-some-things-are-a-little-bit-different/",
    "source": "PC Gamer",
@@ -13065,7 +13064,17 @@
    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/09/knight.jpg",
    "ts": 1797710920.134932,
    "msg": 2002
+  },
+  "127fc697a1f4": {
+   "url": "https://www.pcgamer.com/games/mmo/guild-wars-3-reveals-final-playable-race-glowing-elves-with-a-sorrowful-history-that-ended-well-before-the-age-of-guild-wars-1-and-2/",
+   "source": "PC Gamer",
+   "title": "Guild Wars 3 reveals final playable race: glowing elves with a 'sorrowful' history that ended 'well before the age of Guild Wars 1 and 2'",
+   "summary": "\"Being beautiful should be the least interesting thing about this new species.\"",
+   "content": "<p><br></p> I always felt that Guild Wars 2's lineup of playable races seemed like a gallery of intentional trope reversals. The humans were not a glorious empire, but the shadow of one, abandoned by their gods. The orc-like, feline charr weren't brutish and stupid, but instead technologically advanced, secular, and organized. A fan favorite, the sylvari, were like elves if instead of being super old and wise they were super young and naive—as a species, they had just come into existence a couple decades before the game takes place. With Guild Wars 3 on the way, it's time for a new gaggle of playable peoples. If you found yourself longing for that classic vision of a vaguely magical hottie with pointed ears and a storied, magical history, you may want to give a look to the final species to be unveiled for the game: the vahti. If you're a sylvari fan disappointed that these guys aren't plants, hey, at least they're still bioluminescent. Still, it sounds like from the above spotlight video that there is an attempt being made to differentiate these guys from the stock fantasy elf. \"We're really striving to avoid that one-note pitfall of the 'beautiful fantasy race,'\" said ArenaNet concept artist Lexxy Douglass in the video. \"Being beautiful should be the least interesting thing about this new species. Their story is a sorrowful one, and it ends well before the age of Guild Wars 1 and 2.\" If you haven't been keeping up with the other playable options in Guild Wars 3, they will be familiar if you've played GW2: humans, the tiny-but-smart subterranean asura, and the kodan, which are giant bear people. Only one of these options is bear people, so my choice will be easy. 2027 games : All the upcoming games Best PC games : Our all-time favorites Free PC games : Freebie fest Best FPS games : Finest gunplay Best RPGs : Grand adventures Best co-op games : Better together",
+   "image": "https://cdn.mos.cms.futurecdn.net/mJes9DSxmpjnH8fCVxz7Qk-1920-80.png",
+   "ts": 1797712682.1695805,
+   "msg": 2003
   }
  },
- "updated_at": "2026-12-19T20:12:35Z"
+ "updated_at": "2026-12-19T20:41:57Z"
 }
