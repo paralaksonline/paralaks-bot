@@ -1,7 +1,6 @@
 {
  "telegram_offset": 990434172,
  "seen": {
-  "070043df30d0": 1796510262.5165453,
   "bd513d3567f7": 1796513004.0921707,
   "52b829604b14": 1796513004.0922043,
   "26072ad8eba3": 1796513004.0922105,
@@ -2303,18 +2302,10 @@
   "2f3763915c0d": 1797710919.743451,
   "127fc697a1f4": 1797712681.798733,
   "dd5eccc8cf9d": 1797714408.628167,
-  "5d2ff254f27d": 1797714408.628202
+  "5d2ff254f27d": 1797714408.628202,
+  "0b3979fce177": 1797719862.8307457
  },
  "sent": [
-  {
-   "id": "070043df30d0",
-   "ts": 1796510262.8646584,
-   "source": "Polygon",
-   "title": "Fortnite Officially Beats All-Time Player Peak with Drake Live Event",
-   "game": "Fortnite",
-   "event": "fortnite beats all time player peak drake event",
-   "msg": 1066
-  },
   {
    "id": "84299603369b",
    "ts": 1796513004.5869308,
@@ -10072,19 +10063,18 @@
    "game": "Guild Wars 3",
    "event": "guild wars 3 final playable race revealed",
    "msg": 2003
+  },
+  {
+   "id": "0b3979fce177",
+   "ts": 1797719863.3447893,
+   "source": "IGN",
+   "title": "'Think About It as a Season of TV,' Matsuno On Why Lost Order is a Live Service RPG | IGN Interview",
+   "game": "Lost Order",
+   "event": "lost order live service rpg details",
+   "msg": 2004
   }
  ],
  "pending": {
-  "a0fd8dae94b9": {
-   "url": "https://www.pcgamer.com/games/rpg/the-kotor-remake-wont-be-word-for-word-retelling-the-original-its-the-same-characters-its-the-same-story-but-some-things-are-a-little-bit-different/",
-   "source": "PC Gamer",
-   "title": "The KOTOR Remake won't be word-for-word retelling the original: 'It's the same characters, it's the same story, but some things are a little bit different'",
-   "summary": "\"Muchu shaka paka.\"",
-   "content": "<p>Jody's first computer was a Commodore 64, so he remembers having to use a code wheel to play Pool of Radiance. A former music journalist who interviewed everyone from Giorgio Moroder to Trent Reznor, Jody also co-hosted Australia's first radio show about videogames, <a href=\"https://zedgamesau.net/tag/jody-macgregor\" target=\"_blank\">Zed Games</a>. He's written for <a href=\"https://www.rockpapershotgun.com/authors/jody-macgregor\" target=\"_blank\">Rock Paper Shotgun</a>, The Big Issue, <a href=\"https://www.gamesradar.com/author/jody-macgregor/\" target=\"_blank\">GamesRadar</a>, <a href=\"http://www.zam.com/author/jody-macgregor\" target=\"_blank\">Zam</a>, <a href=\"https://web.archive.org/web/20170606042647/http://www.glixel.com/contributor/jody-macgregor\" target=\"_blank\">Glixel</a>, <a href=\"https://fiveoutoftenmagazine.com/downloads/issue-16-identity/\" target=\"_blank\">Five Out of Ten Magazine</a>, and <a href=\"https://web.archive.org/web/20171009125722/https://www.playboy.com/authors/jody-macgregor\" target=\"_blank\">Playboy.com</a>, whose cheques with the bunny logo made for fun conversations at the bank. Jody's first article for PC Gamer was about the <a href=\"https://www.pcgamer.com/the-audio-of-alien-isolation/\">audio of Alien Isolation</a>, published in 2015, and since then he's written about <a href=\"https://www.pcgamer.com/why-silent-hill-belongs-on-pc/\">why Silent Hill belongs on PC</a>, <a href=\"https://www.pcgamer.com/10-years-on-recettear-an-item-shops-tale-is-still-the-best-fantasy-shopkeeper-tycoon-game/\">why Recettear: An Item Shop's Tale is the best fantasy shopkeeper tycoon game</a>, and <a href=\"https://www.pcgamer.com/there-is-so-so-much-weird-shit-in-lost-ark/\">how weird Lost Ark can get</a>. Jody edited PC Gamer Indie from 2017 to 2018, and he eventually lived up to his promise to play every Warhammer videogame.</p> The Knights of the Old Republic Remake trailer was a high point of The Game Awards, despite leaking beforehand . Jennifer Hale, who played Bastila Shan in the original and does so again in the remake, was joined on stage by Alix Wilton Regan and Benn Starr, who will be providing voices for the player-character, who was silent in the original game. This has always been advertised as a remake rather than a remaster, and some changes were inevitable. Changes to the story of such a beloved game might be more contentious, however. Backstage, PC Gamer's US editor-in-chief spoke to game directors Ivan Zorkić and Uroš Banješević and asked how much the script has been altered. \"We use this term we came up with,\" Zorkić replied, \"which is the campfire principle. The idea is that you have these campfires throughout history and legends being told and carried over, but different storytellers. So the legend is the same; the storyteller is different. It's the same story, different storyteller. We are aiming for the story and the game that people remember, not exactly how it was, but how they remember it in their mind. So there are some changes for various reasons, especially due to the way that technology has advanced, and now we have—it's not just graphics, it's the ability of more dynamic storytelling. It's not just static people talking in one place. It's true gameplay, and it's more interactive.\" Conversations in Knights of the Old Republic were pretty still affairs, with people standing a set distance apart and talking in turns while a few NPCs wandered past in the background. Moments like the one where Bastila Shan uses her Force powers to playfully trip Mission would definitely be improved if they happened more dynamically. During a walk-and-talk perhaps, rather than an awkwardly staged exchange. There's also the matter of the lore. One of the changes you can see in the trailer is the addition of a new Jedi to the Council, one of the blind species called Miraluka, like Visas Marr from KotOR 2. Another is that shot of Revan posed with two lightsabers like the recent statuette. Additions that tie KOTOR to other",
-   "image": "https://cdn.mos.cms.futurecdn.net/Z93UNS42UNRNDFyW7T7DAN-1920-80.jpg",
-   "ts": 1797260335.9325936,
-   "msg": 1658
-  },
   "e9e3d39385f6": {
    "url": "https://www.gamesradar.com/games/rpg/star-wars-knights-of-the-old-republic-remake-lead-acknowledges-skepticism-over-the-rpgs-voiced-protagonists-but-we-really-think-we-made-the-right-choice/",
    "source": "GamesRadar",
@@ -13074,7 +13064,17 @@
    "image": "https://cdn.mos.cms.futurecdn.net/mJes9DSxmpjnH8fCVxz7Qk-1920-80.png",
    "ts": 1797712682.1695805,
    "msg": 2003
+  },
+  "0b3979fce177": {
+   "url": "https://www.ign.com/articles/final-fantasys-matsuno-yoshida-cygames-okada-lost-order-interview",
+   "source": "IGN",
+   "title": "'Think About It as a Season of TV,' Matsuno On Why Lost Order is a Live Service RPG | IGN Interview",
+   "summary": "While Matsuno sees it as entertainment, the setting of Lost Order allows him to explore different political topics and class struggle through its characters.",
+   "content": "Lost Order had made a strong first impression when it was revealed at The Game Awards 2026 as a narrative-heavy turn-based RPG with a story written and directed by Yasumi Matsuno. His history with Square Enix includes directing Final Fantasy Tactics and Vagrant Story and writing Final Fantasy XII – building out the world of Ivalice, for those deep in the Final Fantasy weeds. Lost Order presents itself to have a similar political edge where class struggle and revolution are at the core of the story; that was a big part of my recent conversation with Matsuno himself. With this being a free-to-play game with gacha mechanics, however, the excitement had been somewhat tempered. So, along with game director Yuji Okada from Cygames, we talked about gacha and why they went with the live service model for Lost Order. While the monetization model hasn't been fully developed yet, they talked about playable content not being locked behind a paywall and balancing difficulty so you don't need to spend money; that, of course, remains to be seen. But Matsuno mentions live service as a different way to tell stories; he sees Lost Order as having seasons of TV rather than a feature-length film like other console-style RPGs. Alongside long-time Final Fantasy designer Akihiko Yoshida, it harkens back to the classics they worked on. While there's more to learn about Lost Order before it launches sometime in 2027 for PC and mobile, below is my full conversation with Matsuno, Yoshida, and Okada. This interview was edited for clarity and readability with answers given through an interpreter. IGN: Many of your stories are politically charged, and obviously there's a lot of that here in Lost Order. To you, why is it still important to tell these kinds of stories? Matsuno: First, it's just something I'm really interested in, telling these kinds of political stories. The second thing is that players all over the world are facing these problems right now, so it's very much a theme that's universal. Before I entered the games industry, I was a writer covering stuff for newspapers and magazines with interviews and articles on economic topics. Given I've always had an interest in political issues, it's possible that I have a little bit more of that than other writers – so, maybe that's why. About this game specifically, it's set in the city of Goldhaven which is very artificial in the sense that it's tiered where all sorts of people live, from the very wealthy to the very impoverished. There's clearly a gap of wealth and prosperity that's palpable. And Roz, the protagonist, and his friends are forced to confront all of those harsh realities that are present in their city. Obviously, we cover social problems but it's not focused exclusively on that. It's not super rigid or always heavy, and in some of the content we showed, there's levity and more fantastical elements, and the main story will focus on the adventuring aspect. I'm not necessarily a social journalist or critic, I'm an entertainer first and foremost. My goal is to depict this coming of age story for these four kids where they face all these problems and overcome them primarily as entertainment. IGN: The main characters seem to be part of a prestigious academy – could you share more on how they end up being what seems like revolutionaries in the story? Matsuno: Of course, we can't talk about that in too much detail, but what we can say is that the protagonists are not super well off. In fact, they're on the poorer side, I would say. They're also orphans. It's explained in the story – something happens and then they're given a chance to attend the academy. It's cool the way it works. I wish all young people had this opportunity these days, to be able to rise up even if they start poor. IGN: Upward mobility. Matsuno: Upward mobility. IGN: Tell me more about the background of the world that has been built for this game – what's the bigger picture of Lost Order? Matsuno: The city is built on a really s",
+   "image": "https://assets-prd.ignimgs.com/2026/12/19/lost-order-story-screen-2-1797710610678.png",
+   "ts": 1797719863.3447955,
+   "msg": 2004
   }
  },
- "updated_at": "2026-12-19T22:06:19Z"
+ "updated_at": "2026-12-19T22:41:39Z"
 }
