@@ -2302,7 +2302,8 @@
   "1503898ba557": 1797704736.3051114,
   "094df4ef7ab1": 1797704736.3051186,
   "36ed8b911ffe": 1797707453.78488,
-  "4cd7993e51dd": 1797707453.78492
+  "4cd7993e51dd": 1797707453.78492,
+  "2f3763915c0d": 1797710919.743451
  },
  "sent": [
   {
@@ -10053,19 +10054,18 @@
    "game": "The Witcher 4",
    "event": "the witcher 4 side quests focus interview",
    "msg": 2001
+  },
+  {
+   "id": "2f3763915c0d",
+   "ts": 1797710920.1349263,
+   "source": "Polygon",
+   "title": "Megabonk Creator Finally Reveals Their Secret Identity",
+   "game": "Megabonk",
+   "event": "megabonk creator reveals identity as dani",
+   "msg": 2002
   }
  ],
  "pending": {
-  "41f2aa389c1e": {
-   "url": "https://www.gematsu.com/2026/12/they-are-here-alien-abduction-horror-launches-february-4-2027",
-   "source": "Gematsu",
-   "title": "They Are Here: Alien Abduction Horror launches February 4, 2027",
-   "summary": "They Are Here: Alien Abduction Horror will launch for PlayStation 5, Xbox Series, and PC …",
-   "content": "They Are Here: Alien Abduction Horror will launch for PlayStation 5, Xbox Series, and PC … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/They-Are-Here_12-14-26.jpg",
-   "ts": 1797260332.3457336,
-   "msg": 1656
-  },
   "7a4eaf768596": {
    "url": "https://www.pcgamer.com/games/rpg/knights-of-the-old-republic-remake-no-longer-based-on-d-and-d-mechanics-but-its-still-party-based-its-still-tactical/",
    "source": "PC Gamer",
@@ -13055,7 +13055,17 @@
    "image": "https://cdn.mos.cms.futurecdn.net/R2DAkfnnn9DAxm2iG8wjcA-1920-80.jpg",
    "ts": 1797707454.1380932,
    "msg": 2001
+  },
+  "2f3763915c0d": {
+   "url": "https://www.polygon.com/megabonk-vedinad-creator-dani-revealed/",
+   "source": "Polygon",
+   "title": "Megabonk Creator Finally Reveals Their Secret Identity",
+   "summary": "Vedinad, the creator of 2025's viral roguelike game, Megabonk, has stepped out of the shadows and revealed themselves to be the popular YouTuber Dani.",
+   "content": "The roguelike-action bullet-heaven indie Megabonk was released in summer 2025, and it quickly went viral, amassing thousands of players and positive reviews. Although it's a 3D game, it's quite similar to Vampire Survivors , another popular roguelike game.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/09/knight.jpg",
+   "ts": 1797710920.134932,
+   "msg": 2002
   }
  },
- "updated_at": "2026-12-19T19:42:17Z"
+ "updated_at": "2026-12-19T20:12:35Z"
 }
