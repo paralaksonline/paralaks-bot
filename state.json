@@ -1,8 +1,6 @@
 {
  "telegram_offset": 990434172,
  "seen": {
-  "fa7738a04faf": 1796473201.3553941,
-  "6c06fb275c6b": 1796473206.360724,
   "56a17de4eab9": 1796477508.4720597,
   "55bd542658b5": 1796483448.840182,
   "265027443826": 1796483488.482412,
@@ -2287,18 +2285,14 @@
   "fb242a5ed7a2": 1797679658.3709624,
   "f2dd5f956e05": 1797679676.7889426,
   "5b75d826fdd8": 1797681435.198453,
-  "934736b26d99": 1797681507.6158836
+  "934736b26d99": 1797681507.6158836,
+  "2f1f1cdf3d02": 1797683589.8385463,
+  "d2d492285b3b": 1797683779.4431143,
+  "9cc9a4bad473": 1797683781.1790516,
+  "b768363549bb": 1797683781.1791196,
+  "049647bf8dd7": 1797683781.1791265
  },
  "sent": [
-  {
-   "id": "6c06fb275c6b",
-   "ts": 1796473206.7913666,
-   "source": "Eurogamer",
-   "title": "From Umurangi Generation to Penguin Colony: the small indigenous developer tackling the world's biggest issues",
-   "game": "",
-   "event": "origame digital developer interview studio profile",
-   "msg": 1054
-  },
   {
    "id": "265027443826",
    "ts": 1796483489.0177667,
@@ -10047,29 +10041,27 @@
    "game": "Like a Dragon",
    "event": "rgg studio boss like a dragon female fanbase comments",
    "msg": 1990
+  },
+  {
+   "id": "d2d492285b3b",
+   "ts": 1797683779.978958,
+   "source": "Polygon",
+   "title": "Nintendo Finally Cracks Down on Slop as Professor Layton Embraces It",
+   "game": "Professor Layton and the New World of Steam",
+   "event": "nintendo cracks down on eshop slop",
+   "msg": 1991
+  },
+  {
+   "id": "049647bf8dd7",
+   "ts": 1797683781.7528365,
+   "source": "PC Gamer",
+   "title": "Four years since it left early access, popular survival sim Raft is getting its first expansion",
+   "game": "Raft",
+   "event": "raft first expansion the deep announced",
+   "msg": 1992
   }
  ],
  "pending": {
-  "c83d77d4a992": {
-   "url": "https://insider-gaming.com/lords-of-the-fallen-2-expansion-2028-pre-orders/",
-   "source": "Insider Gaming",
-   "title": "Lords Of The Fallen 2 Expansion Arrives 2028 As Pre-Orders Start Strong",
-   "summary": "A release window has been revealed for the first expansion of The Lords of the Fallen 2, as pre-orders start strong. The post Lords Of The Fallen 2 Expansion Arrives 2028 As Pre-Orders Start Strong appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1797253224.0443733,
-   "msg": 1645
-  },
-  "a0efc1ee1664": {
-   "url": "https://www.gamesradar.com/games/the-witcher/no-the-witcher-4-doesnt-let-you-play-as-geralt-because-cd-projekt-red-wanted-his-comeback-to-be-just-right/",
-   "source": "GamesRadar",
-   "title": "No, you won't get to play as Geralt in The Witcher 4, because CD Projekt Red \"wanted his comeback to be just right\"",
-   "summary": "The White Wolf is getting the NPC treatment in The Witcher 4",
-   "content": "<p>Jasmine is a Senior Staff Writer at GamesRadar+. Raised in Hong Kong and having graduated with an English Literature degree from Queen Mary, University of London, she started her games journalism career as a freelancer with TheGamer and Tech Radar Gaming before joining GamesRadar+ full-time in 2023. (You might also have seen a few of her shorter reviews printed in SFX Magazine!)</p><p>As part of the Features team, her duties include attending game previews and key international conferences such as Gamescom and Digital Dragons in between regular interviews, opinion pieces, and the occasional news or guides stint. In her spare time, you'll likely find Jasmine thinking/talking about Resident Evil, purchasing another book she's unlikely to read, or complaining about the weather.</p> After Geralt's surprise appearance in the latest Witcher 4 trailer, developer CD Projekt Red has dashed the hopes of thousands by reaffirming that you won't get to play as Ciri's adoptive dad in the next RPG – which isn't really about him anyway. \"We really wanted his comeback to be just right,\" production director Gosia Mitręga tells GamesBeat in an interview , joined by cinematics director Kajetan Kapuściński. As a brand-new chapter in The Witcher franchise that sees Geralt's daughter and protégée stepping into her own well-worn pair of witcher boots, Kapuściński makes it clear that \"he’s not a playable character” in Ciri's story. \"It’s a bit early to talk about exactly how much time you’ll be able to spend with Geralt,\" he says; \"The scene in which we introduce him to the game is actually portraying a moment that symbolizes the passing of the torch.\" It'll be weird to play a Witcher game where Geralt is an NPC rather than our playable hero, but I do think it makes sense, given that The Witcher 3: Blood and Wine ends with the aging White Wolf kicking back in retirement. Still, Geralt-lovers have much to look forward to in the upcoming expansion The Witcher 3: Songs of the Past , where he'll once more take up his silver blade to rescue his ever-imperiled best pal, Dandelion. But get your Geralt thrills while you can. \"His story has ended in a way,\" Mitręga says of Geralt's role in Ciri's adventure. \"This is a new story about her. We want to frame it in a way where there’s a space for her to shine.” The Witcher 4 dev says it \"was really important\" to prop up Ciri \"without pushing Geralt down\" in CD Projekt Red's next RPG",
-   "image": "https://cdn.mos.cms.futurecdn.net/fUjhXtgeCSYE7Trfex3aDN-1920-80.jpg",
-   "ts": 1797253225.8844602,
-   "msg": 1646
-  },
   "750d0493606c": {
    "url": "https://www.eurogamer.net/pragmata-capcom-negative-early-tester-feedback",
    "source": "Eurogamer",
@@ -13049,7 +13041,27 @@
    "image": "https://assetsio.gnwcdn.com/LIKE-A-DRAGON_-INFINITE-WEALTH-_-LAUNCH-101-TRAILER-2-40-screenshot.png?width=690&quality=85&format=jpg&auto=webp",
    "ts": 1797681507.9899638,
    "msg": 1990
+  },
+  "d2d492285b3b": {
+   "url": "https://www.polygon.com/switchboard-nintendo-eshop-ai-slop-professor-layton/",
+   "source": "Polygon",
+   "title": "Nintendo Finally Cracks Down on Slop as Professor Layton Embraces It",
+   "summary": "Level-5's Professor Layton and the New World of Steam embraces AI as Nintendo issues strict new eShop guidelines",
+   "content": "Switchboard is Polygon's weekly newsletter for all things Nintendo, sent on Thursdays and published on the site on Saturdays. You can subscribe here .",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/nintendoswitch2_professor_layton_and_the_new_world_of_steam_screenshot-4.png",
+   "ts": 1797683779.978962,
+   "msg": 1991
+  },
+  "049647bf8dd7": {
+   "url": "https://www.pcgamer.com/games/survival-crafting/four-years-since-it-left-early-access-popular-survival-sim-raft-is-getting-its-first-expansion/",
+   "source": "PC Gamer",
+   "title": "Four years since it left early access, popular survival sim Raft is getting its first expansion",
+   "summary": "Redbeet Interactive invites players to explore The Deep early next year.",
+   "content": "<p>Rick has been fascinated by PC gaming since he was seven years old, when he used to sneak into his dad's home office for covert sessions of Doom. He grew up on a diet of similarly unsuitable games, with favourites including Quake, Thief, Half-Life and Deus Ex. Between 2013 and 2022, Rick was games editor of Custom PC magazine and associated website <a href=\"http://bit-tech.net/\" target=\"_blank\">bit-tech.net</a>. But he's always kept one foot in freelance games journalism, writing for publications like Edge, Eurogamer, the Guardian and, naturally, PC Gamer. While he'll play anything that can be controlled with a keyboard and mouse, he has a particular passion for first-person shooters and immersive sims.</p> Over four years since it launched out of Steam early access, popular survival sim Raft is getting an expansion. Simply titled Raft: The Deep, the DLC will see players venture further beneath the waves, exploring the ocean floor and strange underwater facilities in Raft's post-apocalyptic world. Developer Redbeet Interactive announced the expansion with a short trailer, showing a group of survivors descending into the depths inside a diving bell and exploring new subaquatic biomes. \"Let the diving bell submerse you and take you to waters filled with untold tales, perilous puzzles, and the sunken ruins of a hopeful past,\" the studio teased in a Steam post . Redbeet has been very quiet since the 1.0 launch of Raft in 2022, with The Deep representing the studio's first major announcement in that time. There seems to be no underlying reason for this, apart from the fact that Redbeet is a very small studio. But it is unusual relative to Raft's popularity. At the time of writing, Raft has over 14,000 Steam concurrents according to SteamDB. While significantly lower than its 1.0 launch, is still impressive for a game that's been virtually radio silent for years. I'm curious about how Raft's underwater adventure will fare compared to the dedicated subaquatic exploration of Subnautica 2 . Raft does feature some underwater exploration already, but I wouldn't say it's where the game is at its strongest, so it'll be interesting to see how the DLC expands and refines this. At the very least, the diving bell is a cool concept, one that should help differentiate the expansion from Unknown Worlds' monster hit. If you've yet to check out Raft, it's popular for a reason. It's essentially a survival game where you get to take your base with you, neatly resolving a nagging problem with the genre where you have to constantly backtrack to the same spot. Redbeet Games also spent years building out its early access, turning it into a sizeable game with loads of places to explore. Raft is currently a third off in Steam's winter sale, available at a very reasonable $13.40 (£12) . As for The Deep, Redbeet games says the expansion will launch sometime in early 2027. 2027 games : All the upcoming games Best PC games : Our all-time favorites Free PC games : Freebie fest Best FPS games : Finest gunplay Best RPGs : Grand adventures Best co-op games : Better together",
+   "image": "https://cdn.mos.cms.futurecdn.net/fp659X827t7HAfZqBQ8Wrf-1920-80.jpg",
+   "ts": 1797683781.7528403,
+   "msg": 1992
   }
  },
- "updated_at": "2026-12-19T12:02:23Z"
+ "updated_at": "2026-12-19T12:40:17Z"
 }
