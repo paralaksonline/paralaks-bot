@@ -2279,7 +2279,12 @@
   "8c2dce53c7a9": 1797634928.831962,
   "a97ca4d55ae3": 1797636276.6606843,
   "b67f5e81cfd3": 1797638221.357076,
-  "277014c49ec2": 1797640523.3831656
+  "277014c49ec2": 1797640523.3831656,
+  "aa0b546ebd78": 1797644116.9544244,
+  "02a7c17362c6": 1797644116.9544244,
+  "e6af7b9d422b": 1797644260.3101408,
+  "93d3ddf6c67b": 1797644261.892504,
+  "90f98d65cb59": 1797644261.8925548
  },
  "sent": [
   {
@@ -10030,19 +10035,18 @@
    "game": "Torpedia",
    "event": "dean hall releases torpedia early access",
    "msg": 1986
+  },
+  {
+   "id": "e6af7b9d422b",
+   "ts": 1797644260.6924095,
+   "source": "GamesRadar",
+   "title": "\"Warframe had its best financial year of all time,\" says creative director Rebecca Ford",
+   "game": "Warframe",
+   "event": "warframe best financial year of all time",
+   "msg": 1987
   }
  ],
  "pending": {
-  "0e3b97165d48": {
-   "url": "https://www.eurogamer.net/halo-campaign-firefight-update-release-date",
-   "source": "Eurogamer",
-   "title": "Halo: Campaign Evolved gets Firefight mode tomorrow, but it feels a bit overshadowed by Halo Studios' grim recent history",
-   "summary": "Halo: Campaign Evolved is getting a massive update tomorrow, 15th December, on Xbox, PlayStation, and PC. The game - which will seemingly be the final Halo title developed by Halo Studios before Activision takes over stewardship of the franchise - failed to sell particularly well, and many have blamed the lack of multiplayer for its lukewarm reception. Here's hoping, then, that this big update can turn things around. Read more",
-   "content": "",
-   "image": "https://assetsio.gnwcdn.com/Halo-Firefight-header.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "ts": 1797246928.0341156,
-   "msg": 1641
-  },
   "e2bdc880fce7": {
    "url": "https://www.eurogamer.net/knights-of-the-old-republic-remake-game-pay-day-one-deal-not-signed-yet",
    "source": "Eurogamer",
@@ -13032,7 +13036,17 @@
    "image": "https://cdn.mos.cms.futurecdn.net/MBQUAycfyNooo2Z33Gfk2H-1920-80.jpg",
    "ts": 1797640523.7896254,
    "msg": 1986
+  },
+  "e6af7b9d422b": {
+   "url": "https://www.gamesradar.com/games/third-person-shooter/warframe-had-its-best-financial-year-of-all-time-says-creative-director-rebecca-ford-who-acknowledges-valid-critiques-going-into-2027/",
+   "source": "GamesRadar",
+   "title": "\"Warframe had its best financial year of all time,\" says creative director Rebecca Ford",
+   "summary": "\"We strive to learn from 2026 and make 2027 stronger for its lessons\"",
+   "content": "null It's not often that you see an online shooter from 2013 continue to get updates almost 14 years later, but not only is Warframe still being actively updated, it's actually breaking sales records, too. The game's creative director, Rebecca Ford, took to Reddit to give a recap of Warframe's 2026 as we approach the end of the year, and while she admits there were certainly some highs and lows, overall, \"Warframe had its best financial year of all time. Since 2012 when we started our Founder Packs, all the way to 2026, Warframe reached a new record this year.\" It's not clear whether Ford is referencing total sales, overall revenue, or something else, but it's impressive regardless that such an old game is still breaking records, especially a game you don't really hear a whole lot of chatter about outside its core community. Ford takes the chance to humble-brag just a little about how Digital Extremes could easily take the new revenue record as proof of complete success, but that'd mean ignoring the missteps Warframe stumbled through this year. \"It was a very imperfect year, wasn’t it?\" says Ford. \"We are a company of tinkerers, experimenters, and developers who like to track and learn from our ideas. We started this year off with one of our lesser-received ideas (Scary Shadowgrapher), which didn’t quite get as poor a grade as Veilbreaker Kahl, but it was close.\" Ford admits that \"Jade Shadows: Constellations was too short,\" \"Iceblade was too clandestine in its goals,\" and \"Tau wasn’t Warframe 2, and had (and still has) too many bugs (Catulast doesn’t mind). \"All valid critiques. We know this,\" she says. \"The leadership team and I take full responsibility for the impact the imperfections this year had on our team and players.\" Goodbye 2026! from r/Warframe With that healthy dose of humility and accountability out of the way, Ford then celebrates some of the game's biggest wins that don't have to do with setting new sales records. She says \"Sirius & Orion were the most fun and unique design to date in Warframe,\" \"6 Player content in Warframe can still work,\" and \"Tau proves there is an appetite for beyond our Sol, we just need to create the right menu.\" Even nearing its 14th year, it's clear Warframe isn't slowing down any time soon, which I suppose makes sense if it's still raking in more money than ever. It's also refreshing to see such clear and consistent communication coming directly from the person in charge of the game, even if it remains to be seen if 2027 can carry Warframe forward with the same momentum of 2026. \"We strive to learn from 2026 and make 2027 stronger for its lessons,\" says Ford. \"Endure, Tenno. We know how to do just that. Onward Hie to create more secrets of Tau, and ensure we are ready for what the Infested might have to say about 2026.\" Even if Nvidia, AMD, and others \"abandon the gaming consumer altogether,\" Warframe director says the game will run on \"your 2012 hardware\" if it has to",
+   "image": "https://cdn.mos.cms.futurecdn.net/xeH5WwREN8xQuvEgGJcxV9-1920-80.jpg",
+   "ts": 1797644260.6924188,
+   "msg": 1987
   }
  },
- "updated_at": "2026-12-19T00:39:19Z"
+ "updated_at": "2026-12-19T01:41:37Z"
 }
