@@ -1,11 +1,6 @@
 {
  "telegram_offset": 990434172,
  "seen": {
-  "5474a4bf9e5a": 1796495200.6809728,
-  "9dd42fb52467": 1796495206.8363695,
-  "232edf7ee946": 1796495208.5689542,
-  "4636ad6c92b5": 1796495210.2755146,
-  "b30141e1032b": 1796495212.0174825,
   "60ab89fdab5e": 1796498788.5668387,
   "32392ac683d3": 1796498788.5668387,
   "5cfe2dedbea9": 1796498792.3933356,
@@ -2304,45 +2299,13 @@
   "0a4e4fa15f86": 1797699631.9970887,
   "6cdaae299007": 1797701322.4319654,
   "203006865b2c": 1797701322.4320056,
-  "670b26f97090": 1797703144.6771808
+  "670b26f97090": 1797703144.6771808,
+  "26ccec22b36b": 1797704736.3050663,
+  "e9104390ed82": 1797704736.3051004,
+  "1503898ba557": 1797704736.3051114,
+  "094df4ef7ab1": 1797704736.3051186
  },
  "sent": [
-  {
-   "id": "9dd42fb52467",
-   "ts": 1796495207.3688247,
-   "source": "IGN",
-   "title": "Fortnite Infinite Kicks Off New Era With Major Gameplay Changes in Launch Trailer",
-   "game": "Fortnite",
-   "event": "fortnite infinite new era major changes",
-   "msg": 1062
-  },
-  {
-   "id": "232edf7ee946",
-   "ts": 1796495209.0753984,
-   "source": "Gematsu",
-   "title": "Kitaria Fables 2 launches April 22, 2027",
-   "game": "Kitaria Fables 2",
-   "event": "kitaria fables 2 release date announced",
-   "msg": 1063
-  },
-  {
-   "id": "4636ad6c92b5",
-   "ts": 1796495210.8173633,
-   "source": "Gematsu",
-   "title": "Everbloom adds PS5, Xbox Series versions",
-   "game": "Everbloom",
-   "event": "everbloom ps5 xbox series versions announced",
-   "msg": 1064
-  },
-  {
-   "id": "b30141e1032b",
-   "ts": 1796495212.551193,
-   "source": "Gematsu",
-   "title": "The Regreening now available",
-   "game": "The Regreening",
-   "event": "the regreening released for pc steam",
-   "msg": 1065
-  },
   {
    "id": "070043df30d0",
    "ts": 1796510262.8646584,
@@ -13086,5 +13049,5 @@
    "msg": 2000
   }
  },
- "updated_at": "2026-12-19T18:02:59Z"
+ "updated_at": "2026-12-19T18:29:31Z"
 }
