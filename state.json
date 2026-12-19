@@ -2290,7 +2290,11 @@
   "d2d492285b3b": 1797683779.4431143,
   "9cc9a4bad473": 1797683781.1790516,
   "b768363549bb": 1797683781.1791196,
-  "049647bf8dd7": 1797683781.1791265
+  "049647bf8dd7": 1797683781.1791265,
+  "cc1fb3f0f996": 1797686386.0438037,
+  "295c9c3fa2af": 1797686386.0438037,
+  "896fcbcb81bb": 1797686427.3876543,
+  "6b008d6a0f7e": 1797686427.3876827
  },
  "sent": [
   {
@@ -10059,19 +10063,18 @@
    "game": "Raft",
    "event": "raft first expansion the deep announced",
    "msg": 1992
+  },
+  {
+   "id": "6b008d6a0f7e",
+   "ts": 1797686427.8803403,
+   "source": "GamesRadar",
+   "title": "The Witcher 4 will tease future Witcher games, CD Projekt Red says",
+   "game": "The Witcher 4",
+   "event": "the witcher 4 will tease future games cd projekt red says",
+   "msg": 1993
   }
  ],
  "pending": {
-  "750d0493606c": {
-   "url": "https://www.eurogamer.net/pragmata-capcom-negative-early-tester-feedback",
-   "source": "Eurogamer",
-   "title": "Capcom dev reveals early Pragmata player feedback was so brutal it probably caused all those delays, but the end result was clearly worth it",
-   "summary": "Given its critical acclaim and commercial success , it's hard to imagine Pragmata as anything but a huge hit for Capcom. Things didn't always look so rosy, however, especially during the game's extended development period, when early player feedback wasn't encouraging. Read more",
-   "content": "",
-   "image": "https://assetsio.gnwcdn.com/diana-header-pragmata.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "ts": 1797253227.8165946,
-   "msg": 1647
-  },
   "6e9edbe496bf": {
    "url": "https://www.pcgamer.com/hardware/storage/final-fantasy-7-revelation-demands-250-gb-of-ssd-space-as-a-minimum-requirement-causing-me-to-exclaim-in-this-economy/",
    "source": "PC Gamer",
@@ -13061,7 +13064,17 @@
    "image": "https://cdn.mos.cms.futurecdn.net/fp659X827t7HAfZqBQ8Wrf-1920-80.jpg",
    "ts": 1797683781.7528403,
    "msg": 1992
+  },
+  "6b008d6a0f7e": {
+   "url": "https://www.gamesradar.com/games/the-witcher/the-witcher-4-will-tease-future-witcher-games-cd-projekt-red-says-but-you-might-not-realize-when-you-see-it/",
+   "source": "GamesRadar",
+   "title": "The Witcher 4 will tease future Witcher games, CD Projekt Red says",
+   "summary": "\"We want to plan long term\"",
+   "content": "<p>Kaan freelances for various websites including Rock Paper Shotgun, Eurogamer, and this one, Gamesradar. He particularly enjoys writing about spooky indies, throwback RPGs, and anything that's vaguely silly. Also has an English Literature and Film Studies degree that he'll soon forget.</p> The Witcher 4 will tease future games coming in the rest of this new Witcher trilogy, but players might not even catch on to those teases until we eventually lay our eyes on The Witcher 5 and The Witcher 6 - or whatever those sequels are called. CD Projekt Red's Philipp Weber, narrative director on the upcoming fantasy RPG, said as much in an interview with Bloomberg . \"We want to plan long term,\" he explains. \"It was really important for us to have, in the back of our mind, some things that we might tease in [The Witcher 4] that you might not realize are important now but might be important down the line.\" A tease for a future tease that we may not realize is even a tease, I guess. While Weber's hints are vague, it's at least somewhat assuring to learn that CD Projekt Red has an overarching plan for its next trilogy of games and is laying the groundwork for future stories very early on. I imagine going back to replay The Witcher 4, after the trilogy is finished in 20XX, could be very enlightening. CD Projekt Red confirmed a new Witcher trilogy all the way back in 2022, before it became entirely clear that Ciri would be taking over in The Witcher 4. We've since learned that Geralt of Rivia won't be playable in the upcoming game , but there's probably room for more characters to step into the spotlight as the trilogy chugs forward. The Witcher 4 is currently set to release sometime in 2028 on PC, PS5 and Xbox Series X/S. After that's on store shelves, CDPR previously said it's aiming to wrap up the trilogy within a relatively short six year period - The Witcher 6 should be out by 2034, if everything goes to plan, then. \"We are not comparing ourselves to GTA 6\": The Witcher 4 leads say they're \"in awe\" of Rockstar's opus, but \"it's about picking our battles\"",
+   "image": "https://cdn.mos.cms.futurecdn.net/GBWUJEEqSPkCAGvUb4ekqK-1920-80.jpg",
+   "ts": 1797686427.8803523,
+   "msg": 1993
   }
  },
- "updated_at": "2026-12-19T12:40:17Z"
+ "updated_at": "2026-12-19T13:24:24Z"
 }
