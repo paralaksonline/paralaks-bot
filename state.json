@@ -2294,7 +2294,10 @@
   "295c9c3fa2af": 1797686386.0438037,
   "896fcbcb81bb": 1797686427.3876543,
   "6b008d6a0f7e": 1797686427.3876827,
-  "9df041c8607a": 1797688491.0578618
+  "9df041c8607a": 1797688491.0578618,
+  "d25f5075302a": 1797690255.6741302,
+  "29146d3adb59": 1797690257.3717482,
+  "bec543f37734": 1797690257.3720288
  },
  "sent": [
   {
@@ -10072,19 +10075,18 @@
    "game": "The Witcher 4",
    "event": "the witcher 4 will tease future games cd projekt red says",
    "msg": 1993
+  },
+  {
+   "id": "d25f5075302a",
+   "ts": 1797690256.1715047,
+   "source": "PC Gamer",
+   "title": "Doom's game director thinks there's still potential in the series' current design philosophy: 'There's definitely another one in there for sure, probably two or six'",
+   "game": "DOOM",
+   "event": "doom director teases future series games",
+   "msg": 1994
   }
  ],
  "pending": {
-  "6e9edbe496bf": {
-   "url": "https://www.pcgamer.com/hardware/storage/final-fantasy-7-revelation-demands-250-gb-of-ssd-space-as-a-minimum-requirement-causing-me-to-exclaim-in-this-economy/",
-   "source": "PC Gamer",
-   "title": "Final Fantasy 7 Revelation demands 250 GB of SSD space as a minimum requirement, causing me to exclaim: 'In this economy?!?'",
-   "summary": "Think of my precious gigabytes.",
-   "content": "null SSD space is at a premium at the moment, what with the whole NAND/memory crisis going on , and NVMe SSD prices continuing to sail upwards at ever-increasing rates—but I'm not sure Square Enix has got the memo. Final Fantasy 7 Revelation , the third part of the remake trilogy releasing on April 8 2027, demands 250 GB \"or more\" of your precious storage space, according to the newly released PC system requirements . Revealing the Final Fantasy VII Revelation PC specs. https://t.co/WetZZ16o3o December 11, 2026 The specs also list an SSD as a requirement across the stack, although that's increasingly common these days. Still, 250 GB is a whopping amount of storage to find for those running a 1 TB drive or smaller, and still a hefty chunk for those of us lucky enough to grab a 2 TB+ drive before the prices went bananas . As a silver lining, the rest of the requirements look somewhat reasonable for a 2027 release, given all the shiny particle effects and floppy haircuts to render. The minimum GPUs are listed as the AMD Radeon RX 6600, the Intel Arc A580 , and the Nvidia GeForce RTX 2060—although with an aim of 30 fps at 1080p Low. If you're shooting for 60 fps at 1080p, Square Enix recommends an RX 7600 XT or RTX 3060 paired with a Ryzen 7 5700X or a Core i7 10700, and 16 GB of RAM. That's at Medium settings, mind, and there's no mention of upscaling. This wouldn't be the first time I've seen an early specs sheet miss out upscaling requirements that are actually necessary to receive the stated performance, so YMMV. Final Fantasy VII Revelation recommended specs Minimum Recommended Ultra Graphics settings 30 fps/1080p Low 60 fps/1080p Medium 60 fps/4K High OS Windows 11 64-bit Windows 11 64-bit Windows 11 64-bit CPU AMD Ryzen 5 3600, Intel Core i5 8400 AMD Ryzen 7 5700X, Intel Core i7 10700 AMD Ryzen 7 7700, Intel Core i7 12700 GPU AMD Radeon RX 6600, Intel Arc A580, Nvidia GeForce RTX 2060 AMD Radeon RX 7600 XT, Nvidia GeForce RTX 3060 AMD Radeon RX 7900 XTX, Nvidia GeForce RTX 5070 Ti Memory 16 GB 16 GB 16 GB Storage 250 GB or more of available space (SSD required) 250 GB or more of available space (SSD required) 250 GB or more of available space (SSD required) At the top end, 60 fps 4K performance at High settings will need an RX 7900 XTX or RTX 5070 Ti , alongside a Ryzen 7 7700 (non-X) and a Core i7 12700. These are the \"system requirements for playing the game at the highest quality\" says the description. \"Enjoy the immersive experience that only the PC version can offer.\" Which seems like throwing shade at the console releases, but hey, I admire the spirit. Regardless, 250 GB as a minimum guarantees a hefty download and a whole chunk of your SSD devoted to a single game, so those of you desperate for more Cloud-in-a-sleeveless-top action had better start thinking about making room. He's got a ridiculously large sword , you know. I guess it's got to go somewhere on your machine.",
-   "image": "https://cdn.mos.cms.futurecdn.net/uF2XfcsQfehZqyDk9BSemN-1920-80.jpg",
-   "ts": 1797253229.5829139,
-   "msg": 1648
-  },
   "fef3732b6d8c": {
    "url": "https://www.polygon.com/batman-arkham-rocksteady-rumors/",
    "source": "Polygon",
@@ -13074,7 +13076,17 @@
    "image": "https://cdn.mos.cms.futurecdn.net/GBWUJEEqSPkCAGvUb4ekqK-1920-80.jpg",
    "ts": 1797686427.8803523,
    "msg": 1993
+  },
+  "d25f5075302a": {
+   "url": "https://www.pcgamer.com/games/fps/dooms-game-director-thinks-theres-still-potential-in-the-series-current-design-philosophy-theres-definitely-another-one-in-there-for-sure-probably-two-or-six/",
+   "source": "PC Gamer",
+   "title": "Doom's game director thinks there's still potential in the series' current design philosophy: 'There's definitely another one in there for sure, probably two or six'",
+   "summary": "\"We have something in mind in particular.\"",
+   "content": "<p>Rick has been fascinated by PC gaming since he was seven years old, when he used to sneak into his dad's home office for covert sessions of Doom. He grew up on a diet of similarly unsuitable games, with favourites including Quake, Thief, Half-Life and Deus Ex. Between 2013 and 2022, Rick was games editor of Custom PC magazine and associated website <a href=\"http://bit-tech.net/\" target=\"_blank\">bit-tech.net</a>. But he's always kept one foot in freelance games journalism, writing for publications like Edge, Eurogamer, the Guardian and, naturally, PC Gamer. While he'll play anything that can be controlled with a keyboard and mouse, he has a particular passion for first-person shooters and immersive sims.</p> I've thoroughly enjoyed the way id Software has approached the last few Doom games, bringing a Mario-esque inventiveness to reworking the fundamentals of blasting the innards out of demons. I appreciate how Doom Eternal and Doom: The Dark Ages riff on the 2016 reboot in very different ways, as well as the mini reinvention that defined the The Dark Ages' Revelations DLC. Id Software recently announced it is working on a game, and there's been speculation over whether the studio would continue making Doom or switch focus to something else, like a new Quake game or a completely different project. Thus far, id Software hasn't confirmed one way or the other, but Doom's game director Hugo Martin does believe that Doom still has potential to mine. Speaking to IGN , Martin was asked whether he still thinks there's mileage in his current directorial approach after three Doom games, to which he responded \"100%. I've talked about this on my stream.\" Martin went on to explain that he had \"multiple\" ideas about what a new Doom game might look like. \"[There are] two specifically that come to mind. But one in particular, absolutely. Yeah. Another iteration on a new combat loop inside of the Doom universe. We have something in mind in particular, and we've talked about it on stream, different ways we could approach it now because we did the high-flying stuff, we did the run-and-gun, the jump-and-shoot, the stand-and-fight. There's definitely another one in there for sure, probably two or six.\" Id Software studio head Marty Stratton was also involved in the chat, and he suggested that, if id was to make a new Doom, it might herald the return of multiplayer to the series. This comes after Doom Eternal launched without multiplayer, while The Dark Ages skipped it completely: \"We're obviously not in that space anymore. It's been a big piece of it. And I think we talk about it all the time,\" Stratton explained. \"Even looking back at Dark Ages post-launch, even relative to Doom Eternal with Battlemode post-launch, it felt different. And I think we both feel like Dark Ages was missing a little something.\" Personally, I'd just be happy to see id Software make another game. The future of the studio was in doubt through the summer, after it cut more than a hundred roles as part of a much bigger round of layoffs mandated by Xbox—which owns id Software's parent company Bethesda. Id Software survived, but it's hard to gauge what talent and institutional knowledge was lost in the process. In November, some of those affected developers established their own studio —Hidden Horses—which has announced it is working on its own first-person shooter. 2027 games : All the upcoming games Best PC games : Our all-time favorites Free PC games : Freebie fest Best FPS games : Finest gunplay Best RPGs : Grand adventures Best co-op games : Better together",
+   "image": "https://cdn.mos.cms.futurecdn.net/AboqE2UJ2ybU9QWLZ2za6W-1920-80.jpg",
+   "ts": 1797690256.1715086,
+   "msg": 1994
   }
  },
- "updated_at": "2026-12-19T13:58:45Z"
+ "updated_at": "2026-12-19T14:28:12Z"
 }
