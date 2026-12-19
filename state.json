@@ -2303,7 +2303,10 @@
   "c97f476d1f8a": 1797697592.0768852,
   "fe53b49ef0e2": 1797697768.6001675,
   "77da26133e44": 1797697768.6001973,
-  "73ef134524b4": 1797697768.6002126
+  "73ef134524b4": 1797697768.6002126,
+  "cee9487d68a4": 1797699619.8307457,
+  "e4f76b14521d": 1797699631.9970217,
+  "0a4e4fa15f86": 1797699631.9970887
  },
  "sent": [
   {
@@ -10081,29 +10084,27 @@
    "game": "Call of Duty: Modern Warfare 4",
    "event": "call of duty modern warfare free weekend",
    "msg": 1997
+  },
+  {
+   "id": "cee9487d68a4",
+   "ts": 1797699630.7968953,
+   "source": "IGN",
+   "title": "BioShock Creator Ken Levine Not Involved With Remake: \"You Can't Really Be Involved at [a] Half-an-Hour Level\"",
+   "game": "BioShock",
+   "event": "ken levine not involved in bioshock remake",
+   "msg": 1998
+  },
+  {
+   "id": "0a4e4fa15f86",
+   "ts": 1797699632.44063,
+   "source": "Eurogamer",
+   "title": "BioShock remake passes 1 million wishlists less than a week after its Game Awards reveal",
+   "game": "BioShock",
+   "event": "bioshock remake passes 1 million wishlists",
+   "msg": 1999
   }
  ],
  "pending": {
-  "2247fd8f5d75": {
-   "url": "https://insider-gaming.com/fnatic-new-ownership-amid-administration-concerns/",
-   "source": "Insider Gaming",
-   "title": "Fnatic Secures New Ownership Amid Administration Concerns",
-   "summary": "Fnatic has a new owner after a full acquisition has allowed the company to change hands. This news comes amid financial concerns. The post Fnatic Secures New Ownership Amid Administration Concerns appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1797253483.0134296,
-   "msg": 1652
-  },
-  "fb5f1d77e27b": {
-   "url": "https://www.eurogamer.net/marathon-cryo-archive-pve-expedition",
-   "source": "Eurogamer",
-   "title": "Bungie puts Cryo Archive hostilities on ice this week, as PvE comes to the brutal endgame map amidst community resurgence",
-   "summary": "Marathon's new PvE game mode - Expeditions - seems to be going down well. After leading the game to a new spike in players, Bungie is introducing this slightly-less-intense game mode to the challenging Cryo Archive. Read more",
-   "content": "",
-   "image": "https://assetsio.gnwcdn.com/marathon-cryo-archive-gunfight.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "ts": 1797253484.7876992,
-   "msg": 1653
-  },
   "191f99a2f44c": {
    "url": "https://www.videogameschronicle.com/news/sega-is-asking-fans-to-vote-for-its-10-selected-titles-for-2027-to-decide-which-classic-ips-get-new-merch-and-events/",
    "source": "VGC",
@@ -13083,7 +13084,27 @@
    "image": "https://assetsio.gnwcdn.com/MW4_MP_003_BRANDED.png?width=690&quality=85&format=jpg&auto=webp",
    "ts": 1797694195.4612374,
    "msg": 1997
+  },
+  "cee9487d68a4": {
+   "url": "https://www.ign.com/articles/bioshock-creator-ken-levine-not-involved-with-remake-you-cant-really-be-involved-at-a-half-an-hour-level",
+   "source": "IGN",
+   "title": "BioShock Creator Ken Levine Not Involved With Remake: \"You Can't Really Be Involved at [a] Half-an-Hour Level\"",
+   "summary": "BioShock creator Ken Levine has been working on his next project, the \"narrative Lego\" first-person shooter and BioShock spiritual successor Judas, for a while now. Both Judas and BioShock are under the same corporate umbrella, with Judas being published by Take-Two and both the BioShock 1 remake and the all-new BioShock Memento Mori under the 2K Games banner. So when I caught up with Levine recently for an hour-long conversation that covered a number of topics (such as his thoughts on AI in game development) following all three of the aforementioned projects making an appearance at this year's Game Awards, I naturally wanted to ask Levine if he'd been consulted on the BioShock remake or was involved in it in any capacity – especially since the BioShock franchise is now headed up by Rod Fe",
+   "content": "BioShock creator Ken Levine has been working on his next project, the \"narrative Lego\" first-person shooter and BioShock spiritual successor Judas, for a while now. Both Judas and BioShock are under the same corporate umbrella, with Judas being published by Take-Two and both the BioShock 1 remake and the all-new BioShock Memento Mori under the 2K Games banner. So when I caught up with Levine recently for an hour-long conversation that covered a number of topics (such as his thoughts on AI in game development ) following all three of the aforementioned projects making an appearance at this year's Game Awards , I naturally wanted to ask Levine if he'd been consulted on the BioShock remake or was involved in it in any capacity – especially since the BioShock franchise is now headed up by Rod Fergusson , who infamously came on board at Irrational Games to help Levine get 2013's seminal BioShock Infinite finished up and out the door before going on to head up Gears of War developer The Coalition and most recently run the Diablo franchise at Blizzard. \"Well, I've talked to Rod in the interim since we worked on Infinite, but I haven't talked to him since he's taken over,\" Levine told me. \"But we did have a half hour conversation with some people at 2K. I think they're already in development on it, but they asked me what were things I might fix. But there's only so much...You can't really be involved at [a] half-an-hour level. I appreciate that they asked me, but I'm not really involved with it. But those guys know what they're doing and it sort of looked pretty to me. I'm not meaningfully involved in it. But I'm psyched to check it out.\" I followed up by asking if Levine thought BioShock needed a remake at all. \"Look, there's a cycle,\" he said. \"It's interesting. A Thief remake came out the other day, which something annoyed me about that is they didn't credit [original developer] Looking Glass on the Steam page, which I think is wrong. And I worry about that and the credits for Looking Glass are at the end of when the credit sequence, which is kind of sad because the original creators are important. \"I appreciate that they asked me, but I'm not really involved with it.\" \"But in terms of the remakes, look, at the end of the day, I don't ever [want to] be like, 'No, this product never should be made,' because at the end of the day, I always have an option as a consumer to buy or not buy. So I never mind that things come out. I may not be interested in all of them or feel it's not necessary depending on what the remake is. Some things seem like, well, I was happy to see the Thief remake because I think...it's hard to play those old games because they are so abstract looking, like System Shock 2 and Thief. It was just a very limited piece of technology at the time. And it's cool to see that. I was interested in the System Shock 1 remake because that game is so abstract that I think it's very hard for a modern audience to connect to that. \"So I think that was good. I think it's a good thing, but I also think...there's always a challenge. I think there's always a risk that with any remaster, remake, or even [Christopher] Nolan doing The Odyssey, there's always the risk of, 'Is it going to work?' But to some degree, there's no downside for the gamer that somebody's doing it. If they don't like it, I think it's very reasonable. They say, 'Well, I don't want to buy this.' But I think that it might just be another opportunity for things to open up to people. I had a lot of issues with The Odyssey, but I also didn't really know the story and now I'm reading it. So even though I have structural issues with it, it did tune me into a lot of things about that story that now I'm interested and I can move beyond the movie and the problems I had with it, which are really about the structure and who Odysseus was. And as a character, I like the immersion in the era of... I like things like 300 and The Northman where I feel like I'm in another time with",
+   "image": "https://assets-prd.ignimgs.com/2026/12/17/ss-4ee0fb0453908893c1f21ef7b9a80b3d3b634e83-1920x1080-1797544456329.jpg",
+   "ts": 1797699630.7969046,
+   "msg": 1998
+  },
+  "0a4e4fa15f86": {
+   "url": "https://www.eurogamer.net/bioshock-remake-1-million-wishlists",
+   "source": "Eurogamer",
+   "title": "BioShock remake passes 1 million wishlists less than a week after its Game Awards reveal",
+   "summary": "The ground-up remake of BioShock has passed 1 million wishlists, less than a week after it was revealed at The Game Awards . Read more",
+   "content": "",
+   "image": "https://assetsio.gnwcdn.com/Screenshot-2026-12-19-at-16.14.18.png?width=690&quality=85&format=jpg&auto=webp",
+   "ts": 1797699632.4406362,
+   "msg": 1999
   }
  },
- "updated_at": "2026-12-19T16:33:23Z"
+ "updated_at": "2026-12-19T17:04:28Z"
 }
