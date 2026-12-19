@@ -2278,7 +2278,8 @@
   "46bdba8573a2": 1797634928.831933,
   "8c2dce53c7a9": 1797634928.831962,
   "a97ca4d55ae3": 1797636276.6606843,
-  "b67f5e81cfd3": 1797638221.357076
+  "b67f5e81cfd3": 1797638221.357076,
+  "277014c49ec2": 1797640523.3831656
  },
  "sent": [
   {
@@ -10020,19 +10021,18 @@
    "game": "Steam",
    "event": "steam goes down globally as winter sale kicks off",
    "msg": 1985
+  },
+  {
+   "id": "277014c49ec2",
+   "ts": 1797640523.7895947,
+   "source": "PC Gamer",
+   "title": "Dean Hall has a new submarine management game out, and a new games platform to launch it on",
+   "game": "Torpedia",
+   "event": "dean hall releases torpedia early access",
+   "msg": 1986
   }
  ],
  "pending": {
-  "d06f027d2cec": {
-   "url": "https://www.eurogamer.net/escape-from-tarkov-servers-down-indefinitely",
-   "source": "Eurogamer",
-   "title": "Escape from Tarkov still unplayable as sudden maintenance \"extended indefinitely\"",
-   "summary": "Escape from Tarkov, the punishing extraction shooter credited with kickstarting the entire extraction subgenre, is currently unplayable. Developer Battlestate Games announced a sudden server maintenance on Sunday , which was initially expected to last around six hours. Read more",
-   "content": "",
-   "image": "https://assetsio.gnwcdn.com/escape-from-tarkov-stylised-screen-1.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "ts": 1797246926.2276814,
-   "msg": 1640
-  },
   "0e3b97165d48": {
    "url": "https://www.eurogamer.net/halo-campaign-firefight-update-release-date",
    "source": "Eurogamer",
@@ -13022,7 +13022,17 @@
    "image": null,
    "ts": 1797634929.5205612,
    "msg": 1985
+  },
+  "277014c49ec2": {
+   "url": "https://www.pcgamer.com/games/survival-crafting/dean-hall-has-a-new-submarine-management-game-out-and-a-new-games-platform-to-launch-it-on/",
+   "source": "PC Gamer",
+   "title": "Dean Hall has a new submarine management game out, and a new games platform to launch it on",
+   "summary": "Torpedia enters early access after almost nine years of development, on a games platform that's only a couple of months old.",
+   "content": "null Back in 2023 I met DayZ creator Dean Hall at the Game Developers Conference in San Francisco to catch up on the latest updates to Icarus, RocketWerkz' 2021 survival game. We also talked about a couple other RocketWerkz games: Art of the Rail, the upcoming transportation tycoon game, and Stationeers, the 2017 co-op base-builder. But Hall is one of the busiest people I've ever met so I wasn't all that surprised to find out he was working on yet another game he hadn't announced. Torpedia, a submarine management game, has been in development for almost nine years—Hall built it to test fluid simulations for Stationeers and then just kept working on it—and as of this week it's finally out in early access. Great timing for me: I played an early build of Torpedia a few years ago and was delighted at all the grisly and funny ways I managed to die underwater , so I'm ready to dive back in over the holiday break. You can see the trailer above: it's like RimWorld on a leaky sub. You'll probably notice the trailer doesn't say \"Out Now on Steam\" but \"Out Now on Ahwoo.\" That's another project Hall has been working on: a new games platform built using BRUTAL, a C# framework that Hall, also recently, made open source . Like I said, he's a busy guy. \"Storefronts take thirty percent, a rate set when digital distribution was new,\" Ahwoo says . \"Their discovery systems rank this week's uploads above a decade of work. Ten thousand games release each year with no curation between them.\" One way Ahwoo is immediately looking to be different is by deviating from that 70/30 revenue split Valve devised. On Ahwoo, \"Developers keep 85% of revenue. We take 15%.\" Ahwoo will also be a heavily curated storefront. \"We choose what we carry, so the catalogue stays small and we can stand behind every game on it.\" It's off to a small start, for sure: Ahwoo currently has Torpedia for sale along with two free games: Kitten Space Agency (RocketWerkz' spiritual successor to KSP) and Gruntz , a multiplayer horde survival game. But it's only been around for a couple of months. Gotta start somewhere. \"As I am getting older I just only want to do the things I really enjoy,\" Hall told me in an email. \"And both BRUTAL and Ahwoo have made me excited about making games again.\" 2027 games : All the upcoming games Best PC games : Our all-time favorites Free PC games : Freebie fest Best FPS games : Finest gunplay Best RPGs : Grand adventures Best co-op games : Better together",
+   "image": "https://cdn.mos.cms.futurecdn.net/MBQUAycfyNooo2Z33Gfk2H-1920-80.jpg",
+   "ts": 1797640523.7896254,
+   "msg": 1986
   }
  },
- "updated_at": "2026-12-19T00:00:55Z"
+ "updated_at": "2026-12-19T00:39:19Z"
 }
