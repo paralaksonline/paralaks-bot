@@ -1,8 +1,6 @@
 {
  "telegram_offset": 990434172,
  "seen": {
-  "55bd542658b5": 1796483448.840182,
-  "265027443826": 1796483488.482412,
   "334f94346d83": 1796486451.406211,
   "838004a4783d": 1796486460.9970741,
   "434fe2318c9a": 1796486462.5676913,
@@ -2299,18 +2297,14 @@
   "29146d3adb59": 1797690257.3717482,
   "bec543f37734": 1797690257.3720288,
   "bec3b0c6697f": 1797692450.2340248,
-  "a0d456069983": 1797692450.234057
+  "a0d456069983": 1797692450.234057,
+  "02bbd49c76c6": 1797693851.8345115,
+  "fc77e0f58c8f": 1797694191.6174917,
+  "da12aa5e463c": 1797694193.3631077,
+  "3092f1ac645b": 1797694195.0002315,
+  "04cbf0f571eb": 1797694195.0003304
  },
  "sent": [
-  {
-   "id": "265027443826",
-   "ts": 1796483489.0177667,
-   "source": "Polygon",
-   "title": "Iron Man Shows What Can Get A Game Reveal Kicked Out Of The Game Awards",
-   "game": "Marvel's Iron Man",
-   "event": "ea marvel iron man game awards leak",
-   "msg": 1055
-  },
   {
    "id": "838004a4783d",
    "ts": 1796486461.367563,
@@ -10086,39 +10080,36 @@
    "game": "DOOM",
    "event": "doom director teases future series games",
    "msg": 1994
+  },
+  {
+   "id": "fc77e0f58c8f",
+   "ts": 1797694192.162982,
+   "source": "IGN",
+   "title": "Until Dawn 2: First Impressions of Sony's Choice-Driven Horror Game Sequel | IGN Preview",
+   "game": "Until Dawn 2",
+   "event": "until dawn 2 preview impressions",
+   "msg": 1995
+  },
+  {
+   "id": "da12aa5e463c",
+   "ts": 1797694193.800125,
+   "source": "Polygon",
+   "title": "Crimson Desert Franchise Could Expand Beyond Games Says Insider",
+   "game": "Crimson Desert",
+   "event": "crimson desert franchise potential spinoffs expansion",
+   "msg": 1996
+  },
+  {
+   "id": "04cbf0f571eb",
+   "ts": 1797694195.4612336,
+   "source": "Eurogamer",
+   "title": "Call of Duty: Modern Warfare 4 is free to play this weekend, including the full DMZ mode",
+   "game": "Call of Duty: Modern Warfare 4",
+   "event": "call of duty modern warfare free weekend",
+   "msg": 1997
   }
  ],
  "pending": {
-  "fef3732b6d8c": {
-   "url": "https://www.polygon.com/batman-arkham-rocksteady-rumors/",
-   "source": "Polygon",
-   "title": "Rocksteady's New Batman: Arkham Game Could Be Closer Than You Think",
-   "summary": "Leakers suggest that Rocksteady is working on a new Batman: Arkham game, and it could arrive by 2028.",
-   "content": "It has been over a decade since the release of Batman: Arkham Knight . Although games like Lego Batman: Legacy of the Dark Knight may have scratched this particular itch, what fans have really been craving is a return to developer Rocksteady's take on the Caped Crusader.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/batman-arkham-city-batman-perched-on-a-ledge.jpg",
-   "ts": 1797253231.3435814,
-   "msg": 1649
-  },
-  "2bf0e2b4df25": {
-   "url": "https://www.pcgamer.com/games/the-witcher/ciris-new-actor-in-the-witcher-4-says-geralts-va-doug-cockle-was-really-down-to-earth-and-is-so-committed-to-the-games-and-the-fan-base/",
-   "source": "PC Gamer",
-   "title": "Ciri's new actor in The Witcher 4 says Geralt's VA Doug Cockle, was 'really down to earth' and is 'so committed to the games and the fan base'",
-   "summary": "Ciara Berkeley's been getting her mocap legs.",
-   "content": "<p><br></p> The Witcher 4 : What we know about Ciri's story Witcher 3 mods : Good hunting The Witcher books : Where to start Witcher 3 console commands : Cheat death",
-   "image": "https://cdn.mos.cms.futurecdn.net/JNnPn2cEPatmUTG9JiMowA-1920-80.jpg",
-   "ts": 1797253479.37901,
-   "msg": 1650
-  },
-  "d625acd695d2": {
-   "url": "https://www.polygon.com/sbox-free-to-play-garrys-mod-sequel-garry-newman-interview/",
-   "source": "Polygon",
-   "title": "Garry's Mod Successor Goes Free-To-Play This Week",
-   "summary": "Facepunch Studios is making Garry's Mod's spiritual successor, s&box, free-to-play on Dec. 15.",
-   "content": "Garry's Mod is a creative sandbox physics game that started out as a mod for Half-Life 2 . When Facepunch Studios founder Garry Newman began working on it, he had no idea it would take off the way it did. It has an \"Overwhelmingly Positive\" average rating on Steam, which is incredible considering over 1.1 million players have reviewed it.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/s-box-screenshot.jpg",
-   "ts": 1797253481.1389475,
-   "msg": 1651
-  },
   "2247fd8f5d75": {
    "url": "https://insider-gaming.com/fnatic-new-ownership-amid-administration-concerns/",
    "source": "Insider Gaming",
@@ -13088,7 +13079,37 @@
    "image": "https://cdn.mos.cms.futurecdn.net/AboqE2UJ2ybU9QWLZ2za6W-1920-80.jpg",
    "ts": 1797690256.1715086,
    "msg": 1994
+  },
+  "fc77e0f58c8f": {
+   "url": "https://www.ign.com/articles/until-dawn-2-first-impressions-of-sonys-choice-driven-horror-game-sequel-ign-preview",
+   "source": "IGN",
+   "title": "Until Dawn 2: First Impressions of Sony's Choice-Driven Horror Game Sequel | IGN Preview",
+   "summary": "Stepping into a numbered sequel for what is widely considered the best game in that style is a tall order, but I got to sit down and watch Until Dawn 2’s cast play through a section of the game live at an event after The Game Awards, and based on that, it seems like new series developer Firesprite is on the right track.",
+   "content": "Key Preview Takeaways: Original developer Supermassive isn't handling this one. Instead, Until Dawn 2 is developed by Horizon: Call of the Mountain studio Firesprite. It's not a direct sequel; it's an anthology-style follow-up with a new cast of characters. The choices seem as intriguing as ever. Trying to do a perfect \"everybody lives\" run will be fun! Good, effective horror is all about surprise and playing with your expectations and emotions. Scares aren’t scary if you know they’re coming. The first thing Until Dawn 2 did was surprise me; I knew the sequel to Supermassive’s popular horror game was coming, but I didn’t realize it wasn’t being made by Supermassive. Stepping into the director’s chair this time is Firesprite. If the name seems familiar but you can’t place it, Firesprite last co-developed Horizon: Call of the Mountain and worked on 2018’s underrated The Persistence. You might think there’s a bit of a learning curve there. Supermassive has been honing its craft at this style of game for over a decade between Until Dawn, The Quarry, and the Dark Pictures Anthology (shout out to the real ones who know about House of Ashes). Stepping into a numbered sequel for what is widely considered the best game in that style is a tall order, but I got to sit down and watch Until Dawn 2’s cast play through a section of the game live at an event after The Game Awards, and based on that, it seems like Firesprite is on the right track. Let’s set the scene: despite the number, Until Dawn 2 isn’t a direct sequel to the original. Instead, it’s more of an anthology approach. This time, you’re following the crew of Dead True, a team of ghost hunters who have staged all of their past exploits. Turns out when you want something really, really badly, you lie. And you know what? It’s worked out for them. They’ve landed a TV deal that has sent them to an abandoned resort on a desert island rumored to be home to demons and other paranormal phenomena. These frauds are about to get a little more than they bargained for, though – provided they can survive until dawn. Everyone can live, and everyone can die. What happens is up to you. These frauds are about to get a little more than they bargained for, though – provided they can survive until dawn. One of the best ways to play a game like this is on the couch with your friends, making the choices together, and Sony, smartly, recreated that experience during our hands-off preview/panel by assigning decisions to different actors. I'm not going to summarize the panel here; a lot of it was about the experience working on the game and with one another, and I think that would be better left to the actors themselves. I'd highly recommend watching it yourself if you get the chance. But I did appreciate how much was clearly gained from being on set together and working through scenes with one another. That's not always something that happens in video games, but the results in the performances I saw spoke to how effective it can be. Many of the actors were seeing scenes they weren't in for the first time, and it was fun watching them react alongside the audience. The sections we got to see followed Cameron (Tanner Buchanon), Dead True’s tech guy, who is having a bit of a fling with Anna (Janina Gavankar), their producer. When she tells him they should go find a hotel room, we get Until Dawn 2’s first choice: to flirt back, or hesitate. The actors liked to live dangerously, so Cam flirts back. And then Sebastian – who is played by Neil Newbon, who you may know as Heisenberg from Resident Evil: Village or Astarion from Baldur’s Gate 3 – Anna’s husband of ten years who Cam doesn’t know about, shows up. And, as Cam has learned, when you want something really badly, you lie. So he lies about how well he knows her. And that decision sets the stage for the rest of what happens. And Anna tells him Sebastian knows all about it. Is it true? Who knows? But Cam (and you) kind of have to make decisions based on whether",
+   "image": "https://assets-prd.ignimgs.com/2026/12/18/ud2-1797635389916.jpg",
+   "ts": 1797694192.1629882,
+   "msg": 1995
+  },
+  "da12aa5e463c": {
+   "url": "https://www.polygon.com/crimson-desert-sequel-future/",
+   "source": "Polygon",
+   "title": "Crimson Desert Franchise Could Expand Beyond Games Says Insider",
+   "summary": "While Pearl Abyss isn't ready to announce Crimson Desert 2, expect more updates in 2027 and potential spinoffs",
+   "content": "The team at Pearl Abyss has spent much of 2026 expanding the already-epic scale they debuted in Crimson Desert in March. The South Korean team has pushed out a steady stream of updates since the March 19 launch date, including new story content, dialogue, cutscenes, and gameplay features. No one was surprised when the studio nabbed a Game Awards nomination for Best Community Support, and fewer were surprised when it won earlier in December . But the developer may have even bigger ambitions for the open-world adventure.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/03/crimson-desert-writing.jpg",
+   "ts": 1797694193.80013,
+   "msg": 1996
+  },
+  "04cbf0f571eb": {
+   "url": "https://www.eurogamer.net/call-of-duty-modern-warfare-4-free-trial-weekend-dmz",
+   "source": "Eurogamer",
+   "title": "Call of Duty: Modern Warfare 4 is free to play this weekend, including the full DMZ mode",
+   "summary": "Call of Duty: Modern Warfare 4 is free to play from now until 21st December. Read more",
+   "content": "",
+   "image": "https://assetsio.gnwcdn.com/MW4_MP_003_BRANDED.png?width=690&quality=85&format=jpg&auto=webp",
+   "ts": 1797694195.4612374,
+   "msg": 1997
   }
  },
- "updated_at": "2026-12-19T15:04:44Z"
+ "updated_at": "2026-12-19T15:33:51Z"
 }
