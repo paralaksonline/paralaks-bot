@@ -1,9 +1,6 @@
 {
  "telegram_offset": 990434173,
  "seen": {
-  "ad723ab8099d": 1796568865.2340643,
-  "e832da779592": 1796568965.298483,
-  "ba45e105ede5": 1796568966.8765118,
   "941843dc285c": 1796571470.3476336,
   "e4ecdabe2a3c": 1796571472.0610287,
   "0df2ed3cff75": 1796571473.7504032,
@@ -2309,18 +2306,14 @@
   "994c83d0b62b": 1797777286.66652,
   "e369f5719d86": 1797777288.2678907,
   "e21b94c12e4e": 1797777288.267952,
-  "9bc60398dbdd": 1797777288.2679589
+  "9bc60398dbdd": 1797777288.2679589,
+  "0147c4acf4a9": 1797779821.98094,
+  "1ae50da96489": 1797779821.98094,
+  "202fffd2175f": 1797779821.98094,
+  "a0b53ae675cd": 1797779951.0197475,
+  "a810f695e1e5": 1797779952.7011912
  },
  "sent": [
-  {
-   "id": "e832da779592",
-   "ts": 1796568965.67638,
-   "source": "Gematsu",
-   "title": "Fareidolia AGF 2026 developer commentary demo gameplay",
-   "game": "Fareidolia",
-   "event": "fareidolia agf 2026 demo gameplay video",
-   "msg": 1084
-  },
   {
    "id": "941843dc285c",
    "ts": 1796571470.8609114,
@@ -10069,19 +10062,18 @@
    "game": "",
    "event": "renegade x creators release tiberian sun inspired game",
    "msg": 2020
+  },
+  {
+   "id": "a0b53ae675cd",
+   "ts": 1797779951.5010762,
+   "source": "PC Gamer",
+   "title": "Dang, League of Legends players sure do love ARAM Mayehm",
+   "game": "League of Legends",
+   "event": "league of legends aram mayhem mode popularity",
+   "msg": 2021
   }
  ],
  "pending": {
-  "6ab154db179c": {
-   "url": "https://insider-gaming.com/complete-silver-palace-trophy-list-how-to-get-all-trophies-achievements/",
-   "source": "Insider Gaming",
-   "title": "Complete Silver Palace Trophy List—How To Get All Trophies & Achievements",
-   "summary": "Here's the complete trophy list for Silver Palace, helping you work towards 100% completion of this open-world RPG. The post Complete Silver Palace Trophy List—How To Get All Trophies & Achievements appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1797265773.0257235,
-   "msg": 1668
-  },
   "06dcdc17294f": {
    "url": "https://www.polygon.com/saros-rahul-kohli-done-with-video-games-troy-baker-conversation/",
    "source": "Polygon",
@@ -13071,7 +13063,17 @@
    "image": "https://cdn.mos.cms.futurecdn.net/UDvzxaYfosU5XZWqWJs2cR-1920-80.png",
    "ts": 1797777288.6133332,
    "msg": 2020
+  },
+  "a0b53ae675cd": {
+   "url": "https://www.pcgamer.com/games/moba/dang-league-of-legends-players-sure-do-love-aram-mayehm/",
+   "source": "PC Gamer",
+   "title": "Dang, League of Legends players sure do love ARAM Mayehm",
+   "summary": "Sometimes I forget just how many people play this game.",
+   "content": "null Earlier this year, I finally caved and allowed myself to be dragged into League of Legends by my friends. They mercifully only threw me to the smaller wolves of regular ol' ARAM, sparing me the absolute brain overload that would've been a freshly born MOBA player unleashed upon ARAM Mayhem's item vomit. Though that mode might not have been the friendliest choice for me, it's proven to be the most popular for League players at large by quite the margin according to third party stat site YearIn.LoL . It's got a whole bunch of year-in-review numbers to crunch—which patch was the most played, how much time people spent playing League overall (484,378.9 years, for the record), and which game mode saw the most plays all round. ARAM Mayhem outranks every other game mode in League by a shocking amount when you look at the global numbers. A whopping 496,576,047 ARAM Mayhem games were played—regular-degular ARAM came in at just under 10% of that at 48,546,913, while Summoner's Rift saw 84,326,988 games played. (Image credit: Riot Games) As for which regions are mad for Mayhem, it looks like it's highly favoured over in Japan, Korea, and North America. The distribution evens out quite surprisingly when you look at Western Europe, with Ranked Solo/Duo being the more popular mode by just a little bit—71,283,510 games versus ARAM Mayhem's 68,606,550 in the region. It doesn't surprise me to see just how popular ARAM Mayhem is, even as someone who was only briefly exposed to the game. It's the one mode I consistently hear my pals roping each other into when we're hanging out in a Discord call, and was also the mode they consistently lamented they weren't playing whenever they engaged in slightly-less-chaotic-ARAM with me tagging along. I get it guys, and I'm sorry to do that to you. Some other interesting stats the website throws at you includes the most and least played champs (that'll be Caitlyn and RekSai respectively) and the fact that there were 138,434,513,552 pings pinged across the year. It will come as a surprise to nobody that the top three pings were the \"On my way\" ping, the \"Target\" ping, and… well, the question-mark \"Missing\" ping. I saw that one a lot when I was playing. Once again, sorry. You can also view your individual stats on the site, if you fancy that.",
+   "image": "https://cdn.mos.cms.futurecdn.net/ygEMii2HYzPDsGsg4s4tG6-1920-80.jpg",
+   "ts": 1797779951.5010812,
+   "msg": 2021
   }
  },
- "updated_at": "2026-12-20T14:38:44Z"
+ "updated_at": "2026-12-20T15:23:06Z"
 }
