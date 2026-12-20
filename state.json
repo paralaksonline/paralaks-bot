@@ -1,8 +1,6 @@
 {
  "telegram_offset": 990434173,
  "seen": {
-  "4f4c4e89e674": 1796562230.7251968,
-  "4559b62d9bf2": 1796562232.2537622,
   "5e3a6a994b6a": 1796565941.5994914,
   "d6e4cf52a8d0": 1796565955.821594,
   "59aebe5b033c": 1796565957.5316572,
@@ -2307,27 +2305,11 @@
   "7689e6831e45": 1797768408.444712,
   "af565bda0b02": 1797771102.5587053,
   "fbed2b0dd7c0": 1797771104.2296164,
-  "060962e8d156": 1797771105.7803576
+  "060962e8d156": 1797771105.7803576,
+  "5d3a77efe14f": 1797774151.637095,
+  "58ca3615c3be": 1797774151.6371372
  },
  "sent": [
-  {
-   "id": "4f4c4e89e674",
-   "ts": 1796562231.0536103,
-   "source": "Eurogamer",
-   "title": "Rockstar's past is key to understanding GTA 6's present: its message on America is more clear than ever",
-   "game": "Grand Theft Auto VI",
-   "event": "rockstar gta 6 america culture analysis",
-   "msg": 1074
-  },
-  {
-   "id": "4559b62d9bf2",
-   "ts": 1796562232.5896044,
-   "source": "GamesRadar",
-   "title": "Resident Evil: Code Veronica remake officially teased for next week's The Game Awards 2026 show",
-   "game": "Resident Evil: Code Veronica",
-   "event": "resident evil code veronica remake tga tease",
-   "msg": 1075
-  },
   {
    "id": "d6e4cf52a8d0",
    "ts": 1796565956.3314953,
@@ -10076,19 +10058,18 @@
    "game": "Queen's Domain",
    "event": "queens domain hits 500k sales in two months",
    "msg": 2017
+  },
+  {
+   "id": "58ca3615c3be",
+   "ts": 1797774152.0124516,
+   "source": "Polygon",
+   "title": "Sony Just Gave Us the Best Christmas Present: No PS6",
+   "game": "",
+   "event": "sony ps6 release not planned for 2027",
+   "msg": 2018
   }
  ],
  "pending": {
-  "cfc4e196118e": {
-   "url": "https://www.polygon.com/drunken-goddess-reflux-2-million-sales-milestone-ai-accusations/",
-   "source": "Polygon",
-   "title": "Steam’s New Breakout Hit Is A ‘Russian Roulette Drinking Survival’ Game",
-   "summary": "Drunken Goddess Reflux has already sold 2 million copies, hitting an incredible milestone in its launch week.",
-   "content": "Drunken Goddess Reflux is a drinking game with a Russian Roulette twist, developed by Alliance Arts and Who You. In it, players are tasked with getting through a night of drinking with a beautiful anime demon. It's a one-of-a-kind concept, which is why it became one of the most anticipated indie releases of December.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/drunken-goddess-reflex-drinking-game.jpg",
-   "ts": 1797260431.8649487,
-   "msg": 1665
-  },
   "4e4f59c7c01d": {
    "url": "https://www.gamesradar.com/games/the-witcher/gta-6-and-cyberpunk-2077-inspired-the-witcher-4-devs-to-up-their-game-for-their-next-rpg-were-exploring-doing-better-on-every-front/",
    "source": "GamesRadar",
@@ -13078,7 +13059,17 @@
    "image": "https://assetsio.gnwcdn.com/queens-domain-header.jpg?width=690&quality=85&format=jpg&auto=webp",
    "ts": 1797771104.580235,
    "msg": 2017
+  },
+  "58ca3615c3be": {
+   "url": "https://www.polygon.com/patch-notes-ps6-sony-delay-holiday-2026/",
+   "source": "Polygon",
+   "title": "Sony Just Gave Us the Best Christmas Present: No PS6",
+   "summary": "PlayStation 6 is not launching in 2027 and Sony says next-gen isn't a priority. This is a relief",
+   "content": "Patch Notes is a weekly newsletter bringing you the best of Polygon, sent on Fridays and published on the site on Sundays. You can subscribe here .",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/22014577/hhargreaves_201103_ecl1040_ps5_detail_26377.jpg",
+   "ts": 1797774152.0124583,
+   "msg": 2018
   }
  },
- "updated_at": "2026-12-20T12:55:40Z"
+ "updated_at": "2026-12-20T13:46:27Z"
 }
