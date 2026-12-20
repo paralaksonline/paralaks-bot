@@ -1,9 +1,6 @@
 {
  "telegram_offset": 990434173,
  "seen": {
-  "bcd8adff106c": 1796574424.7774458,
-  "54113899b3f8": 1796574424.7774837,
-  "85fd0745d593": 1796574426.4228053,
   "39c2e4d7b746": 1796577425.0591185,
   "097e54ffcad9": 1796577425.0591476,
   "702867f21cf5": 1796577426.7080529,
@@ -2310,27 +2307,13 @@
   "a810f695e1e5": 1797779952.7011912,
   "39ac7f6aeaff": 1797782012.178075,
   "e05b682211e7": 1797782099.5170155,
-  "110244a168e3": 1797782101.153458
+  "110244a168e3": 1797782101.153458,
+  "3acb39e64525": 1797785033.548947,
+  "d7ca131011b7": 1797785108.1517394,
+  "d1015f4f436f": 1797785109.721139,
+  "419671d29194": 1797785111.323712
  },
  "sent": [
-  {
-   "id": "54113899b3f8",
-   "ts": 1796574425.2226844,
-   "source": "Polygon",
-   "title": "Crusader Kings 3 Is At The Center Of One Of Gaming's Most Embarrassing AI Controversies Yet",
-   "game": "Crusader Kings III",
-   "event": "crusader kings 3 generative ai controversy",
-   "msg": 1088
-  },
-  {
-   "id": "85fd0745d593",
-   "ts": 1796574426.8334475,
-   "source": "PC Gamer",
-   "title": "Tar Trek is Subnautica 2's scariest chapter so far, but also its smartest",
-   "game": "Subnautica 2",
-   "event": "subnautica 2 tar trek update early access",
-   "msg": 1089
-  },
   {
    "id": "097e54ffcad9",
    "ts": 1796577425.5079367,
@@ -10052,29 +10035,27 @@
    "game": "Megabonk",
    "event": "megabonk developer revealed as youtuber dani",
    "msg": 2022
+  },
+  {
+   "id": "d7ca131011b7",
+   "ts": 1797785108.521016,
+   "source": "IGN",
+   "title": "GTA 6 Has \"Given a Spark to the Whole Industry,\" Says BioShock and Judas Creator Ken Levine",
+   "game": "Grand Theft Auto VI",
+   "event": "ken levine praises gta 6 industry impact",
+   "msg": 2023
+  },
+  {
+   "id": "d1015f4f436f",
+   "ts": 1797785110.1235979,
+   "source": "GamesRadar",
+   "title": "The Witcher 4 devs will \"still really, really focus on\" the RPG series' beloved side quests",
+   "game": "The Witcher 4",
+   "event": "the witcher 4 devs focus on side quests",
+   "msg": 2024
   }
  ],
  "pending": {
-  "a7e187f39a0c": {
-   "url": "https://www.gematsu.com/2026/12/forza-horizon-6-expansion-racers-paradise-15-minutes-of-gameplay",
-   "source": "Gematsu",
-   "title": "Forza Horizon 6 expansion ‘Racers Paradise’ – 15 minutes of gameplay",
-   "summary": "Publisher Xbox Game Studios and developer Playground Games have released a 15-minute gameplay video of …",
-   "content": "Publisher Xbox Game Studios and developer Playground Games have released a 15-minute gameplay video of … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/FH6-Gameplay_12-14-26.jpg",
-   "ts": 1797265778.1027513,
-   "msg": 1671
-  },
-  "d29d566bfa13": {
-   "url": "https://www.gamesradar.com/games/minecraft/nintendo-fans-wont-stop-hacking-the-switch-2-this-time-using-minecraft-in-the-consoles-most-obscure-exploit-yet/",
-   "source": "GamesRadar",
-   "title": "Nintendo fans won't stop hacking the Switch 2, this time using Minecraft in the console's most obscure exploit yet",
-   "summary": "BedROP is the latest tool for hacking Nintendo's console",
-   "content": "null Yet another new method for jailbreaking Switch 2 consoles has arrived, this time courtesy of Minecraft. The exploit will not work on current firmware, and has several other obscure caveats – but it does indicate just how quickly the community is finding ways to break open Nintendo's latest console. This exploit is called BedROP, and as its GitHub page explains (thanks, GBAtemp ), there are a few requirements to get started. You need a modded Switch 1 with Minecraft Bedrock Edition, and you need a Switch 2 with the Switch 1 version of Minecraft Bedrock Edition installed. The Switch 2 can't be updated beyond firmware version 23.0.1, the Minecraft installs need to be on version 26.62, and the two consoles need to be friends with each other. You'd need to have all this set up well in advance, since making friends between the two consoles would require them to be connected to the internet and updated, thus making it impossible to stay on the firmware you need to make the whole thing go. The exploit works with an exploited save file installed to the modded Switch 1. You fire up both systems, start a local wireless game on the Switch 1, and join it on the Switch 2 console. It downloads the modded world data from the save file, installs the payload to the Switch 2, and boom – jailbroken console. This follows on from previous jailbreaks, which made use of similar holes in either games, including Civilization 7 and a programming tool called SmileBasic4 . There isn't a ton that can actually be done with a hacked Switch 2 right now, but the door to piracy is slowly being pried open . You can be sure that'll have Nintendo's ire, though jailbreaks themselves are rarely the target of DMCA takedowns or more serious legal action. PS5's latest firmware has been jailbroken, it's claimed, in what hackers are calling the \"finale\" for cracking the system",
-   "image": "https://cdn.mos.cms.futurecdn.net/diy38qB7QT8p7AYYdn5W8V-1920-80.jpg",
-   "ts": 1797265779.8143392,
-   "msg": 1672
-  },
   "2b2bdecce625": {
    "url": "https://www.gamesradar.com/games/mass-effect/rpgs-rule-the-world-former-bioware-lead-celebrates-the-game-awards-despite-mass-effect-5-cancellation-says-the-future-is-going-to-be-incredible/",
    "source": "GamesRadar",
@@ -13054,7 +13035,27 @@
    "image": "https://assetsio.gnwcdn.com/megabonk-mystery-danidev-vedinad.jpg?width=690&quality=85&format=jpg&auto=webp",
    "ts": 1797782099.9533014,
    "msg": 2022
+  },
+  "d7ca131011b7": {
+   "url": "https://www.ign.com/articles/gta-6-has-given-a-spark-to-the-whole-industry-says-bioshock-and-judas-creator-ken-levine",
+   "source": "IGN",
+   "title": "GTA 6 Has \"Given a Spark to the Whole Industry,\" Says BioShock and Judas Creator Ken Levine",
+   "summary": "Legendary game designer Ken Levine (BioShock, BioShock Infinite, System Shock 2) works for Take-Two Interactive, parent company of Rockstar Games. And so when I caught up with him following the debut of his new game Judas's new trailer at this year's Game Awards, one of the topics I wanted to ask about was how he felt about GTA 6, which has been shattering critical and commercial records alike. Plus, it's a rare opportunity to ask such an accomplished designer about a new game that everyone agrees is quite accomplished.",
+   "content": "Legendary game designer Ken Levine (BioShock, BioShock Infinite, System Shock 2) works for Take-Two Interactive, parent company of Rockstar Games. And so when I caught up with him following the debut of his new game Judas's new trailer at this year's Game Awards , one of the topics I wanted to ask about was how he felt about GTA 6, which has been shattering critical and commercial records alike. Plus, it's a rare opportunity to ask such an accomplished designer about a new game that everyone agrees is quite accomplished. \"I love that they're pushing on the immersion,\" he said. \"And I think it's the first game I've seen in a while that felt truly like... I think this generation has struggled to feel next-gen. And this is the game that really to me landed as something truly next-gen. And I think it's given a spark to the whole industry of what's possible because I think that, look, it's very tricky when you're in AAA to be innovative because the cost structure is so high. \"And I'm very lucky to work at a company like Take-Two where Strauss [Zelnick, CEO] and Karl [Slatoff, President] will understand that these things take time. And you may not always knock it out of the park, right? I mean, GTA clearly knocked it out of the park, but it's a huge swing and it's risk-taking and it's hard when there's this much money involved to take risks. But if you don't take risks, then the consumer doesn't care. But it's not only just taking risks, you have to land, you have to succeed at the same time. And that's hard to do when you're talking about this amount of money.\" \"If you don't take risks, then the consumer doesn't care.\" He added, \"There's everybody else and there's Rockstar, right? They do something that on a scale that nobody... It's not just [that] they have a lot of money. To be able to manage that many people to build something that big, it's just an entire skill set unto itself. And I live in awe of that.\" The new trailer for Judas, meanwhile, finally gives a release year: 2027. \"That's the plan,\" he told me. I also asked Levine for his thoughts on AI use in game development as well as his involvement – or lack thereof (mostly) – in the just-announced BioShock 1 remake . And don't miss our IGN Icons interview with Levine from earlier this year that looks back on his entire career.",
+   "image": "https://assets-prd.ignimgs.com/2026/12/17/ss-1208d51a8d016ab28a652b23c3d08c21c87f9acc-1920x1080-1797549903160.jpg",
+   "ts": 1797785108.52102,
+   "msg": 2023
+  },
+  "d1015f4f436f": {
+   "url": "https://www.gamesradar.com/games/the-witcher/the-witcher-4-devs-will-still-really-really-focus-on-why-people-love-the-rpg-series-side-quests-heres-a-horror-story-heres-a-romance-heres-a-thriller/",
+   "source": "GamesRadar",
+   "title": "The Witcher 4 devs will \"still really, really focus on\" the RPG series' beloved side quests",
+   "summary": "Giving people what they want",
+   "content": "<p>Kaan freelances for various websites including Rock Paper Shotgun, Eurogamer, and this one, Gamesradar. He particularly enjoys writing about spooky indies, throwback RPGs, and anything that's vaguely silly. Also has an English Literature and Film Studies degree that he'll soon forget.</p> CD Projekt Red is still \"really, really\" focused on making hopefully great side quests for The Witcher 4 , especially after the glowing response to The Witcher 3: Wild Hunt's countless side stories, brutal optional choices and hidden mysteries. The Witcher 3 is widely acclaimed for many reasons - its gorgeous, often twisted world, its branching story, its grotesque monsters - but the game is maybe best remembered for the entirely optional and sometimes easily missable side content. There's the moral complexity of the Bloody Baron's famous questline , the tragic love story of Fyke Isle, the careful preparation before monster-hunting contracts. The Witcher 4's narrative designer Philipp Weber, who used to design quests in The Witcher 3, said the upcoming sequel would continue delivering memorable side quests, in an interview with PC Gamer . \"I used to be a quest designer, as an example, on The Witcher 3. Doing side quests was always the most fun, because you have a lot of freedom,\" Weber says. \"You're not specifically bound to all the requirements of the main story, and you can just tell genre stories like here's a horror story, here's a romance, here's a thriller, and this is also something that we really still want to do with The Witcher 4, where side quests allow us to sometimes explore all of these different places, but you still need to hit that nice Witcher tone that ties it all together.\" Peeking into different corners of the world is almost always interesting in CD Projekt Red's work, and Weber acknowledged that side quests in The Witcher and even Cyberpunk 2077 \"is something that people really like in our games\" because \"the side quest quality is very high, and it's something we still really, really focus on.\" The Witcher 4 will tease future Witcher games, CD Projekt Red says, but you might not realize when you see it",
+   "image": "https://cdn.mos.cms.futurecdn.net/Kpvc4vXpxtSLgoC7baDrDH-1920-80.jpg",
+   "ts": 1797785110.1236017,
+   "msg": 2024
   }
  },
- "updated_at": "2026-12-20T15:58:55Z"
+ "updated_at": "2026-12-20T16:49:06Z"
 }
