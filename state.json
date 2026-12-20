@@ -1,9 +1,6 @@
 {
  "telegram_offset": 990434173,
  "seen": {
-  "124eeadda7c6": 1796598530.9279857,
-  "dc17fc3eb1e6": 1796598530.9280155,
-  "72f83a863d2e": 1796598533.7830827,
   "251323ae8bee": 1796600928.368422,
   "283b1cb4a0f0": 1796600928.368448,
   "5b5602cbf357": 1796603559.060233,
@@ -2319,24 +2316,6 @@
   "7933e4ec2d96": 1797806953.6430273
  },
  "sent": [
-  {
-   "id": "dc17fc3eb1e6",
-   "ts": 1796598532.582966,
-   "source": "Insider Gaming",
-   "title": "All Petit Planet Food Recipes and How to Make Them—Cooking Skill, Explained",
-   "game": "Petit Planet",
-   "event": "petit planet food recipes and cooking guide",
-   "msg": 1099
-  },
-  {
-   "id": "72f83a863d2e",
-   "ts": 1796598534.2145534,
-   "source": "Polygon",
-   "title": "EA's Football Future Looks a Lot like GTA Sports",
-   "game": "EA Sports FC 27",
-   "event": "ea sports fc 27 the grounds multiplayer",
-   "msg": 1100
-  },
   {
    "id": "8769c60b9de3",
    "ts": 1796608680.604618,
@@ -13071,5 +13050,5 @@
    "msg": 2034
   }
  },
- "updated_at": "2026-12-20T22:53:10Z"
+ "updated_at": "2026-12-20T23:26:07Z"
 }
