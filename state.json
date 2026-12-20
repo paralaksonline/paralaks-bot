@@ -1,8 +1,6 @@
 {
  "telegram_offset": 990434173,
  "seen": {
-  "e14c0e6e642e": 1796580026.8459942,
-  "c9ab8d8380fd": 1796580158.7243168,
   "a7ff7d04da7a": 1796583380.0231166,
   "a82b757c0948": 1796583380.0231519,
   "f131993e9551": 1796583380.0231645,
@@ -2313,18 +2311,15 @@
   "6ebf47e25d69": 1797788320.9754894,
   "454f86a6fa1e": 1797788320.975532,
   "15076adb7fb9": 1797788320.9755416,
-  "90bda956126b": 1797788320.9755456
+  "90bda956126b": 1797788320.9755456,
+  "7bcc1346e605": 1797790775.6054602,
+  "b4c450065cc9": 1797790775.605493,
+  "427140054aef": 1797790775.6054995,
+  "4c3d249c1dbf": 1797790775.605507,
+  "ce6745bb26f0": 1797790775.6055124,
+  "cf186acf3177": 1797790775.605517
  },
  "sent": [
-  {
-   "id": "c9ab8d8380fd",
-   "ts": 1796580159.3270879,
-   "source": "Polygon",
-   "title": "Power Rangers' 2019 Fighting Game Is Going Offline This Month",
-   "game": "Power Rangers: Battle for the Grid",
-   "event": "battle for the grid servers shutting down",
-   "msg": 1092
-  },
   {
    "id": "f131993e9551",
    "ts": 1796583380.425512,
@@ -10046,19 +10041,18 @@
    "game": "",
    "event": "steam playtime dominated by older games report",
    "msg": 2025
+  },
+  {
+   "id": "cf186acf3177",
+   "ts": 1797790775.9900856,
+   "source": "GamesRadar",
+   "title": "Star Wars: Knights of the Old Republic Remake also takes notes from KOTOR 2, not just the OG RPG",
+   "game": "Star Wars: Knights of the Old Republic Remake",
+   "event": "star wars kotor remake takes notes from kotor 2",
+   "msg": 2026
   }
  ],
  "pending": {
-  "d6f96ad8e157": {
-   "url": "https://www.videogameschronicle.com/features/interviews/witcher-4-director-on-keeping-lady-gaga-secret/",
-   "source": "VGC",
-   "title": "‘Fewer than 100 people knew’: The Witcher 4 director on keeping Lady Gaga secret",
-   "summary": "CD Projekt's Sebastian Kalemba discusses the Game Awards reveal, and what it's like building an open-world game in a post-GTA 6 world",
-   "content": "CD Projekt's Sebastian Kalemba discusses the Game Awards reveal, and what it's like building an open-world game in a post-GTA 6 world… Source",
-   "image": "https://www.videogameschronicle.com/files/2026/12/unnamed-11.jpg",
-   "ts": 1797265855.5735376,
-   "msg": 1674
-  },
   "0e9f4ebd8e1a": {
    "url": "https://insider-gaming.com/all-silver-palace-codes-how-to-redeem-them-december-2026/",
    "source": "Insider Gaming",
@@ -13048,7 +13042,17 @@
    "image": "https://assetsio.gnwcdn.com/Screenshot-2026-12-20-at-17.04.46.png?width=690&quality=85&format=jpg&auto=webp",
    "ts": 1797788321.5654094,
    "msg": 2025
+  },
+  "cf186acf3177": {
+   "url": "https://www.gamesradar.com/games/rpg/star-wars-knights-of-the-old-republic-remake-also-takes-notes-from-kotor-2-not-just-the-original-bioware-rpg/",
+   "source": "GamesRadar",
+   "title": "Star Wars: Knights of the Old Republic Remake also takes notes from KOTOR 2, not just the OG RPG",
+   "summary": "\"We're looking at everything that was expanded around the original\"",
+   "content": "<p>Kaan freelances for various websites including Rock Paper Shotgun, Eurogamer, and this one, Gamesradar. He particularly enjoys writing about spooky indies, throwback RPGs, and anything that's vaguely silly. Also has an English Literature and Film Studies degree that he'll soon forget.</p> The recently re-revealed Star Wars: Knights of the Old Republic remake isn't just taking notes from the original BioWare RPG, it's also looking to Obsidian Entertainment's fondly remembered sequel. After a messy development cycle that saw the classic game jump between different developers and publishers, the Knights of the Old Republic remake reared its head once again at this month's The Game Awards 2026 show. And, boy, does it look good. Developers from Saber Interactive have previously said their remake is staying faithful to its original, hugely acclaimed source material, but there'll be more detail this time around. \"It's the same characters. It's the same story but some things are a little bit different,\" co-game director Ivan Zorkic says in an interview with PC Gamer . Of course, everything started with the 2004 RPG, but Saber apparently looked elsewhere for inspiration, too. \"As we said, we're looking at the fandom. We're looking at everything that was expanded around the original,\" joint director Uros Banjesevic explains. \"We're looking at KOTOR 2 and obviously discussing what the intention was with KOTOR 2 - what they changed and why they changed it, and was it the progress that we actually want to apply to the original, to our version as well? So yes, we are taking some smaller stuff from the KOTOR 2, but we're going to talk about it.\" The directing duo stopped short of explaining what exactly they might take from Knights of the Republic 2, but we have been treated to lots of other details in the days since its reveal trailer. For starters, every living member of the original game's core cast is back . Saber is also ditching the original's D&D-style combat , and \"recontextualizing certain events\" in its story. Star Wars: Knights of the Old Republic Remake \"will be the biggest remake ever,\" studio hopes, even though its CEO didn't initially realize what a big deal the OG RPG was",
+   "image": "https://cdn.mos.cms.futurecdn.net/gMdfbyk78K2Q5vKDxqYSwX-1920-80.jpg",
+   "ts": 1797790775.9900892,
+   "msg": 2026
   }
  },
- "updated_at": "2026-12-20T17:42:37Z"
+ "updated_at": "2026-12-20T18:23:31Z"
 }
