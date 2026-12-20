@@ -1,8 +1,6 @@
 {
  "telegram_offset": 990434173,
  "seen": {
-  "984b76030d52": 1796555970.5633423,
-  "1b146eba435f": 1796555970.5633423,
   "afcc90a3b14e": 1796558906.6546264,
   "3c0b9b2bbff4": 1796558916.5051644,
   "4566ea2c4e37": 1796558918.282509,
@@ -2305,7 +2303,8 @@
   "ef857ed306a8": 1797760915.8655462,
   "55e2a9f360c6": 1797763003.5396662,
   "a11137314945": 1797764719.4523227,
-  "425d05a37050": 1797764719.4523227
+  "425d05a37050": 1797764719.4523227,
+  "118adb13c5f8": 1797766611.859834
  },
  "sent": [
   {
@@ -10065,6 +10064,15 @@
    "game": "Pokémon Unite",
    "event": "pokemon unite shutting down in 2027",
    "msg": 2008
+  },
+  {
+   "id": "118adb13c5f8",
+   "ts": 1797766612.224631,
+   "source": "PC Gamer",
+   "title": "Arrowhead Games is finally addressing Helldivers 2's most annoying pair of problems: 'these systems were starting to crumble under their own weight'",
+   "game": "Helldivers 2",
+   "event": "helldivers 2 stratagem hellpod fix february",
+   "msg": 2015
   }
  ],
  "pending": {
@@ -13057,7 +13065,17 @@
    "image": "https://assets-prd.ignimgs.com/2026/01/21/yakuza2thumb-1769024330166.png",
    "ts": 1797727025.673977,
    "msg": 2007
+  },
+  "118adb13c5f8": {
+   "url": "https://www.pcgamer.com/games/third-person-shooter/arrowhead-games-is-finally-addressing-helldivers-2s-most-annoying-pair-of-problems-these-systems-were-starting-to-crumble-under-their-own-weight/",
+   "source": "PC Gamer",
+   "title": "Arrowhead Games is finally addressing Helldivers 2's most annoying pair of problems: 'these systems were starting to crumble under their own weight'",
+   "summary": "Stratagem bouncing and hellpod steering will be fixed in February next year.",
+   "content": "<p>Rick has been fascinated by PC gaming since he was seven years old, when he used to sneak into his dad's home office for covert sessions of Doom. He grew up on a diet of similarly unsuitable games, with favourites including Quake, Thief, Half-Life and Deus Ex. Between 2013 and 2022, Rick was games editor of Custom PC magazine and associated website <a href=\"http://bit-tech.net/\" target=\"_blank\">bit-tech.net</a>. But he's always kept one foot in freelance games journalism, writing for publications like Edge, Eurogamer, the Guardian and, naturally, PC Gamer. While he'll play anything that can be controlled with a keyboard and mouse, he has a particular passion for first-person shooters and immersive sims.</p> If you've played Helldivers 2 in the last year or so, you may have noticed certain aspects of Arrowhead's shooter haven't been working in the way that they should. Perhaps that stratagem you called down didn't land where you directed it, or maybe the hellpod you arrived in was locked into a direct, uncontrollable descent. Both are long-running annoyances. But Arrowhead has been preoccupied with larger problems like overhauling the game's entire galactic war . Now that's done, however, Arrowhead is finally addressing the twin problems of stratagem bouncing and hellpod steering. In a recent Steam post , Arrowhead explained that, although these problems might resemble bugs, they're actually deliberately implemented failsafes intended to stop stratagems and hellpods interfering with the game in specific scenarios. Examples include support stratagems landing in inaccessible locations, and hellpods blocking objectives or interactable items. In other words, they were added to make the experience smoother. But as Helldivers 2's live-service operation expanded, they began to cause problems. \"As Helldivers 2 grew following its launch it became clear these systems were starting to crumble under their own weight,\" Arrowhead explains. \"More objects were added, maps grew denser, and the impact of these systems became more common and cluttered.\" Arrowhead cites the addition of dense urban areas like megafactories and megacities as compounding these issues. \"This had the inadvertent effect of creating invisible overlapping barriers that would cover multiple objects, significantly increasing the occurrence of Stratagem bouncing or strongly limiting or even preventing Hellpod steering.\" You might think the solution would be to turn these systems off, but Arrowhead says it has \"considered and explored\" this multiple times, and in each case deactivation resulted in \"reintroducing the issues the systems had [been] intended to solve.\" Instead, Arrowhead has been working on a more nuanced solution that interlaces numerous other game systems like enemy spawning and super destroyer positioning. Under this new system, super destroyers will reposition faster and aim better, making orbital strikes more responsive and precise. But in scenarios where no amount of systemic massaging will help, Arrowhead is also introducing the ability for stratagems to fail outright. \"When a stratagem fails, Helldivers are now informed of the reason it failed so they know how to better place the beacon,\" Arrowhead explains. \"Plus, the stratagem cooldown is reset. In essence, this means that failed throws can quickly be retried.\" The thinking appears to be that explaining why a player action didn't work is preferable to pretending that it did, which seems sensible to me. As for when these changes will be implemented, Arrowhead is still in the process of testing them. But it plans to fold them into the live game in February. \"We look forward to announcing a specific date for the game update that introduces them closer to the release window.\" 2027 games : All the upcoming games Best PC games : Our all-time favorites Free PC games : Freebie fest Best FPS games : Finest gunplay Best RPGs : Grand adventures Best co-op games : Better together",
+   "image": "https://cdn.mos.cms.futurecdn.net/Ezff6eq7GdhApmB5Dax2Zi-1920-80.jpg",
+   "ts": 1797766612.2246358,
+   "msg": 2015
   }
  },
- "updated_at": "2026-12-20T11:09:14Z"
+ "updated_at": "2026-12-20T11:40:47Z"
 }
