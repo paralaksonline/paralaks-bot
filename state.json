@@ -2304,7 +2304,10 @@
   "118adb13c5f8": 1797766611.859834,
   "153fac9e0b6f": 1797768305.1640341,
   "a422ca750b69": 1797768305.1640341,
-  "7689e6831e45": 1797768408.444712
+  "7689e6831e45": 1797768408.444712,
+  "af565bda0b02": 1797771102.5587053,
+  "fbed2b0dd7c0": 1797771104.2296164,
+  "060962e8d156": 1797771105.7803576
  },
  "sent": [
   {
@@ -10055,29 +10058,27 @@
    "game": "Helldivers 2",
    "event": "helldivers 2 stratagem hellpod fix february",
    "msg": 2015
+  },
+  {
+   "id": "af565bda0b02",
+   "ts": 1797771103.0295246,
+   "source": "Polygon",
+   "title": "When EVERYTHING about your game is a secret",
+   "game": "Star Wars: Knights of the Old Republic Remake",
+   "event": "kotor remake voice actors share secret roles",
+   "msg": 2016
+  },
+  {
+   "id": "fbed2b0dd7c0",
+   "ts": 1797771104.5802057,
+   "source": "Eurogamer",
+   "title": "Two-person indie hit Queen's Domain sells 500,000 copies in less than two months",
+   "game": "Queen's Domain",
+   "event": "queens domain hits 500k sales in two months",
+   "msg": 2017
   }
  ],
  "pending": {
-  "40cf2b3040fc": {
-   "url": "https://www.pcgamer.com/games/the-witcher/ciris-actor-for-the-witcher-4-says-shes-been-battling-with-my-own-imposter-syndrome-but-that-it-ties-in-quite-well-with-ciris-path-to-becoming-a-witcher/",
-   "source": "PC Gamer",
-   "title": "Ciri's actor for The Witcher 4 says she's been 'battling with my own imposter syndrome' but that 'it ties in quite well with Ciri's path to becoming a Witcher'",
-   "summary": "Steel cloud, silver lining.",
-   "content": "<p>Elie is a news writer with an unhealthy love of horror games—even though their greatest fear is being chased. When they're not screaming or hiding, there's a good chance you'll find them testing their metal in metroidvanias or just admiring their Pokemon TCG collection. Elie has previously worked at TechRadar Gaming as a staff writer and studied at JOMEC in International Journalism and Documentaries – spending their free time filming short docs about Smash Bros. or any indie game that crossed their path.</p> Witcher fans got one hell of a treat at The Game Awards last week, with a cracking cinematic trailer for The Witcher 4 that revealed new characters, lots of witcher stuff, and Lady Gaga. But the star of the show, at least for me, had to be Ciri, played by Ciara Berkeley. We've been looking forward to Ciri taking the reins ever since Geralt passed the baton over to her at the end of The Witcher 3 way back in 2015. Over a decade later, we're now finally getting to see what that looks like, and to no one's surprise, things are going to be a little different now. While Berkeley had to find her footing as Ciri, Philipp Weber, CD Projekt Red's narrative director, explains that The Witcher 4 \"is a story about Ciri finding herself as a witcher.\" But that doesn't mean we'll witness the slow progression into Geralt. Weber explains how \"there can be different kinds of witcher\". There's the \"lone wolf\" type that keeps to themselves, but there's also room for witchers that \"affiliate with other characters or even bigger organizations\". Ciri is likely going to fall into the latter category. \"You can make bigger political choices sometimes if you want to,\" he continues. \"Because again, this is also something that is part of Ciri's character, that she wants to be involved. She has a very strong moral compass, and sometimes that compass is a little bit too strong. Maybe sometimes you know she makes choices rashly... So it was also important for us to give the players this kind of choice that is worthy of Ciri's character.\" (Image credit: CD Projekt) We've already met Ciri's new pal Zayin , played by Travis Fimmel. A witcher from the Giffin School, CDPR has told us that his theme is \"gonna be one of the most important sub-themes of the entire arc of the game\", so clearly a good match to Ciri's more empathetically complex character. \"We make games about choice and consequence, and we want to keep that going with Ciri,\" Weber says. \"But the axis of choice is very interesting because for Geralt it became very clear [to us] what [Geralt's] range is. As an example, The Witcher 3, when Geralt meets Horston Jr, you can go quite hard as Geralt… and for Ciri, the range is a little bit different. Sometimes Ciri can go a little bit wider. If you read The Witcher books, there are some moments when Ciri really lost herself, and you know, even was a little bit cruel because she was young—she had to find herself.\" To get into Ciri's headspace, the devs at CD Projekt would ask themselves what would Ciri do at any given point? \"For us, it's actually very exciting to think about this with a new character—what is that range,\" Weber continues. \"And of course, you know Ciri is someone who has to find herself, who questions herself, who questions her own morals. Am I doing the right thing? So it's very nice that the player and her take that journey together.\" 2026 games : All the upcoming games Best PC games : Our all-time favorites Free PC games : Freebie fest Best FPS games : Finest gunplay Best RPGs : Grand adventures Best co-op games : Better together",
-   "image": "https://cdn.mos.cms.futurecdn.net/uAaTrQeHXSVafVGgj2FFuA-1920-80.jpg",
-   "ts": 1797260344.657851,
-   "msg": 1663
-  },
-  "2319fe0edfb9": {
-   "url": "https://www.eurogamer.net/next-remedy-game-unlike-control-resonant",
-   "source": "Eurogamer",
-   "title": "There's a reason Remedy's games all seem so different, and there's also more of a throughline between Control and Control Resonant than you may think",
-   "summary": "Aside from the studio's inimitable sense of weirdery, If there's one thing you can count on Control and Alan Wake developer Remedy Entertainment to do, it's to surprise players with each new game. Read more",
-   "content": "",
-   "image": "https://assetsio.gnwcdn.com/control-resonant-upside-down-new-york-shot-crop-1.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "ts": 1797260430.146051,
-   "msg": 1664
-  },
   "cfc4e196118e": {
    "url": "https://www.polygon.com/drunken-goddess-reflux-2-million-sales-milestone-ai-accusations/",
    "source": "Polygon",
@@ -13057,7 +13058,27 @@
    "image": "https://cdn.mos.cms.futurecdn.net/Ezff6eq7GdhApmB5Dax2Zi-1920-80.jpg",
    "ts": 1797766612.2246358,
    "msg": 2015
+  },
+  "af565bda0b02": {
+   "url": "https://www.polygon.com/video/when-everything-about-your-game-is-a-secret/",
+   "source": "Polygon",
+   "title": "When EVERYTHING about your game is a secret",
+   "summary": "Ben Starr and Alix Regan share a moment from when they realized they were playing a character in the Knights of the Old Republic remake.",
+   "content": "Ben Starr and Alix Regan share a moment from when they realized they were playing a character in the Knights of the Old Republic remake.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/when-everything-about-your-game-is-a-secret-4.png",
+   "ts": 1797771103.0295296,
+   "msg": 2016
+  },
+  "fbed2b0dd7c0": {
+   "url": "https://www.eurogamer.net/queens-domain-500000-copies-sold",
+   "source": "Eurogamer",
+   "title": "Two-person indie hit Queen's Domain sells 500,000 copies in less than two months",
+   "summary": "Queen's Domain, the retro-fantasy action RPG from two-person indie studio Freshly Baked Games, has sold 500,000 copies less than two months after launch. Read more",
+   "content": "",
+   "image": "https://assetsio.gnwcdn.com/queens-domain-header.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "ts": 1797771104.580235,
+   "msg": 2017
   }
  },
- "updated_at": "2026-12-20T12:10:43Z"
+ "updated_at": "2026-12-20T12:55:40Z"
 }
