@@ -1,9 +1,6 @@
 {
  "telegram_offset": 990434173,
  "seen": {
-  "a119311caacd": 1796586257.6560786,
-  "77a26dd69ffa": 1796586369.6154883,
-  "563a33ca8705": 1796586371.1392062,
   "88d84fbae9d6": 1796589187.1979535,
   "d07d8783dea5": 1796589298.9697564,
   "bad40d29b434": 1796589300.6746726,
@@ -2316,18 +2313,10 @@
   "cf186acf3177": 1797790775.605517,
   "ef121c965806": 1797793905.9163306,
   "4b444fbc2474": 1797793905.9163601,
-  "cab5d0534a17": 1797793905.9163709
+  "cab5d0534a17": 1797793905.9163709,
+  "9301716bd12a": 1797795773.6561315
  },
  "sent": [
-  {
-   "id": "77a26dd69ffa",
-   "ts": 1796586369.9390776,
-   "source": "Polygon",
-   "title": "New Switch 2 Game Finally Puts the Console’s Most Overlooked Feature to Use",
-   "game": "Mouse Work",
-   "event": "mouse work uses switch 2 mouse controls",
-   "msg": 1095
-  },
   {
    "id": "d07d8783dea5",
    "ts": 1796589299.4745665,
@@ -10040,19 +10029,18 @@
    "game": "Doki Doki Literature Club Plus!",
    "event": "doki doki literature club plus added to xbox game pass",
    "msg": 2027
+  },
+  {
+   "id": "9301716bd12a",
+   "ts": 1797795774.1448796,
+   "source": "Insider Gaming",
+   "title": "Rainbow Six Esports Receives Major Overhaul for 2027",
+   "game": "Tom Clancy's Rainbow Six Siege",
+   "event": "rainbow six siege esports overhaul 2027",
+   "msg": 2028
   }
  ],
  "pending": {
-  "3c6927970a12": {
-   "url": "https://www.ign.com/articles/final-fantasy-7-pc-system-requirements",
-   "source": "IGN",
-   "title": "At 250GB, Final Fantasy 7 Revelation Is Bigger Than GTA 6, PC Specs Confirmed",
-   "summary": "Final Fantasy 7 Revelation is going to be the first of the remake trilogy to actually come out on PC day-and-date with the console version, and while the system requirements are actually quite reasonable, you're going to need a lot of storage to play it.",
-   "content": "Final Fantasy 7 Revelation is going to be the first of the remake trilogy to actually come out on PC day-and-date with the console version, and while the system requirements are actually quite reasonable, you're going to need a lot of storage to play it. The Final Fantasy 7 Revelation system requirements dropped over the weekend, and probably the most eye-catching spec callout is for storage: you're going to need 250GB of space. And, like a lot of recent games, you can't rely on slower and cheaper storage for this one, as it straight up just requires an SSD to run. That is a ton of space for a single-player game to take up, and I'd bet that a huge portion of that is for cutscenes. To put that number in perspective, Call of Duty: Modern Warfare 4 takes up just a bit more space on my SSD at 286GB, while both World of Warcraft Forever and Midnight take up a combined 142GB — and that's with a ton of mods. Even GTA 6 is smaller, taking up 'only' 210GB on my PS5 at the time of writing. Revealing the Final Fantasy VII Revelation PC specs. https://t.co/WetZZ16o3o — FINAL FANTASY VII (@finalfantasyvii) December 11, 2026 What makes that storage requirement harder to swallow is how expensive SSDs are getting lately. A good 1TB SSD is going to cost you at least $120 these days, and that's if you grab an older SATA drive. Newer M.2 drives are going to be even more costly. To get around that cost, a lot of people are running on 512GB drives these days, and FF7 Revelation is going to hog half of that storage. Luckily, as long as you have the space, Final Fantasy 7 Revelation isn't going to be that hard to run otherwise. Square Enix is calling for an RTX 2060 or a Radeon RX 6600 for 1080p at 30 fps. That's not ideal, but it is an attainable enough spec that most people should be able to get the game running. If you want to max the game out to, as Square Enix puts it \"enjoy the immersive experience that only the PC version can offer,\" you're going to need a solid 8-core CPU like the Ryzen 7 7700 and an Nvidia GeForce RTX 5070 Ti . That final spec is to run the game at 4K with 60 fps and the graphics quality set to 'high.' Hopefully, Square Enix has some decent upscaling solutions, because if you're throwing a $1,500 GPU at it, you should be able to max the game out at 4K with DLSS or FSR enabled. Final Fantasy 7 Revelation launches on PC, along with Xbox Series X and S and PS5, on April 8, and so we're going to see just how it runs soon enough. But don't think that the huge size is going to be limited to PC. While the game is going to have a disc on PS5 , it'll require a huge download, as director Naoki Hamaguchi has hinted that the final size would end up around 200GB . And, now we know that it will be exceeding that number.",
-   "image": "https://assets-prd.ignimgs.com/2026/12/14/ss-08ac266ff651e59f3af6021e46ce7391b60fdeae-1920x1080-1797265386871.jpg",
-   "ts": 1797271195.8897154,
-   "msg": 1682
-  },
   "e94806d7f6b9": {
    "url": "https://www.ign.com/articles/duskbloods-limited-edition-nintendo-switch-2-preorders-uk",
    "source": "IGN",
@@ -13042,7 +13030,17 @@
    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/06/assets_2024_08_1724246842_xbox-series-x_1tb-digital-edition_16x9_02_notext-2.jpg",
    "ts": 1797793906.4038622,
    "msg": 2027
+  },
+  "9301716bd12a": {
+   "url": "https://insider-gaming.com/rainbow-six-esports-major-changes/",
+   "source": "Insider Gaming",
+   "title": "Rainbow Six Esports Receives Major Overhaul for 2027",
+   "summary": "Ubisoft has unveiled major changes coming to the Rainbow Six Siege esports landscape, starting as soon as May 2027. The post Rainbow Six Esports Receives Major Overhaul for 2027 appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1797795774.1448839,
+   "msg": 2028
   }
  },
- "updated_at": "2026-12-20T19:15:42Z"
+ "updated_at": "2026-12-20T19:46:49Z"
 }
