@@ -1,9 +1,6 @@
 {
  "telegram_offset": 990434173,
  "seen": {
-  "5e3a6a994b6a": 1796565941.5994914,
-  "d6e4cf52a8d0": 1796565955.821594,
-  "59aebe5b033c": 1796565957.5316572,
   "ad723ab8099d": 1796568865.2340643,
   "e832da779592": 1796568965.298483,
   "ba45e105ede5": 1796568966.8765118,
@@ -2307,27 +2304,14 @@
   "fbed2b0dd7c0": 1797771104.2296164,
   "060962e8d156": 1797771105.7803576,
   "5d3a77efe14f": 1797774151.637095,
-  "58ca3615c3be": 1797774151.6371372
+  "58ca3615c3be": 1797774151.6371372,
+  "bba9bbac921c": 1797777176.042061,
+  "994c83d0b62b": 1797777286.66652,
+  "e369f5719d86": 1797777288.2678907,
+  "e21b94c12e4e": 1797777288.267952,
+  "9bc60398dbdd": 1797777288.2679589
  },
  "sent": [
-  {
-   "id": "d6e4cf52a8d0",
-   "ts": 1796565956.3314953,
-   "source": "PC Gamer",
-   "title": "Tabletop Simulator creator declares the game uses 'zero AI assets', after its massive 2.0 update arouses suspicion from the community",
-   "game": "Tabletop Simulator",
-   "event": "tabletop simulator developer denies ai usage",
-   "msg": 1082
-  },
-  {
-   "id": "59aebe5b033c",
-   "ts": 1796565958.039765,
-   "source": "GamesRadar",
-   "title": "GTA 6 is still a \"power fantasy,\" but Rockstar also asked \"what if there's something else?\"",
-   "game": "Grand Theft Auto VI",
-   "event": "rockstar shares details on gta 6 themes",
-   "msg": 1083
-  },
   {
    "id": "e832da779592",
    "ts": 1796568965.67638,
@@ -10067,29 +10051,27 @@
    "game": "",
    "event": "sony ps6 release not planned for 2027",
    "msg": 2018
+  },
+  {
+   "id": "994c83d0b62b",
+   "ts": 1797777287.0677788,
+   "source": "Eurogamer",
+   "title": "Tim Sweeney says Kotaku's AI advice will lead developers to \"ruin\", after former Epic exec calls critics \"the low IQ crowd\"",
+   "game": "",
+   "event": "tim sweeney criticizes kotaku ai advice",
+   "msg": 2019
+  },
+  {
+   "id": "9bc60398dbdd",
+   "ts": 1797777288.6133294,
+   "source": "PC Gamer",
+   "title": "The creators of Command & Conquer: Renegade X just released a free follow up inspired by Tiberian Sun, and it looks spectacularly ambitious",
+   "game": "",
+   "event": "renegade x creators release tiberian sun inspired game",
+   "msg": 2020
   }
  ],
  "pending": {
-  "4e4f59c7c01d": {
-   "url": "https://www.gamesradar.com/games/the-witcher/gta-6-and-cyberpunk-2077-inspired-the-witcher-4-devs-to-up-their-game-for-their-next-rpg-were-exploring-doing-better-on-every-front/",
-   "source": "GamesRadar",
-   "title": "GTA 6 and Cyberpunk 2077 inspired The Witcher 4 devs to \"up their game\" for their next RPG",
-   "summary": "A touch of Leonida in Cintra and Kovir, anyone?",
-   "content": "<p>Jasmine is a Senior Staff Writer at GamesRadar+. Raised in Hong Kong and having graduated with an English Literature degree from Queen Mary, University of London, she started her games journalism career as a freelancer with TheGamer and Tech Radar Gaming before joining GamesRadar+ full-time in 2023. (You might also have seen a few of her shorter reviews printed in SFX Magazine!)</p><p>As part of the Features team, her duties include attending game previews and key international conferences such as Gamescom and Digital Dragons in between regular interviews, opinion pieces, and the occasional news or guides stint. In her spare time, you'll likely find Jasmine thinking/talking about Resident Evil, purchasing another book she's unlikely to read, or complaining about the weather.</p> The Witcher 4 doesn't even have a release date yet, but developer CD Projekt Red has grand ambitions for the reactivity of its open world – all thanks to GTA 6 and its very own Cyberpunk 2077 . \"We're not comparing ourselves to different games,\" production director Gosia Mitręga told GamesBeat in an interview , responding to a question about rival IPs. \"But in a way we're always being inspired.\" She's not alone. Rockstar's latest shattered barriers both within the games industry and without, leading to a record-breaking Game Awards sweep just weeks since launch. Our own GTA 6 review is just one of many top-score verdicts across major outlets, highlighting the astounding technical innovation applied to the thriving open world of Leonida. It's only natural that the game's near-impossible levels of fidelity and reactivity are making other gamedevs sweat. Hell, another CDPR dev joked that \" Cyberpunk 2 is canceled\" after seeing what Rockstar managed to pull off, and that's with the immense level of detail and responsiveness that Cyberpunk 2077 is already known for. But The Witcher 4 cinematics director Kajetan Kapuściński sees it as a challenge to make their next RPG exceed all expectations. \"Everyone wants to up their game,\" Kapuściński said of how the team is reacting to the new benchmark set by Rockstar. \"We want to deliver something better than our previous games. We're exploring doing better on every front.\" No, The Witcher 4 doesn't let you play as Geralt, because CD Projekt Red \"wanted his comeback to be just right\"",
-   "image": "https://cdn.mos.cms.futurecdn.net/fjVp9Tr4ThbSfsEgPba9N4-1920-80.jpg",
-   "ts": 1797260433.6061919,
-   "msg": 1666
-  },
-  "9ae6159caa46": {
-   "url": "https://www.polygon.com/genshin-impact-version-7-3-release-times-maintenance-end/",
-   "source": "Polygon",
-   "title": "Genshin Impact version 7.3 release time in your time zone",
-   "summary": "Here's what time Genshin Impact returns from maintenance with version 7.3, in your time zone.",
-   "content": "Genshin Impact 's 7.3 patch is coming soon, finally adding the Tsaritsa, the last archon, Anastasya, as a playable character. The story continues in Snezhnaya, as things start to hit a fever pitch. (Though, when is stuff not going down in Genshin Impact lately?)",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/key-art-en.jpg",
-   "ts": 1797265771.2147217,
-   "msg": 1667
-  },
   "6ab154db179c": {
    "url": "https://insider-gaming.com/complete-silver-palace-trophy-list-how-to-get-all-trophies-achievements/",
    "source": "Insider Gaming",
@@ -13069,7 +13051,27 @@
    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/22014577/hhargreaves_201103_ecl1040_ps5_detail_26377.jpg",
    "ts": 1797774152.0124583,
    "msg": 2018
+  },
+  "994c83d0b62b": {
+   "url": "https://www.eurogamer.net/tim-sweeney-kotaku-ai-joe-kreiner-low-iq",
+   "source": "Eurogamer",
+   "title": "Tim Sweeney says Kotaku's AI advice will lead developers to \"ruin\", after former Epic exec calls critics \"the low IQ crowd\"",
+   "summary": "Epic Games CEO Tim Sweeney has said Kotaku is giving game developers advice on AI that will \"lead to their ruin\", after a former Epic executive dismissed critics of the company's chief creative officer as \"the low IQ crowd\". Read more",
+   "content": "",
+   "image": "https://assetsio.gnwcdn.com/fortnite-runners-keyart-webheader.jpeg?width=690&quality=85&format=jpg&auto=webp",
+   "ts": 1797777287.0677836,
+   "msg": 2019
+  },
+  "9bc60398dbdd": {
+   "url": "https://www.pcgamer.com/games/fps/the-creators-of-command-and-conquer-renegade-x-just-released-a-free-follow-up-inspired-by-tiberian-sun-and-it-looks-spectacularly-ambitious/",
+   "source": "PC Gamer",
+   "title": "The creators of Command & Conquer: Renegade X just released a free follow up inspired by Tiberian Sun, and it looks spectacularly ambitious",
+   "summary": "Why make one Renegade successor when you can make two?",
+   "content": "<p>Rick has been fascinated by PC gaming since he was seven years old, when he used to sneak into his dad's home office for covert sessions of Doom. He grew up on a diet of similarly unsuitable games, with favourites including Quake, Thief, Half-Life and Deus Ex. Between 2013 and 2022, Rick was games editor of Custom PC magazine and associated website <a href=\"http://bit-tech.net/\" target=\"_blank\">bit-tech.net</a>. But he's always kept one foot in freelance games journalism, writing for publications like Edge, Eurogamer, the Guardian and, naturally, PC Gamer. While he'll play anything that can be controlled with a keyboard and mouse, he has a particular passion for first-person shooters and immersive sims.</p> Earlier this year, developer Totem Arts finally wrapped development on Command & Conquer: Renegade X, a spiritual successor to EA's hybrid FPS/Strategy game that had been in development since 2007. You would think that, after such a long and challenging project, Totem Arts might treat themselves to a break. Instead, they've gone and made a second game in the Renegade mould, this one inspired by 2000's Command & Conquer: Tiberian Sun. Released on Friday, Firestorm is a free, 48 player blend of FPS and RTS set in the C&C universe, in which the GDI and NOD square off in large-scale, combined-arms battles. Yet despite the superficial similarities, Totem Arts says the nuts & bolts are quite different from its previous work. \"Renegade X was more of a one-to-one remake of C&C Renegade; with its arcade style and a few extra features,\" Totem Arts explains. \"Firestorm is something else entirely. The gunplay is much more modern; the character classes are fewer and more customisable, the levels and battles are larger, there is base-building and a tier system, you spawn via drop pods and spawn points around the map; not all weapons are point-and-shoot; the economy works differently, there are dogfights in the air; and much, much more.\" The scale and variety of Firestorm are evident in the five-minute launch trailer that Totem Arts released. Pilotable units range from dune buggies and motorcycles to building-sized, quadrupedal mechs, while players can also deploy devastating superweapons like orbital ion cannons. Firestorm also seeks to replicate the C&C experience as closely as possible from a first-person perspective, meaning you'll need to coordinate with your team to harvest tiberium and build structures to provide the equipment you need to defeat the opposing side. If you want to play Firestorm, you'll need to head over to Totem Arts' website and download its specialised launcher. Since the game openly uses elements of the C&C license and the game isn't endorsed by EA, Totem Arts cannot add it to Steam. That's also why Firestorm is completely free. There's a how to play guide on the website too, which may be worth perusing given the wide array of mechanics Firestorm supports. 2027 games : All the upcoming games Best PC games : Our all-time favorites Free PC games : Freebie fest Best FPS games : Finest gunplay Best RPGs : Grand adventures Best co-op games : Better together",
+   "image": "https://cdn.mos.cms.futurecdn.net/UDvzxaYfosU5XZWqWJs2cR-1920-80.png",
+   "ts": 1797777288.6133332,
+   "msg": 2020
   }
  },
- "updated_at": "2026-12-20T13:46:27Z"
+ "updated_at": "2026-12-20T14:38:44Z"
 }
