@@ -1,10 +1,6 @@
 {
  "telegram_offset": 990434173,
  "seen": {
-  "a7ff7d04da7a": 1796583380.0231166,
-  "a82b757c0948": 1796583380.0231519,
-  "f131993e9551": 1796583380.0231645,
-  "c5c7f5e01109": 1796583381.6256373,
   "a119311caacd": 1796586257.6560786,
   "77a26dd69ffa": 1796586369.6154883,
   "563a33ca8705": 1796586371.1392062,
@@ -2317,27 +2313,12 @@
   "427140054aef": 1797790775.6054995,
   "4c3d249c1dbf": 1797790775.605507,
   "ce6745bb26f0": 1797790775.6055124,
-  "cf186acf3177": 1797790775.605517
+  "cf186acf3177": 1797790775.605517,
+  "ef121c965806": 1797793905.9163306,
+  "4b444fbc2474": 1797793905.9163601,
+  "cab5d0534a17": 1797793905.9163709
  },
  "sent": [
-  {
-   "id": "f131993e9551",
-   "ts": 1796583380.425512,
-   "source": "Gematsu",
-   "title": "This Week’s Japanese Game Releases: Attack on Titan 3, Professor Layton and the New World of Steam, more",
-   "game": "",
-   "event": "japanese game releases this week",
-   "msg": 1093
-  },
-  {
-   "id": "c5c7f5e01109",
-   "ts": 1796583381.9726202,
-   "source": "PC Gamer",
-   "title": "Modder breaks into GTA 6's zombie minigame as Jason & Lucia to discover shockingly detailed city",
-   "game": "Grand Theft Auto 6",
-   "event": "gta 6 zombie minigame discovery by modder",
-   "msg": 1094
-  },
   {
    "id": "77a26dd69ffa",
    "ts": 1796586369.9390776,
@@ -10050,19 +10031,18 @@
    "game": "Star Wars: Knights of the Old Republic Remake",
    "event": "star wars kotor remake takes notes from kotor 2",
    "msg": 2026
+  },
+  {
+   "id": "cab5d0534a17",
+   "ts": 1797793906.403858,
+   "source": "Polygon",
+   "title": "Xbox Game Pass Officially Gets the Most Terrifying Dating Sim Ever Made",
+   "game": "Doki Doki Literature Club Plus!",
+   "event": "doki doki literature club plus added to xbox game pass",
+   "msg": 2027
   }
  ],
  "pending": {
-  "0e9f4ebd8e1a": {
-   "url": "https://insider-gaming.com/all-silver-palace-codes-how-to-redeem-them-december-2026/",
-   "source": "Insider Gaming",
-   "title": "All Silver Palace Codes & How To Redeem Them (December 2026)",
-   "summary": "Here's every active reward code for Silver Palace, as well as a handy guide as to how to redeem them all in-game. The post All Silver Palace Codes & How To Redeem Them (December 2026) appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1797265857.4058363,
-   "msg": 1675
-  },
   "3c6927970a12": {
    "url": "https://www.ign.com/articles/final-fantasy-7-pc-system-requirements",
    "source": "IGN",
@@ -13052,7 +13032,17 @@
    "image": "https://cdn.mos.cms.futurecdn.net/gMdfbyk78K2Q5vKDxqYSwX-1920-80.jpg",
    "ts": 1797790775.9900892,
    "msg": 2026
+  },
+  "cab5d0534a17": {
+   "url": "https://www.polygon.com/xbox-game-pass-doki-doki-literature-club/",
+   "source": "Polygon",
+   "title": "Xbox Game Pass Officially Gets the Most Terrifying Dating Sim Ever Made",
+   "summary": "If you're a fan of video games about video games and have a strong tolerance for horror, this cult classic is well worth checking out.",
+   "content": "More often than not, video games with a dating mechanic are an all-you-can-eat buffet. Picture it: you're the aloof transfer student who's somehow managed to mesmerize everyone from the class president to the captain of the basketball team in a matter of days. Or the hero who's out to save the world from mortal peril with the power of stunning good looks and friendship.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/06/assets_2024_08_1724246842_xbox-series-x_1tb-digital-edition_16x9_02_notext-2.jpg",
+   "ts": 1797793906.4038622,
+   "msg": 2027
   }
  },
- "updated_at": "2026-12-20T18:23:31Z"
+ "updated_at": "2026-12-20T19:15:42Z"
 }
