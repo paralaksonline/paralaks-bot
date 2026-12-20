@@ -1,7 +1,6 @@
 {
  "telegram_offset": 990434172,
  "seen": {
-  "792ca2f20bd6": 1796543326.486969,
   "a44e6971f4cc": 1796549414.8999257,
   "78c4bb804a0c": 1796549414.8999257,
   "34a22b454aee": 1796552837.754044,
@@ -2305,15 +2304,6 @@
   "0932502f2d65": 1797736826.8385818
  },
  "sent": [
-  {
-   "id": "792ca2f20bd6",
-   "ts": 1796543326.9875176,
-   "source": "IGN",
-   "title": "Ed Boon Shuts Down Mortal Kombat Reboot Rumors",
-   "game": "Mortal Kombat",
-   "event": "ed boon shuts down mortal kombat reboot rumors",
-   "msg": 1070
-  },
   {
    "id": "d89a874a4d54",
    "ts": 1796553121.363441,
@@ -13084,5 +13074,5 @@
    "msg": 2008
   }
  },
- "updated_at": "2026-12-20T07:35:31Z"
+ "updated_at": "2026-12-20T08:22:04Z"
 }
