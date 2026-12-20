@@ -1,8 +1,6 @@
 {
  "telegram_offset": 990434172,
  "seen": {
-  "37d98dda733a": 1796535163.06539,
-  "65edefc65727": 1796535164.6207771,
   "792ca2f20bd6": 1796543326.486969,
   "a44e6971f4cc": 1796549414.8999257,
   "78c4bb804a0c": 1796549414.8999257,
@@ -2307,15 +2305,6 @@
   "0932502f2d65": 1797736826.8385818
  },
  "sent": [
-  {
-   "id": "37d98dda733a",
-   "ts": 1796535163.420612,
-   "source": "Polygon",
-   "title": "Overwatch's Daddy Detective Hudson Might Be Its Most Stylish Hero Yet",
-   "game": "Overwatch 2",
-   "event": "overwatch detective hudson hero preview",
-   "msg": 1069
-  },
   {
    "id": "792ca2f20bd6",
    "ts": 1796543326.9875176,
@@ -13095,5 +13084,5 @@
    "msg": 2008
   }
  },
- "updated_at": "2026-12-20T05:22:33Z"
+ "updated_at": "2026-12-20T05:56:50Z"
 }
