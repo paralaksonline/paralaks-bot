@@ -1,8 +1,6 @@
 {
  "telegram_offset": 990434173,
  "seen": {
-  "34a22b454aee": 1796552837.754044,
-  "d89a874a4d54": 1796553120.8609052,
   "984b76030d52": 1796555970.5633423,
   "1b146eba435f": 1796555970.5633423,
   "afcc90a3b14e": 1796558906.6546264,
@@ -2304,18 +2302,10 @@
   "4637b3de9d29": 1797758958.5796635,
   "667abd5aa40c": 1797758958.5796635,
   "0ee5ed2155c8": 1797760915.8655462,
-  "ef857ed306a8": 1797760915.8655462
+  "ef857ed306a8": 1797760915.8655462,
+  "55e2a9f360c6": 1797763003.5396662
  },
  "sent": [
-  {
-   "id": "d89a874a4d54",
-   "ts": 1796553121.363441,
-   "source": "Insider Gaming",
-   "title": "New Artifacts Coming in Genshin Impact 7.3—Who Are They Good For?",
-   "game": "Genshin Impact",
-   "event": "genshin impact 7.3 new artifacts detailed",
-   "msg": 1071
-  },
   {
    "id": "3c0b9b2bbff4",
    "ts": 1796558917.082368,
@@ -13067,5 +13057,5 @@
    "msg": 2007
   }
  },
- "updated_at": "2026-12-20T10:05:50Z"
+ "updated_at": "2026-12-20T10:40:38Z"
 }
