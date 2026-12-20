@@ -1,9 +1,6 @@
 {
  "telegram_offset": 990434173,
  "seen": {
-  "afcc90a3b14e": 1796558906.6546264,
-  "3c0b9b2bbff4": 1796558916.5051644,
-  "4566ea2c4e37": 1796558918.282509,
   "4f4c4e89e674": 1796562230.7251968,
   "4559b62d9bf2": 1796562232.2537622,
   "5e3a6a994b6a": 1796565941.5994914,
@@ -2304,27 +2301,12 @@
   "55e2a9f360c6": 1797763003.5396662,
   "a11137314945": 1797764719.4523227,
   "425d05a37050": 1797764719.4523227,
-  "118adb13c5f8": 1797766611.859834
+  "118adb13c5f8": 1797766611.859834,
+  "153fac9e0b6f": 1797768305.1640341,
+  "a422ca750b69": 1797768305.1640341,
+  "7689e6831e45": 1797768408.444712
  },
  "sent": [
-  {
-   "id": "3c0b9b2bbff4",
-   "ts": 1796558917.082368,
-   "source": "PC Gamer",
-   "title": "Widow's Bay actor Stephen Root says he recorded 15,000 lines of incidental dialogue for Grand Theft Auto 6's Brian: 'It's lots and lots of different scenarios'",
-   "game": "Grand Theft Auto VI",
-   "event": "stephen root recorded dialogue for gta 6",
-   "msg": 1072
-  },
-  {
-   "id": "4566ea2c4e37",
-   "ts": 1796558918.8778293,
-   "source": "GamesRadar",
-   "title": "Bethesda flew a terminally ill fan out to play The Elder Scrolls 6: Sentinel for the first time",
-   "game": "The Elder Scrolls VI",
-   "event": "bethesda lets terminally ill fan play elder scrolls 6",
-   "msg": 1073
-  },
   {
    "id": "4f4c4e89e674",
    "ts": 1796562231.0536103,
@@ -13077,5 +13059,5 @@
    "msg": 2015
   }
  },
- "updated_at": "2026-12-20T11:40:47Z"
+ "updated_at": "2026-12-20T12:10:43Z"
 }
