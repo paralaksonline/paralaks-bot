@@ -1,11 +1,6 @@
 {
  "telegram_offset": 990434172,
  "seen": {
-  "f9a27d56c3ea": 1796523823.3678555,
-  "50f879b13514": 1796523823.3678555,
-  "7ce7e0c72453": 1796523823.3678555,
-  "1f0d54502c0a": 1796523878.8661942,
-  "33c62a704c28": 1796523880.413935,
   "37d98dda733a": 1796535163.06539,
   "65edefc65727": 1796535164.6207771,
   "792ca2f20bd6": 1796543326.486969,
@@ -2305,18 +2300,11 @@
   "451a8a9de8cf": 1797721494.9645324,
   "fdd3f39624ec": 1797723192.488376,
   "007f296150a7": 1797727025.1258245,
-  "5a9adc1a8d60": 1797727026.8740904
+  "5a9adc1a8d60": 1797727026.8740904,
+  "aab851399cc8": 1797734820.1612952,
+  "4bfff6738029": 1797734820.16133
  },
  "sent": [
-  {
-   "id": "1f0d54502c0a",
-   "ts": 1796523879.2138011,
-   "source": "Polygon",
-   "title": "All battle pass skins in Fortnite Infinite Season 1",
-   "game": "Fortnite",
-   "event": "fortnite infinite season 1 battle pass skins list",
-   "msg": 1068
-  },
   {
    "id": "37d98dda733a",
    "ts": 1796535163.420612,
@@ -10092,19 +10080,18 @@
    "game": "",
    "event": "masayoshi yokoyama responds female fans controversy",
    "msg": 2007
+  },
+  {
+   "id": "4bfff6738029",
+   "ts": 1797734820.6788175,
+   "source": "Polygon",
+   "title": "Pokémon Free-To-Play Game Officially Shutting Down in 2027",
+   "game": "Pokémon Unite",
+   "event": "pokemon unite shutting down in 2027",
+   "msg": 2008
   }
  ],
  "pending": {
-  "0c4e46692e5f": {
-   "url": "https://www.gematsu.com/2026/12/divinity-gameplay-reveal-set-for-pax-east-2027",
-   "source": "Gematsu",
-   "title": "Divinity gameplay reveal set for PAX East 2027",
-   "summary": "Larian Studios will reveal over an hour of live Divinity gameplay at PAX East 2027 …",
-   "content": "Larian Studios will reveal over an hour of live Divinity gameplay at PAX East 2027 … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Divinity-Pax-East_12-14-26.jpg",
-   "ts": 1797260342.9094398,
-   "msg": 1662
-  },
   "40cf2b3040fc": {
    "url": "https://www.pcgamer.com/games/the-witcher/ciris-actor-for-the-witcher-4-says-shes-been-battling-with-my-own-imposter-syndrome-but-that-it-ties-in-quite-well-with-ciris-path-to-becoming-a-witcher/",
    "source": "PC Gamer",
@@ -13094,7 +13081,17 @@
    "image": "https://assets-prd.ignimgs.com/2026/01/21/yakuza2thumb-1769024330166.png",
    "ts": 1797727025.673977,
    "msg": 2007
+  },
+  "4bfff6738029": {
+   "url": "https://www.polygon.com/pokemon-unite-shutting-down-2027/",
+   "source": "Polygon",
+   "title": "Pokémon Free-To-Play Game Officially Shutting Down in 2027",
+   "summary": "Pokémon Unite, a free MOBA, will shut down on Android, iOS, and Nintendo Switch in March 2027, The Pokémon Company has confirmed.",
+   "content": "Pokémon games come in all shapes and forms. There are the mainline Pokémon games, where players must collect 'em all and engage in battle with other trainers. But these pocket monsters have appeared in other video game genres as part of several series spin-offs. For example, Pokémon Unite is a MOBA similar to League of Legends but with Pokémon. The concept is fun, and the fact that it's free-to-play caught the attention of many. Unfortunately, its servers will soon shut down permanently.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/pokemon_unite_-_team_up-_take_down-_-_screenshot_1.jpg",
+   "ts": 1797734820.6788235,
+   "msg": 2008
   }
  },
- "updated_at": "2026-12-20T02:10:05Z"
+ "updated_at": "2026-12-20T02:50:57Z"
 }
