@@ -2314,7 +2314,9 @@
   "ef121c965806": 1797793905.9163306,
   "4b444fbc2474": 1797793905.9163601,
   "cab5d0534a17": 1797793905.9163709,
-  "9301716bd12a": 1797795773.6561315
+  "9301716bd12a": 1797795773.6561315,
+  "13db93de0b0a": 1797798113.70194,
+  "6d49c7bfe147": 1797798113.701971
  },
  "sent": [
   {
@@ -10038,19 +10040,18 @@
    "game": "Tom Clancy's Rainbow Six Siege",
    "event": "rainbow six siege esports overhaul 2027",
    "msg": 2028
+  },
+  {
+   "id": "6d49c7bfe147",
+   "ts": 1797798114.3001523,
+   "source": "PC Gamer",
+   "title": "The Witcher 4's director says there are clues about the new Lynx School in its latest trailer you'd have to watch '20 times' to even notice",
+   "game": "The Witcher 4",
+   "event": "the witcher 4 lynx school trailer clues",
+   "msg": 2029
   }
  ],
  "pending": {
-  "e94806d7f6b9": {
-   "url": "https://www.ign.com/articles/duskbloods-limited-edition-nintendo-switch-2-preorders-uk",
-   "source": "IGN",
-   "title": "You Can Now Preorder The Stunning Duskbloods Limited Edition Nintendo Switch 2 In The UK",
-   "summary": "Pre-order The Duskbloods Limited Edition Nintendo Switch 2 for £434.85 at ShopTo, or £426.15 with Gold membership, ahead of its 18 March 2027 release.",
-   "content": "After The Legend of Zelda’s 40th Anniversary Edition of the Switch 2 became one of the best-looking special edition Nintendo consoles yet, FromSoftware lovers can get geared up for The Duskbloods with its own limited-edition console set to come out alongside the developer’s next game. Ahead of its release on 18 March 2027, The Duskbloods Limited Edition Nintendo Switch 2 console is now available to pre-order for £434.85 at ShopTo , though you can get yours for as little as £426.15 if you spend enough with the retailer to earn its Gold membership tier . Like the TLOZ version matching Link’s tunic and Hyrule Field with earthy green Joy-Con 2s, the Duskblood’s Switch 2 upcoming bloody multiplayer action game with appropriate blood red/red wine-coloured controllers and dark red wheel pattern on the top — along with a properly eye-catching blood moon design all over the back of the dock, and an adorned emblem-heavy design over the rear of the console, as well. It is incredibly important to keep in mind, on the other hand, that this console does not come with the Duskbloods Nintendo Switch 2 game itself; that is also still available to pre-order at ShopTo for £53.85 , as low as £52.77 with that aforementioned Gold membership. Besides the incredibly stylish blood red Joy-Con controllers and decoration for a chic-and-sleek console and dock, the Duskbloods Edition of the Nintendo Switch 2 still comes with all the regular technological bells and whistles of the regular system, including its 7.9-inch 1080p display, 256GB of internal storage, mouse functionality with the Joy-Con 2 controllers in supported games, and the ability to play compatible titles in up to 4K at 60fps when docked. This Duskbloods Switch 2 has already sold out at Smyths UK , and we soon expect ShopTo to follow, even though the console is not even shipping out until March of next year. With that, though it may sound a bit cliché, be sure to grab yours whilst you can.",
-   "image": "https://assets-prd.ignimgs.com/2026/12/14/duskbloods-limited-edition-nintendo-switch-2-preorders-cover-1797260860150.jpg",
-   "ts": 1797271197.56861,
-   "msg": 1683
-  },
   "70242d35bec0": {
    "url": "https://www.polygon.com/solitaire-free-classic-game-subscription-price-change-microsoft-pc/",
    "source": "Polygon",
@@ -13040,7 +13041,17 @@
    "image": null,
    "ts": 1797795774.1448839,
    "msg": 2028
+  },
+  "6d49c7bfe147": {
+   "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4s-director-says-there-are-clues-about-the-new-lynx-school-in-its-latest-trailer-youd-have-to-watch-20-times-to-even-notice/",
+   "source": "PC Gamer",
+   "title": "The Witcher 4's director says there are clues about the new Lynx School in its latest trailer you'd have to watch '20 times' to even notice",
+   "summary": "What could it mean?",
+   "content": "<p><br></p> On a recent trip to CD Projekt HQ in Warsaw, PCG news writer Joshua Wolens spoke to The Witcher 4 game director Sebastian Kalemba about the upcoming game. We all want to know more about the School of the Lynx, the new (or at least new to us) Witcher order Ciri is somehow associated with now. Kalemba first no-selled Josh by telling him, \"You'll find out in the game,\" but had a bit more to offer when our intrepid interviewer pointed out that it would be weird for Ciri to have a school all to herself. Here's what Kalemba had to say: The leg shot Kalemba mentions comes just 16 seconds into The Witcher 4's latest trailer from The Game Awards 2026. Blink and you'll miss it, but yep, the medallion appears to be cinched to Ciri's belt and resting on her leg. \"Kelpie,\" by the way, was Ciri's horse in the books⁠. Unclear if this is the OG or Ciri just likes the name, as with Geralt and Roach. CD Projekt Red CD Projekt Red At 1:06 of the trailer, you can see the amulet on Ciri at the same spot, seemingly earlier in her adventure⁠—her outfit resembles her default appearance in The Witcher 3. It's similarly visible in the same location at 1:50 onwards as Ciri fights various monsters. The bit Kalemba mentions about Ciri holding the medallion and looking over at a scene of worship? That comes at 1:25 in the trailer. Kalemba was likely referring to the original meaning of a scapegoat as a burnt offering. She finds a Lynx medallion (hers? Someone else's?) in the snow at the end of the trailer before it cuts to Geralt giving Ciri a Lynx medallion, seemingly in the past again. Big Dog G-Man notably does not appear to be wearing a Witcher medallion himself, Wolf, Lynx, or otherwise. From my direct experience with the games and short stories, plus more general knowledge of the novels (I could never make it past Geralt and Triss moping at each other in Kaer Morhen in Blood of Elves), I don't recall a Witcher universe-specific significance to wearing a Witcher Medallion somewhere other than the neck. Even Ciri's old arch-nemesis, Leo Bonhart, is almost always depicted wearing his trophy medallions from dead Witchers normal-style. One more wrinkle: In The Witcher 4's first full trailer at The Game Awards 2024, Ciri has the medallion around her neck. Go figure. The only significance I can intuitively think of is that Ciri wants to maintain a physical distance between herself and the medallion—out of some disdain, distrust, or other emotional distance—while still benefitting from its practical, magic-detecting effects. Examining it in the presence of a pagan ritual, for example. But then, why would that be the case if she received the amulet from Geralt? Is he the founder of the Lynx school, or did he take the amulet from them? Do they represent some sort of threat to Ciri, Geralt, and their extended community? There is precedent in the games for more villainous or unseemly Witcher schools like the Cats and Vipers. When Josh asked if Geralt was adopting a Vesemir-like role in this game⁠—bearing in mind that Vesemir died in The Witcher 3⁠—Kalemba only answered, \"Kind of.\" I swear to god, man. Let my dude retire to play Gwent with one of two sorceress girlfriends in wine country in peace. 2027 games : All the upcoming games Best PC games : Our all-time favorites Free PC games : Freebie fest Best FPS games : Finest gunplay Best RPGs : Grand adventures Best co-op games : Better together",
+   "image": "https://cdn.mos.cms.futurecdn.net/tptPhk6DiijKG5ipJThGM8-1920-80.jpg",
+   "ts": 1797798114.3001623,
+   "msg": 2029
   }
  },
- "updated_at": "2026-12-20T19:46:49Z"
+ "updated_at": "2026-12-20T20:25:51Z"
 }
