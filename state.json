@@ -1,7 +1,6 @@
 {
  "telegram_offset": 990434173,
  "seen": {
-  "148eb2f8240a": 1796592408.6635172,
   "54a093fe672d": 1796595400.7404652,
   "794d58951709": 1796595400.7404652,
   "124eeadda7c6": 1796598530.9279857,
@@ -2312,7 +2311,13 @@
   "13db93de0b0a": 1797798113.70194,
   "6d49c7bfe147": 1797798113.701971,
   "6c46aca06a34": 1797801650.8507984,
-  "fb23f61bab99": 1797801652.4929838
+  "fb23f61bab99": 1797801652.4929838,
+  "1be228414c7c": 1797804123.2875264,
+  "4ae1c1a37b8f": 1797804149.9374297,
+  "ae77c48dbb3a": 1797804149.9374762,
+  "022c69a5eecf": 1797804149.937486,
+  "8b8aede256fb": 1797804151.6905296,
+  "97105f0b6f3f": 1797804153.4816666
  },
  "sent": [
   {
@@ -10036,29 +10041,27 @@
    "game": "",
    "event": "epic games bans ai training on products",
    "msg": 2031
+  },
+  {
+   "id": "022c69a5eecf",
+   "ts": 1797804150.4904065,
+   "source": "Insider Gaming",
+   "title": "Lady Gaga Says Witcher 4 Motion Capture Felt ‘So Freeing’",
+   "game": "The Witcher 4",
+   "event": "lady gaga discusses witcher 4 motion capture",
+   "msg": 2032
+  },
+  {
+   "id": "8b8aede256fb",
+   "ts": 1797804152.2815595,
+   "source": "Insider Gaming",
+   "title": "Lady Gaga Won’t Sing in The Witcher 4, Director Confirms",
+   "game": "The Witcher 4",
+   "event": "lady gaga will not sing in witcher 4",
+   "msg": 2033
   }
  ],
  "pending": {
-  "78afef0a9168": {
-   "url": "https://www.pcgamer.com/games/fighting/after-pivoting-to-web3-gaming-and-nfts-power-rangers-battle-for-the-grid-developer-nway-is-shutting-down/",
-   "source": "PC Gamer",
-   "title": "After pivoting to Web3 gaming and NFTs, Power Rangers: Battle for the Grid developer nWay is shutting down",
-   "summary": "The closure was announced by the company's CEO on LinkedIn.",
-   "content": "<p>Rick has been fascinated by PC gaming since he was seven years old, when he used to sneak into his dad's home office for covert sessions of Doom. He grew up on a diet of similarly unsuitable games, with favourites including Quake, Thief, Half-Life and Deus Ex. Between 2013 and 2022, Rick was games editor of Custom PC magazine and associated website <a href=\"http://bit-tech.net/\" target=\"_blank\">bit-tech.net</a>. But he's always kept one foot in freelance games journalism, writing for publications like Edge, Eurogamer, the Guardian and, naturally, PC Gamer. While he'll play anything that can be controlled with a keyboard and mouse, he has a particular passion for first-person shooters and immersive sims.</p> Earlier this month, nWay Inc announced that its fighting game Power Rangers: Battle for the Grid would be delisted from stores and online services would end. No specific reason for this was given at the time, but it turns out that nWay itself is also shutting down. NWay CEO Steve Kuroki announced the studio's closure in a LinkedIn post : \"After 15 years, nWay is closing its doors, and by the end of the year, our final two games, Power Rangers: Legacy Wars and Battle for the Grid, will shut down their online services with it.\" Founded in 2011, nWay described itself as wanting to \"bring the fun of real-time multiplayer games across gaming platforms\". 2019's Battle for the Grid was probably the studio's most notable title for PC fans. A classically styled fighting game that let players battle as Power Rangers and villains from across the various series, it was praised for its array of characters and the surprising depth of its fighting system. In 2020, nWay was acquired by Animoca Brands, after which the studio pivoted hard into Web3 and NFT-based game development. Its various projects over the last few years include building a pay-to-earn NFT game for the 2022 Olympics, as well as the blockchain-based, play-to-earn fighting game Wreck League . It also ran a Web3-based gaming platform called nWayPlay, which officially shut down last year . It's not clear how this shift toward Web3 gaming affected nWay's prospects. But given the NFT market was already collapsing in 2022 and has largely been swept aside by the AI boom, it’s hard to imagine it did the company any favours. Weirdly, Battle for the Grid was due to be delisted on December 4. But at the time of writing, the game and all of its DLC are still available to purchase on Steam . On December 8, the delisting date was updated by nWay to December 11. But that deadline has also passed, and the game remains available to buy. Online services are still due to cease on December 31, and the game itself could disappear from stores at any time. So if you're a Power Rangers fan and somehow still haven't picked up Battle for the Grid, you might want to do that before you lose the chance forever. 2026 games : All the upcoming games Best PC games : Our all-time favorites Free PC games : Freebie fest Best FPS games : Finest gunplay Best RPGs : Grand adventures Best co-op games : Better together",
-   "image": "https://cdn.mos.cms.futurecdn.net/gPHmnukusrWZfqPT2WnCxZ-1920-80.jpg",
-   "ts": 1797271203.5597055,
-   "msg": 1686
-  },
-  "373bf6bb4b3d": {
-   "url": "https://www.gamesradar.com/games/fps/valve-recruits-gabe-newell-and-explores-half-life-2s-unfinished-third-episode-in-an-update-to-a-book-that-was-out-of-print-for-over-20-years/",
-   "source": "GamesRadar",
-   "title": "Valve recruits Gabe Newell and explores Half-Life 2's \"unfinished third episode\" in book update",
-   "summary": "After 23 years, Valve will re-release Half-Life 2: Raising the Bar",
-   "content": "null Valve has a new-again Half-Life 2 book in the works, featuring a fresh foreword from company co-founder Gabe Newell and additional pages that dig into the game's history and the missing Episode 3, some 23 years after the original release. Valve can barely put a Steam Machine together in today's AI-fueled memory crisis, but at least we have books. \"Half-Life 2: Raising the Bar is making its return this June 15th,\" Valve announced today, sharing a new listing page from publisher Dark Horse (which itself plugs partner Penguin Random House). The new version of the book costs $59.99 and will ship June 15, 2027. Valve says \"this new expanded edition covers the Half-Life 2 episodes for the first time, features a new foreword by Gabe Newell, and an updated cover.\" This updated hardback version of the book \"details the development of the seminal game series, featuring art, interviews, and development notes from the Valve team,\" the store description says. Importantly, \"This edition provides fans with a new cover, refreshed interior presentation, and additional pages to explore content from Episodes 1 and 2, as well as the unfinished third episode.\" That last bit is sure to raise an eyebrow The original Half-Life 2: Raising the Bar was first published in 2004 but was later discontinued. An eBay search sees the original book listed for anywhere from $300 to $1,000. Fans of the series have been hoping for an update on the book for ages. Valve previously said , amid Half-Life's 20th-anniversary celebrations, that an update to Raising the Bar would be released in 2025. It appears things got complicated, but at least the new version is finally on the way. \"Originally published in 2004, this book captured the story of Half-Life 2's development but missed the episodic content that followed,\" Valve said at the time. \"This new edition concludes the Half-Life 2 development story, with never-before-seen concept art from Episode One and Episode Two, along with ideas and experiments for the third episode that never came to be.\" You'll be shocked to hear that, despite persistent rumors, neither Half-Life 3 nor Episode 3 were revealed at this year's Game Awards showcase. Here's everything that was announced at The Game Awards 2026 . Gabe Newell made Steam after going \"f*** these publishers\" due to the broken relationship with Half-Life publisher Sierra, Counter-Strike co-creator says",
-   "image": "https://cdn.mos.cms.futurecdn.net/Y6M5z74vQCZzUAVsR3nTqe-1920-80.webp",
-   "ts": 1797271205.2999258,
-   "msg": 1687
-  },
   "6936a5fe5a0f": {
    "url": "https://www.gamesradar.com/games/action-rpg/soulslike-sequel-lords-of-the-fallen-2-is-already-planning-dlc-for-2028-with-new-bosses-enemies-quests-and-equipment/",
    "source": "GamesRadar",
@@ -13038,7 +13041,27 @@
    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/02/2026-02-24-12_38_50-4-fortnite-chapter-2-the-end-event-cinematic-cutscene-with-_the-rock_-youtub.png",
    "ts": 1797801652.86739,
    "msg": 2031
+  },
+  "022c69a5eecf": {
+   "url": "https://insider-gaming.com/lady-gaga-discusses-the-witcher-4-role/",
+   "source": "Insider Gaming",
+   "title": "Lady Gaga Says Witcher 4 Motion Capture Felt ‘So Freeing’",
+   "summary": "Lady Gaga recently stated that motion capture in The Witcher 4 was freeing without makeup or fashion, aiming to respect and honor Witcher fans. The post Lady Gaga Says Witcher 4 Motion Capture Felt ‘So Freeing’ appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1797804150.490414,
+   "msg": 2032
+  },
+  "8b8aede256fb": {
+   "url": "https://insider-gaming.com/cd-projekt-red-lady-gaga-wont-sing-the-witcher-4/",
+   "source": "Insider Gaming",
+   "title": "Lady Gaga Won’t Sing in The Witcher 4, Director Confirms",
+   "summary": "Lady Gaga will not sing in The Witcher 4, director Sebastian Kalemba stated in a recent interview. Still, he promises her performance will not disappoint fans. The post Lady Gaga Won’t Sing in The Witcher 4, Director Confirms appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1797804152.281566,
+   "msg": 2033
   }
  },
- "updated_at": "2026-12-20T21:24:48Z"
+ "updated_at": "2026-12-20T22:06:28Z"
 }
