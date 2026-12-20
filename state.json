@@ -1,9 +1,6 @@
 {
  "telegram_offset": 990434173,
  "seen": {
-  "39c2e4d7b746": 1796577425.0591185,
-  "097e54ffcad9": 1796577425.0591476,
-  "702867f21cf5": 1796577426.7080529,
   "e14c0e6e642e": 1796580026.8459942,
   "c9ab8d8380fd": 1796580158.7243168,
   "a7ff7d04da7a": 1796583380.0231166,
@@ -2311,27 +2308,14 @@
   "3acb39e64525": 1797785033.548947,
   "d7ca131011b7": 1797785108.1517394,
   "d1015f4f436f": 1797785109.721139,
-  "419671d29194": 1797785111.323712
+  "419671d29194": 1797785111.323712,
+  "41d0803edc78": 1797788165.6116936,
+  "6ebf47e25d69": 1797788320.9754894,
+  "454f86a6fa1e": 1797788320.975532,
+  "15076adb7fb9": 1797788320.9755416,
+  "90bda956126b": 1797788320.9755456
  },
  "sent": [
-  {
-   "id": "097e54ffcad9",
-   "ts": 1796577425.5079367,
-   "source": "PC Gamer",
-   "title": "Andrew Hulshult, composer for Amid Evil, Dusk, and Doom, has almost 5,000 hours in Hunt: Showdown: 'I feel like I've corrupted most of the New Blood developers'",
-   "game": "Hunt: Showdown",
-   "event": "composer andrew hulshult hunt showdown hours",
-   "msg": 1090
-  },
-  {
-   "id": "702867f21cf5",
-   "ts": 1796577427.1661525,
-   "source": "Polygon",
-   "title": "GTA 6 Proves More Games Need to Embrace Failure",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 mission failure mechanic analysis",
-   "msg": 1091
-  },
   {
    "id": "c9ab8d8380fd",
    "ts": 1796580159.3270879,
@@ -10053,19 +10037,18 @@
    "game": "The Witcher 4",
    "event": "the witcher 4 devs focus on side quests",
    "msg": 2024
+  },
+  {
+   "id": "90bda956126b",
+   "ts": 1797788321.5654023,
+   "source": "Eurogamer",
+   "title": "Just 10 percent of Steam playtime in 2026 went to new releases, as players stick with older games",
+   "game": "",
+   "event": "steam playtime dominated by older games report",
+   "msg": 2025
   }
  ],
  "pending": {
-  "2b2bdecce625": {
-   "url": "https://www.gamesradar.com/games/mass-effect/rpgs-rule-the-world-former-bioware-lead-celebrates-the-game-awards-despite-mass-effect-5-cancellation-says-the-future-is-going-to-be-incredible/",
-   "source": "GamesRadar",
-   "title": "Ex-BioWare lead celebrates The Game Awards despite Mass Effect 5 cancelation: \"RPGs rule the world\"",
-   "summary": "The event highlighted everything from The Witcher 4 to Exodus",
-   "content": "<p><br></p> The Game Awards brought many RPG behemoths to the stage, shining the spotlight on upcoming gems like The Witcher 4 and more – and, despite news of BioWare's closure still hitting hard, Mass Effect 5 lead Michael Gamble is celebrating the genre's growth. It hasn't been an easy season for former BioWare developers, to say the least, with the studio's shutdown and end of Mass Effect 5 – Mass Effect Universe, as it was called – fresh on folks' minds. Heck, it all spurred a movement and Save Mass Effect petition , with fans gathering outside of EA offices to protest the death of what might've been the biggest BioWare RPG to date. Nonetheless, Gamble seems happy with The Game Awards' inclusion of the genre. Over on Twitter , he shares his thoughts on the showcase, acknowledging Casey Hudson's BioWare shoutout, in which he references Save Mass Effect (and Rebel Wolves CEO Konrad Tomaszkiewicz dubs the closed studio's RPGs \"milestones in the genre\" ). Lots of great moments at The Game Awards last night, but one of my highlights was the BioWare shoutout from my man @CaseyDHudson . Mass Effect forever.Congrats to @KonradTomasz_RW for the big win, and congrats to @AdamBadowski and @michalnowakow on the big reveal. RPGs rule the world. December 11, 2026 \"Lots of great moments at The Game Awards last night, but one of my highlights was the BioWare shoutout from my man Casey Hudson,\" Gamble writes. \"Mass Effect forever.\" He congratulates Tomaszkiewicz for The Blood of Dawnwalker winning best RPG at The Game Awards, going on to shout out CD Projekt Red as well. His major takeaway from the event is that \"RPGs rule the world\" – and will continue to do so (a sentiment I'd be very keen to agree with myself. Personally, it's been an interesting few months. I've met a lot of incredible people, have been overwhelmed by all the support and community. The future is going to be incredible. December 11, 2026 The ex-BioWare head's positivity is inspiring, honestly, considering… Well, everything. Gamble adds a bit of his own post-Mass Effect 5 experience as well amid all that positivity: \"Personally, it's been an interesting few months. I've met a lot of incredible people, have been overwhelmed by all the support and community. The future is going to be incredible.\" That doesn't mean the elephant in the room, so to speak, isn't on his mind, though – in response to a fan saying The Game Awards should've had a new Mass Effect trailer, he states, \"Agreed.\" There's no telling what the future, which Gamble apparently deems \"incredible,\" will hold, however. Despite devs arguing that \"EA never actually sells anything\" (as in, the BioWare IP), many are still holding out hopes that it will do just that. The Mass Effect games are more accessible than ever as Sony adds the RPG trilogy to PlayStation Plus after EA's BioWare shutdown",
-   "image": "https://cdn.mos.cms.futurecdn.net/2YwKaVQpP6DiJU5tpuoomA-1920-80.jpg",
-   "ts": 1797265853.8958702,
-   "msg": 1673
-  },
   "d6f96ad8e157": {
    "url": "https://www.videogameschronicle.com/features/interviews/witcher-4-director-on-keeping-lady-gaga-secret/",
    "source": "VGC",
@@ -13055,7 +13038,17 @@
    "image": "https://cdn.mos.cms.futurecdn.net/Kpvc4vXpxtSLgoC7baDrDH-1920-80.jpg",
    "ts": 1797785110.1236017,
    "msg": 2024
+  },
+  "90bda956126b": {
+   "url": "https://www.eurogamer.net/steam-replay-2026-new-releases-10-percent-playtime",
+   "source": "Eurogamer",
+   "title": "Just 10 percent of Steam playtime in 2026 went to new releases, as players stick with older games",
+   "summary": "Just 10 percent of all playtime on Steam this year went to games released in 2026. Read more",
+   "content": "",
+   "image": "https://assetsio.gnwcdn.com/Screenshot-2026-12-20-at-17.04.46.png?width=690&quality=85&format=jpg&auto=webp",
+   "ts": 1797788321.5654094,
+   "msg": 2025
   }
  },
- "updated_at": "2026-12-20T16:49:06Z"
+ "updated_at": "2026-12-20T17:42:37Z"
 }
