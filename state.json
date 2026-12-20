@@ -1,8 +1,6 @@
 {
  "telegram_offset": 990434173,
  "seen": {
-  "54a093fe672d": 1796595400.7404652,
-  "794d58951709": 1796595400.7404652,
   "124eeadda7c6": 1796598530.9279857,
   "dc17fc3eb1e6": 1796598530.9280155,
   "72f83a863d2e": 1796598533.7830827,
@@ -2317,7 +2315,8 @@
   "ae77c48dbb3a": 1797804149.9374762,
   "022c69a5eecf": 1797804149.937486,
   "8b8aede256fb": 1797804151.6905296,
-  "97105f0b6f3f": 1797804153.4816666
+  "97105f0b6f3f": 1797804153.4816666,
+  "7933e4ec2d96": 1797806953.6430273
  },
  "sent": [
   {
@@ -10059,19 +10058,18 @@
    "game": "The Witcher 4",
    "event": "lady gaga will not sing in witcher 4",
    "msg": 2033
+  },
+  {
+   "id": "7933e4ec2d96",
+   "ts": 1797806954.2883635,
+   "source": "PC Gamer",
+   "title": "Witcher 4 director says there is 'a promise' to the shot of Ciri fighting alongside newcomer Zayin: 'There is some light and hope in the people that we are coping with'",
+   "game": "The Witcher 4",
+   "event": "witcher 4 director details ciri zayin fight",
+   "msg": 2034
   }
  ],
  "pending": {
-  "6936a5fe5a0f": {
-   "url": "https://www.gamesradar.com/games/action-rpg/soulslike-sequel-lords-of-the-fallen-2-is-already-planning-dlc-for-2028-with-new-bosses-enemies-quests-and-equipment/",
-   "source": "GamesRadar",
-   "title": "Lords of the Fallen 2 is already has DLC for 2028 \"with new bosses, enemies, quests and equipment\"",
-   "summary": "No rest for the wicked, as they say",
-   "content": "<p>Anthony is an Irish entertainment and games journalist, now based in Glasgow. He previously served as Senior Anime Writer at Dexerto and News Editor at The Digital Fix, on top of providing work for Variety, IGN, Den of Geek, PC Gamer, and many more. Besides Studio Ghibli, horror movies, and The Muppets, he enjoys action-RPGs, heavy metal, and pro-wrestling. He interviewed Animal once, not that he won’t stop going on about it or anything.</p> The release of Lords of the Fallen 2 isn't here yet, but that isn't stopping developer Hexworks from touting DLC plans. As an incentive for pre-ordering, purchasing one of the special editions will unlock the added features at no extra charge. The official account posted about an expansion for Lords of the Fallen 2, expected to arrive sometime in 2028. \"Discover a brand-new biome, with new bosses, enemies, quests and equipment,\" says a blurb on the official Twitter account. To ensure you'll get access to all these wondrous added goodies, you can pick up the ultimate edition of Lords of the Fallen 2, pre-orders for which are now available. All versions get the devil horns emote and a special scythe, while owners of the deluxe edition get bronze, silver and gold tincts, early unlock of a new class, and the digital soundtrack. Lords of the Fallen II Expansion arrives in 2028.Discover a brand-new biome, with new bosses, enemies, quests & equipment.Included in the Ultimate Edition. Pre-order now: https://t.co/PtcK7CeI6x https://t.co/j4ZPXND86h December 12, 2026 The ultimate version, then, gets all of that, two more classes, and the upcoming DLC. It's a neat package, especially when you consider the price is only ten US dollars more than the deluxe tier. Of course, being advertised to about an expansion that's due a year after the game itself might seem a little over-zealous. However good this added biome may be, I can imagine most people who pre-ordered want to hear more about the base game they'll be getting, rather than bells and whistles coming months down the line. Lords of the Fallen 2 suffered a delay in November, moving from late 2026 to April 29, 2027. Thus far, this has been the only change in the schedule for the upcoming soulslike. If you want to get involved as soon as possible, you know what to do - and what you're getting for the bother. Lords of the Fallen 2 boss says \"a boxed copy pays a studio about half of what a digital one does,\" but \"we ship the disc anyway\"",
-   "image": "https://cdn.mos.cms.futurecdn.net/ChdnR7iEKBf5A8bEfzV4Rd-1920-80.jpg",
-   "ts": 1797271206.9936707,
-   "msg": 1688
-  },
   "2676a931979c": {
    "url": "https://www.gamesradar.com/games/jrpg/tales-of-the-abyss-reprise-cuts-the-original-jrpgs-horny-swimsuit-event-but-producer-says-theres-no-specific-reason-for-this-removal/",
    "source": "GamesRadar",
@@ -13061,7 +13059,17 @@
    "image": null,
    "ts": 1797804152.281566,
    "msg": 2033
+  },
+  "7933e4ec2d96": {
+   "url": "https://www.pcgamer.com/games/the-witcher/witcher-4-director-says-there-is-a-promise-to-the-shot-of-ciri-fighting-alongside-newcomer-zayin-there-is-some-light-and-hope-in-the-people-that-we-are-coping-with/",
+   "source": "PC Gamer",
+   "title": "Witcher 4 director says there is 'a promise' to the shot of Ciri fighting alongside newcomer Zayin: 'There is some light and hope in the people that we are coping with'",
+   "summary": "The Path's a little more crowded than it was before.",
+   "content": "<p><br></p> On a recent trip to CD Projekt HQ in Warsaw, PCG news writer Joshua Wolens asked Witcher 4 director Sebastian Kalemba about the people joining Ciri on her Witcher Path. The series has always offered a winning ensemble cast alongside previous protagonist Geralt, but he worked alone most of the time. How will Ciri do things differently? \"I don't know how to give you an answer to not spoil much. But there is definitely a promise behind the shot, for example, of Ciri and Zayin coping together,\" said Kalemba. \"There is some promise, but obviously the internal stake in this game for Ciri is something that she has to take care of by herself.\" For context, Zayin is the new Griffin School Witcher played by actor Travis Fimmel⁠—he (Zayin, not Fimmel) and Ciri fight side-by-side in The Witcher 4's latest trailer . Kalemba didn't commit either way, but I took from this that we should expect a similar level of cast involvement to CDPR's prior games. In The Witcher 3, characters like Letho, Lambert, Yennefer, and Roche frequently dropped into Geralt's story for specific quests and plotlines, but you couldn't ring them up for help at any time like a Skyrim companion. \"Even Geralt, he has his companions, he has his friends, like Dandelion⁠—who's absolutely on the different spectrum of things,\" said Kalemba. \"Part of the Witcher universe in general is that in this grim, dark world, at the end of the day, there is some light and hope in the people that we are coping with. From from that angle, Andrzej Sapkowski⁠—keeping in mind even the the historical context⁠—the way he created this fantastic world was already super modern.\" Kalemba argued that this is one of the core themes of The Witcher saga, and pointed out that even lone wolf Geralt \"wouldn't be the same person\" without Dandelion's friendship. \"I think the same thing comes with Ciri,\" said Kalemba. \"But she actually will have to learn it by herself fully, and understand what the friendship really means for her, because it's not copy-paste.\" 2027 games : All the upcoming games Best PC games : Our all-time favorites Free PC games : Freebie fest Best FPS games : Finest gunplay Best RPGs : Grand adventures Best co-op games : Better together",
+   "image": "https://cdn.mos.cms.futurecdn.net/MyNbd39ZKV5QmnJLteJjwA-1920-80.jpg",
+   "ts": 1797806954.28837,
+   "msg": 2034
   }
  },
- "updated_at": "2026-12-20T22:06:28Z"
+ "updated_at": "2026-12-20T22:53:10Z"
 }
