@@ -1,12 +1,6 @@
 {
  "telegram_offset": 990434173,
  "seen": {
-  "88d84fbae9d6": 1796589187.1979535,
-  "d07d8783dea5": 1796589298.9697564,
-  "bad40d29b434": 1796589300.6746726,
-  "30147f271d89": 1796589300.6747456,
-  "3ea20c8cb32d": 1796589300.674757,
-  "994b02707861": 1796589302.3855712,
   "148eb2f8240a": 1796592408.6635172,
   "54a093fe672d": 1796595400.7404652,
   "794d58951709": 1796595400.7404652,
@@ -2316,36 +2310,11 @@
   "cab5d0534a17": 1797793905.9163709,
   "9301716bd12a": 1797795773.6561315,
   "13db93de0b0a": 1797798113.70194,
-  "6d49c7bfe147": 1797798113.701971
+  "6d49c7bfe147": 1797798113.701971,
+  "6c46aca06a34": 1797801650.8507984,
+  "fb23f61bab99": 1797801652.4929838
  },
  "sent": [
-  {
-   "id": "d07d8783dea5",
-   "ts": 1796589299.4745665,
-   "source": "PC Gamer",
-   "title": "GTA 6 gave Steam a weaker November than the previous year for the first time ever and 83% of new Steam games failed to crack 10 concurrent players, but it's still on track for a record-breaking 2026",
-   "game": "Grand Theft Auto VI",
-   "event": "steam november market report gta 6 effect",
-   "msg": 1096
-  },
-  {
-   "id": "3ea20c8cb32d",
-   "ts": 1796589301.1854675,
-   "source": "VGC",
-   "title": "Should You Shoot Gustavo in GTA 6? Kill or Spare Choice Explained",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 gustavo choice guide",
-   "msg": 1097
-  },
-  {
-   "id": "994b02707861",
-   "ts": 1796589303.0630908,
-   "source": "GamesRadar",
-   "title": "Mortal Kombat co-creator Ed Boon says the next game in the fighting series won't be another reboot",
-   "game": "Mortal Kombat 1",
-   "event": "next mortal kombat game won't be reboot",
-   "msg": 1098
-  },
   {
    "id": "dc17fc3eb1e6",
    "ts": 1796598532.582966,
@@ -10049,29 +10018,27 @@
    "game": "The Witcher 4",
    "event": "the witcher 4 lynx school trailer clues",
    "msg": 2029
+  },
+  {
+   "id": "6c46aca06a34",
+   "ts": 1797801651.2928586,
+   "source": "PC Gamer",
+   "title": "The Pearl Abyss game that looks like a creature collecting GTA re-emerges after 5 years to confirm a 2028 release window",
+   "game": "DokeV",
+   "event": "dokev targeted for 2028 release window",
+   "msg": 2030
+  },
+  {
+   "id": "fb23f61bab99",
+   "ts": 1797801652.8673856,
+   "source": "Polygon",
+   "title": "Epic Games Set to Ban AI Training on Its Products in Ironic Twist",
+   "game": "",
+   "event": "epic games bans ai training on products",
+   "msg": 2031
   }
  ],
  "pending": {
-  "70242d35bec0": {
-   "url": "https://www.polygon.com/solitaire-free-classic-game-subscription-price-change-microsoft-pc/",
-   "source": "Polygon",
-   "title": "'Solitaire' Is the Latest Victim of the Everything-Gets-Worse Era",
-   "summary": "PC gamers are learning that the classic card title has changed from its early days on Windows",
-   "content": "The card game Solitaire used to be a tried-and-true way to waste time for Windows owners, but the experience is way different in 2026 than when it originally launched in 1990. Technically, Solitaire is still free — as in free-to-play. If you play it now, though, you'll be bombarded with obnoxious banners and pop-up ads. If you want the unvarnished experience, you'll have to pay a subscription.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/solitaire.JPG",
-   "ts": 1797271199.3015268,
-   "msg": 1684
-  },
-  "26b34c40142c": {
-   "url": "https://insider-gaming.com/faze-vegas-gentle-mates-new-standard-cdl-2027/",
-   "source": "Insider Gaming",
-   "title": "FaZe Vegas and Gentle Mates Set One Hell of a Standard For CDL 2027",
-   "summary": "This past weekend, the CDL 2027 kicked off, and the likes of FaZe Vegas and the Paris Gentle Mates set one hell of a high bar. The post FaZe Vegas and Gentle Mates Set One Hell of a Standard For CDL 2027 appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1797271201.886119,
-   "msg": 1685
-  },
   "78afef0a9168": {
    "url": "https://www.pcgamer.com/games/fighting/after-pivoting-to-web3-gaming-and-nfts-power-rangers-battle-for-the-grid-developer-nway-is-shutting-down/",
    "source": "PC Gamer",
@@ -13051,7 +13018,27 @@
    "image": "https://cdn.mos.cms.futurecdn.net/tptPhk6DiijKG5ipJThGM8-1920-80.jpg",
    "ts": 1797798114.3001623,
    "msg": 2029
+  },
+  "6c46aca06a34": {
+   "url": "https://www.pcgamer.com/games/adventure/the-pearl-abyss-game-that-looks-like-a-creature-collecting-gta-re-emerges-after-5-years-to-confirm-a-2028-release-window/",
+   "source": "PC Gamer",
+   "title": "The Pearl Abyss game that looks like a creature collecting GTA re-emerges after 5 years to confirm a 2028 release window",
+   "summary": "Grand Theft Articuno.",
+   "content": "<p><br></p> When Pearl Abyss's whimsical open-world game DokeV first appeared, PC Gamer articles were throwing around the phrase \"GTA: Babies,\" and honestly, that appraisal seems to be holding up pretty well so far. A new trailer just dropped to show off some fresh footage and confirm the game is still alive and on track for a 2028 release date—the first sign of real activity we've seen from the project in years. As the trailer explains, the game takes place in a world where there are spirits, dokebi, which can only be seen by children. Somehow that escalates into said children roaming unsupervised with magical firearms, fighting animated traffic cones and giant bears in a GTA-style open world with skateboards and minigames. It looked pretty neat when it first surfaced and still does, perhaps moreso now that Crimson Desert has proven such a popular pillar of K-content . The highlight of the new trailer, aside from that release window, is the wealth of minigames that were shown off. Baseball, whack-a-mole, bowling, darts, arcade basketball, soccer, and billiards were just a few of the side activities given a spotlight, and while they seemingly have nothing to do with the titular creatures, they seem to signal that Crimson Desert's staggering variety was not a one-off. Beyond that it's not exactly clear what sort of game DokeV will be—\"open-world action-adventure\" leaves a lot to the imagination—but it certainly stands out from the pack (and from Pearl Abyss's past games) with its garish colors and rail-grinding. Contrary to the trailer's claim that \"grown-ups have lost their curiosity,\" I am decently interested to see where DokeV goes, if only because more Pokémon-inspired alternatives on PC are always welcome in my book. 2027 games : All the upcoming games Best PC games : Our all-time favorites Free PC games : Freebie fest Best FPS games : Finest gunplay Best RPGs : Grand adventures Best co-op games : Better together",
+   "image": "https://cdn.mos.cms.futurecdn.net/Bz7gG8oyZmS4gMcAf5CTTF-1920-80.jpg",
+   "ts": 1797801651.292864,
+   "msg": 2030
+  },
+  "fb23f61bab99": {
+   "url": "https://www.polygon.com/epic-games-terms-of-service-update-ai-training/",
+   "source": "Polygon",
+   "title": "Epic Games Set to Ban AI Training on Its Products in Ironic Twist",
+   "summary": "Epic Games has adopted an AI-focused model but doesn't want its products to be used to help train the technology.",
+   "content": "Epic Games has begun sending out email notices about changes to its Terms of Service taking effect in January. These terms will apply to all of its games, such as Fortnite , Rocket League , and Fall Guys . Most fans usually brush off Terms of Service update, but these might be of interest.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/02/2026-02-24-12_38_50-4-fortnite-chapter-2-the-end-event-cinematic-cutscene-with-_the-rock_-youtub.png",
+   "ts": 1797801652.86739,
+   "msg": 2031
   }
  },
- "updated_at": "2026-12-20T20:25:51Z"
+ "updated_at": "2026-12-20T21:24:48Z"
 }
