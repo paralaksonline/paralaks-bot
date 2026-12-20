@@ -1,10 +1,6 @@
 {
  "telegram_offset": 990434173,
  "seen": {
-  "941843dc285c": 1796571470.3476336,
-  "e4ecdabe2a3c": 1796571472.0610287,
-  "0df2ed3cff75": 1796571473.7504032,
-  "58fb8553fc6c": 1796571475.5061982,
   "bcd8adff106c": 1796574424.7774458,
   "54113899b3f8": 1796574424.7774837,
   "85fd0745d593": 1796574426.4228053,
@@ -2311,36 +2307,12 @@
   "1ae50da96489": 1797779821.98094,
   "202fffd2175f": 1797779821.98094,
   "a0b53ae675cd": 1797779951.0197475,
-  "a810f695e1e5": 1797779952.7011912
+  "a810f695e1e5": 1797779952.7011912,
+  "39ac7f6aeaff": 1797782012.178075,
+  "e05b682211e7": 1797782099.5170155,
+  "110244a168e3": 1797782101.153458
  },
  "sent": [
-  {
-   "id": "941843dc285c",
-   "ts": 1796571470.8609114,
-   "source": "PC Gamer",
-   "title": "Not all puzzle games have to be mind-bending migraines, some can just be straightforward fun like Woodo",
-   "game": "Woodo",
-   "event": "woodo puzzle game hands on impressions",
-   "msg": 1085
-  },
-  {
-   "id": "e4ecdabe2a3c",
-   "ts": 1796571472.5502918,
-   "source": "Polygon",
-   "title": "Say Goodbye to the JRPG That Changed Everything Before It Leaves Xbox Game Pass",
-   "game": "Final Fantasy",
-   "event": "final fantasy pixel remaster leaves xbox game pass",
-   "msg": 1086
-  },
-  {
-   "id": "0df2ed3cff75",
-   "ts": 1796571474.3060951,
-   "source": "PC Gamer",
-   "title": "Thief: The Dark Project Remastered benefited hugely from Nightdive's previous work on System Shock 2: 'Using the same team definitely made things quicker this time around'",
-   "game": "Thief: The Dark Project Remastered",
-   "event": "nightdive studios thief remaster system shock 2 experience",
-   "msg": 1087
-  },
   {
    "id": "54113899b3f8",
    "ts": 1796574425.2226844,
@@ -10071,19 +10043,18 @@
    "game": "League of Legends",
    "event": "league of legends aram mayhem mode popularity",
    "msg": 2021
+  },
+  {
+   "id": "e05b682211e7",
+   "ts": 1797782099.9532948,
+   "source": "Eurogamer",
+   "title": "Megabonk developer Vedinad was YouTuber Dani all along, and he made the viral hit to prove he could do it without his audience",
+   "game": "Megabonk",
+   "event": "megabonk developer revealed as youtuber dani",
+   "msg": 2022
   }
  ],
  "pending": {
-  "06dcdc17294f": {
-   "url": "https://www.polygon.com/saros-rahul-kohli-done-with-video-games-troy-baker-conversation/",
-   "source": "Polygon",
-   "title": "Saros' Rahul Kohli May Quit Video Games: 'The Audience Already Has Knives Out'",
-   "summary": "Rahuli Kohli and Troy Baker joined Polygon during The Game Awards week for a wide-ranging conversation about acting in games.",
-   "content": "On the eve of The Game Awards, Rahul Kohli, Troy Baker, and I are having the kind of conversation that makes me wish I had booked us a stage instead of a couch. The two actors have been friends for nearly a decade, and their affection for one another is obvious. They trade stories about their careers and heap increasingly extravagant compliments on each other’s work.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/rahul_kohli_troy_baker.jpg",
-   "ts": 1797265774.7028217,
-   "msg": 1669
-  },
   "a7e187f39a0c": {
    "url": "https://www.gematsu.com/2026/12/forza-horizon-6-expansion-racers-paradise-15-minutes-of-gameplay",
    "source": "Gematsu",
@@ -13073,7 +13044,17 @@
    "image": "https://cdn.mos.cms.futurecdn.net/ygEMii2HYzPDsGsg4s4tG6-1920-80.jpg",
    "ts": 1797779951.5010812,
    "msg": 2021
+  },
+  "e05b682211e7": {
+   "url": "https://www.eurogamer.net/megabonk-developer-vedinad-danidev-reveal",
+   "source": "Eurogamer",
+   "title": "Megabonk developer Vedinad was YouTuber Dani all along, and he made the viral hit to prove he could do it without his audience",
+   "summary": "Megabonk developer Vedinad is YouTuber and indie developer Dani, he has confirmed, after fans spent months speculating that the two were the same person. Read more",
+   "content": "",
+   "image": "https://assetsio.gnwcdn.com/megabonk-mystery-danidev-vedinad.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "ts": 1797782099.9533014,
+   "msg": 2022
   }
  },
- "updated_at": "2026-12-20T15:23:06Z"
+ "updated_at": "2026-12-20T15:58:55Z"
 }
