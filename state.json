@@ -1,19 +1,6 @@
 {
  "telegram_offset": 990434174,
  "seen": {
-  "3d8b0d1e3108": 1796664921.7850683,
-  "d9e98441c66e": 1796664921.7850683,
-  "1858800d3a16": 1796664921.7850683,
-  "6dd96cac230f": 1796664921.7850683,
-  "bdd671ebfd0d": 1796664921.7850683,
-  "253e405c4e81": 1796664921.7850683,
-  "4f3666ca4b61": 1796664954.0260675,
-  "a2e7198a9eb9": 1796664955.6434216,
-  "4cde04fafa68": 1796664957.3307405,
-  "cca6b1aa4abf": 1796664957.3308234,
-  "74640a4929cb": 1796664958.8609617,
-  "6b1a845057e7": 1796664960.5180357,
-  "ae2d2665c0ae": 1796664962.3101451,
   "63eaf635b0c6": 1796668424.9239132,
   "62541303263b": 1796668424.9239132,
   "1609b90b4c4e": 1796668424.9239132,
@@ -2328,54 +2315,20 @@
   "d66cbce1b1f1": 1797873260.1186447,
   "9df2b1e9701c": 1797873260.1186483,
   "f56169fc0da5": 1797873262.1554372,
-  "51a2f9b61676": 1797873262.1555448
+  "51a2f9b61676": 1797873262.1555448,
+  "ed572ba72a23": 1797875731.529025,
+  "faed34270029": 1797875914.3069725,
+  "0e9303b23926": 1797875914.3070004,
+  "7a146016b488": 1797875914.307006,
+  "5d1a0cd50644": 1797875916.202757,
+  "6a74e4e8b799": 1797875916.2028594,
+  "48a38a51da98": 1797875916.202867,
+  "2757703e2d78": 1797875916.2028716,
+  "05173b119ab6": 1797875916.2028759,
+  "fbd68589f537": 1797876004.4507804,
+  "9177e803a1cd": 1797876006.215022
  },
  "sent": [
-  {
-   "id": "4f3666ca4b61",
-   "ts": 1796664954.4432852,
-   "source": "PC Gamer",
-   "title": "Guns Of Eschaton review: A game world whose systems keep stacking, and whose intrigue keeps growing",
-   "game": "Guns Of Eschaton",
-   "event": "guns of eschaton review released",
-   "msg": 1141
-  },
-  {
-   "id": "a2e7198a9eb9",
-   "ts": 1796664956.1305866,
-   "source": "Insider Gaming",
-   "title": "Fable’s Story Will Take 15-20 Hours to Complete",
-   "game": "Fable",
-   "event": "fable main story length 15-20 hours",
-   "msg": 1142
-  },
-  {
-   "id": "cca6b1aa4abf",
-   "ts": 1796664957.6608033,
-   "source": "GamesRadar",
-   "title": "Free of D&D rules, Divinity promises more Zelda: Breath of the Wild-esque \"elemental interactions\"",
-   "game": "Divinity",
-   "event": "divinity next larian game elemental interactions details",
-   "msg": 1143
-  },
-  {
-   "id": "74640a4929cb",
-   "ts": 1796664959.317907,
-   "source": "Insider Gaming",
-   "title": "Grabbz Departs Fnatic And Is Without an LEC Team",
-   "game": "League of Legends",
-   "event": "fnatic parts ways with grabbz",
-   "msg": 1144
-  },
-  {
-   "id": "6b1a845057e7",
-   "ts": 1796664961.1100206,
-   "source": "Insider Gaming",
-   "title": "Final 5 Players’ Voice Nominees for The Game Awards Announced",
-   "game": "",
-   "event": "the game awards players voice final nominees announced",
-   "msg": 1145
-  },
   {
    "id": "8e974f6daf51",
    "ts": 1796668482.663755,
@@ -9980,39 +9933,36 @@
    "game": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
    "event": "stalker 2 mod browser now available on playstation 5",
    "msg": 2065
+  },
+  {
+   "id": "7a146016b488",
+   "ts": 1797875915.002659,
+   "source": "Insider Gaming",
+   "title": "Legendary LPL Support Ming Returns to Pro Play",
+   "game": "League of Legends",
+   "event": "ming returns to pro play with weibo gaming",
+   "msg": 2066
+  },
+  {
+   "id": "fbd68589f537",
+   "ts": 1797876005.0149114,
+   "source": "PC Gamer",
+   "title": "Oh, so THIS is how Dune: Awakening will lure me back in 2027: It's adding companions",
+   "game": "Dune: Awakening",
+   "event": "dune awakening adds companions for 2027",
+   "msg": 2067
+  },
+  {
+   "id": "9177e803a1cd",
+   "ts": 1797876006.7690175,
+   "source": "PC Gamer",
+   "title": "After being laid off by Xbox in 2024, Portal designer Kim Swift has founded a new studio",
+   "game": "",
+   "event": "portal designer kim swift founds larkspur interactive",
+   "msg": 2068
   }
  ],
  "pending": {
-  "ec04f00d2cb5": {
-   "url": "https://www.gamesradar.com/games/adventure/mina-the-hollower-devs-were-absolutely-nervous-about-making-a-game-that-looks-like-links-awakening-but-doesnt-play-like-classic-zelda/",
-   "source": "GamesRadar",
-   "title": "Mina the Hollower devs were \"absolutely\" nervous about making a game that doesn't play like Zelda",
-   "summary": "\"People are so Zelda-brained about everything\"",
-   "content": "null Mina the Hollower takes obvious visual inspiration from The Legend of Zelda: Link's Awakening, but it deviates substantially from the classic Zelda formula. Its combat and world design is more akin to a Souls game, and its puzzles are much more open-ended than the lock-and-key format that define Nintendo's series. So was developer Yacht Club Games nervous about turning away the audience who was coming to Mina the Hollower hoping for the second coming of Game Boy Zelda? \"Absolutely, yes,\" programmer David D'Angelo says when I pose the question. \"That's always a tricky thing with games in general. Just take Shovel Knight. Someone will play it and they think it's DuckTales, and they go, 'oh, the bouncing isn't working like DuckTales. I press this button and it does the down thrust instead of pressing this and doing the cane.'\" This kind of friction is \"always there in a small way,\" unless you're building a game that's \"just hitting the notes of another trend,\" D'Angelo notes. \"That was definitely a concern, but we did try to make sure it would be satisfying for those kind of players too. There are puzzles in the game. Exploration, which is a huge part of Zelda, is a huge part of Mina. Whatever reason you like Zelda, hopefully you can find that in Mina, even though it plays really differently, or might not have the same percentages of the things you like.\" The expectations that Zelda players bring to Mina were a challenge from a design perspective, too. \"People are so Zelda-brained about everything,\" designer and director Sean Velasco jokes. \"The thing that keeps coming to mind is my sister got the ax that you throw early on and used it to destroy some of the bushes that were over a gap, and then she could jump over into the gap and get to it. But then when you die, you lose the item, and she didn't get it again. She's like, 'How do I get across? I can't get across anymore. I can't solve the puzzle. How do I do this?' The answer, of course, is that you just approach it a little bit closer and whip them.\" \"One of the biggest parts of the game people struggled with was they would go to the bayou and it has water and they would think they need the flippers,\" D'Angelo adds. \"We knew about that before release and we did as much as we could to try to help you understand that you don't need the flippers to get through the water. But people come up with expectations, they see that water, they're thinking Zelda, and they immediately go, 'I need the flippers.' There's only so much we can do to make you not just rely on your instincts. It's a big, big challenge.\" Mina the Hollower builds on a wide range of influences, which D'Angelo compares to Quentin Tarantino films – if those tributes are deployed well enough, they'll somehow feel original. Thankfully, Yacht Club Games was smart about how it put them all together, which is why Mina the Hollower is one of the best games of 2026 . Check out our full Mina the Hollower review to find out why it's one of my new retro-style favorites",
-   "image": "https://cdn.mos.cms.futurecdn.net/ftDZTqb7doxp7QxFCvmYNi-1920-80.jpg",
-   "ts": 1797289158.8299916,
-   "msg": 1713
-  },
-  "38ee6702510e": {
-   "url": "https://www.gamesradar.com/games/mass-effect/mass-effects-male-commander-shepard-says-in-the-face-of-biowares-closure-its-been-wonderful-to-watch-mass-effect-fans-coming-together-for-save-mass-effect/",
-   "source": "GamesRadar",
-   "title": "Mass Effect's male Commander Shepard says \"it's been wonderful\" seeing Save Mass Effect movement",
-   "summary": "Shepard himself is behind the #SaveMassEffect wave",
-   "content": "null Mark Meer, voice of male Commander Shepard in BioWare's Mass Effect series, says it's \"inspiring\" to see fans come together to try to \"Save Mass Effect\" following the studio's shutdown under EA. Meer fielded questions from fans in a recent Reddit AMA , with one user asking what he would say to the #SaveMassEffect devotees. \"Congratulations to all of you on everything you've done so far,\" Meer responds. \"In the face of BioWare's closure, it's been wonderful to watch Mass Effect fans coming together out of shared love for a universe that means so much to them. The billboard campaign, the petitions, the outpouring of fan art, cosplay, and more has been inspiring - I salute you all and you have my continuing support.\" Other developers, like those behind the Mass Effect-esque RPG The Expanse: Osiris Reborn, have also backed the revival movement . Even at The Game Awards , BioWare had a sizable presence thanks to former studio members or fellow game devs paying tribute to the RPG powerhouse. Outside the event venue, fans set up a billboard truck pleading with show host Geoff Keighley to help save Mass Effect. BioWare co-founder Trent Oster said earlier this month that getting any material support behind the series would be \"very hard,\" as \"support is like thick fog. It looks solid, but as you approach it melts away.\" Some fans have hoped to see Cyberpunk 2077 and The Witcher 4 house CD Projekt Red, which is apparently in the market for more IP, snap up Mass Effect. Oster agreed that CDPR would be a \"great home\" for the series , as the studio itself demonstrates what could have been for BioWare had it never been saddled with corporate ownership. \"RPGs rule the world\": Former BioWare lead celebrates The Game Awards despite Mass Effect 5 cancellation, says \"the future is going to be incredible\"",
-   "image": "https://cdn.mos.cms.futurecdn.net/fEdmdSWuCDdYumTt6ikdwi-1920-80.jpg",
-   "ts": 1797289160.5213578,
-   "msg": 1714
-  },
-  "9fc4a130b59c": {
-   "url": "https://www.polygon.com/kotor-remake-ben-starr-jennifer-hale-alix-wilton-regan-interview/",
-   "source": "Polygon",
-   "title": "KOTOR Remake’s Cast Knows the Stakes Are High: ‘The Pressure Is Huge’",
-   "summary": "The cast of Star Wars: Knights of the Old Republic Remake explains what the emotionally charged project means to them.",
-   "content": "It was more than your standard cast reveal. It felt like Hale, an actress that is so important to the series’ history, publicly giving the newcomers her blessing in front of fans who might have been skeptical about the remake giving its once silent Jedi protagonist a voice. Watch the moment back, and you can catch Hale grabbing Wilton Regan’s hand as the trio introduced themselves, a physical symbol of support from one actress to another.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/kotor-remake-bastila-shan.jpg",
-   "ts": 1797289162.2225788,
-   "msg": 1715
-  },
   "7ea5f0d1826b": {
    "url": "https://insider-gaming.com/vejrgang-escapes-fc-pro-open-despite-points-deduction/",
    "source": "Insider Gaming",
@@ -12982,7 +12932,37 @@
    "image": null,
    "ts": 1797873260.9553316,
    "msg": 2065
+  },
+  "7a146016b488": {
+   "url": "https://insider-gaming.com/legendary-lpl-support-ming-returns-to-lol-esports/",
+   "source": "Insider Gaming",
+   "title": "Legendary LPL Support Ming Returns to Pro Play",
+   "summary": "After a two year break, Ming has returned to LoL esports and the LPL with Weibo Gaming, reuniting with GALA and Xiaohu The post Legendary LPL Support Ming Returns to Pro Play appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1797875915.0026627,
+   "msg": 2066
+  },
+  "fbd68589f537": {
+   "url": "https://www.pcgamer.com/games/survival-crafting/oh-so-this-is-how-dune-awakening-will-lure-me-back-in-2027-its-adding-companions/",
+   "source": "PC Gamer",
+   "title": "Oh, so THIS is how Dune: Awakening will lure me back in 2027: It's adding companions",
+   "summary": "\"Recruit companions. Level them up into powerful allies.\" That's all I need to hear.",
+   "content": "null I liked survival MMO Dune: Awakening a lot when it launched last year: the survival loop was satisfying, the world both beautifully designed and challenging to explore, and even for a casual Dune fan, the tech was exciting to unlock and use. But I pretty quickly lapsed as a player: I enjoyed the tension of the PvP-heavy endgame, but after getting brutally ganked a few times I'd had enough, and I'm not social enough to crew up with a big enough gang to become a ganker myself. A lot has changed since then: first the endgame zone's PvE-only area expanded and then a singleplayer mode was added. Both of those big changes tempted me to return, and now Funcom just made me an offer I can't refuse: Companions are coming to Dune Awakening in 2027. \"Scattered across Arrakis are other talented individuals who, like you at the start of the story, are being held prisoner,\" Funcom says . \"Recruit them, nurse them back to health and unleash their true potential. Companions will be available in both single-player and multiplayer.\" \"Each companion’s background determines the bonuses they provide in combat and exploration while accompanying you. Exploring Arrakis with them will give your companions experience. This will unlock traits and their advanced class.\" You can also put your new buddies to work at your base. \"When assigned to different stations, they offer range of benefits, from increasing the productivity of your crafting stations to reducing your base’s power consumption.\" Funcom isn't sharing more details about companions at the moment, and a specific date hasn't been announced yet apart from \"early 2027.\" I've got questions, namely, can they pilot vehicles? I sure would love it if I could be on the sand in a spice harvester while my companion hovers above me in a carrier, ready to pluck me from danger when a worm approaches. We'll find out next year. 2027 games : All the upcoming games Best PC games : Our all-time favorites Free PC games : Freebie fest Best FPS games : Finest gunplay Best RPGs : Grand adventures Best co-op games : Better together",
+   "image": "https://cdn.mos.cms.futurecdn.net/tjeZbLkJHHscrfpsinjegi-1920-80.jpg",
+   "ts": 1797876005.014915,
+   "msg": 2067
+  },
+  "9177e803a1cd": {
+   "url": "https://www.pcgamer.com/gaming-industry/after-being-laid-off-by-xbox-in-2024-portal-designer-kim-swift-has-founded-a-new-studio/",
+   "source": "PC Gamer",
+   "title": "After being laid off by Xbox in 2024, Portal designer Kim Swift has founded a new studio",
+   "summary": "Larkspur Interactive will announce its debut title next year.",
+   "content": "<p>Rick has been fascinated by PC gaming since he was seven years old, when he used to sneak into his dad's home office for covert sessions of Doom. He grew up on a diet of similarly unsuitable games, with favourites including Quake, Thief, Half-Life and Deus Ex. Between 2013 and 2022, Rick was games editor of Custom PC magazine and associated website <a href=\"http://bit-tech.net/\" target=\"_blank\">bit-tech.net</a>. But he's always kept one foot in freelance games journalism, writing for publications like Edge, Eurogamer, the Guardian and, naturally, PC Gamer. While he'll play anything that can be controlled with a keyboard and mouse, he has a particular passion for first-person shooters and immersive sims.</p> Kim Swift, designer of the legendary first-person puzzler Portal , has announced she has founded a new studio called Larkspur Interactive. Swift announced the formation of Larkspur on LinkedIn , stating that she has been considering founding an indie studio since she was laid off by Xbox two years ago. \"At the end of 2024, I was laid off by Xbox,\" Swift explained. \"It was devastating and I took some time to explore what I wanted to do next with my career for a year and some change. I had been marinating on the idea of starting an indie studio, but couldn't quite put the pieces together.\" This apparently changed in 2025 when numerous other developers were let go by Xbox, including Xbox's gaming technical director Omar Rodriguez and Principal Art Director Patrick Shettlesworth—the cofounders of Larkspur Interactive. \"We hit the ground running quickly putting together an amazingly talented small team of friends and colleagues,\" Swift explains. Larkspur Interactive was founded in March this year. Swift famously co-created the 2005 puzzle game Narbacular Drop, which led to her and her colleagues being hired by Valve to work on what would become Portal. Following Portal's release, Swift worked as a designer and environment artist on Left 4 Dead and its sequel, before leaving the Seattle company in 2009. Since then, Swift has worked in senior design roles at numerous major game developers, including EA and Google as well as Xbox. While she has directed numerous games since Portal, such as 2012's puzzle game Quantum Conundrum and 2014's Ouya-exclusive Soul Fjord , it also seems like her career as a creative has been frustrated by the capricious nature of modern game development. Her LinkedIn page lists numerous unannounced projects and prototypes that, presumably, never saw the light of day. All of which is to say that I look forward to seeing what Swift can create now she's fully independent again. Larkspur is currently working on its debut game. Swift doesn't provide any details about this project, but a press release announcing Larkspur's formation says the studio aims \"to create welcoming multiplayer digital third spaces\" and is \"initially focussing on developing original intellectual properties\". Whatever this game is, Larkspur says it will be announced sometime in 2027. 2027 games : All the upcoming games Best PC games : Our all-time favorites Free PC games : Freebie fest Best FPS games : Finest gunplay Best RPGs : Grand adventures Best co-op games : Better together",
+   "image": "https://cdn.mos.cms.futurecdn.net/sBhdWNwskSVNzixNEqXPJP-1920-80.jpg",
+   "ts": 1797876006.7690213,
+   "msg": 2068
   }
  },
- "updated_at": "2026-12-21T17:18:17Z"
+ "updated_at": "2026-12-21T18:04:21Z"
 }
