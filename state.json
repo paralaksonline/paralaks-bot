@@ -1,10 +1,6 @@
 {
  "telegram_offset": 990434174,
  "seen": {
-  "b234b9eed4a9": 1796687294.8820693,
-  "0255c0896d1d": 1796687551.8832278,
-  "6388695f36d9": 1796687553.4827495,
-  "0b3b2b798318": 1796687553.4828162,
   "aaf8d1844bd7": 1796690480.2275374,
   "aa778c76482b": 1796690482.0001013,
   "245fb9c05553": 1796690483.6934662,
@@ -2311,27 +2307,11 @@
   "0d82ad392862": 1797890738.211532,
   "c44b1b66ae58": 1797890739.890517,
   "b173e4a1dc1d": 1797893090.1390445,
-  "2dac3c2258bc": 1797893090.1390884
+  "2dac3c2258bc": 1797893090.1390884,
+  "0b86b5c96927": 1797897154.215141,
+  "c98f9c3776f1": 1797897222.1373713
  },
  "sent": [
-  {
-   "id": "0255c0896d1d",
-   "ts": 1796687552.2826345,
-   "source": "IGN",
-   "title": "GTA 6 Fans Discover Eerie Cryptic Message Hidden Inside of a New Song",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 fans discover cryptic message in new song",
-   "msg": 1174
-  },
-  {
-   "id": "0b3b2b798318",
-   "ts": 1796687554.8519175,
-   "source": "Polygon",
-   "title": "Ubisoft Gets Called Out Inside New Rayman Game With Hidden Anti-AI Screed",
-   "game": "Rayman Legends Retold",
-   "event": "rayman game hides anti ai message against ubisoft",
-   "msg": 1175
-  },
   {
    "id": "aaf8d1844bd7",
    "ts": 1796690480.7999716,
@@ -9801,19 +9781,18 @@
    "game": "League of Legends",
    "event": "lol ranked rush details and rewards revealed",
    "msg": 2075
+  },
+  {
+   "id": "c98f9c3776f1",
+   "ts": 1797897222.7514427,
+   "source": "Insider Gaming",
+   "title": "Star Wars: KOTOR Remake Was “Rewritten From Scratch”",
+   "game": "Star Wars: Knights of the Old Republic Remake",
+   "event": "kotor remake story rewritten from scratch",
+   "msg": 2076
   }
  ],
  "pending": {
-  "584653e4547d": {
-   "url": "https://www.ign.com/articles/call-of-duty-modern-warfare-4-almost-didnt-include-shipment",
-   "source": "IGN",
-   "title": "Call of Duty: Modern Warfare 4 Almost Didn't Include Shipment",
-   "summary": "Call of Duty: Modern Warfare 4 developer Infinity Ward almost decided against including Shipment, one of the franchise's most infamous maps.",
-   "content": "Call of Duty: Modern Warfare 4 developer Infinity Ward almost decided against including Shipment, one of the franchise's most infamous maps. Speaking with IGN , Infinity Ward co-studio head Jack O'Hara revealed that the team considered leaving Shipment out of this year's game. The map has been a core part of the franchise since its debut in 2007 with Call of Duty 4, but has gotten an extra amount of love in the last seven years. It's been at the core of Infinity Ward's rebooted Modern Warfare saga, with playlists being dedicated to exclusively that map. With Modern Warfare 4 , O'Hara thought it may be wise to leave Shipment behind so they can move forward with new ideas; however, the team recongized that this could divide players who have come to love the compact map. “With Call of Duty, you're always in this mix of chasing something completely new,\" said O'Hara. \"And we have one of the biggest video game audiences in the world, I can safely say. And in that, there are the people who really want something brand new with every single Call of Duty. There's the people that are coming back because it is familiar and you're always trying to ride that fine line of both familiarity and the innovator's dilemma of let's innovate every year, let's refresh the game, and all the rest. “So when it comes to the maps, it's a bit the same where there is a broad swath of different tastes out there of people who want the small lanes, three lane maps, things that are more organic and not three lanes. And we see that there's definitely maps that are popular, maps are not popular.\" Some believe Shipment is abused by fans for camo grinding, but O'Hara downplayed that theory, noting that large groups of fans keep playing the map even after they unlock everything. \"I actually went to try and find some of those people and asked them, ‘Why do you keep [playing Shipment?’] And they're just kind of like, ‘I just enter this state of flow and it's familiar. It's like a warm blanket. I put it on, it's Shipment and it's fu**ing awesome.’ And then somebody else behind them will be like, ‘I hate that thing.’ So I have to acknowledge the divisiveness of it for sure, but it is a myth that people are just doing it to grind camos. [For] some people, that is what they enjoy. They enjoy those very small experiences where it's just live, die, repeat over and over and over again.” Some fans believe Shipment is inherrently bad for Call of Duty, as it has also inspired other small, tight maps where chaos reigns. There's a fear that it has led to too much of a focus on mindless fun and has crippled level design, the development of challenges, and more. Either way, it sounds like Shipment has at least one more year in the Call of Duty cycle. Will it be in Infinity Ward's next game several years from now? We'll have to wait and see.",
-   "image": "https://assets-prd.ignimgs.com/2026/10/21/codwf4dmz-blogroll-1792622752717.jpg",
-   "ts": 1797304984.329574,
-   "msg": 1723
-  },
   "034619525d03": {
    "url": "https://www.gematsu.com/2026/12/danganronpa-2x2-details-free-time-events-island-mode",
    "source": "Gematsu",
@@ -12803,7 +12782,17 @@
    "image": null,
    "ts": 1797890738.6904266,
    "msg": 2075
+  },
+  "c98f9c3776f1": {
+   "url": "https://insider-gaming.com/star-wars-kotor-remake-rewritten/",
+   "source": "Insider Gaming",
+   "title": "Star Wars: KOTOR Remake Was “Rewritten From Scratch”",
+   "summary": "After the craziness of Star Wars: KOTOR's week at The Game Awards, Saber has revealed more info about how the game's story is handled. The post Star Wars: KOTOR Remake Was “Rewritten From Scratch” appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1797897222.7514474,
+   "msg": 2076
   }
  },
- "updated_at": "2026-12-21T23:22:51Z"
+ "updated_at": "2026-12-21T23:57:39Z"
 }
