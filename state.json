@@ -1,7 +1,6 @@
 {
  "telegram_offset": 990434173,
  "seen": {
-  "7776f402eaae": 1796624689.5631776,
   "2f441a719e1c": 1796636593.4359388,
   "af682dcba312": 1796636593.4359388,
   "efc341e23c5c": 1796636599.251586,
@@ -2302,15 +2301,6 @@
   "19646d1ad5a3": 1797826963.179572
  },
  "sent": [
-  {
-   "id": "7776f402eaae",
-   "ts": 1796624690.088341,
-   "source": "IGN",
-   "title": "Halo Co-Creator Marcus Lehto Says He's Open to Helping Methodical Games With the Franchise's Next Chapter",
-   "game": "Halo",
-   "event": "marcus lehto open to helping next halo game",
-   "msg": 1105
-  },
   {
    "id": "efc341e23c5c",
    "ts": 1796636599.7666583,
@@ -13000,5 +12990,5 @@
    "msg": 2034
   }
  },
- "updated_at": "2026-12-21T05:30:04Z"
+ "updated_at": "2026-12-21T06:27:56Z"
 }
