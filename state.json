@@ -1,13 +1,6 @@
 {
  "telegram_offset": 990434174,
  "seen": {
-  "0b18ab03514c": 1796661209.4104383,
-  "80d147aabad4": 1796661209.4104693,
-  "7065aaf0e333": 1796661211.5240092,
-  "96dcfd4e6554": 1796661213.2436206,
-  "b45527278f08": 1796661213.2436914,
-  "133eb9f02291": 1796661214.9807432,
-  "af2c5a98ab0c": 1796661214.9808393,
   "3d8b0d1e3108": 1796664921.7850683,
   "d9e98441c66e": 1796664921.7850683,
   "1858800d3a16": 1796664921.7850683,
@@ -2319,36 +2312,25 @@
   "6fbf79268a4a": 1797870370.8886228,
   "b6cf437b5de2": 1797870370.8886838,
   "1bbae03a04c8": 1797870529.233866,
-  "4739df6f70fd": 1797870531.1718676
+  "4739df6f70fd": 1797870531.1718676,
+  "7e4910142a71": 1797873109.942389,
+  "11d94ce9bb26": 1797873147.7793934,
+  "fe09b0d93241": 1797873147.7794247,
+  "9109b0d64a55": 1797873147.7794383,
+  "a13d45409ca2": 1797873149.4395528,
+  "414081421010": 1797873151.0467849,
+  "c1dd2c54f415": 1797873152.7175481,
+  "06f784d2f577": 1797873152.7176266,
+  "90848a73f494": 1797873152.7176387,
+  "435ba189764f": 1797873260.118594,
+  "619d7844baf6": 1797873260.118628,
+  "92b6931c7552": 1797873260.1186361,
+  "d66cbce1b1f1": 1797873260.1186447,
+  "9df2b1e9701c": 1797873260.1186483,
+  "f56169fc0da5": 1797873262.1554372,
+  "51a2f9b61676": 1797873262.1555448
  },
  "sent": [
-  {
-   "id": "80d147aabad4",
-   "ts": 1796661210.3239205,
-   "source": "Insider Gaming",
-   "title": "PGL Singapore Major 2026 Playoffs Pick’Ems Predictions",
-   "game": "Counter-Strike 2",
-   "event": "pgl singapore major 2026 playoffs pickems predictions",
-   "msg": 1138
-  },
-  {
-   "id": "7065aaf0e333",
-   "ts": 1796661212.0435038,
-   "source": "Gematsu",
-   "title": "STRANGER THAN HEAVEN ‘Act 4: Atami / Act 5: Shinjuku’ story trailer",
-   "game": "Stranger Than Heaven",
-   "event": "stranger than heaven act 4 atami act 5 shinjuku trailer",
-   "msg": 1139
-  },
-  {
-   "id": "b45527278f08",
-   "ts": 1796661213.7806146,
-   "source": "PC Gamer",
-   "title": "Hell Let Loose: Vietnam gets a 2.0 update with new guns, a new map and new weather to make its large-scale warfare harder than ever before",
-   "game": "Hell Let Loose: Vietnam",
-   "event": "hell let loose vietnam update 2.0 new map weapons",
-   "msg": 1140
-  },
   {
    "id": "4f3666ca4b61",
    "ts": 1796664954.4432852,
@@ -9962,49 +9944,45 @@
    "game": "Grand Theft Auto VI",
    "event": "gta 6 actor addresses potential dlc",
    "msg": 2061
+  },
+  {
+   "id": "9109b0d64a55",
+   "ts": 1797873148.2394545,
+   "source": "IGN",
+   "title": "BioShock Creator Ken Levine 'Wasn't Stunned' Microsoft Discarded Arkane Studios",
+   "game": "Judas",
+   "event": "ken levine not stunned by arkane studio closure",
+   "msg": 2062
+  },
+  {
+   "id": "a13d45409ca2",
+   "ts": 1797873149.8466644,
+   "source": "IGN",
+   "title": "Wuthering Waves 4.0 Let Me Fly a Mechsuit, Explore the Bottom of the Sea, and Roll Lots and Lots of Dice | IGN Preview",
+   "game": "Wuthering Waves",
+   "event": "wuthering waves 4.0 preview Mechsuit and sea exploration",
+   "msg": 2063
+  },
+  {
+   "id": "414081421010",
+   "ts": 1797873151.5174296,
+   "source": "GamesRadar",
+   "title": "Persona 4 Revival devs have \"gone to great lengths\" to preserve the JRPG's vibes",
+   "game": "Persona 4",
+   "event": "persona 4 revival devs aim to preserve original vibe",
+   "msg": 2064
+  },
+  {
+   "id": "9df2b1e9701c",
+   "ts": 1797873260.955327,
+   "source": "Insider Gaming",
+   "title": "STALKER 2 Mod Browser Now Available on PlayStation 5",
+   "game": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
+   "event": "stalker 2 mod browser now available on playstation 5",
+   "msg": 2065
   }
  ],
  "pending": {
-  "9879d08037a7": {
-   "url": "https://www.ign.com/articles/star-wars-kotor-remake-directors-confirm-no-ai-is-being-used-in-the-games-development-even-for-coding",
-   "source": "IGN",
-   "title": "Star Wars: KOTOR Remake Directors Confirm No AI Is Being Used in the Game's Development, Even for Coding",
-   "summary": "The development team behind the Star Wars: Knights of the Old Republic remake have made their stance on AI clear — they aren’t using any of it, even for coding.",
-   "content": "The directors behind the Star Wars: Knights of the Old Republic remake have made their stance on AI clear — they aren’t using any of it, even for coding. The KOTOR remake got its official debut at the 2026 Game Awards last week, though it was mistakenly leaked by Xbox the morning before the big show. Despite this, fans are still extremely excited about the upcoming game, and its dev team has been exceedingly busy with the subsequent media blitz, answering as many questions as they can. Speaking with Kotaku , directors Ivan Zorkić and Uroš Banješević were asked if any generative AI is being used in the KOTOR remake’s development — and the answer is none, even where coding is concerned. “We like to say that we love Droids, but we don’t use AI. Only humans to [sic] make this game,” Zorkić said. The KOTOR devs aren’t the only ones eschewing generative AI; the folks at Toys for Bob are similarly avoiding it in their upcoming game Spyro: A Realm Beyond . Also speaking with Kotaku , Toys for Bob studio head and chief creative officer Paul Yan expressed that he had “a lot of trust” in the studio’s artistic direction. “We are hand-whittled,” Lou Studdert, associate creative director, said when asked about GenAI. “[We’re] a bunch of craftspeople who really love Spyro and have been thinking about making this game for a long time,” said art director Josh Nadelberg. “The way that we’ve worked, we’ve worked together for so long there’s…it works. There’s no reason to change that at this moment. We do things the way that we do them,” Yan added. The lack of GenAI isn’t the only way the KOTOR remake is maintaining its old-school roots: speaking with IGN’s own Ryan McCaffrey ahead of The Game Awards, Ivan Zorkić put fan’s fears to rest, emphasizing that the team isn’t changing anything about the beloved RPG “for the sake” of it. \"Our intention is to preserve the intent and the story,\" Zorkić said. \"We came up with this concept we call the 'Campfire Principle'. The idea is that you have these campfires throughout history, where people would get around the campfire and listen to a legend. And the legend stays the same, but the storyteller is different. One storyteller might focus on something different than the other, and some details might be changed, but the legend is the same. So it's important for us to communicate that it is the same story. It is the same legend.” On top of this, the game will be retaining its visible Light Side and Dark Side meters for players to keep track of their morality — but it is making a big change by introducing real-time combat, a first for the game that its co-directors explained in another exclusive interview with IGN .",
-   "image": "https://assets-prd.ignimgs.com/2026/12/11/ss-75ab42b83d6b8d47cfc703d89c5124ae79affb7f-1920x1080-1796997777007.jpg",
-   "ts": 1797284844.06469,
-   "msg": 1709
-  },
-  "3520d1dad38d": {
-   "url": "https://insider-gaming.com/tarkov-back-online-after-outage-maintenance/",
-   "source": "Insider Gaming",
-   "title": "Escape from Tarkov Comes Back Online Quietly After 28-Hour Outage",
-   "summary": "Escape from Tarkov seems to have quietly come back online after more than a day of maintenance, but Battlestate has yet to confirm. The post Escape from Tarkov Comes Back Online Quietly After 28-Hour Outage appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1797284846.430456,
-   "msg": 1710
-  },
-  "c6f247fd8b57": {
-   "url": "https://www.polygon.com/gta-6-poop-manure-heist-robbery-trick-method-where-to-find-tractor/",
-   "source": "Polygon",
-   "title": "'GTA 6' Fans Are Using Poop Sprays To Pull Off Perfect Robberies",
-   "summary": "Using farm manure is the latest OP strategy for GTA 6 robberies and heists",
-   "content": "A successful robbery in Grand Theft Auto 6 requires controlling crowds, managing alarm systems, minimizing casualties, and destroying any incriminating footage. Most of us fulfill these requirements by going into establishments guns blazing, ready to be chased by cops , or approaching heists crouched in stealth mode . Yet every day that passes, GTA 6 fans are proving that such criminal approaches are only a fraction of what's possible in the game.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/ambrosia_06.jpg",
-   "ts": 1797284848.1240833,
-   "msg": 1711
-  },
-  "d83150c1b36e": {
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/epic-games-coo-reckons-ai-could-make-a-gta-6-as-you-mostly-need-people-for-human-validation-of-fun/",
-   "source": "GamesRadar",
-   "title": "Epic Games COO reckons AI could make a GTA 6 as you mostly need people for \"human validation of fun\"",
-   "summary": "GPT 6.3 Astra was a \"turning point,\" exec says",
-   "content": "null The many features of GTA 6 are not \"out of reach of AI,\" says Epic Games COO Daniel Vogel, one of many company leaders loudly campaigning for development driven or assisted by generative AI tools. In a Twitter thread , the chief operating officer claimed that the recent release of OpenAI's GPT 6.3 Astra model marked a \"turning point in how 3D content is made.\" In his view, creation will shift from manual sculpting and texturing to \"a workflow where creativity is expressed first through sketches, quick paintings, or words (spoken or typed) and translated into assets by AI. Iteration then happens through paintovers, markups, or further conversation with the model.\" Vogel adds, \"This will be divisive, no doubt. But it is clearly the future.\" That is, it is the future he has envisioned for Epic's work. \"We have a lot of artists at Epic whose passion isn’t the mechanical aspect of the craft, but bringing the vision in their mind’s eye to life,\" he says. In a separate reply , he compares this imagined workflow, the relationship between a creator and their project, to \"the way an art director would provide feedback to an artist.\" Responding to a user who speculated Astra 6.3 could produce a \"comparable game\" to GTA 6 in as little as two years (it took Rockstar about eight years of full production), Vogel reckons \"GTA is a masterpiece of decomposable features, but none of them are out of reach of AI.\" \"You’d probably want to start in February or March and then ship a few months later,\" Vogel says of such an AI-powered game. \"Human validation of fun with a game of that size is probably the only thing that will require meaningful [sic] number of people.\" (Image credit: Rockstar Games) You might call this disrespectful toward the creators of the highest-rated, most successful video game of all time . I had a quick scan of the roughly 5,000 people in the credits for GTA 6 and couldn't find any Human Fun Validators. Instead I found thousands of designers, writers, programmers, artists, producers, directors, musicians, QA and UX staff, engineers, technicians, and other creatives who didn't use gen AI to make GTA 6. Vogel elaborates on his Temu GTA 6 timeline. \"On the current exponential curve, the mechanical aspects of building the game (world scale, content, interactions, systems) will be straightforward and fast in that timeframe,\" he expects. \"I’m leaving a few months after to hone the fun and with a large enough fleet of agents and hardware, you should be able to iterate on the whole game holistically and very quickly.\" Earlier this year, Strauss Zelnick, CEO of Rockstar owner Take-Two, called the idea of AI making something on GTA 6's level \"laughable.\" \"The notion that somehow new tools would allow an individual to push a button and generate a hit, and market a hit, and bring it to many millions of consumers around the world... It's a laughable notion,\" he said. GTA 6 was, indeed, made without gen AI, and actor Manni L. Perez, who plays the game's co-protagonist Lucia, notably praised people and minimized AI in her The Game Awards acceptance speech. We know some folks at Epic are aware of this because Fortnite senior director Chris Yu met Perez at the awards. Asked about her quietly anti-AI speech, Yu responds, \"She’s entitled to that opinion 100%! Respect.\" So, if everyone could ask a computer to make them a GTA, what makes your version special? A self-described AAA game dev put the question to Vogel: \"Do you see Epic really having a moat?\" \"Answering in general. I think moats in the future are going to be distribution, audience, IP, taste, and velocity,\" Vogel answers. This argument may carry more weight if we had literally a single fun, AI-made game. This past month alone, multiple Epic leaders have publicly defended the company's \"all in\" pivot to AI-assisted development, calling backlash to AI assets in Fortnite \"silly.\" In interviews with GamesRadar+, many game developers said they simply do not want to offload thinking and",
-   "image": "https://cdn.mos.cms.futurecdn.net/VN2gVwqfJLyPHiQu2F2ZNA-1920-80.jpg",
-   "ts": 1797289157.1668746,
-   "msg": 1712
-  },
   "ec04f00d2cb5": {
    "url": "https://www.gamesradar.com/games/adventure/mina-the-hollower-devs-were-absolutely-nervous-about-making-a-game-that-looks-like-links-awakening-but-doesnt-play-like-classic-zelda/",
    "source": "GamesRadar",
@@ -12964,7 +12942,47 @@
    "image": null,
    "ts": 1797870529.9717562,
    "msg": 2061
+  },
+  "9109b0d64a55": {
+   "url": "https://www.ign.com/articles/bioshock-creator-ken-levine-wasnt-stunned-microsoft-discarded-arkane-studios",
+   "source": "IGN",
+   "title": "BioShock Creator Ken Levine 'Wasn't Stunned' Microsoft Discarded Arkane Studios",
+   "summary": "Following the new release-window trailer for Judas at this year's Game Awards, I had a chance to talk to legendary game director Ken Levine, whose career has been built on immersive sims like BioShock, BioShock Infinite, System Shock 2, and Thief – a resume he hopes to build on with his \"narrative Lego\" concept for Judas. As it had been a while since I last had the privilege of speaking to him, I asked him about a wide range of topics, from his thoughts on AI use in game development to what he thinks of GTA 6 to his involvement (or lack thereof...mostly) with the just-announced BioShock 1 remake. But as he has such a history with immersive sims, I was curious what he thought about Microsoft parting ways with Arkane Studios, makers of excellent immersive sims like Dishonored and Prey.",
+   "content": "Following the new release-window trailer for Judas at this year's Game Awards, I had a chance to talk to legendary game director Ken Levine, whose career has been built on immersive sims like BioShock, BioShock Infinite, System Shock 2, and Thief – a resume he hopes to build on with his \"narrative LEGO\" concept for Judas. As it had been a while since I last had the privilege of speaking to him, I asked him about a wide range of topics, from his thoughts on AI use in game development to what he thinks of GTA 6 to his involvement (or lack thereof... mostly) with the just-announced BioShock 1 remake . But as he has such a history with immersive sims, I was curious what he thought about Microsoft parting ways with Arkane Studios, makers of excellent immersive sims like Dishonored and Prey . \"I wasn't stunned because I know the challenges I've had, the experience of trying to make these types of games and make them land commercially,\" he said. \"[They're] hard to develop. They've struggled quite often to find an audience. Like Prey, which I found [to be] an amazing game, really struggled to find an audience. Dishonored did better. I think part of it is, I always feel is that getting the art direction of these things right and getting the vibe of the world building right is really important because that helps people stay in these experiences. And I think Dishonored did probably a better job of that than Prey. But yeah, it's hard to make these types of games and to make them land with an audience because they are kind of a certain taste. But I think we've shown with BioShock that it can be done in a way that's commercially successful, but also not compromising.\" He then thought back to BioShock. \"I think the thing I'm proudest of BioShock is that it was my weird thing and all my weird interests, and yet it connected with an audience. So I love being able to convey the things I'm interested in to people in a way that gets them interested in the things that I love or that I'm interested in or love or hate or whatever it is that I feel passionate about. And Judas is no different.\" I think the thing I'm proudest of BioShock is that it was my weird thing and all my weird interests, and yet it connected with an audience. Fortunately, it looks like Arkane will survive as Xbox is reportedly close to a deal to find a buyer for the studio. And if Levine's 2027 release window holds for Judas, it means we'll get to play that in less than a year from now, then revisit Rapture in the BioShock 1 remake in 2028, with Arkane hopefully finishing Marvel's Blade somewhere around there too, if we're lucky.",
+   "image": "https://assets-prd.ignimgs.com/2019/10/16/97-dishonored-1571246031033.jpg",
+   "ts": 1797873148.2394595,
+   "msg": 2062
+  },
+  "a13d45409ca2": {
+   "url": "https://www.ign.com/articles/wuthering-waves-40-let-me-fly-a-mechsuit-explore-the-bottom-of-the-sea-and-roll-lots-and-lots-of-dice-ign-preview",
+   "source": "IGN",
+   "title": "Wuthering Waves 4.0 Let Me Fly a Mechsuit, Explore the Bottom of the Sea, and Roll Lots and Lots of Dice | IGN Preview",
+   "summary": "Wuthering Waves’s newest update comes with the Strider Mechsuit. If you’ve ever played Anthem (RIP), it’s kind of like that. Your character is wearing Iron Man armor, and you can zoom around, skim the surface of the water (the cute seaside town I started in provided a perfect opportunity for me to test this out), take on the world with a combination of rockets and swords, and generally soar the wild blue skies. It’s pretty slick. More games should let you fly around in a mechsuit, I think.",
+   "content": "Sometimes, you’ll sit down with a long-running game without knowing much about it. That’s the nature of the business these days. As the industry pivots increasingly towards live service, it becomes impossible to stay current with (or even play) everything, and some stuff slips through the cracks. I knew what Wuthering Waves was, but I’d never sat down with it. It’s hard to jump into a game that’s been around for a while. You’re kind of expected to know how things work already. I shouldn’t have worried though: see, Wuthering Waves’s newest update comes with the Strider Mechsuit. If you’ve ever played Anthem (RIP), it’s kind of like that. Your character is wearing Iron Man armor, and you can zoom around, skim the surface of the water (the cute seaside town I started in provided a perfect opportunity for me to test this out), take on the world with a combination of rockets and swords, and generally soar the wild blue skies. It’s pretty slick. More games should let you fly around in a mechsuit, I think. Once I got the hang of it, it was time to head underwater to check out The Sea With a Heart of Peace, Wuthering Waves’s first underwater Exploration Quest in its first freely explorable underwater area. Rad. You might think that the mechsuit wouldn’t work underwater. Technology and water traditionally aren’t buddy-buddy. Here, fortunately, it works great. I mean, you can swim around normally if you want. But it’s not nearly as cool as riding the currents in a mechsuit. Two new characters make their debut in 4.0: Anna, whose blood-stained roses evoke vampire myth; and Lucielle, a Southern-talkin’, cat-eared Goldrunner. The Sea With a Heart of Peace is set in Brineheart, which is quite literally the beating heart of the area, and resembles a massive tree made of coral. It’s also home to Everrise Coral, a unique creature that lives on underwater flora and helps produce and purify the natural ecosystem. Unfortunately, evil corporation (is there another kind?) Ashridge Energy decided all of that was too nice and, in the ever-present corporate quest to extract value from absolutely everything, regardless of the damage said extraction causes, started capturing the buds the Coral releases so it could use them as a source of energy. But then something went bad and the company cut their losses and pulled out, leaving a devastated ecosystem behind. Developer Kuro Games told me a lot of Wuthering Waves 4.0 is about a world dominated by oligarchs, and it’s cool to see that addressed so clearly in this quest. Once I got down there and understood how bad things were, it was my job to do something about it. I started by freeing the buds from Ashridge’s control, but soon I was shutting down the equipment they’d left behind that was trapping them in the first place. There’s a neat little puzzle mechanic here where you’re using a Frequency Emitter to fire nodes that match the Mimetic Noise already attached to the platforms controlling these systems. Match three, and you can clear that section of Noise, eventually opening up the platform itself for some good ol’ fashioned ecoterrorism. The questline ends with an intense underwater boss fight that let me check out two of the new characters making their debut in 4.0: Anna, whose blood-stained roses evoke vampire myth; and Lucielle, a Southern-talkin’, cat-eared Goldrunner. I played with Anna the most: there’s an action game purity to her attacks: she starts with a spear that builds Gluttony, and once she’s hungry enough, she – and it – transform. Her elegance becomes more openly bloodthirsty, and her spear becomes a scythe. She is a predator, her foes are prey, and she’s going to have a little fun with them before she eats them alive. All of this is tied into a very stylish, flashy moveset that’s a lot of fun to play around with. Lucielle, on the other hand, is a lot more lighthearted, combat-wise. Her moveset combines attacks from her fishing rod and twin pistols, but she can also summon what is essent",
+   "image": "https://assets-prd.ignimgs.com/2026/12/18/ww-1797633782231.png",
+   "ts": 1797873149.8466756,
+   "msg": 2063
+  },
+  "414081421010": {
+   "url": "https://www.gamesradar.com/games/persona/persona-4-revival-devs-have-gone-to-great-lengths-to-preserve-the-jrpgs-vibes-while-updating-the-visuals-we-have-the-utmost-respect-and-love-for-that-game/",
+   "source": "GamesRadar",
+   "title": "Persona 4 Revival devs have \"gone to great lengths\" to preserve the JRPG's vibes",
+   "summary": "Still golden",
+   "content": "<p>I'm GamesRadar+'s Deputy News Editor, working alongside the rest of the news team to deliver cool gaming stories that we love. After spending more hours than I can count filling The University of Sheffield's student newspaper with Pokemon and indie game content, and picking up a degree in Journalism Studies, I started my career at GAMINGbible where I worked as a journalist for over a year and a half. I then became TechRadar Gaming's news writer, where I sourced stories and wrote about all sorts of intriguing topics. In my spare time, you're sure to find me on my Nintendo Switch or PS5 playing through story-driven RPGs like Xenoblade Chronicles and Persona 5 Royal, nuzlocking old Pokemon games, or going for a Victory Royale in Fortnite.</p> Persona 4 Revival obviously looks rather different and freshened up compared to the 2008 JRPG it's remaking, but the devs at Atlus say they were very careful to ensure that the changes they made didn't ruin the vibes old fans will remember. In an official Sega interview shared on the publisher's social channels (below), Persona series general producer Kazuhisa Wada and Revival art director Akane Kabayashi are asked how they approached updating the remake's visual style while still maintaining the atmosphere that veteran fans know and love from the original. \"So we have updated all the visuals for Persona 4 Revival to match modern graphical standards, but we've gone to great lengths to preserve the original style, the original feel, texture and the atmosphere of the original game,\" Kabayashi responds. \"We have the utmost respect and love for that game, so we wanted to make sure that people who had played the original Persona 4 Golden can play Persona 4 Revival, and see that, though the graphics are updated, they can still have the same emotional attachment and the same feeling from the new version.\" As part of the remake, Kabayashi notes that all the characters' expressions have been updated along with their portraits. From what we've seen in trailers and the like, the character models in particular definitely appear to be more emotive during dialogue and cutscenes. \"There were things we couldn't do with the hardware at that time, but we can now, so we've added a new richness to the character expressions that we hope people enjoy,\" she adds. From what we've seen so far – and played, as I had an hour with the JRPG at Gamescom 2026 – Persona 4 Revival is shaping up to be the best-looking Persona game to date, so the devs have definitely been working their magic. But there's no doubt that the original Persona 4 and Golden had something special going on with their retro, countryside vibes – we'll just have to wait until the full release to see if those have been successfully left intact. Persona 4 Revival boss knows you want to romance Yosuke, but you can't because then the devs would have to do that for \"all the other male characters.\"",
+   "image": "https://cdn.mos.cms.futurecdn.net/kvbncPMXLSFXYxnGwmQta5-1920-80.jpg",
+   "ts": 1797873151.5174336,
+   "msg": 2064
+  },
+  "9df2b1e9701c": {
+   "url": "https://insider-gaming.com/stalker-2-mod-browser-now-available-on-playstation-5/",
+   "source": "Insider Gaming",
+   "title": "STALKER 2 Mod Browser Now Available on PlayStation 5",
+   "summary": "Official mod support and the mod browser for Stalker 2 on PS5 has arrived with update 2.1.5. Here are more details. The post STALKER 2 Mod Browser Now Available on PlayStation 5 appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1797873260.9553316,
+   "msg": 2065
   }
  },
- "updated_at": "2026-12-21T16:32:46Z"
+ "updated_at": "2026-12-21T17:18:17Z"
 }
