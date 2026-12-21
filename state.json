@@ -1,8 +1,6 @@
 {
  "telegram_offset": 990434173,
  "seen": {
-  "f32a4899ab36": 1796620221.3564794,
-  "fe403aab5972": 1796620226.124982,
   "7776f402eaae": 1796624689.5631776,
   "2f441a719e1c": 1796636593.4359388,
   "af682dcba312": 1796636593.4359388,
@@ -2304,15 +2302,6 @@
   "19646d1ad5a3": 1797826963.179572
  },
  "sent": [
-  {
-   "id": "f32a4899ab36",
-   "ts": 1796620224.924861,
-   "source": "Polygon",
-   "title": "Final Fantasy Officially Returns to Midgar in New 2027 Release",
-   "game": "Final Fantasy VII Remake Part 3",
-   "event": "final fantasy 7 remake part 3 release 2027",
-   "msg": 1104
-  },
   {
    "id": "7776f402eaae",
    "ts": 1796624690.088341,
@@ -13011,5 +13000,5 @@
    "msg": 2034
   }
  },
- "updated_at": "2026-12-21T04:26:37Z"
+ "updated_at": "2026-12-21T05:30:04Z"
 }
