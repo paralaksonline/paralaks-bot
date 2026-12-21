@@ -1,21 +1,6 @@
 {
  "telegram_offset": 990434174,
  "seen": {
-  "5b2451808d17": 1796673864.3237023,
-  "c312cbc25fba": 1796673864.3237023,
-  "e47069be22e8": 1796673864.3237023,
-  "d1de0d06ad44": 1796673904.9343019,
-  "76a92287a016": 1796673904.9343328,
-  "eb6a20dbc328": 1796673906.4951868,
-  "fae5af9072d8": 1796673908.207297,
-  "4a6307ceac32": 1796673909.7468123,
-  "921b375316b9": 1796673911.2844846,
-  "80bda3b294a0": 1796673911.2845597,
-  "9abe07416f29": 1796673911.2845674,
-  "8cc06b924c63": 1796673955.3552766,
-  "0e028125df41": 1796673956.8727214,
-  "aeb3f3f23342": 1796673958.4117525,
-  "9916ded298ee": 1796673959.938872,
   "90abe109c55f": 1796677181.8509204,
   "695c48fdbd46": 1796677181.8509517,
   "3c4eeea20d11": 1796680513.6886692,
@@ -2318,81 +2303,22 @@
   "7e8b5c17aa34": 1797881160.3451855,
   "ef69fc457ef9": 1797881161.9935045,
   "e55f9eb8034e": 1797881161.9935791,
-  "046fcd21600f": 1797881161.9935904
+  "046fcd21600f": 1797881161.9935904,
+  "5c00fbecf054": 1797883445.0892491,
+  "de5496664adf": 1797883445.0892491,
+  "21c38ab594dd": 1797883445.0892491,
+  "ec28c92148ef": 1797883493.7923248,
+  "a6e1574ed608": 1797883495.3500376,
+  "3be79f1c4eb1": 1797883495.350117,
+  "18c3840264ce": 1797883495.3501275,
+  "aa10ad51b61a": 1797883495.3501334,
+  "38f393751804": 1797883495.3501396,
+  "797dd55cb745": 1797883495.3501446,
+  "efbe23a7d174": 1797883495.3501487,
+  "ffc928df1528": 1797883578.542375,
+  "221044c4574d": 1797883578.542413
  },
  "sent": [
-  {
-   "id": "76a92287a016",
-   "ts": 1796673905.2950938,
-   "source": "IGN",
-   "title": "Valorant Short Film Revealed With Teaser Featuring Animation Work From Studio Behind Arcane",
-   "game": "Valorant",
-   "event": "valorant short film teaser fortiche",
-   "msg": 1163
-  },
-  {
-   "id": "eb6a20dbc328",
-   "ts": 1796673907.0071735,
-   "source": "Polygon",
-   "title": "Nintendo Officially Reveals Major Switch 2 Holiday Sale",
-   "game": "",
-   "event": "nintendo switch 2 holiday sale announced",
-   "msg": 1164
-  },
-  {
-   "id": "fae5af9072d8",
-   "ts": 1796673908.5466888,
-   "source": "GamesRadar",
-   "title": "GTA 6 boss denies Rockstar had \"unlimited money\" to burn, agrees with Christopher Nolan on budgets",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 budget rockstar boss comments",
-   "msg": 1165
-  },
-  {
-   "id": "4a6307ceac32",
-   "ts": 1796673910.084383,
-   "source": "PC Gamer",
-   "title": "'You want to show off maps that even NewDark struggles with': Thief: The Tarnished Mirror almost went old-school, but the devs wanted to show what the remaster could do",
-   "game": "Thief: The Tarnished Mirror",
-   "event": "thief the tarnished mirror dev interview remaster",
-   "msg": 1166
-  },
-  {
-   "id": "9abe07416f29",
-   "ts": 1796673911.6269011,
-   "source": "Eurogamer",
-   "title": "Halo co-creator and 'Father of Master Chief' Marcus Lehto is interested in talking to Activision's new studio",
-   "game": "Halo",
-   "event": "halo co creator marcus lehto open to new studio",
-   "msg": 1167
-  },
-  {
-   "id": "8cc06b924c63",
-   "ts": 1796673955.672628,
-   "source": "GamesRadar",
-   "title": "Assassin's Creed Black Flag Resynced is getting \"one last\" update, and it's full of bug fixes",
-   "game": "Assassin's Creed Black Flag Resynced",
-   "event": "assassin's creed black flag resynced gets final update",
-   "msg": 1168
-  },
-  {
-   "id": "0e028125df41",
-   "ts": 1796673957.2116456,
-   "source": "Polygon",
-   "title": "Overwatch Season 6 Skins, Mythics, and Battle Pass Officially Revealed",
-   "game": "Overwatch 2",
-   "event": "overwatch season 6 battle pass and skins revealed",
-   "msg": 1169
-  },
-  {
-   "id": "aeb3f3f23342",
-   "ts": 1796673958.7387204,
-   "source": "Polygon",
-   "title": "Overwatch Teases Official Fallout Crossover",
-   "game": "Overwatch 2",
-   "event": "overwatch fallout crossover announced for season 6",
-   "msg": 1170
-  },
   {
    "id": "473325a7d564",
    "ts": 1796680666.1682298,
@@ -9871,19 +9797,18 @@
    "game": "Palworld",
    "event": "palworld lead talks about fan demand for new content or game",
    "msg": 2071
+  },
+  {
+   "id": "ec28c92148ef",
+   "ts": 1797883494.149945,
+   "source": "IGN",
+   "title": "Most GTA 6 Players Are Taking Their Time, With Just 11% of Fans Beating the Story",
+   "game": "Grand Theft Auto VI",
+   "event": "gta 6 story completion rate stats",
+   "msg": 2072
   }
  ],
  "pending": {
-  "680eb609613c": {
-   "url": "https://www.ign.com/articles/elden-ring-is-finally-participating-in-xbox-disc-to-digital-program",
-   "source": "IGN",
-   "title": "Elden Ring Is Finally Participating in Xbox Disc to Digital Program",
-   "summary": "Back in August, Xbox implemented its disc to digital program, which lets you claim a digital license of games you own a disc for. And now, some games published by Bandai Namco, like Elden Ring, support the feature.",
-   "content": "Back in August, Xbox implemented its disc to digital program , which lets you claim a digital license of games you own a disc for. And now, some games published by Bandai Namco, like Elden Ring, support the feature. Xbox VP of next generation Jason Ronald announced the update on Twitter, where he said Blood of Dawnwalker , Elden Ring , Dark Souls II , Dark Souls III , and Little Nightmares are all being added to the program. He also clarified that these games have been added, \"thanks to our friends at Bandai Namco and FromSoftware,\" pointing to a collaborative effort in bringing these games to the disc to digital initiative. According to Xbox collection database XCT.Live , most Bandai Namco and FromSoftware titles are either confirmed to be working or waiting for an update. However, there are a couple of games like Scarlet Nexus and Tales of Arise with a big red 'X' next to them, but I'd take that with a grain of salt. Really, if you have a physical copy of any Bandai Namco or FromSoftware game, you can check to see if it's compatible by entering the disc into your console, going to your library and seeing if it has the disc to digital badge next to it. Just like with any other game participating in the program, you can insert these discs into your console and play them normally, and you shold be granted the license. However, that license is still going to be attached to the disc, so if you give away or sell your physical copy of Elden Ring after claiming the digital version, it'll also disappear from your library. Still, it's likely that no matter what Project Helix ends up looking like, it probably won't support physical discs, so this program is a great way for you to make sure you can actually play your games when the next-generation hardware gets here. On the other hand, Sony seems to be taking the complete opposite approach to discs. The company announced back in July that it was going to end disc production. The company even doubled down last week, telling publishers they had to submit final disc orders before December 1, 2027. Even if discs end up not being supported on Project Helix, at least Microsoft is giving you some way to continue to play your games in the future.",
-   "image": "https://assets-prd.ignimgs.com/2026/08/01/elden-ring-dlc-1785613743564.png",
-   "ts": 1797292946.2201,
-   "msg": 1719
-  },
   "8e0668564d44": {
    "url": "https://www.ign.com/articles/epic-games-coo-says-making-a-game-like-gta-6-is-not-out-of-reach-for-ai",
    "source": "IGN",
@@ -12873,7 +12798,17 @@
    "image": "https://cdn.mos.cms.futurecdn.net/dLzVdrYHrfsZqiM5xJDJ73-1920-80.jpg",
    "ts": 1797881160.793414,
    "msg": 2071
+  },
+  "ec28c92148ef": {
+   "url": "https://www.ign.com/articles/gta-6-main-story-completion-rate-low",
+   "source": "IGN",
+   "title": "Most GTA 6 Players Are Taking Their Time, With Just 11% of Fans Beating the Story",
+   "summary": "GTA 6 players are taking it nice and slowly, with almost 90% of players yet to beat the main story.",
+   "content": "Beaten GTA 6 's main story already? Then you're in the minority, as it looks like most of us are taking our time with it. This comes from achievement stats, spotted by Dexerto . Here, we can see that on both PlayStation and Xbox, just 11% of players have unlocked the achievement/trophy that you bag for beating the main story, suggesting that a whole lot of you are still running around Vice City, making your own fun. As per PSN Profiles , the completion rate on PS5 is a clean 11%. According to TrueAchievements , it's a slightly higher 11.77% on Xbox Series X/S. How long is GTA 6? We have completion times from four different people to provide an indication (our “slowest” player took 115 hours to see the credits roll). It's worth pointing out that GTA 5 has a higher completion rate (around 30% on PlayStation), but it's thought that is because many get the game for online multiplayer and don't touch the story. GTA 6 just has single-player right now, and the story centred around Jason and Lucia's crime spree is the main draw. With that said, GTA 6 does have an awful lot to distract you from moving on the main story, just as any other Rockstar game would. In fact, many of us were stuck in Chapter 3 for ages, since by that point you have access to pretty much all of the activities dotted around the map. So, keeping that in mind, we can expect GTA 6's completion rate to steadily improve until its own online mode drops. We're not expecting that until at least next summer , so that gives us plenty of time to finally beat the campaign. GTA 6 also isn't out on PC yet, but I wouldn't expect those players to get through the story much either. On PC, you get a big modding scene, so there will be a whole lot of fans who mess around with that instead of focusing on the campaign. We're also seeing players try and speedrun GTA 6 already . Mind you, many of them beat the game properly first before anything else, but it could create a sub-community of fans who are more focused on trying to get the world record for beating individual chapters as fast as possible. We’ve got the Official Grand Theft Auto 6 guide here on IGN, complete with comprehensive walkthroughs for every chapter and mission. No matter where you are in the story, you’ll want to check our guides to Chapter 1 Missables , Chapter 2 Missables , Chapter 3 Missables , and Chapter 4 Missables before moving on. Our guides and interactive map can also help you track down Standout Vehicles and Unique Weapon Variants , plus animals for Fishing and Hunting , collectibles like Discovered Styles , 1010 Murals , WAiNK Locations , and much more.",
+   "image": "https://assets-prd.ignimgs.com/2026/12/21/ultimate-edition-vice-city-style-01-1797875587854.jpg",
+   "ts": 1797883494.1499517,
+   "msg": 2072
   }
  },
- "updated_at": "2026-12-21T19:29:56Z"
+ "updated_at": "2026-12-21T20:10:13Z"
 }
