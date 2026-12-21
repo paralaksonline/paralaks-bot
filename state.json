@@ -1,18 +1,6 @@
 {
  "telegram_offset": 990434173,
  "seen": {
-  "5f624030eabf": 1796644121.7111006,
-  "4afb5e3178e6": 1796644121.7111006,
-  "93522ceaf141": 1796644121.7111006,
-  "b5667163aa2d": 1796644121.7111006,
-  "52689dcfa9fe": 1796644121.7111006,
-  "33c75f154819": 1796644231.6367993,
-  "7be2a8645fed": 1796644233.612915,
-  "26aad57ac5d8": 1796644235.366651,
-  "30bbaf228ea8": 1796644235.366727,
-  "f8379d7aed8f": 1796644237.06131,
-  "cc3ecdbfad2e": 1796644238.7513309,
-  "f7e9c24174d7": 1796644238.7514021,
   "31394bbda4e9": 1796647629.5281901,
   "3da0c4661854": 1796647629.5281901,
   "0167edc18f7b": 1796647638.4108624,
@@ -2324,54 +2312,17 @@
   "081f9305e0c4": 1797852485.8132923,
   "6f6b8268a287": 1797852487.515277,
   "b3f03a5df07b": 1797852489.351871,
-  "bbda07d65406": 1797852489.3519368
+  "bbda07d65406": 1797852489.3519368,
+  "620b15aeba17": 1797854978.3512812,
+  "e288039664f6": 1797854978.3512812,
+  "4fe3af3bd83f": 1797854978.3512812,
+  "445d2e0d69c8": 1797855030.4512107,
+  "4f5bde671dab": 1797855032.1963246,
+  "1a0ba5d0150e": 1797855032.1963844,
+  "d29a43e3feab": 1797855033.893161,
+  "33d2b3805139": 1797855046.2560391
  },
  "sent": [
-  {
-   "id": "33c75f154819",
-   "ts": 1796644232.4128077,
-   "source": "Insider Gaming",
-   "title": "Barca, Galatasaray, and Shopify Rebellion Black Among VCT Kickoff Qualifiers as Nongshim Miss Out",
-   "game": "Valorant",
-   "event": "vct kickoff qualifiers completed",
-   "msg": 1111
-  },
-  {
-   "id": "7be2a8645fed",
-   "ts": 1796644234.1665442,
-   "source": "VGC",
-   "title": "Power Rangers: Battle for the Grid is being delisted at short notice, will go offline later this month",
-   "game": "Power Rangers: Battle for the Grid",
-   "event": "power rangers battle for the grid delisting announcement",
-   "msg": 1112
-  },
-  {
-   "id": "30bbaf228ea8",
-   "ts": 1796644235.8612125,
-   "source": "Eurogamer",
-   "title": "No, the next Mortal Kombat game isn't another reboot, confirms NetherRealm boss Ed Boon",
-   "game": "Mortal Kombat",
-   "event": "next mortal kombat game won't be reboot",
-   "msg": 1113
-  },
-  {
-   "id": "f8379d7aed8f",
-   "ts": 1796644237.551244,
-   "source": "Eurogamer",
-   "title": "Bethesda flies terminally ill Elder Scrolls fan to play in-development version of The Elder Scrolls 6: Sentinel",
-   "game": "The Elder Scrolls VI",
-   "event": "bethesda lets terminally ill fan play elder scrolls 6",
-   "msg": 1114
-  },
-  {
-   "id": "f7e9c24174d7",
-   "ts": 1796644239.2402506,
-   "source": "Eurogamer",
-   "title": "PlayStation 5 console stock is seemingly so low that Sony is currently taking pre-orders on refurbished consoles",
-   "game": "",
-   "event": "ps5 console stock shortage refurbished preorders",
-   "msg": 1115
-  },
   {
    "id": "f3c1acee349b",
    "ts": 1796647638.804254,
@@ -10039,49 +9990,45 @@
    "game": "Wuthering Waves",
    "event": "wuthering waves version 4.0 release date and times",
    "msg": 2042
+  },
+  {
+   "id": "445d2e0d69c8",
+   "ts": 1797855030.9962025,
+   "source": "VGC",
+   "title": "Cliff Bleszinski says the vast majority of devs he knows use AI but it’s ‘a scarlet letter’ so nobody admits it",
+   "game": "",
+   "event": "cliff bleszinski says devs use ai",
+   "msg": 2043
+  },
+  {
+   "id": "1a0ba5d0150e",
+   "ts": 1797855032.6930406,
+   "source": "Eurogamer",
+   "title": "Two of PlayStation's most pre-ordered 2027 games come from Xbox",
+   "game": "",
+   "event": "xbox games fable forza top ps5 preorders",
+   "msg": 2044
+  },
+  {
+   "id": "d29a43e3feab",
+   "ts": 1797855045.0559258,
+   "source": "GamesRadar",
+   "title": "The Witcher 4 uses \"all the lessons learned\" from Cyberpunk 2077, The Witcher 3, and their DLC",
+   "game": "The Witcher 4",
+   "event": "the witcher 4 lessons from cyberpunk 2077",
+   "msg": 2045
+  },
+  {
+   "id": "33d2b3805139",
+   "ts": 1797855046.7530906,
+   "source": "Eurogamer",
+   "title": "New 007 First Light game won't be linked to the new Robert Pattinson Bond films, IOI says",
+   "game": "007 First Light",
+   "event": "007 first light not connected to films",
+   "msg": 2046
   }
  ],
  "pending": {
-  "b621ab9b4621": {
-   "url": "https://www.gamesradar.com/games/quote-of-the-day-from-baldurs-gate-3s-swen-vincke-pure-unedited-live-gameplay-in-which-absoutely-nothing-is-going-to-go-wrong/",
-   "source": "GamesRadar",
-   "title": "Baldur's Gate 3 boss: \"Pure unedited, live gameplay in which absoutely nothing is going to go wrong\"",
-   "summary": "Famous last words",
-   "content": "null This is Quote of the Day, a daily column exclusive to GamesRadar+ members, highlighting the biggest talking points from major industry trends and our extensive magazine archive. Larian is bringing back its radical approach to transparency, with the first community update for Divinity making clear that the studio is getting ready to show off everything, warts and all. At the end of a sprawling epic of a dev update, in which director Swen Vincke and narrative director Adam Smith attempt to escape from the amusingly-named Icelandic town of Baldursgata, Vincke reappears to announce that development on Divinity is going so well that Larian is almost ready to start showing it off. We first saw the team's next RPG at the 2025 iteration of The Game Awards, but as is usually the case with big reveals, that was a cinematic trailer that was far more of a scene-setter than it was a peek at what the game will actually look of play like. But we're set to see much more pretty soon, as Vincke says that Divinity will be at Boston's PAX East in April 2027.\" \"In what has become a tradition, we'll show off what we have on a big screen at PAX East in Boston with a live audience next year,\" Vincke says. \"No trickery, no trailers, no in-game engines rendered blah blah blah. Just pure, \"pure, unedited live gameplay in which absolutely nothing is going to go wrong, and in which we'll let you make the big decisions.\" Vincke's approach here isn't exactly novel - as he says, it's actually something Larian has been doing for some time, and I remember seeing a no-holds barred runthrough of parts of Baldur's Gate 3 ahead of release back in thbe summer of 2023. Fortunately for Vincke, by then the game had been in early access long enough that nothing went all that wrong, but Divinity is presumably in a much, much early state - and that's before you account for the chaos that can result from a dice roll fuelled by a community that will probably be looking to push the limits of what Larian can offer. But what also interests me here is the nod to the fact that this is such an uncommon way to show off a game. It's one thing to let players see behind the curtain, it's another thing to let them make the choices in a live environment. For another game from another studio, we might get to see a highly scripted, polished 'slice' of gameplay where all of the permutations of character decisions and expression have already been decided. By contrast, Larian is preparing to show off a game that's still early in development, in which a whole host of different gameplay outcomes might come true, and any of those might derail the entire 90-minute presentation. But that's sort of the point. This is a studio that deliberately lets people in extremely early, and has, to some extent, trained its players to delight in things going wrong. After all, that's where a lot of the joy of tabletop RPGs comes from - the improvisation when a roll goes wrong and you're forced to think on your feet. I'm sure that at least one or two pretty big things will go wrong when Swen gets up on stage in April, but that'll give a much clearer idea of the game we're looking at than a well-rehearsed demo could ever manage.",
-   "image": "https://cdn.mos.cms.futurecdn.net/tfcYj6Z3XRU2HwtjirG6EZ-1920-80.jpg",
-   "ts": 1797275895.6242228,
-   "msg": 1697
-  },
-  "33d72b22eea1": {
-   "url": "https://www.polygon.com/knights-of-the-old-republic-remake-save-star-wars/",
-   "source": "Polygon",
-   "title": "Star Wars’ Most Exciting Comeback Isn’t Even Canon",
-   "summary": "Lucasfilm Games are taking the 'Star Wars' brand in a new direction with 'Knights of the Old Republic', and that's a good thing.",
-   "content": "The Game Awards gave Star Wars fans a perfect gift: the reveal trailer for the long-awaited remake of BioWare’s 2003 Star Wars role-playing game, Knights of the Old Republic . We never thought we’d see Bastila Shan’s beautiful face rendered in such high fidelity. Carth Onasi was there too.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/kotor-remake-bastila-shan.jpg",
-   "ts": 1797275897.285863,
-   "msg": 1698
-  },
-  "3e20e0534078": {
-   "url": "https://www.pcgamer.com/games/mass-effect/mass-effect-actor-mark-meer-hasnt-finished-the-series-because-he-left-his-saves-at-bioware-i-will-do-a-complete-trilogy-playthrough-when-i-have-300-hours-to-spare/",
-   "source": "PC Gamer",
-   "title": "Mass Effect actor Mark Meer hasn't finished the series because he left his saves at BioWare: 'I will do a complete trilogy playthrough when I have 300 hours to spare'",
-   "summary": "Meer also hasn't experienced the DLC because he 'didn't have those' when he first played the games.",
-   "content": "<p>Rick has been fascinated by PC gaming since he was seven years old, when he used to sneak into his dad's home office for covert sessions of Doom. He grew up on a diet of similarly unsuitable games, with favourites including Quake, Thief, Half-Life and Deus Ex. Between 2013 and 2022, Rick was games editor of Custom PC magazine and associated website <a href=\"http://bit-tech.net/\" target=\"_blank\">bit-tech.net</a>. But he's always kept one foot in freelance games journalism, writing for publications like Edge, Eurogamer, the Guardian and, naturally, PC Gamer. While he'll play anything that can be controlled with a keyboard and mouse, he has a particular passion for first-person shooters and immersive sims.</p> Mark Meer is the voice of Commander Shephard's male variant in the Mass Effect trilogy, but the actor has also played the games himself, having completed multiple runs of Mass Effect 1 and 2. He's never actually finished the trilogy, however, because he left his saves at BioWare's office. Meer revealed this in a recent Reddit AMA (via IGN ), during which he was asked whether he actually plays the games himself or just acts in them To this, Meer responded, \"I did complete Renegade and Paragon playthroughs of 1 and 2, and I played many hours of 3 at BioWare itself, but when I got my free copy, I realised all the save files were there.\" Oops! Meer says he would love to play through the entire trilogy when he has the time. The problem is, of course, that he needs a lot of free time to do that. \"One day, I will do a complete trilogy playthrough when I have 300 hours to spare,\" he said. Alongside Mass Effect 3's ending, Meer also said that he's yet to experience any of Mass Effect's DLC. \"[I] didn't have any of those on my first times through, so I've never had Zaeed or Kasumi as companions.\" This wasn't all that Meer revealed during the AMA. He also said that, while he was cast as Commander Shepard, he initially hoped to play a different character in the series. \"I was working on Mass Effect in the very early days before I was cast as Commander Shepard, first doing a presentation to the devs,\" he explained. \"I also later recorded a demo scene between Shepard and a Salarian bartender. Tbh, I was hoping I'd eventually get to play the Salarian.\" Instead, Meer was asked to formally audition for Shepard, and after several more callbacks, he landed the central role as well as several others. \"As it turned out, I got to be Shepard AND a gaggle of aliens.\" Instead, Meer was asked to formally audition for Shepard, and after several more callbacks, he landed the central role as well as several others. \"As it turned out, I got to be Shepard AND a gaggle of aliens.\" It'll be difficult for Meer to retrieve his Mass Effect saves now, given EA shut down BioWare in October. Yet while the legendary RPG studio is gone, there are numerous BioWare-flavoured RPGs currently in development. These include Exodus and Owlcat's The Expanse: Osiris Reborn , as well as the remake of Star Wars: Knights of the Old Republic , which received its first formal showcase at The Game Awards last week (although the trailer leaked a little early ). 2026 games : All the upcoming games Best PC games : Our all-time favorites Free PC games : Freebie fest Best FPS games : Finest gunplay Best RPGs : Grand adventures Best co-op games : Better together",
-   "image": "https://cdn.mos.cms.futurecdn.net/yYFhk42HeexHNWqBH5hkhQ-1920-80.jpg",
-   "ts": 1797275898.9388404,
-   "msg": 1699
-  },
-  "75cc753bab35": {
-   "url": "https://www.ign.com/articles/death-stranding-2-ps5-deal-december-2026",
-   "source": "IGN",
-   "title": "For Today Only, Death Stranding 2: On the Beach for PS5 Drops to $29.99 at Best Buy",
-   "summary": "Delivery simulator on steroids.",
-   "content": "Heads up: for today only, Best Buy has dropped the price of Death Stranding 2: On the Beach for the PlayStation 5 to just $29.99, a huge 60% price drop from its $70 list price. You'll also have it delivered to you well before Christmas and you'll get free shipping with a (free) My Best Buy membership. IGN's Simon Cardy rated it an \"Amazing\" 9/10 . 60% Off Death Stranding 2: On the Beach for PS5 Death Stranding 2 resumes the story of Sam Porter in his ongoing mission to deliver packages for a greater good while taking care of his newly adopted kid, Lou. At its core, this is a delivery simulator with a healthy dose of MGS. The story is appropriately over-the-top for a Kojima game and is anchored by incredible visuals and an all-star motion-captured cast that includes Norman Reedus, Elle Fanning, Troy Baker, Léa Seydoux, Shioli Kutsuna (Yukio in Deadpool), and even fellow directors such as Guillermo Del Toro and George Miller. Last but certainly not least, the soundtrack in this game featuring Woodkid among others is memorable. For those of you worried about game performance, don't be. During my playtime, it ran smoothly on a standard PS5 console. I played and beat DS2 right after it came out. It might not appeal to everyone, but this was my top #2 game of 2025. From the \"nonsensical\" story to the \"grind\" of delivery packages - I loved every minute of it. How to Follow IGN Deals Recommendations The IGN Deals team has over 30 years of combined experience finding the best discounts and preorders available online. If you want the latest updates from our trusted team, here’s how to follow our coverage: Sign up for our IGN Deals Newsletter Set IGN as a preferred source in Google Shop on our Amazon Storefront Follow us on social media IGN Finds on X IGN Finds on Instagram IGN Finds on Facebook IGN Deals on Tiktok Eric Song is the IGN commerce manager in charge of finding the best gaming and tech deals every day. When Eric isn't hunting for deals for other people at work, he's hunting for deals for himself during his free time.",
-   "image": "https://assets-prd.ignimgs.com/2026/12/14/ds2-1797269836866.jpg",
-   "ts": 1797276028.9476695,
-   "msg": 1700
-  },
   "0555a3cae6db": {
    "url": "https://www.gamesradar.com/games/nintendo-opens-a-new-seal-of-quality-era-as-it-reportedly-threatens-to-ban-devs-clogging-the-switch-eshop-with-slop/",
    "source": "GamesRadar",
@@ -13041,7 +12988,47 @@
    "image": null,
    "ts": 1797852491.8901796,
    "msg": 2042
+  },
+  "445d2e0d69c8": {
+   "url": "https://www.videogameschronicle.com/news/cliff-bleszinski-says-the-vast-majority-of-devs-he-knows-use-ai-but-its-a-scarlet-letter-so-nobody-admits-it/",
+   "source": "VGC",
+   "title": "Cliff Bleszinski says the vast majority of devs he knows use AI but it’s ‘a scarlet letter’ so nobody admits it",
+   "summary": "The Gears of War designer says \"the genie's out of the bottle\"",
+   "content": "The Gears of War designer says \"the genie's out of the bottle\" Source",
+   "image": "https://www.videogameschronicle.com/files/2026/07/cliff-bleszinski-cliffy-b.jpg",
+   "ts": 1797855030.996208,
+   "msg": 2043
+  },
+  "1a0ba5d0150e": {
+   "url": "https://www.eurogamer.net/playstation-ps5-2027-most-pre-ordered-games-xbox",
+   "source": "Eurogamer",
+   "title": "Two of PlayStation's most pre-ordered 2027 games come from Xbox",
+   "summary": "Xbox is bringing two of its biggest releases to PlayStation 5 in 2027, and many owners of Sony's console are clearly eager to buy them. Xbox's Fable, and Forza Horizon 6 , both ranked highly on a list of the most pre-ordered games for 2027 on PS5. Read more",
+   "content": "",
+   "image": "https://assetsio.gnwcdn.com/forza-horizon-6-steam-headline-4.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "ts": 1797855032.6930447,
+   "msg": 2044
+  },
+  "d29a43e3feab": {
+   "url": "https://www.gamesradar.com/games/the-witcher/the-witcher-4-uses-all-the-lessons-learned-from-cyberpunk-2077-the-witcher-3-and-all-their-expansions-cd-projekt-red-lead-says/",
+   "source": "GamesRadar",
+   "title": "The Witcher 4 uses \"all the lessons learned\" from Cyberpunk 2077, The Witcher 3, and their DLC",
+   "summary": "Our return the Continent is a culmination of everything beforehand",
+   "content": "<p>Anthony is an Irish entertainment and games journalist, now based in Glasgow. He previously served as Senior Anime Writer at Dexerto and News Editor at The Digital Fix, on top of providing work for Variety, IGN, Den of Geek, PC Gamer, and many more. Besides Studio Ghibli, horror movies, and The Muppets, he enjoys action-RPGs, heavy metal, and pro-wrestling. He interviewed Animal once, not that he won’t stop going on about it or anything.</p> The devs at CD Projekt Red are knee-deep in The Witcher 4 right now, and the upcoming sequel will combine insight from all their major releases to date. In particular, the new game is drawing on what was learned from Cyberpunk 2077 and The Witcher 3 's latest expansion, Songs of the Past. Sebastian Kalemba, game director on The Witcher 4, talks about the internal influences on the blockbuster release with Game Informer. \"Modernizing The Witcher has the lessons that we took from Cyberpunk [2077],\" he explains . \"It was extremely valuable for all of us to actually pull some elements from accessibility, UX, combat, camera, et cetera in the [Witcher 3] remaster, based on all that we've learned so far.\" he continues. \"So, when you look at The Witcher 4, it's the same thing, but more.\" Whatever else you may think about CD Projekt's games, you can't say they aren't consistently improving and growing. The studio's post-launch support is among the strongest in the industry, putting out large patches well into a game's lifespan. I mean, look at Songs of the Past – a Witcher 3 expansion that's arriving over a decade after the base game came out. That's long-lead storytelling, and it's arriving for a version of the fantasy RPG that's considerably different to the one we first played back in 2015. The neon-soaked gunplay of Night City in Cyberpunk 2077 provides a contrast, since 1.0 had a lot of issues, many of which have gradually been resolved. Learning opportunities of all shapes and sizes that it seems like CD Projekt is making sure to take forward. \"The Witcher 4, we try to pour all the lessons learned since The Witcher 3: Wild Hunt, the expansion packs, Cyberpunk, Phantom Liberty, and then the upcoming Songs of the Past,\" Kalemba finishes. It's only what Lady Gaga deserves, really. You can thank Red Dead Redemption 2 for The Witcher 4's hopefully excellent side content: \"The game motivates me enough to not use any fast travel.\"",
+   "image": "https://cdn.mos.cms.futurecdn.net/QLRwpfkKXBcoJ55z5aEJn8-1920-80.png",
+   "ts": 1797855045.05593,
+   "msg": 2045
+  },
+  "33d2b3805139": {
+   "url": "https://www.eurogamer.net/007-first-light-sequel-not-related-to-robert-pattinson-movies",
+   "source": "Eurogamer",
+   "title": "New 007 First Light game won't be linked to the new Robert Pattinson Bond films, IOI says",
+   "summary": "IO Interactive boss Hakan Abrak has emphasised that the James Bond films and games remain \"completely different things\", as Hollywood actor Robert Pattinson becomes the next cinematic Bond and slides the famous vodka Martini-drenched tuxedo on. Read more",
+   "content": "",
+   "image": "https://assetsio.gnwcdn.com/007-first-light-bond-mountains.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "ts": 1797855046.7530942,
+   "msg": 2046
   }
  },
- "updated_at": "2026-12-21T11:32:08Z"
+ "updated_at": "2026-12-21T12:14:43Z"
 }
