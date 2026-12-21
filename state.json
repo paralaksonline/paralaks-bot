@@ -1,17 +1,6 @@
 {
  "telegram_offset": 990434173,
  "seen": {
-  "31394bbda4e9": 1796647629.5281901,
-  "3da0c4661854": 1796647629.5281901,
-  "0167edc18f7b": 1796647638.4108624,
-  "f3c1acee349b": 1796647638.410893,
-  "3dabb7268f35": 1796647640.0043736,
-  "7eb730d7dd29": 1796647640.0044494,
-  "9eb4db5f0cac": 1796647641.6276476,
-  "5be27a193900": 1796647643.243675,
-  "c1ae65ffefdb": 1796647644.85475,
-  "548a0b441f39": 1796647646.4923973,
-  "6bf69fc5864b": 1796647658.737365,
   "ad2fd679a632": 1796652622.6330419,
   "3ab349f49f79": 1796652743.3647757,
   "c1c0b25b0f6f": 1796652745.0177217,
@@ -2320,63 +2309,18 @@
   "4f5bde671dab": 1797855032.1963246,
   "1a0ba5d0150e": 1797855032.1963844,
   "d29a43e3feab": 1797855033.893161,
-  "33d2b3805139": 1797855046.2560391
+  "33d2b3805139": 1797855046.2560391,
+  "b1e2207f4bbf": 1797858302.7327936,
+  "0e6b3ff53d59": 1797858435.676927,
+  "105070e1e51b": 1797858435.6769662,
+  "d8bce92aff93": 1797858437.4256175,
+  "685a96ecd3f9": 1797858437.4257073,
+  "a6d8ccb83c03": 1797858437.4257176,
+  "1d29e03acc3b": 1797858437.4257216,
+  "df29afdc7739": 1797858437.4257257,
+  "b37a3922f1a7": 1797858439.2215075
  },
  "sent": [
-  {
-   "id": "f3c1acee349b",
-   "ts": 1796647638.804254,
-   "source": "GamesRadar",
-   "title": "Baldur's Gate 3 boss says \"we'll do our utter best\" to make Larian's next RPG Divinity \"something special\"",
-   "game": "Divinity",
-   "event": "larian working on next divinity rpg",
-   "msg": 1116
-  },
-  {
-   "id": "7eb730d7dd29",
-   "ts": 1796647640.4275343,
-   "source": "GamesRadar",
-   "title": "Fortnite lead says AI use is being \"discussed,\" but CEO Tim Sweeney says \"Epic is all in on AI\"",
-   "game": "Fortnite",
-   "event": "epic games discusses ai use in fortnite",
-   "msg": 1117
-  },
-  {
-   "id": "9eb4db5f0cac",
-   "ts": 1796647642.0435627,
-   "source": "GamesRadar",
-   "title": "Saving Mass Effect and Dragon Age is \"very hard,\" BioWare co-founder says",
-   "game": "",
-   "event": "bioware cofounder on saving mass effect dragon age",
-   "msg": 1118
-  },
-  {
-   "id": "5be27a193900",
-   "ts": 1796647643.6546388,
-   "source": "PC Gamer",
-   "title": "WoW: Forever has removed, bugged talents that can be accessed via chat commands, because they're just tucked away 10,000 pixels off-screen",
-   "game": "World of Warcraft",
-   "event": "world of warcraft chat commands unlock removed talents",
-   "msg": 1119
-  },
-  {
-   "id": "c1ae65ffefdb",
-   "ts": 1796647645.2922394,
-   "source": "IGN",
-   "title": "What to Expect from The Game Awards 2026",
-   "game": "",
-   "event": "what to expect from the game awards 2026",
-   "msg": 1120
-  },
-  {
-   "id": "548a0b441f39",
-   "ts": 1796647646.9109921,
-   "source": "VGC",
-   "title": "The modern Doom trilogy’s lore is so complex that many of its developers didn’t even know it, former producer says",
-   "game": "Doom",
-   "event": "doom trilogy lore was too complex for developers",
-   "msg": 1121
-  },
   {
    "id": "3ab349f49f79",
    "ts": 1796652743.8175783,
@@ -10026,29 +9970,27 @@
    "game": "007 First Light",
    "event": "007 first light not connected to films",
    "msg": 2046
+  },
+  {
+   "id": "105070e1e51b",
+   "ts": 1797858436.225475,
+   "source": "IGN",
+   "title": "Tim Sweeney Defends Decision to Ban People From Using Fortnite Content to Train AI Models, Amid 'Hypocrite' Claims",
+   "game": "Fortnite",
+   "event": "tim sweeney defends fortnite ai training ban",
+   "msg": 2047
+  },
+  {
+   "id": "df29afdc7739",
+   "ts": 1797858438.0213478,
+   "source": "Insider Gaming",
+   "title": "Weibo Confirms BABYBAY Signing",
+   "game": "Valorant",
+   "event": "weibo gaming confirms babaybay signing",
+   "msg": 2048
   }
  ],
  "pending": {
-  "0555a3cae6db": {
-   "url": "https://www.gamesradar.com/games/nintendo-opens-a-new-seal-of-quality-era-as-it-reportedly-threatens-to-ban-devs-clogging-the-switch-eshop-with-slop/",
-   "source": "GamesRadar",
-   "title": "Nintendo opens a new Seal of Quality era as it threatens to ban devs clogging Switch eShop with slop",
-   "summary": "Nintendo is facing the same problem it had in the '80s",
-   "content": "null While Steam's proliferation of low-effort game releases is eating up the headlines, it's not the only platform affected by slop. The eShop has similarly been clogged by a flood of terrible games, and it seems Nintendo is finally cracking down. A new report suggests that Nintendo is implementing changes to its developer submission guidelines in order to help players \"discover the quality content that they expect.\" That's according to Simon Carless, founder of analyst group GameDiscoverCo, who posted an image of Nintendo's revised submission criteria on LinkedIn (thanks, GameDeveloper.com ). \"Nintendo is clarifying its stance on impermissible content by establishing the following rules regarding content available on Nintendo eShop,\" the company's message begins. Nintendo's taking action against games that contain \"substantial asset repetition and/or internal inconsistency due to an apparent lack of sufficient review and quality control,\" that \"substantially\" reuse assets from other games, or that use imagery and names that imitate \"another game or existing franchise.\" That's the gist, anyway. The list of criteria is substantially longer than that, but it all comes down to the same thing: making sure there are fewer low-effort games on the Switch and Switch 2 eShop. (Image credit: Nintendo) This is a problem that goes back decades – WiiWare hosted its fair share of genuinely terrible software – but it's only gotten worse as the rise of AI has helped questionable developers pump out copycats of new and upcoming games alongside other low-effort slop. For devs that Nintendo \"determines are in violation of these guidelines,\" the company is threatening to either limit their visibility – excluding content from new releases and discounts tabs, or preventing it from appearing in searches – or simply banning that developer outright. In a sense, we're returning to the era of the Official Nintendo Seal of Quality. Nintendo entered the North American video game market in the wake of a massive industry crash, caused in part by a flood of terrible software for the Atari 2600. Nintendo of America dramatically limited the volume of games third-party publishers could release for NES, and emblazoned each game with the Official Nintendo Seal of Quality. While that seal was intended to indicate to consumers that the games were, y'know, good, there obviously ended up being loads of terrible games on NES – though certainly not as many as there were for the system's Japanese counterpart, where no such publishing restrictions existed. The new guidelines seem to serve a similar purpose. They won't outright block bad games from happening, but they may help stem the flood of awful shovelware. The new guidelines are evidently set to go into effect on January 6, and will apply retroactively to existing games. \"The standards set forth in these guidelines aim to ensure that our customers are better able to discover the quality content that they expect,\" Nintendo says, \"and to prevent any misunderstandings and confusion among customers on Nintendo eShop.\" Valve can't handle all the games coming to Steam, cancels the February Next Fest event to focus on fixing it",
-   "image": "https://cdn.mos.cms.futurecdn.net/eTzbCLChJvNWZv22RuXycf-1920-80.jpg",
-   "ts": 1797276030.6145651,
-   "msg": 1701
-  },
-  "f40a7baa125f": {
-   "url": "https://www.pcgamer.com/games/rpg/saber-interactive-chief-hopes-the-knights-of-the-old-republic-remake-will-be-the-biggest-remake-ever/",
-   "source": "PC Gamer",
-   "title": "Saber Interactive chief hopes the Knights of the Old Republic remake 'will be the biggest remake ever'",
-   "summary": "Aim high, right?",
-   "content": "null After years of silence and stall-outs, the Star Wars: Knights of the Old Republic remake finally made its grand (re) appearance last week at The Game Awards. Technically just ahead of The Game Awards, thanks to an unfortunate leak , but even with the surprise blown it was still nice to see the gang get together on stage for the big official reveal. Anyway, with the \"re-announcement\" taken care of and the game presumably not too far off (although there's still no release date yet), Saber Interactive has apparently decided it's time to crank up the ol' hype machine—and Saber CEO Matthew Karch isn't holding back. \"In 2011, Saber developed Halo: Combat Evolved Anniversary, reinventing the 'remake' genre with technology created by my partner Andrey that Microsoft ultimately patented for running two game engines simultaneously,\" Karch wrote on LinkedIn . \"15 years later we are upping the ante with what we hope will be the biggest remake ever. \"When Saber acquired the rights to do KOTOR, I don't think I entirely understood the extent of the impact that the original game has had on its millions of fans. It has taken multiple acquisitions, team reconfigurations, and years of patience to get to our announcement this past week. Proud of our team for moving heaven and earth to get here. I think this one is going to be big.\" \"Biggest remake ever\" is awfully ambitious, and loosely defined enough that who knows? Maybe the KOTOR remake will achieve that lofty goal in one sense or another. Saber is certainly doing more than just slapping on some new textures and calling it a day: The player-character, who was silent in the original, will be fully voiced in the remake—by Alix Wilton Regan and Ben Starr, no less—and some aspects of the game are being changed: Game director Ivan Zorkić told us that advances in technology will enable \" more dynamic storytelling ,\" for instance, while the D&D ruleset underpinning KOTOR's mechanics has been scrapped . There is an element of risk in that approach: People who like KOTOR tend to like it a lot, and may not take too kindly to the fiddling if Saber misses the mark. But if Saber pulls it off and this thing really hits, maybe Karch will get his wish. Kwizly poll: How many games did you finish this year? Grand Theft Auto 6 GTA 6 guide : One-stop info shop GTA 6 cars : The fastest and flashest GTA 6 unique weapons : The best to grab early Criminal profiles : GTA 6's honor system How to steal cars : All the ways to boost a ride",
-   "image": "https://cdn.mos.cms.futurecdn.net/Z93UNS42UNRNDFyW7T7DAN-1920-80.jpg",
-   "ts": 1797276032.2518792,
-   "msg": 1702
-  },
   "823de0f00e41": {
    "url": "https://www.videogameschronicle.com/features/wuthering-waves-4-0-adds-mechs-underwater-worlds-and-a-year-long-story/",
    "source": "VGC",
@@ -13028,7 +12970,27 @@
    "image": "https://assetsio.gnwcdn.com/007-first-light-bond-mountains.jpg?width=690&quality=85&format=jpg&auto=webp",
    "ts": 1797855046.7530942,
    "msg": 2046
+  },
+  "105070e1e51b": {
+   "url": "https://www.ign.com/articles/tim-sweeney-defends-decision-to-ban-people-from-using-fortnite-content-to-train-ai-models-amid-hypocrite-claims",
+   "source": "IGN",
+   "title": "Tim Sweeney Defends Decision to Ban People From Using Fortnite Content to Train AI Models, Amid 'Hypocrite' Claims",
+   "summary": "Epic Games CEO Tim Sweeney has defended the company's updated Terms of Service to ban people from training AI models on Fortnite, amid a backlash from some who have called the controversial executive a \"hypocrite.\"",
+   "content": "Epic Games CEO Tim Sweeney has defended the company's updated Terms of Service to ban people from training AI models on Fortnite, amid a backlash from some who have called the controversial executive a \"hypocrite.\" Sweeney has been among the headlines in recent months after announcing that Epic Games was \"all in on AI,\" as part of a pivot that has sparked anger from some Fortnite players. The prolific tweeter continues to criticize those who question Epic's decision — and indeed pretty much anyone who criticizes AI at all — and has backed Epic Games COO Daniel Vogel, who recently said AI could make something comparable to GTA 6 in a matter of months . According to Sweeney, there's a difference between training AI on Fortnite, which includes other company's IP, and Epic's own work that it makes publicly available. “You're reading more into this than is there,” he said in reply to a tweet accusing the studio of hypocrisy. “Epic's fine with people training AI on OUR work we make publicly available: engine source, Epic's Fab content, etc. But Fortnite is a mix of Epic's work together with work owned by others including IP from many industries (outfits, emotes, Jam Tracks), code and content by Fortnite creators, etc. “This prohibition is there for them because everyone's work is mashed up together into a single product all operating under Fortnite's terms of service. It's different on the Epic Games Store and Fab where each product has individualized controls over AI training.” Sweeney also defended Vogel's claims about AI and GTA 6, when an X / Twitter user pointed out that Rockstar's game also uses other company's IP such as music, as well as Rockstar's own work, and yet Vogel had said \"GTA is a masterpiece of decomposable features, but none of them are out of reach of AI.\" \"Daniel was suggesting using AI to independently make a game with of scale, scope, and quality of GTA,\" Sweeney said . \"The hobbyists efforts that point AI at GTA and tell it to make changes or port it aren't making original works of authorship that they could release independently.\" He went on to talk about how AI can learn from someone’s work and still produce something independently (but not Fortnite). AI papers call it training, but Epic calls it “learning and inspiration.” Sweeney pointed at the $1.5 billion fine against Anthropic for pirating books, but there was no fine levied at the AI training on those books. \"If you or your AI take someone else's work and just modify it, that's not an original work of authorship and you can only release it if they give you permission,\" Sweeney added. \"Some of the New York times litigation is based on this case, and it's survived judicial scrutiny so far.\" “Our art teams have always been very careful to separate what we look at for inspiration from what we create, and in the AI era that translates to a careful separation of reference material from what we're building,” Sweeney said . “As a business, we want to use AI to make more and better stuff faster so we can bring in more users and make more money. It is much more valuable for companies like us to do that and grow, than to make the same stuff with fewer people and earn more profit from the same revenue. The most valuable companies in the world got there by growth first and foremost.” Sweeney continued to talk about Epic’s layoffs, which he insisted happened because “revenue declined” and the company was “losing a lot of money.” He claimed Epic has never cut jobs to make higher profits, “though that sometimes has happened at other companies.” In October, Epic reportedly delayed its secret Star Wars and Marvel crossover shooter amid its push to an \"AI first\" production model. Details on the yet-to-be-announced Disney video game were shared by Bloomberg , which said the untitled game was slated for release in March, but has since been pushed back to accommodate a new internal release plan that has yet to be shared. Epic developers attached to the project have report",
+   "image": "https://assets-prd.ignimgs.com/2026/12/21/gettyimages-1236597372-1797854557051.jpg",
+   "ts": 1797858436.2254822,
+   "msg": 2047
+  },
+  "df29afdc7739": {
+   "url": "https://insider-gaming.com/weibo-confirms-babybay-signing/",
+   "source": "Insider Gaming",
+   "title": "Weibo Confirms BABYBAY Signing",
+   "summary": "Chinese organization Weibo Gaming has confirmed the signing of Andrej ‘BABYBAY’ Francisty to its Valorant roster. The American joins VCT China for the 2027 season after his stint in G2 saw him return to pro play from a broadcast role in 2024-2025. BABYBAY joins Weibo Gaming amid rumors of internal issues Weibo has announced the […] The post Weibo Confirms BABYBAY Signing appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1797858438.0213547,
+   "msg": 2048
   }
  },
- "updated_at": "2026-12-21T12:14:43Z"
+ "updated_at": "2026-12-21T13:11:14Z"
 }
