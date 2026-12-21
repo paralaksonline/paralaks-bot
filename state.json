@@ -1,18 +1,6 @@
 {
  "telegram_offset": 990434174,
  "seen": {
-  "7bf23d60b555": 1796683913.4972298,
-  "315088fdc06c": 1796683913.4972298,
-  "3163ea9a5609": 1796683913.4972298,
-  "e1a78b25f341": 1796683913.4972298,
-  "8262b678263b": 1796683913.4972298,
-  "5ee60512fbda": 1796683962.5349815,
-  "fb4ee2a72c93": 1796683962.535014,
-  "c22ab043d807": 1796683964.309726,
-  "e6ffb9cd6209": 1796683964.3098586,
-  "2bd0ed02e45c": 1796683964.309873,
-  "cb0b6770fc82": 1796683966.0445988,
-  "6390e45d547c": 1796683966.0446696,
   "b234b9eed4a9": 1796687294.8820693,
   "0255c0896d1d": 1796687551.8832278,
   "6388695f36d9": 1796687553.4827495,
@@ -2326,24 +2314,6 @@
   "2dac3c2258bc": 1797893090.1390884
  },
  "sent": [
-  {
-   "id": "fb4ee2a72c93",
-   "ts": 1796683963.1095898,
-   "source": "GamesRadar",
-   "title": "Bungie chief says \"when Destiny 2 went end of service\" it was a\" life mission to try to restore it\"",
-   "game": "Destiny 2",
-   "event": "bungie discusses destiny 2 restoration efforts",
-   "msg": 1172
-  },
-  {
-   "id": "2bd0ed02e45c",
-   "ts": 1796683964.8444452,
-   "source": "PC Gamer",
-   "title": "The War Thunder forum, home to so many fun, informative leaks of classified military intelligence, is closing at the end of the year",
-   "game": "War Thunder",
-   "event": "war thunder official forums closing end of year",
-   "msg": 1173
-  },
   {
    "id": "0255c0896d1d",
    "ts": 1796687552.2826345,
@@ -12835,5 +12805,5 @@
    "msg": 2075
   }
  },
- "updated_at": "2026-12-21T22:48:44Z"
+ "updated_at": "2026-12-21T23:22:51Z"
 }
