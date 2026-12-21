@@ -1,10 +1,6 @@
 {
  "telegram_offset": 990434173,
  "seen": {
-  "569ebb966814": 1796608673.0129986,
-  "8769c60b9de3": 1796608680.2482738,
-  "fbfd7c1bcd95": 1796608681.804743,
-  "cd5a202ac227": 1796608681.8048174,
   "9995d25105ed": 1796612165.4070792,
   "bf26124ca54f": 1796612165.4071107,
   "e54373b8d5e4": 1796612165.4071174,
@@ -2311,27 +2307,10 @@
   "97105f0b6f3f": 1797804153.4816666,
   "7933e4ec2d96": 1797806953.6430273,
   "ec8e5efc50c4": 1797816585.3229566,
-  "555e732e640c": 1797816585.3229885
+  "555e732e640c": 1797816585.3229885,
+  "dbe399895a9f": 1797820246.610673
  },
  "sent": [
-  {
-   "id": "8769c60b9de3",
-   "ts": 1796608680.604618,
-   "source": "Gematsu",
-   "title": "Fire Emblem: Fortune’s Weave DLC ‘Expansion Pass Wave 2: Godly Aid’ launches December 16",
-   "game": "Fire Emblem: Fortune's Weave",
-   "event": "fire emblem fortunes weave dlc wave 2 release date",
-   "msg": 1101
-  },
-  {
-   "id": "cd5a202ac227",
-   "ts": 1796608682.1395478,
-   "source": "PC Gamer",
-   "title": "Co-op card game Arkham Horror is getting a digital edition that 'fully implements the award-winning tabletop game, card for card and ruling for ruling'",
-   "game": "Arkham Horror",
-   "event": "arkham horror digital edition announced",
-   "msg": 1102
-  },
   {
    "id": "641a57a52abe",
    "ts": 1796615902.8982232,
@@ -13048,5 +13027,5 @@
    "msg": 2034
   }
  },
- "updated_at": "2026-12-21T01:33:39Z"
+ "updated_at": "2026-12-21T02:34:41Z"
 }
