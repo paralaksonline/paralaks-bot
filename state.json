@@ -1,9 +1,6 @@
 {
  "telegram_offset": 990434174,
  "seen": {
-  "3c4eeea20d11": 1796680513.6886692,
-  "473325a7d564": 1796680665.8138762,
-  "d54512ce4494": 1796680667.36834,
   "7bf23d60b555": 1796683913.4972298,
   "315088fdc06c": 1796683913.4972298,
   "3163ea9a5609": 1796683913.4972298,
@@ -2319,18 +2316,14 @@
   "698563b93a8a": 1797885952.9299552,
   "ec1f11f34ffe": 1797888294.6195812,
   "e31433036ca9": 1797888294.619613,
-  "c7bce355f7b1": 1797888294.6196256
+  "c7bce355f7b1": 1797888294.6196256,
+  "c3d387e32cf6": 1797890734.9762933,
+  "62eb985e08dd": 1797890734.9763317,
+  "76c560a1caf5": 1797890736.6780944,
+  "0d82ad392862": 1797890738.211532,
+  "c44b1b66ae58": 1797890739.890517
  },
  "sent": [
-  {
-   "id": "473325a7d564",
-   "ts": 1796680666.1682298,
-   "source": "GamesRadar",
-   "title": "Valve disables Portal 2 co-op matchmaking amid Source engine hacking scare",
-   "game": "Portal 2",
-   "event": "valve disables portal 2 coop matchmaking",
-   "msg": 1171
-  },
   {
    "id": "fb4ee2a72c93",
    "ts": 1796683963.1095898,
@@ -9809,39 +9802,36 @@
    "game": "Grand Theft Auto VI",
    "event": "gta 6 story completion rate stats",
    "msg": 2072
+  },
+  {
+   "id": "62eb985e08dd",
+   "ts": 1797890735.4779704,
+   "source": "Insider Gaming",
+   "title": "Nintendo Holiday Sale Has Tons of Amazing Digital Deals",
+   "game": "",
+   "event": "nintendo holiday sale digital deals announced",
+   "msg": 2073
+  },
+  {
+   "id": "76c560a1caf5",
+   "ts": 1797890737.0114071,
+   "source": "GamesRadar",
+   "title": "Bungie chief teases \"forever home for Guardians beyond Destiny 2,\" reports surprising Marathon boost",
+   "game": "Destiny 2",
+   "event": "bungie head teases future beyond destiny 2 marathon boost",
+   "msg": 2074
+  },
+  {
+   "id": "0d82ad392862",
+   "ts": 1797890738.6904228,
+   "source": "Insider Gaming",
+   "title": "LoL Ranked Rush Explained: Start Date, Iron IV Reset and Timeless Victorious Skins",
+   "game": "League of Legends",
+   "event": "lol ranked rush details and rewards revealed",
+   "msg": 2075
   }
  ],
  "pending": {
-  "8e0668564d44": {
-   "url": "https://www.ign.com/articles/epic-games-coo-says-making-a-game-like-gta-6-is-not-out-of-reach-for-ai",
-   "source": "IGN",
-   "title": "Epic Games COO Says Making a Game Like GTA 6 Is 'Not Out of Reach' for AI",
-   "summary": "Epic Games COO Daniel Vogel believes AI could make something comparable to GTA 6 in a matter of months.",
-   "content": "Epic Games COO Daniel Vogel believes AI could make something comparable to GTA 6 in a matter of months. Over on X, Vogel responded to a tweet from someone contemplating about how GTA 6 took about a decade to make and wondered how quickly AI could do the same job. In Vogel's opinion, it's all within reach for AI, and could be done in a matter of months. \"You’d probably want to start in February or March and then ship a few months later,\" said Vogel. \"Human validation of fun with a game of that size is probably the only thing that will require [a] meaningful number of people.\" In response to an unknown post from a privated user, Vogel added : \"GTA is a masterpiece of decomposable features, but none of them are out of reach of AI. On the current exponential curve, the mechanical aspects of building the game (world scale, content, interactions, systems) will be straightforward and fast in that timeframe. I’m leaving a few months after to hone the fun, and with a large enough fleet of agents and hardware, you should be able to iterate on the whole game holistically and very quickly.\" As you might imagine, this elicited a wide range of responses from both fans and industry insiders. For starters, many were quick to point out that the only reason AI could maybe achieve this would be because it is simply copying GTA 6, rather than simply making something new. Is that as valuable or even interesting if there's nothing pushing it forward? GTA 6 is exciting because of its depth and possibilities; it feels fresh and innovative. But if AI is just stripping it for parts, it may not be as exciting. \"The features aren’t out of the reach of AI,\" responded video game developer David Goldfarb . \"Making them into a coherent masterpiece like GTA 6 is. You should think about how you frame these statements.\" Others noted that GTA 6 pokes fun at AI, even boasting an in-game version of an AI service called \"Slop.AI.\" Rockstar Games has taken a lot of pride in not using generative AI to build GTA 6, with Take-Two Interactive CEO Strauss Zelnick saying earlier this year that he considers it \"laughable\" that anyone thinks they could press a button and pop out something as successful as GTA 6. \"These tools may help you create assets, but that won’t help you create hits,\" he said at the time. \"There are loads of assets out there now. It doesn’t matter if you push a button to create an asset, or it takes you six weeks, at the end of the day, you have an asset. And thousands of mobile games are launched every year, and there are a handful of hits.\" He added: \"The notion that somehow new tools would allow an individual to push a button and generate a hit, market a hit, and bring it to many millions of consumers around the world — it’s a laughable notion,\" Zelnick said. \"It’s just never been the case with entertainment.\" Lucia actress Manni L. Perez also celebrated the human creativity behind GTA 6 during her acceptance speech for best performance at The Game Awards . \"Seeing how great of this cultural phenomenon GTA has become, I truly believe that it's a testament of what happens when actual artists – real people, real creatives – come together and collaborate on something,\" she said. \"Not just systems, not just AI, but people. And Rockstar has 5000-plus employees that I've got to work with – the privilege of working with – and I've seen these people work tirelessly day in and day out to make sure that this game was done. Eight years, so I want to say thank you to them, because watching their love for video games and passion made me come to work every day. So without them, I would not be up here.\" Epic Games has been on an AI arc in recent months and years, prompting no end of fan frustration with the company. CEO Tim Sweeney has been a vocal advocate of AI on social media and has begun implementing it across the studio, with some suspecting it's already being used in Fortnite . The Epic Games Launcher was recently revamped , an effort that was achieved thro",
-   "image": "https://assets-prd.ignimgs.com/2026/11/23/gta-6-secret-blogroll-1795445757736.jpg",
-   "ts": 1797298966.7162645,
-   "msg": 1720
-  },
-  "97faecbd9097": {
-   "url": "https://www.gamesradar.com/games/the-witcher/lady-gagas-witcher-4-character-is-extremely-smart-and-strategic-says-cd-projekt-red-lead-but-she-also-has-this-nature-of-devouring-people-like-pizza/",
-   "source": "GamesRadar",
-   "title": "Lady Gaga's Witcher 4 character is \"extremely smart\" and \"strategic\" but devours \"people like pizza\"",
-   "summary": "And no, she's not a vampire",
-   "content": "null The Witcher 4 made an even bigger splash than was expected during The Game Awards 2026 . It was all but confirmed that the game would make an appearance during the show, but developer CD Projekt Red managed to keep a lid on Lady Gaga's big reveal as a new antagonist Aurelia Vanderhoff, who is fast becoming my new favorite character in the entire series. Talking to Variety , The Witcher 4 game director Sebastian Kalemba confirms Aurelia is a brand new, original character being introduced in the upcoming sequel. Kalemba also reveals some key personality and behavioral traits of Aurelia. \"She's a super unique creature, which is great because it also fits Lady Gaga herself. She's extremely unique,\" Kalemba says. \"And she’s extremely smart, strategic, kind of always at least one step ahead. But at the same time, she has this nature of devouring people like pizza.\" I love a calculated monster. As a massive vampire nerd, my mind naturally drifts to characters like Remmick from Sinners or Brencis from Rebel Wolves' debut RPG, The Blood of Dawnwalker, but CDPR confirms with Variety that Lady Gaga plays a monster not of the vampiric variety. Instead, she's \"a super complex character\" never before seen in any Witcher book, comic, TV episode, or game. \"We created this role honestly to also fit the stakes and the time and place, so it was a very custom-tailored piece of content that is going to be part of the Cintra act,\" says Kalemba. The Star is Born, uh, star, herself, also gave a round of interviews to press recently, and she tells Variety she's a fan of the Witcher games and TV series and that her character is a collaboration between her and CDPR. \"The inception of the character originally came from The Witcher 4 team, but the exploration of the character was something that I was deeply included in and I felt so considered and embraced by them as someone who’s built a lot of female characters in my career,\" Gaga says. \"So it was definitely a collaboration. But again, there’s an entire universe that was there before this moment. So there’s so much that I have to kind of ingest and also be willing to go on the journey that they’re going to take me on. And then I’m there to kind of help them find it, too. You know, what can I bring to set to help them build?\" The Witcher 4 reaches 1 million wishlists in under 24 hours since its Lady Gaga reveal, CD Projekt Red says",
-   "image": "https://cdn.mos.cms.futurecdn.net/pVC8CLGsxtD7u4ZFGLm2Tg-1920-80.jpg",
-   "ts": 1797298968.3398995,
-   "msg": 1721
-  },
-  "fc601b976b3f": {
-   "url": "https://www.gematsu.com/2026/12/snes-nintendo-classics-adds-dragon-view-mr-nutz-and-umihara-kawase",
-   "source": "Gematsu",
-   "title": "SNES – Nintendo Classics adds Dragon View, Mr. Nutz, and Umihara Kawase",
-   "summary": "Dragon View, Mr. Nutz, and Umihara Kawase are now available as part of the Super Nintendo Entertainment …",
-   "content": "Dragon View, Mr. Nutz, and Umihara Kawase are now available as part of the Super Nintendo Entertainment … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Switch-Online-SNES_12-14-26.jpg",
-   "ts": 1797298969.9597757,
-   "msg": 1722
-  },
   "584653e4547d": {
    "url": "https://www.ign.com/articles/call-of-duty-modern-warfare-4-almost-didnt-include-shipment",
    "source": "IGN",
@@ -12811,7 +12801,37 @@
    "image": "https://assets-prd.ignimgs.com/2026/12/21/ultimate-edition-vice-city-style-01-1797875587854.jpg",
    "ts": 1797883494.1499517,
    "msg": 2072
+  },
+  "62eb985e08dd": {
+   "url": "https://insider-gaming.com/nintendo-holiday-sale-2026/",
+   "source": "Insider Gaming",
+   "title": "Nintendo Holiday Sale Has Tons of Amazing Digital Deals",
+   "summary": "Nintendo's Black Friday sales are over, but a new collection of holiday discounts give plenty of ways to spend your Christmas money. The post Nintendo Holiday Sale Has Tons of Amazing Digital Deals appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1797890735.4779737,
+   "msg": 2073
+  },
+  "76c560a1caf5": {
+   "url": "https://www.gamesradar.com/games/destiny/bungie-chief-teases-forever-home-for-guardians-beyond-destiny-2-reports-highest-in-game-satisfaction-ever-for-marathon-after-pve-update/",
+   "source": "GamesRadar",
+   "title": "Bungie chief teases \"forever home for Guardians beyond Destiny 2,\" reports surprising Marathon boost",
+   "summary": "\"Our engagement spike was stronger than what we thought it would be\"",
+   "content": "null An end-of-year notice from Bungie product head and Marathon general manager Josh Deane brings auspicious news for both Destiny 2 and Marathon players, notably reiterating ambitions for a new home for the now-dormant Destiny IP. Marathon, enjoying a renewed wave of interest following a December 8 Symbiosis update which added a PvE mode called Expedition, has received \"our highest in-game satisfaction / fun scores / recommendation intent, that we’ve ever seen (including launch),\" Deane says in a Twitter post . These scores are presumably based off of Bungie surveys and similar data-gathering processes. The player base for Marathon, which had cratered since launch, also bounced back more than expected, it seems. \"Overall, our engagement spike was stronger than what we thought it would be for this time of year and we knew this was always going to take multiple shots on goal to fully Evolve,\" Deane adds, referring to the March 2027 Marathon Evolved update meant to well and truly transform the game. (Image credit: Bungie) Symbiosis' release also saw Marathon go free-to-play for a limited time, so it's no surprise that SteamDB records a jump from just 4,400 to 50,500 concurrent players for the game. It's equally unsurprising that this spike hasn't been sustained, with the game now sitting at a 24-hour concurrent Steam player peak of just under 15,000, but the game's looking a lot healthier than it was a month ago. (For comparison, Marathon's all-time Steam peak was 88,000 players at launch.) The same can't really be said for Destiny 2. Though the Destiny IP still looks to be smoldering despite fears it would be extinguished, Destiny 2 remains inactive, with no new content updates planned. But, Deane says, partly due to player interest – with Destiny 2 still beating Marathon's daily Steam player count – \"next year begins the journey to bring Destiny’s future into reality.\" \"The majority of our resources and focus will be brought to bear on this journey,\" Deane continues. \"Not just un-vaulting content in Destiny 2, a necessary thing to do, but in building the bridges towards our forever home for Guardians beyond Destiny 2 that we believe we all need. \"We look forward to continuing this conversation on every lane we discussed in October with more community summits and in our February update to provide another key update on our path forward.\" Deane said earlier this month that \"when Destiny 2 went end of service, I will say it was a life mission to try to restore it,\" following up on an October tease of \"a new forever Destiny\" and \"Destiny 'Legacy.'\" All of these ideas look to be more dream than project right now, but Bungie's repeatedly stated its intent to continue doing something Destiny-shaped even as Destiny 2 remains in stasis. Months after Destiny 2's final content update, Destiny: Rising is shutting down, and is already impossible for new users to play",
+   "image": "https://cdn.mos.cms.futurecdn.net/NYDrLbwGCaKmtKTvRuwqD-1920-80.jpg",
+   "ts": 1797890737.0114112,
+   "msg": 2074
+  },
+  "0d82ad392862": {
+   "url": "https://insider-gaming.com/lol-ranked-rush-explained-iron-reset-timeless-victorious-skins/",
+   "source": "Insider Gaming",
+   "title": "LoL Ranked Rush Explained: Start Date, Iron IV Reset and Timeless Victorious Skins",
+   "summary": "Riot Games has revealed more details about LoL Ranked Rush, including it's start date, how to get Timless Victorious skins and the Iron reset The post LoL Ranked Rush Explained: Start Date, Iron IV Reset and Timeless Victorious Skins appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1797890738.6904266,
+   "msg": 2075
   }
  },
- "updated_at": "2026-12-21T21:28:49Z"
+ "updated_at": "2026-12-21T22:09:34Z"
 }
