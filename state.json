@@ -1,7 +1,6 @@
 {
- "telegram_offset": 990434173,
+ "telegram_offset": 990434174,
  "seen": {
-  "ad2fd679a632": 1796652622.6330419,
   "3ab349f49f79": 1796652743.3647757,
   "c1c0b25b0f6f": 1796652745.0177217,
   "fc1835c25d3b": 1796652745.0178254,
@@ -12941,16 +12940,6 @@
    "ts": 1797855030.996208,
    "msg": 2043
   },
-  "1a0ba5d0150e": {
-   "url": "https://www.eurogamer.net/playstation-ps5-2027-most-pre-ordered-games-xbox",
-   "source": "Eurogamer",
-   "title": "Two of PlayStation's most pre-ordered 2027 games come from Xbox",
-   "summary": "Xbox is bringing two of its biggest releases to PlayStation 5 in 2027, and many owners of Sony's console are clearly eager to buy them. Xbox's Fable, and Forza Horizon 6 , both ranked highly on a list of the most pre-ordered games for 2027 on PS5. Read more",
-   "content": "",
-   "image": "https://assetsio.gnwcdn.com/forza-horizon-6-steam-headline-4.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "ts": 1797855032.6930447,
-   "msg": 2044
-  },
   "d29a43e3feab": {
    "url": "https://www.gamesradar.com/games/the-witcher/the-witcher-4-uses-all-the-lessons-learned-from-cyberpunk-2077-the-witcher-3-and-all-their-expansions-cd-projekt-red-lead-says/",
    "source": "GamesRadar",
@@ -12992,5 +12981,5 @@
    "msg": 2048
   }
  },
- "updated_at": "2026-12-21T13:11:14Z"
+ "updated_at": "2026-12-21T14:11:13Z"
 }
