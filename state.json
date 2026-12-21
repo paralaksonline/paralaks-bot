@@ -1,9 +1,6 @@
 {
  "telegram_offset": 990434173,
  "seen": {
-  "2f441a719e1c": 1796636593.4359388,
-  "af682dcba312": 1796636593.4359388,
-  "efc341e23c5c": 1796636599.251586,
   "bc1ec9d86f3d": 1796640923.0687416,
   "63d47109a6ff": 1796641218.8541455,
   "d234a68e12b3": 1796641218.8541782,
@@ -2298,18 +2295,11 @@
   "555e732e640c": 1797816585.3229885,
   "dbe399895a9f": 1797820246.610673,
   "b30e116ee7bf": 1797823529.887912,
-  "19646d1ad5a3": 1797826963.179572
+  "19646d1ad5a3": 1797826963.179572,
+  "3595838a05bd": 1797846099.7079647,
+  "47d8ceb1a33b": 1797846335.5249467
  },
  "sent": [
-  {
-   "id": "efc341e23c5c",
-   "ts": 1796636599.7666583,
-   "source": "Eurogamer",
-   "title": "GTA 6 already has snow, modders discover, sparking even more speculation there's a festive holiday event waiting to happen",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 engine snow code discovered",
-   "msg": 1106
-  },
   {
    "id": "e373ece4afee",
    "ts": 1796641222.2728806,
@@ -9986,19 +9976,18 @@
    "game": "The Witcher 4",
    "event": "witcher 4 director details ciri zayin fight",
    "msg": 2034
+  },
+  {
+   "id": "47d8ceb1a33b",
+   "ts": 1797846335.8569448,
+   "source": "Eurogamer",
+   "title": "Judge says consumers aren't owed US tariff refunds, dismissing lawsuit and ruling in Sony's favour",
+   "game": "PlayStation 5",
+   "event": "sony wins us tariff refund consumer lawsuit",
+   "msg": 2035
   }
  ],
  "pending": {
-  "2676a931979c": {
-   "url": "https://www.gamesradar.com/games/jrpg/tales-of-the-abyss-reprise-cuts-the-original-jrpgs-horny-swimsuit-event-but-producer-says-theres-no-specific-reason-for-this-removal/",
-   "source": "GamesRadar",
-   "title": "Tales of the Abyss Reprise cuts swimsuit event, but \"there's no specific reason for this removal\"",
-   "summary": "\"It just doesn't seem to align with how we view things today, compared to 2005\"",
-   "content": "null Tales of the Abyss Reprise makes some controversial changes to the classic PS2 JRPG, including a revamped combat system that deemphasizes the party, along with a \"compressed\" storyline. One specific element that's getting excised entirely is a bathhouse sequence that originally featured some mildly raunchy jokes at the expense of the game's female characters. \"In the original, there was a scene where all the members of the group – men and women alike – went to bathe in an onsen, a hot spring,\" producer Yuki Ishikawa tells French outlet Gamekult , via Automaton (translated by DeepL and verified by a French-speaking member of the GamesRadar+ team). \"That was removed. Scenes like that were common in the Tales of series, not just in Abyss. There's no specific reason for this removal, but really, as you said, it just doesn't seem to align with how we view things today, compared to 2005. So we removed it.\" This spa scene is optional in the original game, and if you've seen any anime from the mid-'00s you can probably guess how it goes. The male characters look forward to seeing their female compatriots in revealing swimwear, the girls make their grand entrance, and we get some low-brow comedy around an accidental groping. You know, anime stuff. Whether or not that scene would be in good taste in 2026, it likely wouldn't fit with Bandai Namco's approach to Tales of the Abyss Reprise anyway, as many other tertiary story sequences have been cut back, too. \"We've actually compressed those elements that weren't central to the battle and action of the storyline,\" Ishikawa told GamesRadar+ in an interview ahead of the game's reveal. \"But for this one, really, we are seeing the world through Luke's perspective, following Luke's life and the timeline to make it a lot more immersing for the players.\" Despite the increased emphasis on the main storyline, Ishikawa was quick to note that \"there are lots of additional sequences to really enhance\" the stories of the party members, as well as plenty of Tales' signature skits. Just don't expect any swimsuit events in particular. The next Tales RPG is \"under development,\" producer says after a 5-year wait since Tales of Arise",
-   "image": "https://cdn.mos.cms.futurecdn.net/92RYoaAN5ckFLc3yNwiiSk-1920-80.jpg",
-   "ts": 1797271208.6727412,
-   "msg": 1689
-  },
   "230d409bc6eb": {
    "url": "https://insider-gaming.com/fnatic-win-valorant-home-ground-2026/",
    "source": "Insider Gaming",
@@ -12988,7 +12977,17 @@
    "image": "https://cdn.mos.cms.futurecdn.net/MyNbd39ZKV5QmnJLteJjwA-1920-80.jpg",
    "ts": 1797806954.28837,
    "msg": 2034
+  },
+  "47d8ceb1a33b": {
+   "url": "https://www.eurogamer.net/sony-playstation-us-tariff-refunds-case-judge-ruling",
+   "source": "Eurogamer",
+   "title": "Judge says consumers aren't owed US tariff refunds, dismissing lawsuit and ruling in Sony's favour",
+   "summary": "Sony has won in the lawsuit brought against it by consumers requesting it pass on tariff refunds it received from the US government. Read more",
+   "content": "",
+   "image": "https://assetsio.gnwcdn.com/ps5-pro_TxPAqxO.png?width=690&quality=85&format=jpg&auto=webp",
+   "ts": 1797846335.856953,
+   "msg": 2035
   }
  },
- "updated_at": "2026-12-21T08:52:55Z"
+ "updated_at": "2026-12-21T09:49:31Z"
 }
