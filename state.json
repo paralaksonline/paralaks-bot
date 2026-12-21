@@ -1,26 +1,6 @@
 {
  "telegram_offset": 990434174,
  "seen": {
-  "63eaf635b0c6": 1796668424.9239132,
-  "62541303263b": 1796668424.9239132,
-  "1609b90b4c4e": 1796668424.9239132,
-  "3b29f2feec09": 1796668424.9239132,
-  "8e974f6daf51": 1796668482.141656,
-  "b85bbad9bf39": 1796668483.8638859,
-  "acb3e9853b5e": 1796668485.5511177,
-  "239df89b32b6": 1796668487.2924812,
-  "b9f9df2d0a2d": 1796668488.9736292,
-  "9d97d2669364": 1796668488.9736972,
-  "814d45d943e0": 1796668490.6755266,
-  "ec290638b445": 1796668492.3922968,
-  "0b506b905688": 1796668582.3381922,
-  "a7d5595bb157": 1796668584.0559187,
-  "37650e9678d9": 1796668584.0559883,
-  "b357b5371c5b": 1796668585.735994,
-  "87a516538dfd": 1796668587.45011,
-  "c28c5032b676": 1796668589.1449125,
-  "d7b7d618a9db": 1796668589.1449735,
-  "0a0e3476e77f": 1796668589.1449826,
   "5b2451808d17": 1796673864.3237023,
   "c312cbc25fba": 1796673864.3237023,
   "e47069be22e8": 1796673864.3237023,
@@ -2326,117 +2306,15 @@
   "2757703e2d78": 1797875916.2028716,
   "05173b119ab6": 1797875916.2028759,
   "fbd68589f537": 1797876004.4507804,
-  "9177e803a1cd": 1797876006.215022
+  "9177e803a1cd": 1797876006.215022,
+  "0436276c097e": 1797877886.6484196,
+  "ee749d5f1826": 1797878011.330076,
+  "d46ff13f6898": 1797878013.0788722,
+  "3dc806f158e2": 1797878013.0789535,
+  "b38d58891ca1": 1797878014.8264992,
+  "30f46dabf90b": 1797878014.8266344
  },
  "sent": [
-  {
-   "id": "8e974f6daf51",
-   "ts": 1796668482.663755,
-   "source": "Gematsu",
-   "title": "Nitro Kid coming to PS5, Xbox Series, and Switch on January 19, 2027",
-   "game": "Nitro Kid",
-   "event": "nitro kid coming to consoles on january 19 2027",
-   "msg": 1146
-  },
-  {
-   "id": "b85bbad9bf39",
-   "ts": 1796668484.3510003,
-   "source": "GamesRadar",
-   "title": "Square Enix's latest Dragon Quest spin-off hits the series' second-highest Steam player peak",
-   "game": "Dragon Quest Monsters: The Withered World",
-   "event": "dragon quest spin off hits second highest steam peak",
-   "msg": 1147
-  },
-  {
-   "id": "acb3e9853b5e",
-   "ts": 1796668486.0923605,
-   "source": "GamesRadar",
-   "title": "Marvel's Iron Man Steam AI disclosure suggests EA doesn't know if or where it used AI",
-   "game": "Marvel's Iron Man",
-   "event": "marvels iron man steam ai disclosure sparks debate",
-   "msg": 1148
-  },
-  {
-   "id": "239df89b32b6",
-   "ts": 1796668487.7735462,
-   "source": "Gematsu",
-   "title": "Valor Mortis ‘New Game+’ update launches December 10",
-   "game": "Valor Mortis",
-   "event": "valor mortis new game plus update launches december 10",
-   "msg": 1149
-  },
-  {
-   "id": "9d97d2669364",
-   "ts": 1796668489.4754014,
-   "source": "Polygon",
-   "title": "Nintendo’s Most Neglected Game of 2026 Just Became a Must-Play",
-   "game": "Pictonico!",
-   "event": "nintendos pictonico gets fresh update",
-   "msg": 1150
-  },
-  {
-   "id": "814d45d943e0",
-   "ts": 1796668491.1921785,
-   "source": "Eurogamer",
-   "title": "No BlizzCon in 2027, Blizzard reveals, presumably because it announced Diablo 5 and StarCraft and everything else this year",
-   "game": "",
-   "event": "blizzard reveals there will be no blizzcon in 2027",
-   "msg": 1151
-  },
-  {
-   "id": "ec290638b445",
-   "ts": 1796668492.8789432,
-   "source": "GamesRadar",
-   "title": "Mass Effect 3 veterans: \"We underestimated how attached people would become to the characters\"",
-   "game": "Mass Effect 3",
-   "event": "mass effect veterans underestimated character attachment",
-   "msg": 1152
-  },
-  {
-   "id": "0b506b905688",
-   "ts": 1796668582.8557851,
-   "source": "GamesRadar",
-   "title": "BlizzCon 2028 dates confirmed as Blizzard sets stage for more Diablo 5 and World of Warcraft news",
-   "game": "",
-   "event": "blizzcon 2028 dates confirmed by blizzard",
-   "msg": 1153
-  },
-  {
-   "id": "37650e9678d9",
-   "ts": 1796668584.535887,
-   "source": "Polygon",
-   "title": "Where to get tree sap in Petit Planet",
-   "game": "Petit Planet",
-   "event": "petit planet tree sap gathering guide",
-   "msg": 1154
-  },
-  {
-   "id": "b357b5371c5b",
-   "ts": 1796668586.2499754,
-   "source": "Gematsu",
-   "title": "Starfinder: Afterlight launches in Early Access on January 21, 2027",
-   "game": "Starfinder: Afterlight",
-   "event": "starfinder afterlight early access release date January 2027",
-   "msg": 1155
-  },
-  {
-   "id": "87a516538dfd",
-   "ts": 1796668587.9447825,
-   "source": "Polygon",
-   "title": "All meditation spot locations in GTA 6",
-   "game": "Grand Theft Auto 6",
-   "event": "gta 6 all meditation spot locations guide",
-   "msg": 1156
-  },
-  {
-   "id": "0a0e3476e77f",
-   "ts": 1796668589.7217464,
-   "source": "Polygon",
-   "title": "Wizard of the Coast Officially Have the Wrong Idea About Baldur's Gate 3, and Here's Why",
-   "game": "Baldur's Gate 3",
-   "event": "wizard of the coast opinion on baldur's gate 3",
-   "msg": 1157
-  },
   {
    "id": "76a92287a016",
    "ts": 1796673905.2950938,
@@ -9960,29 +9838,27 @@
    "game": "",
    "event": "portal designer kim swift founds larkspur interactive",
    "msg": 2068
+  },
+  {
+   "id": "ee749d5f1826",
+   "ts": 1797878011.878767,
+   "source": "IGN",
+   "title": "Doom Devs Did Indeed Briefly Explore a Perfect Dark Game Idea",
+   "game": "",
+   "event": "id software briefly explored perfect dark game idea",
+   "msg": 2069
+  },
+  {
+   "id": "3dc806f158e2",
+   "ts": 1797878013.626396,
+   "source": "Gematsu",
+   "title": "Mortal Shell II sales top one million",
+   "game": "Mortal Shell II",
+   "event": "mortal shell ii sales top one million units",
+   "msg": 2070
   }
  ],
  "pending": {
-  "7ea5f0d1826b": {
-   "url": "https://insider-gaming.com/vejrgang-escapes-fc-pro-open-despite-points-deduction/",
-   "source": "Insider Gaming",
-   "title": "Vejrgang Escapes FC Pro Open Group Stage Despite Points Deduction",
-   "summary": "After losing his 15 points for winning all five of his opening round matches, Vejrgang then won his remaining five in EA FC 27's FC Pro Open The post Vejrgang Escapes FC Pro Open Group Stage Despite Points Deduction appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1797289164.030584,
-   "msg": 1716
-  },
-  "23561f996918": {
-   "url": "https://www.ign.com/articles/injustice-3-where-to-buy",
-   "source": "IGN",
-   "title": "Injustice 3: Here’s What Comes in Each Edition",
-   "summary": "",
-   "content": "Injustice 3 is set to release for PS5, Switch 2, Xbox Series X|S, and PC on April 27 for the standard edition, or April 22 if you order one of the more expensive editions . This is the latest installment of NetherRealm Studios’ fighting game series starring DC characters, and it’s available to preorder now ( see it at Amazon ) . It comes in several editions, and you get a couple of in-game bonuses if you preorder. Let’s take a look at what comes in each edition and where it’s available. Injustice 3 - Standard Edition Physical Copy - $69.99 Amazon - PS5 | Switch 2 | Xbox Best Buy - PS5 | Switch 2 | Xbox GameStop - PS5 | Switch 2 | Xbox Digital Copy - $69.99 PS5 | Switch 2 | Xbox | Steam (PC) The standard edition arrives on April 27 and includes the main game, as well as the preorder bonuses detailed below. Note: the Switch 2 physical edition is a Game-Key Card . Injustice 3: Premium Edition Physical Copy - $109.99 Amazon - PS5 | Switch 2 | Xbox Best Buy - PS5 | Switch 2 | Xbox GameStop - PS5 | Switch 2 | Xbox Digital Copy - $109.99 PS5 | Switch 2 | Xbox | Steam (PC) The premium edition is out April 22, five days before the standard edition. It includes the game, plus the following extras: 5-day early access to full game Hal Jordan Premiere Skin for Green Lantern Fighter Pack 7 DLC Characters (available post-launch) 1,000 Source Crystals (in-game currency) 1 Week Advance Access to DLC Characters Injustice 3: Collector’s Edition Best Buy ($299.99) : PS5 | Switch 2 GameStop ($299.99) : PS5 | Switch 2 The collector’s edition of the game comes with the game, plus the following extras: Batman and Superman sculpture Steelbook case Gift Box 3 concept art prints Collectible cards with exclusive bonus cards Batman skin inspired by Batman: Arkham Knight Premium Edition content 5-day early access to full game Hal Jordan Premiere Skin for Green Lantern Fighter Pack 7 DLC Characters (available post-launch) 1,000 Source Crystals (in-game currency) 1 Week Advance Access to DLC Characters Preorder Bonus Preorder any version of the game, and you’ll receive the following: Access to the pre-order beta Harley Quinn Playable Character (available at global launch) What Is Injustice 3? Announced at The Game Awards 2026 , Injustice 3 is the latest installment of the fighting game series starring DC characters. It’s made by NetherRealm Studios, the same developer behind the Mortal Kombat games. This game picks up after the events of Injustice 2 , which saw the city of Metropolis get destroyed and Lois Lane die. Superman is not doing well as a result of these events and has taken over the world, ruling with an iron fist to keep the peace. Batman is having none of that, so he leads a team of resistance fighters against Superman’s absolute power. Other characters shown in the trailer include Batwoman, Beast Boy, Green Lantern, John Constantine, and more . More Preorder Guides",
-   "image": "https://assets-prd.ignimgs.com/2026/12/14/untitled-design-2-1797279590185.png",
-   "ts": 1797292942.8496544,
-   "msg": 1717
-  },
   "3eab09e22bd7": {
    "url": "https://www.ign.com/articles/infinity-ward-co-studio-head-jack-ohara-talks-call-of-duty-live-service-remasters-and-much-more",
    "source": "IGN",
@@ -12962,7 +12838,27 @@
    "image": "https://cdn.mos.cms.futurecdn.net/sBhdWNwskSVNzixNEqXPJP-1920-80.jpg",
    "ts": 1797876006.7690213,
    "msg": 2068
+  },
+  "ee749d5f1826": {
+   "url": "https://www.ign.com/articles/doom-devs-did-indeed-briefly-explore-a-perfect-dark-game-idea",
+   "source": "IGN",
+   "title": "Doom Devs Did Indeed Briefly Explore a Perfect Dark Game Idea",
+   "summary": "Doom developer and legendary first-person shooter studio id Software has now shipped three fan-loved and critically acclaimed Doom games over the past decade, from Doom in 2016 to Doom Eternal in 2020 to Doom: The Dark Ages in 2025. Recently, the studio confirmed that in the wake of shipping the new Slaughter Mode as part of the Revelations expansion for The Dark Ages, it has started work on something new. I had the chance to talk to id studio head Marty Stratton and Doom game director Hugo Martin about where the studio is heading. I asked them about rumors of id working on something completely new back when the developer was hit with layoffs earlier this year as part of new Xbox CEO Asha Sharma's \"reset\" that affected people across every Xbox division and developer, particularly in light ",
+   "content": "Doom developer and legendary first-person shooter studio id Software has now shipped three fan-loved and critically acclaimed Doom games over the past decade, from Doom in 2016 to Doom Eternal in 2020 to Doom: The Dark Ages in 2025 . Recently, the studio confirmed that in the wake of shipping the new Slaughter Mode as part of the Revelations expansion for The Dark Ages, it has started work on something new . I had the chance to talk to id studio head Marty Stratton and Doom game director Hugo Martin about where the studio is heading. I asked them about rumors of id working on something completely new back when the developer was hit with layoffs earlier this year as part of new Xbox CEO Asha Sharma's \"reset\" that affected people across every Xbox division and developer, particularly in light of Bethesda CEO Jill Braff's message to her teams that they must focus on their strongest franchises. Stratton confirmed one of those rumors before responding to my question about whether or not id would ever consider working on another big Bethesda franchise – I hypothetically floated a Fallout first-person shooter – versus one of their own (i.e. Doom or Quake). \"Could that happen?\" he began. \"There were rumors out there that we were working on some Perfect Dark stuff. There was some exploration happening. We were having some concept artists do [something]. Hugo's had an idea around that for a long time. We didn't do anything from a gameplay perspective. It was literally just some concept exploration that got out there as far as what we were doing. We do that kind of stuff all the time. We test ideas and stuff like that. I think anybody in the [Xbox] organization is open to any idea, [but] that's not what we're doing. So to the extent that I don't want to create the possibility that id is working on a Fallout first-person shooter, blah, blah, blah, whatever, we're not. But that's not because anybody at a higher level says, ‘This is what you're doing’ or ‘There's none of this.’ Everybody's open to any conversation or any good idea.\" Perfect Dark, of course, had a troubled development in the hands of startup Xbox studio The Initiative, who brought in veteran developer Crystal Dynamics (Tomb Raider) to assist, but the project was ultimately canceled and The Initiative was shut down . As for id's next game while on the subject of them hypothetically working on another IP within the Xbox portfolio, I told Stratton and Martin about a column I wrote prior to Halo being handed to Activision (and more specfiically, as we'd later come to learn, a veteran team at startup studio Methodical Games ) in which I suggested id would be a great choice to take on Master Chief's mantle. \"It might've had more gore in it,\" Martin answered jokingly.",
+   "image": "https://assets-prd.ignimgs.com/2025/03/26/doomthedarkages-interview-blogroll-1742952635312.jpg",
+   "ts": 1797878011.8787725,
+   "msg": 2069
+  },
+  "3dc806f158e2": {
+   "url": "https://www.gematsu.com/2026/12/mortal-shell-ii-sales-top-one-million",
+   "source": "Gematsu",
+   "title": "Mortal Shell II sales top one million",
+   "summary": "Total sales for Soulslike action RPG sequel Mortal Shell II have surpassed one million units, …",
+   "content": "Total sales for Soulslike action RPG sequel Mortal Shell II have surpassed one million units… Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Mortal-Shell-2-Sales_12-21-26.jpg",
+   "ts": 1797878013.6264,
+   "msg": 2070
   }
  },
- "updated_at": "2026-12-21T18:04:21Z"
+ "updated_at": "2026-12-21T18:37:30Z"
 }
