@@ -1,14 +1,6 @@
 {
  "telegram_offset": 990434173,
  "seen": {
-  "bc1ec9d86f3d": 1796640923.0687416,
-  "63d47109a6ff": 1796641218.8541455,
-  "d234a68e12b3": 1796641218.8541782,
-  "e373ece4afee": 1796641218.8547018,
-  "01558a3f1449": 1796641223.4729807,
-  "7cf00475128c": 1796641223.4730546,
-  "4b95dbcb56df": 1796641225.2615733,
-  "368acd1ccc2d": 1796641226.9370902,
   "5f624030eabf": 1796644121.7111006,
   "4afb5e3178e6": 1796644121.7111006,
   "93522ceaf141": 1796644121.7111006,
@@ -2303,45 +2295,38 @@
   "be1db7479fc8": 1797849568.7257802,
   "b3e8a9f8af53": 1797849570.5704918,
   "4fab4209a8b1": 1797849572.3240488,
-  "80e21b7c088a": 1797849574.172081
+  "80e21b7c088a": 1797849574.172081,
+  "a85af648ca8f": 1797852310.5619783,
+  "4a0fecf6e528": 1797852310.5619783,
+  "47e63ee9d66c": 1797852310.5619783,
+  "2bc8a5cfee84": 1797852310.5619783,
+  "3817ad278cc1": 1797852310.5619783,
+  "fd80e4271ed6": 1797852310.5619783,
+  "d74405f74dd6": 1797852310.5619783,
+  "a554108157c8": 1797852310.5619783,
+  "8c66417dd94b": 1797852310.5619783,
+  "9e9a2947ff50": 1797852310.5619783,
+  "12e99a6c8c7b": 1797852310.5619783,
+  "c9d8ea9a72a0": 1797852310.5619783,
+  "40cbe636bf40": 1797852310.5619783,
+  "4e88e8370a78": 1797852436.8913403,
+  "cff2bd3107bd": 1797852436.8913717,
+  "3a5bffe436b0": 1797852436.8913803,
+  "37105ae80ced": 1797852436.8913865,
+  "27e0f2df7ab2": 1797852436.891392,
+  "bef20d7f735b": 1797852436.8913968,
+  "772bcaf5daa9": 1797852436.8914022,
+  "5ba3f0d711e6": 1797852436.891407,
+  "16b6f2c26dc2": 1797852483.973436,
+  "b09998eab7ed": 1797852483.9734695,
+  "3bd79ee98162": 1797852483.9734776,
+  "0f588facb353": 1797852485.8132286,
+  "081f9305e0c4": 1797852485.8132923,
+  "6f6b8268a287": 1797852487.515277,
+  "b3f03a5df07b": 1797852489.351871,
+  "bbda07d65406": 1797852489.3519368
  },
  "sent": [
-  {
-   "id": "e373ece4afee",
-   "ts": 1796641222.2728806,
-   "source": "Insider Gaming",
-   "title": "CDL 2027’s Kick-off Tournament Bracket is Locked In, But The Challengers Teams Aren’t",
-   "game": "Call of Duty",
-   "event": "cdl 2027 kick off tournament bracket locked in",
-   "msg": 1107
-  },
-  {
-   "id": "7cf00475128c",
-   "ts": 1796641224.0614421,
-   "source": "Insider Gaming",
-   "title": "T1 Make Overwatch History with World Finals Victory",
-   "game": "Overwatch",
-   "event": "t1 win overwatch champions series 2026 world finals",
-   "msg": 1108
-  },
-  {
-   "id": "4b95dbcb56df",
-   "ts": 1796641225.7369847,
-   "source": "VGC",
-   "title": "Star Wars Galactic Racer gets free Speed Legends update adding new racers, scenarios and private lobbies",
-   "game": "Star Wars Galactic Racer",
-   "event": "star wars galactic racer free speed legends update",
-   "msg": 1109
-  },
-  {
-   "id": "368acd1ccc2d",
-   "ts": 1796641227.5046062,
-   "source": "Insider Gaming",
-   "title": "Marvel Rivals Season 11.5 Release Date, Start Times & New Hero",
-   "game": "Marvel Rivals",
-   "event": "marvel rivals season 11 5 release date and hero",
-   "msg": 1110
-  },
   {
    "id": "33c75f154819",
    "ts": 1796644232.4128077,
@@ -10018,49 +10003,45 @@
    "game": "Destiny: Rising",
    "event": "destiny rising mobile game shutting down in two months",
    "msg": 2038
+  },
+  {
+   "id": "3bd79ee98162",
+   "ts": 1797852484.6131155,
+   "source": "IGN",
+   "title": "Star Wars: Knights of the Old Republic Remake Will Make Changes Based On the Expanded Lore, Including KOTOR 2",
+   "game": "Star Wars: Knights of the Old Republic Remake",
+   "event": "star wars kotor remake changes based on expanded lore",
+   "msg": 2039
+  },
+  {
+   "id": "081f9305e0c4",
+   "ts": 1797852486.3151705,
+   "source": "Polygon",
+   "title": "Classic Peter Griffin Finally Comes to Fortnite",
+   "game": "Fortnite",
+   "event": "classic peter griffin skin comes to fortnite",
+   "msg": 2040
+  },
+  {
+   "id": "6f6b8268a287",
+   "ts": 1797852488.1517568,
+   "source": "Insider Gaming",
+   "title": "100 Thieves Win the Sen City Classic 2026",
+   "game": "Valorant",
+   "event": "100 thieves win sen city classic 2026 valorant",
+   "msg": 2041
+  },
+  {
+   "id": "bbda07d65406",
+   "ts": 1797852491.8901765,
+   "source": "Insider Gaming",
+   "title": "When Does Wuthering Waves 4.0 Come Out? Release Date & Times, Explained",
+   "game": "Wuthering Waves",
+   "event": "wuthering waves version 4.0 release date and times",
+   "msg": 2042
   }
  ],
  "pending": {
-  "d8f12fffc467": {
-   "url": "https://www.gamesradar.com/games/action/hollow-knight-silksong-patched-immediately-after-sea-of-sorrow-dlc-release-making-the-screaming-quieter-and-the-fishing-easier/",
-   "source": "GamesRadar",
-   "title": "Silksong patched after Sea of Sorrow DLC to make the screaming quieter and the fishing easier",
-   "summary": "Team Cherry is sorting out all the loud noises",
-   "content": "<p>Anthony is an Irish entertainment and games journalist, now based in Glasgow. He previously served as Senior Anime Writer at Dexerto and News Editor at The Digital Fix, on top of providing work for Variety, IGN, Den of Geek, PC Gamer, and many more. Besides Studio Ghibli, horror movies, and The Muppets, he enjoys action-RPGs, heavy metal, and pro-wrestling. He interviewed Animal once, not that he won’t stop going on about it or anything.</p> Last week was a good one for fans of Hollow Knight: Silksong , because we finally got the highly-anticipated DLC, Sea of Sorrow. Now that players have gotten to spend a little of time in the expansion, Team Cherry's issued an update to fix a few things, including how loud the Abyss is, just in case it was becoming distracting. No, seriously. \"Reduced volume of Abyss screams while in Undersea areas,\" read the patch notes . I mean, the screaming is bad enough in real life without needing more of it in a video game, am I right? Or is that just me? Anyway. Those sound effects could definitely be cacophonous. I considered the discomfort more of a feature than a bug, but I can easily imagine them being overwhelming for others, and such a change will almost certainly make playing through Undersea more pleasant, given how much movement back-and-forth the game requires generally. The DLC brings fishing to your quest across Pharloom, and there are a few quality-of-life improvements to that whole endeavour. The likelihood of catching certain fish will now reset properly if you quit the game and go back to the main menu. Obviously you weren't wrong if your fishing odds seemed to be gradually out of whack the more you did it, regardless of how often you left the game. On top of this, you now have a greater chance of getting a different reelbug to your previous catch on any given throw with your rod. The balance on these things is always tricky, and since it's a new mechanic, I wouldn't be surprised if Team Cherry winds up altering these odds again in a future update. Silksong hasn't been substantially patched in months, and it's not a coincidence one arrived now. That said, this is a fairly well-rounded set of tweaks, and the team does tend to zero in on what needs fixing quite quickly. Regardless, be sure to report anything out of the ordinary that you encounter, even if it's just some wailing that feels louder than it should. Hollow Knight: Silksong player counts explode on Steam to celebrate the launch of Sea of Sorrow DLC",
-   "image": "https://cdn.mos.cms.futurecdn.net/5G2jJbkbM58xVXDkeebGp6-1920-80.jpg",
-   "ts": 1797271345.2050822,
-   "msg": 1693
-  },
-  "2933a15f61df": {
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-boss-says-its-harder-to-know-where-to-stop-with-complexity-in-games-as-new-consoles-like-ps6-and-xbox-helix-loom/",
-   "source": "GamesRadar",
-   "title": "GTA 6 boss says it's \"harder to know where to stop\" with complexity in games thanks to new consoles",
-   "summary": "Rob Nelson says \"you have to figure out where you draw that line\" when it comes to that sophistication",
-   "content": "<p>I'm GamesRadar+'s Deputy News Editor, working alongside the rest of the news team to deliver cool gaming stories that we love. After spending more hours than I can count filling The University of Sheffield's student newspaper with Pokemon and indie game content, and picking up a degree in Journalism Studies, I started my career at GAMINGbible where I worked as a journalist for over a year and a half. I then became TechRadar Gaming's news writer, where I sourced stories and wrote about all sorts of intriguing topics. In my spare time, you're sure to find me on my Nintendo Switch or PS5 playing through story-driven RPGs like Xenoblade Chronicles and Persona 5 Royal, nuzlocking old Pokemon games, or going for a Victory Royale in Fortnite.</p> GTA 6 is arguably the most technically impressive game of all time with its attention to detail and complex systems, and Rockstar North co-studio head Rob Nelson admits that \"it becomes harder to know where to stop\" as consoles become more powerful and keep raising the bar. This is something that Rockstar has experienced from GTA 5 to Red Dead Redemption 2, and then, of course, GTA 6 itself. Speaking to GamesRadar+ in a recent interview, Nelson explains: \"As resolution has increased generation after generation of console, it becomes harder to know where to stop in terms of complexity or simplicity.\" Given that it's been 13 years between this and the last GTA entry… yeah, that thought process tracks. Nelson acknowledges that GTA 5 \"was pushing the PS3-era of consoles to the limit,\" and by the time Rockstar had finished with its PC version and getting GTA Online up and running properly, the team \"had been staring at the limitations\" of the game's systems for some time. Going into Red Dead Redemption 2, the team \"knew how to take advantage of that increase in memory\" provided by the PS4, allowing for \"more sophistication and complexity into the ambient world,\" especially with NPCs. That also wove together with the honor and law systems and the idea of giving players more choices over their actions. Rockstar wanted to \"make these systems more believable, more sophisticated, so that you could play with the world and watch things unfold\" – a lot of which came from what made sense in terms of things the devs felt players should be able to do. (Image credit: Rockstar Games) These were things that were considered all the way up to starting properly on GTA 6 – which Nelson notes came as Rockstar was finishing up Red Dead 2, though most devs remained focused on the cowboy adventure at that point. The devs were already aware of many of the improvements they wanted to make to the various systems that'd come into play in Leonida, and while all of this is \"building on this foundational knowledge,\" that doesn't mean it's an easy process. \"At this resolution, you expect a certain level of fidelity and sophistication, and you have to figure out where you draw that line,\" Nelson says. It's interesting that, while GTA 5 launched on PS3 and Xbox 360 barely two months before the next generation of consoles were released, GTA 6 has also landed towards what we can assume is near the end of the PS5 and Xbox Series X|S generation. Those current-gen consoles are now over six years old, after all, and Sony and Microsoft are talking more and more about what comes next with the eventual PS6 and Xbox Project Helix . I wonder if Nelson had this in mind as he acknowledges both the difficulty in knowing when to stop and, indeed, stopping. As GTA 6's lengthy development proves, Rockstar could probably keep tinkering at something endlessly if it really wanted to – but if it applied that mindset, we'd never get any new games from the studio at all. While you're here, be sure to read through our GTA 6 review and check out our GTA 6 guides .",
-   "image": "https://cdn.mos.cms.futurecdn.net/SP7nn8rYzBL4MseZshjQfX-1920-80.jpg",
-   "ts": 1797271346.8687742,
-   "msg": 1694
-  },
-  "5fe67294c04f": {
-   "url": "https://www.pcgamer.com/games/fps/foundational-boomer-shooter-dusk-is-about-to-get-a-co-op-mode-after-almost-10-years/",
-   "source": "PC Gamer",
-   "title": "Foundational boomer shooter Dusk is about to get a co-op mode after almost 10 years",
-   "summary": "Grab a bud and draw some blood as the retro FPS phenom expands its multiplayer options.",
-   "content": "<p><br></p> There are tons of retro FPS these days (or \"boomer shooters\" if you're a silly goose), but few come so close to the quality of their inspirations as Dusk, New Blood's 2018 shooter that helped kickstart the retro FPS craze. On the multiplayer front, these sorts of games are mostly known for deathmatch, which Dusk did have via the Duskworld arena mode. But if you're the non-competitive sort and wanted to rope some friends in for co-op or enjoy offline comp stomp, you were out of luck—until now. Er, until \"SOON™.\" If you've been following the game, you might recall that this stuff was teased quite a long time ago, which the announcement blog on Steam cheekily acknowledges. \"It's been eight years. We can imagine that for some of you, seeing this post pop up on your feed must feel like a fever dream,\" it reads. \"'Did they finally do it?! Is it finally happening? Am I gonna reinstall DUSK... again?!' You bet your ass.\" The blog shows off support for co-op in the campaign mode, with your friend taking the form of a dubious player model which, well, looks like the sort of guy who'd be strafe-jumping through a corn field with a mortar. It also shows a multiplayer lobby full of bots, all of whom are equipped with Big John 's player model. There's also a brief teaser demonstrating some new weapons lifted from the game's coterie of enemies: chainsaws, skull missiles, that sort of thing. It's shaping up to be a big wave of new goodies for the shooter, which I would not have guessed before writing this article is nearly 10 years old. It may not be a big Hollywood blockbuster like one of creator David Szymanski's other games, but hey, it's aging gracefully nonetheless. 2026 games : All the upcoming games Best PC games : Our all-time favorites Free PC games : Freebie fest Best FPS games : Finest gunplay Best RPGs : Grand adventures Best co-op games : Better together",
-   "image": "https://cdn.mos.cms.futurecdn.net/ercGzGYVkTfjehgYt5ZRPT-1920-80.jpg",
-   "ts": 1797275892.3140101,
-   "msg": 1695
-  },
-  "0aa115e9e3c0": {
-   "url": "https://www.ign.com/articles/armored-core-elden-ring-bandai-namco-ceo-interview",
-   "source": "IGN",
-   "title": "Bandai Namco CEO Reveals Exclusive Details on Armored Core Crossplay, Tales of the Abyss Remake, Elden Ring Movie, and More",
-   "summary": "Bandai Namco CEO Nao Udagawa breaks down Armored Core: Prisoner's Vigil crossplay, the Tales of the Abyss remake, the Elden Ring movie, Pac-Man and more.",
-   "content": "At The Game Awards last week, Bandai Namco showed up big with not one, but two major game reveals: Armored Core: Prisoner’s Vigil, a new mainline entry to the nearly 30-year-old battle game franchise, and Tales of the Abyss Reprise, the studio’s first-ever true remake. Ahead of the reveals, I sat down with Bandai Namco Entertainment CEO Nao Udagawa to break down the details about the new games and tease what’s to come for the studio with Elden Ring, Dragon Ball, Pac-Man, and more. Why now is the right time for crossplay in Armored Core More than three years after the release of Armored Core VI, Bandai Namco is prepping its next entry in the franchise with Armored Core: Prisoner’s Vigil , which is being developed by its longtime partner FromSoftware. In the game, “players assemble and customize their own unique mech from a vast selection of parts and pilot it through high-intensity missions. The game supports a vast array of new playstyles and expanded customization options that give players more freedom in battle.” New to the franchise is a “ Remote Wingman System, ” where players can team up to tackle missions together. The inclusion of Armored Core’s first-ever crossplay system is something Udagawa says is important for the future of the series. “ We are also very thankful that FromSoftware has decided to support the crossplay function for the first time in one of their titles, and they started with Armored Core,” Udagawa says. “We added crossplay in order to enrich the single player experience. We wanted to add the co-op mechanics for the single player mode. The previous installment, Armored Core VI, was the first one in 10 years and has surpassed four million units in sales. So having that in the background, we wanted more players and fans to play the game. So in order to do that, we added more features. We tried to enhance the experience and improve the overall enjoyment that people can have with the game.” In addition to crossplay, Udagawa says players can expect numerous new features in the game. “ What we know so far is that there will be more parts for the Armored Core,” Udagawa says. “So there'll be a richer variety in terms of Armored Core builds. So what we hope to see is the players make their own mech and enjoy a wide range of customization that will be available.” Developing Bandai Namco’s first true remake In addition to Armored Core, Bandai Namco announced Tales of the Abyss Reprise , a “ modern reimagining of one of the most iconic entries in the Tales of series, featuring action-packed real-time battles, rebuilt visuals, and a rich, moving narrative.” It’s the studio’s first ground-up remake, and Udagawa revealed player feedback was a big reason why it’s being made. “Why Tales of the Abyss specifically? Honestly, it's because it had a huge fan support and also because the original members who made the original game were present in the studio, so it was easier to make,” Udagawa says. “Tales of Abyss is a game that has garnered a lot of fan support throughout the years. It’s known for its very deep story and we were always interested in having that experience told with modern technology, modern graphics. In order to do so, we stayed faithful to the core concept of the game, but we designed some aspects to best deliver the modern rendition of the [game].” Udagawa says that, despite sky-high player expectations for a remake of the beloved game, the studio is optimistic about bringing the game to new fans on modern consoles. “ We want the original fans to also enjoy the experience, but we are more excited for the fact that we will be able to deliver this experience in the modern console or the modern gaming environment. So we are more excited to see how fans will react towards, the modern rendition of this title.” Why non-gamers will enjoy the Elden Ring movie Perhaps Bandai Namco’s biggest non-game project is the upcoming Elden Ring movie , which is being directed by Civil War’s Alex Garland and is hitting theat",
-   "image": "https://assets-prd.ignimgs.com/2026/12/11/bandainamco-blogroll-1797033138348.jpg",
-   "ts": 1797275893.982738,
-   "msg": 1696
-  },
   "b621ab9b4621": {
    "url": "https://www.gamesradar.com/games/quote-of-the-day-from-baldurs-gate-3s-swen-vincke-pure-unedited-live-gameplay-in-which-absoutely-nothing-is-going-to-go-wrong/",
    "source": "GamesRadar",
@@ -13020,7 +13001,47 @@
    "image": null,
    "ts": 1797849572.9719872,
    "msg": 2038
+  },
+  "3bd79ee98162": {
+   "url": "https://www.ign.com/articles/kotor-remake-writing-changes-kotor-2-books",
+   "source": "IGN",
+   "title": "Star Wars: Knights of the Old Republic Remake Will Make Changes Based On the Expanded Lore, Including KOTOR 2",
+   "summary": "Saber has been upfront about how KOTOR Remake will make changes from the original. Now, the directors explain what influenced these changes.",
+   "content": "We already know that Star Wars: Knights of the Old Republic Remake isn't afraid to make changes to the original game. Speaking to IGN as the game was re-revealed at The Game Awards , co-director Ivan Zorkić said that changes were made to add more \"detail\" to certain plot points and to better serve some plot twists in the story. Now, in a new interview with PC Gamer , we know what Saber Interactive will draw upon when it makes these changes. Here, both of the game's directors explained that changes to the writing will be based on all of the additional material that was released after KOTOR's launch in 2003, including the 2004 sequel, KOTOR 2. \"We're looking at everything that was expanded around the original,\" co-director Uroš Banješević said. \"We're looking at KOTOR 2 and discussing what the intention was with KOTOR 2. What they changed and why they changed it, and was it the progress that we actually want to apply to our version as well?\" We don't get any specifics here, but Banješević said we can expect the \"smaller stuff\" from KOTOR 2 to be reflected in the remake. So what does this mean, exactly? Well, after KOTOR was a huge success, its setting and characters became a fan-favourite part of Star Wars lore. That meant that much of what we got in the original game was expanded upon in a sequel and tie-in novels, adding more context to the characters and explaining why they did what they did. For instance, the books and KOTOR 2 give us a better idea of why Revan and Malak took the fight to the Jedi after the Mandalorian Wars, and that might now be something that's touched upon in the remake. It will also be interesting to see if KOTOR Remake sets up some of KOTOR 2's themes and characters. For example, KOTOR 2's player character, the Exile, is actually connected to KOTOR's player character. On top of that, we meet Revan's mentor in KOTOR 2. This obviously could not be reflected in the original, but now we could see a few nods to this, potentially setting us up for a hypothetical KOTOR 2 Remake. In any case, we're in for a bit of a wait to find out for good. The KOTOR Remake doesn't currently have a release date, with Saber stating that the leaked 2027 window is inaccurate .",
+   "image": "https://assets-prd.ignimgs.com/2026/12/13/kotor-2-1797139975596.jpg",
+   "ts": 1797852484.6131206,
+   "msg": 2039
+  },
+  "081f9305e0c4": {
+   "url": "https://www.polygon.com/fortnite-family-guy-classic-peter-griffin-skin/",
+   "source": "Polygon",
+   "title": "Classic Peter Griffin Finally Comes to Fortnite",
+   "summary": "A new batch of Family Guy skins is now available in Fortnite, and it includes the classic version of Peter Griffin.",
+   "content": "Back in Chapter 1, there were only a handful of character models in Fortnite , so there wasn't much to work with. As time went on and collaboration opportunities appeared, Epic Games had to create more models. The only complication that kept coming up was accommodating characters whose proportions didn't fit the standard character model.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/25125223/924733706.jpg",
+   "ts": 1797852486.315174,
+   "msg": 2040
+  },
+  "6f6b8268a287": {
+   "url": "https://insider-gaming.com/100-thieves-win-the-sen-city-classic-2026/",
+   "source": "Insider Gaming",
+   "title": "100 Thieves Win the Sen City Classic 2026",
+   "summary": "100 Thieves defeated Fnatic 2-0 to win the Valorant offseason tournament, the Sen City Classic 2026, without dropping a single map. The post 100 Thieves Win the Sen City Classic 2026 appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1797852488.15176,
+   "msg": 2041
+  },
+  "bbda07d65406": {
+   "url": "https://insider-gaming.com/wuthering-waves-4-update-release-date-time/",
+   "source": "Insider Gaming",
+   "title": "When Does Wuthering Waves 4.0 Come Out? Release Date & Times, Explained",
+   "summary": "Wuthering Waves 4.0 is almost here, but when does it release, and what time can you start downloading and experiencing it? The post When Does Wuthering Waves 4.0 Come Out? Release Date & Times, Explained appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1797852491.8901796,
+   "msg": 2042
   }
  },
- "updated_at": "2026-12-21T10:43:28Z"
+ "updated_at": "2026-12-21T11:32:08Z"
 }
