@@ -1,10 +1,6 @@
 {
  "telegram_offset": 990434174,
  "seen": {
-  "152791a234f7": 1796661150.9570172,
-  "5e73c4fb67ae": 1796661150.9570172,
-  "e80fd9878230": 1796661150.9570172,
-  "e94127bdc649": 1796661150.9570172,
   "0b18ab03514c": 1796661209.4104383,
   "80d147aabad4": 1796661209.4104693,
   "7065aaf0e333": 1796661211.5240092,
@@ -2311,7 +2307,19 @@
   "8ae13ffa9218": 1797867526.3552608,
   "d8ff7fc3611d": 1797867527.9077942,
   "301a80b7355a": 1797867550.9615393,
-  "f2e49496aadf": 1797867553.672845
+  "f2e49496aadf": 1797867553.672845,
+  "59e24a4e7bef": 1797870337.5216005,
+  "05cb2fa47a75": 1797870337.5216005,
+  "287e4f3b6674": 1797870369.1110775,
+  "de506fa80180": 1797870369.111108,
+  "cbcb1c3371a3": 1797870369.1111212,
+  "5b8a0402c54b": 1797870369.11117,
+  "388b5127b4fa": 1797870369.111179,
+  "4c5f484f9a7d": 1797870369.1111863,
+  "6fbf79268a4a": 1797870370.8886228,
+  "b6cf437b5de2": 1797870370.8886838,
+  "1bbae03a04c8": 1797870529.233866,
+  "4739df6f70fd": 1797870531.1718676
  },
  "sent": [
   {
@@ -9927,39 +9935,36 @@
    "game": "Hollow Knight: Silksong",
    "event": "hollow knight silksong patch nerfs act 3 boss",
    "msg": 2058
+  },
+  {
+   "id": "4c5f484f9a7d",
+   "ts": 1797870369.6885014,
+   "source": "Polygon",
+   "title": "Mass Effect: Universe Gameplay Footage Leaks Online",
+   "game": "Mass Effect: Universe",
+   "event": "mass effect universe gameplay footage leaked online",
+   "msg": 2059
+  },
+  {
+   "id": "b6cf437b5de2",
+   "ts": 1797870371.4300783,
+   "source": "Gematsu",
+   "title": "God Save Birmingham to be published by Devolver Digital",
+   "game": "God Save Birmingham",
+   "event": "god save birmingham to be published by devolver digital",
+   "msg": 2060
+  },
+  {
+   "id": "1bbae03a04c8",
+   "ts": 1797870529.9717512,
+   "source": "Insider Gaming",
+   "title": "GTA 6 Actor Addresses Potential ‘Ernesto and Raymond’ DLC",
+   "game": "Grand Theft Auto VI",
+   "event": "gta 6 actor addresses potential dlc",
+   "msg": 2061
   }
  ],
  "pending": {
-  "5be72a882254": {
-   "url": "https://www.polygon.com/gta-6-mandy-lexie-shoaibi-interview/",
-   "source": "Polygon",
-   "title": "GTA 6’s Mandy on Becoming the Internet’s Favorite Ex-Girlfriend: ‘I Can Relate’",
-   "summary": "Lexie Shoaibi sat down with Polygon at The Game Awards to chat about Mandy, overnight viral fame, and being part of the year's most talked-about game",
-   "content": "Grand Theft Auto 6 set the world on fire when it launched on Nov. 19 and sold an estimated 60 million copies in three weeks, according to Alinea Analytics . One of the breakout stars of the game's early hours was Mandy , Jason's seductive (and more than a little terrifying) neighbor in Key Lento. She calls Jason over to take a look at her clogged sink, then gives him an eyeful of all he's missing out on before tossing him out to the curb.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta-6-mandy.avif",
-   "ts": 1797281037.1869156,
-   "msg": 1706
-  },
-  "e2a544ba5865": {
-   "url": "https://www.gamesradar.com/games/platformer/spyro-a-realm-beyond-was-made-completely-without-ai-were-a-bunch-of-craftspeople/",
-   "source": "GamesRadar",
-   "title": "Spyro A Realm Beyond was made completely without AI: \"We're a bunch of craftspeople\"",
-   "summary": "Toys for Bob, not Toys for Claude",
-   "content": "null Are your ears ready for some music? Is your soul ready to be cleansed of the cynicism that's built up in your spiritual arteries over decades of bureaucratic rot? Are you ready to believe again? OK, I might be promising too much, but I do have some very refreshing news from the developer behind a longtime, beloved, and family friendly gaming franchise: the next entry in the Spyro series, the first in almost 20 years, is being made entirely without generative AI. Talking to Kotaku , associate creative director Lou Studdert confirms Toys for Bob isn't using and hasn't used AI in any capacity on Spyro: A Realm Beyond. \"We are hand-whittled,\" he says. \"[We're] a bunch of craftspeople who really love Spyro and have been thinking about making this game for a long time,\" adds art director Josh Nadelberg. I was obviously being hyperbolic before, but this is a genuinely encouraging thing to hear in 2026 as AI races toward ubiquity in the gaming industry, and especially as someone who's been playing Spyro games since my early childhood. To see that jolly little purple dragon emerge from such a long slumber completely uncorrupted by the technology that's threatening to upend entire industries is just plain delightful. Now, whether or not Spyro: A Realm Beyond will stick the landing after such a long wait is another question entirely, but at least we know it won't have any AI in it. A Realm Beyond is Spyro's first foray into open-world territory, thrusting Spyro into a strange realm away from his friends and family, poor li'l guy. Worse yet, getting in the way of his return to the Dragon Realms is the return of a malevolent army called the Scabs (gross) who are terrorizing the citizens of these unfamiliar lands. Gameplay-wise, one of the big highlights seems to be a series-first, full-blown, stamina-based flight system that'll give you more aerial freedom than ever before (even more so than the Dawn of the Dragon games). We'll have to wait and see how it all comes together, but I'm definitely more excited for Spyro's return than I was before writing this story. Spyro: A Realm Beyond gets April release date as Toys for Bob promises a huge open-world adventure",
-   "image": "https://cdn.mos.cms.futurecdn.net/t38kF9uYT54gvccsC9TvKL-1920-80.jpg",
-   "ts": 1797281038.966822,
-   "msg": 1707
-  },
-  "8de3aac356c9": {
-   "url": "https://www.pcgamer.com/games/the-witcher/lady-gaga-answers-our-witcher-4-questions-we-really-love-the-players/",
-   "source": "PC Gamer",
-   "title": "Lady Gaga answers our Witcher 4 questions: 'We really love the players'",
-   "summary": "Gamers: The original Little Monsters.",
-   "content": "<p><br></p> At The Game Awards 2026, PC Gamer's Tim Clark sat down with Lady Gaga herself to discuss her role in The Witcher 4. Gaga plays the role of the mysterious and dangerous Aurelia Vanderoff, a Nilfgaardian noblewoman and governor of Cintra, the occupied homeland of Witcher 4 protagonist Ciri⁠. Like The Witcher 4's other revealed setting of Kovir, Cintra is a story-critical locale we've never visited in the games. \"I had worked in performance capture before, but this was totally different because it's a game. And it was also this game,\" Gaga said of the process. \"There is so much history in every little detail, and that was so fun for me to be a part of, making sure that I did it right. We were finding something new but⁠—I don't want to give anything away⁠—I'll just say this: These creators, and so do I, we really love the players. So everything was really, I think, crafted for them.\" Gaga described herself as \"really an instrument for the creators,\" explaining that she tried to approach this character with as few preconceived notions as possible. At the same time, she feels that her prior acting work⁠—and the experience she gained from it⁠—is inescapable when working on a new project. \"I think every character I've ever played makes its way into all the future work,\" Gaga explained. \"Because it's experience. Not in a literal way. Not specifics or storyline or personality. It's more like a woman's experience. So how could I bring the whole woman in me to this role? But this was very different than these characters, even just in the exploration. It was really wild.\" And Gaga is no stranger to The Witcher as well: \"I have played the game, and I have seen the show as well,\" she revealed to Tim. I take \" the game\" to only mean one thing: The Witcher 3⁠. Much love to the first two Witchers (especially number one), but CDPR's 2015 masterpiece really is the reason for the season. Already knowing what CDPR was capable of, Gaga said she was \"really excited to get the call\" and work on The Witcher 4. That excitement was mutual: Witcher 4 narrative director Philipp Weber told PCG US editor-in-chief Tyler Wilde that Gaga's involvement has been kept a secret from much of the studio , and that they've been thrilled to work with the pop star. You can watch Tim's full interview with Lady Gaga over on YouTube . The Witcher 4 : What we know about Ciri's story Witcher 3 mods : Good hunting The Witcher books : Where to start Witcher 3 console commands : Cheat death",
-   "image": "https://cdn.mos.cms.futurecdn.net/stLMLhJVkSe8nvCxD24qrA-1920-80.jpg",
-   "ts": 1797281091.1704028,
-   "msg": 1708
-  },
   "9879d08037a7": {
    "url": "https://www.ign.com/articles/star-wars-kotor-remake-directors-confirm-no-ai-is-being-used-in-the-games-development-even-for-coding",
    "source": "IGN",
@@ -12929,7 +12934,37 @@
    "image": "https://cdn.mos.cms.futurecdn.net/5G2jJbkbM58xVXDkeebGp6-1920-80.jpg",
    "ts": 1797867552.4727435,
    "msg": 2058
+  },
+  "4c5f484f9a7d": {
+   "url": "https://www.polygon.com/mass-effect-universe-early-gameplay-footage-leaks/",
+   "source": "Polygon",
+   "title": "Mass Effect: Universe Gameplay Footage Leaks Online",
+   "summary": "A developer who worked on Mass Effect: Universe posted early footage of the game’s combat.",
+   "content": "EA closed BioWare exactly two months ago, and fans remain justifiably incensed. The studio was working on Mass Effect: Universe , the next entry in this beloved sci-fi series. Shortly after the cancellation, an internal trailer leaked online , offering the first real look at what the game was going for while making series fans even more bitter about what could have been. It seems that yet another bit of insider footage has found its way online.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/me-universe-liara-16-9.jpg",
+   "ts": 1797870369.6885056,
+   "msg": 2059
+  },
+  "b6cf437b5de2": {
+   "url": "https://www.gematsu.com/2026/12/god-save-birmingham-to-be-published-by-devolver-digital",
+   "source": "Gematsu",
+   "title": "God Save Birmingham to be published by Devolver Digital",
+   "summary": "Medieval Birmingham-set physics-driven zombie survival simulator God Save Birmingham, formerly published by Kakao Games, will …",
+   "content": "Medieval Birmingham-set physics-driven zombie survival simulator God Save Birmingham, formerly published by Kakao Games, will … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/God-Save-Birmingham-Devolver_12-21-26.jpg",
+   "ts": 1797870371.4300823,
+   "msg": 2060
+  },
+  "1bbae03a04c8": {
+   "url": "https://insider-gaming.com/gta-6-dlc-ernesto-raymond-interview-actor/",
+   "source": "Insider Gaming",
+   "title": "GTA 6 Actor Addresses Potential ‘Ernesto and Raymond’ DLC",
+   "summary": "In a new interview, the actor behind GTA 6's 'Ernesto' has addressed a question about a potential DLC exploring his character. The post GTA 6 Actor Addresses Potential ‘Ernesto and Raymond’ DLC appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1797870529.9717562,
+   "msg": 2061
   }
  },
- "updated_at": "2026-12-21T15:43:08Z"
+ "updated_at": "2026-12-21T16:32:46Z"
 }
