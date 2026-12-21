@@ -1,15 +1,6 @@
 {
  "telegram_offset": 990434174,
  "seen": {
-  "3ab349f49f79": 1796652743.3647757,
-  "c1c0b25b0f6f": 1796652745.0177217,
-  "fc1835c25d3b": 1796652745.0178254,
-  "177786570cb8": 1796652746.5509493,
-  "83a2405f69ed": 1796652748.1177356,
-  "47d9f029e3fc": 1796652748.1177993,
-  "939c472e9561": 1796652748.1178155,
-  "ee0c3f0e1360": 1796652750.3576899,
-  "da63ea61bddd": 1796652874.9250205,
   "c25ccfdfa7db": 1796657154.7093933,
   "7889f583b9ae": 1796657154.7093933,
   "67fed9fde227": 1796657154.7093933,
@@ -2317,54 +2308,10 @@
   "a6d8ccb83c03": 1797858437.4257176,
   "1d29e03acc3b": 1797858437.4257216,
   "df29afdc7739": 1797858437.4257257,
-  "b37a3922f1a7": 1797858439.2215075
+  "b37a3922f1a7": 1797858439.2215075,
+  "7ea8ae431213": 1797864907.0909543
  },
  "sent": [
-  {
-   "id": "3ab349f49f79",
-   "ts": 1796652743.8175783,
-   "source": "Gematsu",
-   "title": "Inazuma Eleven: Victory Road ‘Content-Packed Demo’ launches December 14",
-   "game": "Inazuma Eleven: Victory Road",
-   "event": "inazuma eleven victory road demo release date",
-   "msg": 1122
-  },
-  {
-   "id": "fc1835c25d3b",
-   "ts": 1796652745.3508396,
-   "source": "Gematsu",
-   "title": "Duskfade free DLC ‘Coliseum’ now available for PC, coming soon for consoles",
-   "game": "Duskfade",
-   "event": "duskfade free dlc coliseum now available",
-   "msg": 1123
-  },
-  {
-   "id": "177786570cb8",
-   "ts": 1796652746.917644,
-   "source": "GamesRadar",
-   "title": "Persona 1 and 2 remakes would be difficult but still possible, Atlus lead says",
-   "game": "Persona",
-   "event": "persona 1 and 2 remakes difficult but possible",
-   "msg": 1124
-  },
-  {
-   "id": "939c472e9561",
-   "ts": 1796652749.1575596,
-   "source": "Insider Gaming",
-   "title": "PUBG Mobile Global Championship & PGC 2026 Grand Finals Team Lists Set",
-   "game": "PUBG",
-   "event": "pubg mobile global championship and pgc grand finals",
-   "msg": 1125
-  },
-  {
-   "id": "da63ea61bddd",
-   "ts": 1796652876.2104144,
-   "source": "Insider Gaming",
-   "title": "Insider Gaming Makes Strategic Investment in DayOne",
-   "game": "",
-   "event": "insider gaming makes strategic investment in dayone",
-   "msg": 1126
-  },
   {
    "id": "23ceafc4f367",
    "ts": 1796657191.1316168,
@@ -12981,5 +12928,5 @@
    "msg": 2048
   }
  },
- "updated_at": "2026-12-21T14:11:13Z"
+ "updated_at": "2026-12-21T15:01:08Z"
 }
