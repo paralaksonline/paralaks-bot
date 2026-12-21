@@ -1,15 +1,6 @@
 {
  "telegram_offset": 990434174,
  "seen": {
-  "c25ccfdfa7db": 1796657154.7093933,
-  "7889f583b9ae": 1796657154.7093933,
-  "67fed9fde227": 1796657154.7093933,
-  "23ceafc4f367": 1796657190.7323184,
-  "b9c3db31c262": 1796657192.331776,
-  "9338ef447794": 1796657193.976786,
-  "019fba21d46b": 1796657195.5257337,
-  "455739a147f1": 1796657197.0554245,
-  "cb0b77fea20d": 1796657197.0554972,
   "152791a234f7": 1796661150.9570172,
   "5e73c4fb67ae": 1796661150.9570172,
   "e80fd9878230": 1796661150.9570172,
@@ -2309,54 +2300,20 @@
   "1d29e03acc3b": 1797858437.4257216,
   "df29afdc7739": 1797858437.4257257,
   "b37a3922f1a7": 1797858439.2215075,
-  "7ea8ae431213": 1797864907.0909543
+  "7ea8ae431213": 1797864907.0909543,
+  "18774c6cea3a": 1797867500.9710379,
+  "606cb0151d15": 1797867519.849699,
+  "a30db55527a3": 1797867519.8497343,
+  "739f0e15d423": 1797867519.849742,
+  "2ed07792ce4b": 1797867524.7911994,
+  "9e9c0cae0643": 1797867524.7912712,
+  "b7784f405241": 1797867524.7912822,
+  "8ae13ffa9218": 1797867526.3552608,
+  "d8ff7fc3611d": 1797867527.9077942,
+  "301a80b7355a": 1797867550.9615393,
+  "f2e49496aadf": 1797867553.672845
  },
  "sent": [
-  {
-   "id": "23ceafc4f367",
-   "ts": 1796657191.1316168,
-   "source": "GamesRadar",
-   "title": "Warhammer 40K: Dawn of War 4 sets a Steam record for the strategy game series",
-   "game": "Warhammer 40K: Dawn of War 4",
-   "event": "warhammer 40k dawn of war 4 sets steam record",
-   "msg": 1127
-  },
-  {
-   "id": "b9c3db31c262",
-   "ts": 1796657192.7766697,
-   "source": "GamesRadar",
-   "title": "Rockstar boss says GTA 6 NPCs are so angry because they're a \"funny version of the world that we all live in today\"",
-   "game": "Grand Theft Auto VI",
-   "event": "rockstar boss discusses gta 6 npcs",
-   "msg": 1128
-  },
-  {
-   "id": "9338ef447794",
-   "ts": 1796657194.3255537,
-   "source": "Polygon",
-   "title": "WoW: Forever’s First Big Balancing Pass Hugely Nerfs One Class and Buffs Another",
-   "game": "World of Warcraft: Forever",
-   "event": "wow forever first big balancing pass",
-   "msg": 1129
-  },
-  {
-   "id": "019fba21d46b",
-   "ts": 1796657195.8552914,
-   "source": "GamesRadar",
-   "title": "Rockstar revealed GTA 6's big early game plot twist months ago, but almost nobody noticed",
-   "game": "Grand Theft Auto VI",
-   "event": "rockstar revealed gta 6 early plot twist",
-   "msg": 1130
-  },
-  {
-   "id": "cb0b77fea20d",
-   "ts": 1796657197.3957512,
-   "source": "Polygon",
-   "title": "Persona 1 and 2 Remakes Are Officially on the Table, Atlus Says",
-   "game": "Persona",
-   "event": "persona 1 and 2 remakes considered by atlus",
-   "msg": 1131
-  },
   {
    "id": "80d147aabad4",
    "ts": 1796661210.3239205,
@@ -9934,39 +9891,45 @@
    "game": "Valorant",
    "event": "weibo gaming confirms babaybay signing",
    "msg": 2048
+  },
+  {
+   "id": "739f0e15d423",
+   "ts": 1797867523.5910711,
+   "source": "VGC",
+   "title": "This is why Grand Theft Auto 6 is VGC’s Game of the Year 2026",
+   "game": "Grand Theft Auto VI",
+   "event": "grand theft auto 6 vgc game of the year",
+   "msg": 2055
+  },
+  {
+   "id": "b7784f405241",
+   "ts": 1797867525.1551507,
+   "source": "Eurogamer",
+   "title": "Capcom wants more Onimusha, and if it does do a sequel to Way of the Sword, hopes it won't take another six years to make",
+   "game": "Onimusha",
+   "event": "capcom wants more onimusha games",
+   "msg": 2056
+  },
+  {
+   "id": "8ae13ffa9218",
+   "ts": 1797867526.7076914,
+   "source": "PC Gamer",
+   "title": "BioShock creator says that Grand Theft Auto 6 'clearly knocked it out the park' after this generation 'has struggled to feel next-gen'",
+   "game": "Grand Theft Auto VI",
+   "event": "ken levine praises grand theft auto 6",
+   "msg": 2057
+  },
+  {
+   "id": "301a80b7355a",
+   "ts": 1797867552.4727397,
+   "source": "GamesRadar",
+   "title": "Silksong patch finally nerfs one of Act 3's hardest bosses and makes a much-needed change to crests",
+   "game": "Hollow Knight: Silksong",
+   "event": "hollow knight silksong patch nerfs act 3 boss",
+   "msg": 2058
   }
  ],
  "pending": {
-  "823de0f00e41": {
-   "url": "https://www.videogameschronicle.com/features/wuthering-waves-4-0-adds-mechs-underwater-worlds-and-a-year-long-story/",
-   "source": "VGC",
-   "title": "Wuthering Waves 4.0 adds mechs, underwater worlds and a year-long story",
-   "summary": "As the hugely popular RPG clears 120m players, we take a look at its next big expansion",
-   "content": "As the hugely popular RPG clears 120m players, we take a look at its next big expansion… Source",
-   "image": "https://www.videogameschronicle.com/files/2026/12/Screenshot-2026-12-14-183513.jpg",
-   "ts": 1797276033.8917768,
-   "msg": 1703
-  },
-  "d18cb022fa73": {
-   "url": "https://www.polygon.com/silksongs-sea-of-sorrow-dlc-impressions/",
-   "source": "Polygon",
-   "title": "Silksong: Sea of Sorrows Misses What Made Hollow Knight: Silksong So Great",
-   "summary": "Silksong Sea of Sorrow relies on overly familiar enemy patterns and platforming challenges",
-   "content": "Hollow Knight: Silksong 's Sea of Sorrow expansion has immaculate vibes. The seas outside Pharloom's main cave system might be full of death and misery, but they're gorgeous. Composer Christopher Larkin's score is as enchanting as ever, even if it doesn't quite match the complexity and variation of the main game's score. These impressions smoothed over Sea of Sorrow 's weak points for the first hour or so and made it feel like Silksong . But it isn't. Sea of Sorrow is lacking Silksong 's sharp and focused design and carefully engineered challenges, and I found myself plagued by tedium more often than not.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/12/hollow-knight-silksong-sea-sorrow.png",
-   "ts": 1797276035.5282457,
-   "msg": 1704
-  },
-  "73913f1ab7be": {
-   "url": "https://www.ign.com/articles/blizzard-delays-wow-midnight-season-3-promises-slower-updates-in-the-future",
-   "source": "IGN",
-   "title": "Blizzard Delays WoW Midnight Season 3, Promises Slower Updates in the Future",
-   "summary": "While World of Warcraft Forever is still riding high after a record-breaking launch, the modern version of WoW has been struggling due to buggy and repetitive content. Now, Blizzard is delaying its next major patch to hopefully give it some more time in the oven.",
-   "content": "While World of Warcraft Forever is still riding high after a record-breaking launch , the modern version of WoW has been struggling due to buggy and repetitive content. Now, Blizzard is delaying its next major patch to hopefully give it some more time in the oven. World of Warcraft executive producer Ion Hazzikostas posted an update announcing the delay of 12.2 Eclipse, the next update coming to WoW: Midnight. Initially, 12.2 was going to come out sometime at the end of January, but now it will be likely be launching on February 16 – though he's leaving the team a little bit of wiggle room. While this usually wouldn't seem like good news, it signals a shift in Blizzard's design philosophy that players have been asking for. The patch that just came out, 12.1.7, brought the temporary Talebound roguelite mode , and subsequently broke a lot of players' UI thanks to a bug that slipped through. Blizzard has since fixed the problem , but World of Warcraft's rapid update cadence has become notorious for also introducing bugs to the game. Before Dragonflight , WoW would typically have long content droughts at the end of each expansion, where players would sometimes have to go up to a year without any new updates. For instance, in Cataclysm , we were stuck raiding Dragon Soul for about 10 months. Then, in Warlords of Draenor , the gap between Hellfire Citadel coming out and the Legion expansion was more than a year. Ever since Dragonflight, that kind of content drought has disappeared as Blizzard took on a roughly eight week update cadence. And while that was awesome for all of Dragonflight and for most of The War Within, players have really started to notice the cracks during Midnight. It seems like Blizzard has noticed the problems, too. In his blog post, Hazzikostas talks about the problems with that rapid update schedule, saying, \"That rhythm kept Azeroth full of things to do. But quantity and frequency of updates don't mean much if quality suffers for it, and too often we feel that it has.\" That's the main reasoning for delaying the Eclipse update, and to be clear, it isn't to jam more content into the final season. Hazzikostas adds, \"That extra time isn't going toward adding more to the patch; it's to make sure we deliver the polished experience it deserves.\" This approach doesn't seem to be limited to the final season of Midnight. Blizzard is going to re-evaluate how often updates come out, but Hazzikostas stops short of promising a hard number. He says, \"Too rigid a schedule can bring its own constraints, rather than giving teams the time to better refine and iterate on our creative ideas. So rather than being locked into a fixed cadence, we'll be evaluating what the best rhythm looks like going forward for Modern. That won't change things overnight, but we'll share more as our plans take shape.\" Now that Hazzikostas is in charge of all of WoW, instead of just Retail, some of Forever's design philosophy might influence how the modern version of the game is maintained, and that could be a good thing. Because while Forever has its own problems , that team is incredibly committed to upholding the structure of that game . The bones of Retail WoW are still solid, but it could really use some extra polish these days.",
-   "image": "https://assets-prd.ignimgs.com/2026/08/10/worldthumb-1786385578078.png",
-   "ts": 1797281035.4007454,
-   "msg": 1705
-  },
   "5be72a882254": {
    "url": "https://www.polygon.com/gta-6-mandy-lexie-shoaibi-interview/",
    "source": "Polygon",
@@ -12926,7 +12889,47 @@
    "image": null,
    "ts": 1797858438.0213547,
    "msg": 2048
+  },
+  "739f0e15d423": {
+   "url": "https://www.videogameschronicle.com/features/this-is-why-grand-theft-auto-6-is-vgcs-game-of-the-year-2026/",
+   "source": "VGC",
+   "title": "This is why Grand Theft Auto 6 is VGC’s Game of the Year 2026",
+   "summary": "Rockstar's modern masterpiece set the bar to unfathomable heights",
+   "content": "Rockstar's modern masterpiece set the bar to unfathomable heights… Source",
+   "image": "https://www.videogameschronicle.com/files/2026/12/game-of-the-year-2026.jpg",
+   "ts": 1797867523.5910845,
+   "msg": 2055
+  },
+  "b7784f405241": {
+   "url": "https://www.eurogamer.net/capcom-onimusha-way-of-the-sword-sequel-releases-talk",
+   "source": "Eurogamer",
+   "title": "Capcom wants more Onimusha, and if it does do a sequel to Way of the Sword, hopes it won't take another six years to make",
+   "summary": "There were 20 years between the release of Onimusha: Way of the Sword and its most recent mainline predecessor, Onimusha: Dawn of Dreams. It's a gap so large the series was considered dormant, until Capcom surprised everyone with Way of the Sword's reveal in 2024 . Read more",
+   "content": "",
+   "image": "https://assetsio.gnwcdn.com/onimusha-preview-1.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "ts": 1797867525.1551552,
+   "msg": 2056
+  },
+  "8ae13ffa9218": {
+   "url": "https://www.pcgamer.com/gaming-industry/bioshock-creator-says-that-grand-theft-auto-6-clearly-knocked-it-out-the-park-after-this-generation-has-struggled-to-feel-next-gen/",
+   "source": "PC Gamer",
+   "title": "BioShock creator says that Grand Theft Auto 6 'clearly knocked it out the park' after this generation 'has struggled to feel next-gen'",
+   "summary": "\"It's very tricky when you're in AAA to be innovative because the cost structure is so high.\"",
+   "content": "<p>Rick has been fascinated by PC gaming since he was seven years old, when he used to sneak into his dad's home office for covert sessions of Doom. He grew up on a diet of similarly unsuitable games, with favourites including Quake, Thief, Half-Life and Deus Ex. Between 2013 and 2022, Rick was games editor of Custom PC magazine and associated website <a href=\"http://bit-tech.net/\" target=\"_blank\">bit-tech.net</a>. But he's always kept one foot in freelance games journalism, writing for publications like Edge, Eurogamer, the Guardian and, naturally, PC Gamer. While he'll play anything that can be controlled with a keyboard and mouse, he has a particular passion for first-person shooters and immersive sims.</p> BioShock creator Ken Levine sure seems to love Grand Theft Auto 6 . In a chat with IGN , the veteran designer extolled the virtues of Rockstar's open world crime sim, believing it to be among the few big-budget games of this era to truly push the medium forward. \"I love that they're pushing on the immersion,\" Levine said. \"And I think it's the first game I've seen in a while that felt truly like… I think this generation has struggled to feel next-gen. And this is the game that really, to me, landed as something truly next-gen. And I think it's given a spark to the whole industry of what's possible because I think that, look, it's very tricky when you're in AAA to be innovative because the cost structure is so high.\" Levine also said that it's difficult for the upper echelons of game dev to take creative risks. \"You may not always knock it out of the park, right? I mean, GTA clearly knocked it out of the park, but it's a huge swing and it's risk-taking and it's hard when there's this much money involved to take risks. But if you don't take risks, then the consumer doesn't care. But it's not only taking risks, you have to succeed at the same time. And that's hard to do when you're talking about this amount of money.\" Levine himself has a, shall we say, complicated relationship with big-budget game development. Following the launch of BioShock Infinite , which was an infamously difficult project, Levine announced that Irrational Games would be \"winding down\" . The studio laid off all but 15 of its staff, with Levine saying at the time that he wanted to \"refocus my energy on a smaller team with a flatter structure and a more direct relationship with gamers.\" Levine is currently directing Judas, which has been in development since Irrational wound-down and morphed into Ghost Story Games. A first-person shooter featuring elemental powers set in a weird space station, Judas heavily echoes BioShock and Levine's previous game System Shock 2. However, Levine insisted in September last year that his new title was \"Really radically different\" from those games citing Judas' approach to character relationships as \"something we've never done before.\" After years of relative quiet, Judas got a new trailer at The Game Awards this month, with the video placing a heavy emphasis on the concept of making and breaking alliances with the kooky characters players will interact with aboard the station. We also, finally, received a release window for the game, with Judas primed for launch sometime in 2027. We don't know precisely how many people work at Ghost Story today, but it's definitely larger than the 15 people left behind after Irrational was dissolved, and definitely smaller than Rockstar, which has a workforce in the thousands. In his chat with IGN, Levine congratulated Rockstar on its ability to wrangle such a large team. \"It's not just [that] they have a lot of money. To be able to manage that many people to build something that big, it's just an entire skill set unto itself. And I live in awe of that.\" 2027 games : All the upcoming games Best PC games : Our all-time favorites Free PC games : Freebie fest Best FPS games : Finest gunplay Best RPGs : Grand adventures Best co-op games : Better together",
+   "image": "https://cdn.mos.cms.futurecdn.net/WRNjUyY6npkxtZDXyNy9hg-1920-80.jpg",
+   "ts": 1797867526.7076952,
+   "msg": 2057
+  },
+  "301a80b7355a": {
+   "url": "https://www.gamesradar.com/games/action/silksong-patch-finally-nerfs-one-of-act-3s-hardest-bosses-and-makes-a-quality-of-life-change-that-really-should-have-been-there-from-the-start/",
+   "source": "GamesRadar",
+   "title": "Silksong patch finally nerfs one of Act 3's hardest bosses and makes a much-needed change to crests",
+   "summary": "A Sea of Sorrow boss battle is fixed as well",
+   "content": "<p>Anthony is an Irish entertainment and games journalist, now based in Glasgow. He previously served as Senior Anime Writer at Dexerto and News Editor at The Digital Fix, on top of providing work for Variety, IGN, Den of Geek, PC Gamer, and many more. Besides Studio Ghibli, horror movies, and The Muppets, he enjoys action-RPGs, heavy metal, and pro-wrestling. He interviewed Animal once, not that he won’t stop going on about it or anything.</p> There's a new Hollow Knight: Silksong update for those playing on Steam's public beta branch, and if you've been having trouble with one particular boss, it may just take the edge off the battle for you. Besides that, there are helpful changes to acquiring new crests, fighting Plasmalax, and more. There are a few aggravating encounters in Silksong, including Trobbio, the Last Judge, and Lost Lace. Karmelita's in the mix for the worst, but the latest patch helps slow her down, because it stops her from using her dash move without first charging up. This could be absolutely infuriating, especially if it cost you an otherwise decent run at defeating her. These fights are hard enough without the bosses having any kind of advantages in their moveset. Away from combat and in the area of general conveniences, getting a new crest now won't unequip your Silk Skills. This has been a general bugbear, and to be honest, it felt like some sort of creative choice because getting the crest shook Hornet up so much or something. If it was a bug, I'm glad it's been remedied, but I wonder if this is simply a quality-of-life change after a dev at Team Cherry had second thoughts about this happening. Back in the realm of Hornet's rogue's gallery, Sea of Sorrow apparently had a rare glitch where you could get stuck in Plasmalax's room, on the east wall. It's been sorted, and it seems like the DLC has the team giving the entire game a once over. You can read more in the patch notes to see if anything else feels like a relief to you. Now if you'll excuse me, I'm heading back in the depths of Pharloom. Hollow Knight: Silksong sleuths think they've already found what the next DLC is about, and Team Cherry may have given us our first hint over a year ago.",
+   "image": "https://cdn.mos.cms.futurecdn.net/5G2jJbkbM58xVXDkeebGp6-1920-80.jpg",
+   "ts": 1797867552.4727435,
+   "msg": 2058
   }
  },
- "updated_at": "2026-12-21T15:01:08Z"
+ "updated_at": "2026-12-21T15:43:08Z"
 }
