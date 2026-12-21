@@ -2312,7 +2312,13 @@
   "d46ff13f6898": 1797878013.0788722,
   "3dc806f158e2": 1797878013.0789535,
   "b38d58891ca1": 1797878014.8264992,
-  "30f46dabf90b": 1797878014.8266344
+  "30f46dabf90b": 1797878014.8266344,
+  "5193a7b34e32": 1797881113.9862018,
+  "c629c06b824f": 1797881113.9862018,
+  "7e8b5c17aa34": 1797881160.3451855,
+  "ef69fc457ef9": 1797881161.9935045,
+  "e55f9eb8034e": 1797881161.9935791,
+  "046fcd21600f": 1797881161.9935904
  },
  "sent": [
   {
@@ -9856,19 +9862,18 @@
    "game": "Mortal Shell II",
    "event": "mortal shell ii sales top one million units",
    "msg": 2070
+  },
+  {
+   "id": "7e8b5c17aa34",
+   "ts": 1797881160.7934003,
+   "source": "GamesRadar",
+   "title": "\"Palworld fans want so much more content that they just want a new game at this point,\" lead says",
+   "game": "Palworld",
+   "event": "palworld lead talks about fan demand for new content or game",
+   "msg": 2071
   }
  ],
  "pending": {
-  "3eab09e22bd7": {
-   "url": "https://www.ign.com/articles/infinity-ward-co-studio-head-jack-ohara-talks-call-of-duty-live-service-remasters-and-much-more",
-   "source": "IGN",
-   "title": "Infinity Ward Co-Studio Head Jack O'Hara Talks Call of Duty Live-Service, Remasters, and Much More",
-   "summary": "Infinity Ward co-studio head Jack O'Hara sat down with IGN to talk about Call of Duty's ambitious live service aspirations, his thoughts on remasters and single-player DLC, and much more.",
-   "content": "Call of Duty remains one of gaming’s most well-oiled machines, producing a new title every autumn without fail. It has never missed a year since it became an annual release in the mid-2000s, and the studios behind the franchise have only grown more ambitious in terms of what is asked of them. It’s no longer enough to just release a game and move on to whatever comes next; now, that game needs to find ways to keep players engaged for an entire year until the next one releases. Call of Duty ditched paid DLC packs in favor of free content drops starting with 2019’s Modern Warfare. Activision saw more potential in battle passes, skins, and other forms of monetization, giving them the opportunity to make the core content free of charge. Since 2019, Call of Duty has added over 200 multiplayer maps in its live services, with roughly 160 of those being entirely new maps and 70 of them being remasters/recreations of fan favorites. They’ve also added over 400 guns and more than 100 limited-time events, showing the excess of content players have at their disposal. However, unlike something like Fortnite, Call of Duty isn't one game that is always updated. It's a yearly endeavor, with the baton being passed between different teams every 12 months or so. I spoke with Infinity Ward co-studio head Jack O’Hara to learn more about how Call of Duty’s live service efforts have evolved, how they adapt to the franchise’s vocal fans, and how they prepare for the next game while still giving support to the current title. O’Hara has been with Infinity Ward/Activision since Call of Duty 4, so he’s seen the evolution of live-service firsthand. He began in QA and localization before climbing the ranks, and has gotten a lot more visibility on the process over the years. He reflected on how the ins and outs of shipping Call of Duty has changed, as the team used to work tirelessly to get everything printed on a disc weeks or months before launch. Now, everything is done digitally. “Now, obviously, everything works with the push [of a] button, but you can also fix stuff post-launch, right? Early on, it started with, 'Let's fix stuff,' and it's like, 'Holy s**t, we can add stuff, too?' And then that evolved into, I think for all the video game industry, this idea that there can be more updates post the launch of the game.\" And of course, players no longer have to worry about being segregated by whether or not they own a certain map pack. \"There's also been the changes in the way people consume it. Back in the day, the game dropped, we all played it, [and then,] 'Holy s**t, a DLC pack, let's all play it!' There used to be issues where, 'Do you have the DLC? Can we play together?' So that used to be a thing that's gone now that we obviously give it away as part of the seasons.” He noted that Call of Duty's growth has also allowed them to cater to different parts of the game, birthing communities that obsess over what’s coming next. Some fans want more co-op content like Zombies or DMZ, while others want a greater focus on multiplayer, and a studio like Infinity Ward has to find ways to serve everyone. “It's this balancing act of trying to make sure that all parts of the game are getting constant updates and people are enjoying them. And sometimes you put good ones out, sometimes less-good ones, and you get to see the reaction and you course correct for the next one. But I do love the back-and-forth where you can actually put something live and then see the reaction from the community, from people that are playing that are your friends or you might meet in the street. Seeing them react to stuff, that's the amazing part of making games. And you used to just do it once and then, okay, see you in three years, four years kind of thing. But now it's every week.” Releasing updates to a game was also incredibly inconvenient back in the day. It used to cost quite a bit of money to release an update on a platform like the Xbox 360, so studios would have to be quite choo",
-   "image": "https://assets-prd.ignimgs.com/2026/10/30/callofduty-mw4-dmz-review-blogroll-1793400702051.jpg",
-   "ts": 1797292944.5268567,
-   "msg": 1718
-  },
   "680eb609613c": {
    "url": "https://www.ign.com/articles/elden-ring-is-finally-participating-in-xbox-disc-to-digital-program",
    "source": "IGN",
@@ -12858,7 +12863,17 @@
    "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Mortal-Shell-2-Sales_12-21-26.jpg",
    "ts": 1797878013.6264,
    "msg": 2070
+  },
+  "7e8b5c17aa34": {
+   "url": "https://www.gamesradar.com/games/survival/palworld-fans-want-so-much-more-content-that-they-just-want-a-new-game-at-this-point-lead-says-and-pocketpair-is-thinking-about-our-next-big-thing/",
+   "source": "GamesRadar",
+   "title": "\"Palworld fans want so much more content that they just want a new game at this point,\" lead says",
+   "summary": "\"Is that going to be something Palworld, or is that going to be something not Palworld?\"",
+   "content": "null In an interview with GamesRadar+ , Palworld and Pocketpair communications and publishing lead John Buckley explains the blessed but difficult position the studio finds itself in: with so many ideas that Palworld might not be able to contain them all, and so many hungry fans that traditional updates may not be enough to satisfy them. When Palworld update 1.1 was announced, some people wondered if its \"Side by Side\" nickname was actually the title of a whole new Palworld game like the Palfarm farming sim spinoff. \"Palworld fans want so much more content that they just want a new game at this point,\" Buckley says of the confusion. This mix-up was also partly fueled by all the dang Palworld spinoffs that have been announced. But there's some truth to the idea, and Pocketpair is also thinking about the future. \"Look, we do have plans,\" Buckley begins. \"Obviously, 1.1 is the beginning of these plans. Players can definitely expect more stuff to come, more horizontal stuff to come, more ways to play, more fun little things to do. We're not really thinking about a lot of vertical stuff right now. We're not really thinking about, well, let's just add 10 more levels. Content for the sake of content is just kind of lame. It has to have some impact, some meaning. \"We are thinking about what we can do, but we have to be honest. Of course, we can think of these huge, sprawling ideas. 'What's next for the world of Palworld? And then this happens!' But then you start to enter conversations of is that something for the Palworld we have now, or is that something for, potentially, whatever we want to do next, right? And we need to think. Then we think about things like, players don't like to talk about it, but tech debt. We've got to think about: a group of amateur devs in Tokyo make a big game like Palworld, we're pushing that engine pretty hard as it is. We need to think about what we can do. Obviously we support some older consoles too, so there's limits to what we can do now.\" (Image credit: Pocketpair) After update 1.0, the question of how big Palworld the game should become seems even more important. Pocketpair has no shortage of ideas – Buckley says the list is \"growing, which is very scary\" – but it can only produce so many things so quickly, and it has to balance Palworld and potential future projects. \"Horizontally, I think we can keep doing some really fun things for a while, but as you were kind of alluding to, players ask us a lot for these things,\" Buckley says of Palworld updates. \"'I want to explore underwater,' and 'I want to go to space,' and stuff. I mean, this is technically possible, but you'd be changing the architecture of Palworld pretty significantly to make these things happen. And if it was going to happen, wouldn't it just be better to start fresh and do it with all the experience we have and all the money that we're able to put into these things? Wouldn't it be better to aim that towards, I don't know, a spinoff or something like that?\" There's also the ever-present temptation to build more games within the Palworld universe rather than starting from scratch with a new IP, even if Pocketpair doesn't want to just make Palworld games and updates for eternity. Buckley says there's ongoing internal discussion of how fans would react if Pocketpair revealed a new, non-Palworld game, and he certainly indicates the studio is sizing up its next big project. \"In our minds, Palfarm was like the logical spinoff side of it,\" he says. \"So many people, I'm talking hundreds of thousands if not millions of people, wanted and want us to make the cozy Palworld. So that was, very early on, the logical way. The dating sim, look, the dating simulator is what it is. The community wanted that. The players wanted that. Where it goes after that, I don't know. I mean, we are still trying to figure that out. \"We're constantly wrestling with: is our next big thing, our next big thing that the majority of the company will work on, is that goi",
+   "image": "https://cdn.mos.cms.futurecdn.net/dLzVdrYHrfsZqiM5xJDJ73-1920-80.jpg",
+   "ts": 1797881160.793414,
+   "msg": 2071
   }
  },
- "updated_at": "2026-12-21T18:37:30Z"
+ "updated_at": "2026-12-21T19:29:56Z"
 }
