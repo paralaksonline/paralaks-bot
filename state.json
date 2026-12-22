@@ -1,14 +1,6 @@
 {
  "telegram_offset": 990434174,
  "seen": {
-  "2778d0448eb5": 1796768659.5887105,
-  "a60d52bb81bd": 1796768659.5887105,
-  "2c3368da9979": 1796768670.2026944,
-  "d8af983bc6b9": 1796768671.8348594,
-  "1d00f0c991e7": 1796768673.459484,
-  "3c0679695a91": 1796768673.4604437,
-  "2b1f6891e34d": 1796768673.460451,
-  "72a758895a19": 1796768675.0867083,
   "e303b3d8ecc2": 1796772549.4265575,
   "f037e74fb9a8": 1796772549.4265895,
   "51a2aed90896": 1796772551.0168495,
@@ -2236,45 +2228,17 @@
   "067224b190fd": 1797976391.3556023,
   "949fbd64ff3c": 1797976393.1942756,
   "9a62bee028f4": 1797976393.1943598,
-  "867dccd8685e": 1797976393.19437
+  "867dccd8685e": 1797976393.19437,
+  "c8e896f01870": 1797978513.6526408,
+  "eceae4dffaeb": 1797978562.0025787,
+  "070a2896eeb9": 1797978562.0026171,
+  "7a1284ca4ef3": 1797978562.0026376,
+  "2216c3fe1d3f": 1797978562.0026448,
+  "b92b3f571bc0": 1797978562.002651,
+  "d76e47d2ceaf": 1797978562.0026557,
+  "a9eb5db1d63f": 1797978563.6277976
  },
  "sent": [
-  {
-   "id": "2c3368da9979",
-   "ts": 1796768670.6347349,
-   "source": "GamesRadar",
-   "title": "GTA 6 is \"mind-blowing,\" says Kingdom Come 2 lead: \"It's the sum of all the little things\"",
-   "game": "Grand Theft Auto VI",
-   "event": "kingdom come 2 lead calls gta 6 mind blowing",
-   "msg": 1254
-  },
-  {
-   "id": "d8af983bc6b9",
-   "ts": 1796768672.2593603,
-   "source": "GamesRadar",
-   "title": "Pokemon Pokopia now works on Switch 1 thanks to hackers, and other Switch 2 games are getting ported",
-   "game": "Pokemon Pokopia",
-   "event": "hackers port switch 2 games to switch 1",
-   "msg": 1255
-  },
-  {
-   "id": "2b1f6891e34d",
-   "ts": 1796768673.886599,
-   "source": "GamesRadar",
-   "title": "Valve is officially going to court: monopoly lawsuit against Steam maker gets trial date",
-   "game": "",
-   "event": "valve steam monopoly lawsuit receives trial date",
-   "msg": 1256
-  },
-  {
-   "id": "72a758895a19",
-   "ts": 1796768675.5046384,
-   "source": "PC Gamer",
-   "title": "Bungie's head of product says frustration over Destiny's fate is 'justified'",
-   "game": "Destiny 2",
-   "event": "bungie executive addresses destiny future and player frustration",
-   "msg": 1257
-  },
   {
    "id": "f037e74fb9a8",
    "ts": 1796772549.8167415,
@@ -9339,29 +9303,27 @@
    "game": "Star Wars: Knights of the Old Republic Remake",
    "event": "saber ceo explains kotor remake developer change",
    "msg": 2112
+  },
+  {
+   "id": "d76e47d2ceaf",
+   "ts": 1797978562.4276505,
+   "source": "Polygon",
+   "title": "Avengers: Doomsday Officially Spearheads the MCU’s Biggest Gaming Push Ever",
+   "game": "",
+   "event": "avengers doomsday marvel gaming push announced",
+   "msg": 2113
+  },
+  {
+   "id": "a9eb5db1d63f",
+   "ts": 1797978564.0848255,
+   "source": "GamesRadar",
+   "title": "GTA 6 players sent an actor death threats because his character is \"very disrespectful\" to Lucia",
+   "game": "Grand Theft Auto VI",
+   "event": "gta 6 actor receives death threats over lucia character",
+   "msg": 2114
   }
  ],
  "pending": {
-  "28660dada83f": {
-   "url": "https://www.eurogamer.net/rockstar-tribunal-fired-gta-6-employees-iwgb-verdict-possible-outcomes",
-   "source": "Eurogamer",
-   "title": "The Rockstar employment tribunal: when might we hear a verdict, what happens next, and what could its outcomes mean?",
-   "summary": "A year ago, 34 people were suddenly fired from Grand Theft Auto 6 maker Rockstar . They were marched from the office - 31 from Rockstar North in Scotland - without much explanation, and it's their retaliatory legal action against Rockstar that has made headlines ever since. Read more",
-   "content": "",
-   "image": "https://assetsio.gnwcdn.com/iwgb-rockstar-tribunal.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "ts": 1797354006.0201502,
-   "msg": 1768
-  },
-  "de561266431a": {
-   "url": "https://www.polygon.com/annual-new-york-game-awards-nominees-revealed/",
-   "source": "Polygon",
-   "title": "New York Videogame Critics Circle Reveals Nominees for 16th Annual New York Game Awards",
-   "summary": "The 16 annual New York Game Awards nominees have been announced, unveiling three new categories that were a long time coming.",
-   "content": "With the year coming to an end, many players have already decided which game stood out to them in 2026. Critics have, too. On Dec. 15, the New York Videogame Critics Circle (NYVGCC) announced the nominees for The New York Game Awards in a livestream hosted by Kinda Funny Games' Blessing Adeoye Jr. and NYVGCC intern Saniah Etienne.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/brian_heder_01.jpg",
-   "ts": 1797354007.675555,
-   "msg": 1769
-  },
   "6d9e1608ac76": {
    "url": "https://www.gematsu.com/2026/12/monster-jam-mania-announced-for-ps5-xbox-series-switch-2-switch-and-pc",
    "source": "Gematsu",
@@ -12341,7 +12303,27 @@
    "image": null,
    "ts": 1797976391.9941611,
    "msg": 2112
+  },
+  "d76e47d2ceaf": {
+   "url": "https://www.polygon.com/avengers-doomsday-mcu-gaming-collabs-fortnite-snap-rivals-monopoly-go/",
+   "source": "Polygon",
+   "title": "Avengers: Doomsday Officially Spearheads the MCU’s Biggest Gaming Push Ever",
+   "summary": "Marvel is bringin Avengers: Doomsday to gaming in massive push that invades Fortnite, Marvel Rivals, and more",
+   "content": "Avengers: Doomsday is the biggest movie in the world. Since its Dec. 18 release, Marvel's latest blockbuster has smashed box office records and taken the world by storm, though critics have almost universally panned it . But Marvel isn't content to limit this entry in the superhero franchise to the big screen. In a historic move, Marvel has brought Doomsday to a number of games, letting players extend the experience beyond the credits.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/doomsday-illustrated-poster.jpg",
+   "ts": 1797978562.4276621,
+   "msg": 2113
+  },
+  "a9eb5db1d63f": {
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-players-sent-boobie-ikes-actor-hate-messages-and-death-threats-because-his-character-is-very-disrespectful-to-lucia/",
+   "source": "GamesRadar",
+   "title": "GTA 6 players sent an actor death threats because his character is \"very disrespectful\" to Lucia",
+   "summary": "\"'Yo, that's my girl'\"",
+   "content": "null Lucia Caminos has emerged as the fan-favorite character in GTA 6 , narrowly edging out her lovably stoic companion, Jason Duval, with her spunky, no-nonsense bravado and effortless swagger. Of course, as with any beloved video game character, and doubly so if they happen to be female, not everyone in the community is being cool and normal and chill about things. One presumably innocent GTA 6 actor says he's been getting hate messages and even death threats in response to his character being disrespectful toward Lucia. \"These fans was feeling like Lucia was they girl,\" says Mike Forbs, the actor behind Boobie Ike in GTA 6, tells Young Deuces of WatchMojo. \"Like, 'yo, that's my girl. Oh, man...'\" Forbs admits his character is \"very disrespectful to Lucia\" at various points in the game, but obviously, he is just an actor and so is Lucia and so, to be absolutely clear, no one should be harassing actors because they don't like the characters they play. \"Oh boy, man, my life started slowly changing,\" adds Forbs. \"I started getting random hate messages.\" When the interviewer jokingly acts out a confrontational fan telling Forbs \"how dare you talk to my girl like that,\" Forbs sadly confirms the reaction has been \"even worse than that.\" \"They going to kill me, all this stuff, bro,\" he says as the previously jovial interviewer seemingly begins to appreciate the gravity of what Forbs is saying. \"'Don't talk to my girl like that,' cussing me out.\" Ford also shares the contents of what he recalls being the first bit of hate mail he received following GTA 6's release, which due to its heavy makeup of slurs and expletives I won't be sharing here. Needless to say, definitely not how you want to be reacting as a fan of a video game character. Look, I get it. Lucia very quickly became one of my favorite characters of all time, right up there with Ellie from The Last of Us, but c'mon, it's not like the actors behind Ellie's archrival Abby received any hate for – oh wait, right . Be better, gamers, I think is the message here. GTA 6 is the first \"truly next-gen\" game, says BioShock creator, as PS5 and Xbox Series X \"struggled\" to find that feeling",
+   "image": "https://cdn.mos.cms.futurecdn.net/NnRLcujy7xjWDUq5xRqoCG-1920-80.jpg",
+   "ts": 1797978564.0848305,
+   "msg": 2114
   }
  },
- "updated_at": "2026-12-22T21:57:08Z"
+ "updated_at": "2026-12-22T22:33:20Z"
 }
