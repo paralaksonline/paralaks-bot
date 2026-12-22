@@ -1,9 +1,6 @@
 {
  "telegram_offset": 990434174,
  "seen": {
-  "aaf8d1844bd7": 1796690480.2275374,
-  "aa778c76482b": 1796690482.0001013,
-  "245fb9c05553": 1796690483.6934662,
   "0bf92abf5985": 1796695670.03207,
   "9cb695568894": 1796695670.03207,
   "0d8d200aa43f": 1796695684.402938,
@@ -2311,27 +2308,10 @@
   "0b86b5c96927": 1797897154.215141,
   "c98f9c3776f1": 1797897222.1373713,
   "e8577470ceba": 1797899819.0940228,
-  "8bcafa56e1da": 1797899819.0940526
+  "8bcafa56e1da": 1797899819.0940526,
+  "75d918202451": 1797903840.2500706
  },
  "sent": [
-  {
-   "id": "aaf8d1844bd7",
-   "ts": 1796690480.7999716,
-   "source": "GamesRadar",
-   "title": "RPG veteran Josh Sawyer says Elden Ring's open world gives it an edge \"compared to the Souls games\"",
-   "game": "Elden Ring",
-   "event": "josh sawyer praises elden ring open world",
-   "msg": 1176
-  },
-  {
-   "id": "aa778c76482b",
-   "ts": 1796690482.493346,
-   "source": "Polygon",
-   "title": "GTA 6’s Capri Is a Perfect Parody of Snooty Boomer Enclaves",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 capri town analysis",
-   "msg": 1177
-  },
   {
    "id": "0d8d200aa43f",
    "ts": 1796695684.921389,
@@ -12796,5 +12776,5 @@
    "msg": 2076
   }
  },
- "updated_at": "2026-12-22T00:40:54Z"
+ "updated_at": "2026-12-22T01:47:55Z"
 }
