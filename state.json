@@ -1,15 +1,6 @@
 {
  "telegram_offset": 990434174,
  "seen": {
-  "ddbc642c35bc": 1796727322.311082,
-  "cb7bafb6eb7c": 1796727322.311082,
-  "f4b677981a15": 1796727322.311082,
-  "51d8fa24a6fa": 1796727348.637816,
-  "e775ad3ceca6": 1796727348.6378567,
-  "123eaf69a866": 1796727348.63787,
-  "859edde398af": 1796727350.3874526,
-  "ae0fb26ec1b7": 1796727353.8081133,
-  "2bc9e6589063": 1796727353.8081782,
   "8b0bed6755ac": 1796730759.601012,
   "f1515639b740": 1796730759.6010404,
   "a5df28c9c1e2": 1796730759.6010466,
@@ -2301,27 +2292,16 @@
   "8f48f7f17aee": 1797932006.9797463,
   "97240b3c7b33": 1797932066.8602383,
   "bd04a407203c": 1797935190.3463347,
-  "506312c8a5b0": 1797935190.3463721
+  "506312c8a5b0": 1797935190.3463721,
+  "8678af876b49": 1797937756.920528,
+  "1cd1c2837b1c": 1797937756.920528,
+  "fe3fdf98bcb6": 1797937756.920528,
+  "c963a02021db": 1797937765.8712597,
+  "d0c9bcbdca8d": 1797937767.4312217,
+  "126b7b5405b9": 1797937767.4312878,
+  "26f53869c84f": 1797937767.4313002
  },
  "sent": [
-  {
-   "id": "123eaf69a866",
-   "ts": 1796727349.187301,
-   "source": "Insider Gaming",
-   "title": "VCT Outlines New Valorant Championship Points Structure",
-   "game": "Valorant",
-   "event": "vct 2027 championship points structure announced",
-   "msg": 1189
-  },
-  {
-   "id": "859edde398af",
-   "ts": 1796727352.6079845,
-   "source": "Insider Gaming",
-   "title": "ARC Raiders Update 2.9.0 Adds PvE Content with Minor Mention",
-   "game": "ARC Raiders",
-   "event": "arc raiders update 290 adds pve content",
-   "msg": 1190
-  },
   {
    "id": "a5df28c9c1e2",
    "ts": 1796730759.918297,
@@ -9674,29 +9654,27 @@
    "game": "Arknights: Endfield",
    "event": "arknights endfield 2 0 update details",
    "msg": 2077
+  },
+  {
+   "id": "c963a02021db",
+   "ts": 1797937766.2311175,
+   "source": "VGC",
+   "title": "The GTA 6 Spoiler Interview Pt. 2: Rockstar explains GTA 6’s ending, GTA 4 influences, and more",
+   "game": "Grand Theft Auto VI",
+   "event": "rockstar interview gta 6 ending and influences",
+   "msg": 2078
+  },
+  {
+   "id": "26f53869c84f",
+   "ts": 1797937769.0579443,
+   "source": "Eurogamer",
+   "title": "\"You're reading more into this than is there\" - Epic prohibits gen-AI being trained on Fortnite, despite being all-in on the tech itself",
+   "game": "Fortnite",
+   "event": "epic games prohibits ai training on fortnite",
+   "msg": 2079
   }
  ],
  "pending": {
-  "45d2c63bb4be": {
-   "url": "https://www.gematsu.com/2026/12/medabots-classics-plus-for-pc-now-available-in-japan",
-   "source": "Gematsu",
-   "title": "Medabots Classics Plus for PC now available in Japan",
-   "summary": "The PC version of Medabots Classics Plus is now available in both Kabuto Ver. and …",
-   "content": "The PC version of Medabots Classics Plus is now available in both Kabuto Ver. and … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Medabots-Classics-PC_12-14-26.jpg",
-   "ts": 1797311407.192289,
-   "msg": 1725
-  },
-  "2ea170b429a0": {
-   "url": "https://www.videogameschronicle.com/news/as-power-rangers-battle-for-the-grid-prepares-to-be-delisted-its-studio-is-closing-down/",
-   "source": "VGC",
-   "title": "As Power Rangers: Battle for the Grid prepares to be delisted, its studio is closing down",
-   "summary": "\"After 15 years, nWay is closing its doors\", CEO announces",
-   "content": "After 15 years, nWay is closing its doors\" Source",
-   "image": "https://www.videogameschronicle.com/files/2026/12/power-ranges-battle-for-the-grid.jpg",
-   "ts": 1797336102.2268922,
-   "msg": 1734
-  },
   "0a96d234abed": {
    "url": "https://www.gematsu.com/2026/12/nippon-ichi-software-untitled-lite-set-for-december-17",
    "source": "Gematsu",
@@ -12676,7 +12654,27 @@
    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/arknights-endfield-2-0-chapter-preview-event-key-art.png",
    "ts": 1797913134.150888,
    "msg": 2077
+  },
+  "c963a02021db": {
+   "url": "https://www.videogameschronicle.com/features/rockstar-explains-gta-6-ending/",
+   "source": "VGC",
+   "title": "The GTA 6 Spoiler Interview Pt. 2: Rockstar explains GTA 6’s ending, GTA 4 influences, and more",
+   "summary": "Our hour-long chat with the Rockstar boss brings the curtain down on GTA 6",
+   "content": "Our hour-long chat with the Rockstar boss brings the curtain down on GTA 6… Source",
+   "image": "https://www.videogameschronicle.com/files/2026/12/rob-nelson-interview.jpg",
+   "ts": 1797937766.2311258,
+   "msg": 2078
+  },
+  "26f53869c84f": {
+   "url": "https://www.eurogamer.net/epic-games-update-terms-of-service-no-ai-training",
+   "source": "Eurogamer",
+   "title": "\"You're reading more into this than is there\" - Epic prohibits gen-AI being trained on Fortnite, despite being all-in on the tech itself",
+   "summary": "Epic Games might be all-in on supporting generative AI tools and language models, but it doesn't want them trained on games it publishes. The company has released new terms of service agreements for games like Fortnite and Fall Guys , and others, prohibiting the training of LLMs on them. Read more",
+   "content": "",
+   "image": "https://assetsio.gnwcdn.com/Fortnite-Chapter-7-Season-2-trailer.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "ts": 1797937769.0579484,
+   "msg": 2079
   }
  },
- "updated_at": "2026-12-22T10:30:25Z"
+ "updated_at": "2026-12-22T11:13:25Z"
 }
