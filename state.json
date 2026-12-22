@@ -1,9 +1,6 @@
 {
  "telegram_offset": 990434174,
  "seen": {
-  "f422ba34681e": 1796764924.1451786,
-  "345053fdbc3e": 1796764943.5305514,
-  "4246e4dfae68": 1796764945.8387086,
   "2778d0448eb5": 1796768659.5887105,
   "a60d52bb81bd": 1796768659.5887105,
   "2c3368da9979": 1796768670.2026944,
@@ -2235,18 +2232,13 @@
   "a997244e97f2": 1797972066.6463966,
   "33496199cfb1": 1797974171.9598238,
   "c7ae6350e121": 1797974173.7924693,
-  "53ca13bc9f42": 1797974173.7925363
+  "53ca13bc9f42": 1797974173.7925363,
+  "067224b190fd": 1797976391.3556023,
+  "949fbd64ff3c": 1797976393.1942756,
+  "9a62bee028f4": 1797976393.1943598,
+  "867dccd8685e": 1797976393.19437
  },
  "sent": [
-  {
-   "id": "345053fdbc3e",
-   "ts": 1796764944.6385717,
-   "source": "Insider Gaming",
-   "title": "Astrae Oratio Release Window Teased By Developers in New QA",
-   "game": "Astrae Oratio",
-   "event": "astrae oratio release window teased",
-   "msg": 1253
-  },
   {
    "id": "2c3368da9979",
    "ts": 1796768670.6347349,
@@ -9338,19 +9330,18 @@
    "game": "Lost Ark",
    "event": "lost ark publisher handover scheduled for january",
    "msg": 2111
+  },
+  {
+   "id": "067224b190fd",
+   "ts": 1797976391.9941552,
+   "source": "Insider Gaming",
+   "title": "Saber CEO Explains Why Star Wars: KOTOR Remake Changed Developers",
+   "game": "Star Wars: Knights of the Old Republic Remake",
+   "event": "saber ceo explains kotor remake developer change",
+   "msg": 2112
   }
  ],
  "pending": {
-  "42270d479eef": {
-   "url": "https://www.gamesradar.com/games/the-witcher/the-witcher-4-star-lady-gaga-actually-played-cd-projekt-reds-rpg-series-before-taking-the-role-i-already-knew-the-storytelling-and-the-feeling-of-the-world/",
-   "source": "GamesRadar",
-   "title": "The Witcher 4 star Lady Gaga \"actually played\" CD Projekt Red's RPG series before taking the role",
-   "summary": "She was \"so, so excited\" to be cast",
-   "content": "<p><br></p> The Witcher 4 left fans' jaws agape at The Game Awards last week, revealing Lady Gaga as one of its stars – and, believe it or not, the iconic pop legend knew about CD Projekt Red's RPG series long before she was cast in it, apparently. She reveals as much in a new interview with Variety . \"I have actually played The Witcher before,\" the star says – and that's not all, either. Apparently, she's familiar with The Witcher Netflix series , too, and has viewed the show herself. What better voice and face for a character then, eh? As Lady Gaga says, \"I have seen the Netflix show and I have watched the fandom of players around the world just get excited over and over again for this game.\" All of that was her introduction to The Witcher's magic, it seems: \"So I already knew the storytelling and the feeling of the world.\" It's unclear whether or not CD Projekt Red was aware of her familiarity with its beloved games before reaching out to her, though. The music icon recalls, \"They approached me, and I was so excited. So, so excited.\" And, I'd argue fans are just as excited to see her in-game – if not more so. Although we don't know too much about Lady Gaga's character in The Witcher 4 just yet, what we do know is enough to spur theories. First, she's playing Aurelia Vanderhoff, Nilfgaardian governor of Cintra. She's some sort of monster (fitting for Lady Gaga, right?)... but not any kind we've seen before. CD Projekt Red has made clear that Vanderhoff, whatever she is, is some creature we've not witnessed in the games or TV show – or even The Witcher books from Andrzej Sapkowski. The Game Awards' new trailer for The Witcher 4 makes her look like some sort of vampire, but she's not. She certainly eats people, however. That could mean many, many things, though, considering all the mythology out there for developers to source from. Regardless, it's refreshing to know The Witcher 4 will introduce more than just a star (as glad as I am to see Lady Gaga make an appearance) – it'll change the RPG series entirely with a nice bestiary spice-up and more. Searching for even more to look forward to than The Witcher 4? Browse through our roundup of the best new games coming this year and beyond.",
-   "image": "https://cdn.mos.cms.futurecdn.net/Kpvc4vXpxtSLgoC7baDrDH-1920-80.jpg",
-   "ts": 1797354004.354641,
-   "msg": 1767
-  },
   "28660dada83f": {
    "url": "https://www.eurogamer.net/rockstar-tribunal-fired-gta-6-employees-iwgb-verdict-possible-outcomes",
    "source": "Eurogamer",
@@ -12340,7 +12331,17 @@
    "image": "https://cdn.mos.cms.futurecdn.net/vrHSyeCAaUp3R3paJedNYC-1920-80.jpg",
    "ts": 1797974174.2574453,
    "msg": 2111
+  },
+  "067224b190fd": {
+   "url": "https://insider-gaming.com/kotor-remake-why-development-changed-developers/",
+   "source": "Insider Gaming",
+   "title": "Saber CEO Explains Why Star Wars: KOTOR Remake Changed Developers",
+   "summary": "Saber Interactive CEO Matt Karch has explained why Star Wars: KOTOR Remake was pulled from Aspyr and handed to Mad Head Studios. The post Saber CEO Explains Why Star Wars: KOTOR Remake Changed Developers appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1797976391.9941611,
+   "msg": 2112
   }
  },
- "updated_at": "2026-12-22T21:20:10Z"
+ "updated_at": "2026-12-22T21:57:08Z"
 }
