@@ -1,18 +1,6 @@
 {
  "telegram_offset": 990434174,
  "seen": {
-  "629c29b5cf44": 1796761742.323819,
-  "42c2ce888dc2": 1796761742.323819,
-  "784ef8a00566": 1796761742.323819,
-  "6a7f9a6d0e1c": 1796761742.323819,
-  "b529fbd992a8": 1796761751.365235,
-  "d54adbcc96fd": 1796761751.365264,
-  "e1c56802476e": 1796761751.3652716,
-  "7128c47a0116": 1796761753.0755856,
-  "6647fec477e1": 1796761754.9315803,
-  "c7df633305ed": 1796761754.9316478,
-  "e0cec8e7d3b2": 1796761756.6668355,
-  "82014a6ec4c2": 1796761758.522686,
   "f422ba34681e": 1796764924.1451786,
   "345053fdbc3e": 1796764943.5305514,
   "4246e4dfae68": 1796764945.8387086,
@@ -2243,45 +2231,10 @@
   "53a3809aade6": 1797969616.9544287,
   "daf2ce2a45ff": 1797969616.9544384,
   "287ad9d2f79e": 1797969616.9544466,
-  "3673b9b6e04d": 1797969618.5517476
+  "3673b9b6e04d": 1797969618.5517476,
+  "a997244e97f2": 1797972066.6463966
  },
  "sent": [
-  {
-   "id": "e1c56802476e",
-   "ts": 1796761751.8754945,
-   "source": "Gematsu",
-   "title": "Camouflaj returns as independent studio",
-   "game": "",
-   "event": "camouflaj becomes independent studio",
-   "msg": 1249
-  },
-  {
-   "id": "7128c47a0116",
-   "ts": 1796761753.7314818,
-   "source": "Gematsu",
-   "title": "PAYDAY: Aces High coming to PS VR2 in early 2027",
-   "game": "PAYDAY: Aces High",
-   "event": "payday aces high ps vr2 release date window",
-   "msg": 1250
-  },
-  {
-   "id": "c7df633305ed",
-   "ts": 1796761755.4667203,
-   "source": "Gematsu",
-   "title": "FlatOut 4: Total Insanity VR for PS VR2 launches December 15",
-   "game": "FlatOut 4: Total Insanity VR",
-   "event": "flatout 4 total insanity vr ps vr2 release date",
-   "msg": 1251
-  },
-  {
-   "id": "e0cec8e7d3b2",
-   "ts": 1796761757.3225725,
-   "source": "Insider Gaming",
-   "title": "LoL Patch 26.24: Huge List of Buffs and Nerfs in Final Patch Notes of 2026",
-   "game": "League of Legends",
-   "event": "league of legends patch 26 24 released",
-   "msg": 1252
-  },
   {
    "id": "345053fdbc3e",
    "ts": 1796764944.6385717,
@@ -12368,5 +12321,5 @@
    "msg": 2109
   }
  },
- "updated_at": "2026-12-22T20:04:25Z"
+ "updated_at": "2026-12-22T20:45:01Z"
 }
