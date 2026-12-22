@@ -2293,7 +2293,23 @@
   "71213e39e804": 1797949639.4592533,
   "9790e9ddbcca": 1797949639.4592736,
   "ece1ff21027f": 1797949639.459281,
-  "9621089b8e1e": 1797949639.4592867
+  "9621089b8e1e": 1797949639.4592867,
+  "0909cce3c0d0": 1797952518.448157,
+  "7459cbdfd002": 1797952518.448157,
+  "09d03db660de": 1797952518.448157,
+  "76fcb6bd9f79": 1797952563.4400263,
+  "b8e0b4b26f7b": 1797952563.4400883,
+  "3200e4466b07": 1797952565.0155063,
+  "2ed30c64cdeb": 1797952565.0155716,
+  "7f779b076acf": 1797952566.6158316,
+  "43c48fa077bb": 1797952568.2232323,
+  "dca12275429a": 1797952568.22331,
+  "8fd67baf715c": 1797952569.8433392,
+  "ca1eee9fa823": 1797952620.944854,
+  "65ca3966880a": 1797952620.944887,
+  "1002ff727804": 1797952622.669068,
+  "ea5fea53f1a6": 1797952622.669169,
+  "a1d89d7b364e": 1797952622.6691856
  },
  "sent": [
   {
@@ -9648,59 +9664,54 @@
    "game": "WHITE ALBUM2 Visual Enhanced",
    "event": "white album2 visual enhanced announced for switch and pc",
    "msg": 2092
+  },
+  {
+   "id": "b8e0b4b26f7b",
+   "ts": 1797952563.8153734,
+   "source": "Eurogamer",
+   "title": "\"We broke some bones to reset them\" - Marathon's Symbiosis update and move towards PvE resulted in \"highest in-game satisfaction ever\", Bungie says",
+   "game": "Marathon",
+   "event": "marathon symbiosis update pve satisfaction",
+   "msg": 2093
+  },
+  {
+   "id": "2ed30c64cdeb",
+   "ts": 1797952565.415708,
+   "source": "PC Gamer",
+   "title": "PlayStation socials delete nostalgic Christmas post after it's pointed out the incoming no-disk mandate has killed that experience for good",
+   "game": "",
+   "event": "playstation deletes christmas post after backlash",
+   "msg": 2094
+  },
+  {
+   "id": "7f779b076acf",
+   "ts": 1797952567.0230794,
+   "source": "IGN",
+   "title": "Ken Levine: The Big Interview to Close Out 2026 and Look Ahead to Judas in 2027",
+   "game": "Judas",
+   "event": "ken levine interview judas bioshock",
+   "msg": 2095
+  },
+  {
+   "id": "dca12275429a",
+   "ts": 1797952568.6432111,
+   "source": "GamesRadar",
+   "title": "BioShock creator says AI \"has no f***ng idea what fun is,\" so it can't replace human devs",
+   "game": "",
+   "event": "ken levine says ai cannot replace game devs",
+   "msg": 2096
+  },
+  {
+   "id": "65ca3966880a",
+   "ts": 1797952621.468924,
+   "source": "GamesRadar",
+   "title": "The Witcher 4 devs tease a very Marvel \"solution\" for The Witcher 3's multiple endings",
+   "game": "The Witcher 4",
+   "event": "witcher 4 devs witcher 3 endings solution",
+   "msg": 2097
   }
  ],
  "pending": {
-  "1a6b3d1d06fd": {
-   "url": "https://insider-gaming.com/navi-pubg-global-championship-2026-interview/",
-   "source": "Insider Gaming",
-   "title": "NAVI PGC 2026 Interview: “We still have an imperfect structure; we can’t get together”",
-   "summary": "Insider Gaming spoke to NAVI after the second day at the PGC 2026 Grand Final to understand what misfired within the Ukrainian roster. The post NAVI PGC 2026 Interview: “We still have an imperfect structure; we can’t get together” appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1797342146.298166,
-   "msg": 1748
-  },
-  "3ec66eee227e": {
-   "url": "https://www.gamesradar.com/hardware/new-ps5-update-drops-days-after-hackers-apparently-jailbroke-the-previous-firmware-amid-dwindling-motivation-to-keep-up-with-sonys-patches/",
-   "source": "GamesRadar",
-   "title": "New PS5 update drops days after hackers apparently jailbroke the previous firmware",
-   "summary": "It's becoming more and more tedious for hackers to keep up",
-   "content": "<p>Anthony is an Irish entertainment and games journalist, now based in Glasgow. He previously served as Senior Anime Writer at Dexerto and News Editor at The Digital Fix, on top of providing work for Variety, IGN, Den of Geek, PC Gamer, and many more. Besides Studio Ghibli, horror movies, and The Muppets, he enjoys action-RPGs, heavy metal, and pro-wrestling. He interviewed Animal once, not that he won’t stop going on about it or anything.</p> The push and pull between jailbreaking and new firmware goes on. Right as modders were apparently able to crack open the latest version of the PlayStation 5, Sony has rolled out another update, putting a squeeze on current efforts for homebrewing. Sony announced the PlayStation 5 software update today , December 15. It'll bring your console up to version 14.42. Just recently, hackers had allegedly been able to break open the software for 14.40, with a belief they were pushing up against their capabilities to stay ahead of protections on the console. Just before this latest update, one of the leading figures in the PS5 modding scene, who goes by Jordy on Twitter , went over some of the recent developments. \"So far this works on every firmware 14.00, 14.10, 14.20, 14.40,\" they write, referring to the level of jailbreaking available. PS5 system software update 26.08-14.42.00 is available now✨Please check our page for the latest system software features and how to update.💡PS5 system software updatehttps://t.co/ANUhbrulMa https://t.co/qmBA4BKKYo December 15, 2026 \"Yes we have kstuff working at 14.40 and all versions below with fpkg working too,\" they continue. Kstuff is a fundamental bit of software that allows hackers to get around the security measures put in place by Sony to prevent people accessing a PS5's digital underbelly. Fpkg, then, is a replacement file hackers need if they want to run games and software uploaded onto a jailbroken console. Jordy's advice is that while this set of firmware is being tinkered on, earlier versions are still the most open for homebrew purposes. \"If you are on 14.00 or below do not update whatsoever you are on golden firmware DO NOT UPDATE (your jailbreak is far stronger than anything we have currently),\" they write, before later adding that new firmware 14.42 is \"not patched.\" Last month, the hacker said they'd be sharing a jailbreak for version 14.23 once Sony patched the exploit , so it sounds like whatever they found still hasn't been fixed in the latest update. Even so, they previously said they'd be sharing it come January 1 regardless of Sony's actions. They previously suggested this current wave of jailbreaking would be the \"finale\" for their work , because it's becoming too intensive for the limited rewards. How true that winds up being remains to be seen, but Sony's updates will continue unabated, that's for sure. PlayStation exec thinks AI could be the cure to the games industry's budget problem",
-   "image": "https://cdn.mos.cms.futurecdn.net/ucFKdKDgXqBiraj5haUbDF-1920-80.jpg",
-   "ts": 1797342147.8913562,
-   "msg": 1749
-  },
-  "1b9aed04f757": {
-   "url": "https://www.ign.com/articles/sick-of-running-away-from-the-cops-in-gta-6-just-spray-everyone-with-poop",
-   "source": "IGN",
-   "title": "Sick of Running Away From the Cops in GTA 6? Just Spray Everyone With Poop",
-   "summary": "In what might be the funniest GTA 6 discovery yet, the best way to rob a jewellery store is to cover it in manure.",
-   "content": "In GTA 6 , the best way to evade the cops is by not alerting them in the first place. Once they're on your trail, they can be difficult to shake. Of course, it's also very easy to get someone to call them, so if you're robbing a jewelry store or a bank, you can practically guarantee that it'll end in a high-speed chase. However, one thoughtful GTA 6 player may have found a way to guarantee that you can pull off any robbery you want without anyone alerting the police. You won't even have to bring along a partner for crowd control, as this method gets rid of the NPCs and gives you as much time as you need to pick up the goods. The secret weapon? Manure. YOU CAN USE MANURE TO ROB ANY STORE IN GTA 6! This SECRET Trick Lets You Loot Everything With NO COPS! 😳🔥 #GTA6 #GTAVI #GTA https://t.co/4XhzP36ZnI — Millzaa (@Millzaatv_) December 13, 2026 Yes, you read that right. A strat being shared around by content creator Millzaa has given us our most unique — and digusting — robbery meta: spraying a store with manure until everyone runs out screaming. I tested this out myself, and was blown away by how well it works. Just find some manure (there's plenty right next to the tractor in the farm north of Belville), and then drive it back into the city. Find a target, and start spraying. As long as some of the manure lands in the store, patrons, clerks, and security guards alike should all come rushing out. That leaves the storefront completely empty, but still unlocked, so you can walk right in and start stealing. Be sure to disable the security alarm before you start stealing, otherwise that might summon the police. This might mean quickly knocking out a security guard in the back who was blissfully unaware of the poop incident on the shop floor. But with that done, you have zero witnesses to report the crime, and no alarm system to alert the cops. They weren't even called when I left, unlike other robberies without witnesses — it really was the perfect crime. Honestly, the hardest part of this is the set-up. The tractor that Millzaa recommends picking up is a bit out of the way, in the farms north of Belville. Worse yet, the nearest jewelry store to the tractor didn't seem suited for the job, since the entrace area was quite large and full of pedestrians. Hitting them with the tractor would absolutely get the police called. But don't let that put you off, just keep going until you find a store with an entrace right up close to the road, and you're all sorted. Alas, this is one of those things I can see being made harder in updates. As fun as this is, it all hinges around the fact that spraying the streets of Vice City with manure is not, currently, considered a crime. I even did it in front of a cop, and he didn't care. I do think that warrants one star, at least. Just in case it's taken away from us soon, I thoroughly recommend you try this out. I'm yet to see if the same thing works in banks, but if so, that could be an easy money maker. We’ve got the Official Grand Theft Auto 6 guide here on IGN, complete with comprehensive walkthroughs for every chapter and mission. No matter where you are in the story, you’ll want to check our guides to Chapter 1 Missables , Chapter 2 Missables , Chapter 3 Missables , and Chapter 4 Missables before moving on. Our guides and interactive map can also help you track down Standout Vehicles and Unique Weapon Variants , plus animals for Fishing and Hunting , collectibles like Discovered Styles , 1010 Murals , WAiNK Locations , and much more.",
-   "image": "https://assets-prd.ignimgs.com/2026/12/15/gtavi-18-1797337357684.jpg",
-   "ts": 1797342181.3832672,
-   "msg": 1750
-  },
-  "e1ea3ac2938f": {
-   "url": "https://www.videogameschronicle.com/news/a-number-of-bandai-namco-and-fromsoftware-titles-have-been-added-to-xboxs-disc-to-digital-service/",
-   "source": "VGC",
-   "title": "A number of Bandai Namco and FromSoftware titles have been added to Xbox’s disc-to-digital service",
-   "summary": "Square Enix is now one of the few major publishers left which isn't taking part yet",
-   "content": "Square Enix is now one of the few major publishers left which isn't taking part yet… Source",
-   "image": "https://www.videogameschronicle.com/files/2024/02/xbox-series-x-disc-drive-and-disc.jpg",
-   "ts": 1797342182.9401011,
-   "msg": 1751
-  },
-  "c96d9751f6f8": {
-   "url": "https://www.pcgamer.com/hardware/handheld-gaming-pcs/report-says-lenovos-legion-go-gen-2-will-be-getting-intels-top-of-the-line-mobile-chip-but-theres-a-pricing-shaped-elephant-in-the-room/",
-   "source": "PC Gamer",
-   "title": "Report says Lenovo's Legion Go Gen 2 will be getting Intel's top-of-the-line mobile chip, but there's a pricing-shaped elephant in the room",
-   "summary": "It is a very impressive chip.",
-   "content": "<p>James is a more recent PC gaming convert, often admiring graphics cards, cases, and motherboards from afar. It was not until 2019, after just finishing a degree in law and media, that they decided to throw out the last few years of education, build their PC, and start writing about gaming instead. In that time, he has covered the latest doodads, contraptions, and gismos, and loved every second of it. Hey, it’s better than writing case briefs.</p> Intel's Arc G3 Extreme chip is, well, extreme, and things are seemingly about to get more extreme next year as Lenovo is reportedly cramming the chip into its Legion Go Gen 2 handheld. That's according to Windows Latest , which reportedly managed to get its hands on product images and listing details for the handheld that is supposedly due to be announced at CES 2027. The new Lenovo Legion Go Gen 2 is reportedly keeping the 8.8-inch OLED display and detachable TrueStrike controllers (like Lenovo's answer to Nintendo's Joy-Cons), but is replacing the AMD Ryzen Z2 Extreme processor in the current lineup with Intel's own flagship handheld chip. If true, this would be Lenovo's first Intel gaming handheld ever, a testament to just how good the G3 Extreme is. In our testing, with both the MSI Claw EX AI+ CG3EM and Acer Predator Atlas 8 , the G3 Extreme outpaces the Z2 Extreme by around 30% to 50%, with it doubling the average fps of Metro Exodus. Notably, the listing reportedly says the new Legion Go 2 comes with \"up to\" a G3 Extreme, which means it might also get the standard Arc G3 chip. Windows Latest also reports that the new G3 Extreme Legion Go Gen 2 will be getting TMR joysticks. The last one already had Hall effect sticks, meaning there weren't any stick drift concerns before, but TMR sticks are more efficient with battery and more precise, which are both nice to have in a handheld. & 1080p gaming performance In a handful of games, with upscaling on and off (35 W plugged in) Black Myth Wukong (1080p Medium) Black Myth Wukong | Upscaling (1080p Medium) Cyberpunk 2077 (1080p Medium) Cyberpunk 2077 | Upscaling (1080p Medium) F1 24 (1080p Medium) F1 24 | Upscaling (1080p Medium) Horizon Zero Dawn (1080p Original) Horizon Zero Dawn | Upscaling (1080p Original) Metro Exodus Enhanced (1080p High) Avg FPS 1% Low FPS Acer Predator Atlas 8 (G3 Extreme) 34 25 Asus ROG Xbox Ally X 26 19 Asus ROG Xbox Ally X20 26 19 MSI Claw 8 EX AI+ CG3EM (Endurance mode) 24 20 MSI Claw 8 EX AI+ CG3EM (v1.0) 33 16 OneXPlayer OneXFly F1 Pro 22 16 0 10 20 30 40 Black Myth Wukong (1080p Medium) Data Product Value Acer Predator Atlas 8 (G3 Extreme) 34 Avg FPS, 25 1% Low FPS Asus ROG Xbox Ally X 26 Avg FPS, 19 1% Low FPS Asus ROG Xbox Ally X20 26 Avg FPS, 19 1% Low FPS MSI Claw 8 EX AI+ CG3EM (Endurance mode) 24 Avg FPS, 20 1% Low FPS MSI Claw 8 EX AI+ CG3EM (v1.0) 33 Avg FPS, 16 1% Low FPS OneXPlayer OneXFly F1 Pro 22 Avg FPS, 16 1% Low FPS Black Myth Wukong (1080p Medium) (PC Gamer): Acer Predator Atlas 8 (G3 Extreme) leads at 34 Avg FPS, followed by MSI Claw 8 EX AI+ CG3EM (v1.0) at 33 Avg FPS. Avg FPS 1% Low FPS Acer Predator Atlas 8 (G3 Extreme) 50 36 Asus ROG Xbox Ally X 39 30 Asus ROG Xbox Ally X20 40 35 MSI Claw 8 EX AI+ CG3EM (Endurance mode) 37 29 MSI Claw 8 EX AI+ CG3EM (v1.0) 50 28 OneXPlayer OneXFly F1 Pro 34 27 0 15 30 45 60 Black Myth Wukong | Upscaling (1080p Medium) Data Product Value Acer Predator Atlas 8 (G3 Extreme) 50 Avg FPS, 36 1% Low FPS Asus ROG Xbox Ally X 39 Avg FPS, 30 1% Low FPS Asus ROG Xbox Ally X20 40 Avg FPS, 35 1% Low FPS MSI Claw 8 EX AI+ CG3EM (Endurance mode) 37 Avg FPS, 29 1% Low FPS MSI Claw 8 EX AI+ CG3EM (v1.0) 50 Avg FPS, 28 1% Low FPS OneXPlayer OneXFly F1 Pro 34 Avg FPS, 27 1% Low FPS Black Myth Wukong | Upscaling (1080p Medium) (PC Gamer): Acer Predator Atlas 8 (G3 Extreme) leads at 50 Avg FPS, followed by MSI Claw 8 EX AI+ CG3EM (v1.0) at 50 Avg FPS. Avg FPS 1% Low FPS Acer Predator Atlas 8 (G3 Extreme) 52 36 Asus ROG Xbox Ally X 41 34 Asus ROG Xbox Ally X20 42 33 MSI",
-   "image": "https://cdn.mos.cms.futurecdn.net/Mtd9KE9GGKAYgcADYHEt2L-1920-80.jpg",
-   "ts": 1797342184.4891472,
-   "msg": 1752
-  },
   "11aee0b49046": {
    "url": "https://www.pcgamer.com/games/action/spyro-a-realm-beyond-was-made-in-2-years-without-generative-ai-we-move-like-a-speedboat/",
    "source": "PC Gamer",
@@ -12650,7 +12661,57 @@
    "image": "https://www.gematsu.com/wp-content/uploads/2026/12/WHITE-ALBUM2-Visual-Enhanced-Ann_12-22-26_001.jpg",
    "ts": 1797949638.259061,
    "msg": 2092
+  },
+  "b8e0b4b26f7b": {
+   "url": "https://www.eurogamer.net/marathon-pve-bungie-data-player-sentiment-symbiosis-update",
+   "source": "Eurogamer",
+   "title": "\"We broke some bones to reset them\" - Marathon's Symbiosis update and move towards PvE resulted in \"highest in-game satisfaction ever\", Bungie says",
+   "summary": "Marathon recently entered into a new era, and Bungie appears to have made the right call. The release of the game's massive Symbiosis update marked a new beginning for the struggling extraction shooter, turning it from an exclusively PvPvE experience into one that caters to Bungie's longtime PvE fans, and even purely-PvP players. Read more",
+   "content": "",
+   "image": "https://assetsio.gnwcdn.com/marathon-shells-header.png?width=690&quality=85&format=jpg&auto=webp",
+   "ts": 1797952563.8153777,
+   "msg": 2093
+  },
+  "2ed30c64cdeb": {
+   "url": "https://www.pcgamer.com/gaming-industry/playstation-socials-delete-nostalgic-christmas-post-after-its-pointed-out-the-incoming-no-disk-mandate-has-killed-that-experience-for-good/",
+   "source": "PC Gamer",
+   "title": "PlayStation socials delete nostalgic Christmas post after it's pointed out the incoming no-disk mandate has killed that experience for good",
+   "summary": "\"You're all completely out of touch.\"",
+   "content": "<p><br></p> Companies are big, complicated things—so it shouldn't be any surprise that, on occasion, a company like PlayStation might stub its own toe on itself. A recent, since-deleted post (thanks, Tom's Hardware ) on the PlayStationDE X account has smacked a comically-placed rake right into Sony's face. The post in question was a simple, innocuous question: \"Which PlayStation game did you find under the Christmas tree as a kid and never forget?\" The issue being, well, PlayStation's phasing out its production of discs , planning to completely digital in 2028. A date after which it will be impossible to find a PlayStation game under the tree. Well, kinda—you'll still likely get boxes with codes in 'em or gift cards, but the point stands that the experience of popping open a fresh disk and being able to actually play the videogame on Christmas day (rather than having to wait a couple hours to download it) will be well and truly gone. This has led to a truly historic ratio by DoesItPlay1 , an account dedicated to spreading knowledge of whether disc-based videogames can be played offline or not: \"You're all completely out of touch if you're posting stuff like this while you want to destroy exactly this experience starting in 2028,\" they write (machine-translated from German). At the time of writing, the post's sitting on 200,000 likes. Social media accounts for companies are typically run by individual employees or small internal teams, so it's not as if PlayStation's original tweet can be taken as an official statement by Sony, or anything. Likely the implication just didn't get caught in whatever editing process goes on over at PlayStationDE's socials. And while it probably should've been caught, it does raise a very good point: This whole anti-disk mandate is really hard to market as any kind of positive, even if you buy into the idea that discs are a thing of the past . Ending discs does quantifiably lead to less consumer choice , giving Sony the exclusive power to determine pricing on its console and killing the second-hand market. But beyond that, there's something sentimental being lost here, the idea of actually owning something physical and tangible. And you really can't do Christmas marketing around the idea of getting a code for a slow, laborious download. I'm imagining the commercial now, as little Timmy has to deliberate which game to delete on his SSD because the game he wanted is 150GB. Yeah, it doesn't hit right. 2027 games : All the upcoming games Best PC games : Our all-time favorites Free PC games : Freebie fest Best FPS games : Finest gunplay Best RPGs : Grand adventures Best co-op games : Better together",
+   "image": "https://cdn.mos.cms.futurecdn.net/PtwnLFKfjyUdppGfPnwpXY-1920-80.jpg",
+   "ts": 1797952565.4157128,
+   "msg": 2094
+  },
+  "7f779b076acf": {
+   "url": "https://www.ign.com/articles/ken-levine-the-big-interview-to-close-out-2026-and-look-ahead-to-judas-in-2027",
+   "source": "IGN",
+   "title": "Ken Levine: The Big Interview to Close Out 2026 and Look Ahead to Judas in 2027",
+   "summary": "Last week, following a long-awaited update on Judas in the form of a new trailer that gave us a release year – 2027 – I spoke to its creator, game director, and legendary game designer Ken Levine for an hour about a wide range of topics. Judas was of course the main focus, but our conversation also covered Levine's thoughts on AI use in game development, his involvement (or lack thereof...mostly) in the just-announced BioShock remake, what he thinks of GTA 6 from his game-designer perspective, and much more.",
+   "content": "Last week, following a long-awaited update on Judas in the form of a new trailer that gave us a release year – 2027 – I spoke to its creator, game director, and legendary game designer Ken Levine for an hour about a wide range of topics. Judas was of course the main focus, but our conversation also covered Levine's thoughts on AI use in game development, his involvement (or lack thereof...mostly) in the just-announced BioShock remake, what he thinks of GTA 6 from his game-designer perspective, and much more. [Editor's Note: This interview has been lightly edited for clarity.] Ryan McCaffrey : Well, how have you been? Because I feel like we haven't chatted in... Time just goes so quickly by that I don't think we've chatted in a while. Ken Levine : I've been basically working on Judas, trying to get it done. We're getting there. And I mean, good. Basically the same, just making a game like I always am and watching the world change around and the technology change. And we live in interesting times, but it's been bizarre how the intersections of what's happening with AI and the themes of the game have... When we started this, there were no LLMs and there was none of this sort of thing. And that's been interesting to watch this sort of thing become more emotionally... We're both dealing with AI and writing about AI at the same time as the AI is becoming more and more like the characters in the game in terms of their capabilities. Ryan McCaffrey : Yeah. Yeah, that's got to be strange. How about on the process side? Because obviously you know how long that we've been waiting for Judas. So at this point, where are you with AI in terms of game development – in the sense of, I can't imagine you're going to entertain it on the creative side, but what about on the process side? Is there anything where you're like, not necessarily even for Judas at this point, but maybe for the future? Are you looking at it like, \"Hey, maybe this can help speed things up next time?\" Ken Levine : Yeah, so I think you're accurate. I have a real distinction. There's a lot of themes in the game about automation and the whole plot involves basically people being automated out of being necessary, and that's Judas's issue. She doesn't want to be automated out of being necessary. But the problem with generative AI I think is... And look, you never know what's going to happen. We may have to all bow down to robot overlords one day, but I think the thing it can't do, it can read every Shakespeare play, but it doesn't know what happened inside of him to make him write \"To be or not to be.\" And if it's not on the internet, it doesn't have access to it. And we don't even understand what makes the creative spark [in humans]. AI has no f*cking idea what fun is. And how can it? And I think the difference in terms of generative, if you've got Claude and I've got Claude, the difference is going to be you and me if we're competing with each other. It's not going to be Claude because Claude is Claude. And it can get really, really good at a bunch of things, but it is the person who's interacting with it. And currently, I don't know if this type of AI is ever going to be able to... Well, it doesn't have access to that data set is the most simple thing. So that's not really something I'm looking at because I just don't think it can't do what we do. Now, there are lots of games coming out for it. You can see it happening. There's something about a human that... And when you watch AI videos, you feel this sort of uncanny valley. That question, is it ever going to cross that? And I'm not sure. And again, I can't predict the future, but right now it's not really interesting to me, the generative stuff at all. What's interesting is, how do you test a video game? How do you QA a game that can end up in so many states that no human, 20,000 QA testers couldn't get into all the states. So we do have [AI] pilots that can play the game. We've developed something that can play the game eve",
+   "image": "https://assets-prd.ignimgs.com/2026/12/21/kenlevine-neverescapingbioshock-blogroll-1797888355511.jpg",
+   "ts": 1797952567.0230935,
+   "msg": 2095
+  },
+  "dca12275429a": {
+   "url": "https://www.gamesradar.com/games/bioshock/bioshock-creator-says-ai-has-no-f-ng-idea-what-fun-is-so-it-cant-replace-human-devs-it-cant-experience-the-game/",
+   "source": "GamesRadar",
+   "title": "BioShock creator says AI \"has no f***ng idea what fun is,\" so it can't replace human devs",
+   "summary": "Ken Levine still thinks the tech has some uses, but he doesn't want it to \"be human at all\"",
+   "content": "null BioShock creator Ken Levine says that while AI is useful for bug testing, you can't remove the human element entirely because it has no idea if a game is actually good. Levine's next game, Judas, is set to be one that will react to how the player plays. Even in the new trailer showcased as The Game Awards 2026 , we saw how the game and storyline can change depending on whoever you side with between Sheriff Tom and his daughter Hope – with a third character, Queen Nefertiti, also set to factor into things as you try and survive. So naturally, there's a lot of moving parts, which is somewhere where AI analysis can be helpful, as far as Levine is concerned. Speaking to IGN , he asks, \"How do you QA a game that can end up in so many states that no human, 20,000 QA testers couldn't get into all the states?\" He explains the team has developed something that can play the game without even rendering it, and \"it can play a level 20 times an hour, 50 times an hour potentially, and find some types of bugs.\" However, that doesn't mean human QA testers are out of the picture entirely. He adds, \"The thing it can never tell you, like a QA tester can tell you, 'Is this fun?' It has no f*cking idea what fun is. And how can it? It can't experience the game because we don't know what fun is.\" Using AI to spot, report, and analyze bugs to find the causes of them \"removes all these incredibly tedious steps,\" and is something Levine singles out as useful, as well as \"a tool that has read the entire story.\" This is able to summarize previous scripts, \"so if it's 2:00 in the morning and I'm writing something and I forget what happened in the previous script, I don't need to go reread the previous script.\" Levine admits the tech is \"really useful\" for research, however, any semblance of AI trying to replicate a human element will be removed from the equation. He notes, \"I don't want its opinion about my writing. I give instructions. Do not suggest anything. Do not tell me I'm a good writer. Do not be human at all. Just be a tool that can soak up massive amounts of data that a human can't keep in their brain and help me at 2 in the morning when I need something summarized.\" This matches sentiment found from other developers, such as Hideo Kojima , who says he would only let AI \"handle the tedious tasks\" to cut down on time and cost. However, the question then becomes where do you draw the line? GTA 6 is the first \"truly next-gen\" game, says BioShock creator, as PS5 and Xbox Series X \"struggled\" to find that feeling.",
+   "image": "https://cdn.mos.cms.futurecdn.net/nsBqws2x7HnKkRo9Uj7T65-1920-80.jpg",
+   "ts": 1797952568.6432168,
+   "msg": 2096
+  },
+  "65ca3966880a": {
+   "url": "https://www.gamesradar.com/games/the-witcher/the-witcher-4-devs-tease-a-very-marvel-solution-for-the-witcher-3s-multiple-endings/",
+   "source": "GamesRadar",
+   "title": "The Witcher 4 devs tease a very Marvel \"solution\" for The Witcher 3's multiple endings",
+   "summary": "\"You cannot stop a cosmic event as a conjunction, and it will always come with cycles\"",
+   "content": "<p>Jasmine is a Senior Staff Writer at GamesRadar+. Raised in Hong Kong and having graduated with an English Literature degree from Queen Mary, University of London, she started her games journalism career as a freelancer with TheGamer and Tech Radar Gaming before joining GamesRadar+ full-time in 2023. (You might also have seen a few of her shorter reviews printed in SFX Magazine!)</p><p>As part of the Features team, her duties include attending game previews and key international conferences such as Gamescom and Digital Dragons in between regular interviews, opinion pieces, and the occasional news or guides stint. In her spare time, you'll likely find Jasmine thinking/talking about Resident Evil, purchasing another book she's unlikely to read, or complaining about the weather.</p> The Witcher 4 devs have hinted at how the upcoming RPG might honor player choice and different Witcher 3 endings with a little help from the multiverse-smashing cosmic event at the center of Ciri's adventure. \"We have many discussions about actually how to relate to endings,\" CD Projekt Red game director Sebastian Kalemba tells PC Gamer in an interview . \"And we have a solution for that.\" As the very source of the world's monsters, The Conjunction of the Spheres is something \"you cannot simply stop\". More importantly, \"it will always come with cycles.\" The catalysm is back for round two in The Witcher 4, bringing with it all the potential for temporal-blending that saw strange beasts and races appear on the Continent for the first time thousands of years prior, perhaps necessitating the creation of brand new witchers. Like, ahem, Ciri. So does that mean that the multiverse is officially a-go at CDPR? Kalemba is fairly taciturn in that regard, but it does sound like the Conjunction might be key to respecting all elements of The Witcher 3 's player choice and seeing them carried over to The Witcher 4's worldstate. As for what Ciri herself can do to stop a massive cosmic event – one \"with its own rhymes,\" Kalemba says, like a poem retold in slightly different refrains – well, she's not here to work miracles. It's \"not that we're actually picturing her like she's a messiah who's going to stop [the conjunction],\" hints Kalemba. \"No, it's actually about finding out [her] place in that very moment.\" The Witcher 4 uses \"all the lessons learned\" from Cyberpunk 2077, The Witcher 3, and all their expansions, CD Projekt Red lead says.",
+   "image": "https://cdn.mos.cms.futurecdn.net/8fkAQ2GyNQ22TryNsAajrP-1920-80.jpg",
+   "ts": 1797952621.46893,
+   "msg": 2097
   }
  },
- "updated_at": "2026-12-22T14:31:14Z"
+ "updated_at": "2026-12-22T15:20:57Z"
 }
