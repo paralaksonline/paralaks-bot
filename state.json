@@ -1,18 +1,6 @@
 {
  "telegram_offset": 990434174,
  "seen": {
-  "ac8adb09b6d2": 1796754381.6334465,
-  "b68921920a9e": 1796754381.6334465,
-  "705348fd62cf": 1796754519.044009,
-  "b8a6dfc1cf8e": 1796754519.0440388,
-  "8a88aa79f472": 1796754520.6224263,
-  "c1fca686e6ba": 1796754520.6225035,
-  "2682df0df7d6": 1796754522.1734176,
-  "47611289b42e": 1796754522.173482,
-  "2c58d1ed0e6d": 1796754523.8370783,
-  "ecf9211684d3": 1796754523.8371403,
-  "3ee461fbff7b": 1796754812.0585246,
-  "128d7eb9f4ae": 1796754813.6141531,
   "ae12de1dfb7d": 1796758310.2398906,
   "757e05ccee5e": 1796758310.2398906,
   "6b3ff755c9a8": 1796758310.2398906,
@@ -2265,63 +2253,15 @@
   "c761a515d15b": 1797963432.2386482,
   "12b678e64eb5": 1797963432.238755,
   "d99c31bf2a4c": 1797963432.2387621,
-  "d22d36a44cd5": 1797963432.2387707
+  "d22d36a44cd5": 1797963432.2387707,
+  "3a21d4463ed2": 1797966801.3721726,
+  "41845f002563": 1797966833.4019327,
+  "8778a90f7c32": 1797966833.4019692,
+  "84e95c48ea5e": 1797966835.3473535,
+  "03761cbe745b": 1797966835.3474216,
+  "39d477a34ae5": 1797966835.3474429
  },
  "sent": [
-  {
-   "id": "b8a6dfc1cf8e",
-   "ts": 1796754519.422284,
-   "source": "Polygon",
-   "title": "All Neighbors and favorite gifts in Petit Planet",
-   "game": "Petit Planet",
-   "event": "petit planet neighbors favorite gifts guide",
-   "msg": 1234
-  },
-  {
-   "id": "c1fca686e6ba",
-   "ts": 1796754520.9732976,
-   "source": "GamesRadar",
-   "title": "Quote of the Day by Skyrim and Fallout veteran Bruce Nesmith: \"No a**holes\"",
-   "game": "",
-   "event": "bruce nesmith reflects on bethesda studio culture",
-   "msg": 1235
-  },
-  {
-   "id": "47611289b42e",
-   "ts": 1796754522.636963,
-   "source": "Insider Gaming",
-   "title": "Xbox Brings GTA 6 to Samsung Smart TVs Without a Console",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 xbox cloud gaming samsung tv",
-   "msg": 1236
-  },
-  {
-   "id": "ecf9211684d3",
-   "ts": 1796754524.2819247,
-   "source": "Insider Gaming",
-   "title": "All Character Deaths in GTA 6—Every Death Scene",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 all character deaths guide",
-   "msg": 1237
-  },
-  {
-   "id": "3ee461fbff7b",
-   "ts": 1796754812.4140046,
-   "source": "GamesRadar",
-   "title": "PlayStation devs have till December 2027 to make their final physical games, according to new report",
-   "game": "",
-   "event": "playstation physical games deadline december 2027 report",
-   "msg": 1238
-  },
-  {
-   "id": "128d7eb9f4ae",
-   "ts": 1796754813.963975,
-   "source": "Polygon",
-   "title": "All pool table fragment locations in Subnautica 2",
-   "game": "Subnautica 2",
-   "event": "subnautica 2 pool table fragment locations guide",
-   "msg": 1239
-  },
   {
    "id": "84d1181ff3ab",
    "ts": 1796758352.433882,
@@ -9494,19 +9434,18 @@
    "game": "Drunken Goddess Reflux",
    "event": "drunken goddess reflux sells 3 million copies",
    "msg": 2106
+  },
+  {
+   "id": "8778a90f7c32",
+   "ts": 1797966834.147263,
+   "source": "Insider Gaming",
+   "title": "Injustice 3 Hal Jordan Skin Revealed in New Listing",
+   "game": "Injustice 3",
+   "event": "injustice 3 hal jordan skin revealed",
+   "msg": 2107
   }
  ],
  "pending": {
-  "651c86646326": {
-   "url": "https://www.polygon.com/the-witcher-4-everything-we-know-geralt-ciri-story-where-when/",
-   "source": "Polygon",
-   "title": "Everything We Know About The Witcher 4",
-   "summary": "Explore how The Witcher 4 follows The Witcher 3, with Ciri, Cintra, the Scoia'tael, and new lore.",
-   "content": "Sharpen your swords, polish your medallions, and brush up on your Signs , monster hunters, because The Witcher will be back…in two more years. 2028 is not exactly around the corner, but at least the spectacular trailer for The Witcher 4 at The Game Awards gave us plenty to talk about while we wait for CD Projekt Red to reveal more.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/sharedimages/2026/12/the-witcher-4-press-image-6.jpg",
-   "ts": 1797348252.9614413,
-   "msg": 1762
-  },
   "656b333272a8": {
    "url": "https://www.pcgamer.com/games/grand-theft-auto/grand-theft-auto-6s-metal-radio-station-cohost-vetoed-bands-one-of-which-may-have-been-avenged-sevenfold-i-hate-this-f-king-band/",
    "source": "PC Gamer",
@@ -12496,7 +12435,17 @@
    "image": "https://cdn.mos.cms.futurecdn.net/G85b2Jnz7HEX5JKQ75RkuD-1920-80.png",
    "ts": 1797963431.038534,
    "msg": 2106
+  },
+  "8778a90f7c32": {
+   "url": "https://insider-gaming.com/injustice-3-hal-jordan-skin-revealed-in-new-listing/",
+   "source": "Insider Gaming",
+   "title": "Injustice 3 Hal Jordan Skin Revealed in New Listing",
+   "summary": "Injustice 3 pre-orders are now live, and a listing has revealed the premium edition's exclusive Hal Jordan skin. The post Injustice 3 Hal Jordan Skin Revealed in New Listing appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1797966834.1472678,
+   "msg": 2107
   }
  },
- "updated_at": "2026-12-22T18:21:07Z"
+ "updated_at": "2026-12-22T19:17:49Z"
 }
