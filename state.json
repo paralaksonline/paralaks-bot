@@ -2232,7 +2232,10 @@
   "daf2ce2a45ff": 1797969616.9544384,
   "287ad9d2f79e": 1797969616.9544466,
   "3673b9b6e04d": 1797969618.5517476,
-  "a997244e97f2": 1797972066.6463966
+  "a997244e97f2": 1797972066.6463966,
+  "33496199cfb1": 1797974171.9598238,
+  "c7ae6350e121": 1797974173.7924693,
+  "53ca13bc9f42": 1797974173.7925363
  },
  "sent": [
   {
@@ -9317,29 +9320,27 @@
    "game": "Roblox",
    "event": "ftc sues roblox child safety",
    "msg": 2109
+  },
+  {
+   "id": "33496199cfb1",
+   "ts": 1797974172.5923512,
+   "source": "Insider Gaming",
+   "title": "Star Wars: KOTOR Remake Won’t Be a Day-One Xbox Game Pass Release",
+   "game": "Star Wars: Knights of the Old Republic Remake",
+   "event": "kotor remake not coming to game pass day one",
+   "msg": 2110
+  },
+  {
+   "id": "53ca13bc9f42",
+   "ts": 1797974174.2574415,
+   "source": "PC Gamer",
+   "title": "Lost Ark players, it's time to get ready for the big handover in January",
+   "game": "Lost Ark",
+   "event": "lost ark publisher handover scheduled for january",
+   "msg": 2111
   }
  ],
  "pending": {
-  "5e03b78fbb5c": {
-   "url": "https://www.videogameschronicle.com/guide/gta-6-fastest-bike-nagasaki-sfb-1000-motorcycle-location/",
-   "source": "VGC",
-   "title": "GTA 6 Fastest Bike: Nagasaki SFB 1000 motorcycle location",
-   "summary": "How to get the fastest motorcycle in Grand Theft Auto 6, the SFB 1000, for free",
-   "content": "How to get the fastest motorcycle in Grand Theft Auto 6, the SFB 1000… Source",
-   "image": "https://www.videogameschronicle.com/files/2026/12/GTA-6-Fastest-Bike-Nagasaki-SFB-1000-motorcycle-location-2.jpg",
-   "ts": 1797348257.6649296,
-   "msg": 1765
-  },
-  "7291720edaf1": {
-   "url": "https://www.gamesradar.com/games/final-fantasy/final-fantasy-7-remake-trilogy-was-so-risky-that-it-sends-shivers-down-my-spine-lead-says-but-he-wouldnt-change-the-jrpgs-3-part-split-we-would-have-had-to-cut-too-much/",
-   "source": "GamesRadar",
-   "title": "Final Fantasy 7 Remake trilogy was so risky that it \"sends shivers down my spine,\" lead says",
-   "summary": "\"If I could go back with everything I know today, I would stick with three instalments,\" said Naoki Hamaguchi",
-   "content": "<p>Jasmine is a Senior Staff Writer at GamesRadar+. Raised in Hong Kong and having graduated with an English Literature degree from Queen Mary, University of London, she started her games journalism career as a freelancer with TheGamer and Tech Radar Gaming before joining GamesRadar+ full-time in 2023. (You might also have seen a few of her shorter reviews printed in SFX Magazine!)</p><p>As part of the Features team, her duties include attending game previews and key international conferences such as Gamescom and Digital Dragons in between regular interviews, opinion pieces, and the occasional news or guides stint. In her spare time, you'll likely find Jasmine thinking/talking about Resident Evil, purchasing another book she's unlikely to read, or complaining about the weather.</p> Final Fantasy 7 Remake being a JRPG trilogy was an \"extremely risky project\" for Square Enix, the director reveals, and reflecting on that risk kinda makes him sweat. \"Even though [Final Fantasy] Revelation hasn't launched yet, you could say that it's still a success from a business point of view,\" Naoki Hamaguchi tells French publication JeuxVideos (translated by GamesRadar+) of the upcoming final instalment. \"Looking back today, I'd say it was of course an extremely risky project, because when you make a remake in multiple parts, you're putting your company's reputation on the line. And if the first had not sold well, even making the second would have proven a huge risk for the business. So when I think about it, I think it was a very risky project after all, and that kind of sends shivers down my spine.\" Yet even with the commercial risk taken, Hamaguchi stands by the decision; \"If I could go back with everything I know today, I would stick with three instalments,\" he says. \"If we tried to make it a single game, we would have had to cut too much.\" Interesting take there, given how much Final Fantasy 7 Rebirth and Remake both add to the 1997 original. Yet when asked whether he had any regrets in hindsight, Hamaguchi wrestles with whether he could have somehow packed even more into Remake – including \"more freedom in Remake's Midgar,\" he says. Ultimately, the team's hands were tied by the story's progression: \"You are a bit short on time [in Midgar] because it's essentially a race. So while I think it would have been good to give more freedom to players, if we had done that, it would have completely changed the storyline[...] But I think I made the right choice.\" Final Fantasy 7 Revelation file size even bigger than Square Enix warned, calling for at least 250 GB for the new JRPG – even more than GTA 6",
-   "image": "https://cdn.mos.cms.futurecdn.net/9WraauTXtvt6PyL8Xgn8ia-1920-80.jpg",
-   "ts": 1797348259.2213922,
-   "msg": 1766
-  },
   "42270d479eef": {
    "url": "https://www.gamesradar.com/games/the-witcher/the-witcher-4-star-lady-gaga-actually-played-cd-projekt-reds-rpg-series-before-taking-the-role-i-already-knew-the-storytelling-and-the-feeling-of-the-world/",
    "source": "GamesRadar",
@@ -12319,7 +12320,27 @@
    "image": "https://cdn.mos.cms.futurecdn.net/YNHi59JkD3MbZAtUNyzFum-1920-80.jpg",
    "ts": 1797969629.3150945,
    "msg": 2109
+  },
+  "33496199cfb1": {
+   "url": "https://insider-gaming.com/kotor-remake-not-coming-to-game-pass-at-launch/",
+   "source": "Insider Gaming",
+   "title": "Star Wars: KOTOR Remake Won’t Be a Day-One Xbox Game Pass Release",
+   "summary": "Saber CEO Matt Karch confirms Star Wars: KOTOR Remake won't launch on Xbox Game Pass despite the leaked trailer mentioning the service. The post Star Wars: KOTOR Remake Won’t Be a Day-One Xbox Game Pass Release appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1797974172.5923553,
+   "msg": 2110
+  },
+  "53ca13bc9f42": {
+   "url": "https://www.pcgamer.com/games/mmo/lost-ark-players-its-time-to-get-ready-for-the-big-handover-in-january/",
+   "source": "PC Gamer",
+   "title": "Lost Ark players, it's time to get ready for the big handover in January",
+   "summary": "The MMO is changing hands in just a few weeks, and new publisher Smilegate wants everyone to know what to expect.",
+   "content": "null It feels like years ago (to me, anyway) but it was actually just in August that Amazon dropped its Lost Ark and Throne and Liberty MMOs , marking the final end of its big MMO era. The one upside was that the games weren't being closed, but were instead being handed off to new publishers: Throne and Liberty went to NC, and Smilegate got Lost Ark. The NC era of Throne and Liberty kicked off in November, and Lost Ark will make the move to Smilegate on January 17, 2027. With the big day fast approaching, Amazon has posted a \"what to expect\" update on Steam to ensure that everyone is ready for the big change. There's really not too much to worry about: Characters, progression, inventory, game data and entitlements, and in-game currency and wallet balances will all be unchanged after Smilegate takes over. However, in-game mail will not be transferred, and that means any rewards waiting in your messages—compensation rewards, month update gifts, first-time login rewards—will also be lost if they're not claimed before the changeover process begins on January 17. All auction house listings will also be cancelled, and the items on the block returned to their owners. Other things that won't transfer between publishers: In-game mail (titles and body content) Friends list memos and group names Blacklist memos Guild member nicknames and memos Stronghold gift messages and quiz data Chat history If for some reason you opted out of transferring your Lost Ark account from Amazon to Smilegate, you will have to begin with an all-new account once the new publisher takes over; your existing character, items, and currencies will be lost. If you opted out and have since changed your mind about it, you have until January 12 to submit an \"opt-out reversal ticket\" via the chat support feature at help.playlostark.com . If you haven't opted out and want to, too bad, because the opt-out period ended on November 10. For the full details on everything that's going to happen when the changeover date arrives, hit up the Lost Ark transition FAQ . Kwizly poll: How many games did you finish this year? 2027 games : All the upcoming games Best PC games : Our all-time favorites Free PC games : Freebie fest Best FPS games : Finest gunplay Best RPGs : Grand adventures Best co-op games : Better together",
+   "image": "https://cdn.mos.cms.futurecdn.net/vrHSyeCAaUp3R3paJedNYC-1920-80.jpg",
+   "ts": 1797974174.2574453,
+   "msg": 2111
   }
  },
- "updated_at": "2026-12-22T20:45:01Z"
+ "updated_at": "2026-12-22T21:20:10Z"
 }
