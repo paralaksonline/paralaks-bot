@@ -1,14 +1,6 @@
 {
  "telegram_offset": 990434174,
  "seen": {
-  "2040e038cc19": 1796751422.1651852,
-  "2bd6fe08606a": 1796751423.7885618,
-  "14e51f3cf07b": 1796751425.3743098,
-  "6bfef8533e9a": 1796751425.374381,
-  "dad4883a4695": 1796751425.3743873,
-  "6d7f8dca645e": 1796751426.961156,
-  "2c7260dfe625": 1796751428.6231055,
-  "ef0ba75e8bb5": 1796751428.6231902,
   "ac8adb09b6d2": 1796754381.6334465,
   "b68921920a9e": 1796754381.6334465,
   "705348fd62cf": 1796754519.044009,
@@ -2267,54 +2259,15 @@
   "7c38208cd931": 1797960781.9013472,
   "1f67ba6e4023": 1797960781.901429,
   "deb3ca469866": 1797960781.901439,
-  "ed456029322e": 1797960783.4131658
+  "ed456029322e": 1797960783.4131658,
+  "35f317148cea": 1797963403.3207977,
+  "964eea4c7b9f": 1797963430.3224087,
+  "c761a515d15b": 1797963432.2386482,
+  "12b678e64eb5": 1797963432.238755,
+  "d99c31bf2a4c": 1797963432.2387621,
+  "d22d36a44cd5": 1797963432.2387707
  },
  "sent": [
-  {
-   "id": "2040e038cc19",
-   "ts": 1796751422.5884073,
-   "source": "VGC",
-   "title": "BAFTA Awards says games that use AI won’t be banned, but ‘the emphasis really is on the human contribution’",
-   "game": "",
-   "event": "bafta awards outlines ai usage policy for games",
-   "msg": 1229
-  },
-  {
-   "id": "2bd6fe08606a",
-   "ts": 1796751424.1741726,
-   "source": "VGC",
-   "title": "GTA 6: Ten Pin trophy and achievement guide",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 ten pin trophy achievement guide",
-   "msg": 1230
-  },
-  {
-   "id": "dad4883a4695",
-   "ts": 1796751425.7609992,
-   "source": "GamesRadar",
-   "title": "Indie game where you get drunk with anime girl hits Steam with \"Overwhelmingly Positive\" reviews",
-   "game": "Drunken Goddess Reflux",
-   "event": "indie game drunken goddess reflux hits steam",
-   "msg": 1231
-  },
-  {
-   "id": "6d7f8dca645e",
-   "ts": 1796751427.4229555,
-   "source": "GamesRadar",
-   "title": "Despite BioWare closure and layoffs, EA co-founder says controversial $55b buyout will work",
-   "game": "",
-   "event": "ea co founder defends 55b buyout despite layoffs",
-   "msg": 1232
-  },
-  {
-   "id": "ef0ba75e8bb5",
-   "ts": 1796751429.26377,
-   "source": "Insider Gaming",
-   "title": "Riot Games Brings League of Legends and TFT to Roblox",
-   "game": "Roblox",
-   "event": "riot games brings league of legends and tft to roblox",
-   "msg": 1233
-  },
   {
    "id": "b8a6dfc1cf8e",
    "ts": 1796754519.422284,
@@ -9532,19 +9485,18 @@
    "game": "The Witcher 4",
    "event": "the witcher 4 nonlinearity in kovir and cintra arcs",
    "msg": 2105
+  },
+  {
+   "id": "964eea4c7b9f",
+   "ts": 1797963431.0385303,
+   "source": "PC Gamer",
+   "title": "After cancelling its planned demo over AI cloning fears, Drunken Goddess Reflux sells more than 3 million copies in just 2 weeks",
+   "game": "Drunken Goddess Reflux",
+   "event": "drunken goddess reflux sells 3 million copies",
+   "msg": 2106
   }
  ],
  "pending": {
-  "4cf5539ed3b3": {
-   "url": "https://www.gematsu.com/2026/12/robot-party-brawler-crushed-nuts-announced-for-ps5-xbox-series-xbox-one-switch-and-pc-now-available",
-   "source": "Gematsu",
-   "title": "Robot party brawler Crushed Nuts announced for PS5, Xbox Series, Xbox One, Switch, and PC; now available",
-   "summary": "Publisher poncle presents and developer Clever Beans have announced Crushed Nuts",
-   "content": "Publisher poncle presents and developer Clever Beans have announced Crushed Nuts… Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Crushed-Nuts-Launch_12-15-26.jpg",
-   "ts": 1797348251.3127437,
-   "msg": 1761
-  },
   "651c86646326": {
    "url": "https://www.polygon.com/the-witcher-4-everything-we-know-geralt-ciri-story-where-when/",
    "source": "Polygon",
@@ -12534,7 +12486,17 @@
    "image": "https://cdn.mos.cms.futurecdn.net/SLjr6ocsKG2sr7BGPYqXwA-1920-80.jpg",
    "ts": 1797960782.2130356,
    "msg": 2105
+  },
+  "964eea4c7b9f": {
+   "url": "https://www.pcgamer.com/games/strategy/after-cancelling-its-planned-demo-over-ai-cloning-fears-drunken-goddess-reflux-sells-more-than-3-million-copies-in-just-2-weeks/",
+   "source": "PC Gamer",
+   "title": "After cancelling its planned demo over AI cloning fears, Drunken Goddess Reflux sells more than 3 million copies in just 2 weeks",
+   "summary": "It all seems to have worked out for the best.",
+   "content": "null It's been quite a journey for Drunken Goddess Reflux , the demonic Russian roulette drinking game that launched on Steam earlier this month, but the ending seems to be happy. Developer Fuyuki Hayashi announced on Steam today that just two weeks after launch, the game has sold more than three million copies. This is especially notable because of that \"journey\" I mentioned. Alliance Arts had planned to release a demo for Drunken Goddess Reflux on October 19, but cancelled it at the last minute over worries that unethical slop merchants would use AI to clone the game and release it ahead of the real thing. The team instead opted for closed playtests, with various \"participation requirements\" in place to (hopefully) ensure that not too much of Drunken Goddess Reflux was revealed to the public ahead of release. It must have worked, because Drunken Goddess Reflux made a big splash at launch, quickly landing on Steam's most-played list with more than 128,000 concurrent players . No real shocker, then, that it sold pretty well too. \"Thank you so much for playing Drunken Goddess Reflux,\" Hayashi wrote in a Steam update . \"Today, our cumulative sales passed three million copies! \"We on the dev team are truly happy to see so many of you around the world enjoying a night with Femme Soule, sharing your own stories about it, and finding new charms in her through streams and fan creations.\" I gave Drunken Goddess Reflex a shot, and its appeal became evident very quickly. Superficially, it's a very simple game: The cute, murderous demonic bartender pours three shots of infernal liquor, you each choose one, and bottoms up. First one to puke loses, so the overarching goal is to take the shot with the lowest alcohol content: Cards are earned each round that can help with the choice, and souls that are released alongside the usual chunder (at least, I assume it's the usual) when the demon upchucks can also be used to get an edge on the action. And there are hints of other deeper and darker things going on: I've only played a few rounds but it's already evident that Drunken Goddess Reflux is more than just a simple, silly virtual drinking game. Even though this isn't what I'd usually consider my kind of game, I'm eager to get back to it. Drunken Goddess Reflux (also known as Pukey Goddess Shot Trick in some regions, and honestly I can't decide which title I like better) is still ticking along nicely, too. Two weeks after launch it remains in Steam's top 100 list, and currently has more than 21,000 people playing. Kwizly poll: How many games did you finish this year? 2027 games : All the upcoming games Best PC games : Our all-time favorites Free PC games : Freebie fest Best FPS games : Finest gunplay Best RPGs : Grand adventures Best co-op games : Better together",
+   "image": "https://cdn.mos.cms.futurecdn.net/G85b2Jnz7HEX5JKQ75RkuD-1920-80.png",
+   "ts": 1797963431.038534,
+   "msg": 2106
   }
  },
- "updated_at": "2026-12-22T17:36:57Z"
+ "updated_at": "2026-12-22T18:21:07Z"
 }
