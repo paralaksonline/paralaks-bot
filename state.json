@@ -1,24 +1,6 @@
 {
  "telegram_offset": 990434174,
  "seen": {
-  "291abcd65157": 1796734803.0355906,
-  "50b8a431ac2f": 1796734803.0355906,
-  "153e7400f05b": 1796734803.0355906,
-  "65a9645a7391": 1796734803.0355906,
-  "76425c1f1fdc": 1796734803.0355906,
-  "342a18e27421": 1796734975.862637,
-  "1b46c01ffdc0": 1796734975.8626654,
-  "778722c08aa3": 1796734975.862671,
-  "d6aaa2ff1f4d": 1796734977.6027844,
-  "718008168221": 1796734977.602807,
-  "51c3c7799408": 1796734979.2970846,
-  "9d0726516a82": 1796734979.2971387,
-  "8d13da8e8b42": 1796734980.9035444,
-  "4cbcd307007b": 1796735027.2218645,
-  "d945ab7c0d12": 1796735027.2219064,
-  "2796d9ae0ded": 1796735027.2219136,
-  "e446e2efe655": 1796735027.2219195,
-  "44df32a6ed5e": 1796735027.2219236,
   "7523acc27d9a": 1796739571.4244597,
   "19cd3a323282": 1796739571.4244597,
   "e165c87a9653": 1796739571.4244597,
@@ -2308,36 +2290,16 @@
   "8161101fe9db": 1797942800.6087775,
   "1de14d5b7910": 1797942800.608852,
   "d6ba6d859c10": 1797943024.5323067,
-  "b684a47247e3": 1797943026.173714
+  "b684a47247e3": 1797943026.173714,
+  "688a07a89640": 1797946517.0797007,
+  "e8e3b725efff": 1797946547.6096175,
+  "419391e2bce5": 1797946547.6096494,
+  "67a60e52c91d": 1797946549.3482761,
+  "be4fbef19a21": 1797946549.3482966,
+  "bad56939c8aa": 1797946551.0088003,
+  "bbe5694f5a05": 1797946554.1039467
  },
  "sent": [
-  {
-   "id": "778722c08aa3",
-   "ts": 1796734976.4027028,
-   "source": "Eurogamer",
-   "title": "Leaked Star Wars KOTOR remake screenshots appear ahead of rumoured Game Awards reveal",
-   "game": "Star Wars: Knights of the Old Republic Remake",
-   "event": "kotor remake screenshots leaked",
-   "msg": 1196
-  },
-  {
-   "id": "718008168221",
-   "ts": 1796734978.096991,
-   "source": "Insider Gaming",
-   "title": "NRG to Miss Red Bull Home Ground with Visa Issues",
-   "game": "Valorant",
-   "event": "nrg misses red bull home ground",
-   "msg": 1197
-  },
-  {
-   "id": "9d0726516a82",
-   "ts": 1796734979.7034771,
-   "source": "GamesRadar",
-   "title": "\"Anime Grand Theft Auto\" shows off martial arts combat and Spider-Man swinging in new trailer",
-   "game": "",
-   "event": "anime style gta like game trailer",
-   "msg": 1198
-  },
   {
    "id": "cd310ccfc046",
    "ts": 1796739599.0941966,
@@ -9717,39 +9679,36 @@
    "game": "BioShock Remake",
    "event": "ken levine briefly consulted on bioshock remake",
    "msg": 2088
+  },
+  {
+   "id": "419391e2bce5",
+   "ts": 1797946548.148193,
+   "source": "IGN",
+   "title": "Modders Behind Popular Crusader Kings 3 Overhauls Protest Paradox AI Push",
+   "game": "Crusader Kings III",
+   "event": "crusader kings 3 modders protest paradox ai push",
+   "msg": 2089
+  },
+  {
+   "id": "be4fbef19a21",
+   "ts": 1797946549.8087316,
+   "source": "VGC",
+   "title": "Way of the Sword devs want more regular Onimusha releases",
+   "game": "Onimusha",
+   "event": "capcom developers want more regular onimusha releases",
+   "msg": 2090
+  },
+  {
+   "id": "bad56939c8aa",
+   "ts": 1797946552.9038677,
+   "source": "Insider Gaming",
+   "title": "Methodical Games Has Started Hiring For Multiple Lead Positions For Next Halo Game",
+   "game": "Halo",
+   "event": "methodical games hiring for next halo game",
+   "msg": 2091
   }
  ],
  "pending": {
-  "2d73a8572152": {
-   "url": "https://www.gematsu.com/2026/12/muramasa-revenant-blades-the-tale-of-momohime-gameplay",
-   "source": "Gematsu",
-   "title": "Muramasa: Revenant Blades ‘The Tale of Momohime’ gameplay",
-   "summary": "Publisher Marvelous and developer Vanillaware have released a new gameplay video of side-scrolling action RPG …",
-   "content": "Publisher Marvelous and developer Vanillaware have released a new gameplay video of side-scrolling action RPG … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Muramasa-Momohime_12-15-26.jpg",
-   "ts": 1797342139.9478767,
-   "msg": 1744
-  },
-  "578d449a9340": {
-   "url": "https://www.gematsu.com/2026/12/mago-hyperdelicious-edition-for-ps5-switch-launches-january-28-2027",
-   "source": "Gematsu",
-   "title": "Mago: Hyperdelicious Edition for PS5, Switch launches January 28, 2027",
-   "summary": "Retro 2D platformer Mago: Hyperdelicious Edition will launch for PlayStation 5 and Switch on January …",
-   "content": "Retro 2D platformer Mago: Hyperdelicious Edition will launch for PlayStation 5 and Switch on January … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Mago-PS5-Switch_12-15-26.jpg",
-   "ts": 1797342141.5036154,
-   "msg": 1745
-  },
-  "54e4b735fdd7": {
-   "url": "https://www.gematsu.com/2026/12/chinese-historical-action-rpg-wei-qing-announced-for-pc",
-   "source": "Gematsu",
-   "title": "Chinese historical action RPG Wei Qing announced for PC",
-   "summary": "Far Away and Noctuary developer Gratesca Studio has announced Wei Qing, a Chinese historical action …",
-   "content": "Far Away and Noctuary developer Gratesca Studio has announced Wei Qing, a Chinese historical action … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Wei-Qing-Ann_12-15-26.jpg",
-   "ts": 1797342143.0777733,
-   "msg": 1746
-  },
   "eaad144b2ada": {
    "url": "https://www.gematsu.com/2026/12/demon-slayer-kimetsu-no-yaiba-mobile-kengeki-launches-in-spring-2027",
    "source": "Gematsu",
@@ -12719,7 +12678,37 @@
    "image": "https://assetsio.gnwcdn.com/bioshock-big-daddy.jpeg?width=690&quality=85&format=jpg&auto=webp",
    "ts": 1797943026.5536604,
    "msg": 2088
+  },
+  "419391e2bce5": {
+   "url": "https://www.ign.com/articles/crusader-kings-3-overhaul-devs-no-ai",
+   "source": "IGN",
+   "title": "Modders Behind Popular Crusader Kings 3 Overhauls Protest Paradox AI Push",
+   "summary": "Modders behind the Game of Thrones, Elder Scrolls, and Dragon Age overhauls for Crusader Kings 3 totally reject AI after Paradox's latest controversy.",
+   "content": "Paradox came under fire earlier this month when it was revealed that the latest Crusader Kings 3 expansion, Silk and Silver, heavily used generative AI. In response, the studio confirmed that it had gone all-in on AI, using it across its other games too. The fact that this was used at all, let alone not even disclosed, immediately sparked backlash. And now, fans are drawing a line in the sand, with the teams behind three popular overhaul mods for Crusader Kings 3 refusing to follow in Paradox's footsteps. One of them even refused to make their work compatible with official updates made with AI. One of the mods in question is A Game of Thrones, an overhaul that essentially turns CK3 into a strategy game based on the A Song of Ice and Fire series. It has a huge following, with more than 100,000 members in its Discord server (which also hosts an older overhaul for Crusader Kings 2). A fan asked the team if this would change plans for future A Game of Thrones updates, since they have previously taken a stance against AI. \"AGOT maintains its existing policy to not use AI in the making of the mod itself and plans to continue compatching as normal once we finish compatching the last two dlcs, as slowgoing as it has been,\" said developer LordVader3000 . Thedas at War, a similar overhaul mod centred around Dragon Age, has also taken this stance. \"As you know, our team feels strongly about the integrity of human-made work, and it will likely not surprise you that we are disappointed in Paradox's decision to use generative AI in their development pipeline for CK3, as well as the general obfuscation/delay in giving proper disclosure,\" a statement put out by the team read. The team has decided to continue patching Thedas at War so it works with future updates, but vowed to \"replace DLC content with human-made work\" wherever possible. However, the team behind the Elder Kings overhaul — which is based on The Elder Scrolls — has decided that it will not be making its work compatible with future CK3 releases at all. \"Elder Kings 2 will be compatched to Silk and Silver because we have already done most of the work before we realised the extent of AI usage in Crusader Kings 3 development,\" the statement read. \"However, we have no plans to compatch any future Crusader Kings 3 game versions or DLC going forward, with the exception of some patches and bugfixes in the coming months. \"Continuing to compatch to sloptent written by Claude, reviewed by Claude, and shipped by Claude is a genuine nightmare scenario when we want to focus on creating and improving content in the mod.\" In all three examples here, we see that the community is largely unified against Paradox's actions. This could prove problematic for Paradox when so many players experience CK3 through these overhauls; there could be little incentive to buy expansions if your favourite modder isn't accomodating them anymore. Silk and Silver itself has been rejected by fans, launching to overwhelmingly negative reviews on Steam. Regardless, it doesn't seem that Paradox will be backing down anytime soon. It was recently reported that the company has made AI usage mandatory for developers .",
+   "image": "https://assets-prd.ignimgs.com/2026/12/21/crusader-kings-3-a-game-of-thrones-overhaul-1797874414007.jpg",
+   "ts": 1797946548.148196,
+   "msg": 2089
+  },
+  "be4fbef19a21": {
+   "url": "https://www.videogameschronicle.com/news/way-of-the-sword-devs-want-more-regular-onimusha-releases/",
+   "source": "VGC",
+   "title": "Way of the Sword devs want more regular Onimusha releases",
+   "summary": "Capcom leads share vague ideas for what the next Onimusha game could look like",
+   "content": "Capcom leads share vague ideas for what the next Onimusha game could look like… Source",
+   "image": "https://www.videogameschronicle.com/files/2026/08/Onimusha-.jpg",
+   "ts": 1797946549.8087344,
+   "msg": 2090
+  },
+  "bad56939c8aa": {
+   "url": "https://insider-gaming.com/methodical-games-hiring-halo-game/",
+   "source": "Insider Gaming",
+   "title": "Methodical Games Has Started Hiring For Multiple Lead Positions For Next Halo Game",
+   "summary": "Methodical Games has ramped up hiring for the next Halo game, and is currently looking to fill multiple lead-level positions. The post Methodical Games Has Started Hiring For Multiple Lead Positions For Next Halo Game appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1797946552.9038708,
+   "msg": 2091
   }
  },
- "updated_at": "2026-12-22T12:41:02Z"
+ "updated_at": "2026-12-22T13:39:51Z"
 }
