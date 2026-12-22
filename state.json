@@ -1,8 +1,6 @@
 {
  "telegram_offset": 990434174,
  "seen": {
-  "6bef66cf2f56": 1796702980.4647481,
-  "8ab5bc07565a": 1796702981.9889097,
   "88b35cb14ddb": 1796710757.1257296,
   "5aae68abf27d": 1796719853.1930737,
   "10ca74f345fb": 1796723930.8527396,
@@ -2302,27 +2300,10 @@
   "e8577470ceba": 1797899819.0940228,
   "8bcafa56e1da": 1797899819.0940526,
   "75d918202451": 1797903840.2500706,
-  "1646c6075032": 1797906778.768359
+  "1646c6075032": 1797906778.768359,
+  "b61a5d748a0a": 1797913133.7993906
  },
  "sent": [
-  {
-   "id": "6bef66cf2f56",
-   "ts": 1796702980.788791,
-   "source": "Gematsu",
-   "title": "PlayStation Portal system update now available, adds cloud streaming for child accounts, redesigned quick menu, and more",
-   "game": "PlayStation Portal",
-   "event": "playstation portal system update adds cloud streaming",
-   "msg": 1184
-  },
-  {
-   "id": "8ab5bc07565a",
-   "ts": 1796702982.3082392,
-   "source": "Gematsu",
-   "title": "Onimusha: Way of the Sword sales top two million",
-   "game": "Onimusha: Way of the Sword",
-   "event": "onimusha way of the sword sales top two million",
-   "msg": 1185
-  },
   {
    "id": "88b35cb14ddb",
    "ts": 1796710757.5737247,
@@ -9711,19 +9692,18 @@
    "game": "Star Wars: Knights of the Old Republic Remake",
    "event": "kotor remake story rewritten from scratch",
    "msg": 2076
+  },
+  {
+   "id": "b61a5d748a0a",
+   "ts": 1797913134.1508775,
+   "source": "Polygon",
+   "title": "Arknights: Endfield’s major new update is the right amount of bonkers",
+   "game": "Arknights: Endfield",
+   "event": "arknights endfield 2 0 update details",
+   "msg": 2077
   }
  ],
  "pending": {
-  "034619525d03": {
-   "url": "https://www.gematsu.com/2026/12/danganronpa-2x2-details-free-time-events-island-mode",
-   "source": "Gematsu",
-   "title": "Danganronpa 2×2 details Free Time Events, Island Mode",
-   "summary": "Publisher Spike Chunsoft and developer Gemdrops have released new information and screenshots for Danganronpa 2×2 …",
-   "content": "Publisher Spike Chunsoft and developer Gemdrops have released new information and screenshots for Danganronpa 2×2 … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Danganronpa-2x2_2026_12-14-26_007.jpg",
-   "ts": 1797311405.6246626,
-   "msg": 1724
-  },
   "45d2c63bb4be": {
    "url": "https://www.gematsu.com/2026/12/medabots-classics-plus-for-pc-now-available-in-japan",
    "source": "Gematsu",
@@ -12713,7 +12693,17 @@
    "image": null,
    "ts": 1797897222.7514474,
    "msg": 2076
+  },
+  "b61a5d748a0a": {
+   "url": "https://www.polygon.com/arknights-endfields-major-new-update-bonkers/",
+   "source": "Polygon",
+   "title": "Arknights: Endfield’s major new update is the right amount of bonkers",
+   "summary": "The 2.0 update adds tribe management, randomized combat stages and a tower-defense mode to an already crowded world.",
+   "content": "The best thing about live-service games is also the worst thing about live-service games: all those updates! A steady cadence of new content is obviously excellent for regular players. But if you missed the boat at launch, you can quickly fall behind — on story, on characters, on new regions. Maybe that’s the case too with Arknights: Endfield . I wouldn’t know. I dove headfirst into the strategy-action game at the start of its 2.0 Chapter update, and still had a blast.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/arknights-endfield-2-0-chapter-preview-event-key-art.png",
+   "ts": 1797913134.150888,
+   "msg": 2077
   }
  },
- "updated_at": "2026-12-22T03:28:53Z"
+ "updated_at": "2026-12-22T04:22:49Z"
 }
