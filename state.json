@@ -1,13 +1,6 @@
 {
  "telegram_offset": 990434174,
  "seen": {
-  "e303b3d8ecc2": 1796772549.4265575,
-  "f037e74fb9a8": 1796772549.4265895,
-  "51a2aed90896": 1796772551.0168495,
-  "f1534b962111": 1796772551.0169287,
-  "7ff97411fd79": 1796772551.0169375,
-  "d453ada78eff": 1796772551.0169435,
-  "605e2d827c22": 1796772552.5557063,
   "3accf6216fb4": 1796775997.5423136,
   "0e6aed7560aa": 1796776068.485262,
   "e78889a56ebf": 1796776070.5460804,
@@ -2239,27 +2232,10 @@
   "a9eb5db1d63f": 1797978563.6277976,
   "13bf7193e089": 1797980581.0995307,
   "ab643633c6c5": 1797980600.5010765,
-  "d0c88f182021": 1797980600.5011075
+  "d0c88f182021": 1797980600.5011075,
+  "d00f312242ef": 1797982936.2845063
  },
  "sent": [
-  {
-   "id": "f037e74fb9a8",
-   "ts": 1796772549.8167415,
-   "source": "IGN",
-   "title": "GTA 6 Has a Massive Conspiracy That Is Sending Fans All Over the Map Trying to Connect the Dots",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 fans investigate map conspiracy",
-   "msg": 1258
-  },
-  {
-   "id": "d453ada78eff",
-   "ts": 1796772551.3556166,
-   "source": "GamesRadar",
-   "title": "\"If Metal Gear sells well, they'll let me make a weird game,\" Hideo Kojima hoped",
-   "game": "",
-   "event": "hideo kojima reflects on early metal gear career",
-   "msg": 1259
-  },
   {
    "id": "0e6aed7560aa",
    "ts": 1796776069.3459666,
@@ -12328,5 +12304,5 @@
    "msg": 2114
   }
  },
- "updated_at": "2026-12-22T23:07:14Z"
+ "updated_at": "2026-12-22T23:46:11Z"
 }
