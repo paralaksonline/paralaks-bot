@@ -1,12 +1,6 @@
 {
  "telegram_offset": 990434174,
  "seen": {
-  "0bf92abf5985": 1796695670.03207,
-  "9cb695568894": 1796695670.03207,
-  "0d8d200aa43f": 1796695684.402938,
-  "9756363f41af": 1796695686.1215649,
-  "06104f994844": 1796695687.8378694,
-  "6ea3e8fcb563": 1796695689.5429926,
   "a7a0c1f463cb": 1796699068.2616384,
   "11840b94164f": 1796699070.0749235,
   "6bef66cf2f56": 1796702980.4647481,
@@ -2309,45 +2303,10 @@
   "c98f9c3776f1": 1797897222.1373713,
   "e8577470ceba": 1797899819.0940228,
   "8bcafa56e1da": 1797899819.0940526,
-  "75d918202451": 1797903840.2500706
+  "75d918202451": 1797903840.2500706,
+  "1646c6075032": 1797906778.768359
  },
  "sent": [
-  {
-   "id": "0d8d200aa43f",
-   "ts": 1796695684.921389,
-   "source": "IGN",
-   "title": "Pragmata Star David Menkin Literally Fell Off His Chair Hearing Grace Saif's Diana Voice for the First Time",
-   "game": "Pragmata",
-   "event": "pragmata voice actor praised co star performance",
-   "msg": 1178
-  },
-  {
-   "id": "9756363f41af",
-   "ts": 1796695686.637749,
-   "source": "IGN",
-   "title": "GTA 6 Is a Big Success, But Some Fans Have a Wishlist of Quality of Life Improvements",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 fans suggest quality of life improvements",
-   "msg": 1179
-  },
-  {
-   "id": "06104f994844",
-   "ts": 1796695688.3428822,
-   "source": "GamesRadar",
-   "title": "Rockstar wanted GTA 6 to feel \"timeless, tonally,\" which is why it passed on \"'6-7' memes\"",
-   "game": "Grand Theft Auto VI",
-   "event": "rockstar wanted gta 6 to feel timeless avoiding memes",
-   "msg": 1180
-  },
-  {
-   "id": "6ea3e8fcb563",
-   "ts": 1796695690.1688547,
-   "source": "Insider Gaming",
-   "title": "Arkheron Shuts Down December 31 as Bonfire Studios Closes",
-   "game": "Arkheron",
-   "event": "bonfire studios closes arkheron servers shutting down",
-   "msg": 1181
-  },
   {
    "id": "a7a0c1f463cb",
    "ts": 1796699068.874796,
@@ -12776,5 +12735,5 @@
    "msg": 2076
   }
  },
- "updated_at": "2026-12-22T01:47:55Z"
+ "updated_at": "2026-12-22T02:36:53Z"
 }
