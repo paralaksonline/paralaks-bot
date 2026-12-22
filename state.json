@@ -1,8 +1,6 @@
 {
  "telegram_offset": 990434174,
  "seen": {
-  "a7a0c1f463cb": 1796699068.2616384,
-  "11840b94164f": 1796699070.0749235,
   "6bef66cf2f56": 1796702980.4647481,
   "8ab5bc07565a": 1796702981.9889097,
   "88b35cb14ddb": 1796710757.1257296,
@@ -2307,24 +2305,6 @@
   "1646c6075032": 1797906778.768359
  },
  "sent": [
-  {
-   "id": "a7a0c1f463cb",
-   "ts": 1796699068.874796,
-   "source": "Gematsu",
-   "title": "Time-loop RPG Rewinding Cadence ‘First Loop Closed Beta Test’ sign-ups now available",
-   "game": "Rewinding Cadence",
-   "event": "rewinding cadence closed beta sign ups open",
-   "msg": 1182
-  },
-  {
-   "id": "11840b94164f",
-   "ts": 1796699070.6393862,
-   "source": "Gematsu",
-   "title": "ANANTA ‘Game Overview’ trailer, PS5 pre-orders now available",
-   "game": "ANANTA",
-   "event": "ananta game overview trailer and ps5 preorders",
-   "msg": 1183
-  },
   {
    "id": "6bef66cf2f56",
    "ts": 1796702980.788791,
@@ -12735,5 +12715,5 @@
    "msg": 2076
   }
  },
- "updated_at": "2026-12-22T02:36:53Z"
+ "updated_at": "2026-12-22T03:28:53Z"
 }
