@@ -1,18 +1,6 @@
 {
  "telegram_offset": 990434174,
  "seen": {
-  "8b0bed6755ac": 1796730759.601012,
-  "f1515639b740": 1796730759.6010404,
-  "a5df28c9c1e2": 1796730759.6010466,
-  "534c10a6a052": 1796730761.1184115,
-  "03b5534c728d": 1796730762.6331487,
-  "53fe7a0d5ff3": 1796730762.633219,
-  "d63dc632be02": 1796730762.633226,
-  "cc68e4a4e50e": 1796730766.7919533,
-  "3ea69d1e9bd5": 1796730786.2034316,
-  "af2abf9bfe07": 1796730786.2034626,
-  "221c4ef28e98": 1796730787.7289636,
-  "17056676716a": 1796730789.2756743,
   "291abcd65157": 1796734803.0355906,
   "50b8a431ac2f": 1796734803.0355906,
   "153e7400f05b": 1796734803.0355906,
@@ -2299,54 +2287,18 @@
   "c963a02021db": 1797937765.8712597,
   "d0c9bcbdca8d": 1797937767.4312217,
   "126b7b5405b9": 1797937767.4312878,
-  "26f53869c84f": 1797937767.4313002
+  "26f53869c84f": 1797937767.4313002,
+  "2f735589e2f4": 1797940154.420907,
+  "51902a84d212": 1797940154.420907,
+  "e628f2b6c0cd": 1797940359.3474245,
+  "c238c515abc5": 1797940360.8832796,
+  "ca6b0b2cfe4e": 1797940362.4669895,
+  "259528b2595c": 1797940362.467204,
+  "1eccda9b2d16": 1797940363.99345,
+  "dad0686686a9": 1797940365.6092136,
+  "e399e21fbfed": 1797940365.6092997
  },
  "sent": [
-  {
-   "id": "a5df28c9c1e2",
-   "ts": 1796730759.918297,
-   "source": "Polygon",
-   "title": "Epic Games Boss Shuts Down Talk of Halting AI Use After Fortnite Infinite Backlash",
-   "game": "Fortnite",
-   "event": "epic games defends ai use after fortnite backlash",
-   "msg": 1191
-  },
-  {
-   "id": "534c10a6a052",
-   "ts": 1796730761.43305,
-   "source": "GamesRadar",
-   "title": "Path of Exile 2 1.0 patch notes are over 35,000 words long, introducing the last 2 acts and more",
-   "game": "Path of Exile 2",
-   "event": "path of exile 2 patch notes detailed",
-   "msg": 1192
-  },
-  {
-   "id": "d63dc632be02",
-   "ts": 1796730765.5918477,
-   "source": "Insider Gaming",
-   "title": "New GTA 6 Update Today Features Several Key Mission and Autosave Fixes",
-   "game": "GTA 6",
-   "event": "gta 6 new update fixes missions and autosave",
-   "msg": 1193
-  },
-  {
-   "id": "af2abf9bfe07",
-   "ts": 1796730786.5288606,
-   "source": "GamesRadar",
-   "title": "WoW: Forever patch buffs Rogues and brings various other class changes – but leaves Warriors in dust",
-   "game": "World of Warcraft",
-   "event": "world of warcraft forever patch class changes",
-   "msg": 1194
-  },
-  {
-   "id": "221c4ef28e98",
-   "ts": 1796730788.0755696,
-   "source": "PC Gamer",
-   "title": "Blizzard will need to reset everyone's WoW UI after Midnight's latest update, which deleted macros, keybindings, and more for some players",
-   "game": "World of Warcraft",
-   "event": "blizzard resets wow ui after midnight update bug",
-   "msg": 1195
-  },
   {
    "id": "778722c08aa3",
    "ts": 1796734976.4027028,
@@ -9672,49 +9624,45 @@
    "game": "Fortnite",
    "event": "epic games prohibits ai training on fortnite",
    "msg": 2079
+  },
+  {
+   "id": "e628f2b6c0cd",
+   "ts": 1797940359.6831434,
+   "source": "IGN",
+   "title": "Person Who Used ChatGPT to Clone Indie Dev's Game in 20 Minutes Says He Wanted to Teach Him a Lesson for Being anti-AI",
+   "game": "",
+   "event": "chatgpt used to clone indie dev game ai controversy",
+   "msg": 2080
+  },
+  {
+   "id": "c238c515abc5",
+   "ts": 1797940361.2668726,
+   "source": "Insider Gaming",
+   "title": "Riot Games To Lead Sale of Dplus KIA LCK Slot Amid Unpaid Wages",
+   "game": "League of Legends",
+   "event": "riot games to lead sale of dplus kia lck slot",
+   "msg": 2081
+  },
+  {
+   "id": "259528b2595c",
+   "ts": 1797940362.7933388,
+   "source": "GamesRadar",
+   "title": "Ex-Mass Effect 5 dev reveals early footage of BioWare's canceled sci-fi RPG",
+   "game": "",
+   "event": "ex mass effect 5 dev reveals canceled bioware rpg footage",
+   "msg": 2082
+  },
+  {
+   "id": "1eccda9b2d16",
+   "ts": 1797940364.4090905,
+   "source": "Insider Gaming",
+   "title": "When Does Escape from Tarkov Season 2 Come Out? UNTAR Control Update, Explained",
+   "game": "Escape from Tarkov",
+   "event": "escape from tarkov season 2 untar control update release",
+   "msg": 2083
   }
  ],
  "pending": {
-  "0a96d234abed": {
-   "url": "https://www.gematsu.com/2026/12/nippon-ichi-software-untitled-lite-set-for-december-17",
-   "source": "Gematsu",
-   "title": "Nippon Ichi Software UNTITLED// Lite set for December 17",
-   "summary": "Nippon Ichi Software will host the “Nippon Ichi Software UNTITLED// Lite” broadcast on December 17 …",
-   "content": "Nippon Ichi Software will host the “Nippon Ichi Software UNTITLED// Lite” broadcast on December 17 … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/NIS-Untitled-Lite-Ann_12-15-26.jpg",
-   "ts": 1797336103.884349,
-   "msg": 1735
-  },
-  "b1e34a90adca": {
-   "url": "https://www.eurogamer.net/final-fantasy-7-revelation-specs-250gb-or-more-ssd-gta-6",
-   "source": "Eurogamer",
-   "title": "Final Fantasy 7 Revelation specs reveal the game needs \"250GB or more\" SSD space, 40GB more than even GTA 6",
-   "summary": "We're closing in on the release date of the final part of the Final Fantasy 7 Remake series, with Final Fantasy 7 Revelation due to launch 8th April, 2027 for Xbox Series X/S, PlayStation 5, PC, and Nintendo Switch 2 . And - after director Naoki Hamaguchi hinted that the game might need roughly 200GB on your SSD - the final specs have been released. And, like a meteor making contact with the earth, the damage is worse than I could have imagined. Read more",
-   "content": "",
-   "image": "https://assetsio.gnwcdn.com/cloud-storage.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "ts": 1797336105.5710776,
-   "msg": 1736
-  },
-  "92c4b1c55a68": {
-   "url": "https://www.pcgamer.com/games/survival-crafting/palworld-1-1-brings-better-base-management-and-lets-you-recruit-every-tower-boss-as-a-companion-weve-focused-on-adding-things-youve-been-asking-us-for/",
-   "source": "PC Gamer",
-   "title": "Palworld 1.1 brings better base management and lets you recruit every Tower Boss as a companion: 'We've focused on adding things you've been asking us for'",
-   "summary": "\"We wanted these changes to make Palworld better to play now and give us a stronger foundation for what comes next.\"",
-   "content": "<p>Rick has been fascinated by PC gaming since he was seven years old, when he used to sneak into his dad's home office for covert sessions of Doom. He grew up on a diet of similarly unsuitable games, with favourites including Quake, Thief, Half-Life and Deus Ex. Between 2013 and 2022, Rick was games editor of Custom PC magazine and associated website <a href=\"http://bit-tech.net/\" target=\"_blank\">bit-tech.net</a>. But he's always kept one foot in freelance games journalism, writing for publications like Edge, Eurogamer, the Guardian and, naturally, PC Gamer. While he'll play anything that can be controlled with a keyboard and mouse, he has a particular passion for first-person shooters and immersive sims.</p> Palworld 's first major update since 1.0 has arrived. Developer Pocketpair warned in August that it wouldn't spend a year making a 'massive update' following the creature collect-a-thon's departure from Early Access, and true to that, patch 1.1 isn't as beefy as the game's final alpha update. That said, I think Pocketpair might have undersold the update slightly, as there are some notable changes here. Foremost among these is the ability to recruit all the 'tower bosses' you fight during your adventure as companions. As of 1.1, defeating any tower boss will unlock a chain of side-missions that will explore that boss' backstory and ultimately let them fight alongside you. What's more, once you arrive at the world tree (the location for Palworld's endgame), an additional set of missions will lead to even more powerful versions of these former foes becoming available. On the subject of bosses, 1.1 also adds 'extreme' difficulty to two of Palworld's most dramatic encounters, namely the ocean king Panthalus and the climactic world tree boss. You won't be able to dive into extreme difficulty right away—there are certain conditions that must be met beforehand. But it's there for players who've mastered all the challenges Palworld has to offer. (Image credit: Pocketpair) Other newly added stuff includes extra skins for your pals, plus some new furniture to decorate your base with. For the most part, though, the remaining changes focus on improving existing features. Pocketpair has attempted to streamline base management with the addition of a production queue, item filters for storage chests, and the ability to register and switch between 'base pals' (the pals that help run your base) all at once. Training pals should also take fewer clicks thanks to some UI refinement, while certain traversal mechanics like swimming and flying are now less draining on your energy and stamina. One thing that hasn't been added to this update is a level cap increase. Pocketpair addresses this specifically, saying it wanted to focus on \"adding things you've been asking us for and improving some of the things you do every day in Palworld.\" Apparently, the intent with 1.1 is \"to make Palworld better to play now and give us a strong foundation for what comes next.\" As for what is coming next, Pocketpair doesn't specify. But the phrasing here suggests that the next update will be more substantial than this one. In the meantime, Palword is currently on a 30% discount on Steam, bringing the price down to $21 (£17.50) . So if you haven't checked Palworld out yet and were planning to spend the holidays making some new virtual friends, now might be the time to pick it up. 2026 games : All the upcoming games Best PC games : Our all-time favorites Free PC games : Freebie fest Best FPS games : Finest gunplay Best RPGs : Grand adventures Best co-op games : Better together",
-   "image": "https://cdn.mos.cms.futurecdn.net/24r4BTYCLdGxDczr9WaHk7-1920-80.png",
-   "ts": 1797336109.1987605,
-   "msg": 1737
-  },
-  "89bc1b2b18a3": {
-   "url": "https://insider-gaming.com/twisted-minds-pgc-2026-winners-interview/",
-   "source": "Insider Gaming",
-   "title": "“xmpl is the GOAT” – Twisted Minds on their PUBG Global Championship 2026 Victory",
-   "summary": "Insider Gaming spoke to Twisted Minds' PUBG IGL BatulinS and Coach TheTab after their historic PGC victory in Istanbul. The post “xmpl is the GOAT” – Twisted Minds on their PUBG Global Championship 2026 Victory appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1797336111.022998,
-   "msg": 1738
-  },
   "6fe8365b3cf8": {
    "url": "https://www.eurogamer.net/star-wars-knights-of-the-old-republic-remake-no-ai",
    "source": "Eurogamer",
@@ -12674,7 +12622,47 @@
    "image": "https://assetsio.gnwcdn.com/Fortnite-Chapter-7-Season-2-trailer.jpg?width=690&quality=85&format=jpg&auto=webp",
    "ts": 1797937769.0579484,
    "msg": 2079
+  },
+  "e628f2b6c0cd": {
+   "url": "https://www.ign.com/articles/person-who-used-chatgpt-to-clone-indie-devs-game-in-20-minutes-says-he-wanted-to-teach-him-a-lesson-for-being-anti-ai",
+   "source": "IGN",
+   "title": "Person Who Used ChatGPT to Clone Indie Dev's Game in 20 Minutes Says He Wanted to Teach Him a Lesson for Being anti-AI",
+   "summary": "An indie developer has said they're quitting the industry after their game was cloned in just 20 minutes — the person responsible has now issued a statement saying they wanted to teach the indie dev a lesson for being anti-AI.",
+   "content": "An indie developer has said they're quitting the industry after their game was cloned in just 20 minutes — the person responsible has now issued a statement saying they wanted to teach the indie dev a lesson for being anti-AI. Indie dev Rozz Games has spent five years developing low-poly racing game SPGP Super Polygon Grand Prix, having released it on Steam in early access form back in 2024. On December 14, Rozz Games tweeted a gameplay cluip of SPGP, proudly announcing the latest update. \"After spending five years developing this game, I'm going to finish it off old school,\" they said. \"No vibe, no tokens, just graft and passion.\" Having seen this tweet, an AI user who goes by the online name 'drhalto' ran videos of the game through ChatGPT to make a rough clone, before uploading a playable slice on GitHub for free. According to Rozz Games , 'drhalto' messaged him and said: “Why did you waste five years when I made it in 20 minutes with ChatGPT?” The clone only featured three tracks (out of 48) and four cars (out of 75), and, according to Rozz Games, “the physics were all over the place,” as were the AI-controlled opponents. Weather also wasn’t included, despite being a part of SPGP. 'drhalto,' an education worker based in Southeast Georgia, took to LinkedIn to respond to the backlash that emerged after Rozz Games complained about what had happened. They insisted they weren't motivated by profit or jealousy. Rather, they wanted to teach Rozz Games a lesson about what they believed was wasteful development in the age of AI. Here's the statement in full: A developer published a game he spent five years creating. He stated he had not used AI during the process. He posted a video of a low-poly game reminiscent of a Playstation game from the late 90s. I scrolled his profile and found he simply despises the use of AI in his field. I downloaded his video and asked told ChatGPT: \"Create a low poly game racing game using your own assets. You have access to elevenlabs for sound and blender for 3d generation\" I didn't download his game, no source code to his game, simply an 8 second video of a low poly racing game. The game generated in about 30 minutes at a cost of $4.62 in tokens. I had it publish on github and created a video showing all of the custom assets created with AI. I never even booted the game up to see how it plays, I didnt put effort into it. Pure low effort. Rozz was not happy about this. I told him the point wasn't to copy his game, the point was to show how taking 5 years to accomplish something when a tool is available to make it easier is not a good strategy for getting to the market. The game was not published for profit. The game was published to git hub with zero effort as a tech demo. Some people decided to put their heads in the sand and ignore the fact they let ideology get in the way of real life. My job is to help people understand AI and the progress that is being made that impacts industry. If a kid is interested in something as a hobby, they should enjoy the struggles of that hobby regardless of external pressures. If a kid is trying to graduate and get a job, you must become effective at using the tools that are available to you. If not, someone else will. The guy below decided the best way to approach this was by harassing me online and creating a doxxing campaign with my information. The political battle on AI is about to begin and you should be aware of what both sides of the argument are and the lengths at which people will go during this era. I have removed the tech demo from my GitHub because it has already ignited the larger conversation, which was the point in my post, not to copy someone's game. Rozz Games said they'd been inundated with abuse from the AI community in the wake of their complaint. “You realize your ideas are not your own right? Your brain literally ‘clones’ what you grow up with, you mashup different things doesn't make it original,” said one person . “But do tell us how your game",
+   "image": "https://assets-prd.ignimgs.com/2026/12/22/ss-f9729261adee14c66cbd95cb698854df1bd702ce-1920x1080-1797932074299.jpg",
+   "ts": 1797940359.6831498,
+   "msg": 2080
+  },
+  "c238c515abc5": {
+   "url": "https://insider-gaming.com/dplus-kia-lck-slot-sale-missed-wages/",
+   "source": "Insider Gaming",
+   "title": "Riot Games To Lead Sale of Dplus KIA LCK Slot Amid Unpaid Wages",
+   "summary": "Riot Games has confirmed that the LCK will lead the sale of Dplus KIA's LCK slot after months of missed payments by the organization. The post Riot Games To Lead Sale of Dplus KIA LCK Slot Amid Unpaid Wages appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1797940361.2668762,
+   "msg": 2081
+  },
+  "259528b2595c": {
+   "url": "https://www.gamesradar.com/games/mass-effect/ex-mass-effect-5-dev-reveals-early-footage-of-biowares-canceled-sci-fi-rpg-showing-combat-that-feels-like-gears-of-war-meets-spider-man/",
+   "source": "GamesRadar",
+   "title": "Ex-Mass Effect 5 dev reveals early footage of BioWare's canceled sci-fi RPG",
+   "summary": "Two short prototype clips were posted and then taken down",
+   "content": "<p>Anthony is an Irish entertainment and games journalist, now based in Glasgow. He previously served as Senior Anime Writer at Dexerto and News Editor at The Digital Fix, on top of providing work for Variety, IGN, Den of Geek, PC Gamer, and many more. Besides Studio Ghibli, horror movies, and The Muppets, he enjoys action-RPGs, heavy metal, and pro-wrestling. He interviewed Animal once, not that he won’t stop going on about it or anything.</p> We'll never know how Mass Effect 5 might've looked if BioWare hadn't been shut down, but the occasional drip of the team's ideas gives us some insight. The latest tidbit comes from someone who was involved in the combat design, who posted a couple of short clips on social media demonstrating where the sci-fi RPG was at. Over on Twitter ( spotted by Kotaku ), Charles Icay, a former senior animator on Mass Effect: Universe (the apparent proper name for Mass Effect 5), shared two brief snippets of \"prototype work\" from the latent follow-up. They've since been deleted, but a Tumblr user has re-uploaded them . The first shows the player coming out of cover to attack a pair of enemies who're hunkered behind cover. The character throws a grenade before taking out a handgun and dispatching his adversaries. It's quite Gears of War -like in motion, emphasizing fluid movement and tactile offensive play. \"This prototype was designed as a versatile secondary ability that combines teleportation, (AoE) damage, and stun mechanics,\" Icay captions the clip. \"Players could throw it like a grenade to stun or damage nearby enemies, use it as a traversal tool to teleport across the environment, or combine both functions during combat,\" he continues. \"I also explored how we could start from a more cinematic camera into gameplay drawing on Mass Effect's emphasis on dramatic sci-fi action and squad-based combat.\" A second video has the hero grappling up to a pylon above a small group, stunning them all away. This one feels more like Marvel's Spider-Man , and the contrast between the two attacks makes me wonder how deep the strategic options would've been. I enjoyed the gunplay of Mass Effect 3, but preferred the more all-around offensive arsenal the second game offers. It seems Mass Effect: Universe may have combined these schools of thought and evolved the whole tapestry further. Between this and the whole multiversal premise , this could've been a truly fascinating release. What could've been. Mass Effect actor wants \"someone to buy\" the IP and bring the OG cast back, just like the KOTOR Remake: \"We would all step back in a heartbeat.\"",
+   "image": "https://cdn.mos.cms.futurecdn.net/QcEcFVVmnHbQcgtUmWqnSS-1920-80.jpg",
+   "ts": 1797940362.793343,
+   "msg": 2082
+  },
+  "1eccda9b2d16": {
+   "url": "https://insider-gaming.com/when-tarkov-season-2-comes-out-untar-control-explained/",
+   "source": "Insider Gaming",
+   "title": "When Does Escape from Tarkov Season 2 Come Out? UNTAR Control Update, Explained",
+   "summary": "Escape from Tarkov's second season is called UNTAR Control and it's set to drop very soon. When will it be released? Find out here. The post When Does Escape from Tarkov Season 2 Come Out? UNTAR Control Update, Explained appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1797940364.4090946,
+   "msg": 2083
   }
  },
- "updated_at": "2026-12-22T11:13:25Z"
+ "updated_at": "2026-12-22T11:56:50Z"
 }
