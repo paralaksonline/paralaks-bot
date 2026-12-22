@@ -1,7 +1,6 @@
 {
  "telegram_offset": 990434174,
  "seen": {
-  "88b35cb14ddb": 1796710757.1257296,
   "5aae68abf27d": 1796719853.1930737,
   "10ca74f345fb": 1796723930.8527396,
   "064a7474b1c1": 1796724256.0586638,
@@ -2305,15 +2304,6 @@
   "8d0a1b680e34": 1797918947.3637793
  },
  "sent": [
-  {
-   "id": "88b35cb14ddb",
-   "ts": 1796710757.5737247,
-   "source": "Gematsu",
-   "title": "Back 4 Blood 2 Closed Beta Test appears on SteamDB",
-   "game": "Back 4 Blood 2",
-   "event": "back 4 blood 2 closed beta test listed on steamdb",
-   "msg": 1186
-  },
   {
    "id": "064a7474b1c1",
    "ts": 1796724256.6069705,
@@ -12706,5 +12696,5 @@
    "msg": 2077
   }
  },
- "updated_at": "2026-12-22T05:59:41Z"
+ "updated_at": "2026-12-22T06:48:02Z"
 }
