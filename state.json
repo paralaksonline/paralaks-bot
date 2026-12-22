@@ -1,18 +1,6 @@
 {
  "telegram_offset": 990434174,
  "seen": {
-  "7523acc27d9a": 1796739571.4244597,
-  "19cd3a323282": 1796739571.4244597,
-  "e165c87a9653": 1796739571.4244597,
-  "25ef74b0e297": 1796739571.4244597,
-  "cd310ccfc046": 1796739598.732173,
-  "4c83180ce50b": 1796739600.294296,
-  "5b705b00605c": 1796739601.8369427,
-  "260a6bd8611c": 1796739601.8370605,
-  "bb1df3ff82ee": 1796739603.3993611,
-  "02c4690befb9": 1796739604.9685447,
-  "061a30565452": 1796739609.3615007,
-  "5bdc30f8dde3": 1796739610.9517639,
   "ac88d83c828c": 1796743606.364981,
   "32b8895287da": 1796743606.364981,
   "0718b356dae4": 1796743606.364981,
@@ -2297,72 +2285,17 @@
   "67a60e52c91d": 1797946549.3482761,
   "be4fbef19a21": 1797946549.3482966,
   "bad56939c8aa": 1797946551.0088003,
-  "bbe5694f5a05": 1797946554.1039467
+  "bbe5694f5a05": 1797946554.1039467,
+  "5c6efb89c2ce": 1797949588.5756857,
+  "75f6b1ef79b3": 1797949588.5756857,
+  "3fe6900020e7": 1797949637.8257883,
+  "233bbb3154a0": 1797949639.459151,
+  "71213e39e804": 1797949639.4592533,
+  "9790e9ddbcca": 1797949639.4592736,
+  "ece1ff21027f": 1797949639.459281,
+  "9621089b8e1e": 1797949639.4592867
  },
  "sent": [
-  {
-   "id": "cd310ccfc046",
-   "ts": 1796739599.0941966,
-   "source": "Gematsu",
-   "title": "Winning Post DREAMS announced for PS5, Switch 2, Switch, and PC",
-   "game": "Winning Post DREAMS",
-   "event": "winning post dreams announced for multiple platforms",
-   "msg": 1199
-  },
-  {
-   "id": "4c83180ce50b",
-   "ts": 1796739600.6368103,
-   "source": "Gematsu",
-   "title": "Cozy camping simulation game Nickelodeon Cozy Adventures announced for PS5, Xbox Series, Switch 2, Switch, and PC",
-   "game": "Nickelodeon Cozy Adventures",
-   "event": "nickelodeon cozy adventures announced for multiple platforms",
-   "msg": 1200
-  },
-  {
-   "id": "260a6bd8611c",
-   "ts": 1796739602.1992111,
-   "source": "Eurogamer",
-   "title": "Why is Persona 4 Revival's nearly \"impossible\" Switch 2 version shipping three months late? Because of \"a lot of Unreal Engine features\", apparently",
-   "game": "Persona 4 Revival",
-   "event": "persona 4 revival switch 2 version delayed",
-   "msg": 1201
-  },
-  {
-   "id": "bb1df3ff82ee",
-   "ts": 1796739603.7684126,
-   "source": "Gematsu",
-   "title": "Corpse Party II: Darkness Distortion adds Switch 2 version, delayed to July 22, 2027",
-   "game": "Corpse Party II: Darkness Distortion",
-   "event": "corpse party ii darkness distortion delayed to 2027",
-   "msg": 1202
-  },
-  {
-   "id": "02c4690befb9",
-   "ts": 1796739608.161392,
-   "source": "Insider Gaming",
-   "title": "Does GTA 6 Have A Post-Credits Cutscene? Credits Length & Future of GTA 6, Explained",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 post credits scene guide",
-   "msg": 1203
-  },
-  {
-   "id": "061a30565452",
-   "ts": 1796739609.7516465,
-   "source": "VGC",
-   "title": "GTA 6: Bravado Gauntlet Hellfire vehicle location",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 bravado gauntlet hellfire location guide",
-   "msg": 1204
-  },
-  {
-   "id": "5bdc30f8dde3",
-   "ts": 1796739611.3046067,
-   "source": "Gematsu",
-   "title": "Rockbeasts launches January 27, 2027 for PS5 and PC, later in 2027 for Xbox Series and Switch 2",
-   "game": "Rockbeasts",
-   "event": "rockbeasts release date announced",
-   "msg": 1205
-  },
   {
    "id": "223223410c62",
    "ts": 1796743679.5180576,
@@ -9706,19 +9639,18 @@
    "game": "Halo",
    "event": "methodical games hiring for next halo game",
    "msg": 2091
+  },
+  {
+   "id": "3fe6900020e7",
+   "ts": 1797949638.2590566,
+   "source": "Gematsu",
+   "title": "WHITE ALBUM2 Visual Enhanced announced for Switch, PC",
+   "game": "WHITE ALBUM2 Visual Enhanced",
+   "event": "white album2 visual enhanced announced for switch and pc",
+   "msg": 2092
   }
  ],
  "pending": {
-  "eaad144b2ada": {
-   "url": "https://www.gematsu.com/2026/12/demon-slayer-kimetsu-no-yaiba-mobile-kengeki-launches-in-spring-2027",
-   "source": "Gematsu",
-   "title": "Demon Slayer: Kimetsu no Yaiba Mobile – Kengeki launches in spring 2027",
-   "summary": "Demon Slayer: Kimetsu no Yaiba Mobile – Kengeki will launch for iOS via App Store …",
-   "content": "Demon Slayer: Kimetsu no Yaiba Mobile – Kengeki will launch for iOS via App Store … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Demon-Slayer-Mobile-Ann_12-15-26.jpg",
-   "ts": 1797342144.6470368,
-   "msg": 1747
-  },
   "1a6b3d1d06fd": {
    "url": "https://insider-gaming.com/navi-pubg-global-championship-2026-interview/",
    "source": "Insider Gaming",
@@ -12708,7 +12640,17 @@
    "image": null,
    "ts": 1797946552.9038708,
    "msg": 2091
+  },
+  "3fe6900020e7": {
+   "url": "https://www.gematsu.com/2026/12/white-album2-visual-enhanced-announced-for-switch-pc",
+   "source": "Gematsu",
+   "title": "WHITE ALBUM2 Visual Enhanced announced for Switch, PC",
+   "summary": "AQUAPLUS has announced WHITE ALBUM2 Visual Enhanced, an updated and enhanced version of its acclaimed …",
+   "content": "AQUAPLUS has announced WHITE ALBUM2 Visual Enhanced, an updated and enhanced version of its acclaimed … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/WHITE-ALBUM2-Visual-Enhanced-Ann_12-22-26_001.jpg",
+   "ts": 1797949638.259061,
+   "msg": 2092
   }
  },
- "updated_at": "2026-12-22T13:39:51Z"
+ "updated_at": "2026-12-22T14:31:14Z"
 }
