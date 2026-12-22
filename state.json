@@ -1,27 +1,6 @@
 {
  "telegram_offset": 990434174,
  "seen": {
-  "ae12de1dfb7d": 1796758310.2398906,
-  "757e05ccee5e": 1796758310.2398906,
-  "6b3ff755c9a8": 1796758310.2398906,
-  "49f7ade83fa1": 1796758310.2398906,
-  "d666831d05db": 1796758310.2398906,
-  "f0ac46d79694": 1796758351.869514,
-  "84d1181ff3ab": 1796758351.8695476,
-  "4498d87568fd": 1796758353.6340334,
-  "66bf01f83e8b": 1796758353.6341019,
-  "f4ca5fb7f460": 1796758355.3819733,
-  "e5c8111afdc4": 1796758357.100941,
-  "934b89b95c0f": 1796758358.840773,
-  "d182f032ce15": 1796758358.840836,
-  "26132a5b3a6d": 1796758504.1214674,
-  "aa1fec760630": 1796758504.1215065,
-  "f7b287bbd8af": 1796758504.1215193,
-  "064a80df04c2": 1796758505.9836652,
-  "afd462285114": 1796758505.98373,
-  "40a91c08082a": 1796758507.9356294,
-  "495ac526cc4f": 1796758509.6977332,
-  "bb030d25c28a": 1796758511.4166543,
   "629c29b5cf44": 1796761742.323819,
   "42c2ce888dc2": 1796761742.323819,
   "784ef8a00566": 1796761742.323819,
@@ -2259,90 +2238,14 @@
   "8778a90f7c32": 1797966833.4019692,
   "84e95c48ea5e": 1797966835.3473535,
   "03761cbe745b": 1797966835.3474216,
-  "39d477a34ae5": 1797966835.3474429
+  "39d477a34ae5": 1797966835.3474429,
+  "2c7e3cdd5513": 1797969616.9543846,
+  "53a3809aade6": 1797969616.9544287,
+  "daf2ce2a45ff": 1797969616.9544384,
+  "287ad9d2f79e": 1797969616.9544466,
+  "3673b9b6e04d": 1797969618.5517476
  },
  "sent": [
-  {
-   "id": "84d1181ff3ab",
-   "ts": 1796758352.433882,
-   "source": "IGN",
-   "title": "Back 4 Blood 2 Closed Beta Leaks on SteamDB, Right Before The Game Awards",
-   "game": "Back 4 Blood 2",
-   "event": "back 4 blood 2 closed beta leaked on steamdb",
-   "msg": 1240
-  },
-  {
-   "id": "66bf01f83e8b",
-   "ts": 1796758354.1818428,
-   "source": "IGN",
-   "title": "One of the Weirdest Games of the Last Six Years Is Coming to Apple Arcade",
-   "game": "Bugsnax",
-   "event": "bugsnax apple arcade release date announced",
-   "msg": 1241
-  },
-  {
-   "id": "f4ca5fb7f460",
-   "ts": 1796758355.9007933,
-   "source": "IGN",
-   "title": "Metro 2039's Bilyash Is the Leader of a Children’s Underground Movement | IGN First",
-   "game": "Metro 2039",
-   "event": "metro 2039 character bilyash previewed",
-   "msg": 1242
-  },
-  {
-   "id": "e5c8111afdc4",
-   "ts": 1796758357.6406462,
-   "source": "Polygon",
-   "title": "Dungeons & Dragons Meets Stardew Valley In Brand-New Fantasy RPG",
-   "game": "Dungeons & Dragons: Long Rest Tavern",
-   "event": "dungeons and dragons long rest tavern announced",
-   "msg": 1243
-  },
-  {
-   "id": "f7b287bbd8af",
-   "ts": 1796758504.7835197,
-   "source": "Polygon",
-   "title": "GTA 6’s Biggest Secret Yet Is Tied to a Brand-New Song on Its Techno Station",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 techno station secret message discovered",
-   "msg": 1244
-  },
-  {
-   "id": "afd462285114",
-   "ts": 1796758506.7354934,
-   "source": "Insider Gaming",
-   "title": "Marvel Rivals Season 11.5 Patch Notes—All Buffs & Nerfs",
-   "game": "Marvel Rivals",
-   "event": "marvel rivals season 11 5 patch notes released",
-   "msg": 1245
-  },
-  {
-   "id": "40a91c08082a",
-   "ts": 1796758508.4976144,
-   "source": "Gematsu",
-   "title": "Lumines Arise coming to Quest 3 on December 14",
-   "game": "Lumines Arise",
-   "event": "lumines arise launches quest 3 december 14",
-   "msg": 1246
-  },
-  {
-   "id": "495ac526cc4f",
-   "ts": 1796758510.2165346,
-   "source": "Gematsu",
-   "title": "METEORA: The Race Against Spacetime launches in spring 2027",
-   "game": "METEORA: The Race Against Spacetime",
-   "event": "meteora the race against spacetime spring 2027 release",
-   "msg": 1247
-  },
-  {
-   "id": "bb030d25c28a",
-   "ts": 1796758512.0896218,
-   "source": "Insider Gaming",
-   "title": "Sony Could Turn Iconic Streamer Moments Into Playable Game Experiences",
-   "game": "",
-   "event": "sony patents feature to play streamer gameplay moments",
-   "msg": 1248
-  },
   {
    "id": "e1c56802476e",
    "ts": 1796761751.8754945,
@@ -9443,29 +9346,27 @@
    "game": "Injustice 3",
    "event": "injustice 3 hal jordan skin revealed",
    "msg": 2107
+  },
+  {
+   "id": "287ad9d2f79e",
+   "ts": 1797969617.3516243,
+   "source": "GamesRadar",
+   "title": "Red Dead Redemption 3 has \"probably\" been in the works \"for a while,\" says ex-GTA 5 dev",
+   "game": "Red Dead Redemption 3",
+   "event": "red dead redemption 3 in development rumors",
+   "msg": 2108
+  },
+  {
+   "id": "3673b9b6e04d",
+   "ts": 1797969629.3150878,
+   "source": "PC Gamer",
+   "title": "FTC sues Roblox over 'empty promises' about child safety",
+   "game": "Roblox",
+   "event": "ftc sues roblox child safety",
+   "msg": 2109
   }
  ],
  "pending": {
-  "656b333272a8": {
-   "url": "https://www.pcgamer.com/games/grand-theft-auto/grand-theft-auto-6s-metal-radio-station-cohost-vetoed-bands-one-of-which-may-have-been-avenged-sevenfold-i-hate-this-f-king-band/",
-   "source": "PC Gamer",
-   "title": "Grand Theft Auto 6's metal radio station cohost vetoed bands, one of which may have been Avenged Sevenfold: 'I hate this 'f**king band'",
-   "summary": "Sevenfold was paid by Rockstar for music and likeness, but \"it hasn't shown up yet\".",
-   "content": "<p>Rick has been fascinated by PC gaming since he was seven years old, when he used to sneak into his dad's home office for covert sessions of Doom. He grew up on a diet of similarly unsuitable games, with favourites including Quake, Thief, Half-Life and Deus Ex. Between 2013 and 2022, Rick was games editor of Custom PC magazine and associated website <a href=\"http://bit-tech.net/\" target=\"_blank\">bit-tech.net</a>. But he's always kept one foot in freelance games journalism, writing for publications like Edge, Eurogamer, the Guardian and, naturally, PC Gamer. While he'll play anything that can be controlled with a keyboard and mouse, he has a particular passion for first-person shooters and immersive sims.</p> Grand Theft Auto 6 has an impressive array of radio stations, many of which are hosted by celebrity DJs like Weird Al Yankovic and Jeremy Irons. But these famous voices may have played a deeper role in shaping those stations than simply hosting them. This is certainly the case for The Chamber 106.6, GTA 6's heavy metal station hosted by Slayer bandmates Tom Araya and Kerry King. According to King, he was heavily involved in selecting the tracks, to the point of rejecting numerous suggestions for bands he doesn’t like. In an interview with the YouTube channel Radioacktivia (via Dextero ), King explained that the opportunity to work with Rockstar came through his management. \"They put it out to me, and I'm sure the first pass at it, I was probably not interested at all, because I like to be very hands-on in things that I do and things that have my name attached to it,\" he said. His feelings apparently changed when Rockstar asked for more direct involvement in the station's curation. \"At one point, they're like, 'Oh cool, pick out songs you want to have on your radio station'. And I thought really hard about it, between friends of mine in bands, bands I admire, historical bands that I like.\" Following this, King said Rockstar sent back a list featuring \"some of\" the bands he had selected. But it also included other suggestions, and King was not shy in his response to some of these. \"I'm like 'I would never pick this song. I would never pick that song. I hate this fucking band. So we had to go back and forth a couple of times [until] I'm like 'All right, I'm happy with this.'\" @CLW2_ @emowerewolfbf We were paid for music and likeness yet it hasn't shown up yet… we hope it does at some point. Amazing game 🤷‍♂️ December 11, 2026 King doesn't specify which bands he vetoed. But one of them may have been Avenged Sevenfold. Over on X (via Dextero ) Avenged Sevenfold frontman M. Shadows revealed that the band was \"paid for music and likeness\" by Rockstar \"yet it hasn't shown up yet… we hope it does at some point. Amazing game.\" Also on the site, Shadows was asked by a user : 'is this why a7X (Avenged Sevenfold) isn't in the game?' referring to King's quotes. Shadows replied with a single word. \"Basically.\" While the connection here seems obvious, there could be other reasons why Avenged Sevenfold's music hasn't appeared in GTA 6 yet. Rockstar may be saving it for future updates, or possibly whatever plans it has for the game's equivalent of Grand Theft Auto Online . Nonetheless, it's interesting to hear the sway that King carried in shaping The Chamber, and I'm curious to know whether this extends to the other stations you can listen to as you cruise around Leonida. Grand Theft Auto 6 GTA 6 guide : One-stop info shop GTA 6 map : The full Vice City tour GTA 6 cheats : A complete list GTA 6 radio : All the songs and stations GTA 6 romance : How to keep a strong bond",
-   "image": "https://cdn.mos.cms.futurecdn.net/mGAbwHEYqU99h2xFrdszPL-1920-80.jpg",
-   "ts": 1797348254.5057547,
-   "msg": 1763
-  },
-  "89a795abb75e": {
-   "url": "https://www.gematsu.com/2026/12/co-op-platformer-whisk-launches-february-18-2027-for-ps5-xbox-series-switch-2-ps4-xbox-one-switch-and-pc",
-   "source": "Gematsu",
-   "title": "Co-op platformer Whisk launches February 18, 2027 for PS5, Xbox Series, Switch 2, PS4, Xbox One, Switch, and PC",
-   "summary": "Cooperative platformer Whisk will launch for PlayStation 5, Xbox Series, Switch 2, PlayStation 4, Xbox …",
-   "content": "Cooperative platformer Whisk will launch for PlayStation 5, Xbox Series, Switch 2, PlayStation 4, Xbox … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Whisk-Date_12-15-26.jpg",
-   "ts": 1797348256.06718,
-   "msg": 1764
-  },
   "5e03b78fbb5c": {
    "url": "https://www.videogameschronicle.com/guide/gta-6-fastest-bike-nagasaki-sfb-1000-motorcycle-location/",
    "source": "VGC",
@@ -12445,7 +12346,27 @@
    "image": null,
    "ts": 1797966834.1472678,
    "msg": 2107
+  },
+  "287ad9d2f79e": {
+   "url": "https://www.gamesradar.com/games/red-dead/red-dead-redemption-3-has-probably-been-in-the-works-for-a-while-says-ex-gta-5-dev-who-thinks-rockstar-will-have-to-use-ai-to-fast-track-it/",
+   "source": "GamesRadar",
+   "title": "Red Dead Redemption 3 has \"probably\" been in the works \"for a while,\" says ex-GTA 5 dev",
+   "summary": "\"If anybody's going to do it right, it's studios like Rockstar\"",
+   "content": "null At a time when AAA game development cycles are seemingly only getting longer, it might sound naive to think we're getting Red Dead Redemption 3 any time soon, especially since Rockstar just released its biggest game ever, GTA 6 , a few weeks ago. That said, putting aside ethical, environmental, and economic concerns, some people hope that AI will help developers boost efficiency when it comes to menial tasks, and ultimately shorten the time between a game's conception and launch. That's not only the hope, but the assumption of former Rockstar developer Joe Rubino, who worked on Max Payne 3 and GTA 5 as a virtual cinematographer and editor. Rubino, who notably co-founded the AI-powered production platform CinePipeAi and is its current creative director, tells SkyCoach he thinks Red Dead Redemption 3 is already in development and probably has been for some time. \"I can tell you Red Dead 3, which they're probably working on, probably for a while now, is going to now have to outdo [GTA] 6. But they can't wait eight years. So they're going to fast track with technology,\" says Rubino, who is very aware of the stigma that's been firmly established around AI in game development. \"That technology is going to be stuff people call AI slop crap, but it's going to be done. If anybody's going to do it right, it's studios like Rockstar.\" Again, Rubino has a direct financial incentive in big studios embracing AI tools, but he's definitely not alone in predicting huge, AI-powered efficiency gains. The Witcher and Cyberpunk studio CD Projekt Red has confirmed it's developing AI tools for efficiency , while veteran Square Enix developers , Epic Games leadership , and even individual developers like Metal Gear mastermind Hideo Kojima have all acknowledged the benefits of AI, even if they may caution against trying to replace human creativity. We've yet to see gen AI advancements culminate in dramatically shorter development cycles – or, really, any meaningful improvements in games – but industry leadership definitely seems to be trending more and more toward a ubiquitous embrace of AI to one degree or another. Whether that means we get Red Dead Redemption 3 before the sun explodes is another question. GTA 6 is a \"last of its kind\" AAA game execs won't be trying to copy, analyst says – because they've learned you can’t make \"the next Fortnite\" or a World of Warcraft \"killer\"",
+   "image": "https://cdn.mos.cms.futurecdn.net/BaNNcPeige7cis7S9EyHVU-1920-80.jpg",
+   "ts": 1797969617.3516285,
+   "msg": 2108
+  },
+  "3673b9b6e04d": {
+   "url": "https://www.pcgamer.com/software/platforms/ftc-sues-roblox-over-empty-promises-about-child-safety/",
+   "source": "PC Gamer",
+   "title": "FTC sues Roblox over 'empty promises' about child safety",
+   "summary": "The latest headache for Roblox and CEO David Baszucki alleges that despite its promises, the platform \"made deliberate design choices that prioritized user interaction and revenue over child safety.\"",
+   "content": "null The US Federal Trade Commission, along with the states of Pennsylvania and Utah, have sued Roblox over allegations that it fails to protect children on the platform from predators, that it deceives parents and users about its safety protections, and has violated the Children's Online Privacy Protection Rule (COPPA) and various state laws. The partially redacted complaint says Roblox Corporation and CEO David Baszucki \"invited millions of children and teens to design and play games on Roblox and advertised layer upon layer of protection: safe default settings, chat filters to prevent sharing personal information, parental controls, and compliance with COPPA, a federal children’s privacy law.\" The complaint claims those were \"empty promises,\" however, and alleges that Roblox in fact \"made deliberate design choices that prioritized user interaction and revenue over child safety.\" The consequences of those choices \"have been devastating for children,\" the suit states, leaving them exposed to \"appalling harms—including sexual propositions, sexual exploitation and extortion, grooming, kidnapping, and rape.\" The complaint cites two examples of children being targeted by abusers on the platform, adding that \"these are not isolated events,\" although the remainder of the paragraph is redacted. \"Roblox has known for years that its failure to provide a meaningful opportunity for parental oversight exposed children to sexual predators, yet it consistently failed to take basic steps to address this grievous problem,\" FTC Chairman Andrew N. Ferguson said in a separate statement . \"Protecting children online is, and will remain , a top priority for the FTC under President Trump, and we will hold accountable companies that make the Internet a dangerous place for kids.\" Roblox has been a focal point for controversy over children's online safety for years. Prior to this FTC lawsuit, it's been sued or investigated by individual US states including Louisiana , Kentucky , Florida , and Texas , as well as Los Angeles county ; the US Senate launched its own investigation in August. Somewhat paradoxically, the US Attorney General Alliance, whose roster includes the attorneys general of two of the states suing Roblox, simultaneously praised the platform \"for its readiness to collaborate directly with policymakers and respond to community concerns.\" The platform's problems with predators are widely covered and well known, and its responses haven't always been great . While it has rolled out an array of new safety features and account restrictions in recent years, it has also made some shocking unforced errors. Baszucki, the CEO, mused in 2025 about making the platform a dating hub, and a few months later said in an interview that the problem with predators on the platform is \"not necessarily just as a problem, but an opportunity as well .\" But directly or indirectly, all of that arises from the simple fact that Roblox is monstrously popular. Industry analyst Matthew Ball—now the chief strategy officer at Xbox—said players spent more than 10 billion monthly hours on the platform in 2025, accounting 67% of the games industry's growth outside of China that year, entirely on its own. The Rolling Stones joined the platform earlier this year, and while I find that vaguely disheartening I also think it has to be recognized as a mark of top-tier mainstream commercialization. In a response to the lawsuit posted on X , Baszucki said the FTC's proposed new requirements for Roblox would simply push kids to other platforms where those requirements don't apply, effectively making them less safe, not more. \"Today, a child can visit many of the most popular social and gaming apps in America, self identify as a teen or adult, and then chat, play, or stream content without restrictions,\" he wrote. \"A checkbox asserting you are a teen or adult is an appealing option for a motivated child. \"That’s why on Roblox, we require an Age Check based on photo ID, parental cons",
+   "image": "https://cdn.mos.cms.futurecdn.net/YNHi59JkD3MbZAtUNyzFum-1920-80.jpg",
+   "ts": 1797969629.3150945,
+   "msg": 2109
   }
  },
- "updated_at": "2026-12-22T19:17:49Z"
+ "updated_at": "2026-12-22T20:04:25Z"
 }
