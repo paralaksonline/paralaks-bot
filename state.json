@@ -1,28 +1,6 @@
 {
  "telegram_offset": 990434174,
  "seen": {
-  "b78b2b6b7328": 1796751226.7382543,
-  "77235a94fe5d": 1796751226.7382543,
-  "5ab838965aea": 1796751226.7382543,
-  "90d3737a7a9d": 1796751226.7382543,
-  "dfe1f7980169": 1796751226.7382543,
-  "0d9f5545528c": 1796751226.7382543,
-  "fa9f963d8dd3": 1796751226.7382543,
-  "56ceb11abd97": 1796751226.7382543,
-  "519b44bf852f": 1796751226.7382543,
-  "418b087bb7cc": 1796751226.7382543,
-  "d897365ba699": 1796751226.7382543,
-  "2394493b5cf6": 1796751226.7382543,
-  "1776672a8202": 1796751226.7382543,
-  "6b3c895f405b": 1796751226.7382543,
-  "53780d353d6b": 1796751317.1955745,
-  "5951ae5b7af4": 1796751318.9318995,
-  "be24ffb96981": 1796751320.5746603,
-  "c0d69f1d0b8f": 1796751320.574741,
-  "193a658823c4": 1796751322.176892,
-  "b45d692b7dbe": 1796751323.962478,
-  "ca02bae43ed2": 1796751323.9625514,
-  "2736e7e002c7": 1796751323.9625752,
   "2040e038cc19": 1796751422.1651852,
   "2bd6fe08606a": 1796751423.7885618,
   "14e51f3cf07b": 1796751425.3743098,
@@ -2284,54 +2262,14 @@
   "e4bedb303d2b": 1797958615.089319,
   "8192c16093fa": 1797958615.089347,
   "bd28f2e59d6e": 1797958662.692787,
-  "c17a964d7c18": 1797958662.6928205
+  "c17a964d7c18": 1797958662.6928205,
+  "7863196c33d9": 1797960780.2892475,
+  "7c38208cd931": 1797960781.9013472,
+  "1f67ba6e4023": 1797960781.901429,
+  "deb3ca469866": 1797960781.901439,
+  "ed456029322e": 1797960783.4131658
  },
  "sent": [
-  {
-   "id": "53780d353d6b",
-   "ts": 1796751317.7317803,
-   "source": "PC Gamer",
-   "title": "You can start earning Guild Wars 3 goodies by playing Guild Wars 2 now",
-   "game": "Guild Wars 2",
-   "event": "guild wars 2 cross game rewards for guild wars 3",
-   "msg": 1224
-  },
-  {
-   "id": "5951ae5b7af4",
-   "ts": 1796751319.3745434,
-   "source": "GamesRadar",
-   "title": "It took 19 days, but Rockstar has finally killed GTA 6's stash bag money exploit",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 stash bag money exploit patched",
-   "msg": 1225
-  },
-  {
-   "id": "c0d69f1d0b8f",
-   "ts": 1796751320.976795,
-   "source": "VGC",
-   "title": "Stage Tour review: Guitar Hero veterans get the Rock Band back together for a triumphant comeback",
-   "game": "Stage Tour",
-   "event": "stage tour game review released",
-   "msg": 1226
-  },
-  {
-   "id": "193a658823c4",
-   "ts": 1796751322.7623882,
-   "source": "Insider Gaming",
-   "title": "Until Dawn 2 Gameplay Reveal Will Be At Alamo Drafthouse On December 11",
-   "game": "Until Dawn 2",
-   "event": "until dawn 2 gameplay reveal set for december 11",
-   "msg": 1227
-  },
-  {
-   "id": "2736e7e002c7",
-   "ts": 1796751324.3482795,
-   "source": "VGC",
-   "title": "GTA 6 leads BAFTA Games Awards 2027 longlist with 12 nominations",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 leads bafta games awards 2027 longlist",
-   "msg": 1228
-  },
   {
    "id": "2040e038cc19",
    "ts": 1796751422.5884073,
@@ -9576,29 +9514,27 @@
    "game": "Dying Light: The Beast",
    "event": "dying light the beast original dlc plan",
    "msg": 2103
+  },
+  {
+   "id": "7863196c33d9",
+   "ts": 1797960780.7012234,
+   "source": "GamesRadar",
+   "title": "Star Wars KOTOR Remake took the \"Baldur's Gate 3 approach\" to romance before dev swap, leaker claims",
+   "game": "Star Wars: Knights of the Old Republic Remake",
+   "event": "kotor remake romance mechanics leaked",
+   "msg": 2104
+  },
+  {
+   "id": "deb3ca469866",
+   "ts": 1797960782.2130303,
+   "source": "PC Gamer",
+   "title": "Nonlinearity is a big priority for the The Witcher 4's Kovir and Cintra arcs: 'Most of the things you won't have to do in [a] super special order'",
+   "game": "The Witcher 4",
+   "event": "the witcher 4 nonlinearity in kovir and cintra arcs",
+   "msg": 2105
   }
  ],
  "pending": {
-  "127a3e9476dd": {
-   "url": "https://www.gematsu.com/2026/12/terranigma-new-arrangements-trailer",
-   "source": "Gematsu",
-   "title": "Terranigma ‘New Arrangements’ trailer",
-   "summary": "Clear River Games has released a new trailer for its 2027 re-release of action RPG …",
-   "content": "Clear River Games has released a new trailer for its 2027 re-release of action RPG … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Terranigma-New-Arrange_12-15-26_001.jpg",
-   "ts": 1797348172.356574,
-   "msg": 1759
-  },
-  "b46374ee8c04": {
-   "url": "https://www.videogameschronicle.com/news/007-first-light-is-free-to-stream-on-amazon-luna-for-all-prime-subscribers/",
-   "source": "VGC",
-   "title": "007 First Light is ‘free’ to stream on Amazon Luna for all Prime subscribers",
-   "summary": "The Game of the Year nominee is one of more than 90 games available to stream at no extra cost",
-   "content": "The Game of the Year nominee is one of more than 90 games available to stream at no extra cost… Source",
-   "image": "https://www.videogameschronicle.com/files/2026/05/007-FEATURES-IMAGE.jpg",
-   "ts": 1797348173.9163246,
-   "msg": 1760
-  },
   "4cf5539ed3b3": {
    "url": "https://www.gematsu.com/2026/12/robot-party-brawler-crushed-nuts-announced-for-ps5-xbox-series-xbox-one-switch-and-pc-now-available",
    "source": "Gematsu",
@@ -12578,7 +12514,27 @@
    "image": null,
    "ts": 1797958664.9777083,
    "msg": 2103
+  },
+  "7863196c33d9": {
+   "url": "https://www.gamesradar.com/games/rpg/star-wars-kotor-remake-took-the-baldurs-gate-3-approach-to-romance-before-changing-devs-leaker-claims-every-character-was-bisexual/",
+   "source": "GamesRadar",
+   "title": "Star Wars KOTOR Remake took the \"Baldur's Gate 3 approach\" to romance before dev swap, leaker claims",
+   "summary": "Aspyr apparently wanted all the game's romances to have depth",
+   "content": "<p>Jasmine is a Senior Staff Writer at GamesRadar+. Raised in Hong Kong and having graduated with an English Literature degree from Queen Mary, University of London, she started her games journalism career as a freelancer with TheGamer and Tech Radar Gaming before joining GamesRadar+ full-time in 2023. (You might also have seen a few of her shorter reviews printed in SFX Magazine!)</p><p>As part of the Features team, her duties include attending game previews and key international conferences such as Gamescom and Digital Dragons in between regular interviews, opinion pieces, and the occasional news or guides stint. In her spare time, you'll likely find Jasmine thinking/talking about Resident Evil, purchasing another book she's unlikely to read, or complaining about the weather.</p> We all know that Saber's upcoming Star Wars: Knights of the Old Republic remake was initially in development by Aspyr Games, but according to a leaker, a lot more has changed than the studio alone. Aspyr's KOTOR remake featured \"playersexual\" romance, according to the 100% Star Wars YouTube account (via Reddit ), allegedly \"taking the Baldur's Gate 3 approach in that every character was bisexual. \"Malak and Revan even had some romantic connection, which was a player choice through flashbacks. The love stories of Carth, Bastila, and Juhani were all greatly expanded upon. They wanted to make them feel tangible, they wanted them to have depth,\" according to the leaker, with previously loveless character Canderous allegedly getting his own set of romance options, too. Reflecting on what could have been is fun, even if the claims made by 100% Star Wars are unconfirmed. It stings especially given the fact that original KOTOR developer BioWare was shuttered earlier this year by parent company EA following its acquisition by the Saudi Arabian Public Investment Fund, as well as Silver Lake and Affinity Partners. The news came with the double-punch blow of Mass Effect 5's cancelation, leaving many of us daydreaming about that game we almost, almost had. Thankfully, it seems the KOTOR remake is going full steam ahead, dev changeup or no. As for whether Saber is retaining Aspyr's alleged playersexuality... Well, time will tell, won't it? Star Wars: Knights of the Old Republic Remake also takes notes from KOTOR 2, not just the original BioWare RPG.",
+   "image": "https://cdn.mos.cms.futurecdn.net/UkLs4b5dpLTgtbGFPemhLE-1920-80.jpg",
+   "ts": 1797960780.7012289,
+   "msg": 2104
+  },
+  "deb3ca469866": {
+   "url": "https://www.pcgamer.com/games/the-witcher/nonlinearity-is-a-big-priority-for-the-the-witcher-4s-kovir-and-cintra-arcs-most-of-the-things-you-wont-have-to-do-in-a-super-special-order/",
+   "source": "PC Gamer",
+   "title": "Nonlinearity is a big priority for the The Witcher 4's Kovir and Cintra arcs: 'Most of the things you won't have to do in [a] super special order'",
+   "summary": "\"Both arcs are adding to each other in a very important way.\"",
+   "content": "<p>Rick has been fascinated by PC gaming since he was seven years old, when he used to sneak into his dad's home office for covert sessions of Doom. He grew up on a diet of similarly unsuitable games, with favourites including Quake, Thief, Half-Life and Deus Ex. Between 2013 and 2022, Rick was games editor of Custom PC magazine and associated website <a href=\"http://bit-tech.net/\" target=\"_blank\">bit-tech.net</a>. But he's always kept one foot in freelance games journalism, writing for publications like Edge, Eurogamer, the Guardian and, naturally, PC Gamer. While he'll play anything that can be controlled with a keyboard and mouse, he has a particular passion for first-person shooters and immersive sims.</p> We learned a whole heap of details about The Witcher 4 's story at The Game Awards this month, from the new characters it will introduce (and old ones it will reintroduce ) to what roles things like the witcher schools and the conjunction of the spheres will play in the sequel's tale. But we also learned a little about how The Witcher 4 plans to tell its story. During the show, CD Projekt unveiled a second region of the game, with Ciri returning to her home of Cintra as well as exploring the frosty wilderness of Kovir. In a chat with PC Gamer's Joshua Wolens, game director Sebastian Kalemba explained how these two regions will interrelate, starting with the differences between Cintra and Kovir. \"Cintra is going to be completely different compar[ed] to Kovir, which is super hostile, hazardous and frosty,\" Kalemba said. \"Cintra is, let's call it more like Brittany. It's way more green, but there are also some grounded and crazy monsters there.\" In these regions, Ciri will follow different narrative threads. Kalemba noted that returning to Cintra will be \"extremely meaningful for Ciri\", and that going back will also have \"a cost behind it\". Kovir, meanwhile, will see Ciri reunite with her former betrothed, King Tankred. \"Tankred, who is actually played by Matthew Lewis, is going to be also an extremely important character in the entire Koviri arc,\" Kalemba said. \"And there's going to be super cool moments between Ciri and Tankred also.\" In addition, Kalemba clarified that the way players pursue these stories in The Witcher 4 will be slightly different from The Witcher 3, where the game's three main arcs (Velen, Novigrad and Skellige) were relatively self-contained. \"Both arcs are adding to each other in a very important way. The way we actually develop, it's all about nonlinearity and choice and consequence, and most of the things you won't have to do in [a] super special order,\" Kalemba explained. \"The way you're actually gonna play, it will have an effect on your story here and there. Sometimes it's going to be nuanced. Sometimes it's going to be bigger. But in general, we want to give the player the freedom to experience it the way the player feels, following, obviously, Ciri's agency.\" I'm curious to see how this is going to work. My best guess is that actions you take in one region will influence how characters respond to you and the quests you can embark on in the other. But given this is CD Projekt we're talking about, it could be something much more narratively ambitious. Either way, we'll have to wait until 2028 to find out. 2027 games : All the upcoming games Best PC games : Our all-time favorites Free PC games : Freebie fest Best FPS games : Finest gunplay Best RPGs : Grand adventures Best co-op games : Better together",
+   "image": "https://cdn.mos.cms.futurecdn.net/SLjr6ocsKG2sr7BGPYqXwA-1920-80.jpg",
+   "ts": 1797960782.2130356,
+   "msg": 2105
   }
  },
- "updated_at": "2026-12-22T17:01:40Z"
+ "updated_at": "2026-12-22T17:36:57Z"
 }
