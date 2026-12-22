@@ -2296,7 +2296,19 @@
   "259528b2595c": 1797940362.467204,
   "1eccda9b2d16": 1797940363.99345,
   "dad0686686a9": 1797940365.6092136,
-  "e399e21fbfed": 1797940365.6092997
+  "e399e21fbfed": 1797940365.6092997,
+  "778d7c96e8a2": 1797942611.621448,
+  "b6552c2d7dce": 1797942611.621448,
+  "4812dc5c5841": 1797942797.2593822,
+  "7f38ba1c59da": 1797942797.2594178,
+  "c5a3dee4f24a": 1797942797.2594516,
+  "1285ed27805f": 1797942797.259463,
+  "442ebab93fff": 1797942797.2594693,
+  "48910dadb7b0": 1797942798.9353101,
+  "8161101fe9db": 1797942800.6087775,
+  "1de14d5b7910": 1797942800.608852,
+  "d6ba6d859c10": 1797943024.5323067,
+  "b684a47247e3": 1797943026.173714
  },
  "sent": [
   {
@@ -9660,59 +9672,54 @@
    "game": "Escape from Tarkov",
    "event": "escape from tarkov season 2 untar control update release",
    "msg": 2083
+  },
+  {
+   "id": "442ebab93fff",
+   "ts": 1797942797.7352,
+   "source": "Eurogamer",
+   "title": "World of Warcraft: Forever review",
+   "game": "World of Warcraft",
+   "event": "world of warcraft forever review",
+   "msg": 2084
+  },
+  {
+   "id": "48910dadb7b0",
+   "ts": 1797942799.4086788,
+   "source": "Insider Gaming",
+   "title": "Sony Patent Suggests How PS6 Controller Could Achieve Negative Latency",
+   "game": "",
+   "event": "sony patent for ps6 controller negative latency",
+   "msg": 2085
+  },
+  {
+   "id": "1de14d5b7910",
+   "ts": 1797942801.0026238,
+   "source": "GamesRadar",
+   "title": "Xbox online services are down in widespread outage but Microsoft is \"working on the issue\"",
+   "game": "",
+   "event": "xbox online services suffer widespread outage",
+   "msg": 2086
+  },
+  {
+   "id": "d6ba6d859c10",
+   "ts": 1797943024.9736228,
+   "source": "GamesRadar",
+   "title": "Zelda: Ocarina of Time is outselling Modern Warfare 4 in the US, analyst says",
+   "game": "The Legend of Zelda: Ocarina of Time",
+   "event": "zelda ocarina of time outselling modern warfare 4 in us",
+   "msg": 2087
+  },
+  {
+   "id": "b684a47247e3",
+   "ts": 1797943026.5536566,
+   "source": "Eurogamer",
+   "title": "BioShock creator Ken Levine briefly consulted on the new remake, but says, \"There's always the risk of 'is it going to work?'\"",
+   "game": "BioShock Remake",
+   "event": "ken levine briefly consulted on bioshock remake",
+   "msg": 2088
   }
  ],
  "pending": {
-  "6fe8365b3cf8": {
-   "url": "https://www.eurogamer.net/star-wars-knights-of-the-old-republic-remake-no-ai",
-   "source": "Eurogamer",
-   "title": "Star Wars: Knights of The Old Republic Remake does not use AI, \"only humans,\" says developer",
-   "summary": "Developers of the upcoming Star Wars: Knights of The Old Republic Remake have said they're not using generative-AI in making the game, which includes art and asset-creation, and even extends to code. Read more",
-   "content": "",
-   "image": "https://assetsio.gnwcdn.com/kotor-remake-hk-47-screen-1.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "ts": 1797336133.1904502,
-   "msg": 1739
-  },
-  "1176de7836fe": {
-   "url": "https://www.pcgamer.com/games/world-of-warcraft/after-a-chain-of-bug-ridden-patches-wowll-be-slowing-down-its-breakneck-pace-quantity-and-frequency-of-updates-dont-mean-much-if-quality-suffers/",
-   "source": "PC Gamer",
-   "title": "After a chain of bug-ridden patches, WoW'll be slowing down its breakneck pace: 'quantity and frequency of updates don't mean much if quality suffers'",
-   "summary": "Patch 12.2 is getting delayed, and further patches might take more time, too.",
-   "content": "<p><br></p> Best MMOs : Most massive Best strategy games : Number crunching Best open world games : Unlimited exploration Best survival games : Live craft love Best horror games : Fight or flight",
-   "image": "https://cdn.mos.cms.futurecdn.net/irLNNbGC9mEpQToqm3vq8T-1920-80.png",
-   "ts": 1797336134.860493,
-   "msg": 1740
-  },
-  "112f794bb462": {
-   "url": "https://www.gamesradar.com/games/xbox-app-now-opens-in-under-2-seconds-on-pc-and-uses-70-percent-less-memory-leaving-both-epic-launcher-and-steam-in-the-dust/",
-   "source": "GamesRadar",
-   "title": "Xbox app opens in under 2 seconds on PC and uses 70% less memory, leaving Epic and Steam in dust",
-   "summary": "Xbox CEO Asha Sharma says \"a small team rewrote it in Rust\"",
-   "content": "<p><br></p> The race to make the quickest PC game launcher and storefront isn't over yet, it seems, with Xbox CEO Asha Sharma now unveiling an app that opens in just over a second. Yes, you read that right. Sharma reveals as much in a new post on Twitter , explaining that the revamped Xbox app for PC – one that the public can now openly test – isn't just speedier. It's more efficient all around. \"Two weeks after making the Xbox PC app 60% faster,\" she writes, \"a small team rewrote it in Rust. It now boots in under two seconds and uses 70% less memory. We're still testing it, but you can try a build in Xbox Labs here.\" She then links to the most up-to-date build over on Xbox Labs , which comes with a similar description: \"Rewritten in Rust and available for Xbox Insiders to try today. Up to 60% faster to load and up to 70% less memory.\" It seems the company isn't done optimizing its PC app, either. Further down, Xbox notes, \"We're still iterating to see how much further we can push performance, so stay tuned for future updates during the preview.\" Two weeks after making the XBOX PC app 60% faster, a small team rewrote it in Rust. It now boots in under two seconds and uses 70% less memory. We're still testing it, but you can try a build in XBOX LABS here: https://t.co/0CNp7S83OX https://t.co/I8V0XdtPsB December 14, 2026 It appears that its claims are backed by evidence, too. Back on Sharma's post, folks testing the new Xbox PC app build are reporting that it is indeed much faster than before. As one reply reads, \"Nah, that's insane! It's ridiculously fast.\" Another so eloquently exclaims, \"Holy fuck that's fast!\" They include video proof of the app's speed – and, yeah, it's honestly wild. Others aren't so sure Sharma's \"small team\" coded it without the help of AI, though. Some presume Xbox vibecoded it – in other words, used generative AI to assist with coding – but, as of now, there's no further evidence to support these claims. Regardless, however, one thing is for certain… the new Xbox PC app is quick. So quick, in fact, it overtakes Epic's own launcher (which was actually \"vibe coded\" ) as well as Steam's speedy storefront by a good few seconds. It only takes around 1.7 seconds to fully open, after all. That's a mind-boggling figure, considering how janky game stores can be – and it may even drop lower, should Xbox hold to its promise of pushing it \"further.\" Need something to wishlist on your improved Xbox app (or anywhere else, for that matter)? Browse through our roundup of the most exciting new games underway.",
-   "image": "https://cdn.mos.cms.futurecdn.net/EaWCoiqfSPnESFFAHLUfr9-1920-80.jpg",
-   "ts": 1797336136.5038137,
-   "msg": 1741
-  },
-  "5f665b1d8604": {
-   "url": "https://www.gamesradar.com/games/strategy/after-baldurs-gate-3-and-clair-obscur-spiked-rpg-interest-heroes-of-might-and-magic-olden-era-lead-thinks-the-same-thing-is-happening-with-strategy-games-the-cycle-begins-anew/",
-   "source": "GamesRadar",
-   "title": "Like BG3 revived RPGs, Heroes of Might & Magic: Olden Era dev says \"the cycle begins anew\" with TBS",
-   "summary": "\"We also believe it's a matter of quality,\" says Unfrozen CEO Denis Fedorov",
-   "content": "<p>Jasmine is a Senior Staff Writer at GamesRadar+. Raised in Hong Kong and having graduated with an English Literature degree from Queen Mary, University of London, she started her games journalism career as a freelancer with TheGamer and Tech Radar Gaming before joining GamesRadar+ full-time in 2023. (You might also have seen a few of her shorter reviews printed in SFX Magazine!)</p><p>As part of the Features team, her duties include attending game previews and key international conferences such as Gamescom and Digital Dragons in between regular interviews, opinion pieces, and the occasional news or guides stint. In her spare time, you'll likely find Jasmine thinking/talking about Resident Evil, purchasing another book she's unlikely to read, or complaining about the weather.</p> Heroes of Might and Magic: Olden Era is \"surpassing all our expectations,\" says studio CEO Denis Fedorov, and it's all part of a unique phenomenon – one we last saw with Baldur's Gate 3 and Clair Obscur: Expedition 33 . When asked about the surging interest seen in strategy RPGs this year, Fedorov tells GamesRadar+ in an exclusive interview that \"it's a matter of cycles. \"Turn-based strategies and RPGs were incredibly popular back when we were kids in the '90s. Then after that it was RTS and shooters taking the reins, followed by MOBAs and roguelikes dominating the gaming world for a good couple of years. Now the cycle begins anew as RPGs and TBSes are in good graces again.\" But that doesn't mean every strategy-RPG under the sun is going to make the cut. \"It's a matter of quality,\" says Fedorov. \"As fewer games within the genre are made and the overall playerbase grows smaller, various developer studios have to make sure that their game can truly shine even among those not familiar with the genre. We've seen that happen with titles like Baldur's Gate 3 and Expedition 33, and we witnessed this phenomenon ourselves with Olden Era's Early Access release surpassing all of our expectations.\" 2026 has been an exciting time to be a Heroes fan. I'd been following Olden Era since its 2024 reveal, sunk hours into its smash-hit Steam demo , and went on to play a a hefty chunk more now that the game has launched into Early Access. With a Heroes of Might and Magic 3 remake also in the works, it really does seem like the franchise is having a very special moment – and long may it continue in 2027. Heroes of Might and Magic: Olden Era \"broke even on development costs in just one day\" as it launches to 90% positive Steam reviews and 250,000 sales",
-   "image": "https://cdn.mos.cms.futurecdn.net/jVY8gq9xdwqUxJgD7bHyE4-1920-80.jpg",
-   "ts": 1797336138.43476,
-   "msg": 1742
-  },
-  "cab6547ac149": {
-   "url": "https://www.polygon.com/ace-attorney-trilogy-next-chapter/",
-   "source": "Polygon",
-   "title": "The Game Awards’ Biggest Reveal Makes Its Original Trilogy Under $10",
-   "summary": "If you're curious why Ace Attorney: Next Chapter was such a huge reveal at The Game Awards, check out the games that started it all",
-   "content": "Every year at The Game Awards , host Geoff Keighley reveals one last trailer just before handing out the trophy for Game of the Year. Since 2014, an eclectic mix of games has snagged that coveted final spot, from Final Fantasy 16 to Highguard . This year's final game reveal was something nobody saw coming: Ace Attorney: Next Chapter , the seventh mainline installment of Capcom's visual-novel adventure series.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/capcom-characters-key-art.png",
-   "ts": 1797336140.1051877,
-   "msg": 1743
-  },
   "2d73a8572152": {
    "url": "https://www.gematsu.com/2026/12/muramasa-revenant-blades-the-tale-of-momohime-gameplay",
    "source": "Gematsu",
@@ -12662,7 +12669,57 @@
    "image": null,
    "ts": 1797940364.4090946,
    "msg": 2083
+  },
+  "442ebab93fff": {
+   "url": "https://www.eurogamer.net/world-of-warcraft-forever-review",
+   "source": "Eurogamer",
+   "title": "World of Warcraft: Forever review",
+   "summary": "Not even two weeks after the launch of World of Warcraft: Forever, I hit level 60, clocking in just over eight days of play time all in all. Standing near the peak of Mount Hyjal, a sunset peaking over the western mountain, you realise it's really only the best MMOs that keep you enraptured in their digital world with such fervor, and World of Warcraft: Forever is one such MMO, even with some flaws that keep it from being a masterclass among its peers. Read more",
+   "content": "",
+   "image": "https://assetsio.gnwcdn.com/world-of-warcraft-skyborne-jpg.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "ts": 1797942797.7352087,
+   "msg": 2084
+  },
+  "48910dadb7b0": {
+   "url": "https://insider-gaming.com/sony-patent-ps6-negative-latency/",
+   "source": "Insider Gaming",
+   "title": "Sony Patent Suggests How PS6 Controller Could Achieve Negative Latency",
+   "summary": "Sony recently filed a patent for a system that achieves negative latency by carrying out an intended input before the player performs it. The post Sony Patent Suggests How PS6 Controller Could Achieve Negative Latency appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1797942799.4086845,
+   "msg": 2085
+  },
+  "1de14d5b7910": {
+   "url": "https://www.gamesradar.com/games/xbox-online-services-are-down-in-widespread-outage-but-microsoft-is-working-on-the-issue/",
+   "source": "GamesRadar",
+   "title": "Xbox online services are down in widespread outage but Microsoft is \"working on the issue\"",
+   "summary": "Players are locked out of major games at the minute",
+   "content": "<p>Anthony is an Irish entertainment and games journalist, now based in Glasgow. He previously served as Senior Anime Writer at Dexerto and News Editor at The Digital Fix, on top of providing work for Variety, IGN, Den of Geek, PC Gamer, and many more. Besides Studio Ghibli, horror movies, and The Muppets, he enjoys action-RPGs, heavy metal, and pro-wrestling. He interviewed Animal once, not that he won’t stop going on about it or anything.</p> If you're playing GTA 6 on Xbox Series X and find you can't get into the game right now, you're far from the only one. There's currently an outage of the Xbox Network, leaving many players locked out of their favorite games – though Microsoft 's own status report says a solution is coming. A cavalcade of social media posts from frustrated users have appeared in the last couple of hours, all complaining about Xbox's online services not working and pondering if others are having the same problems. The annoyance is pouring over into the replies for live-service games such as Sea of Thieves, since fans on Xbox hardware can't access those at all right now. The same is true for more single-player oriented releases too. People have been posting about being locked out of Grand Theft Auto 6 because the game performs a server check before loading up properly. We're aware some players may be having trouble with signing in to XBOX Live. Our team is investigating and working to get things back to normal as soon as possible. Thank you for your patience.For updates, please follow along here or on https://t.co/szbsm1cHC6 December 22, 2026 There's a potential workaround on that front, if you go into settings, then network settings, and hit go offline, you can play Rockstar's sequel again. However, this will only work if you've set the console as your home Xbox, otherwise it may not do the job. At time of writing, the Xbox Status page of Xbox Support has just acknowledged the problem. According to the site, the outage is in the account and profile department. \"You may not be able to sign-in to your Xbox profile, may be disconnected while signed in, or have other related problems,\" reads the description. \"Features that require sign-in like most games, apps and social activity won't be available.\" Microsoft is \"working on the issue,\" says the site, while a post from the official Xbox support Twitter account states the \"team is investigating and working to get things back to normal as soon as possible.\" Analyst predicts Microsoft will \"kick off plans to spin off Xbox\" in 2027.",
+   "image": "https://cdn.mos.cms.futurecdn.net/SiT8s2CCXGSiGrq9BgWteL-1920-80.jpg",
+   "ts": 1797942801.0026276,
+   "msg": 2086
+  },
+  "d6ba6d859c10": {
+   "url": "https://www.gamesradar.com/games/the-legend-of-zelda/zelda-ocarina-of-time-is-outselling-modern-warfare-4-in-the-us-analyst-says-months-after-an-activision-exec-called-call-of-duty-and-gta-6-the-the-2-biggest-games-of-the-year/",
+   "source": "GamesRadar",
+   "title": "Zelda: Ocarina of Time is outselling Modern Warfare 4 in the US, analyst says",
+   "summary": "And that's with Call of Duty having a head start",
+   "content": "null The Legend of Zelda: Ocarina of Time remake is reportedly the fourth best-selling game of the year in the US so far according to analyst projections, and a comment from an Activision exec is coming to mind. Mat Piscatella of analyst group Circana recently posted his November 2026 projected sales figures , including a chart showing the projected top 10 best-selling games of 2026 to date in the region (based on physical and full-game digital dollar sales). Take-Two Interactive holds the top two spots as unsurprisingly Rockstar's GTA 6 is right up top, with NBA 2K27 following it in second place, while the one-time number one Resident Evil Requiem sits in third place. Sitting in fourth place is the only other November game to appear in the list, that being The Legend of Zelda: Ocarina of Time remake, which sits right above Call of Duty: Modern Warfare 4 in fifth. Of course, this brings back memories of a comment earlier this year from Tyler Bahl, Activision 's chief marketing officer, who said \"no offense to Zelda, but I think these are the two biggest games of the year,\" referring to Modern Warfare 4 and GTA 6. So, hearing that Zelda in a few weeks is already apparently ahead of Modern Warfare, which had a head start on it, is a pretty big blowback on those comments. It's perhaps even more impressive when you consider Modern Warfare 4 is available on Xbox, PlayStation, PC, and now, starting this year, Nintendo Switch 2. So for Zelda to outsell all of that on one console is a big feat. And hopefully, it's a wake up call to Activision that when you release a game as underwhelming as Black Ops 7, people probably won't want to come back in droves for whatever's next. Zelda: Ocarina of Time is a masterclass in remakes, Final Fantasy Resonance lead says on the back of reviving one of Square Enix's dead mobile JRPGs.",
+   "image": "https://cdn.mos.cms.futurecdn.net/z4DqNyWzmYeWeysAvkQjgR-1920-80.jpg",
+   "ts": 1797943024.9736269,
+   "msg": 2087
+  },
+  "b684a47247e3": {
+   "url": "https://www.eurogamer.net/ken-levine-bioshock-remake-consulted-2k",
+   "source": "Eurogamer",
+   "title": "BioShock creator Ken Levine briefly consulted on the new remake, but says, \"There's always the risk of 'is it going to work?'\"",
+   "summary": "BioShock lead creator Ken Levine was apparently very briefly consulted about the BioShock Remake, he's revealed, despite no longer working on the franchise and making a spiritual successor to it, called Judas. Read more",
+   "content": "",
+   "image": "https://assetsio.gnwcdn.com/bioshock-big-daddy.jpeg?width=690&quality=85&format=jpg&auto=webp",
+   "ts": 1797943026.5536604,
+   "msg": 2088
   }
  },
- "updated_at": "2026-12-22T11:56:50Z"
+ "updated_at": "2026-12-22T12:41:02Z"
 }
