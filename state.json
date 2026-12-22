@@ -1,11 +1,6 @@
 {
  "telegram_offset": 990434174,
  "seen": {
-  "10ca74f345fb": 1796723930.8527396,
-  "064a7474b1c1": 1796724256.0586638,
-  "e35ccec516ad": 1796724257.8071353,
-  "8bfd066bf9b3": 1796724259.554831,
-  "05494bc35a43": 1796724259.5549076,
   "ddbc642c35bc": 1796727322.311082,
   "cb7bafb6eb7c": 1796727322.311082,
   "f4b677981a15": 1796727322.311082,
@@ -2304,27 +2299,11 @@
   "4df719058754": 1797929026.926285,
   "b40c48274ea3": 1797932006.9797463,
   "8f48f7f17aee": 1797932006.9797463,
-  "97240b3c7b33": 1797932066.8602383
+  "97240b3c7b33": 1797932066.8602383,
+  "bd04a407203c": 1797935190.3463347,
+  "506312c8a5b0": 1797935190.3463721
  },
  "sent": [
-  {
-   "id": "064a7474b1c1",
-   "ts": 1796724256.6069705,
-   "source": "Gematsu",
-   "title": "Lenin Street Geek Shop launches January 22, 2027",
-   "game": "Lenin Street Geek Shop",
-   "event": "lenin street geek shop release date announced",
-   "msg": 1187
-  },
-  {
-   "id": "e35ccec516ad",
-   "ts": 1796724258.3547103,
-   "source": "Eurogamer",
-   "title": "Portal 2 co-op has been disabled in new update, and people seem to think it's because of a dangerous new hack",
-   "game": "Portal 2",
-   "event": "portal 2 online co-op disabled in new update",
-   "msg": 1188
-  },
   {
    "id": "123eaf69a866",
    "ts": 1796727349.187301,
@@ -12699,5 +12678,5 @@
    "msg": 2077
   }
  },
- "updated_at": "2026-12-22T09:38:21Z"
+ "updated_at": "2026-12-22T10:30:25Z"
 }
