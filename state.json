@@ -1,30 +1,6 @@
 {
  "telegram_offset": 990434174,
  "seen": {
-  "ac88d83c828c": 1796743606.364981,
-  "32b8895287da": 1796743606.364981,
-  "0718b356dae4": 1796743606.364981,
-  "5c4fde99a98f": 1796743606.364981,
-  "901d03235650": 1796743606.364981,
-  "abb1c9166144": 1796743606.364981,
-  "2a4e31761cf2": 1796743606.364981,
-  "60a59bcc72e5": 1796743606.364981,
-  "223223410c62": 1796743679.070416,
-  "1c4f88f03f1a": 1796743680.7183404,
-  "82a002115b8d": 1796743682.409493,
-  "52d67e69e1f0": 1796743682.4095864,
-  "7d5ce8e9b040": 1796743684.1940274,
-  "5014305df597": 1796743685.8528063,
-  "726b9103e82e": 1796743687.480138,
-  "f3bc9269bf16": 1796743689.0913339,
-  "35c7e212e004": 1796743709.1529438,
-  "733a52e1c29b": 1796743710.7915022,
-  "48f65e61a2cc": 1796743712.435694,
-  "6ff49fbab915": 1796743714.9947116,
-  "5c0d76d222be": 1796743714.994786,
-  "4278473f4541": 1796743716.606961,
-  "8766745edaab": 1796743716.6070507,
-  "8878122ebbbd": 1796743716.607062,
   "99421046e26a": 1796747650.1018548,
   "928d070d4d93": 1796747650.1018548,
   "f6d8619c67fa": 1796747650.1018548,
@@ -2309,108 +2285,12 @@
   "65ca3966880a": 1797952620.944887,
   "1002ff727804": 1797952622.669068,
   "ea5fea53f1a6": 1797952622.669169,
-  "a1d89d7b364e": 1797952622.6691856
+  "a1d89d7b364e": 1797952622.6691856,
+  "1540ddde6704": 1797955231.7113092,
+  "74e0b5fc8bf7": 1797955274.8073819,
+  "1831c61988ba": 1797955274.8074133
  },
  "sent": [
-  {
-   "id": "223223410c62",
-   "ts": 1796743679.5180576,
-   "source": "Gematsu",
-   "title": "Demeo x Dungeons & Dragons: Battlemarked ‘Campaign Editor’ beta now available on PC",
-   "game": "Demeo x Dungeons & Dragons: Battlemarked",
-   "event": "demeo dungeons dragons battlemarked campaign editor beta released",
-   "msg": 1206
-  },
-  {
-   "id": "1c4f88f03f1a",
-   "ts": 1796743681.209291,
-   "source": "PC Gamer",
-   "title": "We're finally getting a blind ability in Overwatch after a decade and some failed attempts: 'It felt right for this hero'",
-   "game": "Overwatch",
-   "event": "overwatch getting first blind ability after ten years",
-   "msg": 1207
-  },
-  {
-   "id": "52d67e69e1f0",
-   "ts": 1796743682.9938345,
-   "source": "Insider Gaming",
-   "title": "ESL DreamLeague Season 30 Moves to Playoffs",
-   "game": "Dota 2",
-   "event": "esl dreamleague season 30 moves to playoffs",
-   "msg": 1208
-  },
-  {
-   "id": "7d5ce8e9b040",
-   "ts": 1796743684.6526227,
-   "source": "VGC",
-   "title": "Fanatical’s Mystery Festive Bundle lets you buy 25 surprise Steam games for $17.49 with the chance to win a Steam Machine",
-   "game": "",
-   "event": "fanatical mystery festive bundle offers 25 steam games",
-   "msg": 1209
-  },
-  {
-   "id": "5014305df597",
-   "ts": 1796743686.2799911,
-   "source": "VGC",
-   "title": "GTA 6: Buckingham Windsor Drop vehicle location",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 buckingham windsor drop vehicle location",
-   "msg": 1210
-  },
-  {
-   "id": "726b9103e82e",
-   "ts": 1796743687.8912187,
-   "source": "Gematsu",
-   "title": "Imperium Romanum II announced for PS5, Xbox Series, and PC",
-   "game": "Imperium Romanum II",
-   "event": "imperium romanum ii announced for ps5 xbox series pc",
-   "msg": 1211
-  },
-  {
-   "id": "f3bc9269bf16",
-   "ts": 1796743689.504396,
-   "source": "VGC",
-   "title": "GTA 6: Pfister Growler vehicle location",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 pfister growler vehicle location",
-   "msg": 1212
-  },
-  {
-   "id": "35c7e212e004",
-   "ts": 1796743709.5912673,
-   "source": "PC Gamer",
-   "title": "Ex-Blizzard CCO's studio shuts down after its first game's early access: 'We're clearly much better at making games than we are at marketing them'",
-   "game": "Arkheron",
-   "event": "arkheron developer studio shuts down",
-   "msg": 1213
-  },
-  {
-   "id": "733a52e1c29b",
-   "ts": 1796743711.2354944,
-   "source": "PC Gamer",
-   "title": "Warframe's creative director is going to keep going sicko mode: 'Being decisive can sometimes be more important than making a perfect choice'",
-   "game": "Warframe",
-   "event": "warframe creative director interview on game direction",
-   "msg": 1214
-  },
-  {
-   "id": "48f65e61a2cc",
-   "ts": 1796743713.7945476,
-   "source": "Insider Gaming",
-   "title": "VCT 2027 EMEA Season Structure Explainer",
-   "game": "Valorant",
-   "event": "vct emea 2027 season structure detailed",
-   "msg": 1215
-  },
-  {
-   "id": "5c0d76d222be",
-   "ts": 1796743715.4068077,
-   "source": "Polygon",
-   "title": "Daft Punk Reportedly Turned Down GTA 6, but They Did Do Rayman",
-   "game": "Rayman Legends Retold",
-   "event": "daft punk declined gta 6 features in rayman",
-   "msg": 1216
-  },
   {
    "id": "12255ed4f9bd",
    "ts": 1796747664.2491872,
@@ -9709,19 +9589,18 @@
    "game": "The Witcher 4",
    "event": "witcher 4 devs witcher 3 endings solution",
    "msg": 2097
+  },
+  {
+   "id": "1831c61988ba",
+   "ts": 1797955276.69327,
+   "source": "GamesRadar",
+   "title": "Zelda: Majora's Mask remake is unlikely, says ex-Nintendo dev",
+   "game": "The Legend of Zelda: Majora's Mask",
+   "event": "zelda majoras mask remake unlikely says ex dev",
+   "msg": 2098
   }
  ],
  "pending": {
-  "11aee0b49046": {
-   "url": "https://www.pcgamer.com/games/action/spyro-a-realm-beyond-was-made-in-2-years-without-generative-ai-we-move-like-a-speedboat/",
-   "source": "PC Gamer",
-   "title": "Spyro: A Realm Beyond was made in 2 years without generative AI: 'We move like a speedboat'",
-   "summary": "\"We do things the way we do them.\"",
-   "content": "<p>Rick has been fascinated by PC gaming since he was seven years old, when he used to sneak into his dad's home office for covert sessions of Doom. He grew up on a diet of similarly unsuitable games, with favourites including Quake, Thief, Half-Life and Deus Ex. Between 2013 and 2022, Rick was games editor of Custom PC magazine and associated website <a href=\"http://bit-tech.net/\" target=\"_blank\">bit-tech.net</a>. But he's always kept one foot in freelance games journalism, writing for publications like Edge, Eurogamer, the Guardian and, naturally, PC Gamer. While he'll play anything that can be controlled with a keyboard and mouse, he has a particular passion for first-person shooters and immersive sims.</p> We got a fresh look at Spyro: A Realm Beyond during The Game Awards last week, in a new trailer that shows off the scale of its open world. A Realm Beyond's fantasy world is apparently so large that the entire original trilogy could fit inside its first region . Yet despite the massive scale, developer Toys for Bob says the game was made in just two years, with no generative AI involved whatsoever. Speaking to Kotaku , studio head Paul Yan said the Spyro team had \"worked together for many, many years\", crediting its efficiency to the mutual understanding he has with fellow designers like art director Josh Nadelberg and creative director Lou Studdert. \"I understand what Josh is going to be into. I can anticipate what he's going to like and dislike when we engage with conversations,\" Yan explained. \"Same with Lou, a lot of that energy exists within the studio and that just helps both speed and decisiveness on things and how we synchronize on our tastes.\" Alongside this, Studdert cites good old fashioned institutional knowledge as central to A Realm Reborn's tight turnaround. \"That is where the team tenure comes into play. We move like a speedboat. It's trying to go as fast as we can, to really trust each other, and to experiment and iterate and find the fun and find the flow.\" Sadly, a fast development cycle with a game of this scope comes with an inevitable question: did you make this using generative AI? But Studdert told Kotaku that Toys for Bob has not used the technology in any part of the development process, commenting that \"We are hand-whittled.\" To this, Nadelberg added that Toys for Bob is \"a bunch of craftspeople who really love Spyro and have been thinking about making this game for a long time\". A Realm Beyond is due out on April 2 next year, so there isn't long to wait until we see the results of Toys for Bob's professed development synergy. But such advocacy for the craft of game development is refreshing to hear. Use of generative AI has been steadily rising through the games industry, with 40% of game developers stating they've used it in a recent report. In the same report, however, more than half of developers say the technology has had a net negative impact on the industry. It's certainly been at the root of a lot of chaos and discontent this year, causing issues everywhere from Steam to the games of Paradox Interactive. 2026 games : All the upcoming games Best PC games : Our all-time favorites Free PC games : Freebie fest Best FPS games : Finest gunplay Best RPGs : Grand adventures Best co-op games : Better together",
-   "image": "https://cdn.mos.cms.futurecdn.net/RVqptBPforzLT6hPADq5KD-1920-80.jpg",
-   "ts": 1797342186.0437746,
-   "msg": 1753
-  },
   "05cf34c51c35": {
    "url": "https://www.ign.com/articles/divinity-potential-companion-spotted-concept-art",
    "source": "IGN",
@@ -12711,7 +12590,17 @@
    "image": "https://cdn.mos.cms.futurecdn.net/8fkAQ2GyNQ22TryNsAajrP-1920-80.jpg",
    "ts": 1797952621.46893,
    "msg": 2097
+  },
+  "1831c61988ba": {
+   "url": "https://www.gamesradar.com/games/the-legend-of-zelda/zelda-majoras-mask-remake-is-unlikely-says-ex-nintendo-dev-because-unlike-26-years-ago-theres-no-corners-that-they-can-cut-after-ocarina-of-time/",
+   "source": "GamesRadar",
+   "title": "Zelda: Majora's Mask remake is unlikely, says ex-Nintendo dev",
+   "summary": "But nostalgia is a powerful selling point",
+   "content": "<p>Anthony is an Irish entertainment and games journalist, now based in Glasgow. He previously served as Senior Anime Writer at Dexerto and News Editor at The Digital Fix, on top of providing work for Variety, IGN, Den of Geek, PC Gamer, and many more. Besides Studio Ghibli, horror movies, and The Muppets, he enjoys action-RPGs, heavy metal, and pro-wrestling. He interviewed Animal once, not that he won’t stop going on about it or anything.</p> Now that we have the Legend of Zelda: Ocarina of Time remake , and it's been as successful as everyone expected, attention now turns to what might be next. A re-do of Majora's Mask, perhaps? One former Nintendo dev doesn't think that's too likely. \"I would love to see it happen, I don't think it's going to happen,\" Kynan Pearson, a designer on Metroid Prime 2 and 3, says on an episode of the Kiwi Talkz podcast . \"But if they need a release between this next Zelda and whatever, for some of their Zelda bets, then maybe it's possible.\" Zoid Kirsch, a senior engineer on Metroid Prime 1 and 2, is more optimistic, purely because of the return on investment. \"The economics on remakes means they're going to keep happening because they're cheap to make and they make tons of money,\" he points out. This is the realistic view. Nostalgia sells. A lot. And remaking something beloved is easier because the groundwork is already there. All the conceptualizing is done, you just need to figure out what the contemporary vision is. The barrier to Majora's Mask lies in how the original was built. A sizable amount of it was made using assets from the original Ocarina of Time, and if Nintendo remakes it, the devs would need to make those foundations from scratch rather than rely on work that already exists. \"That's probably the key reason why we're not going to see Majora's Mask is because while they reused art assets from Ocarina of Time, they did little UV tricks where they could change the coloration of a texture or they could change the UVs to make patterns that didn't exist using the same assets and all that,\" Pearson explains. \"Doing it as a remake, they just have to build that shit for real,\" he adds. \"There's no corners that they can cut. It's like, nope, now they need to visualize that as its own unique environment because the parts don't fit in the same way that they had built for the Ocarina of Time remake. It's way more work just to cover the fact that they can't re-use all of those assets.\" Valid points from people who understand the process. But given The Legend of Zelda movie is coming out next year, I think we can expect Nintendo to continue investing heavily in Link's misadventures. That moon is going to look terrifying though, right? Shigeru Miyamoto says Nintendo \"grappled for a long time\" with which Legend of Zelda game elements should be adapted for the live-action movie.",
+   "image": "https://cdn.mos.cms.futurecdn.net/qqJ9ZYHPx6gMNqwepfuaNa-1920-80.jpg",
+   "ts": 1797955276.6932752,
+   "msg": 2098
   }
  },
- "updated_at": "2026-12-22T15:20:57Z"
+ "updated_at": "2026-12-22T16:05:12Z"
 }
