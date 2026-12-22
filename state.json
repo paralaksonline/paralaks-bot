@@ -1,24 +1,6 @@
 {
  "telegram_offset": 990434174,
  "seen": {
-  "99421046e26a": 1796747650.1018548,
-  "928d070d4d93": 1796747650.1018548,
-  "f6d8619c67fa": 1796747650.1018548,
-  "e5dc226736b1": 1796747650.1018548,
-  "19e1b33dae3d": 1796747650.1018548,
-  "e1d6aad454d1": 1796747650.1018548,
-  "badaef465d2e": 1796747663.781292,
-  "2ce0f18cdcaf": 1796747663.7813265,
-  "73c80c8f9177": 1796747663.781341,
-  "02ed96a4e60a": 1796747663.7813468,
-  "12255ed4f9bd": 1796747663.7820654,
-  "fc78d371416b": 1796747665.4493318,
-  "ac2e77ff6a25": 1796747667.1663058,
-  "3d817e7b4a65": 1796747668.8581634,
-  "798ff457cbc0": 1796747817.5181694,
-  "627cbfb24121": 1796747819.4154425,
-  "9ca88163652e": 1796747821.3682852,
-  "f98cd77e169a": 1796747822.9988093,
   "b78b2b6b7328": 1796751226.7382543,
   "77235a94fe5d": 1796751226.7382543,
   "5ab838965aea": 1796751226.7382543,
@@ -2288,72 +2270,23 @@
   "a1d89d7b364e": 1797952622.6691856,
   "1540ddde6704": 1797955231.7113092,
   "74e0b5fc8bf7": 1797955274.8073819,
-  "1831c61988ba": 1797955274.8074133
+  "1831c61988ba": 1797955274.8074133,
+  "784bc383b085": 1797958349.0388236,
+  "7be1adc03b37": 1797958349.0388236,
+  "340d1f3c39b0": 1797958349.0388236,
+  "85076f36d06b": 1797958349.0388236,
+  "3ac618aca62c": 1797958608.2712295,
+  "f2e2bacf1d4e": 1797958609.93831,
+  "3bab405bec80": 1797958611.632849,
+  "269f4c0fc71d": 1797958611.6329355,
+  "19f446974fe8": 1797958613.325542,
+  "314e43b64205": 1797958615.0892365,
+  "e4bedb303d2b": 1797958615.089319,
+  "8192c16093fa": 1797958615.089347,
+  "bd28f2e59d6e": 1797958662.692787,
+  "c17a964d7c18": 1797958662.6928205
  },
  "sent": [
-  {
-   "id": "12255ed4f9bd",
-   "ts": 1796747664.2491872,
-   "source": "PC Gamer",
-   "title": "Onimusha: Way of the Sword has sold 2 million copies within just 3 months, and the devs are astounded that 'so many of you are still playing'",
-   "game": "Onimusha: Way of the Sword",
-   "event": "onimusha way of the sword sales reach 2 million",
-   "msg": 1217
-  },
-  {
-   "id": "fc78d371416b",
-   "ts": 1796747665.966172,
-   "source": "GamesRadar",
-   "title": "New Cyberpunk 2077 patch nerfs dual-wielding, which players called \"remarkably awful already\"",
-   "game": "Cyberpunk 2077",
-   "event": "cyberpunk 2077 new patch nerfs dual wielding",
-   "msg": 1218
-  },
-  {
-   "id": "ac2e77ff6a25",
-   "ts": 1796747667.658013,
-   "source": "GamesRadar",
-   "title": "Arc Raiders and Marathon both add PvE today, if you're wondering how extraction shooters are doing",
-   "game": "",
-   "event": "arc raiders and marathon add pve content",
-   "msg": 1219
-  },
-  {
-   "id": "798ff457cbc0",
-   "ts": 1796747818.2153316,
-   "source": "Insider Gaming",
-   "title": "PlayStation Wrap-Up 2026 Goes Live This Week",
-   "game": "",
-   "event": "playstation wrap up 2026 goes live this week",
-   "msg": 1220
-  },
-  {
-   "id": "627cbfb24121",
-   "ts": 1796747820.1681976,
-   "source": "Insider Gaming",
-   "title": "Marvel Rivals Promises ‘Major Overhaul’ To Competitive Mode",
-   "game": "Marvel Rivals",
-   "event": "marvel rivals promises major overhaul to competitive mode",
-   "msg": 1221
-  },
-  {
-   "id": "9ca88163652e",
-   "ts": 1796747821.7986503,
-   "source": "Gematsu",
-   "title": "Cairn coming to Xbox Series in spring 2027",
-   "game": "Cairn",
-   "event": "cairn coming to xbox series in spring 2027",
-   "msg": 1222
-  },
-  {
-   "id": "f98cd77e169a",
-   "ts": 1796747823.4398832,
-   "source": "Polygon",
-   "title": "Bugsnax Devs Teases That Its Next Game Is Something 'Entirely New'",
-   "game": "Bugsnax",
-   "event": "bugsnax devs tease next game is entirely new",
-   "msg": 1223
-  },
   {
    "id": "53780d353d6b",
    "ts": 1796751317.7317803,
@@ -9598,59 +9531,54 @@
    "game": "The Legend of Zelda: Majora's Mask",
    "event": "zelda majoras mask remake unlikely says ex dev",
    "msg": 2098
+  },
+  {
+   "id": "3ac618aca62c",
+   "ts": 1797958608.7381938,
+   "source": "IGN",
+   "title": "‘It Was Never a Plan to Update The Binding of Isaac,’ but 15 Years Later It Continues to Be One of Gaming’s Biggest, Most Important Roguelikes",
+   "game": "The Binding of Isaac",
+   "event": "the binding of isaac 15 year retrospective",
+   "msg": 2099
+  },
+  {
+   "id": "f2e2bacf1d4e",
+   "ts": 1797958610.4327102,
+   "source": "IGN",
+   "title": "Dragon Quest RPG: The Cursed Tree and the Chosen Isle Is Dragon Quest for Your Phone – Even with the Gacha",
+   "game": "Dragon Quest RPG: The Cursed Tree and the Chosen Isle",
+   "event": "dragon quest mobile gacha game preview",
+   "msg": 2100
+  },
+  {
+   "id": "269f4c0fc71d",
+   "ts": 1797958612.1254098,
+   "source": "Polygon",
+   "title": "All 1010 mural locations in GTA 6",
+   "game": "Grand Theft Auto 6",
+   "event": "gta 6 all mural locations guide",
+   "msg": 2101
+  },
+  {
+   "id": "19f446974fe8",
+   "ts": 1797958613.8891146,
+   "source": "PC Gamer",
+   "title": "Long-running MMORPG Aion is shutting down in North America next year",
+   "game": "Aion",
+   "event": "aion shutting down north america next year",
+   "msg": 2102
+  },
+  {
+   "id": "c17a964d7c18",
+   "ts": 1797958664.977704,
+   "source": "Insider Gaming",
+   "title": "Dying Light: The Beast Was ‘300% Different’ From The Original DLC Plan",
+   "game": "Dying Light: The Beast",
+   "event": "dying light the beast original dlc plan",
+   "msg": 2103
   }
  ],
  "pending": {
-  "05cf34c51c35": {
-   "url": "https://www.ign.com/articles/divinity-potential-companion-spotted-concept-art",
-   "source": "IGN",
-   "title": "Larian Sort of Revealed a Divinity Character in Its Latest Video, and Fans Already Want To Know if We Can Romance Them",
-   "summary": "Some folks at Larian suggest that the latest Divinity teaser included a brief shot of an important character, and fans are already interested.",
-   "content": "Yesterday, Larian gave us some big Divinity news: a gameplay reveal is on the way . The Baldur's Gate 3 developer is set to hold a live demo at PAX East on April 22, 2027, taking us through more than an hour of the game complete with audience interaction. Despite this huge reveal, we didn't actually see much of Divinity in yesterday's update. However, we did get a few shots of the devs hard at work, and there's one moment in particular where you can see an artist drawing a character. Now, with so little to go on, Larian fans are already hyping up this random guy. We can't see their face. We have no idea how significant they will be to the plot, if at all. But that hasn't stopped fans having their fun. Some are even wondering if they will be romanceable, and if so, this could be our first look at one of the eligible bachelors. from larian’s divinity community update video……this character they’re working on looks so sexy, if this is a companion imma kiss swen’s bald ass head https://t.co/z8zT4x5fyI — himbo lover (@yandjoshi) December 14, 2026 \"If he's a companion, I've been here since the beginning, okay? Investment,\" said one fan. \"I spy with my little eye my next romance hyperfixation,\" said another. Others think he's somewhat reminicent of a Baldur's Gate 3 character they wanted to romance. \"They're creating Gortash 2.0,\" said one fan. \"Finally, the 'handsome young human man' they promised us.\" A couple of folks from Larian have seen the love this character is getting already, and have heavily suggested that they're right to get invested this early. \"im hoping everyone will love him as i have loved him,\" said Aki Ling, the Larian concept artist who is drawing him in the video. Senior cinematic artist Elodie Ceselli added fuel to the fire, telling fans: \"You've seen nothing yet.\" In any case, it does seem that this guy is pretty important. If so, there's a very real chance we'll see him in action in the gameplay reveal next year. And if it's anything like the chaotic Baldur's Gate 3 previews before that game launched in 2023, we might even see the player get down and dirty with him. We can't say for sure what will go down in the gameplay reveal, but if there is romance to be had, I trust the audience to find it. Excitement is certainly building for Divinity, and Larian has started hyping it up. Earlier this month, Larian said Divinity will be even more massive and interactive than the already massive and interactive Baldur's Gate 3 . And, during this week's announcement, Larian founder and game director, Swen Vincke, said Divinity will \"dwarf Baldur’s Gate 3 on pretty much all fronts.\" \"We have so many new toys to play with, so many new ideas, and there’s so much stuff we can do now that we couldn’t do before,\" he said. \"We also learned a lot. The sheer quantity of choice and consequence present in Divinity makes Baldur’s Gate 3 look like it was a linear game. “Development has been going well, and we can’t wait to show you what we’ve been cooking at PAX East in Boston with a live audience in April. No trailers, no trickery, just pure, unedited live gameplay in which nothing is going to go wrong. Probably. Showing the game directly to our players has always been one of my favourite parts of development, and the team and I can't wait to hear what you think.”",
-   "image": "https://assets-prd.ignimgs.com/2026/12/15/divinity-community-update-screenshot-1797339843532.jpg",
-   "ts": 1797342187.6418734,
-   "msg": 1754
-  },
-  "f4fae1b01f4f": {
-   "url": "https://www.gamesradar.com/games/metroid/first-nintendo-direct-of-2027-confirmed-metroid-ravenous-gets-a-show-all-to-itself/",
-   "source": "GamesRadar",
-   "title": "First Nintendo Direct of 2027 confirmed: Metroid Ravenous gets a show all to itself",
-   "summary": "The Metroid Ravenous Direct airs on January 7",
-   "content": "<p>I'm GamesRadar+'s Deputy News Editor, working alongside the rest of the news team to deliver cool gaming stories that we love. After spending more hours than I can count filling The University of Sheffield's student newspaper with Pokemon and indie game content, and picking up a degree in Journalism Studies, I started my career at GAMINGbible where I worked as a journalist for over a year and a half. I then became TechRadar Gaming's news writer, where I sourced stories and wrote about all sorts of intriguing topics. In my spare time, you're sure to find me on my Nintendo Switch or PS5 playing through story-driven RPGs like Xenoblade Chronicles and Persona 5 Royal, nuzlocking old Pokemon games, or going for a Victory Royale in Fortnite.</p> Our first Nintendo Direct of 2027 has been confirmed – a Metroid Ravenous -focused show that's airing early next year, showing off more of our first 2D Metroid since Dread. The Metroid Ravenous Direct is set to air on January 7 at 6am PT / 9am ET / 2pm GMT, showing off around 15 minutes of new info on the game. This'll land a few weeks before the game's launch on January 28. There's a lot we don't yet know about Ravenous, so it's nice to see we're getting a dedicated showcase. There's clearly an appetite for more 2D games in the series – Ravenous' announcement saw 2021's Dread surge up the eShop charts , with physical copies of the game selling north of $100 following the news . It's thought that the Dread devs are likely working on this new installment , too, which is bound to be good news for anyone who enjoyed that. We've had a decent amount of Metroid in our lives since Dread's launch – it's easy to forget we finally saw Metroid Prime 4: Beyond release last year, too, though the latest 3D entry landed somewhat lukewarm for some, with sales seemingly reflecting that . Metroid Ravenous is Nintendo's first big release of 2027, followed by Kirby and the World Beyond in March. FromSoftware's delayed Switch 2 exclusive The Duskbloods arrives the same month as Kirby for a very different vibe, while other big 2027 releases like Pokemon Winds and Waves and Xenoblade Genesis are yet to get launch dates. Next year is shaping up to be a big one for Switch 2, though – hopefully Ravenous will get things off to a strong start. Be sure to check out what other new games are on the horizon in our handy roundup.",
-   "image": "https://cdn.mos.cms.futurecdn.net/BApKnvyqfnEfXKfpd6nWnA-1920-80.jpg",
-   "ts": 1797348164.943664,
-   "msg": 1755
-  },
-  "d9c777c0f6c0": {
-   "url": "https://www.gematsu.com/2026/12/reanimal-dlc-red-flags-now-available",
-   "source": "Gematsu",
-   "title": "REANIMAL DLC ‘Red Flags’ now available",
-   "summary": "Publisher THQ Nordic and developer Tarsier Studios have released cooperative horror adventure game REANIMAL downloadable …",
-   "content": "Publisher THQ Nordic and developer Tarsier Studios have released cooperative horror adventure game REANIMAL downloadable … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/REANIMAL-DLC_12-15-26.jpg",
-   "ts": 1797348166.501861,
-   "msg": 1756
-  },
-  "0264cd801251": {
-   "url": "https://insider-gaming.com/escape-from-tarkov-season-two-update-coming-snow/",
-   "source": "Insider Gaming",
-   "title": "Escape from Tarkov’s Season Two Update (and Snow) is Coming Next Week",
-   "summary": "Escape from Tarkov's season two update is coming next week, along with a winter weather overhaul to keep with the real-world seasons. The post Escape from Tarkov’s Season Two Update (and Snow) is Coming Next Week appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1797348168.212315,
-   "msg": 1757
-  },
-  "45a2575329b5": {
-   "url": "https://insider-gaming.com/krafton-head-of-esports-interview-pgc-2026/",
-   "source": "Insider Gaming",
-   "title": "Exclusive Interview: Krafton Head of PUBG Esports Reflects on PUBG 2027 Esports Roadmap",
-   "summary": "Insider Gaming spoke to Suyong Park, the Head of PUBG Esports, to discuss PUBG United 2026, meta changes, and the PUBG 2027 Esports Roadmap. The post Exclusive Interview: Krafton Head of PUBG Esports Reflects on PUBG 2027 Esports Roadmap appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1797348170.8130617,
-   "msg": 1758
-  },
   "127a3e9476dd": {
    "url": "https://www.gematsu.com/2026/12/terranigma-new-arrangements-trailer",
    "source": "Gematsu",
@@ -12600,7 +12528,57 @@
    "image": "https://cdn.mos.cms.futurecdn.net/qqJ9ZYHPx6gMNqwepfuaNa-1920-80.jpg",
    "ts": 1797955276.6932752,
    "msg": 2098
+  },
+  "3ac618aca62c": {
+   "url": "https://www.ign.com/articles/it-was-never-a-plan-to-update-the-binding-of-isaac-but-15-years-later-it-continues-to-be-one-of-gamings-biggest-most-important-roguelikes",
+   "source": "IGN",
+   "title": "‘It Was Never a Plan to Update The Binding of Isaac,’ but 15 Years Later It Continues to Be One of Gaming’s Biggest, Most Important Roguelikes",
+   "summary": "Edmund McMillen never planned to update The Binding of Isaac, but after 15 years, a full remake, and numerous expansions, it's one of gaming's biggest, most important roguelikes.",
+   "content": "This year, The Binding of Isaac marks its 15th anniversary – but as I talk with developer Edmund McMillen about the game’s origins, impact, and legacy, what surprises me is that it doesn’t feel like we’re reminiscing on a long-past project. Like Stardew Valley or Terraria, this humble yet sprawling roguelike has enjoyed a popularity so enduring that it’s still as relevant today as ever. “This year is one of the biggest selling years,” says McMillen. “We sold probably close to five million copies… During the summer, we got three or four times our highest daily users of all time, after 15 years of the game being out.” That’s a vast swathe of brand new fans, adding to the always expanding fanbase. This is not a game coasting on nostalgia, interred in the hall of fame – it’s alive and well, and still in the top 50 most played games on Steam. “The older audience recommends it to the next generation.” Birth It’s the kind of long-term success no one could have predicted when the game was first released to Steam in September 2011 – least of all McMillen. The game’s origins are as humble as those of its wide-eyed protagonist. His first big hit, Super Meat Boy, had changed his life forever, bringing mainstream success, fame, and importantly a kind of financial stability he’d never enjoyed before. In the wake of a full year of post-launch updates, co-creator Tommy Refenes was ready for a break – but McMillen was restless to start something new. “He took a vacation and I was like, ‘Okay, well, what's my vacation?’ I don't like vacationing. Vacations are stressful for me,” says McMillen. “So I wanted to do something that was rewarding to me and relaxing, and that's when I decided to start prototyping something, to do a game jam game.” After just three months of development alongside co-developer Florian Himsl, the initial build of the game was ready, released first as a demo on Newgrounds and then as a full release on Steam. But after that speedy creation, its path to lasting success was much slower. “It took a long time for it to grow,” says McMillen. “It was about half a year before it started to sell well.” But grow it did, over years of updates, expansions, and a full remake, to become not just a beloved indie, but a foundational game of what is now one of the most important genres in the industry. Blasphemy That iconic status can feel at odds with how fundamentally strange The Binding of Isaac is. Telling the story of a little boy fleeing his deluded mother, it sends you through a nightmarish basement-dungeon where a stream of tears is your primary weapon against child-like mutants. The storytelling, both direct and environmental, combines a scathing critique of Christianity with gross-out humour, surreal horror, and tabletop gaming references. That fascinating tangle is a direct reflection of how deeply personal a game it is. McMillen describes it as “a picture of my psyche”, something he was amazed people liked so much “because it really is the most me in any game I’ve ever made”. Isaac’s battle against a parent’s religious mania reflects the “frustration and anger” McMillen felt growing up in a strongly Christian community – but also his interest in the lore and storytelling of the Bible. The way different abilities combine and interact was designed to recreate the joy of experimentation he felt playing his favourite game, Magic: The Gathering. Even the ubiquitous poop jokes, what McMillen calls “my preoccupation with intestinal issues”, are borne out of struggles with childhood stomach problems. My mom had a medical book, and there was a section of photos of diseased vaginas and just crazy f*cking gnarly shit. It was the most interesting thing in the world to me. It can be argued the game goes too far in spots, with elements that can fairly be criticised as crass or immature. But according to McMillen there’s no artifice to that, no intent to be shocking or stir controversy – only to be true to his own vision. “Honesty is the best",
+   "image": "https://assets-prd.ignimgs.com/2026/12/17/binding-of-isaac-deck-1797507417126.jpg",
+   "ts": 1797958608.7382016,
+   "msg": 2099
+  },
+  "f2e2bacf1d4e": {
+   "url": "https://www.ign.com/articles/dragon-quest-rpg-the-cursed-tree-and-the-chosen-isle-is-dragon-quest-for-your-phone-even-with-the-gacha",
+   "source": "IGN",
+   "title": "Dragon Quest RPG: The Cursed Tree and the Chosen Isle Is Dragon Quest for Your Phone – Even with the Gacha",
+   "summary": "Dragon Quest RPG The Cursed Tree and the Chosen Isle is shaping up to be a charming little RPG you can play on your phone, and something that feels very much like Dragon Quest despite the device you’re playing it on. We’ll have to see how the gacha elements play out, but I was invested in the story; I wanted to save Monet and restore the World Tree. And as long as a story can make you want to keep going, that’s enough for me.",
+   "content": "Key Preview Takeaways: Visually, this mobile RPG looks exactly like you'd expect Dragon Quest to look. I only got a brief look at the gacha elements. I enjoyed and appreciated the party-building moments. I admit I’m a newer Dragon Quest player. Most of what I do know comes from Square Enix’s recent group of remakes that have brought the original trilogy and more modern games like Dragon Quest VIII back and introduced them to a new audience. But at this point I think I know what Dragon Quest feels like , if nothing else. And man, Dragon Quest RPG The Cursed Tree and the Chosen Isle, just… on your phone, and with some gacha stuff. For better and for worse, I suppose. Still, after spending several hours with its closed beta, I’m kind of excited to see where Square is taking the whole “Dragon Quest on your phone” thing this time around. The Cursed Tree and the Chosen Isle follows a monsterkind girl named Monet, a male protagonist you can name, and their buddy Slark the slime. They live in a city called Monbelusha, which floats on an island in the sky. Unlike on the surface world, monsters and humans live here in peace. The two of you (Slark is along for the ride) have been chosen to offer prayers to Ygdrassil, the World Tree, and the goddess Belusha who lives within, during the Ringing Feast. Peace, prosperity, a bountiful future; you know, the usual. The Cursed Tree and the Chosen Isle started impressing me as soon as I arrived at Monbelusha. It’s a gorgeous game with a cell-shaded look that looks exactly the way you think Dragon Quest should, and while environments aren’t huge, they are intimate and detailed. I stop to talk to the people gathered here. One guy tells me he’s spent all his money to get here but says it was worth it. Another says Monet is beautiful and I’m a lucky guy. One woman, practically vibrating, tells me how excited she is for the feast. One of my favorite things is that you can talk to Monet after all these conversations and she’ll comment on them. My favorite was when she realized that the second guy I talked to had implied that we were together. She refutes that, of course, but she has this smile on her face while she does it. It’s a small but cute character-building moment. Before the ceremony, she gives me a pie she’s made and a note. She’s a little flustered. The Cursed Tree and the Chosen Isle started impressing me as soon as I arrived at Monbelusha. Things go pretty well during the ceremony until, of course, they don’t. An evil vizier-looking cat named Zaahl shows us, corrupts the World Tree with dark magic, kidnaps Monet, and sends me (and Slark, who saves my life, and a branch from Tgdrassil) hurtling to the earth below. And then it’s time for Dragon Quest proper. If you’ve ever, and I do mean ever, played Dragon Quest, you should be right at home. This is still a turn-based RPG where you’ll fight slimes and other monsters. If you really want, you can automate it and pop in when you need to take control, which is especially useful early on when you don’t have much other than attacking at your disposal. First thing’s first, though: we needed to set up a camp. We find a good spot, and Belusha herself tells us to plant that branch in the ground. The hits come fast and furious after that: Ygdrassil the World Tree is now Grimvein the Dark Tree, Monet is in danger, and generally Bad Stuff™ is happening. The branch we plant sprouts into a small version of the World Tree, and Belusha names me Warden of the World Tree and tasks me with saving the world. Just a regular Tuesday. Well, now we have clarity and unity of vision. But we’re gonna need an actual camp with a fire and a tent if this is gonna work out. That meant finding wood and cloth. So off we went. We found it fast enough by wandering the island and looting a chest and smashing some barrels. But just as we did, we were attacked by an adorable but kind of vicious umbral candy cat. After we sent it packing, we’re approached by a ghost who points out ",
+   "image": "https://assets-prd.ignimgs.com/2026/12/21/03-dqrpg-ss-1-1797886431099.jpg",
+   "ts": 1797958610.4327173,
+   "msg": 2100
+  },
+  "269f4c0fc71d": {
+   "url": "https://www.polygon.com/gta-6-1010-murals-locations-snapmatic-post/",
+   "source": "Polygon",
+   "title": "All 1010 mural locations in GTA 6",
+   "summary": "1010's murals will appear after you find 1010's Snapmatic post in GTA 6. Here's how to find the post and where to find every mural.",
+   "content": "To find the 1010 murals in Grand Theft Auto 6 , you must know Vice City like the back of your hand. Even so, unlocking the 1010 mural mission is harder than locating the street art, as it's very difficult to find the Snapmatic post that triggers the mission objective.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta6-1010-murals-1.jpg",
+   "ts": 1797958612.1254141,
+   "msg": 2101
+  },
+  "19f446974fe8": {
+   "url": "https://www.pcgamer.com/games/mmo/long-running-mmorpg-aion-is-shutting-down-in-north-america-next-year/",
+   "source": "PC Gamer",
+   "title": "Long-running MMORPG Aion is shutting down in North America next year",
+   "summary": "The MMO first debuted in the States way back in 2009.",
+   "content": "<p>Rick has been fascinated by PC gaming since he was seven years old, when he used to sneak into his dad's home office for covert sessions of Doom. He grew up on a diet of similarly unsuitable games, with favourites including Quake, Thief, Half-Life and Deus Ex. Between 2013 and 2022, Rick was games editor of Custom PC magazine and associated website <a href=\"http://bit-tech.net/\" target=\"_blank\">bit-tech.net</a>. But he's always kept one foot in freelance games journalism, writing for publications like Edge, Eurogamer, the Guardian and, naturally, PC Gamer. While he'll play anything that can be controlled with a keyboard and mouse, he has a particular passion for first-person shooters and immersive sims.</p> Publisher NC has announced that it will shut down the North American servers for its MMORPG Aion in January. \"After much careful consideration, we have made the difficult decision to end service for all Aion servers in the NA region,\" the Aion Team announced on the game's website . \"On behalf of everyone who has worked on the game over the years, thank you. It has been an honor to share this world with you.\" An MMO built in the CryEngine, Aion originally launched in Korea in November 2008. A simultaneous release in North America and Europe followed in September 2009, and the game was added to Steam in February 2012. No reason was given for the shutdown, but it seems that the old MMO is simply not popular enough to sustain. At the time of writing, the free-to-play Aion had just 24 concurrent players according to SteamDB . It isn't hugely surprising for a 17-year-old MMO to have lost most of its player base (though there are, of course, exceptions ). But the recent release of a sequel probably hasn't helped matters. Aion 2 launched in Korea in November last year, arriving on Steam this October. By comparison, Aion 2 had over 78,000 concurrent players at the time of writing. NC says it wants the last few weeks of Aion's life to be \"a celebration\" of the MMO's lifespan and the community players have built. It's also offering an array of both one-off and daily rewards for remaining players across all three server types as a thank you to \"everyone who stays with us until the very end.\" The final shutdown will take place on January 4 next year, and will affect the Classic, Retail and Reforged servers.. NC has already closed the Aion in-game shop, and will refund every real-money purchase made between October 20 this year and now. The Aion tTeam's statement didn't mention the European or Korean servers, so presumably these are still active for now—we've reached out to NC for information on those regions. 2027 games : All the upcoming games Best PC games : Our all-time favorites Free PC games : Freebie fest Best FPS games : Finest gunplay Best RPGs : Grand adventures Best co-op games : Better together",
+   "image": "https://cdn.mos.cms.futurecdn.net/9H5GEAmFenec3NQFjffz4N-1920-80.jpg",
+   "ts": 1797958613.889119,
+   "msg": 2102
+  },
+  "c17a964d7c18": {
+   "url": "https://insider-gaming.com/dying-light-the-beast-different-original-vision/",
+   "source": "Insider Gaming",
+   "title": "Dying Light: The Beast Was ‘300% Different’ From The Original DLC Plan",
+   "summary": "Techland has revealed the secrets behind Dying Light: The Beast's origin, including how it was something much different to start with. The post Dying Light: The Beast Was ‘300% Different’ From The Original DLC Plan appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1797958664.9777083,
+   "msg": 2103
   }
  },
- "updated_at": "2026-12-22T16:05:12Z"
+ "updated_at": "2026-12-22T17:01:40Z"
 }
