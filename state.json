@@ -1,19 +1,6 @@
 {
  "telegram_offset": 990434175,
  "seen": {
-  "4fd52fd51ded": 1796847004.27614,
-  "6778aa89c0fd": 1796847004.27614,
-  "1e3d407a3055": 1796847016.2127337,
-  "0769f456063f": 1796847016.2127695,
-  "fca79326bb75": 1796847016.2127826,
-  "aff656a40ff2": 1796847018.1442533,
-  "25e42bedefff": 1796847018.1443236,
-  "034dcadb12ef": 1796847019.8804307,
-  "c7595666c594": 1796847019.8805048,
-  "0d55a8cbd657": 1796847021.738342,
-  "d2c80a530c89": 1796847032.4711754,
-  "3ede267b67fd": 1796847034.2036695,
-  "8545d22cf583": 1796847034.2037787,
   "23fe49312dae": 1796851024.0043206,
   "b7584b7d1f69": 1796851025.6458588,
   "b4a7729711ac": 1796851025.6459303,
@@ -2142,54 +2129,13 @@
   "af71d2414996": 1798053414.7372522,
   "24b19d8736cd": 1798055861.8006244,
   "9859366fdddf": 1798055872.1522539,
-  "faa5333ac0ac": 1798055872.1522844
+  "faa5333ac0ac": 1798055872.1522844,
+  "82c20aa99691": 1798057885.1093838,
+  "40ac2f7558ab": 1798057885.1094127,
+  "d53a59a847a9": 1798057886.6632254,
+  "2e949a705b43": 1798057886.6633267
  },
  "sent": [
-  {
-   "id": "fca79326bb75",
-   "ts": 1796847016.9441347,
-   "source": "Insider Gaming",
-   "title": "Minecraft on Nintendo Switch 2 Gets Joy-Con 2 Mouse Mode",
-   "game": "Minecraft",
-   "event": "minecraft switch 2 joycon mouse mode",
-   "msg": 1327
-  },
-  {
-   "id": "25e42bedefff",
-   "ts": 1796847018.6803093,
-   "source": "Polygon",
-   "title": "Cyberpunk 2077's Latest Update Finally Gives Modders Their Credit",
-   "game": "Cyberpunk 2077",
-   "event": "cyberpunk 2077 update adds modders to credits",
-   "msg": 1328
-  },
-  {
-   "id": "c7595666c594",
-   "ts": 1796847020.538233,
-   "source": "Eurogamer",
-   "title": "Marvel Rivals fans are convinced the game's next hero Dracula is an elaborate ruse to hide Doctor Doom's arrival at The Game Awards",
-   "game": "Marvel Rivals",
-   "event": "marvel rivals doctor doom leak rumor",
-   "msg": 1329
-  },
-  {
-   "id": "0d55a8cbd657",
-   "ts": 1796847022.2842534,
-   "source": "GamesRadar",
-   "title": "Sony adds Mass Effect Legendary Edition to PlayStation Plus after EA's BioWare shutdown",
-   "game": "Mass Effect Legendary Edition",
-   "event": "mass effect legendary edition coming to ps plus",
-   "msg": 1330
-  },
-  {
-   "id": "d2c80a530c89",
-   "ts": 1796847033.0035694,
-   "source": "Polygon",
-   "title": "Marathon Officially Resurges on Steam as Fans Rave About New Update",
-   "game": "Marathon",
-   "event": "marathon player count surges after new update",
-   "msg": 1331
-  },
   {
    "id": "23fe49312dae",
    "ts": 1796851024.445761,
@@ -8831,19 +8777,18 @@
    "game": "Brotato",
    "event": "brotato suspends steam workshop over malicious ai mods",
    "msg": 2145
+  },
+  {
+   "id": "40ac2f7558ab",
+   "ts": 1798057885.4630919,
+   "source": "GamesRadar",
+   "title": "Game devs can't get over the NPCs in GTA 6: \"Like actual people you meet on the streets of a city\"",
+   "game": "Grand Theft Auto VI",
+   "event": "game developers praise gta 6 npcs",
+   "msg": 2146
   }
  ],
  "pending": {
-  "b370acff2200": {
-   "url": "https://insider-gaming.com/watch-dogs-legion-is-set-to-return-with-a-directors-cut-including-new-content/",
-   "source": "Insider Gaming",
-   "title": "Watch Dogs: Legion is Set to Return with a Director’s Cut Including New Content",
-   "summary": "Watch Dogs is coming back with an updated version of Legion. The post Watch Dogs: Legion is Set to Return with a Director’s Cut Including New Content appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1797371971.7104316,
-   "msg": 1794
-  },
   "7540c9e92beb": {
    "url": "https://www.polygon.com/professor-layton-and-the-new-world-of-steam-review/",
    "source": "Polygon",
@@ -11833,7 +11778,17 @@
    "image": "https://cdn.mos.cms.futurecdn.net/ZFZ3aYNCYqBPiexXcko4za-1920-80.jpg",
    "ts": 1798055872.6193416,
    "msg": 2145
+  },
+  "40ac2f7558ab": {
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/game-devs-cant-get-over-the-npcs-in-gta-6-these-feel-like-actual-people-you-meet-on-the-streets-of-a-city-and-thats-remarkable/",
+   "source": "GamesRadar",
+   "title": "Game devs can't get over the NPCs in GTA 6: \"Like actual people you meet on the streets of a city\"",
+   "summary": "Random people in Grand Theft Auto 6 are better than some side characters",
+   "content": "null When we asked over a dozen game developers about the most impressive part of GTA 6 , more than a handful immediately pointed to the same thing: the incredible NPCs of Leonida. In comments to GamesRadar+, many game developers praised the NPCs of GTA 6 for their amazing variety and how they contribute to gameplay in a way that most games never tap into. Writer and narrative designer Aysha U. Farah says these NPCs \"feel like actual people you meet on the streets of a city, and that's remarkable.\" She fondly remembers \"a drunk dude who catcalls Jason every time you go to leave drugs in Brian's stash house.\" Bethesda veteran turned solo indie Nate Purkeypile says \"it's on a whole other scale. In so many other games, background characters just feel like filler. Here they all feel like individual people. It adds so much to the game and makes it feel like a real place.\" RuneScape QA analyst Sam Sully echoes early reactions to The Elder Scrolls 4: Oblivion in praise for \"a huge step up in standards for NPC behavior in gaming.\" (Image credit: Rockstar Games) \"They live, they remember, and they notice EVERYTHING. I didn't realise how many actions other games let me get away with. For example, putting on a mask and a hat in a jewellery shop. In GTA 6 if you do that a security guard will immediately ask you what you're doing.\" Romero Games senior IT technician Steven Ward notes how purposeful the world, and all the NPCs in it, feel. \"There's something for everyone behind every door, NPC, or side mission,\" he says. AAA art veteran Del Walker, known from the likes of The Last of Us Part 2 Remastered and Star Wars Jedi: Survivor, examines the NPCs as one layer in Rockstar's incredible tech sandwich. \"I don't know how the hell they managed to maintain an incredibly high quality bar across an entire open world,\" he says. \"Physically simulated strand hair on crowds of NPCs, enormous character variation, sophisticated skin shaders and ray-traced lighting. These are things we typically have to be extremely selective about.\" It looks like it was well worth Rockstar establishing an entire studio dedicated to crafting convincing NPCs. This one element of GTA 6 had more developers than most entire games, which speaks to the enormity of the game's achievement. Rockstar boss says GTA 6 NPCs are so angry because they're a \"funny version of the world that we all live in today\"",
+   "image": "https://cdn.mos.cms.futurecdn.net/6QMGra5w44sXABQSE4nZoA-1920-80.jpg",
+   "ts": 1798057885.4631035,
+   "msg": 2146
   }
  },
- "updated_at": "2026-12-23T20:01:48Z"
+ "updated_at": "2026-12-23T20:35:20Z"
 }
