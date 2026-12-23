@@ -1,13 +1,6 @@
 {
  "telegram_offset": 990434175,
  "seen": {
-  "4ba47e440428": 1796855397.9844072,
-  "6256f251f170": 1796855397.9844072,
-  "2f5822967019": 1796855545.4733534,
-  "639f6c2518c0": 1796855547.2986898,
-  "b4688922ac7d": 1796855548.9294546,
-  "2412545d750d": 1796855548.929561,
-  "c05624bcc06f": 1796855550.5548885,
   "efd9642d57ab": 1796859542.3377845,
   "a42bb0f8ebcd": 1796859543.9029243,
   "7b6c7c7e5df0": 1796859543.9029913,
@@ -2133,42 +2126,6 @@
   "0993874d4280": 1798062827.099516
  },
  "sent": [
-  {
-   "id": "2f5822967019",
-   "ts": 1796855546.0985436,
-   "source": "Insider Gaming",
-   "title": "Shroom and Gloom Deeper Underground Update Is Out Now",
-   "game": "Shroom and Gloom",
-   "event": "shroom and gloom deeper underground update released",
-   "msg": 1338
-  },
-  {
-   "id": "639f6c2518c0",
-   "ts": 1796855547.7293103,
-   "source": "PC Gamer",
-   "title": "Lucasfilm Games veteran Hal Barwood has died",
-   "game": "",
-   "event": "lucasfilm games veteran hal barwood passes away",
-   "msg": 1339
-  },
-  {
-   "id": "2412545d750d",
-   "ts": 1796855549.3547287,
-   "source": "Polygon",
-   "title": "All outfits and how to unlock them in Pokémon Pokopia",
-   "game": "Pokémon Pokopia",
-   "event": "pokemon pokopia outfits unlock guide",
-   "msg": 1340
-  },
-  {
-   "id": "c05624bcc06f",
-   "ts": 1796855551.6884465,
-   "source": "Steam",
-   "title": "Team Fortress 2 Update Released",
-   "game": "Team Fortress 2",
-   "event": "team fortress 2 update released",
-   "msg": 1341
-  },
   {
    "id": "efd9642d57ab",
    "ts": 1796859542.7028062,
@@ -11787,5 +11744,5 @@
    "msg": 2152
   }
  },
- "updated_at": "2026-12-23T21:57:41Z"
+ "updated_at": "2026-12-23T22:32:35Z"
 }
