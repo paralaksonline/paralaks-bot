@@ -2216,7 +2216,17 @@
   "3a3d9d6ef2bc": 1798025999.9994895,
   "ccea54b0d48c": 1798025999.9995184,
   "a6837e6169d5": 1798026001.7161791,
-  "d3ab16996ba4": 1798026001.7162857
+  "d3ab16996ba4": 1798026001.7162857,
+  "3e2013c4e97d": 1798028493.8234859,
+  "054d9d09aed4": 1798028493.8234859,
+  "db9761ac4771": 1798028493.8234859,
+  "e04f7a0dce1b": 1798028660.496906,
+  "85b85f3c4774": 1798028660.4969385,
+  "892bb6b292cd": 1798028660.496943,
+  "cdfb8dbda4f9": 1798028660.4969475,
+  "afe5367712e2": 1798028662.0515053,
+  "35c7dc311abf": 1798028662.051581,
+  "bc5e5d97cc69": 1798028662.051588
  },
  "sent": [
   {
@@ -9184,29 +9194,27 @@
    "game": "Mortal Shell 2",
    "event": "mortal shell 2 tops 1 million sales",
    "msg": 2130
+  },
+  {
+   "id": "cdfb8dbda4f9",
+   "ts": 1798028660.8514042,
+   "source": "Polygon",
+   "title": "Marvel’s Wolverine Star Reveals How Ending Sets the Stage for Insomniac’s Rumored X-Men Game",
+   "game": "Marvel’s Wolverine",
+   "event": "marvel wolverine star hints xmen game",
+   "msg": 2131
+  },
+  {
+   "id": "bc5e5d97cc69",
+   "ts": 1798028662.4006112,
+   "source": "Eurogamer",
+   "title": "US Federal Trade Commission sues Roblox for putting children at risk of online sexual predation",
+   "game": "Roblox",
+   "event": "ftc sues roblox child safety concerns",
+   "msg": 2132
   }
  ],
  "pending": {
-  "c841833d0d04": {
-   "url": "https://www.gamesradar.com/games/action/hollow-knight-silksong-sleuths-think-theyve-already-found-what-the-next-dlc-is-about-and-team-cherry-may-have-given-us-our-first-hint-over-a-year-ago/",
-   "source": "GamesRadar",
-   "title": "Hollow Knight: Silksong sleuths think they've already found what the next DLC is about",
-   "summary": "The information's there if you only look",
-   "content": "<p>Anthony is an Irish entertainment and games journalist, now based in Glasgow. He previously served as Senior Anime Writer at Dexerto and News Editor at The Digital Fix, on top of providing work for Variety, IGN, Den of Geek, PC Gamer, and many more. Besides Studio Ghibli, horror movies, and The Muppets, he enjoys action-RPGs, heavy metal, and pro-wrestling. He interviewed Animal once, not that he won’t stop going on about it or anything.</p> If there's one thing dedicated fandoms are good at, it's unearthing information nobody's meant to know yet. We're only days removed from the Sea of Sorrow DLC coming out for Hollow Knight: Silksong , and fans believe they've figured out where the next expansion is going. Even though many of us are still early into what Sea of Sorrow has to offer (or in some cases, still to start it), ripples are going through the community about where Team Cherry is heading. Signs have emerged pointing toward a theme of steel, and a certain mercenary making his long-awaited and valiant debut in the series. Project settings uncovered by members of the Silksong wiki team , as shared by indie dev and noted Hollow Knight fan Mossbag on Twitter, contain mention of the world \"steel,\" which wasn't there previously. Fans have taken this to mean Steel Assassin Sharpe, not seen since his mention by the devs in 2018, is due to finally arrive. This lines up with some prior insight from the developers. \"Waiting to arrive is probably the best way to say it,\" Ari Gibson, co-founder of Team Cherry and co-director of Silksong, told Bloomberg on Sharpe's exclusion from the base game in late 2025. \"One of those enemies, a little suite of Sharpe and their companions, they got tucked away for a while because the game had so much in it,\" he said. \"And all of these pieces need polish, and polish takes time. We’re excited to reintroduce Sharpe. We just have to get to them.\" It seems like, now that Sea of Sorrow is here and we have the fishing mechanic, Sharpe is up next. We only have some in-development background on him, but he's someone hired to take out Hornet, who comes with his own goons. He handles himself somewhat like Trobbio, meaning there'll be dramatics. Expect fireworks, in one form or another. When we'll get that added encounter is another story, because we all know how timelines work for these games. But that just gives everyone time to get up to speed on Pharloom. Hollow Knight: Silksong patched immediately after Sea of Sorrow DLC release, making the screaming quieter and the fishing easier",
-   "image": "https://cdn.mos.cms.futurecdn.net/fswVh45rpNiU4zSVF9SgAo-1920-80.jpg",
-   "ts": 1797358609.9346297,
-   "msg": 1779
-  },
-  "2aa210428416": {
-   "url": "https://www.pcgamer.com/games/strategy/total-war-warhammers-new-siege-rework-includes-gates-that-fight-back-rats-climbing-walls-and-ghost-units-ignoring-them-entirely/",
-   "source": "PC Gamer",
-   "title": "Total War: Warhammer's new siege rework includes gates that fight back, rats climbing walls, and ghost units ignoring them entirely",
-   "summary": "The rework is coming in update 9.1 planned for February.",
-   "content": "null Total War: Warhammer's siege rework has been discussed for a long time, both by the community and in blog posts by Creative Assembly. Today, in the end of year Show and Tell livestream, we finally got a rundown of many of the features this rework is set to bring, as Milcho Vasilev, Lead Game Designer, explained what's coming ( at 44:45 in the stream ). Here are some of the most notable inclusions for me: No more pocket ladders : This feature of the rework has been talked about for a long time. Units can no longer run up to walls and whip out ladders, but will have to build them before a battle and roll them towards the walls, as in the historical games. We got a look at the different ladder models for each faction. Gates can fight back : Gates will finally get their own defences, though these are still being fine-tuned. From the footage in the stream this appears to be towers on either side of the gate which fire projectiles and turrets inside the arch of the gate itself, which fire down on units trying to break in. Some units can now climb walls : Units can now have the \"Wall Climbing\" trait, which lets them run up a wall and scale it. This includes some Skaven Eshin units like Deathrunners, but we also got to see Skinks doing it. This trait will function like \"Siege Attacker\" letting an army fight a siege battle straightaway without building equipment first. Ghost units can phase through walls : Is this OP as hell? Absolutely. They didn't mention the Ethereal unit tag, but all units mentioned who can now phase through walls are Ethereal. This includes Spirit Host, Hexwraiths, Syreens, and Cairn Wraiths, but also Belegar Ironhammer's ancestor spirit heroes for the Dwarfs, and presumably the Green Knight for Bretonnia as well. No more building during battles : Probably my favorite potential change is bringing the siege construction system in-line with Three Kingdoms. The plan is you'll be able to build before battles, but not during. Vasilev mentioned this feature was one they were trialling and hadn't locked in for certain yet. Vasilev also mentioned that they were still working on the update, so much of this could be subject to change, but since the current plan is to launch the new system alongside the 9.1 update aimed for February, these represent some of the rework's major features. Good news is that there will also be a toggle for the rework, allowing you to play Total War: Warhammer's original siege battles if you prefer them. Other info included that the new Total War: Warhammer DLC is a character pack coming after update 9.1 and this rework, so post-February at the earliest, though we don't know anything about the characters included yet. Best Warhammer games : Fantasy epics Best Warhammer 40K games : The complete ranking Best Warhammer TTRPGs : Across all three settings Best Warhammer 40K books : Grimdark novels",
-   "image": "https://cdn.mos.cms.futurecdn.net/hLGhVMbjD5fg9bHiZ6Xjhb-1920-80.jpg",
-   "ts": 1797358611.5330825,
-   "msg": 1780
-  },
   "9b9d5744abdb": {
    "url": "https://www.pcgamer.com/games/third-person-shooter/marvel-rivals-has-a-throwing-epidemic-but-netease-has-acted-quickly-banning-several-accounts-found-guilty-of-intentional-deranking/",
    "source": "PC Gamer",
@@ -12186,7 +12194,27 @@
    "image": "https://assetsio.gnwcdn.com/mortal-shell-2-headline_MfuFeXZ.jpg?width=690&quality=85&format=jpg&auto=webp",
    "ts": 1798026002.2163491,
    "msg": 2130
+  },
+  "cdfb8dbda4f9": {
+   "url": "https://www.polygon.com/wolverine-kiss/",
+   "source": "Polygon",
+   "title": "Marvel’s Wolverine Star Reveals How Ending Sets the Stage for Insomniac’s Rumored X-Men Game",
+   "summary": "Actor Liam Mcintyre explains why state-of-the-art mocap still hasn't cracked smooching",
+   "content": "The art of performance capture can bring the most unreal fantasy moments to (almost) real life . Kissing, apparently, is not one of them. Gollum never had to do kissing!!",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/wolverinekiss-1.jpg",
+   "ts": 1798028660.851409,
+   "msg": 2131
+  },
+  "bc5e5d97cc69": {
+   "url": "https://www.eurogamer.net/ftc-sues-roblox-for-putting-children-at-risk-of-online-predators",
+   "source": "Eurogamer",
+   "title": "US Federal Trade Commission sues Roblox for putting children at risk of online sexual predation",
+   "summary": "The US Federal Trade Commission (FTC), alongside the American states of Utah and Pennsylvania, are suing the Roblox Corporation for putting children at risk of online sexual predation, as well as deceiving users of safety and control features, and violating the privacy of children. Read more",
+   "content": "",
+   "image": "https://assetsio.gnwcdn.com/roblox-characters_LHW6U2o.png?width=690&quality=85&format=jpg&auto=webp",
+   "ts": 1798028662.4006147,
+   "msg": 2132
   }
  },
- "updated_at": "2026-12-23T11:43:58Z"
+ "updated_at": "2026-12-23T12:28:18Z"
 }
