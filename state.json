@@ -1,40 +1,6 @@
 {
  "telegram_offset": 990434175,
  "seen": {
-  "e13e2f4ab4f1": 1796833974.7910256,
-  "9dd284a9cda8": 1796833974.7910256,
-  "076969a343f8": 1796833974.7910256,
-  "2770508b1c48": 1796833974.7910256,
-  "d0c673cee057": 1796833974.7910256,
-  "4cbcf5b8a0aa": 1796833974.7910256,
-  "3c62e3e59d49": 1796833974.7910256,
-  "5556abe9aacd": 1796833974.7910256,
-  "a2f7d7c34883": 1796833974.7910256,
-  "f74fe7b39d22": 1796833974.7910256,
-  "a497fa0063dd": 1796833974.7910256,
-  "e7f8d2426645": 1796833974.7910256,
-  "5041b0b41e97": 1796833974.7910256,
-  "666e26af31cf": 1796833974.7910256,
-  "f301fffc6af4": 1796833974.7910256,
-  "49d30c309ccd": 1796833974.7910256,
-  "0ff016c1f281": 1796833974.7910256,
-  "1455c3e1f4b7": 1796833974.7910256,
-  "e115930a271a": 1796834000.7408128,
-  "e8d58a41f015": 1796834002.6446614,
-  "eb47e7a555f6": 1796834002.6447325,
-  "63f578316baa": 1796834004.5013654,
-  "d877eca7047f": 1796834006.3989918,
-  "11f181f7e093": 1796834008.14056,
-  "ba274b674f6f": 1796834009.8917227,
-  "fdb4d21f4cd4": 1796834009.891795,
-  "1df13f795ca0": 1796834030.5547009,
-  "f94f6649e3b0": 1796834030.554731,
-  "cde43abd2b05": 1796834032.5821555,
-  "3fc3f7f68b8c": 1796834035.3126428,
-  "d1d4542e4b97": 1796834035.3127215,
-  "faf9f7ffc6f0": 1796834037.075718,
-  "da9d90ec05ad": 1796834038.8255687,
-  "ca63f6ca55f4": 1796834038.825638,
   "603ff2d9e3d2": 1796839196.5536327,
   "d5c29b732231": 1796839196.5536327,
   "3f2fd8489176": 1796839196.5536327,
@@ -2210,108 +2176,16 @@
   "fb7adad8b1fe": 1798041908.2189336,
   "2f7c2e9774c6": 1798041908.2189395,
   "5b04c9048370": 1798041909.9689214,
-  "cad607fed8aa": 1798041909.969029
+  "cad607fed8aa": 1798041909.969029,
+  "9d7f6d9dcb6d": 1798044710.0788705,
+  "fe78349eb7b9": 1798044710.0788705,
+  "73a13e552163": 1798044710.0788705,
+  "cc57ea923afc": 1798044710.0788705,
+  "c610b012cec5": 1798044735.5499146,
+  "c50b9c7006ca": 1798044737.5154414,
+  "cf9e31b1487e": 1798044737.5155036
  },
  "sent": [
-  {
-   "id": "e115930a271a",
-   "ts": 1796834001.4445446,
-   "source": "Insider Gaming",
-   "title": "Star Fox Developer Is Working on at Least Three Unannounced Games",
-   "game": "",
-   "event": "velan studios working on unannounced games",
-   "msg": 1299
-  },
-  {
-   "id": "eb47e7a555f6",
-   "ts": 1796834003.301271,
-   "source": "Insider Gaming",
-   "title": "Hollow Knight: Silksong Sea of Sorrow DLC—Release Date, Times & Price",
-   "game": "Hollow Knight: Silksong",
-   "event": "hollow knight silksong sea of sorrow dlc details",
-   "msg": 1300
-  },
-  {
-   "id": "63f578316baa",
-   "ts": 1796834005.1988804,
-   "source": "Insider Gaming",
-   "title": "ESL Pro League Season 25 Moved From Saudi Arabia to Sweden",
-   "game": "Counter-Strike 2",
-   "event": "esl pro league season 25 moved to sweden",
-   "msg": 1301
-  },
-  {
-   "id": "d877eca7047f",
-   "ts": 1796834006.940418,
-   "source": "GamesRadar",
-   "title": "EA adds AI disclosure back to Marvel's Iron Man on Steam, doesn't explain takedown or how it's used",
-   "game": "Marvel's Iron Man",
-   "event": "ea adds ai disclosure back to marvels iron man steam page",
-   "msg": 1302
-  },
-  {
-   "id": "11f181f7e093",
-   "ts": 1796834008.6916163,
-   "source": "PC Gamer",
-   "title": "Surprise! Fallout's cat-themed hidden object spin-off is out today as part of a larger celebration of pets in Fallout",
-   "game": "A Wasteland Full of Cats",
-   "event": "a wasteland full of cats released fallout spin off",
-   "msg": 1303
-  },
-  {
-   "id": "fdb4d21f4cd4",
-   "ts": 1796834010.4523087,
-   "source": "GamesRadar",
-   "title": "A stolen GTA 6 animation has become a flashpoint for hard-to-spot gen AI slop",
-   "game": "Grand Theft Auto VI",
-   "event": "stolen gta 6 animation sparks gen ai debate",
-   "msg": 1304
-  },
-  {
-   "id": "f94f6649e3b0",
-   "ts": 1796834031.3820336,
-   "source": "Insider Gaming",
-   "title": "Marvel Rivals Season 11.5 Roadmap Revealed",
-   "game": "Marvel Rivals",
-   "event": "marvel rivals season 11 point 5 roadmap revealed",
-   "msg": 1305
-  },
-  {
-   "id": "cde43abd2b05",
-   "ts": 1796834034.112534,
-   "source": "Insider Gaming",
-   "title": "STALZONE Hits New All-Time High As Huge Festive Event and Client Update Lands",
-   "game": "STALZONE",
-   "event": "stalzone reaches new peak player count with festive update",
-   "msg": 1306
-  },
-  {
-   "id": "d1d4542e4b97",
-   "ts": 1796834035.8756013,
-   "source": "GamesRadar",
-   "title": "Rockstar knew people would say \"that's not my GTA\" in response to Grand Theft Auto 6's relationship",
-   "game": "Grand Theft Auto VI",
-   "event": "rockstar developer discusses gta 6 relationship reactions",
-   "msg": 1307
-  },
-  {
-   "id": "faf9f7ffc6f0",
-   "ts": 1796834037.6254737,
-   "source": "Gematsu",
-   "title": "Drunken Goddess Reflux sales top one million",
-   "game": "Drunken Goddess Reflux",
-   "event": "drunken goddess reflux sales pass one million",
-   "msg": 1308
-  },
-  {
-   "id": "ca63f6ca55f4",
-   "ts": 1796834039.373735,
-   "source": "VGC",
-   "title": "PlayStation’s Game of the Year winner is coming to PlayStation Plus",
-   "game": "Astro Bot",
-   "event": "astro bot joins playstation plus for christmas",
-   "msg": 1309
-  },
   {
    "id": "14b1650cdde9",
    "ts": 1796839220.0931084,
@@ -9088,19 +8962,18 @@
    "game": "Final Fantasy Resonance",
    "event": "final fantasy producer on action rpg accessibility",
    "msg": 2138
+  },
+  {
+   "id": "c610b012cec5",
+   "ts": 1798044736.3153284,
+   "source": "IGN",
+   "title": "Metro 2039: Meet Hunter Fuhrer, the Big Bad of the Upcoming FPS Sequel – IGN First",
+   "game": "Metro 2039",
+   "event": "metro 2039 villain hunter details revealed",
+   "msg": 2139
   }
  ],
  "pending": {
-  "fba28118ef12": {
-   "url": "https://www.ign.com/articles/ex-naughty-dog-infinity-ward-director-says-we-have-nothing-to-lose-as-his-new-game-crossfire-aims-to-reinvent-the-third-person-cover-based-shooter",
-   "source": "IGN",
-   "title": "Ex-Naughty Dog, Infinity Ward Director Says 'We Have Nothing to Lose' as His New Game Crossfire Aims to 'Reinvent the Third-Person Cover-Based Shooter'",
-   "summary": "Taylor Kurosaki has a pretty impressive career resume, having worked on the likes of Crash Bandicoot and Uncharted at Naughty Dog before more recently rebooting Call of Duty: Modern Warfare at Infinity Ward. He’s spent the past several years building his new studio, That’s No Moon, and its first game: the grounded-sci-fi, narrative-driven tactical action game Crossfire, which Kurosaki says aims to “reinvent the third-person cover-based shooter.”",
-   "content": "Taylor Kurosaki has a pretty impressive career resume, having worked on the likes of Crash Bandicoot and Uncharted at Naughty Dog before more recently rebooting Call of Duty: Modern Warfare at Infinity Ward. He’s spent the past several years building his new studio, That’s No Moon, and its first game: the grounded-sci-fi, narrative-driven tactical action game Crossfire, which Kurosaki says aims to “reinvent the third-person cover-based shooter.” Crossfire was first revealed at Summer Game Fest earlier this year, and at this year’s Game Awards, the studio showcased a new narrative trailer that introduces the single-player game’s primary threat: the Xenobots. But it’s the evolved cover mechanics on the gameplay side that CEO Kurosaki and That’s No Moon are betting on to be what separates Crossfire from everything else. “We're a brand new studio, Kurosaki said. “We have nothing to lose. We have to innovate to put ourselves on the map. And so that's why we took on this incredibly difficult task of, no joke, it sounds so pretentious to say it, but reinventing the third-person cover-based shooter. Our goal is nothing short of that.” He likened it to the earlier days of his career when he worked on Crash Bandicoot. “Again, back to Crash Bandicoot, halfway through development and we were really excited about this game, [until] we saw Super Mario 64 and we kind of went, ‘Oh, shit’,\" he said. “But we were also happy because [legendary Nintendo designer Shigeru] Miyamoto was pushing the medium forward. We hope that our peers, in the perfect way, see our game and go, ‘Oh, shit.’ But [also] go, ‘That's really cool.’ And there's going to be the before times of Crossfire for these kinds of games and the after times.” \"There's going to be the before times of Crossfire for these kinds of games and the after times.\" Kurosaki had nothing but kind things to say about his time working on Call of Duty, but also lamented how its success can almost be restrictive to innovation. “We've been on the front lines of creating a bunch of vernacular [Editor’s Note: meaning, new genres and descriptors like how Uncharted, which he worked on, helped create the “narrative-driven single-player action-adventure”] and we want to again with Crossfire. We want to keep pushing the medium forward. “With Call of Duty, it's a multimodal game. And so we might have an idea for a certain mechanic or a certain innovation and we would get pushback. ‘Well, how does that port to multiplayer or to co-op or to war zone or whatever?’ And we'd say, ‘Okay, fair enough.’ So there wasn't a lot of room to innovate. When you make a single-player-only game, you don't have to worry about that kind of stuff. And when you work at a big established studio, like the places we've worked at in the past, there's no incentive to really innovate. If you are Coca-Cola, it's probably bad for you to change your formula.” The reinvention comes from a dynamic cover-based system where “the whole environment is cover,” said That’s No Moon’s Senior Manager of Brand and Product Marketing Sebasteann Barradas. Unlike traditional cover-based third-person games, he continued, “You're never guaranteed safe.” Unreal Engine 5 renders Crossfire’s realistic landscapes such that it should feel pretty organic to try and find a place where the enemy can’t find you. Barradas likened it to playing hide-and-seek. You can have a good hiding spot, but you’re never completely safe from the seeker. That’s No Moon calls it adaptive cover, and their AI system is built to work within that framework. You as protagonist Layla Qassem lead and your CPU-controlled companion Delroy Cross will take his cues from you based on what you’re doing. So if you’re aggressive, he’ll be as well. If you’re being sneaky, he will be too. And the enemies, meanwhile, will always seek you out, but they do so realistically. That means, Barradas said, that it won’t be the classic video game thing where once one enemy spots you, they all instantly know ",
-   "image": "https://assets-prd.ignimgs.com/2026/12/14/crossfire-1797270803475.jpg",
-   "ts": 1797363927.939279,
-   "msg": 1787
-  },
   "63201de6a4cb": {
    "url": "https://www.ign.com/articles/until-dawn-2-30fps-on-ps5-pro",
    "source": "IGN",
@@ -12090,7 +11963,17 @@
    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/screenshot-2026-10-19-at-5-11-20-pm.jpg",
    "ts": 1798041910.5321772,
    "msg": 2138
+  },
+  "c610b012cec5": {
+   "url": "https://www.ign.com/articles/metro-2039-meet-hunter-fuhrer-the-big-bad-of-the-upcoming-fps-sequel-ign-first",
+   "source": "IGN",
+   "title": "Metro 2039: Meet Hunter Fuhrer, the Big Bad of the Upcoming FPS Sequel – IGN First",
+   "summary": "One of the more alarming developments in Metro 2039’s story is the extremely dark (if perhaps not entirely unsurprising) heelturn from series veteran Hunter. His survival-at-all-costs philosophy, which was prominently featured in the series’ previous works, has led him down the path of fascism by the time we encounter him in Metro 2039, where he serves as one of the primary antagonists you’ll be going to war against. And, I mean, who doesn’t like fighting Nazis? Today, we bring you an early look at Fuhrer Hunter, provided by 4A Games.",
+   "content": "One of the more alarming developments in Metro 2039’s story is the extremely dark (if perhaps not entirely unsurprising) heelturn from series veteran Hunter. His survival-at-all-costs philosophy, which was prominently featured in the series’ previous works, has led him down the path of fascism by the time we encounter him in Metro 2039, where he serves as one of the primary antagonists you’ll be going to war against. And, I mean, who doesn’t like fighting Nazis? Today, we bring you an early look at Fuhrer Hunter, provided by 4A Games, starting with the new Fuhrer Hunter trailer below. Character Profile Name : Fuhrer Hunter About : Hunter is the leader of the Novoreich, an ex-Spartan turned authoritarian who united the warring Fourth Reich, Red Line and Hansa factions under a single Banner. Before he was the Fuhrer, Hunter was a Ranger of the Order of Sparta – high-ranking, one of the best the Order had to offer. He lived by a simple codex: “If it’s hostile, you kill it.” It was this single-mindedness that enabled him to react fastest to – and eventually defeat – the invasion of the Metro by the Dark Ones in the year 2033. This sacrifice cost him dear, but when rumours of the Dark Ones’ return became too hard to ignore, he returned to unite the bickering factions of Hansa, The Red Line and The Fourth Reich, and rebuilt the Spartan Order under a new banner – The Novoreich. Hunter is defined by ruthlessness and mastery of the long game, controlling the tunnels with fear of the Dark Ones and promises of a “Bright Future” on the surface one day. This is just a teaser of one of many memorable characters you will meet as you journey into the dark heart of the Metro as The Stranger in Metro 2039 on February 4th. For more Metro 2039 characters, check out our profile on newcomer Bilyash , or to learn more about how the game’s darkest story yet became a reality, check out our interview with Metro creator Dmitry Glukhovsky . And don't miss the 18 minutes of new Metro 2039 gameplay we kicked off our exclusive month of IGN First coverage with.",
+   "image": "https://assets-prd.ignimgs.com/2026/12/22/thefuhrer-4k-1797965998636.jpg",
+   "ts": 1798044736.315332,
+   "msg": 2139
   }
  },
- "updated_at": "2026-12-23T16:09:07Z"
+ "updated_at": "2026-12-23T16:56:12Z"
 }
