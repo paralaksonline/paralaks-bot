@@ -2202,7 +2202,15 @@
   "210770992f6f": 1798039019.649693,
   "8a46288a17a4": 1798039349.4144342,
   "723d8c94d9d9": 1798039351.0245824,
-  "40f98e168d6f": 1798039351.0246613
+  "40f98e168d6f": 1798039351.0246613,
+  "4364526725f4": 1798041880.7958739,
+  "a8107bcb0894": 1798041880.7958739,
+  "e2b0351c5d8d": 1798041906.4378455,
+  "84c2fe874bbf": 1798041908.2188714,
+  "fb7adad8b1fe": 1798041908.2189336,
+  "2f7c2e9774c6": 1798041908.2189395,
+  "5b04c9048370": 1798041909.9689214,
+  "cad607fed8aa": 1798041909.969029
  },
  "sent": [
   {
@@ -9053,39 +9061,36 @@
    "game": "HARUKA: Beyond the Stars",
    "event": "haruka beyond the stars delayed to 2027",
    "msg": 2135
+  },
+  {
+   "id": "e2b0351c5d8d",
+   "ts": 1798041907.0187092,
+   "source": "GamesRadar",
+   "title": "Even Final Fantasy 7 Remake doubters are \"glad\" it's split into 3 parts now, director believes",
+   "game": "Final Fantasy VII Remake",
+   "event": "director discusses ff7 remake trilogy split",
+   "msg": 2136
+  },
+  {
+   "id": "2f7c2e9774c6",
+   "ts": 1798041908.7688107,
+   "source": "PC Gamer",
+   "title": "AI is to videogames what Ozempic is to Hollywood celebs, says Cliff Bleszinski: 'Everyone's doing it, no one is admitting it'",
+   "game": "",
+   "event": "cliff bleszinski comments on ai in video games",
+   "msg": 2137
+  },
+  {
+   "id": "cad607fed8aa",
+   "ts": 1798041910.532173,
+   "source": "Polygon",
+   "title": "Final Fantasy Producer Says Modern Action RPGs Have an Accessibility Problem",
+   "game": "Final Fantasy Resonance",
+   "event": "final fantasy producer on action rpg accessibility",
+   "msg": 2138
   }
  ],
  "pending": {
-  "7d94eea86cfe": {
-   "url": "https://www.gematsu.com/2026/12/aliens-fireteam-elite-2-for-switch-2-launches-march-9-2027-alongside-physical-editions",
-   "source": "Gematsu",
-   "title": "Aliens: Fireteam Elite 2 for Switch 2 launches March 9, 2027 alongside physical editions",
-   "summary": "The Switch 2 version of cooperative third-person shooter sequel Aliens: Fireteam Elite 2 will launch …",
-   "content": "The Switch 2 version of cooperative third-person shooter sequel Aliens: Fireteam Elite 2 will launch … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Aliens-Fireteam-Elite-2_12-15-26.jpg",
-   "ts": 1797358617.9852767,
-   "msg": 1784
-  },
-  "0957988ab040": {
-   "url": "https://www.ign.com/articles/what-metros-author-thinks-of-metro-2039-the-invasion-of-ukraine-and-his-life-in-exile-ign-first",
-   "source": "IGN",
-   "title": "What Metro’s Author Thinks of Metro 2039, the Invasion of Ukraine, and His Life in Exile - IGN First",
-   "summary": "The creator of the novels behind 4A Games’ acclaimed shooters, and a story collaborator on the upcoming Metro 2039, Glukhovsky is also wanted by the Russian government, which sentenced him in absentia to eight years in prison for condemning the invasion. Meanwhile, 4A Games is a majority-Ukrainian studio whose team largely works from Kyiv and across Ukraine. This put the studio and Glukhovsky in a very odd position, as the studio works every day on a game that’s steeped in the culture of the country that’s invading their home, alongside a Russian author who can never go home.",
-   "content": "In the early days of Russia’s full-scale invasion of Ukraine, Dmitry Glukhovsky’s DMs started filling up with underground photos. “When the war started, a lot of people from Kyiv or Kharkiv were sending me their photos and videos on my social media saying, like, ‘We now live in the tunnels and the stations of [the] Kyiv Metro.’” For the author of the Metro series, novels about survivors sheltering in Moscow’s subway after a nuclear war, the messages were chilling, even if they weren’t meant to be. \"They were very excited. Like, ‘Look, we're in your books now’... And I'm like, ‘Oh my God, I didn't want this to become true. This was meant to be a warning.’\" The creator of the novels behind 4A Games’ acclaimed shooters, and a story collaborator on the upcoming Metro 2039, Glukhovsky is also wanted by the Russian government, which sentenced him in absentia to eight years in prison for condemning the invasion. Meanwhile, 4A Games is a majority-Ukrainian studio whose team largely works from Kyiv and across Ukraine. This put the studio and Glukhovsky in a very odd position, as the studio works every day on a game that’s steeped in the culture of the country that’s invading their home, alongside a Russian author who can never go home. But perhaps the strangest part of Glukhovsky’s story is how much of it he seems to have written first. “This was not just fantasizing. This was just projecting based on what I was seeing around me, but in a creepier way,” Glukhovsky explained. “Before it hits your country – before it hits your reality – you think it's one of those distant dystopian plots, like 1984 or whatever, you name it: The Hunger Games... And then you realize that these were anticipations, yes, but also projections of reality that have been shaping up around you.” \"Before it hits your country – before it hits your reality – you think it's one of those distant dystopian plots, like 1984 or whatever, you name it: The Hunger Games.\" The parallels go further than people living in tunnels, though. At the end of his 2015 novel Metro 2035, protagonist Artyom gives up trying to convince people of the uncomfortable truths and leaves Moscow. “Like eight years later, I found myself fulfilling my own prophecy, remaining outside of the country.” Glukhovsky says the decision that cost him his country took about a minute after he learned about Russia’s full-scale invasion of Ukraine. “I woke up in the morning of February 24th, 2022. I'd seen the news, and I’d been having troubles with the Russian authorities before that, right? It hadn't been that big, but I'd been getting hints that I should shut the hell up. I'd been receiving threats, including death threats and whatnot… so they were hinting that I should keep silent. But when the war happened, I realized, like, this time it's going to be serious.” Staying quiet, he realized, would mean abandoning the very thing his books had been doing for years. “Everything that I've been doing my entire life, warning people that war is possible and it's out there and it will be crushing their lives... I've been doing that just because I was in safety. Now it's the reality check for me.” Glukhovsky understood that, for the Kremlin, everything now hinged on the war, and the regime would no longer tolerate dissent. So he did the math on what speaking out could cost him. “I told myself, you're probably going to lose your apartment in Moscow, maybe all of your money there, and you will never be able to go back... It's better to be yourself and be who you are and not fail yourself and not betray your friends.” Shortly thereafter, Glukhovsky became the first major cultural figure targeted under Russia’s law criminalizing “fake” information about its military, which he believes was a deliberate signal. “They took one of each group to say, like, ‘Hey scientists, hey actors, if you don't shut the hell up, we'll do to you what we did to this guy.’” Exile hasn’t cut him off from Russian readers. His books are still sold",
-   "image": "https://assets-prd.ignimgs.com/2026/12/15/dmitry-3-blogroll-1797349839577.jpg",
-   "ts": 1797363924.1582289,
-   "msg": 1785
-  },
-  "86f42da1c8be": {
-   "url": "https://www.ign.com/articles/marathons-new-pve-mode-is-pulling-in-players-who-had-written-bungie-off-its-easy-to-see-why",
-   "source": "IGN",
-   "title": "Marathon’s New PvE Mode Is Pulling In Players Who Had Written Bungie Off – It’s Easy To See Why",
-   "summary": "Marathon's new PvE update has seen its player count spike, and it's easy to see why: this new mode achieves the near-impossible feat of pleasing both veterans and newcomers.",
-   "content": "This is an opinion piece from writer Jeremy Peel. IGN's opinion columns represent the personal viewpoints of the writer, drawing on their own experiences and research to explore the exciting world of video games. There’s a fungus spreading across the abandoned edge of New Cascadia - a “virulent, irrepressible” growth reminiscent of the outbreak that felled the colony. “Do not worry,” says Gaius, the corporate AI. “Life that is dangerous is simply life that we do not fully understand.” When Marathon launched in March, many found it too dangerous to enjoy. They didn’t understand why their excursions were ending in deaths that arrived without apparent warning - delivered by players who seemed to know their exact location in advance. They couldn’t yet know that every clip they emptied into a patrol bot was a kind of beacon, drawing in opportunistic killers from across the map. Those who stayed came to appreciate what Marathon is at its core: a game about the careful acquisition of knowledge. In which every newly uncovered route beneath a greenhouse or mentally-filed sound effect became a tool you could use to navigate and read the landscape. A shooter as strategic as it was twitchy. For those players, who dedicated themselves to learning New Cascadia’s rhythms, life on Tau Ceti IV became less dangerous. It became something they fully understood. While a critical consensus emerged that Marathon was amazing , so too word spread that it was tough as rocks. Commentators made sport of declining Steam numbers, and Marathon settled as something of a niche proposition. Yet Bungie and Sony kept the pilot light on. And with its new PvE mode, Marathon is closer than ever to cooking with gas. In co-op Expeditions, squads spill out across Marathon’s existing maps to pick through the prefab ruins of the colony, taking down minibosses and playing inventory Tetris with the best loot. An overarching roguelike system ensures escalating difficulty across three runs - with the third unlocking an area of the map where the deadliest threats and greatest treasures reside. After any successful exfil you can cash out, sacrificing the weapons and upgrades of that Run Series in exchange for more permanent rewards. But you always have the option to push onwards, tackling harder and harder runs and refining your build with better gear and unlocks - betting on your ability to face down whatever model of self-cloaking, grenade-launching tinman the UESC throws your way. Exfil Your Boots The genius of Expedition mode lies in how little it discards. The vast majority of Marathon’s magic is gracefully transposed to PvE - from the eerie, quiet worldbuilding that makes New Cascadia feel like an empty house with the Christmas lights left on, to the discomforting relationship with the level timer that makes every decision a tactical tradeoff. Perhaps you can still beat the next robot commander, even with your shield charges diminished, but how many minutes will you lose in the process? Fellow squads may be friendly, but they’re still your competition for exfil sites. Linger too long, and you’re likely to find yourself scrambling desperately for the last teleporter out of a doomed, rain-drenched land. Even in co-op, the mercenary spirit of the extraction shooter persists. That equation is complicated by the way Expeditions incentivise hanging around. There’s seemingly no limit to the number of crew objectives you can complete in a single run - and the more you take on, the better your gear and upgrades are likely to be by the time you reach that all-important third run. For experienced squads, these preparatory stages will become an exercise in squeezing the most out of every minute, ensuring their builds are powerful enough to prosper once the real test comes. Buildcrafting is enlivened by Bungie’s take on roguelike upgrades: Flash Boosts. They can be transformative - causing dead enemies to leave behind pools of overheating flame, for instance, or creating electric sh",
-   "image": "https://assets-prd.ignimgs.com/2026/12/15/marathonpve-1797333658622.jpg",
-   "ts": 1797363926.004143,
-   "msg": 1786
-  },
   "fba28118ef12": {
    "url": "https://www.ign.com/articles/ex-naughty-dog-infinity-ward-director-says-we-have-nothing-to-lose-as-his-new-game-crossfire-aims-to-reinvent-the-third-person-cover-based-shooter",
    "source": "IGN",
@@ -12055,7 +12060,37 @@
    "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Haruka-Delay_12-23-26.jpg",
    "ts": 1798039349.8244765,
    "msg": 2135
+  },
+  "e2b0351c5d8d": {
+   "url": "https://www.gamesradar.com/games/final-fantasy/even-final-fantasy-7-remake-doubters-are-glad-its-split-into-3-parts-now-director-believes-after-a-turbulent-reaction-to-the-trilogy/",
+   "source": "GamesRadar",
+   "title": "Even Final Fantasy 7 Remake doubters are \"glad\" it's split into 3 parts now, director believes",
+   "summary": "Square Enix could develop the underlying tech along the way, too",
+   "content": "<p>Anthony is an Irish entertainment and games journalist, now based in Glasgow. He previously served as Senior Anime Writer at Dexerto and News Editor at The Digital Fix, on top of providing work for Variety, IGN, Den of Geek, PC Gamer, and many more. Besides Studio Ghibli, horror movies, and The Muppets, he enjoys action-RPGs, heavy metal, and pro-wrestling. He interviewed Animal once, not that he won’t stop going on about it or anything.</p> It's taken the bones of a decade to get here, but next year the Final Fantasy 7 remake trilogy will draw to a close with the third installment. Final Fantasy 7: Revelation is the last act of what's been a monumental piece of work, all overseen by Naoki Hamaguchi, who admits turning one game into three was a risky move, even if people now understand why that was the move. \"When Remake was announced as part of a trilogy, the reaction was quite turbulent, wasn't it?\" Hamaguchi admits to Game Informer . \"More recently, now that the trilogy's destination is in sight and people have seen the quality of each game, many say they are glad it was made as three titles.\" Indeed, I imagine many who considered the strategy a cash-in or needless can now see why Square Enix felt it necessary. Instead of one sprawling JRPG, we now have three, each taking the previous entry and adding more to form a glorious, ambitious whole. Three installments always made sense to me, if only because the original is three discs. Although the 1997 release holds up supremely well, opportunities to do more are prevalent, and the team took advantage of such. Remake taking place entirely within Midgar is but one example of how certain plot points were grown and reshaped. Having three separate entries also gave the team more room to breathe when it came to constructing various elements, including the world map and combat systems. \"The team's skills and technology improve from one title to the next,\" producer Yoshinori Kitase says. \"The first game launched in 2020,\" he continues. \"If we had tried to make the entire remake at full scale then, I wonder whether the world map and other features could truly have been realized.\" That's not a reality we have to live in, thankfully. I'm quite ready to see what's in store in Final Fantasy 7: Revelation when it comes out in April – the ideal celebration of the game's 30th birthday. Final Fantasy 7 Revelation lead has 1 regret about the remake trilogy, even if \"it would have completely changed the storyline.\"",
+   "image": "https://cdn.mos.cms.futurecdn.net/r3HU5jHG5vnmvVnVkHbmQc-1920-80.jpg",
+   "ts": 1798041907.0187201,
+   "msg": 2136
+  },
+  "2f7c2e9774c6": {
+   "url": "https://www.pcgamer.com/gaming-industry/ai-is-to-videogames-what-ozempic-is-to-hollywood-celebs-says-cliff-bleszinski-everyones-doing-it-no-one-is-admitting-it/",
+   "source": "PC Gamer",
+   "title": "AI is to videogames what Ozempic is to Hollywood celebs, says Cliff Bleszinski: 'Everyone's doing it, no one is admitting it'",
+   "summary": "\"It's here, it's happening. There's gonna be a ton of sh*t.\"",
+   "content": "null I gotta hand it to Gears of War creator Cliff Bleszinski, he's managed to nail the games industry's ongoing descent into AI madness with one succinct tweet: \"Think of it as Hollywood and Ozempic/plastic surgery—everyone's doing it, no one is admitting it. Worst kept secret.\" As noted by IGN, the tweet was in response to a GamesIndustry.biz article about comments he recently made on the Indie Game Joe Podcast. When asked if he would make use of AI in his own development, he said he would \"see about using it as a tool,\" but \"wouldn't touch it anytime soon.\" But, as he continues, that certainly isn't the case for the wider industry right now. \"Almost every developer I know—and having been in the business for over 25 years, I might know a few of them—the vast majority of them are using it in some manner, and nobody's willing to admit that they're doing it.\" Bleszinski highlighted Clair Obscur: Expedition 33 as an example of why some developers might be more clandestine with their usage, calling the discourse around its use of generative AI for early placeholder art a \"scarlet letter\" on the game. \" It was stripped of [IGA's Game of the Year award] … because it had dabbled even the tiniest bit in any generative AI,\" Bleszinski said. \"And it's like, fuck off. The cat's out of the bag, the genie's out of the bottle. It's here. It's happening. There's gonna be a ton of shit. I saw all of the games coming on Steam, which is essentially turning Steam, to some extent, into the garbage that is Roblox. That is happening. \"I don't like it any more than you do, but hopefully the platform holders and user reviews will hold it back from the crap and the wheat can get sorted from the chaff, and any good stuff that's made with AI—or 'AI-assisted', by the way, I hope becomes more of the term that is used.\" Ultimately, it seems like Bleszinski wants a slightly less binary definition of what \"AI usage\" entails—especially when, as he claims, \"a lot of games in particular, behind the scenes, are using it for code.\"",
+   "image": "https://cdn.mos.cms.futurecdn.net/AcaTqBp5D96SjRaanZDZaB-1920-80.jpg",
+   "ts": 1798041908.768817,
+   "msg": 2137
+  },
+  "cad607fed8aa": {
+   "url": "https://www.polygon.com/final-fantasy-resonance-action-rpg-accessibility/",
+   "source": "Polygon",
+   "title": "Final Fantasy Producer Says Modern Action RPGs Have an Accessibility Problem",
+   "summary": "Keisuke Nakashima tells Polygon why Resonance swerves away from the action-forward combat of games like FF16 and the FF7 remake trilogy.",
+   "content": "Turn-based combat can be a divisive topic among fans of role-playing games. Some players prefer taking a more tactical and strategic approach to battles, where each character's carefully chosen action can shift the tide of a fight. Others like to be in the thick of frenzied action, trading blows and parries at a more frenetic pace. The original Final Fantasy was one of the early pioneers of turn-based combat when it was released in 1987, and the series has experimented extensively with those systems in the decades since. Recent installments like 2023's Final Fantasy 16 and the ongoing Final Fantasy 7 remake trilogy have incorporated more real-time melee action, combos, dodging, and blocking.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/screenshot-2026-10-19-at-5-11-20-pm.jpg",
+   "ts": 1798041910.5321772,
+   "msg": 2138
   }
  },
- "updated_at": "2026-12-23T15:26:25Z"
+ "updated_at": "2026-12-23T16:09:07Z"
 }
