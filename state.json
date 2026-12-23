@@ -1,59 +1,6 @@
 {
  "telegram_offset": 990434175,
  "seen": {
-  "603ff2d9e3d2": 1796839196.5536327,
-  "d5c29b732231": 1796839196.5536327,
-  "3f2fd8489176": 1796839196.5536327,
-  "851438fb616f": 1796839196.5536327,
-  "fdb55d91e5ac": 1796839196.5536327,
-  "f58b7399537b": 1796839196.5536327,
-  "03a50988374d": 1796839196.5536327,
-  "98483c3dc171": 1796839196.5536327,
-  "ec7e11c8cd7a": 1796839196.5536327,
-  "29d384806be8": 1796839196.5536327,
-  "cbc9507bf77e": 1796839196.5536327,
-  "f55f8f743a05": 1796839196.5536327,
-  "316cce1b1117": 1796839196.5536327,
-  "11110a15f808": 1796839196.5536327,
-  "1822a66c99d4": 1796839196.5536327,
-  "dc0327770061": 1796839196.5536327,
-  "93e53cd7269f": 1796839196.5536327,
-  "4f05fd6d9677": 1796839196.5536327,
-  "a4a7ddd7bcec": 1796839196.5536327,
-  "c758fccc390f": 1796839196.5536327,
-  "57d1b5aa6684": 1796839196.5536327,
-  "dd993a820c0f": 1796839196.5536327,
-  "4ded86afd0b4": 1796839196.5536327,
-  "72b64aa66af0": 1796839196.5536327,
-  "7586fb45ed59": 1796839196.5536327,
-  "7f7804559b8b": 1796839196.5536327,
-  "17e1c0d123e0": 1796839196.5536327,
-  "f53b2ce91f17": 1796839196.5536327,
-  "31c618deef14": 1796839196.5536327,
-  "dca109d24aa5": 1796839196.5536327,
-  "56aafa61dbac": 1796839196.5536327,
-  "ba8c7b8c371e": 1796839196.5536327,
-  "4b737822be05": 1796839196.5536327,
-  "ac0c4315a037": 1796839196.5536327,
-  "dabfac651db1": 1796839196.5536327,
-  "3351caf17dbe": 1796839196.5536327,
-  "35fe285985e0": 1796839196.5536327,
-  "14b1650cdde9": 1796839219.6907115,
-  "e035f8cf46a2": 1796839221.2932458,
-  "fa15ff3be660": 1796839236.8798862,
-  "145b92143164": 1796839238.503374,
-  "589d1f723a44": 1796839240.126979,
-  "eb1a97100de2": 1796839241.7587087,
-  "81ea77ff9b69": 1796839243.5379858,
-  "53a5e97e76be": 1796839243.5380652,
-  "9fccbee44923": 1796839264.1243627,
-  "b13b8bbeeefa": 1796839264.1243925,
-  "0201e63f8cf4": 1796839265.891481,
-  "047eb640feab": 1796839267.532585,
-  "010b346e3889": 1796839269.1309862,
-  "f7282a9240a8": 1796839270.790721,
-  "7a424ef0896e": 1796839274.040343,
-  "2f45a8840dba": 1796839274.0404246,
   "4f4d89223df0": 1796842650.34665,
   "6b9c452d9f06": 1796842683.4921908,
   "fc5484f78883": 1796842683.492224,
@@ -2191,126 +2138,17 @@
   "735fbfaa849e": 1798047344.7783873,
   "f5404d14c152": 1798047344.778399,
   "a1b50bbf4372": 1798047344.7784052,
-  "9ca50d71fb51": 1798047344.778421
+  "9ca50d71fb51": 1798047344.778421,
+  "90611b3e8c9b": 1798049962.3134067,
+  "6d24fc2236c3": 1798050231.0834873,
+  "20b8f7e2c61e": 1798050232.867394,
+  "c3ba9785acd5": 1798050234.5349722,
+  "3b8fcb1acaee": 1798050234.5350497,
+  "5f13b5ad4d2f": 1798050234.53506,
+  "9916ded298ee": 1798050234.5350764,
+  "29c11e8d7100": 1798050234.535084
  },
  "sent": [
-  {
-   "id": "14b1650cdde9",
-   "ts": 1796839220.0931084,
-   "source": "Polygon",
-   "title": "Twin Peaks Is Finally Getting an Official Video Game",
-   "game": "Twin Peaks",
-   "event": "twin peaks official game announced",
-   "msg": 1310
-  },
-  {
-   "id": "e035f8cf46a2",
-   "ts": 1796839235.6797466,
-   "source": "Polygon",
-   "title": "Untitled Goose Game Meets Zelda in a New Open-World Adventure With a Completely Free Demo",
-   "game": "",
-   "event": "bad magpie bird adventure demo released",
-   "msg": 1311
-  },
-  {
-   "id": "fa15ff3be660",
-   "ts": 1796839237.3032498,
-   "source": "Gematsu",
-   "title": "Machinarium 2 launches in 2027",
-   "game": "Machinarium 2",
-   "event": "machinarium 2 announced release window 2027",
-   "msg": 1312
-  },
-  {
-   "id": "145b92143164",
-   "ts": 1796839238.9268901,
-   "source": "Gematsu",
-   "title": "Demi and the Fractured Dream launches February 11, 2027",
-   "game": "Demi and the Fractured Dream",
-   "event": "demi and the fractured dream release date announced",
-   "msg": 1313
-  },
-  {
-   "id": "589d1f723a44",
-   "ts": 1796839240.5586061,
-   "source": "GamesRadar",
-   "title": "Rockstar boss says you can play GTA 6 \"exactly the way\" you played older Grand Theft Auto games",
-   "game": "Grand Theft Auto VI",
-   "event": "rockstar boss discusses gta 6 gameplay style",
-   "msg": 1314
-  },
-  {
-   "id": "eb1a97100de2",
-   "ts": 1796839242.337859,
-   "source": "Gematsu",
-   "title": "Chaotic online co-op game Dogs vs. Robots announced for PC",
-   "game": "Dogs vs. Robots",
-   "event": "dogs vs robots announced for pc",
-   "msg": 1315
-  },
-  {
-   "id": "53a5e97e76be",
-   "ts": 1796839243.9665895,
-   "source": "Gematsu",
-   "title": "Three-in-one short comedy adventure games collection Quest Quest announced for PC, now available",
-   "game": "Quest Quest",
-   "event": "quest quest announced and released on pc",
-   "msg": 1316
-  },
-  {
-   "id": "b13b8bbeeefa",
-   "ts": 1796839264.6913862,
-   "source": "GamesRadar",
-   "title": "Epic Games co-founder responds to Fortnite backlash, says don't call it \"slop\" because it uses AI",
-   "game": "Fortnite",
-   "event": "epic co founder defends fortnite ai usage",
-   "msg": 1317
-  },
-  {
-   "id": "0201e63f8cf4",
-   "ts": 1796839266.3324854,
-   "source": "Gematsu",
-   "title": "Midnight Horde launches in Early Access on February 15, 2027",
-   "game": "Midnight Horde",
-   "event": "midnight horde early access release date announced",
-   "msg": 1318
-  },
-  {
-   "id": "047eb640feab",
-   "ts": 1796839267.930863,
-   "source": "Gematsu",
-   "title": "PixelJunk Monsters 3 limited-time demo now available",
-   "game": "PixelJunk Monsters 3",
-   "event": "pixeljunk monsters 3 limited time demo released",
-   "msg": 1319
-  },
-  {
-   "id": "010b346e3889",
-   "ts": 1796839269.5905645,
-   "source": "Gematsu",
-   "title": "Salt and Sacrilege announced for PS5, Xbox Series, Switch 2, Switch, and PC",
-   "game": "Salt and Sacrilege",
-   "event": "salt and sacrilege announced",
-   "msg": 1320
-  },
-  {
-   "id": "f7282a9240a8",
-   "ts": 1796839272.840244,
-   "source": "GamesRadar",
-   "title": "CD Projekt Red \"would be a great home\" for Mass Effect, BioWare co-founder says amid fan hopes",
-   "game": "Mass Effect",
-   "event": "bioware co founder mass effect cd projekt red comments",
-   "msg": 1321
-  },
-  {
-   "id": "2f45a8840dba",
-   "ts": 1796839274.5683086,
-   "source": "VGC",
-   "title": "Here’s everything announced at Day of the Devs: The Game Awards 2026 Edition",
-   "game": "",
-   "event": "day of the devs 2026 roundup",
-   "msg": 1322
-  },
   {
    "id": "bc79c29e04d6",
    "ts": 1796842683.9641995,
@@ -8988,39 +8826,36 @@
    "game": "League of Legends",
    "event": "ninjas in pyjamas and omg leave lpl",
    "msg": 2140
+  },
+  {
+   "id": "6d24fc2236c3",
+   "ts": 1798050231.6672401,
+   "source": "GamesRadar",
+   "title": "Resident Evil Requiem lead says \"survival horror remains at the heart of Echoes of Spencer\"",
+   "game": "Resident Evil Requiem",
+   "event": "resident evil requiem echoes of spencer survival horror details",
+   "msg": 2141
+  },
+  {
+   "id": "20b8f7e2c61e",
+   "ts": 1798050233.3348527,
+   "source": "GamesRadar",
+   "title": "Fable doesn't limit how many NPCs you can romance because the \"punishingly expensive\" divorce will",
+   "game": "Fable",
+   "event": "fable romance and divorce system detailed",
+   "msg": 2142
+  },
+  {
+   "id": "29c11e8d7100",
+   "ts": 1798050234.9953713,
+   "source": "Eurogamer",
+   "title": "After waiting years for one KOTOR remake, Saber CEO says a Star Wars: Knights of the Old Republic 2 revival is \"much more likely than not\"",
+   "game": "Star Wars: Knights of the Old Republic II - The Sith Lords",
+   "event": "saber ceo hints at kotor 2 remake",
+   "msg": 2143
   }
  ],
  "pending": {
-  "e58a9da91f91": {
-   "url": "https://www.ign.com/articles/everything-we-saw-in-the-total-war-warhammer-40000-aeldari-faction-reveal",
-   "source": "IGN",
-   "title": "Everything We Saw in the Total War: Warhammer 40,000 Aeldari Faction Reveal",
-   "summary": "Creative Assembly has shown the Aeldari in Total War: Warhammer 40,000 for the first time. Here's everythign we saw from Creative Aseembly's livestream.",
-   "content": "Creative Assembly has shown the Aeldari in Total War: Warhammer 40,000 for the first time. During a “Show & Tell” livestream to close out 2026, the Sega-owned developer showed pre-alpha footage of its upcoming sci-fi strategy game, including a first look at Warhammer 40,000’s famous space elves. Highlights include confirmation that Eldrad Ulthran, High Farseer of the Ulthwé craftworld and one of the most powerful psykers in the Warhammer 40,000 universe, is in the game. We also got to see the iconic Eldar unit the Avatar of Khaine, Dark Reapers, and the faction’s famous Webway Gates. Check out screenshots showing the Aeldari in Total War: Warhammer 40,000 in the slideshow below: During the stream, Creative Assembly's Dave Petry said the Aeldari “have a bunch of tricks up their sleeve,\" and said their playstyle is \"very much about setting snares and traps.” “One way we describe them is that we want you to feel a little bit like you have the cheat codes on when you’re playing as them,\" Petry said. \"Like you kind of know what’s up. You can see ahead, and you can put yourself into a position where it’s very difficult to kill you.” A key Aeldari mechanic is their Fates. Their Farseers are masters of being prescient and being able to inform their warriors of risks on the battlefield. This lets them literally dodge and avoid damage where it would otherwise take place. Each individual unit has a supply of Fates, and during combat that will run out. So, if you manage to pin down Aeldari units and keep them under sustained fire, they will start to take hits when initially they will have dodged them. The Aeldari have a powerful arsenal of strong units, but once they run out of their ability to \"see\" through problems then they start to struggle, Petry explained. At that point it’s best to pull things back to reserve, and the Aeldari have a number of abilities that help them reposition themselves. Webway Gates aren’t common on the battlefield, but where they are present, the Aeldari have the opportunity to reveal it and use it to bring in their units. The Aeldari have the power to see through the fog of war, see where their enemies are, make a decision where they want to position a Webway Gate or where they want to bring in their units (they can bring in units from more angles than other factions can — different parts of the map), and “deploy in very painful positions if you don’t pay attention to your map control.” “They can be really difficult to deal with,” Petry added. Once they do engage, they have abilities like Phantasm to pull their units away or to position them somewhere more favorable (get off a flank or deal more damage). Meanwhile, Creative Assembly said it’s still working on tweaking the user interface in response to feedback from closed beta playtests. CA is aiming to maintain visibility of relevant game mechanics and systems without losing the grim dark atmosphere Warhammer 40,000 is known for. More closed beta tests are planned. Total War: Warhammer 40,000 includes four factions at launch: Space Marines, Astra Militarum, Orks, and Aeldari. It's due out 2027 on PC and consoles.",
-   "image": "https://assets-prd.ignimgs.com/2026/12/15/screenshot-2026-12-15-165512-1797355643396.png",
-   "ts": 1797363967.596525,
-   "msg": 1789
-  },
-  "ca1e0ee7698c": {
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/there-are-at-least-35-crimes-in-gta-6-and-13-of-them-are-brand-new-to-the-series/",
-   "source": "GamesRadar",
-   "title": "There are at least 35 crimes in GTA 6 and 13 of them are brand-new to the series",
-   "summary": "Yes, speeding is now a crime",
-   "content": "null Sure, true gamers know that GTA 6 is a game about drinking coffee, working out, and making Jason and Lucia smooch, but some people like to commit crimes in Grand Theft Auto. The first step toward committing a crime is knowing what crime you're trying to commit, and we've now got an extensive breakdown of what's illegal in GTA 6. According to a video detailing extensive research from Any Austin, there are 35 recognized crimes in GTA 6, 13 of which are new to the series. The crimes here are pretty much defined as anything that will provoke a reaction – and a wanted level – from the cops. Obviously, stealing a car or shooting somebody will get you a wanted level, but there are some surprising additions to the crime list. Trespassing, for one thing. There were always areas in previous GTA games where trespassing would get the cops after you, but now striding onto anybody's private property leaves you at risk for police intervention. Assuming, of course, that the owner actually cares to call and get the police involved. They might just ask you to leave, or they might pull out a gun and shoot you. Here's the full list of crimes, with new additions for GTA 6 marked in italics. Stealing a car Carjacking Robbing a store Robbing a bank Battery Aggravated assault Armed robbery Murder Murder of a cop Assaulting a cop Vehicular homicide Trespassing Trespassing on critical infrastructure Hitting a pedestrian Carrying a body Stalking/harassment Firing a gun in public Firing a gun near the station Using explosives Drawing a long gun near a cop Holding explosives near a cop Filming a cop Honking at a cop Taunting a cop Jumping on a cop car Annoying the cops Fleeing the scene Not cooperating a crime scene Speeding Reckless driving Blocking streets and highways Brake-checking a cop Parking illegally behind cops Littering Stealing the military jet Some of those might seem to repeat each other, but different subcategories of crime will get you different wanted levels. Stealing the military jet is separate from vehicle theft, for example, because it'll get you an instant five-star wanted level. Perhaps the most surprising item in the list is speeding. You won't start a big police chase for simply driving fast – that'd make getting around Leonida infuriating – but if you blow past cops on the highway, they'll give a quick sound of the sirens as a sort of warning. According to players in the comments, some cops will also directly come after you for speeding with a soft, one-star wanted level. It's also worth calling special attention to the fact that filming a cop is now a crime, just as it is in real-life Florida. Dystopian? Uh, yeah, probably. But it does indicate just how serious Rockstar's attention to detail goes. Check out our GTA 6 review or our full list of GTA 6 guides for more on Rockstar's opus",
-   "image": "https://cdn.mos.cms.futurecdn.net/WXcVqu7yt4KSLhe4AgGHGA-1920-80.jpg",
-   "ts": 1797363969.3842983,
-   "msg": 1790
-  },
-  "f83eb42e9612": {
-   "url": "https://www.pcgamer.com/software/platforms/we-probably-made-an-easy-and-fun-to-use-game-engine-at-the-worst-time-in-human-history-garrys-mod-successor-s-and-box-goes-free-to-play/",
-   "source": "PC Gamer",
-   "title": "'We probably made an easy and fun-to-use game engine at the worst time in human history': Garry's Mod successor s&box goes free-to-play",
-   "summary": "\"Game development is a completely different world to how it was six months ago,\" says Facepunch Studios founder Garry Newman.",
-   "content": "null Garry's Mod successor s&box had a rough launch back in April: riddled with bad reviews, lambasted by complaints about AI slop, and weighed down by the backlash to its odd-looking player characters, which resembled offputting sentient sausages. Since then, Facepunch Studios founder Garry Newman has been working to turn the ship around by addressing player complaints ( often at great length ), improving the platform's engine, deep-sixing the sausage people, and making s&box free to play much earlier than planned: today, in fact. You can get s&box for free on Steam as of this morning. Via email, Newman answered a few questions about player feedback to s&box's recent changes, what players can expect in the future, and the death of the platform's sausage mascots. I have lightly edited a few responses below, mostly for formatting purposes. (Image credit: Facepunch Studios) PC Gamer: Have you seen positive results yet from all the changes you've been making to s&box? Garry Newman : I think the new menu is a lot less offputting. The player models are a lot less offputting. The engine is up to 10x faster. And the player count has gone from fuck all to two fuck alls. What have the community reactions been toward your changes? It's all been very positive. It's weird. After the year we've had, now people are being nice to us and I don't really trust it. I keep reading the reviews to figure out if it's part of some elaborate troll. Our [recent] reviews have completely turned around. From totally negative to totally positive. (Image credit: Facepunch) \"People really hated the citizen player [sausage] model and really celebrated when we got rid of it. One review asked us to bring it back so we could kill it again.\" What other changes do you have planned? We're just going to iterate at this point. There's never any real grand plan, just a bunch of avenues we want to explore. We have a lot of vague desires about what to do with the engine. We're really grateful to Valve for letting us use the Source 2 engine. But we've kind of outgrown it. We've already replaced every major system with our own implementations. We'd like it to go fully independent at some point so we can lift the restrictions we currently have with Valve's licensing—so anyone can do anything with it. What is the community requesting most? Garry's Mod. They want it to be Garry's Mod 2. Garry Newman Garry's Mod. They want it to be Garry's Mod 2. I think we've done a pretty good job of providing that so far. There's always more work to do but I'm really kind of happy with how it's turned out. One of the things about GMod that was so appealing was that making games felt very achievable for people: you could see a Prop Hunt game or Trouble in Terrorist Town and the feeling was, \"Oh, I could make something myself\". Do you feel like s&box is feeling that way to people? Are there any plans to make it more user-friendly if not? [s&box is] way more user friendly to make games in than GMod. I mean, that's the world we live in now. You don't need Garry's Mod or s&box or Unity or Unreal or Roblox to make a game now. You type \"Make me a game about grooming ponies\" in a box and eight minutes and $0.06 later you have got a game that you have \"made\". They don't need us for that anymore. Game development is a completely different world to how it was six months ago. We don't really know where it's going to land. We probably made an easy and fun to use game engine at the worst time in human history. (Image credit: Facepunch Studios) You semi-removed the sausage characters (players can still use them though). Have the new versions been well received? Yeah the citizens are way more popular now they're dead. I don't think people like the new Human models as much as they hated the Citizen, really. I do get it now. When I was implementing the human model I spent a couple of days testing the animations in third person. And then I accidentally spawned a citizen and I was like: FUCK ME! I saw it with",
-   "image": "https://cdn.mos.cms.futurecdn.net/wzagerJffjbk6n3gBLy9RH-1920-80.jpg",
-   "ts": 1797363971.2661083,
-   "msg": 1791
-  },
   "65154fa13bff": {
    "url": "https://insider-gaming.com/1047-games-failures-multiple-games/",
    "source": "Insider Gaming",
@@ -11990,7 +11825,37 @@
    "image": null,
    "ts": 1798047343.5782125,
    "msg": 2140
+  },
+  "6d24fc2236c3": {
+   "url": "https://www.gamesradar.com/games/resident-evil/resident-evil-requiem-lead-says-survival-horror-remains-at-the-heart-of-echoes-of-spencer-despite-starring-one-of-chris-redfields-special-forces-operatives/",
+   "source": "GamesRadar",
+   "title": "Resident Evil Requiem lead says \"survival horror remains at the heart of Echoes of Spencer\"",
+   "summary": "Masato Kumazawa says it \"offers something a little different from the main game\"",
+   "content": "null Resident Evil Requiem producer Masato Kumazawa says that the upcoming Echoes of Spencer DLC isn't as action-focused as some believe the trailer makes it seem. Resident Evil Requiem 's long-awaited post-launch DLC was finally revealed by Capcom via a trailer shown at The Game Awards 2026 . But rather than an expansion on Leon and Grace's story, or a story about whatever Ada Wong, Jill, Claire, or any other RE protagonist that isn't Leon or Chris is up to, you're playing as a completely new character known as Canine. He's a member of Chris Redfield's Hound Wolf Squad, with the story focusing on them attempting to find and extract series villain Oswell E. Spencer between the events of Village and Requiem. With it being a Chris Redfield-adjacent story, naturally some have taken this to mean it's going to be more of an action-packed affair akin to Resident Evil 6 or Chris' segment in Village. In an interview posted on PlayStation Blog , Kumazawa explains, \"Some players may have come away from the recently released trailer with the impression that this is a more action-focused experience. However, survival horror remains at the heart of Echoes of Spencer.\" He adds that in the base game, Leon and Grace represented the switch between action and horror respectively, but \"this time, through a single protagonist, Canine, we've created an experience that allows players to enjoy both the tension unique to horror and the excitement of action.\" Kumzawa says, \"We've also tailored the gameplay to take advantage of Canine's unique capabilities as a special forces operative, while preserving the qualities that make the main game's survival horror experience so compelling.\" Granted, the trailer does make a point to show Canine alone in the ruins of Raccoon City, without even a pistol to his name, so it's likely that will be one of the main factors playing into the horror aspects of the DLC when it releases next March. After a year of non-stop hits for Capcom, the publisher went home empty-handed at The Game Awards despite 13 nominations between Resident Evil Requiem, Pragmata, and more.",
+   "image": "https://cdn.mos.cms.futurecdn.net/zJTxFAGLMJyTPdg5VtL4ZQ-1920-80.png",
+   "ts": 1798050231.6672454,
+   "msg": 2141
+  },
+  "20b8f7e2c61e": {
+   "url": "https://www.gamesradar.com/games/rpg/fable-doesnt-restrict-how-many-npcs-you-can-romance-but-the-punishingly-expensive-divorce-and-blackmail-will-probably-stop-you-from-marrying-them-all/",
+   "source": "GamesRadar",
+   "title": "Fable doesn't limit how many NPCs you can romance because the \"punishingly expensive\" divorce will",
+   "summary": "Playground Games is taking a realistic approach to dating",
+   "content": "<p>Anthony is an Irish entertainment and games journalist, now based in Glasgow. He previously served as Senior Anime Writer at Dexerto and News Editor at The Digital Fix, on top of providing work for Variety, IGN, Den of Geek, PC Gamer, and many more. Besides Studio Ghibli, horror movies, and The Muppets, he enjoys action-RPGs, heavy metal, and pro-wrestling. He interviewed Animal once, not that he won’t stop going on about it or anything.</p> Just like in the real world, having multiple partners in the upcoming Fable 4 could be really stressful. There's actually no in-game restriction on how many people you can romance, but after a while, you're playing with fire, Playground Games says. The clarification comes from an interview in Game Informer , where the outlet asked if it's true that there's no cap on your romantic exploits in the fantasy RPG. \"I think it's true,\" Craig Owens, associate narrative director, says. \"I think the only numerical restriction we have is on children,\" Ralph Fulton, co-founder and general manager of Playground Games, adds. \"Like the number of kids you can have. Right? I think we do cap you eventually just for performance reasons.\" Fulton then clarifies that rather than relying on an \"internal number or cap\" to restrict your lovelife, the mechanics are simply built on how NPCs come to know you. \"It's actually the fact that the way reputations and dispositions and traits interact is you can't please all of the people all of the time, right?\" he explains. \"So if [you] have done a certain things, you have a set of reputations that make you appealing to one or more NPCs,\" he continues. \"The chances are somebody else is now not interested in romance with you [for] those very same reasons.\" How it sounds, essentially, is that you can have the fun you like throughout Albion, but if you're philandering or two-timing characters or whatever else, that'll catch up with you eventually. Word can get around, and once it does, it's hard to convince people this time things will be different. Very much like in real life, to be honest. \"You can end up being blackmailed by a third party if you end up married to two people,\" Fulton states, pointing out this was a feature in Fable 2 as well. You need to be mindful as a player, because you could, in theory be made destitute through divorce. \"It can be punishingly expensive,\" he says. \"If somebody finds out that you've been unfaithful, they will divorce you and they will take half your gold, which, depending on how wealthy you are at any given point, that can be a lot of gold, right? And if that happens, because both spouses divorce you, you're in a lot of trouble financially, kind of thing. So it's something that you do need to watch, not from a moral perspective, but also from a financial one.\" Seems like the kind of thing that could happen all of a sudden too, right at a pivotal moment narratively where you could use your cash reserves. Then bam, a significant portion of that savings is gone, because you couldn't tame your impulses. Probably easier just to stick with monogamy or make sensible choices, really - word to the wise. Fable 4 has \"over 150,000 lines of dialogue,\" more than Skyrim and Mass Effect 3 combined",
+   "image": "https://cdn.mos.cms.futurecdn.net/J8yHhJbZcpEnktYjCi79s4-1920-80.jpg",
+   "ts": 1798050233.3348575,
+   "msg": 2142
+  },
+  "29c11e8d7100": {
+   "url": "https://www.eurogamer.net/saber-star-wars-kotor-2-remake-more-likely",
+   "source": "Eurogamer",
+   "title": "After waiting years for one KOTOR remake, Saber CEO says a Star Wars: Knights of the Old Republic 2 revival is \"much more likely than not\"",
+   "summary": "After waiting for what feels like a bajillion years for one KOTOR remake to release, developer Saber Interactive has said the chances of another KOTOR remake are high - talking, of course, about Obsidian's Star Wars: Knights of the Old Republic 2. Read more",
+   "content": "",
+   "image": "https://assetsio.gnwcdn.com/Star-Wars-KOTOR-2.webp?width=690&quality=85&format=jpg&auto=webp",
+   "ts": 1798050234.9953752,
+   "msg": 2143
   }
  },
- "updated_at": "2026-12-23T17:39:39Z"
+ "updated_at": "2026-12-23T18:27:51Z"
 }
