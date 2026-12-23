@@ -1,16 +1,6 @@
 {
  "telegram_offset": 990434175,
  "seen": {
-  "2a11c9c9e1b8": 1796809542.245863,
-  "1f2c9c5c36b4": 1796809542.245863,
-  "452d62938aa6": 1796809542.245863,
-  "5b05a973246b": 1796809542.245863,
-  "243d84ab9cdf": 1796809554.3356404,
-  "6689dee0642b": 1796809556.0309534,
-  "bf3c49dc1dfe": 1796809556.031032,
-  "9cac875cf1b8": 1796809556.031037,
-  "4a4fd445bb8b": 1796809557.7369487,
-  "05c57be272f5": 1796809559.3389895,
   "e48a4ed9c53d": 1796815652.1066442,
   "3433694abff6": 1796815652.1066442,
   "8261e73164bb": 1796815652.1066442,
@@ -2226,36 +2216,15 @@
   "3368bb054a86": 1797998266.895411,
   "6361620ff3d6": 1798004112.280255,
   "81010e17c17d": 1798007363.989884,
-  "7b9435db08f1": 1798017895.1076334
+  "7b9435db08f1": 1798017895.1076334,
+  "56b37828902c": 1798020962.9852831,
+  "9b8a8c0f5e0b": 1798020962.9852831,
+  "1549bf194e9c": 1798021000.3104942,
+  "f651f787df50": 1798021000.3105245,
+  "aa3748abb9f3": 1798021002.0909586,
+  "29dec18e9215": 1798021002.0910366
  },
  "sent": [
-  {
-   "id": "243d84ab9cdf",
-   "ts": 1796809554.8308213,
-   "source": "Insider Gaming",
-   "title": "Injustice 3 Screenshots Leak Ahead Of The Game Awards",
-   "game": "Injustice 3",
-   "event": "injustice 3 screenshots leaked",
-   "msg": 1269
-  },
-  {
-   "id": "9cac875cf1b8",
-   "ts": 1796809556.5368476,
-   "source": "Insider Gaming",
-   "title": "Persona 6’s Steam Page Updated As The Game Awards Approaches",
-   "game": "Persona 6",
-   "event": "persona 6 steam page updated",
-   "msg": 1270
-  },
-  {
-   "id": "4a4fd445bb8b",
-   "ts": 1796809558.1389046,
-   "source": "Eurogamer",
-   "title": "Sony's cut-off point for new PlayStation games ordering discs is reportedly less than a year away",
-   "game": "",
-   "event": "sony physical playstation discs deadline",
-   "msg": 1271
-  },
   {
    "id": "e7b6b23c554a",
    "ts": 1796815708.51759,
@@ -9275,19 +9244,18 @@
    "game": "Project G.G.",
    "event": "platinumgames suspends development on project g.g.",
    "msg": 2127
+  },
+  {
+   "id": "f651f787df50",
+   "ts": 1798021000.8908355,
+   "source": "Eurogamer",
+   "title": "Star Wars KOTOR Remake won't be a day one Game Pass game - Saber has \"no idea\" why the logo appeared on a leaked Xbox trailer",
+   "game": "Star Wars: Knights of the Old Republic Remake",
+   "event": "star wars kotor remake not on game pass",
+   "msg": 2128
   }
  ],
  "pending": {
-  "63c19176fb56": {
-   "url": "https://www.polygon.com/jackbox-streaming-service-partyverse/",
-   "source": "Polygon",
-   "title": "Jackbox Officially Unveils Console-Free Streaming Service With 50+ Games",
-   "summary": "Jackbox Games and Samsung are teaming up to create a brand-new streaming service: the Jackbox Partyverse.",
-   "content": "The holiday season is nearly upon us, which means we're all desperately seeking some fun ways to distract our relatives from talking about politics and bumming everyone out. Once again, Jackbox is here to save the day. This year, the party-game stalwart is teaming up with Samsung to launch a brand-new streaming service: Jackbox Partyverse.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/image.jpeg",
-   "ts": 1797358565.7127247,
-   "msg": 1776
-  },
   "1a0d96ffc2b5": {
    "url": "https://www.polygon.com/gta-6-pc-ps5-mod-menu-leonida-fitgirlrepack-reddit-mildfrumple/",
    "source": "Polygon",
@@ -12277,7 +12245,17 @@
    "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Project-GG-Paused_12-23-26.jpg",
    "ts": 1798007364.4279044,
    "msg": 2127
+  },
+  "f651f787df50": {
+   "url": "https://www.eurogamer.net/star-wars-knights-of-the-old-republic-remake-no-xbox-game-pass-day-one",
+   "source": "Eurogamer",
+   "title": "Star Wars KOTOR Remake won't be a day one Game Pass game - Saber has \"no idea\" why the logo appeared on a leaked Xbox trailer",
+   "summary": "Prior to its official reveal at The Game Awards 2026 , the Star Wars: Knights of the Old Republic Remake suffered a pretty major leak . The game's Microsoft Store page went up early, revealing the story details, the new real-time combat system, the first screenshots and - the big one - the full reveal trailer. Read more",
+   "content": "",
+   "image": "https://assetsio.gnwcdn.com/kotor-remake-gameplay-screen-2.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "ts": 1798021000.890841,
+   "msg": 2128
   }
  },
- "updated_at": "2026-12-23T09:28:50Z"
+ "updated_at": "2026-12-23T10:20:37Z"
 }
