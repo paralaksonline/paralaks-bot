@@ -2183,7 +2183,15 @@
   "cc57ea923afc": 1798044710.0788705,
   "c610b012cec5": 1798044735.5499146,
   "c50b9c7006ca": 1798044737.5154414,
-  "cf9e31b1487e": 1798044737.5155036
+  "cf9e31b1487e": 1798044737.5155036,
+  "1f4f130cc5bb": 1798047318.7259276,
+  "fbc057b55df8": 1798047318.7259276,
+  "865e9617f452": 1798047342.979708,
+  "711274e1ae12": 1798047344.7783167,
+  "735fbfaa849e": 1798047344.7783873,
+  "f5404d14c152": 1798047344.778399,
+  "a1b50bbf4372": 1798047344.7784052,
+  "9ca50d71fb51": 1798047344.778421
  },
  "sent": [
   {
@@ -8971,19 +8979,18 @@
    "game": "Metro 2039",
    "event": "metro 2039 villain hunter details revealed",
    "msg": 2139
+  },
+  {
+   "id": "865e9617f452",
+   "ts": 1798047343.5782065,
+   "source": "Insider Gaming",
+   "title": "Ninjas in Pyjamas and Oh My God Leave the LPL",
+   "game": "League of Legends",
+   "event": "ninjas in pyjamas and omg leave lpl",
+   "msg": 2140
   }
  ],
  "pending": {
-  "63201de6a4cb": {
-   "url": "https://www.ign.com/articles/until-dawn-2-30fps-on-ps5-pro",
-   "source": "IGN",
-   "title": "Until Dawn 2 Doesn't Have Graphics Options, Runs at 30fps on Base PS5 and PS5 Pro",
-   "summary": "Until Dawn 2 is PS5 Pro Enhanced, but that doesn’t mean what you’d probably expect from a narrative-focused horror game. The upcoming game got an official page on the PlayStation website, and the FAQ confirmed that the game is targeting 30fps on all platforms.",
-   "content": "Until Dawn 2 is PS5 Pro Enhanced, but that doesn’t mean what you’d probably expect from a narrative-focused horror game. The upcoming game got an official page on the PlayStation website, and the FAQ confirmed that the game is targeting 30fps on all platforms. “There are no graphic mode options, but Until Dawn 2 features a number of enhancements for PlayStation 5 Pro consoles, including PlayStation Spectral Super Resolution (PSSR) and Advanced Ray Tracing,” the FAQ said . “The target frame rate for all PS5 consoles is 30 frames per second.” It’s worth noting that “targeting” is different from “locked.” Like the original game on PS4, there will likely be some fluctuations in the busier scenes. According to the page, advanced ray tracing means better lightning and reflections compared to the base PS5 version. The other improvements appear in the form of sharper shadows and higher resolution textures. GTA 6 was the last game to come out with a 30fps target on both PS5 and PS5 Pro, but that game features a huge open world, advanced physics technology, and hundreds of varied NPC routines. Until Dawn 2 is prioritizing visual fidelity above smooth performance on both consoles, despite being a more linear story-based game. Presumably, this is so that developer Firesprite can push the visuals and get the experience as close as possible to playable cinema as possible. The original game hovered between 20-30fps, but it didn’t matter too much, as most of the action was slow-paced exploration and following on-screen button prompts. That will likely be the case here, too. Until Dawn 2 introduces players to a new cast of horror movie victims that they’ll have to attempt to keep alive when it launches on January 28 , 2027, for PS5 consoles. Peter Stormare returns as Dr Hill, the Cryptkeeper-style narrator of nasty things overseeing the story, but the rest of the cast is made up of fresh faces. Here’s the full list: Until Dawn 2 cast list: Peter Stormare as Dr Hill Dacre Montgomery as Owen Gavin Leatherwood as Luke Neil Newbon as Sebastian Janina Gavankar as Anna Sarah Catherine Hook as Izzy Camila Senna as Mina Gia Kim as Yoona Andie Ju as Reagan Hannah Kepple as Josie Spence Moore II as Nate Tanner Buchanan as Cameron Unlike the original game, Until Dawn 2 won’t feature multiplayer. Presumably you could pass the controller and get a similar experience, though. The story should at least be good. Until Dawn 2 was co-written by Dispatch developer AdHoc Studio , which already proved its worth with its superhero management sim.",
-   "image": "https://assets-prd.ignimgs.com/2026/09/03/untildawnthumb-1788445875392.png",
-   "ts": 1797363929.8575604,
-   "msg": 1788
-  },
   "e58a9da91f91": {
    "url": "https://www.ign.com/articles/everything-we-saw-in-the-total-war-warhammer-40000-aeldari-faction-reveal",
    "source": "IGN",
@@ -11973,7 +11980,17 @@
    "image": "https://assets-prd.ignimgs.com/2026/12/22/thefuhrer-4k-1797965998636.jpg",
    "ts": 1798044736.315332,
    "msg": 2139
+  },
+  "865e9617f452": {
+   "url": "https://insider-gaming.com/ninjas-in-pyjamas-and-oh-my-god-leave-lpl/",
+   "source": "Insider Gaming",
+   "title": "Ninjas in Pyjamas and Oh My God Leave the LPL",
+   "summary": "Ninjas in Pyjamas have dropped out of LoL esports once again as have long-running LPL team OMG after a 14-year run in the League The post Ninjas in Pyjamas and Oh My God Leave the LPL appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1798047343.5782125,
+   "msg": 2140
   }
  },
- "updated_at": "2026-12-23T16:56:12Z"
+ "updated_at": "2026-12-23T17:39:39Z"
 }
