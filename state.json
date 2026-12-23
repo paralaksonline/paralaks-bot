@@ -2123,7 +2123,14 @@
   "c094b4222fec": 1798060504.286548,
   "d6837726f03e": 1798060505.8524787,
   "4772a2367af6": 1798060505.8525977,
-  "371789cd5047": 1798060507.4218788
+  "371789cd5047": 1798060507.4218788,
+  "3568805d81e6": 1798062810.6806974,
+  "7fb27ab327b0": 1798062810.6806974,
+  "780ebaef3368": 1798062810.6806974,
+  "d5119400e457": 1798062823.8657508,
+  "0a8ae8e257cc": 1798062825.4910452,
+  "2209b4259304": 1798062825.4911268,
+  "0993874d4280": 1798062827.099516
  },
  "sent": [
   {
@@ -8758,29 +8765,27 @@
    "game": "Final Fantasy VII Revelation",
    "event": "final fantasy 7 revelation chadley guidance frequency setting",
    "msg": 2150
+  },
+  {
+   "id": "d5119400e457",
+   "ts": 1798062824.290925,
+   "source": "Polygon",
+   "title": "The Lord of the Rings Officially Heads to Fortnite in New Year's Event",
+   "game": "Fortnite",
+   "event": "lord of the rings collab coming to fortnite",
+   "msg": 2151
+  },
+  {
+   "id": "2209b4259304",
+   "ts": 1798062825.899394,
+   "source": "GamesRadar",
+   "title": "How is Capcom releasing so many hit games? Pragmata producer shares one secret weapon",
+   "game": "Pragmata",
+   "event": "capcom producer explains secret to hit games",
+   "msg": 2152
   }
  ],
  "pending": {
-  "590e5e4ed7ed": {
-   "url": "https://insider-gaming.com/rocket-league-season-25-everything-new/",
-   "source": "Insider Gaming",
-   "title": "Everything New in Rocket League Season 25",
-   "summary": "Here is everything Psyonix added in Rocket League Season 25, including a new aerial targets mode, anti-cheat ranked improvements and new cars The post Everything New in Rocket League Season 25 appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1797376343.1445508,
-   "msg": 1799
-  },
-  "2b4822180e17": {
-   "url": "https://www.gamesradar.com/games/jrpg/jrpg-dev-falcom-cracks-down-on-unofficial-translations-telling-fans-to-quit-it-with-the-unauthorized-distribution-of-copyrighted-materials/",
-   "source": "GamesRadar",
-   "title": "JRPG dev Falcom cracks down on \"unofficial translations\"",
-   "summary": "\"Nihon Falcom has not granted permission for these activities\"",
-   "content": "null Developer Nihon Falcom's dedication to building old-school JRPGs with continuing plotlines that have run for decades has earned it a dedicated niche of fans that's getting bigger with each release. The English-speaking fandom has taken it upon itself to translate the materials that Falcom itself refuses to, but it seems the publisher itself isn't too happy about that fact. Falcom recently posted an \"important notice regarding the unauthorized distribution of copyrighted materials\" on social media . \"It has come to our attention that certain websites are reproducing and distributing copyrighted publications associated with Nihon Falcom without authorization, including scanned materials and unofficial translations.\" While some fans have feared that this means a crackdown on fan translations of games, it seems more likely directed toward collections of Falcom books, interviews, and similar materials. A few months ago, a website called TowaDB launched, describing itself as an \"unofficial repository dedicated to archiving and preserving the history of Nihon Falcom.\" On Twitter, TowaDB has retweeted Falcom's message with an image from Jujutsu Kaisen noting, simply, \"I had fun.\" The people running TowaDB haven't said anything more than that, but the website itself is no longer accessible. https://t.co/GyNIhGOKPq December 15, 2026 \"Nihon Falcom has not granted permission for these activities,\" the publisher continues, \"which may infringe upon the intellectual property rights of Nihon Falcom and the respective rights holders. We urge all website operators currently hosting or distributing unauthorized reproductions, scans, or translations of these publications to promptly remove such content and refrain from further unauthorized publication or distribution.\" Falcom is, of course, perfectly within its legal rights to ask fans not to distribute its materials online – but man, this kind of thing is such a killer for community goodwill. You've got a fandom so dedicated to your products that they're willing to spend their hours translating and cataloging your history for free, and all that work disappears in an instant. It's a bummer. \"We ask our community to respect the intellectual property rights of the creators and rights holders who make these works possible,\" the company concludes. \"Thank you for your understanding and cooperation.\" These are the best JRPGs you can play today",
-   "image": "https://cdn.mos.cms.futurecdn.net/VitZ6TXG8yQR57bcTdSAKA-1920-80.jpg",
-   "ts": 1797380889.8845608,
-   "msg": 1800
-  },
   "625ec8f2bd47": {
    "url": "https://www.pcgamer.com/software/platforms/steam-replay-returns-to-shame-us-with-the-number-of-hours-we-spent-in-idle-and-incremental-games/",
    "source": "PC Gamer",
@@ -11760,7 +11765,27 @@
    "image": "https://assetsio.gnwcdn.com/chadley-ff7.jpg?width=690&quality=85&format=jpg&auto=webp",
    "ts": 1798060507.8816342,
    "msg": 2150
+  },
+  "d5119400e457": {
+   "url": "https://www.polygon.com/fortnite-lord-of-the-rings-lotr-release-date-leak/",
+   "source": "Polygon",
+   "title": "The Lord of the Rings Officially Heads to Fortnite in New Year's Event",
+   "summary": "Leakers have dug into Fortnite game files and uncovered that the Lord of the Rings collab will begin with the New Year’s countdown.",
+   "content": "Epic Games is on its winter break, which means there will be no more Fortnite updates until 2027. But the developers have added plenty of content to Fortnite to keep players busy until their return. As a result, the last set of leaks, which were uncovered with the release of the Fortnite Winterfest update , was particularly juicy. Among the leaks was a collaboration with The Lord of the Rings .",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/22149022/two_towers_4k_eye_of_sauron.jpg",
+   "ts": 1798062824.290931,
+   "msg": 2151
+  },
+  "2209b4259304": {
+   "url": "https://www.gamesradar.com/games/action/how-is-capcom-releasing-so-many-hit-games-pragmata-producer-says-one-secret-weapon-is-one-of-the-most-underrated-parts-of-game-dev/",
+   "source": "GamesRadar",
+   "title": "How is Capcom releasing so many hit games? Pragmata producer shares one secret weapon",
+   "summary": "Pragmata developer provides insight into Capcom's production process",
+   "content": "null When Pragmata was first play-tested, Capcom's own quality assurance department returned feedback so harsh that producer Naoto Oyama tells GamesRadar+, \"They're like, 'Give back the development time you used.'\" This response helped shape the game into what it is today – a fabulous and compact action game with a puzzle-lite twist – and Oyama believes this type of workflow is a core part of Capcom's recent, generational release lineup. \"Capcom has been trying extremely hard and putting as much effort as they can into everything,\" Oyama says. \"It's difficult to even release this many games in the amount of time that Capcom has done it. Just as a normal endeavor, it's a difficult thing to do. On top of that, to get good reactions and seeing those games resonate with audiences is even harder to do. I think that is the result of Capcom's efforts they've been putting in all this time.\" This year alone, Capcom put out Pragmata, Resident Evil Requiem, Onimusha: Way of the Sword, and Monster Hunter Stories 3. There are multiple GOTY contenders between these. Our list of the best games of 2026 is stuffed with Capcom releases, with two in the top 10 alone. And that's just this year. Every year has been a new high for Capcom for a while now, often critically and consistently commercially. Oyama, who also worked on the Dark Arisen expansion to Dragon's Dogma 2 (another stellar release, but not a whole new game), examines the factors that contributed to Pragmata's success. (Image credit: Capcom) \"The biggest thing during development that led to our success, as far as I believe, really is the amount of times we held pre-release test play sessions,\" he recalls. \"We did quite a bit even before we had the hacking and shooting system that you see in the final game. We had a lot of sessions even after they had that hacking and shooting system in the game, and they constantly brought in people who were playing the game for the first time to really fine-tune the balance of the game. I think the amount of times we repeated that test play was a huge factor during development that set us up for success.\" Capcom's QA process and, especially, its internal QA team are a \"large contributor\" to the company's success, Oyama reckons. He also offers a look into how that team, which will put a build of a game through its paces in search of weak points, dissects games. \"They do give feedback very in line with the kind of feedback that you would get from an actual player playing the game for the first time,\" he says. \"Actually, they have a system where the QA department will look at the game in sections. If you're looking at stage one, stage two, they will basically rate each section of the game on a scale and then use that to give a game an overall score as far as quality goes. I've found it's very close to how players really do experience the games when they're released. I think having that resource internally at the company, having that be a part of their development system, is really a huge factor enabling Capcom to do what it's been able to do.\" Just this month, Pragmata passed 3 million copies sold – an incredible result in general, and especially for a new IP that spent a while in development purgatory. That brutal feedback didn't go to waste. Capcom wanted \"another core pillar\" for its gaming franchises, and it's found one in Onimusha: Way of the Sword – \"Having more regular releases would be fantastic\"",
+   "image": "https://cdn.mos.cms.futurecdn.net/JChzaEzwGCxm3r7j8bbxrk-1920-80.jpg",
+   "ts": 1798062825.8993983,
+   "msg": 2152
   }
  },
- "updated_at": "2026-12-23T21:19:03Z"
+ "updated_at": "2026-12-23T21:57:41Z"
 }
