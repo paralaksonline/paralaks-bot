@@ -1,22 +1,6 @@
 {
  "telegram_offset": 990434175,
  "seen": {
-  "23fe49312dae": 1796851024.0043206,
-  "b7584b7d1f69": 1796851025.6458588,
-  "b4a7729711ac": 1796851025.6459303,
-  "2c28efda72ef": 1796851027.2692487,
-  "7ed4497bbe80": 1796851027.2693691,
-  "4e56d4010854": 1796851027.2693746,
-  "907a4a693514": 1796851027.269379,
-  "f6e20388b01d": 1796851028.878126,
-  "1ea9570b0865": 1796851062.0967634,
-  "8e5f5615ec4e": 1796851062.0967987,
-  "fb2b3cc1595f": 1796851062.096805,
-  "bc145e2aa474": 1796851062.0968103,
-  "d38d41f9d860": 1796851063.780948,
-  "e696339144d4": 1796851063.7810283,
-  "8f162fa796a4": 1796851063.7810369,
-  "89f14b227023": 1796851065.5263374,
   "4ba47e440428": 1796855397.9844072,
   "6256f251f170": 1796855397.9844072,
   "2f5822967019": 1796855545.4733534,
@@ -2133,63 +2117,15 @@
   "82c20aa99691": 1798057885.1093838,
   "40ac2f7558ab": 1798057885.1094127,
   "d53a59a847a9": 1798057886.6632254,
-  "2e949a705b43": 1798057886.6633267
+  "2e949a705b43": 1798057886.6633267,
+  "3314fd82515b": 1798060487.9884353,
+  "14bba455c2b1": 1798060502.7018347,
+  "c094b4222fec": 1798060504.286548,
+  "d6837726f03e": 1798060505.8524787,
+  "4772a2367af6": 1798060505.8525977,
+  "371789cd5047": 1798060507.4218788
  },
  "sent": [
-  {
-   "id": "23fe49312dae",
-   "ts": 1796851024.445761,
-   "source": "IGN",
-   "title": "Call of Juarez: Gunslinger Is Free to Keep on Steam",
-   "game": "Call of Juarez: Gunslinger",
-   "event": "call of juarez gunslinger free on steam",
-   "msg": 1332
-  },
-  {
-   "id": "b4a7729711ac",
-   "ts": 1796851026.0691442,
-   "source": "GamesRadar",
-   "title": "GTA 6 Online reportedly at least 6 months away",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 online delayed to summer 2027",
-   "msg": 1333
-  },
-  {
-   "id": "907a4a693514",
-   "ts": 1796851027.678021,
-   "source": "PC Gamer",
-   "title": "Heck yeah, another word nerd game about deduction and translation has me hooked",
-   "game": "The Archives of Trevosa",
-   "event": "the archives of trevosa word deduction game feature",
-   "msg": 1334
-  },
-  {
-   "id": "f6e20388b01d",
-   "ts": 1796851033.3298583,
-   "source": "Insider Gaming",
-   "title": "‘GTA 6 Lucia’ Nude Searches Drove GTA Up 8,600% on PornHub This Year",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 lucia pornhub search statistics",
-   "msg": 1335
-  },
-  {
-   "id": "bc145e2aa474",
-   "ts": 1796851062.5808504,
-   "source": "Polygon",
-   "title": "3 Reasons Final Fantasy 17 Won't Show Up at The Game Awards 2026",
-   "game": "Final Fantasy XVII",
-   "event": "final fantasy 17 game awards rumors",
-   "msg": 1336
-  },
-  {
-   "id": "8f162fa796a4",
-   "ts": 1796851064.326224,
-   "source": "Insider Gaming",
-   "title": "Tencent to Invest Nearly $500M More in Ubisoft’s Vantage Studios",
-   "game": "",
-   "event": "tencent invests 500m in ubisoft vantage",
-   "msg": 1337
-  },
   {
    "id": "2f5822967019",
    "ts": 1796855546.0985436,
@@ -8786,49 +8722,45 @@
    "game": "Grand Theft Auto VI",
    "event": "game developers praise gta 6 npcs",
    "msg": 2146
+  },
+  {
+   "id": "14bba455c2b1",
+   "ts": 1798060503.0864017,
+   "source": "IGN",
+   "title": "Can Final Fantasy 7 Revelation Do the Great Original Story Justice?",
+   "game": "Final Fantasy VII Revelation",
+   "event": "final fantasy 7 revelation story expectations",
+   "msg": 2147
+  },
+  {
+   "id": "c094b4222fec",
+   "ts": 1798060504.652339,
+   "source": "IGN",
+   "title": "Jurassic Park: Survival Update: Saber CEO on Why It's Taken So Long and Why It 'Has to Blow People Away'",
+   "game": "Jurassic Park: Survival",
+   "event": "jurassic park survival development update saber interactive",
+   "msg": 2148
+  },
+  {
+   "id": "4772a2367af6",
+   "ts": 1798060506.221735,
+   "source": "IGN",
+   "title": "No, You Probably Won’t Get to Play as Chris Redfield in Resident Evil Requiem’s Echoes of Spencer DLC",
+   "game": "Resident Evil Requiem",
+   "event": "resident evil requiem echoes of spencer dlc main character",
+   "msg": 2149
+  },
+  {
+   "id": "371789cd5047",
+   "ts": 1798060507.88163,
+   "source": "Eurogamer",
+   "title": "After suffering through two RPGs worth of Chadley, Final Fantasy 7 Revelation is finally letting players choose \"how frequently they receive guidance\"",
+   "game": "Final Fantasy VII Revelation",
+   "event": "final fantasy 7 revelation chadley guidance frequency setting",
+   "msg": 2150
   }
  ],
  "pending": {
-  "7540c9e92beb": {
-   "url": "https://www.polygon.com/professor-layton-and-the-new-world-of-steam-review/",
-   "source": "Polygon",
-   "title": "Professor Layton and the New World of Steam Review: A Baffling, Illogical Mess",
-   "summary": "Professor Layton and the New World of Steam delivers reliably fun puzzles, but its confounding story is hard to ignore.",
-   "content": "Like a lot of the series’ trick questions, Layton’s latest journey, this time to a steam-powered city populated by humans and robot helpers alike, looks pretty straightforward at first glance. It’s another point-and-click mystery game that will have you solving micro puzzles while investigating a larger mystery. The aesthetic is warm, the music is whimsical, and the riddles are occasionally clever enough to warrant a genuine aha. Elementary, right? But unravel its story, one custom-made for an era of tech apologia, and you’ll find a faulty logic puzzle that falls apart under even the slightest bit of scrutiny.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/professor-layton-and-the-new-world-of-steam.webp",
-   "ts": 1797371973.236394,
-   "msg": 1795
-  },
-  "42772a959330": {
-   "url": "https://www.ign.com/articles/path-of-exile-2-players-are-realizing-theyll-have-to-play-a-long-campaign-over-and-over",
-   "source": "IGN",
-   "title": "Path of Exile 2 Players Are Realizing They'll Have to Play a Long Campaign Over and Over",
-   "summary": "After two years of early access, Path of Exile 2 is fully out, with a completed 6-act campaign. And while plenty of players will likely be satisfied after going through the story once, this is the kind of game that people will be coming back to experience seasonally.",
-   "content": "After two years of early access, Path of Exile 2 is fully out, with a completed 6-act campaign. And while plenty of players will likely be satisfied after going through the story once, this is the kind of game that people will be coming back to experience seasonally. Everyone will go through the game at their own pace, but the Path of Exile 2 campaign was long , even when it was incomplete and in early access. Now, there are two extra acts that finish up the story. The good part is that they seem great; I'm about 25 hours into the Conquerors of Wraeclast league, and I'm at the beginning of act 5, having read most of the dialogue and done all of the objectives on every map so far. When all is said and done, it'll likely have been around 40 hours before I hit endgame and start farming maps. For most RPGs, a long campaign would be a good thing, especially one as good as Path of Exile 2's. Tthe problem is that, due to the nature of the game, some players are starting to get wary of what subsequent playthroughs are going to be like. Unlike Diablo 4, where you finish the campaign once and then skip it on all of your future seasonal characters, Path of Exile 2 makes you replay the campaign every time you start a new character. And, for some players who have been playing and replaying the first half of the game since December 2024, that fatigue is already starting to set in. It's still early in the season, but even before the first week has wrapped, there are already multiple threads popping up on the Path of Exile 2 subreddit, with thousands of comments and upvotes from people dreading the idea of going back through a 40 hour story campaign every four months or so. I spotted the first of these a couple of days ago, when user Agile_Path8085 posted a thread called \"the campaign is exhaustingly long\". In that post, they praise some of the new boss fights, before questioning why the campaign has to be so lengthy. They say, \"Every league starts the same way: I'm excited, eager to jump in, and hungry for new content. But by the time I finish all the acts, I'm already burned out and have little to no motivation left to engage with the endgame loop.\" There are plenty of peole who agree with Agile_Path8085's sentiment. The top comment from user External_Fee6492 says, \"Yeah, in a vacuum it's fine, but in the context of replaying it every 4 months, it is ridiculous.\" That was immediately followed up by user AFromageATrois, who added, \"Or multiple times a league if you wanna try more builds out. So discouraging for that.\" God damn start by u/No_Guarantee1399 in PathOfExile2 Grinding Gear Games' approach to the campaign is nothing new, though. Even in the original Path of Exile, you had to play through the campaign whenever you started a new character, no matter how many times you'd done it. Longtime players are able to eventually get the campaign down to a science and run through it in just a few hours, but the longer campaign in Path of Exile 2 might draw that process out a bit. There are some players who have some ideas for how to streamline the campaign for repeated playthroughs, though. In another thread, again with more than 2,000 upvotes and nearly that many comments, the top comment from user Alientongue suggests shrinking the maps down a bit , saying, \"All they need to do is fix the maps. They have this stupid weird obsession with \"large maps\" cut the dead ends out and shorten the maps then the campaign wont feel like such a drag.\" Grinding Gear Games has already shrunk some of the maps down in the process of Path of Exile 2's time in early access, but there are still some absolutely massive maps, especially in the third act of the game, where you're running through the jungle. I doubt that the developer is going to implement a campaign skip any time soon – it certainly hasn't in the original Path of Exile – but there is definitely some room to trim some of the campaign maps so there's less empty space. At the end of the day, though, mos",
-   "image": "https://assets-prd.ignimgs.com/2026/08/25/path-of-exile-2-1-0-release-date-1787687331803.png",
-   "ts": 1797376338.4117444,
-   "msg": 1796
-  },
-  "16fd55ca8c36": {
-   "url": "https://www.ign.com/articles/an-ai-mod-fixed-oblivion-remastereds-pc-performance-why-didnt-bethesda",
-   "source": "IGN",
-   "title": "An AI Mod Fixed Oblivion Remastered's PC Performance. Why Didn't Bethesda?",
-   "summary": "Back in October, a fan used Claude to create a performance patch for The Elder Scrolls IV: Oblivion Remastered, after developers Bethesda Game Studios and Virtuos left it without updates. Now the experts over at Digital Foundry have put it to the test, and it works surprisingly well.",
-   "content": "Back in October, a fan used Claude to create a performance patch for The Elder Scrolls IV: Oblivion Remastered , after developers Bethesda Game Studios and Virtuos left it without updates. Now the experts over at Digital Foundry have put it to the test, and it works surprisingly well. Digital Foundry got their hands on the mod, created by LTSharpe using Claude, and tested it running in three different parts of the city, both with hardware-based ray tracing and software-based ray tracing using the game's Lumen implementation. The mod improved frame rates by as much as 25% when using Lumen. But what's more impressive than a higher average frame rate is how much the mod reduces the stuttering and uneven frame delivery that the base game is unfortuntately known for. In the comparison shots that Digital Foundry shared, the unmodded version of Oblivion Remastered is absolutely riddled with frame time dips. However, while there is still some variation in the modded version's framerate, it doesn't have the radical peaks and valleys of the original game. Even in a world where the modded version of the game had a lower frame rate, the improved stability would make the game feel smoother. Combine the improved stability with the up to 35% better average performance, though, and the Oblivion remake immediately becomes a much more playable game. It's great that a fan was able to spend some of his Claude tokens to make Oblivion Remastered better, but it really does raise the question of why Bethesda didn't bother doing that itself. The game still hasn't had an official update since July 2025, and it's unlikely that some patch is lurking around the corner for the game. Bethesda's games have always leaned on the community for mods to fix problems, but the radio silence on Oblivion Remastered has been deafening. This is legit embarrassing for Bethesda. Four months ago, this was the answer they shared with me on potentially fixing Oblivion Remastered. That was 15 months after launch. We are now at month 19 and a fan just did it for free. https://t.co/0pNgmG9jfh — MrMattyPlays (@G27Status) December 15, 2026 Over on Twitter, MrMattyPlays posted a screenshot of an email he got from Bethesda PR asking about potential fixes for Oblivion Remastered's performance. He was simply told there's \"nothing we can talk about right now, but the team working on remasters is focused on the Switch 2 launch, which has optimizations we hope to bring back to console/PC.\" He shared that screenshot, along with a caption saying, \"This is legit embarrassing for Bethesda. Four months ago, this was the answer they shared with me on potentially fixing Oblivion Remastered. That was 15 months after launch. We are now at month 19 and a fan just did it for free.\" In his replies, there are plenty of fans talking about how this behavior is expected from Bethesda these days. User ALegendaryDrops added, \"This is a studio that has conditioned both itself and it's audience to expect to have someone else fix their games. 'Does it run? Ship it. the modders will fix it.'\" Another user, JahidStayHumble, posted, \"This company makes it really hard to not to be jaded by them atp, and that sucks to say because this company got me into RPGs.\" The lack of updates is especially brutal because of how well the remaster was received at launch. When IGN reviewed Oblivion Remastered, we gave it an 8, with reviewer Travis Northup saying, \"The Elder Scrolls IV: Oblivion Remastered is a fantastic modernization of an iconic open-world RPG, even if it maintains some of the jank and rough edges of the original.\" It's not clear when or if The Elder Scrolls IV: Oblivion Remastered will get another official performance update from Bethesda Game Studios or Virtuos, but I've reached out to Bethesda for comment, and I'll update this story if I hear back. Regardless, just like with so many other Bethesda games, at least the community has it covered – even if AI helped make it happen.",
-   "image": "https://assets-prd.ignimgs.com/2025/04/25/oblivion-remastered-op-ed-blogroll-1745589159142.jpg",
-   "ts": 1797376339.9445555,
-   "msg": 1797
-  },
-  "06c5db463042": {
-   "url": "https://www.gamesradar.com/games/analyst-predicts-microsoft-will-kick-off-plans-to-spin-off-xbox-in-2027/",
-   "source": "GamesRadar",
-   "title": "Analyst predicts Microsoft will \"kick off plans to spin off Xbox\" in 2027",
-   "summary": "\"The groundwork for that is already happening\"",
-   "content": "null Amid Xbox's ongoing \"reset,\" which has already resulted in thousands of layoffs and numerous game cancelations and studio closures, it's hard to say exactly what's next for the company under Microsoft's stewardship. One analyst, however, predicts it won't be a Microsoft subsidiary for too much longer. New CEO Asha Sharma has outlined vague plans for the future of Xbox at various points in her young tenure, having previously admitted to \"not being in a healthy spot\" and stressing the company \"will not survive\" without \"enduring new IP.\" She has also said clearly and unequivocally that \"Xbox is not for sale\" despite rumors to the contrary, but that hasn't softened speculation that Microsoft could be looking at options to spin off Xbox into a standalone entity. The latest speculation comes from Alinea Analytics' Rhys Elliott, who is bold enough to slap a timeframe on his prediction: \"2027 prediction #1: Microsoft will kick off plans to spin off Xbox,\" says Elliott in a tweet. \"I think 2027 is the year Microsoft stops pretending Xbox is a console business and starts treating it as what it already is: a publisher. And a damn good one at that. \"The Spencer era is over, and Sarah Bond – long considered the heir apparent – is gone, as well. Enter Asha Sharma, of Meta and Instacart fame and with an incredible track record of success.\" Elliott disagrees with comments made by Xbox co-founder Seamus Blackley earlier this year that Xbox will be \"sunsetted\" under Sharma's leadership , and that her appointment is that of a \"palliative care\" physician, but he does see serious issues in the current business model. \"The deeper issue for Xbox is that its parent company is a tech giant, and a hits-driven entertainment business really isn’t compatible with that,\" says Elliott, who adds that Xbox's problems are compounded by a CEO who he says is \"chasing margins above all else,\" and who sees monthly active users (MAUs) \"as a North Star.\" 2027 prediction #1: Microsoft will kick off plans to spin off Xbox. I think 2027 is the year Microsoft stops pretending Xbox is a console business and starts treating it as what it already is: a publisher. And a damn good one at that.The Spencer era is over, and Sarah Bond – long considered the heir apparent – is gone, as well. Enter Asha Sharma, of Meta and Instacart fame and with an incredible track record of success.Xbox co-founder Seamus Blackley made headlines this year for calling Sharma's hiring a \"palliative care doctor\". Oof – hot take, that. Butit's not one I fully agree with. The deeper issue for Xbox is that its parent company is a tech giant, and a hits-driven entertainment business really isn't compatible with that – amplified by the fact that the new CEO is chasing margins above all else, with MAUs as a North Star.The thing is, though, Xbox is already behaving like a multiplatform publisher that keeps its biggest earners on competing storefronts (Steam) and hardware walled gardens (PlayStation and Switch), keeping the lower-stakes titles exclusive. Just look at the upcoming Spyro game, for example.It's clear to me that Xbox is moving towards its PC-based and publisher future, but it's also using PR to shepherd current Xbox console diehards over to PC and hoping they won't notice (most haven't, if X is anything to go by).A standalone Xbox, overseeing Activision, Bethesda and some of the most valuable IP in the business, would be free from margins-matching Azure or the everywhereness of Windows. Separate from the financial stuff, I quite like the sound of a scrappier, game-first Xbox, like the one of old. I reckon the most logical long-term move is to spin off Xbox. The groundwork for that is already happening, but it's not how Xbox communicates to its core console fandomXbox has already done a massive restructure, firing 1,600 this year, with more coming later. It also divested from studios with low ROI, trimming marketing and vendor budgets, and trimming management layers. Of course, all this co",
-   "image": "https://cdn.mos.cms.futurecdn.net/mm3HQX5Sh5mqbuZTgfGBsn-1920-80.jpg",
-   "ts": 1797376341.4875984,
-   "msg": 1798
-  },
   "590e5e4ed7ed": {
    "url": "https://insider-gaming.com/rocket-league-season-25-everything-new/",
    "source": "Insider Gaming",
@@ -11788,7 +11720,47 @@
    "image": "https://cdn.mos.cms.futurecdn.net/6QMGra5w44sXABQSE4nZoA-1920-80.jpg",
    "ts": 1798057885.4631035,
    "msg": 2146
+  },
+  "14bba455c2b1": {
+   "url": "https://www.ign.com/articles/can-final-fantasy-7-revelation-do-the-great-original-story-justice",
+   "source": "IGN",
+   "title": "Can Final Fantasy 7 Revelation Do the Great Original Story Justice?",
+   "summary": "Expectations are high for part three of the Final Fantasy 7 remake trilogy, and whether or not Revelation can pull it off in the end is something we can't wait for in 2027.",
+   "content": "\"Seven seconds 'til the end,\" Sephiroth says to Cloud at the end of Final Fantasy 7 Remake, emphasizing the impending doom of Meteor raining down on their world and a glimpse into its future if fate is not to be defied. It's almost time to face that fate as Final Fantasy 7 Revelation, the conclusion to the remake trilogy, feels as imminent as Sephiroth's words. It's been a long journey, especially for those of us who grew up with the original FF7 – even seven years after this remake saga started, (and having played a chunk of Revelation for a preview) I still find it hard to believe it's real. What I've come to realize in that time, however, is that this has been much more of a reimagining of the RPG classic. Yes, the foundation of that story remains the same, but while the end of Remake hinted at this being a different story, Rebirth (part two) made it abundantly clear that this is not the same old FF7. OGs such as Yoshinori Kitase and Tetsuya Nomura have been involved, of course, but director Naoki Hamaguchi and his team have very much been in the driver's seat, making something recognizable yet completely different from what we experienced in 1997. It's those creative liberties to subvert our expectations for what we thought FF7's remake saga would be that make this final chapter so enticing. The end of Rebirth left us with more questions than answers, which I wasn't too thrilled about , and that places a lot more weight on Revelation to make good on the ambiguity we were left with. Regardless of whether or not you have faith in Revelation to follow through, there's no denying it's one of the biggest stories in games heading into 2027. Why You Should Be Excited for FF7 Revelation Aside from the expectations weighing on it, FF7 Revelation builds on what I've called the best action RPG combat system . It's still that mix of real-time action and the ATB system, where each party member builds up meter in combat to then use their more impactful abilities. Sifting through the ATB menu as time slows lets you make tactical decisions to ensure everyone synergizes and works in concert, which has been the case since 2020's Remake. However, Rebirth took that a step further by expanding the movesets for Cloud, Tifa, Barret, and Aerith while bringing Red XIII and Cait Sith to the mix, and having Yuffie in a full party. Everyone has a distinct playstyle which adds so much variety – factor in the Materia system to customize spellcasting and Folios that act as skill trees and it was a lot to juggle, but well worth it throughout the 80-ish-hour journey. Entering Revelation, I keep thinking about what Square Enix could possibly add without making combat overwhelming. After all, I did think Rebirth was teetering on doing a little too much . Having played a preview demo of Revelation , I was grinning ear-to-ear in battle. One, because it felt good to be back, deciphering enemy behaviors and weaknesses as I orchestrated my party to melt stagger meters and lay on heavy damage. But two, because both Cid and Vincent are so damn fun to use. Cid is relentless with a lightning fast Dragoon Jump and a timing-based combo system, and I can't wait to dig deeper into his moveset. Vincent is another ranged character, but he's my stylish edgelord who can transform into an unstoppable melee force as the Galian Beast. There are, of course, nuances to consider like the new FITS system – it's sort of a Job system where party members can have an extra set of abilities to complement a certain playstyle. Warrior for offensive capabilities, Knight for being a defensive tank, Black Mage to focus on spellcasting, and Summoner for a pet-based class with tiny versions of FF7's Summons. Yes, that is a lot to handle, but these new mechanics felt complementary to the existing combat system rather than extra layers you need to juggle. It almost feels like an embarrassment of riches because I really enjoy how each party member plays. My demo dropped me into Chapter 4 where C",
+   "image": "https://assets-prd.ignimgs.com/2026/12/22/lookback-lookforward-finalfantasy7-revelation-blogroll-1797980457862.jpg",
+   "ts": 1798060503.0864086,
+   "msg": 2147
+  },
+  "c094b4222fec": {
+   "url": "https://www.ign.com/articles/jurassic-park-survival-update-saber-ceo-on-why-its-taken-so-long-and-why-it-has-to-blow-people-away",
+   "source": "IGN",
+   "title": "Jurassic Park: Survival Update: Saber CEO on Why It's Taken So Long and Why It 'Has to Blow People Away'",
+   "summary": "Jurassic Park: Survival was announced three years ago at The Game Awards, and we've hardly had any updates since (save for an internal Q&A released six months later in June 2024). There have been no in-game screenshots, no gameplay trailers, and no one outside of developer and publisher Saber Interactive has seen the game running. But now, Saber CEO Matt Karch has provided a progress update on the eagerly anticipated project that's set the day after the events of the original 1993 movie.",
+   "content": "Jurassic Park: Survival was announced three years ago at The Game Awards, and we've hardly had any updates since (save for an internal Q&A released six months later in June 2024). There have been no in-game screenshots, no gameplay trailers, and no one outside of developer and publisher Saber Interactive has seen the game running. But now, Saber CEO Matt Karch has provided a progress update on the eagerly anticipated project that's set the day after the events of the original 1993 movie. “It’s a bespoke experience,\" Karch told Game File . \"It’s an experience that is going to be highly, highly, highly crafted, and it’s one that has to blow people away. And there was a real sense of nervousness internally about making sure that whatever we did had a zero chance—or a low chance—of disappointing anybody. “And so, it’s taken a long time for us to get to a place where we feel really, really good about where we’re going. A lot of prototyping, a lot of experimentation. We know we’ll nail the visuals, and we already are. But in terms of the rest of it, it’s been a lot of collaboration with Amblin [Entertainment] to make sure the story is exactly what they want and what we’re all happy with. We secured some really good actors, some of which we will announce soon. “So I feel really really good about it, and I was always confident in the team’s ability to deliver. I was getting a little frustrated with the speed and the cost to get there, but sometimes… you know this is business: No pain, no gain right? We’re not five years off anymore.” Jurassic Park: Survival sounds like a Jurassic Park version of Alien: Isolation in that it's a first-person action-adventure that doesn't involve combat. According to the original press release, \"players will venture through a fully realized Isla Nublar filled with reactive wildlife, dinosaurs, and other surprising threats\" and be challenged to \"outsmart, escape, and interact with the film’s iconic dinosaurs. They’ll use their ingenuity through distraction and stealth to navigate intense and unforgettable encounters in a journey to outlast some of the deadliest creatures to ever walk the Earth.\" We'll be playing as InGen scientist Dr. Maya Joshi, who was unable to evacuate during the storm. Hopefully she enjoys a better fate than Dennis Nedry, who also failed to get off the island.",
+   "image": "https://assets-prd.ignimgs.com/2025/08/13/jurassicthumb-1755118696437.png",
+   "ts": 1798060504.6523433,
+   "msg": 2148
+  },
+  "4772a2367af6": {
+   "url": "https://www.ign.com/articles/no-you-probably-wont-get-to-play-as-chris-redfield-in-resident-evil-requiems-echoes-of-spencer-dlc",
+   "source": "IGN",
+   "title": "No, You Probably Won’t Get to Play as Chris Redfield in Resident Evil Requiem’s Echoes of Spencer DLC",
+   "summary": "Speaking with Karim Chaoui, senior brand marketing manager at Capcom, producer Masato Kumazawa explained why the team chose to introduce a new character in Canine as opposed to sticking with a tried-and-true fan-favorite like Chris or Leon.",
+   "content": "Resident Evil Requiem’s highly-anticipated story DLC, Echoes of Spencer, was finally revealed at the 2026 Game Awards, much to fans’ delight. Even more exciting was a cameo from Chris Redfield, who didn’t appear in the latest game but was mentioned at the end. Additional details about the DLC were released on the official Resident Evil website shortly after the announcement trailer went live, introducing its central protagonist, Canine, a member of Chris’s Hound Wolf Squad. Speaking with Karim Chaoui, senior brand marketing manager at Capcom, producer Masato Kumazawa explained why the team chose to introduce a new character in Canine as opposed to sticking with a tried-and-true fan-favorite like Chris or Leon. In his answer, Kumazawa explained that the dev team had actually wanted to do more with the Hound Wolf Squad ever since they first showed up at the end of Resident Evil Village . Given Spencer’s important role in Requiem, they felt that this would be a good way to achieve that goal while also linking the events of Village to what happens in Requiem. “Initially, we considered a story that would feature all the members of the Hound Wolf Squad,” he said in a December 22 PlayStation Blog post . “However, we felt that focusing on a single squad member and exploring their personality and emotions in extreme circumstances would allow us to deliver a more compelling survival horror experience. That led us to choose Canine as the protagonist. “While Canine is a highly capable special forces operative, unlike battle-hardened veterans such as Chris and Leon, he is still a relatively young member of the squad with room to grow. We felt that the combination of his special forces training when confronted with unknown threats made him the perfect protagonist for this survival horror experience. “We’re incredibly fortunate that the series has so many characters beloved by fans. This time, however, we wanted to take on the challenge of creating a story and survival horror experience that could only be told through the perspective of a character who hasn’t been explored in depth before. We hope that, through this story, Canine will become another character that fans grow to love.” Kumazawa confirmed that Echoes of Spencer takes place directly after the events of Resident Evil Village, and will act as a bridge between the two games — but he clarified that players won’t need to have experienced either one to get enjoyment out of this upcoming DLC, though they will have a greater appreciation for it if they have played them. “The Hound Wolf Squad heads to Raccoon City, now operating separately from Chris, to track down Spencer. This serves as the starting point of the story,” he added. “Rather than following what happens to Chris afterward, this story focuses on a previously untold mission undertaken by the Hound Wolf Squad. “Spencer is also an important figure in the main story of Resident Evil Requiem. Why are they suddenly pursuing someone who was supposed to be dead? That very question is what drives Canine forward and serves as a central mystery that draws players into the story. What will Canine discover as he follows Spencer’s trail, and how will those discoveries connect to the events of Requiem? We hope players will experience the answers for themselves.” He also shed some light on what players can expect from the gameplay, saying that it will make full use of Canine's combat skills as a member of the Hound Wolf Squad. In his answer, he also made a statement that all but confirms Canine will be the only playable protagonist in the DLC, effectively shutting down any hopes of playing Chris. \"In the main story of Resident Evil Requiem, we sought to create a survival horror experience that takes players on an emotional roller coaster through two contrasting protagonists, Grace and Leon. This time, through a single protagonist, Canine, we’ve created an experience that allows players to enjoy both the tension unique to horror and the exci",
+   "image": "https://assets-prd.ignimgs.com/2026/12/23/echoes-of-spencer-dlc-canine-poster-1798057906706.jpg",
+   "ts": 1798060506.221758,
+   "msg": 2149
+  },
+  "371789cd5047": {
+   "url": "https://www.eurogamer.net/final-fantasy-7-revelation-chadley-how-frequently-they-receive-guidance",
+   "source": "Eurogamer",
+   "title": "After suffering through two RPGs worth of Chadley, Final Fantasy 7 Revelation is finally letting players choose \"how frequently they receive guidance\"",
+   "summary": "To make amends for anyone who had to suffer through two long games worth of Chadley - the Final Fantasy 7 Remake trilogy's android intern, who absolutely sucks - Final Fantasy 7 Revelation is finally letting folks choose how often they're interrupted by its AI NPCs. Read more",
+   "content": "",
+   "image": "https://assetsio.gnwcdn.com/chadley-ff7.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "ts": 1798060507.8816342,
+   "msg": 2150
   }
  },
- "updated_at": "2026-12-23T20:35:20Z"
+ "updated_at": "2026-12-23T21:19:03Z"
 }
