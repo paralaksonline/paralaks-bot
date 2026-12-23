@@ -1,30 +1,6 @@
 {
  "telegram_offset": 990434175,
  "seen": {
-  "8c7602b4537d": 1796827983.7597,
-  "5c0666c9e8e3": 1796827983.7597,
-  "28eb44411edf": 1796827983.7597,
-  "816832ca7929": 1796827983.7597,
-  "c9503fe03269": 1796827983.7597,
-  "57eabd58ad2b": 1796827983.7597,
-  "511c78852c4c": 1796827983.7597,
-  "8ddee713a4a3": 1796827983.7597,
-  "1e28a3defc47": 1796828005.080739,
-  "373bc8435200": 1796828005.0807695,
-  "b78eaf0329b0": 1796828005.0807762,
-  "45512f0a151c": 1796828005.080781,
-  "40c7bf008cea": 1796828006.9089139,
-  "26d68198bf4b": 1796828008.7440338,
-  "cb433346ee66": 1796828008.744096,
-  "848ded0b43e6": 1796828010.4136705,
-  "6c984ed51be3": 1796828213.8117812,
-  "e0f348c22aa2": 1796828215.680126,
-  "dfa85e68aa2b": 1796828217.515004,
-  "2e37d02d36ac": 1796828219.266976,
-  "dd2718322520": 1796828220.942704,
-  "d9c2e87a15a4": 1796828222.6546474,
-  "eb2113661770": 1796828222.6547074,
-  "cd14eb355750": 1796828222.6547134,
   "e13e2f4ab4f1": 1796833974.7910256,
   "9dd284a9cda8": 1796833974.7910256,
   "076969a343f8": 1796833974.7910256,
@@ -2218,81 +2194,17 @@
   "8042bea9292e": 1798036120.0871732,
   "0bbd77ea4458": 1798036121.7090137,
   "3c0453009247": 1798036121.709101,
-  "8aa1e3f34a58": 1798036121.7091167
+  "8aa1e3f34a58": 1798036121.7091167,
+  "8e845c75b52e": 1798039019.649693,
+  "29509416d766": 1798039019.649693,
+  "ec29578b01c9": 1798039019.649693,
+  "ce3f414f2f9d": 1798039019.649693,
+  "210770992f6f": 1798039019.649693,
+  "8a46288a17a4": 1798039349.4144342,
+  "723d8c94d9d9": 1798039351.0245824,
+  "40f98e168d6f": 1798039351.0246613
  },
  "sent": [
-  {
-   "id": "45512f0a151c",
-   "ts": 1796828005.7088013,
-   "source": "Insider Gaming",
-   "title": "Petit Planet Won Me Over Where Animal Crossing Didn’t",
-   "game": "Petit Planet",
-   "event": "petit planet preview preferred over animal crossing",
-   "msg": 1291
-  },
-  {
-   "id": "40c7bf008cea",
-   "ts": 1796828007.5439203,
-   "source": "Insider Gaming",
-   "title": "Fortnite Infinite Shop Token Rumor, Explained",
-   "game": "Fortnite",
-   "event": "fortnite infinite shop token rumor explained",
-   "msg": 1292
-  },
-  {
-   "id": "cb433346ee66",
-   "ts": 1796828009.2135575,
-   "source": "Polygon",
-   "title": "The Status of Every 2025 Game Awards Reveal, One Year Later",
-   "game": "",
-   "event": "status of all the game awards 2025 reveals",
-   "msg": 1293
-  },
-  {
-   "id": "6c984ed51be3",
-   "ts": 1796828214.4800146,
-   "source": "Insider Gaming",
-   "title": "Honkai: Nexus Anima Shows Serious Potential in Closed Beta Test",
-   "game": "Honkai: Nexus Anima",
-   "event": "honkai nexus anima closed beta impressions",
-   "msg": 1294
-  },
-  {
-   "id": "e0f348c22aa2",
-   "ts": 1796828216.3149173,
-   "source": "Insider Gaming",
-   "title": "Is Fortnite’s Pirate Token Coming Back? Petition, Explained",
-   "game": "Fortnite",
-   "event": "fortnite pirate token petition explained",
-   "msg": 1295
-  },
-  {
-   "id": "dfa85e68aa2b",
-   "ts": 1796828218.066855,
-   "source": "Gematsu",
-   "title": "RollerCoaster Tycoon Wonderworks launches in Early Access on January 21, 2027",
-   "game": "RollerCoaster Tycoon Wonderworks",
-   "event": "rollercoaster tycoon wonderworks early access release date",
-   "msg": 1296
-  },
-  {
-   "id": "2e37d02d36ac",
-   "ts": 1796828219.742585,
-   "source": "Polygon",
-   "title": "Should you buy Eddie's NFT in GTA 6?",
-   "game": "Grand Theft Auto 6",
-   "event": "gta 6 eddie acosta nft mission guide",
-   "msg": 1297
-  },
-  {
-   "id": "dd2718322520",
-   "ts": 1796828221.4545605,
-   "source": "Gematsu",
-   "title": "New DokeV gameplay to premiere on December 16",
-   "game": "DokeV",
-   "event": "dokev new gameplay premiere december 16",
-   "msg": 1298
-  },
   {
    "id": "e115930a271a",
    "ts": 1796834001.4445446,
@@ -9132,19 +9044,18 @@
    "game": "Sonic Racing: CrossWorlds",
    "event": "evangelion crossover pack announced sonic racing crossworlds",
    "msg": 2134
+  },
+  {
+   "id": "8a46288a17a4",
+   "ts": 1798039349.824466,
+   "source": "Gematsu",
+   "title": "HARUKA: Beyond the Stars delayed to 2027, crowdfunding campaign announced",
+   "game": "HARUKA: Beyond the Stars",
+   "event": "haruka beyond the stars delayed to 2027",
+   "msg": 2135
   }
  ],
  "pending": {
-  "c43e8858560a": {
-   "url": "https://www.gamesradar.com/games/quote-of-the-day-from-gta-6-studio-head-there-is-a-lot-of-gameplay-on-the-table-still-with-grand-theft-auto/",
-   "source": "GamesRadar",
-   "title": "GTA 6 studio head: \"There is a lot of gameplay on the table still with Grand Theft Auto\"",
-   "summary": "Rob Nelson looks to the series' future",
-   "content": "null This is Quote of the Day, a daily column exclusive to GamesRadar+ members, highlighting the biggest talking points from major industry trends and our extensive magazine archive. It's tough to look at GTA 6 and ask for more, but that's exactly what Rockstar North co-studio head Rob Nelson is doing, even as he takes his victory lap. Speaking with Eurogamer , he suggested that in gameplay terms, Rockstar could still push the series further. \"As we're thinking about the place we're going to go and the types of vibes we want to have, you're also thinking about story and character set,\" Nelson explains. \"Buy we're also thinking about what we want to do with GTA as a series and how you want to evolve it. And I always felt like there is a lot of gameplay on the table still with Grand Theft Auto.\" It's a take I'm inclined to agree with. While GTA 6's open world is unsurpassed, there are moments when I feel a certain lack of depth in gameplay that's at odds with the environment around me. That's particularly true in those missions that boil down to violence and driving, and while I'm still having plenty of fun with those, you do sometimes feel yourself bumping up against the edges of the simulation. It's something that Rockstar is already working at - Nelson points to the \"emotional resonance\" that featured in Red Dead Redemption 2 but had shown up much less clearly in GTA 5. \"We liked that idea,\" he says. \"[we] didn't necessarily come to GTA 6 going: 'We must have emotional resonance', but all of those things combine. It's more that the way that those systems – and the element of player choice and player agency, and the way that affected the narrative – was a hard thing to ignore and walk away from.\" The form that philosophy took emerged from a couple of questions. The first was what it looked like to tie progression and morality to wanton violence or random car theft: \"what if you stratify that, and put some progressions through that? And what would that look like?\" The second was how to make 'grand theft auto' actually mean something in the context of the game. How would it be if you tried \"to make it feel like you actually have to role-play being a criminal a little bit more, from [the starting point] of a shitty, grimy criminal, low-end car thief?\" I think those questions are really interesting when it comes to the soul of the series. For such a long time, GTA was held up as this ridiculous, overblown outlet of violence that damaged the souls of the people who played. Clearly, that was always a ridiculous opinion, but what makes it doubly interesting now is that this is no longer that game. That's rubbed some people up the wrong way, but the reality is that this is more of a Red Dead 2 game than a GTA 5 game, and I feel like that's the direction Rockstar is going to continue to go in.",
-   "image": "https://cdn.mos.cms.futurecdn.net/LfHQES2KA44H96Ti8tKZnf-1920-80.jpg",
-   "ts": 1797358616.4206114,
-   "msg": 1783
-  },
   "7d94eea86cfe": {
    "url": "https://www.gematsu.com/2026/12/aliens-fireteam-elite-2-for-switch-2-launches-march-9-2027-alongside-physical-editions",
    "source": "Gematsu",
@@ -12134,7 +12045,17 @@
    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/sonic-evangelion.jpg",
    "ts": 1798036120.5088956,
    "msg": 2134
+  },
+  "8a46288a17a4": {
+   "url": "https://www.gematsu.com/2026/12/haruka-beyond-the-stars-delayed-to-2027-crowdfunding-campaign-announced",
+   "source": "Gematsu",
+   "title": "HARUKA: Beyond the Stars delayed to 2027, crowdfunding campaign announced",
+   "summary": "Publisher PLAYISM and developer atelier mimina have delayed science-fiction juvenile action RPG HARUKA: Beyond the …",
+   "content": "Publisher PLAYISM and developer atelier mimina have delayed science-fiction juvenile action RPG HARUKA: Beyond the … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Haruka-Delay_12-23-26.jpg",
+   "ts": 1798039349.8244765,
+   "msg": 2135
   }
  },
- "updated_at": "2026-12-23T14:32:36Z"
+ "updated_at": "2026-12-23T15:26:25Z"
 }
