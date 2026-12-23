@@ -1,9 +1,6 @@
 {
  "telegram_offset": 990434174,
  "seen": {
-  "44000f84b0b9": 1796785058.602271,
-  "82d9b7fcf67b": 1796785124.9306166,
-  "88c3d1d6725d": 1796785126.6713228,
   "17c08893f418": 1796796180.3749225,
   "2a11c9c9e1b8": 1796809542.245863,
   "1f2c9c5c36b4": 1796809542.245863,
@@ -2224,27 +2221,11 @@
   "b1eeb2176841": 1797989186.0743005,
   "6f4ac9676437": 1797989187.6509464,
   "e937770f9536": 1797989187.6510484,
-  "aee72ba90de8": 1797992254.5804942
+  "aee72ba90de8": 1797992254.5804942,
+  "a84f8e9b542f": 1797995134.8728578,
+  "21ce5b6c2a33": 1797995134.87289
  },
  "sent": [
-  {
-   "id": "82d9b7fcf67b",
-   "ts": 1796785125.4712067,
-   "source": "Gematsu",
-   "title": "Steampunk 2.5D Metroidvania Under the Frozen Fate announced for PC",
-   "game": "Under the Frozen Fate",
-   "event": "under the frozen fate announced for pc",
-   "msg": 1267
-  },
-  {
-   "id": "88c3d1d6725d",
-   "ts": 1796785127.204491,
-   "source": "Gematsu",
-   "title": "Action adventure Metroidvania game Xplorite launches March 18, 2027 for PS5, Xbox Series, Switch, and PC",
-   "game": "Xplorite",
-   "event": "xplorite release date announced",
-   "msg": 1268
-  },
   {
    "id": "243d84ab9cdf",
    "ts": 1796809554.8308213,
@@ -12277,5 +12258,5 @@
    "msg": 2119
   }
  },
- "updated_at": "2026-12-23T02:21:31Z"
+ "updated_at": "2026-12-23T03:09:29Z"
 }
