@@ -1,7 +1,6 @@
 {
- "telegram_offset": 990434174,
+ "telegram_offset": 990434175,
  "seen": {
-  "17c08893f418": 1796796180.3749225,
   "2a11c9c9e1b8": 1796809542.245863,
   "1f2c9c5c36b4": 1796809542.245863,
   "452d62938aa6": 1796809542.245863,
@@ -2225,7 +2224,8 @@
   "a84f8e9b542f": 1797995134.8728578,
   "21ce5b6c2a33": 1797995134.87289,
   "3368bb054a86": 1797998266.895411,
-  "6361620ff3d6": 1798004112.280255
+  "6361620ff3d6": 1798004112.280255,
+  "81010e17c17d": 1798007363.989884
  },
  "sent": [
   {
@@ -9265,6 +9265,15 @@
    "game": "Hollow Knight: Silksong",
    "event": "hollow knight silksong steelslayer expansion announced",
    "msg": 2120
+  },
+  {
+   "id": "81010e17c17d",
+   "ts": 1798007364.427896,
+   "source": "Gematsu",
+   "title": "PlatinumGames suspends development on Project G.G.",
+   "game": "Project G.G.",
+   "event": "platinumgames suspends development on project g.g.",
+   "msg": 2127
   }
  ],
  "pending": {
@@ -12258,16 +12267,16 @@
    "ts": 1797992255.0191183,
    "msg": 2119
   },
-  "6361620ff3d6": {
-   "url": "https://www.gematsu.com/2026/12/hollow-knight-silksong-free-expansion-steelslayer-announced",
+  "81010e17c17d": {
+   "url": "https://www.gematsu.com/2026/12/platinumgames-pauses-development-on-project-gg",
    "source": "Gematsu",
-   "title": "Hollow Knight: Silksong free expansion ‘Steelslayer’ announced",
-   "summary": "Team Cherry has announced Hollow Knight: Silksong free expansion “Steelslayer.” It will launch in 2027. …",
-   "content": "Team Cherry has announced Hollow Knight: Silksong free expansion “Steelslayer.” It will launch in 2027. Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Steelslayer-Ann_12-23-26.jpg",
-   "ts": 1798004112.8171725,
-   "msg": 2120
+   "title": "PlatinumGames suspends development on Project G.G.",
+   "summary": "PlatinumGames has suspended development on Project G.G., its February 2020-announced hero game originally directed by …",
+   "content": "PlatinumGames has suspended development on Project G.G., its February 2020-announced hero game originally directed by … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Project-GG-Paused_12-23-26.jpg",
+   "ts": 1798007364.4279044,
+   "msg": 2127
   }
  },
- "updated_at": "2026-12-23T05:39:09Z"
+ "updated_at": "2026-12-23T06:33:20Z"
 }
