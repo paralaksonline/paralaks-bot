@@ -1,19 +1,6 @@
 {
  "telegram_offset": 990434174,
  "seen": {
-  "ecf4fd32f80e": 1796781109.8536167,
-  "f5361b5d55b3": 1796781109.8536167,
-  "2b6d7c6f5f96": 1796781109.8536167,
-  "36a8f34f83de": 1796781109.8536167,
-  "618cac013784": 1796781119.1287363,
-  "02c28e0c4bd0": 1796781120.8709588,
-  "19aa23deb4e4": 1796781120.8709977,
-  "ae00277d839c": 1796781125.05031,
-  "01c41032fca1": 1796781126.7549772,
-  "119fde090556": 1796781126.7550159,
-  "a68bf658f65f": 1796781128.4940503,
-  "0ad240602559": 1796781128.4952173,
-  "a11b048e828e": 1796781137.3728943,
   "44000f84b0b9": 1796785058.602271,
   "82d9b7fcf67b": 1796785124.9306166,
   "88c3d1d6725d": 1796785126.6713228,
@@ -2236,54 +2223,10 @@
   "e237f800b0bc": 1797989184.5368824,
   "b1eeb2176841": 1797989186.0743005,
   "6f4ac9676437": 1797989187.6509464,
-  "e937770f9536": 1797989187.6510484
+  "e937770f9536": 1797989187.6510484,
+  "aee72ba90de8": 1797992254.5804942
  },
  "sent": [
-  {
-   "id": "618cac013784",
-   "ts": 1796781119.6708405,
-   "source": "Gematsu",
-   "title": "SOPA: Tale of the Stolen Potato coming to Switch on February 5, 2027",
-   "game": "SOPA: Tale of the Stolen Potato",
-   "event": "sopa tale of the stolen potato switch release date announced",
-   "msg": 1262
-  },
-  {
-   "id": "19aa23deb4e4",
-   "ts": 1796781123.850192,
-   "source": "Gematsu",
-   "title": "Anime-inspired beat ’em up RPG Unrivaled Under The Sun announced for PC",
-   "game": "Unrivaled Under The Sun",
-   "event": "unrivaled under the sun announced for pc",
-   "msg": 1263
-  },
-  {
-   "id": "ae00277d839c",
-   "ts": 1796781125.5548744,
-   "source": "Gematsu",
-   "title": "HYPERyuki: Snowboard Syndicate PC demo now available",
-   "game": "HYPERyuki: Snowboard Syndicate",
-   "event": "hyperyuki snowboard syndicate pc demo available",
-   "msg": 1264
-  },
-  {
-   "id": "119fde090556",
-   "ts": 1796781127.2939324,
-   "source": "Gematsu",
-   "title": "Storyteller: Special Edition coming to PS5, Xbox Series, and Switch 2 on January 20, 2027",
-   "game": "Storyteller",
-   "event": "storyteller special edition ps5 xbox series switch 2 release date",
-   "msg": 1265
-  },
-  {
-   "id": "0ad240602559",
-   "ts": 1796781128.9930935,
-   "source": "Gematsu",
-   "title": "Llamalandia to be published by Raw Fury for PS5, Xbox Series, Switch 2, and PC",
-   "game": "Llamalandia",
-   "event": "llamalandia to be published by raw fury",
-   "msg": 1266
-  },
   {
    "id": "82d9b7fcf67b",
    "ts": 1796785125.4712067,
@@ -9321,19 +9264,18 @@
    "game": "Story of Seasons: Grand Bazaar",
    "event": "story of seasons grand bazaar passes one million sales",
    "msg": 2118
+  },
+  {
+   "id": "aee72ba90de8",
+   "ts": 1797992255.019114,
+   "source": "Gematsu",
+   "title": "Danganronpa 2×2 ‘Characters’ trailer",
+   "game": "Danganronpa 2x2",
+   "event": "danganronpa 2x2 characters trailer released",
+   "msg": 2119
   }
  ],
  "pending": {
-  "da823062aaac": {
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-achievement-seemingly-still-causing-suspensions-for-xbox-players-despite-microsoft-having-issued-a-fix-already/",
-   "source": "GamesRadar",
-   "title": "GTA 6 achievement seemingly still causing suspensions despite Xbox having \"issued a fix\" already",
-   "summary": "Fans are apparently still getting temporary bans",
-   "content": "<p>Anthony is an Irish entertainment and games journalist, now based in Glasgow. He previously served as Senior Anime Writer at Dexerto and News Editor at The Digital Fix, on top of providing work for Variety, IGN, Den of Geek, PC Gamer, and many more. Besides Studio Ghibli, horror movies, and The Muppets, he enjoys action-RPGs, heavy metal, and pro-wrestling. He interviewed Animal once, not that he won’t stop going on about it or anything.</p> If there's one series you can count on for controversy, it's Grand Theft Auto . Sure enough, GTA 6 is making waves, but probably not in the way you'd think, since one of the game's achievements is triggering automatic moderation tools from Microsoft, much to the chagrin of some players. What's more, it's apparently still happening despite Xbox promising a fix had been issued. There's an achievement called 'T**s Ass Drug Money', which you get for finishing Chapter 2 of the blockbuster sequel's main story. Over the last few days, fans playing on Xbox Series X have found themselves with temporary, two-day bans because of the language used in the title. This is presumably due to robotic content detection systems for Xbox users. The mods are set up to detect any foul language, and dole out punishments if you cross the line on any of the rules. Achievements automatically appear on your activity feed, and anyone can flag that public information to Xbox's moderation interface. You can probably see how this has snowballed. If you get multiple of these small bans, you could be permanently banned from the platform, and there's no way to contest the temporary restrictions. Microsoft already responded to the situation yesterday, stating: \"Some XBOX accounts were incorrectly suspended by our systems after achievements containing profanity were automatically shared online and reported by other players. We've since issued a fix and began removing any suspensions that were given for this reason.\" Sadly, those changes don't appear to have been fully rolled out just yet. Tom Warren, a senior reporter at The Verge, posted today, December 15, that he's gotten the same two day ban yet again , for the same achievement from GTA 6. \"I've just been banned from the Xbox activity feed AGAIN, because of the GTA 6 'Tits Ass Drug Money' achievement,\" he says in a Twitter post. \"Xbox said it was fixing its terrible AI moderation, but it definitely hasn't.\" I've just been banned from the Xbox activity feed AGAIN, because of the GTA 6 \"Tits Ass Drug Money\" achievement. Xbox said it was fixing its terrible AI moderation, but it definitely hasn't 😵‍💫 https://t.co/pOJedbPZho December 15, 2026 He includes a screenshot of the automatic email telling him of his apparent violation, and confirmation of his suspension, with mention of his prior ban. Another player posts about getting flagged what is now four times for the same thing . Microsoft has yet to comment on or acknowledge the continued issue publicly, but I would expect movement soon if more are being impacted similarly. While you're here, be sure to read through our GTA 6 review and check out our GTA 6 guides .",
-   "image": "https://cdn.mos.cms.futurecdn.net/QsQyQXtMitiDd7U2PF29sQ-1920-80.jpg",
-   "ts": 1797354059.386052,
-   "msg": 1774
-  },
   "77ceace366f7": {
    "url": "https://www.videogameschronicle.com/news/ubisoft-hires-total-war-boss-for-beyond-good-evil-rayman-and-prince-of-persia-division/",
    "source": "VGC",
@@ -12323,7 +12265,17 @@
    "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Story-Seasons-Grand-Bazaar-Sales_12-22-26.jpg",
    "ts": 1797989187.980811,
    "msg": 2118
+  },
+  "aee72ba90de8": {
+   "url": "https://www.gematsu.com/2026/12/danganronpa-2x2-characters-trailer",
+   "source": "Gematsu",
+   "title": "Danganronpa 2×2 ‘Characters’ trailer",
+   "summary": "Publisher Spike Chunsoft and developer Gemdrops have released a new trailer for Danganronpa 2×2 introducing …",
+   "content": "Publisher Spike Chunsoft and developer Gemdrops have released a new trailer for Danganronpa 2×2 introducing … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Danganronpa-2x2-PV_12-22-26.jpg",
+   "ts": 1797992255.0191183,
+   "msg": 2119
   }
  },
- "updated_at": "2026-12-23T01:30:23Z"
+ "updated_at": "2026-12-23T02:21:31Z"
 }
