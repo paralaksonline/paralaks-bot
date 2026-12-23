@@ -2210,7 +2210,15 @@
   "d0598f0c635c": 1798032635.7188692,
   "03cab53d0e64": 1798032635.7189429,
   "0a7a260f350f": 1798032635.7189555,
-  "bbc6e750fbfd": 1798032635.7189665
+  "bbc6e750fbfd": 1798032635.7189665,
+  "ac833141236f": 1798036065.750246,
+  "068810616e89": 1798036120.0871117,
+  "10dc57ddd070": 1798036120.0871477,
+  "23d6196a9cef": 1798036120.0871649,
+  "8042bea9292e": 1798036120.0871732,
+  "0bbd77ea4458": 1798036121.7090137,
+  "3c0453009247": 1798036121.709101,
+  "8aa1e3f34a58": 1798036121.7091167
  },
  "sent": [
   {
@@ -9115,19 +9123,18 @@
    "game": "Inazuma Eleven RE",
    "event": "inazuma eleven re delayed indefinitely",
    "msg": 2133
+  },
+  {
+   "id": "8042bea9292e",
+   "ts": 1798036120.5088902,
+   "source": "Polygon",
+   "title": "Evangelion Is Officially Coming to Sonic Racing: CrossWorlds",
+   "game": "Sonic Racing: CrossWorlds",
+   "event": "evangelion crossover pack announced sonic racing crossworlds",
+   "msg": 2134
   }
  ],
  "pending": {
-  "ceb211f54cde": {
-   "url": "https://www.pcgamer.com/games/survival-crafting/subnautica-2-creative-director-reveals-he-had-a-contingency-plan-for-its-story-if-the-early-access-launch-went-badly-if-someone-told-me-i-had-to-end-the-game-in-6-months-heres-what-i-would-do/",
-   "source": "PC Gamer",
-   "title": "Subnautica 2 creative director reveals he had a contingency plan for its story if the early access launch went badly: 'If someone told me I had to end the game in 6 months, here's what I would do'",
-   "summary": "\"I always keep the A, B, C version of a battle plan.\"",
-   "content": "<p>Rick has been fascinated by PC gaming since he was seven years old, when he used to sneak into his dad's home office for covert sessions of Doom. He grew up on a diet of similarly unsuitable games, with favourites including Quake, Thief, Half-Life and Deus Ex. Between 2013 and 2022, Rick was games editor of Custom PC magazine and associated website <a href=\"http://bit-tech.net/\" target=\"_blank\">bit-tech.net</a>. But he's always kept one foot in freelance games journalism, writing for publications like Edge, Eurogamer, the Guardian and, naturally, PC Gamer. While he'll play anything that can be controlled with a keyboard and mouse, he has a particular passion for first-person shooters and immersive sims.</p> Subnautica 2 enjoyed a hugely successful early access launch, with Unknown Worlds' aquatic survival sim selling 5 million copies within its first two months on sale. But this success was by no means guaranteed, not least due to its remarkable pre-release drama that saw publisher Krafton fire Unknown Worlds' leadership in an apparent attempt to avoid paying a substantial bonus to the company, before being ordered to rehire the game's CEO by a judge, who also granted an extension on the studio's chances of qualifying for that bonus. In the end, it all turned out well for Unknown Worlds. But Subnautica 2's creative director, Anthony Gallegos, did have alternative plans for the game's story if its early access launch had fared badly. \"We always had a set plan for the story, but there's always in my mind contingency plans where, if someone told me I had to end the game in six months, here's what I would do,\" Gallegos told me in a recent interview. \"I always keep the A, B, C versions of a battle plan of 'If this thing goes horribly wrong, here's what will change' or 'If people end up really hating this part of the game, we'll just not do these three other things that were going to relate to that.'\" As with the first game, its story is a major part of Subnautica 2. But balancing telling that story with the piecemeal cadence of early access isn't always easy for Unknown Worlds, especially with a large audience keen to experience the next big twist. \"There's always this idea that every update we do, especially a big one, needs to have a really solid ending, and I don't think that's necessarily true,\" Gallegos explains. \"It doesn't need a big impactful story moment because the way that someone would play this at 1.0 is, they're not getting endings; they're just playing one game from the start.\" This thinking was apparently validated by Subnautica 2's recent Tar Trek update, which advances the story of the sequel, but doesn't have any wild twists or mindblowing revelations by its end. \"There was a little bit of a worry for us with the end of the update that people would find it really disappointing. But so far that really hasn't been the case,\" he says. \"They've been totally understanding about 'Okay, yes, I see where this is going.' The relief, to me, is that people can see that we're setting up dominoes to get knocked down in the long run.\" This more gradual, considered approach differs from how Unknown Worlds approached Subnautica 1. \"Their approach was 'Whatever's ready, we'll just put it out when it's ready, and that might mean we're regularly invalidating your saves,\" Gallegos says. \"Our approach has been 'We'd rather wait and put out the updates in bigger chunks that are more put together.' That means you can continue your save and pick it up where you left off.\" Gallegos points out that all of this is influenced by how expectations of early access games have changed, with players wanting more complete-feeling experiences that aren't buggy or otherwise difficult to engage with. Fortunately, there are tools nowadays that allow developers to get feedback on updates without tanking their reputation by launching those updates prematurely. \"For us, it's going to be more about finding a compromise between delivering on big impactf",
-   "image": "https://cdn.mos.cms.futurecdn.net/5b3tAQ7Y2TBiUrXt2shrnJ-1920-80.jpg",
-   "ts": 1797358614.8521075,
-   "msg": 1782
-  },
   "c43e8858560a": {
    "url": "https://www.gamesradar.com/games/quote-of-the-day-from-gta-6-studio-head-there-is-a-lot-of-gameplay-on-the-table-still-with-grand-theft-auto/",
    "source": "GamesRadar",
@@ -12117,7 +12124,17 @@
    "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Inazuma-Eleven-RE-Delay_12-23-26.jpg",
    "ts": 1798032634.518752,
    "msg": 2133
+  },
+  "8042bea9292e": {
+   "url": "https://www.polygon.com/sonic-racing-crossworlds-evangelion-pack/",
+   "source": "Polygon",
+   "title": "Evangelion Is Officially Coming to Sonic Racing: CrossWorlds",
+   "summary": "Sega has announced a new crossover pack for Sonic Racing: CrossWorlds, and this time, Evangelion is entering the racetrack.",
+   "content": "Sonic Racing: CrossWorlds has become the ultimate racing game for thousands, leaving Mario Kart in the dust. Since its release in September 2025, it has received a steady stream of content, ranging from Season Pass goodies to paid and free expansion packs. Over a year later, the Sonic Team isn't ready to put it down yet.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/sonic-evangelion.jpg",
+   "ts": 1798036120.5088956,
+   "msg": 2134
   }
  },
- "updated_at": "2026-12-23T13:34:30Z"
+ "updated_at": "2026-12-23T14:32:36Z"
 }
