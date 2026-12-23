@@ -2224,7 +2224,8 @@
   "aee72ba90de8": 1797992254.5804942,
   "a84f8e9b542f": 1797995134.8728578,
   "21ce5b6c2a33": 1797995134.87289,
-  "3368bb054a86": 1797998266.895411
+  "3368bb054a86": 1797998266.895411,
+  "6361620ff3d6": 1798004112.280255
  },
  "sent": [
   {
@@ -9255,19 +9256,18 @@
    "game": "Danganronpa 2x2",
    "event": "danganronpa 2x2 characters trailer released",
    "msg": 2119
+  },
+  {
+   "id": "6361620ff3d6",
+   "ts": 1798004112.8171678,
+   "source": "Gematsu",
+   "title": "Hollow Knight: Silksong free expansion ‘Steelslayer’ announced",
+   "game": "Hollow Knight: Silksong",
+   "event": "hollow knight silksong steelslayer expansion announced",
+   "msg": 2120
   }
  ],
  "pending": {
-  "77ceace366f7": {
-   "url": "https://www.videogameschronicle.com/news/ubisoft-hires-total-war-boss-for-beyond-good-evil-rayman-and-prince-of-persia-division/",
-   "source": "VGC",
-   "title": "Ubisoft hires Total War boss for Beyond Good & Evil, Rayman, and Prince of Persia division",
-   "summary": "Creative Assembly VP Roger Collum will oversee Ubisoft's Creative House 4",
-   "content": "Creative Assembly VP Roger Collum will oversee Ubisoft's Creative House 4… Source",
-   "image": "https://www.videogameschronicle.com/files/2023/11/beyond-good-evil-20th-anniversary-edition-cropped.jpg",
-   "ts": 1797354061.0890672,
-   "msg": 1775
-  },
   "63c19176fb56": {
    "url": "https://www.polygon.com/jackbox-streaming-service-partyverse/",
    "source": "Polygon",
@@ -12257,7 +12257,17 @@
    "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Danganronpa-2x2-PV_12-22-26.jpg",
    "ts": 1797992255.0191183,
    "msg": 2119
+  },
+  "6361620ff3d6": {
+   "url": "https://www.gematsu.com/2026/12/hollow-knight-silksong-free-expansion-steelslayer-announced",
+   "source": "Gematsu",
+   "title": "Hollow Knight: Silksong free expansion ‘Steelslayer’ announced",
+   "summary": "Team Cherry has announced Hollow Knight: Silksong free expansion “Steelslayer.” It will launch in 2027. …",
+   "content": "Team Cherry has announced Hollow Knight: Silksong free expansion “Steelslayer.” It will launch in 2027. Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Steelslayer-Ann_12-23-26.jpg",
+   "ts": 1798004112.8171725,
+   "msg": 2120
   }
  },
- "updated_at": "2026-12-23T04:45:52Z"
+ "updated_at": "2026-12-23T05:39:09Z"
 }
