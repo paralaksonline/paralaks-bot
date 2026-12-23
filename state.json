@@ -1,30 +1,6 @@
 {
  "telegram_offset": 990434175,
  "seen": {
-  "e224d16495b6": 1796821121.545369,
-  "36756069c6e5": 1796821121.545369,
-  "ca3c996c7e09": 1796821121.545369,
-  "fa239737ad25": 1796821121.545369,
-  "3bcc085002d8": 1796821121.545369,
-  "43845ba499bd": 1796821121.545369,
-  "5c82cfbba5a7": 1796821121.545369,
-  "e24f3e1303d4": 1796821121.545369,
-  "f72526a0a8a1": 1796821132.951944,
-  "7760945d9f99": 1796821134.5684018,
-  "cde5f48584b2": 1796821136.1670232,
-  "721a42a106ff": 1796821137.927822,
-  "c336cfa3c728": 1796821137.9279149,
-  "211751802067": 1796821137.9279242,
-  "a6c7584431a3": 1796821137.9279299,
-  "593a53731c5e": 1796821139.5406077,
-  "81fb1dac1e73": 1796821173.096766,
-  "869a20bccbdb": 1796821174.7207522,
-  "1c5f362d0bb9": 1796821176.4498093,
-  "0299dcc01827": 1796821178.170402,
-  "f6ec19ea122a": 1796821179.9608,
-  "802c6318c817": 1796821179.9608843,
-  "029e5c3bec73": 1796821179.960897,
-  "c0fcdafb0a69": 1796821181.6239605,
   "8c7602b4537d": 1796827983.7597,
   "5c0666c9e8e3": 1796827983.7597,
   "28eb44411edf": 1796827983.7597,
@@ -2226,99 +2202,17 @@
   "cdfb8dbda4f9": 1798028660.4969475,
   "afe5367712e2": 1798028662.0515053,
   "35c7dc311abf": 1798028662.051581,
-  "bc5e5d97cc69": 1798028662.051588
+  "bc5e5d97cc69": 1798028662.051588,
+  "b0466c910d2c": 1798032622.9007354,
+  "b63e20678b14": 1798032634.158271,
+  "d947d618fc4d": 1798032634.15831,
+  "fa243dd7edcf": 1798032634.1583202,
+  "d0598f0c635c": 1798032635.7188692,
+  "03cab53d0e64": 1798032635.7189429,
+  "0a7a260f350f": 1798032635.7189555,
+  "bbc6e750fbfd": 1798032635.7189665
  },
  "sent": [
-  {
-   "id": "f72526a0a8a1",
-   "ts": 1796821133.3682766,
-   "source": "PC Gamer",
-   "title": "WoW: Forever makes one of its new systems actually worthwhile in its latest hotfix",
-   "game": "World of Warcraft",
-   "event": "world of warcraft hotfix update released",
-   "msg": 1281
-  },
-  {
-   "id": "7760945d9f99",
-   "ts": 1796821134.966917,
-   "source": "Eurogamer",
-   "title": "It's now possible to play GTA 6 on Samsung TVs without owning a console",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 cloud streaming available samsung tvs",
-   "msg": 1282
-  },
-  {
-   "id": "cde5f48584b2",
-   "ts": 1796821136.7276106,
-   "source": "Insider Gaming",
-   "title": "All Fortnite Disney+ Rewards & How to Claim Them—Avengers: Doomsday Rewards",
-   "game": "Fortnite",
-   "event": "fortnite disney plus avengers doomsday rewards guide",
-   "msg": 1283
-  },
-  {
-   "id": "a6c7584431a3",
-   "ts": 1796821138.3403609,
-   "source": "Eurogamer",
-   "title": "The big GTA 6 interview: how Rockstar Games made a modern classic",
-   "game": "Grand Theft Auto VI",
-   "event": "rockstar games interview about gta 6 development",
-   "msg": 1284
-  },
-  {
-   "id": "593a53731c5e",
-   "ts": 1796821139.9661312,
-   "source": "VGC",
-   "title": "All new content in Xenoblade Chronicles 3 Nintendo Switch 2 Edition",
-   "game": "Xenoblade Chronicles 3",
-   "event": "xenoblade chronicles 3 switch 2 edition new content guide",
-   "msg": 1285
-  },
-  {
-   "id": "81fb1dac1e73",
-   "ts": 1796821173.5205595,
-   "source": "GamesRadar",
-   "title": "OD actor Hunter Schafer set for a Game Awards appearance, sparking trailer speculation",
-   "game": "OD",
-   "event": "hunter schafer to appear at the game awards",
-   "msg": 1286
-  },
-  {
-   "id": "869a20bccbdb",
-   "ts": 1796821175.2496245,
-   "source": "Insider Gaming",
-   "title": "Fortnite Winterfest 2026 Expected Start Date & All Leaked Content",
-   "game": "Fortnite",
-   "event": "fortnite winterfest 2026 start date and leaked content",
-   "msg": 1287
-  },
-  {
-   "id": "1c5f362d0bb9",
-   "ts": 1796821176.9702513,
-   "source": "Insider Gaming",
-   "title": "GTA 6 PC Reveal Believed Imminent After Rockstar Steam Updates",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 pc version reveal teased via steam updates",
-   "msg": 1288
-  },
-  {
-   "id": "0299dcc01827",
-   "ts": 1796821178.7605765,
-   "source": "Insider Gaming",
-   "title": "All The Last of Us Easter Eggs in GTA 6—We Came Together JoySystem Game & Secret Mushroom Hideout",
-   "game": "Grand Theft Auto VI",
-   "event": "the last of us easter eggs in gta 6 guide",
-   "msg": 1289
-  },
-  {
-   "id": "029e5c3bec73",
-   "ts": 1796821180.4237907,
-   "source": "Gematsu",
-   "title": "Neverness to Everness version 1.6 update ‘Crimson Vows and Final Bows’ launches December 23",
-   "game": "Neverness to Everness",
-   "event": "neverness to everness version 1.6 update announced",
-   "msg": 1290
-  },
   {
    "id": "45512f0a151c",
    "ts": 1796828005.7088013,
@@ -9212,19 +9106,18 @@
    "game": "Roblox",
    "event": "ftc sues roblox child safety concerns",
    "msg": 2132
+  },
+  {
+   "id": "fa243dd7edcf",
+   "ts": 1798032634.5187469,
+   "source": "Gematsu",
+   "title": "Inazuma Eleven RE delayed to unannounced date",
+   "game": "Inazuma Eleven RE",
+   "event": "inazuma eleven re delayed indefinitely",
+   "msg": 2133
   }
  ],
  "pending": {
-  "9b9d5744abdb": {
-   "url": "https://www.pcgamer.com/games/third-person-shooter/marvel-rivals-has-a-throwing-epidemic-but-netease-has-acted-quickly-banning-several-accounts-found-guilty-of-intentional-deranking/",
-   "source": "PC Gamer",
-   "title": "Marvel Rivals has a throwing epidemic, but NetEase has acted quickly, banning 'several accounts' found guilty of intentional deranking",
-   "summary": "It's a minefield out there.",
-   "content": "<p>Elie is a news writer with an unhealthy love of horror games—even though their greatest fear is being chased. When they're not screaming or hiding, there's a good chance you'll find them testing their metal in metroidvanias or just admiring their Pokemon TCG collection. Elie has previously worked at TechRadar Gaming as a staff writer and studied at JOMEC in International Journalism and Documentaries – spending their free time filming short docs about Smash Bros. or any indie game that crossed their path.</p> What's up with Marvel Rivals ' competitive scene now? We've seen players using configs to cheat , a bounty system where players can sabotage streamers' matches, and some really confusing smurfing antics . Well, none of that is happening right now (at least not to my knowledge), instead we have something new to deal with: a throwing epidemic. Marvel Rivals players have reported an unusually high amount of teammates purposely throwing games, something that NetEase, to its credit, picked up on rather quickly. Notice on Disruptive Gameplay and Intentional Deranking in Competitive ModeWe've recently noticed players in the community reporting unusual losing streaks in Competitive Mode. Community members suspected that some players were deliberately throwing matches to lower their rank.We reviewed the match histories and in-game behavior of the players involved. Last night, we banned several accounts after confirming that the players had deliberately thrown matches to lower their rank.In some cases, the behavior was particularly hard to detect. The players involved participated normally for most of a match. Then, just as their team was about to win, they would deliberately throw the match to lower their rank, for example, by feeding the enemy team or briefly going AFK.These actions were brief and had little effect on the offending players' overall performance ratings for the match, but they were enough to change the outcome of the match. Teammates who were playing in good faith lost both the match and rank points through no fault of their own. This seriously undermined competitive fairness and spoiled the experience for other players.Our detection systems struggled to identify players who threw matches only at key moments. We failed to spot this behavior in time to stop it from happening repeatedly. We sincerely apologize to all affected players.We plan to improve detection by analyzing patterns across multiple matches. We'll consider the number of reports a player receives over a given period together with their in-game behavior and combat performance across those matches. We'll pay particular attention to changes in behavior at critical moments. This will help us spot potential violations sooner.When the system flags a player for suspected intentional deranking, we'll assign a reviewer to examine the relevant matches. The reviewer will consider what was happening in each match and how the player acted to determine whether they deliberately sabotaged the match to lower their rank. This will help us make more accurate decisions and reduce the risk of unfairly penalizing players for normal fluctuations in performance or occasional mistakes.Thank you for your feedback and vigilance. We'll continue to improve our detection and penalty systems and take firm action against all forms of deliberate match sabotage that harm other players.We remain committed to maintaining a fair and healthy competitive environment for everyone. December 14, 2026 \"We’ve recently noticed players in the community reporting unusual losing streaks in Competitive Mode,\" NetEase says in a social media post . \"Community members suspected that some players were deliberately throwing matches to lower their rank. We reviewed the match histories and in-game behavior of the players involved. Last night, we banned several accounts after confirming that the players had deliberately thrown matches to lower their rank.\" Deranking seems like a rather odd thing to do in",
-   "image": "https://cdn.mos.cms.futurecdn.net/3GZ2XXkGAKsH5XsbcbMGLi-1920-80.png",
-   "ts": 1797358613.1091666,
-   "msg": 1781
-  },
   "ceb211f54cde": {
    "url": "https://www.pcgamer.com/games/survival-crafting/subnautica-2-creative-director-reveals-he-had-a-contingency-plan-for-its-story-if-the-early-access-launch-went-badly-if-someone-told-me-i-had-to-end-the-game-in-6-months-heres-what-i-would-do/",
    "source": "PC Gamer",
@@ -12214,7 +12107,17 @@
    "image": "https://assetsio.gnwcdn.com/roblox-characters_LHW6U2o.png?width=690&quality=85&format=jpg&auto=webp",
    "ts": 1798028662.4006147,
    "msg": 2132
+  },
+  "fa243dd7edcf": {
+   "url": "https://www.gematsu.com/2026/12/inazuma-eleven-re-delayed-to-unannounced-date",
+   "source": "Gematsu",
+   "title": "Inazuma Eleven RE delayed to unannounced date",
+   "summary": "LEVEL-5 has delayed character collection and football simulation RPG remake Inazuma Eleven RE from its …",
+   "content": "LEVEL-5 has delayed character collection and football simulation RPG remake Inazuma Eleven RE from its … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Inazuma-Eleven-RE-Delay_12-23-26.jpg",
+   "ts": 1798032634.518752,
+   "msg": 2133
   }
  },
- "updated_at": "2026-12-23T12:28:18Z"
+ "updated_at": "2026-12-23T13:34:30Z"
 }
