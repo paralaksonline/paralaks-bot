@@ -2123,7 +2123,8 @@
   "d5119400e457": 1798062823.8657508,
   "0a8ae8e257cc": 1798062825.4910452,
   "2209b4259304": 1798062825.4911268,
-  "0993874d4280": 1798062827.099516
+  "0993874d4280": 1798062827.099516,
+  "b92a8faaf0cb": 1798067343.5902524
  },
  "sent": [
   {
@@ -8740,19 +8741,18 @@
    "game": "Pragmata",
    "event": "capcom producer explains secret to hit games",
    "msg": 2152
+  },
+  {
+   "id": "b92a8faaf0cb",
+   "ts": 1798067343.927944,
+   "source": "GamesRadar",
+   "title": "Survival games are in their \"third generation,\" Palworld lead says, predicting \"soft-MMO\" co-op wave",
+   "game": "",
+   "event": "palworld dev predicts future survival games",
+   "msg": 2153
   }
  ],
  "pending": {
-  "625ec8f2bd47": {
-   "url": "https://www.pcgamer.com/software/platforms/steam-replay-returns-to-shame-us-with-the-number-of-hours-we-spent-in-idle-and-incremental-games/",
-   "source": "PC Gamer",
-   "title": "Steam Replay returns to shame us with the number of hours we spent in idle and incremental games",
-   "summary": "Look, having Spirit City: Lofi Sessions on in the background all day makes me more productive, I swear.",
-   "content": "<p>Jody's first computer was a Commodore 64, so he remembers having to use a code wheel to play Pool of Radiance. A former music journalist who interviewed everyone from Giorgio Moroder to Trent Reznor, Jody also co-hosted Australia's first radio show about videogames, <a href=\"https://zedgamesau.net/tag/jody-macgregor\" target=\"_blank\">Zed Games</a>. He's written for <a href=\"https://www.rockpapershotgun.com/authors/jody-macgregor\" target=\"_blank\">Rock Paper Shotgun</a>, The Big Issue, <a href=\"https://www.gamesradar.com/author/jody-macgregor/\" target=\"_blank\">GamesRadar</a>, <a href=\"http://www.zam.com/author/jody-macgregor\" target=\"_blank\">Zam</a>, <a href=\"https://web.archive.org/web/20170606042647/http://www.glixel.com/contributor/jody-macgregor\" target=\"_blank\">Glixel</a>, <a href=\"https://fiveoutoftenmagazine.com/downloads/issue-16-identity/\" target=\"_blank\">Five Out of Ten Magazine</a>, and <a href=\"https://web.archive.org/web/20171009125722/https://www.playboy.com/authors/jody-macgregor\" target=\"_blank\">Playboy.com</a>, whose cheques with the bunny logo made for fun conversations at the bank. Jody's first article for PC Gamer was about the <a href=\"https://www.pcgamer.com/the-audio-of-alien-isolation/\">audio of Alien Isolation</a>, published in 2015, and since then he's written about <a href=\"https://www.pcgamer.com/why-silent-hill-belongs-on-pc/\">why Silent Hill belongs on PC</a>, <a href=\"https://www.pcgamer.com/10-years-on-recettear-an-item-shops-tale-is-still-the-best-fantasy-shopkeeper-tycoon-game/\">why Recettear: An Item Shop's Tale is the best fantasy shopkeeper tycoon game</a>, and <a href=\"https://www.pcgamer.com/there-is-so-so-much-weird-shit-in-lost-ark/\">how weird Lost Ark can get</a>. Jody edited PC Gamer Indie from 2017 to 2018, and he eventually lived up to his promise to play every Warhammer videogame.</p> In mid-December every year Steam informs us how many hours we left Bongo Cat running for, or whichever second-screen game consumed way too much of our time over the previous 12 months. In a delightful swarm of infographics it breaks down how many achievements we unlocked, how many games we played, what genres and themes we leaned into, and the stark percentage of how much time we spent playing with controller versus keyboard + mouse. That last stat won't show up if you didn't bust out the controller much this year (mine only sees use in racing, fighting, and Yakuza games), but it does count Steam Deck hours. If you replayed Baldur's Gate 3 on the couch in 2026 that'll explain why suddenly the number's gone up. The spider graph of \"You are what you play\" always throws some curveballs since it includes broad videogame themes as well as stricter genres. Alongside bullet heaven and MMORPG and open world survival crafting, it'll insist you really like games about birds or pirates. It's fun to imagine the perfect game for you based on this graph—mine would apparently be a Cozy Lovecraftian Turn-Based Tactics game with Tower Defense, which I actually would like to see. As Valve points out , this year the Replay is showing completed achievement sets for the first time. If you got all the achievements for a base game but not its DLC, or for the singleplayer mode but not the multiplayer, you'll still get a tidy 100% to feel a warm glow about. You can check out your stats at the Steam Replay page . Steam sale dates : When's the next event? Epic Store free games : What's free right now? Free PC games : The best freebies you can grab 2026 games : This year's upcoming releases Free Steam games : No purchase necessary",
-   "image": "https://cdn.mos.cms.futurecdn.net/cJ5UsnAyeCLjdYB4U2CWYb-1920-80.jpg",
-   "ts": 1797380891.5003712,
-   "msg": 1801
-  },
   "f37e4e7e7f38": {
    "url": "https://www.gematsu.com/2026/12/persona-4-revival-costume-change-vol-1-trailer",
    "source": "Gematsu",
@@ -11742,7 +11742,17 @@
    "image": "https://cdn.mos.cms.futurecdn.net/JChzaEzwGCxm3r7j8bbxrk-1920-80.jpg",
    "ts": 1798062825.8993983,
    "msg": 2152
+  },
+  "b92a8faaf0cb": {
+   "url": "https://www.gamesradar.com/games/survival/survival-games-are-in-their-third-generation-palworld-lead-says-and-games-like-light-no-fire-could-head-a-soft-mmo-co-op-wave/",
+   "source": "GamesRadar",
+   "title": "Survival games are in their \"third generation,\" Palworld lead says, predicting \"soft-MMO\" co-op wave",
+   "summary": "What's next for survival crafting games after the PvP boom?",
+   "content": "null When I spoke to Palworld and Pocketpair publishing and communications lead John Buckley before the release of Palworld 1.0, he excitedly described the studio's push to create the ideal survival game. In a new interview with GamesRadar+ , Buckley examines the state of the genre altogether, predicting a rise in large-scale co-op play in what he dubs the \"third generation\" of survival games. \"We are in what I call wave three of survival games,\" he begins. \"This is like the third generation, in my opinion. But I think what people really love now is, they love getting lost in a world where, every 20 minutes, 30 minutes, they can kind of stumble upon a new way to do something. I think that's the core of what makes survival games so much fun. You can just kind of do anything you want and be as silly as you want, or you can take it as seriously as you want.\" Buckley tips his hat to survival RPG Enshrouded, which also hit 1.0 recently. \"Every nook and cranny of that game has something to find or do or see, and how you approach it can be completely different,\" he says. Then there's Viking survival game Valheim, which Buckley calls \"the ultimate sandbox.\" He also sees another, rapidly growing trend in the survival space. \"I think now the world is becoming really, really important, especially as a lot more AAA studios are now starting to dabble in the survival crafting space. We're seeing these really intensely gorgeous and handcrafted worlds start to stand out. Whereas typically, you go back to survival games like 10 years ago, let's say Rust, for example. These are just procedural areas, right? They're just procedurally generated maps that are relatively empty because, by design, they're just supposed to be filled with player creations.\" (Image credit: Pocketpair) It's in this space that Buckley sees traces of the ambitious survival games to come. The genre has its origins in PvP, with blowout hits like Rust leading to \"mass PvP\" events, but now the pendulum looks primed to swing hard into co-op. \"The PvP side of the genre is kind of fizzling out. I think people are just kind of getting a bit tired of the idea of playing the game for 40 hours only to have someone wipe you off the face of the map,\" Buckley says. ( A similar pivot playing out in extraction shooters , which have seen a sharp rise in PvE, is not lost on me.) \"And I think co-op is like really entering this renaissance now with co-op survival crafting. Again, Valheim, Enshrouded, Palworld. Games that encourage you to play with your friends,\" Buckley continues. \"So I think where we go from here is, someone cleverer than us will come along and say, 'Well, let's bring back that server stitching idea, and let's start looking at soft-MMO style survival crafting.' Mass cooperative, like thousands of players on these big worlds. \"I'm pretty excited, because I'm sure it's coming any day now. And progress in server stitching is getting really unbelievable these days. The guys who make Foxhole are doing Anvil Empires now, and that's like 10,000 people or something. It's really unbelievable, the technology. I think that's where we're going with survival crafting, mass, soft-MMO kind of sizes.\" In addition to Anvil Empires, billed as a \"massively multiplayer game where thousands of players work together to build empires,\" my mind goes right to Light No Fire , the next game from No Man's Sky maker Hello Games and its own Earth-sized shared adventure. The exact shape of Light No Fire is still a little unclear, and Buckley jokes he's \"scared to even mention that game,\" but he agrees it's \"probably gonna tick one of those boxes.\" Hello Games also seems to be well positioned for the sort of MMO-lite structure Buckley imagines. \"We're seeing so many co-op games across the whole industry in general,\" he observes. \"Not even just friendslop , which is a titan in the co-op scene now, but just so many games now ship with co-op inherently there day one. Co-op campaigns or co-op modes, splitscre",
+   "image": "https://cdn.mos.cms.futurecdn.net/4RsG2jnuEHkDATLMFKwYQW-1920-80.jpg",
+   "ts": 1798067343.9279501,
+   "msg": 2153
   }
  },
- "updated_at": "2026-12-23T22:32:35Z"
+ "updated_at": "2026-12-23T23:12:59Z"
 }
