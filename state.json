@@ -2139,7 +2139,10 @@
   "60dc350cc6cf": 1798053413.0431292,
   "b918652d38fb": 1798053414.737171,
   "8d42fd182ddd": 1798053414.73724,
-  "af71d2414996": 1798053414.7372522
+  "af71d2414996": 1798053414.7372522,
+  "24b19d8736cd": 1798055861.8006244,
+  "9859366fdddf": 1798055872.1522539,
+  "faa5333ac0ac": 1798055872.1522844
  },
  "sent": [
   {
@@ -8819,19 +8822,18 @@
    "game": "Hollow Knight: Silksong",
    "event": "hollow knight silksong steelslayer expansion announced",
    "msg": 2144
+  },
+  {
+   "id": "faa5333ac0ac",
+   "ts": 1798055872.6193354,
+   "source": "PC Gamer",
+   "title": "Brotato suspends Steam Workshop support because of malicious mods being made with AI: 'We feared for the safety of Brotato modded players'",
+   "game": "Brotato",
+   "event": "brotato suspends steam workshop over malicious ai mods",
+   "msg": 2145
   }
  ],
  "pending": {
-  "70edc2f5c7a5": {
-   "url": "https://www.gamesradar.com/games/the-witcher/the-witcher-4-devs-say-geralts-story-isnt-done-but-his-role-is-changing-as-ciri-takes-over/",
-   "source": "GamesRadar",
-   "title": "The Witcher 4 devs say Geralt's story isn't done, but \"his role is changing\" as Ciri takes over",
-   "summary": "CD Projekt Red \"couldn't imagine\" the game without Geralt",
-   "content": "null The Witcher 4 marks a massive turning point for CD Projekt Red's beloved RPG series by sidelining longtime protagonist Geralt of Rivia for Ciri, although somewhat curiously, Geralt will remain a supporting character in the upcoming sequel. GamesRadar+ recently sat down The Witcher 4 cinematic director Kajetan Kapuscinski, and although we talked about a range of topics, we had to ask about where Geralt fits into the overall Witcher framework now that Ciri's taken the lead. Kapuscinski points out that it's arguable who's the main, main protagonist of Andrej Sapkowski's dark fantasy book series, on which the games are based. \"It's all about them, and it was all about them in the previous game as well. And we just thought it's the obvious thing to have him in the in the next game because their relationship is evolving,\" says Kapuscinski. \"A huge part of The Witcher 3: Wild Hunt was Geralt maturing as a parent, right? \"But after that there is a new stage in the relationship, and that also comes with him being there for Ciri because, you know, he will always be part of her story, right? The role will change. The relationship can change.\" More generally, Kapuscinski says Ciri is a chance to introduce a new generation of RPG fans to The Witcher universe, but he also stresses the importance of honoring the series' legacy by keeping Geralt in the fold. \"That's, in general, how we approach this title,\" he says. \"It's been years since Witcher 3: Wild Hunt was released, and with a new protagonist, we have this opportunity to bring in new players to the world of The Witcher and let them learn what it means to become a Witcher together with Ciri. \"But at the same time, we have huge respect to our legacy, to what we've done so far with the franchise, and we want to bring a lot of that familiarity and things that our fans love to the title as well. So yeah, I like we couldn't imagine the game without without Geralt ... It's not like the story of Geralt is done, it's more like his role is changing.\" CDPR has confirmed that Geralt won't be playable at all in The Witcher 4 , and although the studio is staying tight-lipped about just how prominently he's featured in the sequel, the developers have also made clear this is very much Ciri's moment. \"[Geralt's] story has ended in a way,\" production director Gosia Mitrega said in a recent interview. \"This is a new story about her. We want to frame it in a way where there’s a space for her to shine.\" Lady Gaga's Witcher 4 character is \"extremely smart\" and \"strategic,\" says CD Projekt Red lead, but she also \"has this nature of devouring people like pizza\"",
-   "image": "https://cdn.mos.cms.futurecdn.net/fUjhXtgeCSYE7Trfex3aDN-1920-80.jpg",
-   "ts": 1797368318.2746916,
-   "msg": 1793
-  },
   "b370acff2200": {
    "url": "https://insider-gaming.com/watch-dogs-legion-is-set-to-return-with-a-directors-cut-including-new-content/",
    "source": "Insider Gaming",
@@ -11821,7 +11823,17 @@
    "image": "https://cdn.mos.cms.futurecdn.net/XhzM96SBnwvZNqobaFNQVY-1920-80.jpg",
    "ts": 1798053413.5370557,
    "msg": 2144
+  },
+  "faa5333ac0ac": {
+   "url": "https://www.pcgamer.com/software/ai/brotato-suspends-steam-workshop-support-because-of-malicious-mods-being-made-with-ai-we-feared-for-the-safety-of-brotato-modded-players/",
+   "source": "PC Gamer",
+   "title": "Brotato suspends Steam Workshop support because of malicious mods being made with AI: 'We feared for the safety of Brotato modded players'",
+   "summary": "The suspension is temporary, but going forward Brotato mods will have to be approved by the game's developers before they're made available to the public.",
+   "content": "null Released in 2023, Brotato is a hit top-down arena shooter in which you play a bipedal spud packing serious heat. It holds an \"overwhelmingly positive\" rating on Steam across more than 117,000 user reviews, and despite being more than three years old it consistently puts up five-figure concurrent player counts on the platform. It also has what appears to be a pretty active Steam Workshop —but that's now been \"temporarily suspended\" because of what developer Evil Empire called \"the rise of malicious mods posted by ill-intent users.\" \"In our day and age, with the rise of AI facilitating the creation of such mods, the amount of malicious mods posted each day reached a critical point where we feared for the safety of Brotato modded players,\" the studio wrote . \"That is why Valve, being aware of our multiple reports on virus mods, took the decision to temporarily suspend new additions to the workshop.\" That suggests it was actually Valve's call to suspend the Brotato workshop, but it will be up to Evil Empire to clean up the mess and bring it back. The studio said that going forward, mods will require approval from developers to ensure they're safe before they can be downloaded—but with the holidays upon us, Evil Empire is taking a break, and so there will be no new mods or updates (aside from basic stuff like names, descriptions, and images) until they're back. \"We are truly sorry for the modding community who has to suffer because of the actions of a few people. But as we exchanged with Valve on the matter, the guideline is clear: safety comes first,\" Evil Empire said. \"We will keep you updated on the situation. In the meantime, take care of yourselves Brotatoes. Make sure you're being careful when you download mods, look for signs (if it's a copy of a very popular mod, if the user posted several mods in the span of just a few minutes, etc.) and report any mods that you fear might be malicious.\" The rise of AI has created real headaches for just about everyone involved in the modding scene: Apart from people using it maliciously, some also use it to generate clones of existing mods which they then upload as their own work . Nexus Mods was recently forced to adopt an AI disclosure policy in the face of increasing AI use—but it also acknowledged that not everyone is going to abide by the policy, and there's not a whole lot it can do about that. Kwizly poll: How many games did you finish this year? 2027 games : All the upcoming games Best PC games : Our all-time favorites Free PC games : Freebie fest Best FPS games : Finest gunplay Best RPGs : Grand adventures Best co-op games : Better together",
+   "image": "https://cdn.mos.cms.futurecdn.net/ZFZ3aYNCYqBPiexXcko4za-1920-80.jpg",
+   "ts": 1798055872.6193416,
+   "msg": 2145
   }
  },
- "updated_at": "2026-12-23T19:20:49Z"
+ "updated_at": "2026-12-23T20:01:48Z"
 }
