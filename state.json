@@ -1,19 +1,6 @@
 {
  "telegram_offset": 990434175,
  "seen": {
-  "4f4d89223df0": 1796842650.34665,
-  "6b9c452d9f06": 1796842683.4921908,
-  "fc5484f78883": 1796842683.492224,
-  "97f580726069": 1796842683.492232,
-  "bc79c29e04d6": 1796842683.492239,
-  "5fa5d82dffc1": 1796842685.1643171,
-  "8d335e5fc581": 1796842685.1643817,
-  "511fb4b22f80": 1796842686.775124,
-  "831c6ddce970": 1796842688.4030051,
-  "39e98ac48474": 1796842706.5240302,
-  "9cbf10c9a1c0": 1796842706.524061,
-  "155ffab8b3fd": 1796842708.3349733,
-  "9255b9d6e7f5": 1796842708.3350646,
   "4fd52fd51ded": 1796847004.27614,
   "6778aa89c0fd": 1796847004.27614,
   "1e3d407a3055": 1796847016.2127337,
@@ -2146,45 +2133,15 @@
   "3b8fcb1acaee": 1798050234.5350497,
   "5f13b5ad4d2f": 1798050234.53506,
   "9916ded298ee": 1798050234.5350764,
-  "29c11e8d7100": 1798050234.535084
+  "29c11e8d7100": 1798050234.535084,
+  "a3168e528104": 1798053413.0430803,
+  "992718c80457": 1798053413.0431135,
+  "60dc350cc6cf": 1798053413.0431292,
+  "b918652d38fb": 1798053414.737171,
+  "8d42fd182ddd": 1798053414.73724,
+  "af71d2414996": 1798053414.7372522
  },
  "sent": [
-  {
-   "id": "bc79c29e04d6",
-   "ts": 1796842683.9641995,
-   "source": "Gematsu",
-   "title": "MR. RECORDS launches March 25, 2027",
-   "game": "MR. RECORDS",
-   "event": "mr records release date announced",
-   "msg": 1323
-  },
-  {
-   "id": "8d335e5fc581",
-   "ts": 1796842685.57501,
-   "source": "IGN",
-   "title": "Story of Seasons Celebrates 30 Years With New Art, Special Giveaway",
-   "game": "Story of Seasons",
-   "event": "story of seasons celebrates 30th anniversary",
-   "msg": 1324
-  },
-  {
-   "id": "511fb4b22f80",
-   "ts": 1796842687.2028854,
-   "source": "GamesRadar",
-   "title": "Star Wars Galactic Racer's Biddy Blas actor: \"I'm in tears\"",
-   "game": "Star Wars Galactic Racer",
-   "event": "star wars galactic racer actor reaction",
-   "msg": 1325
-  },
-  {
-   "id": "9cbf10c9a1c0",
-   "ts": 1796842707.1348639,
-   "source": "Insider Gaming",
-   "title": "Asha Sharma Highlights “More Than 50 Improvements” to Xbox in 2026",
-   "game": "",
-   "event": "xbox highlights 50 console improvements in 2026",
-   "msg": 1326
-  },
   {
    "id": "fca79326bb75",
    "ts": 1796847016.9441347,
@@ -8853,19 +8810,18 @@
    "game": "Star Wars: Knights of the Old Republic II - The Sith Lords",
    "event": "saber ceo hints at kotor 2 remake",
    "msg": 2143
+  },
+  {
+   "id": "60dc350cc6cf",
+   "ts": 1798053413.5370498,
+   "source": "PC Gamer",
+   "title": "Team Cherry delivers for the holidays: A new Silksong expansion is coming next year",
+   "game": "Hollow Knight: Silksong",
+   "event": "hollow knight silksong steelslayer expansion announced",
+   "msg": 2144
   }
  ],
  "pending": {
-  "65154fa13bff": {
-   "url": "https://insider-gaming.com/1047-games-failures-multiple-games/",
-   "source": "Insider Gaming",
-   "title": "1047 Games Addresses Multiple Failures and Promises More Games",
-   "summary": "1047 Games, the developer behind Splitgate and Empulse, has promised more games months after a string of major failures. The post 1047 Games Addresses Multiple Failures and Promises More Games appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1797368316.4557586,
-   "msg": 1792
-  },
   "70edc2f5c7a5": {
    "url": "https://www.gamesradar.com/games/the-witcher/the-witcher-4-devs-say-geralts-story-isnt-done-but-his-role-is-changing-as-ciri-takes-over/",
    "source": "GamesRadar",
@@ -11855,7 +11811,17 @@
    "image": "https://assetsio.gnwcdn.com/Star-Wars-KOTOR-2.webp?width=690&quality=85&format=jpg&auto=webp",
    "ts": 1798050234.9953752,
    "msg": 2143
+  },
+  "60dc350cc6cf": {
+   "url": "https://www.pcgamer.com/games/action/team-cherry-delivers-for-the-holidays-a-new-silksong-expansion-is-coming-next-year/",
+   "source": "PC Gamer",
+   "title": "Team Cherry delivers for the holidays: A new Silksong expansion is coming next year",
+   "summary": "Steelslayer, like Sea of Sorrow before it, will be free for all players.",
+   "content": "null Less than two weeks after the release of the first Hollow Knight: Silksong expansion Sea of Sorrow , Team Cherry has announced that the second one is in the works and expected to be out in 2027, free for all players. \"The sleeping blades have woken, and they’re bringing with them all the exciting stuff you’d expect—new lethal boss fights, new tools to expand your arsenal, awesome new music from Chris, and more!\" Team Cherry revealed on its website . \"Leading the deadly unit is a very important character in the Hollow Knight universe: Steel Assassin Sharpe—a Kickstarter backer character originally conceived by Jaspal Boodram. Sharpe’s squad, and the whole Steelslayer adventure, will be descending on Pharloom in 2027, free for all players!\" A new Silksong expansion is going to have a lot of people here at PC Gamer very excited, and that's also very true of everyone else: Just 12 hours after the Steelslayer video was posted to YouTube, it attracted more than 3.1 million views and 248,000 likes. That's hype , baby. The new expansion is the big deal in this update, but the Sea of Sorrow expansion didn't go ignored. A small patch that went live on PC yesterday will \"resolve a few niggling issues and should provide a more consistent experience for most players,\" Team Cherry said, adding that the update should arrive on consoles in early 2027. The studio also shared the full Sea of Sorrow soundtrack, composed by Christopher Larkin, which is now up on YouTube. It's pretty ace! The update concludes with links to \"three stylish new games by three of our friends\": Blokkan: Secret of the Walking City Radio Rain The Botanist and the Translator And finally, a promise of more to come: \"2027 is shaping up to be another huge year for Team Cherry (including an important anniversary date close on the horizon!), and we’ve lots more exciting things coming together that we’re dying to share with you.\" Kwizly poll: How many games did you finish this year? 2027 games : All the upcoming games Best PC games : Our all-time favorites Free PC games : Freebie fest Best FPS games : Finest gunplay Best RPGs : Grand adventures Best co-op games : Better together",
+   "image": "https://cdn.mos.cms.futurecdn.net/XhzM96SBnwvZNqobaFNQVY-1920-80.jpg",
+   "ts": 1798053413.5370557,
+   "msg": 2144
   }
  },
- "updated_at": "2026-12-23T18:27:51Z"
+ "updated_at": "2026-12-23T19:20:49Z"
 }
