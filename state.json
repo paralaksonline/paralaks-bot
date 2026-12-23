@@ -1,24 +1,6 @@
 {
  "telegram_offset": 990434175,
  "seen": {
-  "e48a4ed9c53d": 1796815652.1066442,
-  "3433694abff6": 1796815652.1066442,
-  "8261e73164bb": 1796815652.1066442,
-  "0bfe133f68e9": 1796815652.1066442,
-  "da7d32219f7d": 1796815652.1066442,
-  "17209ff9f3de": 1796815652.1066442,
-  "45dcf33bf90c": 1796815652.1066442,
-  "8667d09a443f": 1796815697.1898906,
-  "e7b6b23c554a": 1796815697.1899273,
-  "e9d274c94acd": 1796815709.71771,
-  "ff4c156e7f95": 1796815711.487755,
-  "b5a04e64b10c": 1796815713.3724043,
-  "ff3bb8911138": 1796815715.2042918,
-  "5a1f9d4ea3af": 1796815715.2043538,
-  "d40f59bc3aaa": 1796815716.936848,
-  "a5ed05bccbee": 1796815755.1998377,
-  "5085c432135d": 1796815756.9981794,
-  "ebe8f834683d": 1796815760.640991,
   "e224d16495b6": 1796821121.545369,
   "36756069c6e5": 1796821121.545369,
   "ca3c996c7e09": 1796821121.545369,
@@ -2226,90 +2208,17 @@
   "7e408802d1c1": 1798023582.1390212,
   "11c613c09db5": 1798023582.1390212,
   "76652348cea1": 1798023582.1390212,
-  "ebeaf5d89a15": 1798023655.8605871
+  "ebeaf5d89a15": 1798023655.8605871,
+  "1ab16431e482": 1798025969.9181347,
+  "c1c0a1174d05": 1798025969.9181347,
+  "8f36682fb8f1": 1798025969.9181347,
+  "358497e5fea1": 1798025969.9181347,
+  "3a3d9d6ef2bc": 1798025999.9994895,
+  "ccea54b0d48c": 1798025999.9995184,
+  "a6837e6169d5": 1798026001.7161791,
+  "d3ab16996ba4": 1798026001.7162857
  },
  "sent": [
-  {
-   "id": "e7b6b23c554a",
-   "ts": 1796815708.51759,
-   "source": "Insider Gaming",
-   "title": "Kicks Transfers from Mandatory, Set to Join Team Liquid",
-   "game": "Valorant",
-   "event": "kicks transfers to team liquid valorant roster",
-   "msg": 1272
-  },
-  {
-   "id": "e9d274c94acd",
-   "ts": 1796815710.2876244,
-   "source": "Polygon",
-   "title": "The Witcher 4 Appears on Storefronts, Teasing a Big The Game Awards Announcement",
-   "game": "The Witcher 4",
-   "event": "the witcher 4 listed on xbox store before tga",
-   "msg": 1273
-  },
-  {
-   "id": "ff4c156e7f95",
-   "ts": 1796815712.1722906,
-   "source": "Polygon",
-   "title": "GTA 6 and 007 First Light Are Among the BAFTA 2027 Games Awards Finalists",
-   "game": "",
-   "event": "gta 6 and 007 first light bafta games awards finalists",
-   "msg": 1274
-  },
-  {
-   "id": "b5a04e64b10c",
-   "ts": 1796815714.0041633,
-   "source": "Insider Gaming",
-   "title": "EXCLUSIVE: Injustice 3 Story Synopsis Reveals First Game Details",
-   "game": "Injustice 3",
-   "event": "injustice 3 story synopsis details leaked",
-   "msg": 1275
-  },
-  {
-   "id": "5a1f9d4ea3af",
-   "ts": 1796815715.736723,
-   "source": "Eurogamer",
-   "title": "New report seemingly reveals Nintendo has been using \"NDSR\" on the Switch 2, upscaling tech similar to PlayStation 5's remarkable \"PSSR\"",
-   "game": "",
-   "event": "nintendo switch 2 ndsr upscaling technology reported",
-   "msg": 1276
-  },
-  {
-   "id": "d40f59bc3aaa",
-   "ts": 1796815717.6064317,
-   "source": "Insider Gaming",
-   "title": "Build a Rocket Boy Creditors Approve Plans to Pursue $200 Million Litigation Against YouTuber",
-   "game": "",
-   "event": "build a rocket boy creditors approve litigation against youtuber",
-   "msg": 1277
-  },
-  {
-   "id": "a5ed05bccbee",
-   "ts": 1796815755.7980626,
-   "source": "VGC",
-   "title": "After Meta laid off most of its staff, Batman Arkham Shadow studio Camouflaj is now indie and releasing Lumines Arise VR",
-   "game": "Lumines Arise VR",
-   "event": "camouflaj goes indie releases lumines arise vr",
-   "msg": 1278
-  },
-  {
-   "id": "5085c432135d",
-   "ts": 1796815759.4408329,
-   "source": "GamesRadar",
-   "title": "Saudi Arabian PIF reportedly looking to merge EA with own Savvy Games Group after $55 billion buyout",
-   "game": "",
-   "event": "saudi pif reportedly planning ea merger with savvy",
-   "msg": 1279
-  },
-  {
-   "id": "ebe8f834683d",
-   "ts": 1796815761.2249815,
-   "source": "PC Gamer",
-   "title": "'You thought you were just playing Solitaire': Ex-Microsoft engineer Dave Plummer explains how Windows games weren't just for fun but had real purpose",
-   "game": "Solitaire",
-   "event": "ex microsoft engineer explains purpose of windows games",
-   "msg": 1280
-  },
   {
    "id": "f72526a0a8a1",
    "ts": 1796821133.3682766,
@@ -9257,29 +9166,27 @@
    "game": "Star Wars: Knights of the Old Republic Remake",
    "event": "star wars kotor remake not on game pass",
    "msg": 2128
+  },
+  {
+   "id": "ccea54b0d48c",
+   "ts": 1798026000.5160766,
+   "source": "VGC",
+   "title": "Star Wars: KoTOR remake publisher Saber open to Mass Effect revival",
+   "game": "Mass Effect",
+   "event": "saber discusses potential mass effect revival",
+   "msg": 2129
+  },
+  {
+   "id": "d3ab16996ba4",
+   "ts": 1798026002.2163448,
+   "source": "Eurogamer",
+   "title": "Mortal Shell 2, one of the most brutal Soulslikes, reaches an \"incredibly rewarding\" sales milestone",
+   "game": "Mortal Shell 2",
+   "event": "mortal shell 2 tops 1 million sales",
+   "msg": 2130
   }
  ],
  "pending": {
-  "1a0d96ffc2b5": {
-   "url": "https://www.polygon.com/gta-6-pc-ps5-mod-menu-leonida-fitgirlrepack-reddit-mildfrumple/",
-   "source": "Polygon",
-   "title": "GTA 6's Out of Control Mods Have Pirates Feeling Smug",
-   "summary": "GTA 6 mods on PC and PS5 have some fans gloating about port naysayers, or to Rockstar parent company Take-Two",
-   "content": "Ever since Grand Theft Auto 6 leaker Cyberleek released an apparent build of Rockstar Games' open-world game on the internet, it's like all hell has broken loose . Savvy hackers who are reverse engineering the game are still optimizing it, but the base game is now stable enough that some are beginning to experiment with mods. These unofficial GTA 6 mods offer experiences unlike anything on the base console version of the game.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta6mod1.JPG",
-   "ts": 1797358567.3494453,
-   "msg": 1777
-  },
-  "fa3752d174a4": {
-   "url": "https://www.gamesradar.com/games/rpg/star-wars-knights-of-the-old-republic-remake-will-be-the-biggest-remake-ever-studio-hopes-even-though-its-ceo-didnt-initially-realize-what-a-big-deal-the-og-rpg-was/",
-   "source": "GamesRadar",
-   "title": "Star Wars: Knights of the Old Republic Remake \"will be the biggest remake ever,\" studio hopes",
-   "summary": "Saber boss Matthew Karch is \"proud of our team for moving heaven and earth to get here\"",
-   "content": "<p>I'm GamesRadar+'s Deputy News Editor, working alongside the rest of the news team to deliver cool gaming stories that we love. After spending more hours than I can count filling The University of Sheffield's student newspaper with Pokemon and indie game content, and picking up a degree in Journalism Studies, I started my career at GAMINGbible where I worked as a journalist for over a year and a half. I then became TechRadar Gaming's news writer, where I sourced stories and wrote about all sorts of intriguing topics. In my spare time, you're sure to find me on my Nintendo Switch or PS5 playing through story-driven RPGs like Xenoblade Chronicles and Persona 5 Royal, nuzlocking old Pokemon games, or going for a Victory Royale in Fortnite.</p> Star Wars: Knights of the Old Republic Remake 's re-reveal at this year's Game Awards was easily one of the most exciting announcements of the show, and now, CEO of developer Saber Interactive is setting a huge target for the game – the studio hopes it'll be \"the biggest remake ever.\" Yes, bigger than any other remake – surpassing everything from the new Legend of Zelda: Ocarina of Time revamp to Resident Evil 4 and the Final Fantasy 7 Remake trilogy. As spotted by PC Gamer , that's all according to a LinkedIn post from Saber Interactive CEO Matthew Karch. \"In 2011, Saber developed Halo: Combat Evolved Anniversary, reinventing the 'remake' genre with technology created by my partner Andrey that Microsoft ultimately patented for running two game engines simultaneously,\" he begins , presumably referring to fellow Saber co-founder Andrey Iones. \"15 years later we are upping the ante with what we hope will be the biggest remake ever.\" The enormity of the KOTOR remake clearly isn't something that Karch has had in his mind from the get-go, though, as he admits he didn't initially realize quite how big of a deal the OG RPG was. \"When Saber acquired the rights to do KOTOR, I don't think I entirely understood the extent of the impact that the original game has had on its millions of fans,\" he says. \"It has taken multiple acquisitions, team reconfigurations, and years of patience to get to our announcement this past week. Proud of our team for moving heaven and earth to get here. I think this one is going to be big.\" There's still no launch window for the KOTOR Remake, but seeing it properly, over five years since its initial reveal, is plenty for fans to chew on for now. Here's hoping we won't be waiting much longer. Knights of the Old Republic Remake ditches the D&D-based combat of the original, and honestly, good riddance.",
-   "image": "https://cdn.mos.cms.futurecdn.net/3ausvqxv7YP9dgvDEYZseT-1920-80.jpg",
-   "ts": 1797358568.902527,
-   "msg": 1778
-  },
   "c841833d0d04": {
    "url": "https://www.gamesradar.com/games/action/hollow-knight-silksong-sleuths-think-theyve-already-found-what-the-next-dlc-is-about-and-team-cherry-may-have-given-us-our-first-hint-over-a-year-ago/",
    "source": "GamesRadar",
@@ -12259,7 +12166,27 @@
    "image": "https://assetsio.gnwcdn.com/kotor-remake-gameplay-screen-2.jpg?width=690&quality=85&format=jpg&auto=webp",
    "ts": 1798021000.890841,
    "msg": 2128
+  },
+  "ccea54b0d48c": {
+   "url": "https://www.videogameschronicle.com/news/star-wars-kotor-remake-publisher-saber-open-to-mass-effect-revival/",
+   "source": "VGC",
+   "title": "Star Wars: KoTOR remake publisher Saber open to Mass Effect revival",
+   "summary": "Saber says it has internally discussed the possibility of working on Mass Effect",
+   "content": "Saber says it has internally discussed the possibility of working on Mass Effect… Source",
+   "image": "https://www.videogameschronicle.com/files/2020/08/Mass-Effect-2-a.jpg",
+   "ts": 1798026000.5160813,
+   "msg": 2129
+  },
+  "d3ab16996ba4": {
+   "url": "https://www.eurogamer.net/mortal-shell-2-one-million-sales-major-update-2027",
+   "source": "Eurogamer",
+   "title": "Mortal Shell 2, one of the most brutal Soulslikes, reaches an \"incredibly rewarding\" sales milestone",
+   "summary": "Brutal action RPG Mortal Shell 2 has surpassed 1 million copies sold, publisher Playstack has announced. The game, released in August on PC, PS5 and Xbox Series X/S, achieved the sales milestone in four months. Read more",
+   "content": "",
+   "image": "https://assetsio.gnwcdn.com/mortal-shell-2-headline_MfuFeXZ.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "ts": 1798026002.2163491,
+   "msg": 2130
   }
  },
- "updated_at": "2026-12-23T11:04:50Z"
+ "updated_at": "2026-12-23T11:43:58Z"
 }
