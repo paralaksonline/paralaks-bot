@@ -1,42 +1,6 @@
 {
  "telegram_offset": 990434175,
  "seen": {
-  "42fb1b7e83d6": 1796926519.1159642,
-  "d402d63281ac": 1796926519.1159642,
-  "1b39499766af": 1796926519.1159642,
-  "a061a8c82945": 1796926607.6934588,
-  "efa259c97c67": 1796926609.5879335,
-  "908c17083488": 1796926611.494436,
-  "e380dc381217": 1796926613.3647156,
-  "98d1131a386b": 1796926615.1866522,
-  "dcfb53ad4ff6": 1796926617.022981,
-  "eac4ff582fa2": 1796926622.3780925,
-  "3e87ee6204e5": 1796926624.2595916,
-  "a38bcf2cab1e": 1796926767.3173647,
-  "6753f4694a37": 1796926769.9991348,
-  "d43b26e69792": 1796926769.9992113,
-  "cda22993d880": 1796926771.7547784,
-  "10b6bef16e43": 1796932072.6714919,
-  "04ef3a7ad47c": 1796932072.6714919,
-  "c4cc80a9c2b5": 1796932072.6714919,
-  "f10a17b1a902": 1796932141.7157462,
-  "dc6e6dae9729": 1796932143.3385835,
-  "eff33f4b5153": 1796932144.8740032,
-  "b2164011ee9d": 1796932144.8740795,
-  "b0515f715a5a": 1796932146.4005213,
-  "7f95605e3fbe": 1796932147.9638042,
-  "d7dbf0ccfbf0": 1796932149.6967869,
-  "4ce4a5fde987": 1796932151.2129714,
-  "418e0f4e1609": 1796936223.2786689,
-  "2b42e6b2e380": 1796936241.1833022,
-  "0dc646634b6b": 1796936241.1833382,
-  "e66b9b9a33c4": 1796936242.7644506,
-  "8f032da51384": 1796936244.3472612,
-  "431ddc5daadc": 1796936244.34815,
-  "7af5009ad41b": 1796936244.3481596,
-  "25124ad34a41": 1796936245.901942,
-  "fd3be6e4472a": 1796936247.5532675,
-  "9094985cdbaa": 1796940657.0349343,
   "db1ecdf02b60": 1796940684.076604,
   "d3712be021f3": 1796940685.622164,
   "b8f6beba3717": 1796940685.6222558,
@@ -2063,207 +2027,28 @@
   "76ef39647f49": 1798133244.716995,
   "c2198a073fe1": 1798133244.7170699,
   "da5009ae0868": 1798133244.7170763,
-  "b263dd9f6ab1": 1798133246.2416666
+  "b263dd9f6ab1": 1798133246.2416666,
+  "e8e0b43d4b27": 1798149955.879696,
+  "2b050bd909d7": 1798149955.879696,
+  "67b722ee5f38": 1798149955.879696,
+  "a5299b9ace23": 1798149955.879696,
+  "5178bce831ac": 1798149995.029264,
+  "4f2e24d94985": 1798149995.0292974,
+  "dcfd09ecec42": 1798149995.0293097,
+  "7ed435699983": 1798149995.029314,
+  "b24eb52e5265": 1798149995.0293198,
+  "cb490b2173c2": 1798149996.6668015,
+  "d04f2145149c": 1798149998.3362415,
+  "95ba57cbd9cd": 1798149998.3363569,
+  "a3fbd21897b9": 1798150033.5868504,
+  "dc774d0cac35": 1798150033.5868835,
+  "4e6fefe85740": 1798150033.5868905,
+  "664e14a85494": 1798150035.2268233,
+  "a47888a2bc49": 1798150035.226891,
+  "9bc027fcbfd2": 1798150035.2269022,
+  "3e1dc6e07f7a": 1798150036.8665495
  },
  "sent": [
-  {
-   "id": "a061a8c82945",
-   "ts": 1796926608.3878508,
-   "source": "VGC",
-   "title": "Housemarque explains why Saros didn’t get co-op: ‘We wanted to create something new’",
-   "game": "Saros",
-   "event": "housemarque explains why saros did not get co-op",
-   "msg": 1404
-  },
-  {
-   "id": "efa259c97c67",
-   "ts": 1796926610.2943323,
-   "source": "Polygon",
-   "title": "Autumn Takashiro region treasure hunt location in Forza Horizon 6",
-   "game": "Forza Horizon 6",
-   "event": "forza horizon 6 autumn takashiro treasure hunt location",
-   "msg": 1405
-  },
-  {
-   "id": "908c17083488",
-   "ts": 1796926612.164562,
-   "source": "Insider Gaming",
-   "title": "Riot Games Bans LoL and Valorant Pros From Prediction Markets",
-   "game": "League of Legends",
-   "event": "riot games bans lol and valorant pros from prediction markets",
-   "msg": 1406
-  },
-  {
-   "id": "e380dc381217",
-   "ts": 1796926613.986561,
-   "source": "PC Gamer",
-   "title": "Rockstar chose GTA 6's location because 'Florida is a good place to give you a wide range of craziness'",
-   "game": "Grand Theft Auto VI",
-   "event": "rockstar chose gta 6 location because florida is crazy",
-   "msg": 1407
-  },
-  {
-   "id": "98d1131a386b",
-   "ts": 1796926615.8228633,
-   "source": "Insider Gaming",
-   "title": "Scooby-Doo! Skins Come to Dead by Daylight",
-   "game": "Dead by Daylight",
-   "event": "scooby-doo skins come to dead by daylight",
-   "msg": 1408
-  },
-  {
-   "id": "dcfb53ad4ff6",
-   "ts": 1796926621.1779873,
-   "source": "PC Gamer",
-   "title": "Control Resonant gets a free demo on Steam, plus a major update that adds photo mode and 'Story mode' difficulty",
-   "game": "Control Resonant",
-   "event": "control resonant gets free demo and major update with photo mode",
-   "msg": 1409
-  },
-  {
-   "id": "eac4ff582fa2",
-   "ts": 1796926623.0594923,
-   "source": "Insider Gaming",
-   "title": "Wardogs To Add New Map and Night Mode in 2027",
-   "game": "Wardogs",
-   "event": "wardogs to add new map and night mode in 2027",
-   "msg": 1410
-  },
-  {
-   "id": "3e87ee6204e5",
-   "ts": 1796926624.800084,
-   "source": "Polygon",
-   "title": "Liam McIntyre on doing WHAT in mocap?!",
-   "game": "",
-   "event": "liam mcintyre talks about motion capture for wolverine",
-   "msg": 1411
-  },
-  {
-   "id": "a38bcf2cab1e",
-   "ts": 1796926768.7990086,
-   "source": "Insider Gaming",
-   "title": "Head of LoL Esports Denies Plans to Merge LCS and CBLOL",
-   "game": "League of Legends",
-   "event": "lol esports head denies lcs cblol merger plans",
-   "msg": 1412
-  },
-  {
-   "id": "d43b26e69792",
-   "ts": 1796926770.5546424,
-   "source": "GamesRadar",
-   "title": "Quote of the Day from RPG legend Josh Sawyer: \"Not everyone needs to be awesome\"",
-   "game": "Fallout: New Vegas",
-   "event": "josh sawyer says not everyone needs to be awesome",
-   "msg": 1413
-  },
-  {
-   "id": "cda22993d880",
-   "ts": 1796926772.328455,
-   "source": "GamesRadar",
-   "title": "State of Decay 3 lead calls Microsoft split \"a challenge,\" but credits former devs for the game now",
-   "game": "State of Decay 3",
-   "event": "state of decay 3 lead calls microsoft split a challenge",
-   "msg": 1414
-  },
-  {
-   "id": "f10a17b1a902",
-   "ts": 1796932142.1384535,
-   "source": "IGN",
-   "title": "Indie Game Drunken Goddess Reflux Sells 1 Million Copies After Cancelling Demo to Prevent AI Cloning",
-   "game": "Drunken Goddess Reflux",
-   "event": "drunken goddess reflux sells 1 million copies",
-   "msg": 1415
-  },
-  {
-   "id": "dc6e6dae9729",
-   "ts": 1796932143.6736863,
-   "source": "IGN",
-   "title": "Girls' Frontline 2's Biggest Update Tells a Dramatic Story of Crisis and All-Out War",
-   "game": "Girls' Frontline 2",
-   "event": "girls frontline 2 receives major update",
-   "msg": 1416
-  },
-  {
-   "id": "b2164011ee9d",
-   "ts": 1796932145.200386,
-   "source": "PC Gamer",
-   "title": "Here's the Path of Exile 2 release time for your region",
-   "game": "Path of Exile 2",
-   "event": "path of exile 2 full release launch time",
-   "msg": 1417
-  },
-  {
-   "id": "b0515f715a5a",
-   "ts": 1796932146.7636507,
-   "source": "Polygon",
-   "title": "GTA 6's Best Chapter Is the One Players Don’t Want to Finish",
-   "game": "GTA 6",
-   "event": "gta 6 players refuse to finish specific chapter",
-   "msg": 1418
-  },
-  {
-   "id": "7f95605e3fbe",
-   "ts": 1796932148.496664,
-   "source": "Insider Gaming",
-   "title": "100 Thieves Enters Riftbound As First Step into Competitive TCGs",
-   "game": "Riftbound",
-   "event": "100 thieves enters riftbound competitive scene",
-   "msg": 1419
-  },
-  {
-   "id": "d7dbf0ccfbf0",
-   "ts": 1796932150.012854,
-   "source": "Gematsu",
-   "title": "BioShock: The Collection ‘Legacy Edition’ updates now available",
-   "game": "BioShock: The Collection",
-   "event": "bioshock the collection legacy edition update released",
-   "msg": 1420
-  },
-  {
-   "id": "0dc646634b6b",
-   "ts": 1796936241.5642922,
-   "source": "IGN",
-   "title": "Humble’s Award Nomination Bundle Includes Citizen Sleeper, Disco Elysium, and 6 More Games for $15",
-   "game": "",
-   "event": "humble award nomination bundle released",
-   "msg": 1421
-  },
-  {
-   "id": "e66b9b9a33c4",
-   "ts": 1796936243.1471431,
-   "source": "IGN",
-   "title": "Embracer CEO Says Proving Company Can Lead Lord of the Rings Is 'Going to Take Time,' After It Went Through 2 Years of 'Reset Mode'",
-   "game": "",
-   "event": "embracer ceo discusses lord of the rings",
-   "msg": 1422
-  },
-  {
-   "id": "7af5009ad41b",
-   "ts": 1796936244.7017992,
-   "source": "GamesRadar",
-   "title": "GTA 6 took \"whatever bits of DNA were appropriate\" from Grand Theft Auto 4 and 5, Rockstar lead says",
-   "game": "Grand Theft Auto VI",
-   "event": "rockstar says gta 6 took dna from gta 4 and 5",
-   "msg": 1423
-  },
-  {
-   "id": "25124ad34a41",
-   "ts": 1796936246.3531296,
-   "source": "Insider Gaming",
-   "title": "LoL Preseason 2027 Will Come With a Huge Quality-of-Life Update",
-   "game": "League of Legends",
-   "event": "league of legends preseason 2027 quality of life update",
-   "msg": 1424
-  },
-  {
-   "id": "fd3be6e4472a",
-   "ts": 1796936248.0506525,
-   "source": "Insider Gaming",
-   "title": "Free Pokémon Pokopia DLC Stream Pack Released",
-   "game": "Pokémon Pokopia",
-   "event": "pokemon pokopia free stream pack dlc",
-   "msg": 1425
-  },
   {
    "id": "db1ecdf02b60",
    "ts": 1796940684.4220393,
@@ -8329,69 +8114,63 @@
    "game": "Star Wars: Knights of the Old Republic Remake",
    "event": "sw kotor remake original dev aspyr too big saber ceo",
    "msg": 2163
+  },
+  {
+   "id": "b24eb52e5265",
+   "ts": 1798149995.4667156,
+   "source": "PC Gamer",
+   "title": "Path of Exile 2 review: The pinnacle of modern action RPGs has arrived",
+   "game": "Path of Exile 2",
+   "event": "path of exile 2 review published",
+   "msg": 2164
+  },
+  {
+   "id": "cb490b2173c2",
+   "ts": 1798149997.13616,
+   "source": "IGN",
+   "title": "Fable Makes Divorce So Expensive That You Probably Won't Be Able To Marry Every NPC You Come Across",
+   "game": "Fable",
+   "event": "fable divorce system npc marriage details",
+   "msg": 2165
+  },
+  {
+   "id": "95ba57cbd9cd",
+   "ts": 1798149998.7470417,
+   "source": "GamesRadar",
+   "title": "Of all the GTA 6 details, throwing dog poop at NPCs is one Rockstar boss Rob Nelson's favorites",
+   "game": "Grand Theft Auto VI",
+   "event": "gta 6 dog poop mechanic details",
+   "msg": 2166
+  },
+  {
+   "id": "4e6fefe85740",
+   "ts": 1798150034.0267303,
+   "source": "Polygon",
+   "title": "Final Fantasy Resonance's Producer Snuck a Beloved Recurring Character Into the Game Late in Development",
+   "game": "Final Fantasy Resonance",
+   "event": "final fantasy resonance recurring character added",
+   "msg": 2167
+  },
+  {
+   "id": "9bc027fcbfd2",
+   "ts": 1798150035.6664624,
+   "source": "GamesRadar",
+   "title": "Final Fantasy 7 Revelation lets you tone down MAI after players told the devs she was too much",
+   "game": "Final Fantasy 7 Revelation",
+   "event": "final fantasy 7 revelation tone down mai",
+   "msg": 2168
+  },
+  {
+   "id": "3e1dc6e07f7a",
+   "ts": 1798150037.3150837,
+   "source": "PC Gamer",
+   "title": "Fable 4 devs support 'players who just want to break shit' because it's 'inherently funny': 'It's like taking away the swimming pool steps from your Sims'",
+   "game": "Fable",
+   "event": "fable devs chaos player freedom details",
+   "msg": 2169
   }
  ],
  "pending": {
-  "eb9a4898d4bb": {
-   "url": "https://www.gematsu.com/2026/12/muramasa-revenant-blades-the-tale-of-kisuke-gameplay",
-   "source": "Gematsu",
-   "title": "Muramasa: Revenant Blades ‘The Tale of Kisuke’ gameplay",
-   "summary": "Publisher Marvelous and developer Vanillaware have released a new gameplay video of side-scrolling action RPG …",
-   "content": "Publisher Marvelous and developer Vanillaware have released a new gameplay video of side-scrolling action RPG … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Muramasa-Gameplay-Kisuke_12-16-26.jpg",
-   "ts": 1797425131.0194294,
-   "msg": 1812
-  },
-  "519c9e5c6f03": {
-   "url": "https://www.ign.com/articles/gta-6-real-dimez-song-released-easter-egg-jason-credits",
-   "source": "IGN",
-   "title": "Rockstar Releases GTA 6's NSFW Real Dimez Song With a Fun Easter Egg That Makes One Version of the Lyrics Official Canon",
-   "summary": "The song that we help write in GTA 6 has finally been released, and the credits include a nod to Jason's contributions to the very NSFW lyrics.",
-   "content": "One of GTA 6 's best series of side quests is a complete change of pace. Rather than ingratiating themselves with Vice City's criminal underworld, Jason and Lucia can take a break to help out their buddy Dre'Quan , as he tries to get his record label off the ground. Warning! GTA 6 spoilers follow. The first act he's signed is the rap duo Real Dimez , made up of the endlessly entertaining Bae-Luxe and Roxy Rashad. When you first meet the pair, they're recording their debut. For whatever reason, Jason is trusted to help them choose between two sets of lyrics for their would-be hit, 'F*** These Hoes'. Even though we are free to choose from one of two options, it seems that we were all in agreement and chose the same lyrics, because they get posted everywhere. Now, it looks like Rockstar has noticed this, because the song has finally been released on streaming, and it includes those lyrics we all know and love by now (big NSFW warning!): Use me like a groupie ho Finger in my booty hole Fuck me 'til my coochie swole Make me cum, I lose control Thumb in, thumb out Ass up, tongue in, tongue out Thumb in, thumb out Ass up, tongue in, tongue out If you're wondering about the other version of the song, here are the lyrics ( once again, big NSFW warning! ): Wet lips, juicy kitty Ass fat, big ole' titties Wet lips, juicy kitty Ass fat, big ole' titties Honestly, I think when we were presented with the choice, most of us couldn't resist hearing Jason talk about booty hole. It pays off, because we get an absolute banger verse in a song that we'll go on to hear throughout the rest of the game, whether it's in the Real Dimez side quests or just on the radio. Now, the song is available on Apple Music , with Rockstar finally adding it to the GTA 6 offerings on the platform. No luck with Spotify yet, but hopefully it's not too far behind. The best part is that there's a little Easter Egg tucked away in the song's credits. Here, we can see that the in-universe characters get shoutouts — including Jason Duval himself, who is credited as a 'creative director' and 'lyricist.' Now, technically, Jason didn't write the lyrics, but he did step in to resolve a creative dispute regarding the lyrics, which I suppose is just as good. He and Lucia also move heaven and earth to help Dre'Quan and the Dimez, so they definitely deserve their flowers. In any case, it's good to see Rockstar canonize this version of the song. No sign of the other being release, I'm afraid. We’ve got the Official Grand Theft Auto 6 guide here on IGN, complete with comprehensive walkthroughs for every chapter and mission. No matter where you are in the story, you’ll want to check our guides to Chapter 1 Missables , Chapter 2 Missables , Chapter 3 Missables , and Chapter 4 Missables before moving on. Our guides and interactive map can also help you track down Standout Vehicles and Unique Weapon Variants , plus animals for Fishing and Hunting , collectibles like Discovered Styles , 1010 Murals , WAiNK Locations , and much more.",
-   "image": "https://assets-prd.ignimgs.com/2026/12/16/gta-6-real-dimez-1797418518258.jpg",
-   "ts": 1797425132.644962,
-   "msg": 1813
-  },
-  "cd7819a7d4ce": {
-   "url": "https://www.polygon.com/injustice-3-character-list-cameos/",
-   "source": "Polygon",
-   "title": "All DC Comics Characters Officially Confirmed in Injustice 3 (So Far)",
-   "summary": "Injustice 3 is coming out April 2027. Its reveal trailer showcased several characters new to the DC fighting game franchise.",
-   "content": "After too many years of waiting, fans of superhero fighting games finally got their wish: Injustice 3 was announced at The Game Awards 2026 . It will be released on April 27, 2027, or a whole decade after Injustice 2 dropped. Evil Superman returns (with a beard) to battle Batman and every other hero still on the side of good.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/injustice-3-batman-special-move.jpg",
-   "ts": 1797425134.28173,
-   "msg": 1814
-  },
-  "aeecf503afc8": {
-   "url": "https://www.pcgamer.com/games/world-of-warcraft/world-of-warcraft-forever-will-continue-to-nerf-its-prohibitively-expensive-raids-as-pricey-consumables-could-also-see-further-adjustments/",
-   "source": "PC Gamer",
-   "title": "World of Warcraft: Forever will continue to nerf its 'prohibitively expensive' raids, as pricey consumables could also see further adjustments",
-   "summary": "\"The launch difficulty of the raids missed the mark.\"",
-   "content": "<p><br></p> 2026 games : All the upcoming games Best PC games : Our all-time favorites Free PC games : Freebie fest Best FPS games : Finest gunplay Best RPGs : Grand adventures Best co-op games : Better together",
-   "image": "https://cdn.mos.cms.futurecdn.net/75gfSa2X3T2SC7CGCZCi6D-1920-80.png",
-   "ts": 1797425157.1337833,
-   "msg": 1815
-  },
-  "b945ff00c46c": {
-   "url": "https://www.polygon.com/the-witcher-4-ciri-trial-of-the-grasses-women-witchers-explained/",
-   "source": "Polygon",
-   "title": "The Witcher 4 Director Officially Confirms the Game Will Address Ciri's Big Controversy",
-   "summary": "Contrary to common belief, women can become witchers, and The Witcher 4 will explain Ciri's choice to undergo the Trial of the Grasses.",
-   "content": "When gamers first saw The Witcher 4 in Dec. 2024, the internet exploded — and not entirely in a good way. While most of us were hyped at the thought of returning to the Continent and embarking on new adventures with Ciri , others bemoaned the idea of Ciri becoming a full-fledged witcher as an affront to “canon” and “book lore.”",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/ciri-the-witcher-4-eyes.jpg",
-   "ts": 1797425158.7587948,
-   "msg": 1816
-  },
-  "8b07870028db": {
-   "url": "https://www.ign.com/articles/bioware-canadian-government-interest-died-down",
-   "source": "IGN",
-   "title": "BioWare Co-Founder Says the Canadian Government's Interest in Saving the Studio Has Died Down",
-   "summary": "Trent Oster fears that government interest in saving BioWare has \"died down,\" despite officials previously fighting to get the studio back from EA.",
-   "content": "BioWare co-founder Trent Oster has given us an update on efforts to save the studio after its closure. Unfortunately, the update is not a positive one. After some initial discussions, Oster now feels that the Canadian government is uninterested in saving BioWare. \"I think when the furor died down, so did the attention of the government,\" Oster said , responding to a fan on Twitter/X. Oster had previously likened government support to \"thick fog,\" saying that \"it looks solid, but as you approach it melts away.\" He alluded to that metaphor now, saying that he is \"continuing to punch fog.\" Shortly after the closure of BioWare and the cancelation of Mass Effect 5 was announced, politicians in Canada had their say . This included Opposition Leader Avi Lewis, who called out EA's recent acquisition by U.S. and Saudi Arabian investors. Additionally, he called for BioWare to receive \"federal support,\" but this never materialised. Canadian Opposition MP Don Davies also petitioned the government to step in and allow BioWare employees to buy the studio back from EA, but this doesn't seem to have amounted to anything either. Despite this, Oster is not giving up. \"The challenge is how to keep the idea front and center while not annoying the people who might help,\" he said. \"Every day is another dev looking for a job elsewhere.\" Oster was also pleased to see BioWare veteran Casey Hudson give the Save Mass Effect movement a shout-out at The Game Awards last week . \"Was great to hear all the support from all the developers,\" he said. \"If the mainstream entertainment industry ever realizes the depth of relationship RPG games engender they will be fighting to fund them.\" In any case, interest from fans certainly hasn't died down. Fan group We Are Mass Effect used money raised by the community to hire another billboard just outside of The Game Awards . The petition to save the Mass Effect series has 340,535 signatures at the time of writing. But for now, the future of BioWare's games remains uncertain. EA hasn't announced any plans for future games, and many fear that both Mass Effect and Dragon Age will be added to the pile of unused EA-owned IPs. Currently, Amazon's Mass Effect show remains in production .",
-   "image": "https://assets-prd.ignimgs.com/2026/10/22/me-1792674182792.jpg",
-   "ts": 1797428417.277272,
-   "msg": 1823
-  },
   "47beb88d60f2": {
    "url": "https://www.gamesradar.com/games/the-witcher/the-witcher-4-devs-couldnt-wait-to-bring-red-flag-iorveth-out-of-witcher-2-retirement-but-he-needed-a-bigger-stage-to-shine-on-first/",
    "source": "GamesRadar",
@@ -11331,7 +11110,67 @@
    "image": "https://cdn.mos.cms.futurecdn.net/iX35irUNSLzwoMjeGAkeKg-1920-80.jpg",
    "ts": 1798133245.041566,
    "msg": 2163
+  },
+  "b24eb52e5265": {
+   "url": "https://www.pcgamer.com/games/rpg/path-of-exile-2-review/",
+   "source": "PC Gamer",
+   "title": "Path of Exile 2 review: The pinnacle of modern action RPGs has arrived",
+   "summary": "A staggering achievement in the loot-driven genre that feels years ahead of its contemporaries.",
+   "content": "null Need to Know What is it? An action RPG with weighty, soulslike combat, buckets of loot, and expansive character build customization Release date December 11, 2026 Expect to pay Free-to-play Developer Grinding Gear Games Publisher Grinding Gear Games Reviewed on RTX 5090, Intel Core i9 12900K, 32GB RAM Steam Deck Verified Link Official site One might ask if having over 900 hours in an action RPG before it's even left early access is a testament to its quality or an indicator that I might have a problem. The answer, as I've learned over the last two years playing Path of Exile 2, is both. I can't help that I've found an action RPG that demands a lifetime commitment. I thought Diablo 4 was that game, but then I played PoE 2… and kept playing PoE 2. Grinding Gear Games created a game laser-targeted at me: a gorgeous, loot-filled fantasy action RPG with weighty combat and a staggering amount of customization. It's also free-to-play. Now that PoE 2's full release is here I can definitively say it's the greatest action RPG ever made. Sorry, Diablo 2. Look no further than the campaign and you'll see what I mean. Unlike most other seasonal action RPGs, PoE 2's opening 30+ hours—which must be replayed every reset—are where the 'real' game begins. The endless grind in the endgame has its own strengths, but the immaculate quality of PoE 2's six-act campaign is what sets it apart from its contemporaries. (Image credit: Tyler C. / Grinding Gear Games) Nowhere else am I trapped like prey and forced to listen to a poem recited by a mad-count-turned-wolf consumed by insatiable bloodlust while he leaps at me from the edges of my screen as he finishes each stanza. PoE 2 delivers grand scenes that fill its isometric perspective with vivid detail: A caravan of nomads crossing a crimson desert has metal walkways and fabric that sways in the wind, as if one wrong step would send me toppling overboard, and an abandoned prison weighs me down when the sea floods in through its crumbling walls. PoE 2 punctuates an adventure of randomized monsters and loot with setpieces that rival those of a FromSoftware game. None of it would work if the world didn't operate on a similar ruleset: dodge-rolling and tactical decision-making are just as important as powerful gear. This isn't Diablo, where after a few hours you're squashing crowds of monsters like ants. This is an action RPG where most of the time you're the ant trying desperately not to be squashed. The constant threat of death intensifies the loot chase, a crucial change to the usual action RPG formula that has spoiled me on games where the thrill of becoming a screen-clearing god wears out as fast as a stick of gum. That kind of power is possible in PoE 2, but the journey to get there is more satisfying than it is in any other action RPG I've played. Tricks of the trade (Image credit: Tyler C. / Grinding Gear Games) PoE 2's combat is rendered with a grotesque realism that begs me to reach out and touch it. Monsters freeze in place and shatter like glass; they twitch from electrification and smolder when set on fire. Swords cleave off chunks of flesh that slide along the floor, and traps fire off spikes that crackle like popcorn. Dynamic lighting and crunchy sound effects make all of its over 200 skills delightfully spectacular. It's what keeps me logging back in and creating new characters every few months. One league I'm playing a sorceress who zaps monsters and rains down massive comets from the sky, and in the next I'm playing a shadow (ie, rogue) who detonates so many gas clouds I need sunglasses to see what's going on. The interplay of skills, and the many ways you can modify their behavior, sends me down long rabbit holes trying to find what combination is the most effective and the most fun. A fireball isn't just a fireball in PoE 2. At any time, I can modify it to split into a dozen fireballs on impact or imbue it with chaos damage, giving it a dark purple hue. There are items that might ma",
+   "image": "https://cdn.mos.cms.futurecdn.net/HqAr77E6M2ejBJHk72NEeg-1920-80.jpg",
+   "ts": 1798149995.466724,
+   "msg": 2164
+  },
+  "cb490b2173c2": {
+   "url": "https://www.ign.com/articles/fable-cant-marry-every-npc-divorce",
+   "source": "IGN",
+   "title": "Fable Makes Divorce So Expensive That You Probably Won't Be Able To Marry Every NPC You Come Across",
+   "summary": "You can still marry whoever you want in Fable, but if they divorce you, they're taking half your money.",
+   "content": "One of the big selling points for Fable back in the day was that we could run around doing whatever we wanted. Usually, that involved a few killing sprees until we were sprouting devil horns, or marrying any NPC who showed an interest in us — and then having our spouses meet each other to see what would happen. The developers behind the Fable revival, Playground Games, are well aware of this, and have shown off some of the simulation features they've included this time around. That includes an expanded romance system that lets you try and woo most of the NPCs you come across, who will be into different kinds of players based on their personalities. Playground has now given us some more detail on how exactly this will work, and confirmed that, yes, you will be able to marry multiple people without their knowledge. However, you'll want to think twice before you do this, because if your spouses find out about one another, it could cost you big time. This came up in an interview with Game Informer . Here, associate narative director Craig Owens was asked if we could get into as many relationships as we want, to which he replied: \"I think it's true\". Playground co-founder Ralph Fulton then explained that the reason they're unsure is that while there's no in-game cap on spouses, the mechanics surrounding marriage might make it physically impossible to marry every NPC you come across. \"It's actually the fact that the way reputations and dispositions and traits interact is you can't please all of the people all of the time,\" Fulton said. \"So if [you] have done certain things, you have a set of reputations that make you appealing to one or more NPCs. The chances are somebody else is now not interested in romance with you [for] those very same reasons.\" Even if, somehow, you convinced everyone to like you, you'd still struggle to stay married to all of them. That is because the devs have brought back a mechanic from Fable 2, which will see the player occasionally blackmailed if they want to keep their bigamy a secret. Divorce will also hit you a lot harder this time around. \"It is something to be really careful of in our game because it can be punishingly expensive,\" Fulton explained. \"Because if you get divorced — if somebody finds out that you've been unfaithful, they will divorce you and they will take half your gold, which, depending on how wealthy you are at any given point, that can be a lot of gold.\" He went on to say that, in the event that you cheat and both parties find out, you could find yourself being divorced by both partners, which would be a huge hit to your savings. All this has nothing to do with the main story, but the devs expect players to sink their teeth into it. It's why Fable's main quest is roughly 20 hours long ; relatively short for an RPG these days. However, if you break up your hero duties with some family time now and then, it's likely that your playthrough will be much longer than this. Fable launches on February 23, 2027.",
+   "image": "https://assets-prd.ignimgs.com/2026/09/02/fable-character-blog-1788365010109.jpg",
+   "ts": 1798149997.1361654,
+   "msg": 2165
+  },
+  "95ba57cbd9cd": {
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/despite-all-of-gta-6s-details-throwing-dog-poop-at-npcs-is-one-rockstar-boss-rob-nelsons-favorites/",
+   "source": "GamesRadar",
+   "title": "Of all the GTA 6 details, throwing dog poop at NPCs is one Rockstar boss Rob Nelson's favorites",
+   "summary": "\"You can do this thing with dog s***\"",
+   "content": "<p>I'm GamesRadar+'s Deputy News Editor, working alongside the rest of the news team to deliver cool gaming stories that we love. After spending more hours than I can count filling The University of Sheffield's student newspaper with Pokemon and indie game content, and picking up a degree in Journalism Studies, I started my career at GAMINGbible where I worked as a journalist for over a year and a half. I then became TechRadar Gaming's news writer, where I sourced stories and wrote about all sorts of intriguing topics. In my spare time, you're sure to find me on my Nintendo Switch or PS5 playing through story-driven RPGs like Xenoblade Chronicles and Persona 5 Royal, nuzlocking old Pokemon games, or going for a Victory Royale in Fortnite.</p> One of the things that makes GTA 6 so special is its myriad of cool, tiny details, but when it comes to picking favorites, Rockstar North co-studio head Rob Nelson's answer might not be what you'd expect. You might have imagined him choosing something to do with the game's driving or expanded law enforcement system, but no – it's launching dog poop at unsuspecting NPCs. Speaking to VGC , Nelson laughs when asked about his favorite tiny detail, saying, \"I gave one of them to the South Park guys.\" Indeed, if you were keeping up with all the GTA 6 news before its launch, you'll know that we got one short snippet of footage in a rather unexpected place – an episode of South Park . \"We jumped on a call, and they said, 'Do you have something that you haven't shown anybody, like a big deal, something that we could have?'\" Nelson says, recalling how the collaboration went down. \"Because in the show, the adults are saying that GTA 6 is going to make things better in November.\" Naturally, Nelson initially believed they were looking for something pretty huge. \"I was thinking they meant like being able to sneak through the airport and steal a jumbo jet,\" he begins, but that clearly wasn't the winner. \"After a while I said, well… you can do this thing with dog shit.\" This \"thing\" was enthusiastically explained in the South Park episode by a character voiced by none other than Tish Hicks – the narrator of GTA 5's Official Gameplay Video . \"You can throw things at the person with dog poop, and if they choose to fight back, you can pick up the dog poop and actually attack them with the dog poop,\" she excitedly gushed in the episode – and I can only hope Nelson explained it to the South Park team in the exact same way. If you're not yet decided on playing it, be sure to read our GTA 6 review . If you're already exploring Leonida, you can check out our handy GTA 6 guides .",
+   "image": "https://cdn.mos.cms.futurecdn.net/2DieKQqcS5yobuLfWXm93e-1920-80.jpg",
+   "ts": 1798149998.747046,
+   "msg": 2166
+  },
+  "4e6fefe85740": {
+   "url": "https://www.polygon.com/final-fantasy-resonance-recurring-character-gilgamesh/",
+   "source": "Polygon",
+   "title": "Final Fantasy Resonance's Producer Snuck a Beloved Recurring Character Into the Game Late in Development",
+   "summary": "In retrospect, one character seems like a natural fit for Final Fantasy Resonance, but he only made the cut late in the process.",
+   "content": "When Square Enix announced Final Fantasy Resonance , it was difficult to know just what to expect. Based on the long-running mobile game Final Fantasy Brave Exvius , the new release incorporates the HD-2D visuals made popular by the likes of Octopath Traveler and Dragon Quest 3 HD-2D Remake . Despite that visual style's proven appeal, some console diehards worried that the game would be a basic experience that rewarded fandom with exploitative gacha mechanics.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/final-fantasy-resonance-future-of-final-fantasy.jpg",
+   "ts": 1798150034.0267336,
+   "msg": 2167
+  },
+  "9bc027fcbfd2": {
+   "url": "https://www.gamesradar.com/games/final-fantasy/final-fantasy-7-revelation-lets-you-tone-down-chadleys-ai-helper-after-players-told-the-devs-she-was-too-much-some-prefer-minimal-guidance/",
+   "source": "GamesRadar",
+   "title": "Final Fantasy 7 Revelation lets you tone down MAI after players told the devs she was too much",
+   "summary": "Gamescom 2026 was an illuminating experience",
+   "content": "<p>Anthony is an Irish entertainment and games journalist, now based in Glasgow. He previously served as Senior Anime Writer at Dexerto and News Editor at The Digital Fix, on top of providing work for Variety, IGN, Den of Geek, PC Gamer, and many more. Besides Studio Ghibli, horror movies, and The Muppets, he enjoys action-RPGs, heavy metal, and pro-wrestling. He interviewed Animal once, not that he won’t stop going on about it or anything.</p> Player feedback can be invaluable, especially when you get a resounding chorus on something. That's what the team behind Final Fantasy 7 Revelation encountered for MAI, the AI helper created by Chadley, because apparently the JRPG's assistant had a bit of Navi syndrome. \"MAI's basic role as an operator supporting the open-world exploration has remained unchanged from the early stages of development,\" Naoki Hamaguchi, the game's director, asserts to Game Informer . \"At the same time, we've made numerous refinements to provide players with greater flexibility in how they make use of her assistance,\" he reveals. \"What players seek from open-world exploration can vary significantly. Some prefer minimal guidance, finding enjoyment in making discoveries on their own using the features available in the game, while others appreciate having access to the information they need to explore more efficiently.\" A lot of this insight stemmed from people playing a demo at Gamescom 2026. She'd a tendency to butt into gameplay a little too much at that point, and those who played made no bones about their thoughts after. It was decided players should be able to refine her behavior depending on what they find useful. \"In recent years, we've seen growing demand for options that accommodate these different preferences and playstyles,\" he says. \"To address these needs, Revelation will offer an expanded range of options that allow players to customize how frequently they receive guidance from MAI, as well as how much information is displayed when new content becomes available in the game.\" More player-choice is never a bad thing, and Final Fantasy 7 Revelation is gearing up to the most accessible entry in the whole trilogy. Hamaguchi does state that MAI is still very much there to assist you, she just does so in a variety of ways now. \"Our goal was not to change MAI's role, but rather enabling players to choose how they'd like to engage with MAI,\" he asserts. We'll get to see just how much this'll change how the game feels when it arrives on April 8. Final Fantasy 7 Revelation director is now on his 51st playthrough of the JRPG – but he's only completed the original \"4 or 5\" times.",
+   "image": "https://cdn.mos.cms.futurecdn.net/QqgtkTtNVufqG4gL5L9mKc-1920-80.jpg",
+   "ts": 1798150035.6664662,
+   "msg": 2168
+  },
+  "3e1dc6e07f7a": {
+   "url": "https://www.pcgamer.com/games/rpg/fable-4-devs-support-players-who-just-want-to-break-shit-because-its-inherently-funny-its-like-taking-away-the-swimming-pool-steps-from-your-sims/",
+   "source": "PC Gamer",
+   "title": "Fable 4 devs support 'players who just want to break shit' because it's 'inherently funny': 'It's like taking away the swimming pool steps from your Sims'",
+   "summary": "That sounds like a challenge.",
+   "content": "null Every day it's getting a little easier to understand what Fable 4 is going to look like when it's finally out in February. For the most part, it's going to be a full-on reboot, with systems that carry some of the original series' ideas forward but have been massaged to fit in a modern game, like the morality system . According to a Game Informer interview with Playground Games co-founder and general manager Ralph Fulton, Fable 4 will also be a game for players who \"just want to break shit.\" Speaking about the open-endedness of the romance system, Fulton says the team researched what players want out of Fable and found that many of them want a game that simply presents them with tons of interconnected systems made to be twisted however they see fit. For them, he says, it's like \"playing with levers and sliders and toys,\" to see what happens. \"It's like taking away the swimming pool steps from your Sims.\" He also points out something that I fully agree with when it comes to wreaking this kind of chaos in a game: it's funny , \"inherently funny,\" he says. Subverting what feels like a game designer wants you to do can be as satisfying as pulling off a good prank, especially in big budget games that are meant to be palatable to as many people as possible. Fulton describes Fable 4 as a game where at least some of the humor will come from how you disobey the rules of its world. I imagine this is why you can just reset your reputation with townsfolk by paying a town crier to change your image. My memories are pretty fuzzy when it comes to my time playing Fable, but I do remember approaching it like I would Grand Theft Auto. I ran around doing crimes just to see what would break and what was possible—and to grow those sweet devil horns. I'm not a teen anymore, so it's very possible I won't like a modern Fable game that doesn't do much to push back on that. But Fulton's comments sound a lot more interesting to me than any of the trailers or footage I've seen. I hope he's right and my feeds will be filled with people breaking the game in ridiculous ways. Fable 4 is out on February 23, so it won't be too long before we'll see what the game is actually like to play. 2027 games : All the upcoming games Best PC games : Our all-time favorites Free PC games : Freebie fest Best FPS games : Finest gunplay Best RPGs : Grand adventures Best co-op games : Better together",
+   "image": "https://cdn.mos.cms.futurecdn.net/YSjyPZL7dv2CCF7otEJNSQ-1920-80.jpg",
+   "ts": 1798150037.3150878,
+   "msg": 2169
   }
  },
- "updated_at": "2026-12-24T17:31:20Z"
+ "updated_at": "2026-12-24T22:11:13Z"
 }
