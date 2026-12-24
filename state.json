@@ -1,19 +1,6 @@
 {
  "telegram_offset": 990434175,
  "seen": {
-  "41f281001195": 1796876382.7626917,
-  "d7aef002466e": 1796876382.7627263,
-  "f1c63997217f": 1796882850.8842757,
-  "42acf8172ad3": 1796882857.3123646,
-  "ec9dd9ad78f5": 1796882858.9066622,
-  "69f1f767f749": 1796889607.1375985,
-  "38d17db9c8dd": 1796896800.423423,
-  "948d577fbdbb": 1796896800.423423,
-  "63f144dfa889": 1796896800.423423,
-  "7d207f9cd05f": 1796896835.054055,
-  "9b1b0ade5306": 1796896836.8583245,
-  "9add0b48e8e6": 1796896836.8583884,
-  "cf6d46acc85b": 1796896838.614062,
   "811eacb261c9": 1796902869.9109266,
   "fe6b4673a724": 1796902869.9109266,
   "af5cc27d2b09": 1796902869.9109266,
@@ -2116,72 +2103,22 @@
   "1817b5444ba2": 1798082109.9989421,
   "39cb517716e6": 1798082109.99901,
   "4ff096539cd7": 1798082109.9990287,
-  "fd18e4d63fa1": 1798082109.999036
+  "fd18e4d63fa1": 1798082109.999036,
+  "f39fbc912ddf": 1798108235.3353803,
+  "f5062c874d12": 1798108272.2506933,
+  "1dcee0e7d9ba": 1798108272.2507281,
+  "7c1a912a176a": 1798108272.2507348,
+  "e811a95d7110": 1798108272.2507403,
+  "297207aa344b": 1798108272.2507436,
+  "0320598a5634": 1798108272.2507472,
+  "8b569886b8e6": 1798108272.2507508,
+  "65b72037b818": 1798108273.8784914,
+  "ddf542b3cbac": 1798108369.410901,
+  "72a924601fd7": 1798108369.410934,
+  "52b77b03ddcf": 1798108371.0303464,
+  "7f7753507b39": 1798108372.62979
  },
  "sent": [
-  {
-   "id": "d7aef002466e",
-   "ts": 1796876383.09948,
-   "source": "Gematsu",
-   "title": "Dokapon Kingdom: Connect 2 introduces Mine Yoshizaki-designed characters, Endgame Rush mode",
-   "game": "Dokapon Kingdom: Connect 2",
-   "event": "dokapon kingdom connect 2 characters and mode revealed",
-   "msg": 1356
-  },
-  {
-   "id": "42acf8172ad3",
-   "ts": 1796882857.706544,
-   "source": "PC Gamer",
-   "title": "Looks like Injustice 3 has leaked right before The Game Awards",
-   "game": "Injustice 3",
-   "event": "injustice 3 leaked before the game awards",
-   "msg": 1357
-  },
-  {
-   "id": "ec9dd9ad78f5",
-   "ts": 1796882859.2542877,
-   "source": "Gematsu",
-   "title": "Multiple Disney-owned IP game trailers registered in EIDR ahead of The Game Awards 2026",
-   "game": "",
-   "event": "disney game trailers registered in eidr before tga",
-   "msg": 1358
-  },
-  {
-   "id": "69f1f767f749",
-   "ts": 1796889607.5085506,
-   "source": "Gematsu",
-   "title": "Star Wars: Knights of the Old Republic Remake Microsoft Store page appears with trailer, screenshots",
-   "game": "Star Wars: Knights of the Old Republic Remake",
-   "event": "star wars kotor remake store page leaked",
-   "msg": 1359
-  },
-  {
-   "id": "7d207f9cd05f",
-   "ts": 1796896835.6581855,
-   "source": "Insider Gaming",
-   "title": "New Fallout Game with Cozy Wasteland Vibes Released on PC",
-   "game": "A Wasteland Full of Cats",
-   "event": "new fallout themed cozy game released on pc",
-   "msg": 1366
-  },
-  {
-   "id": "9add0b48e8e6",
-   "ts": 1796896837.4139538,
-   "source": "Eurogamer",
-   "title": "Ubisoft to receive nearly $500m more from Tencent as it increases stake in subsidiary that controls Assassin's Creed, Rainbow Six and Far Cry",
-   "game": "",
-   "event": "tencent increases investment in ubisoft subsidiary",
-   "msg": 1367
-  },
-  {
-   "id": "cf6d46acc85b",
-   "ts": 1796896839.0977385,
-   "source": "Polygon",
-   "title": "GTA 6 Online is reportedly still months away",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 online reportedly still months away",
-   "msg": 1368
-  },
   {
    "id": "74e61ff802bc",
    "ts": 1796902883.3634188,
@@ -8643,49 +8580,45 @@
    "game": "Persona 4 Revival",
    "event": "persona 4 revival costume change vol 2 trailer",
    "msg": 2156
+  },
+  {
+   "id": "8b569886b8e6",
+   "ts": 1798108272.6783898,
+   "source": "Eurogamer",
+   "title": "Some Fortnite players are waking up to V-Buck refunds as Epic faces consequences of old FTC legal battle",
+   "game": "Fortnite",
+   "event": "fortnite ftc settlement refunds distributed",
+   "msg": 2157
+  },
+  {
+   "id": "72a924601fd7",
+   "ts": 1798108369.8302412,
+   "source": "Eurogamer",
+   "title": "Crimson Desert is coming to Switch 2, and studio Pearl Abyss is making a brand new \"Desert MMO\"",
+   "game": "Crimson Desert",
+   "event": "crimson desert switch 2 port and new mmo announced",
+   "msg": 2158
+  },
+  {
+   "id": "52b77b03ddcf",
+   "ts": 1798108371.4296775,
+   "source": "GamesRadar",
+   "title": "Bungie isn't trying to \"save the franchise\" by unvaulting Destiny 2 content, comms lead says",
+   "game": "Destiny 2",
+   "event": "destiny 2 unvaulting content statement",
+   "msg": 2159
+  },
+  {
+   "id": "7f7753507b39",
+   "ts": 1798108373.103248,
+   "source": "GamesRadar",
+   "title": "Final Fantasy 7 Revelation lead is on his 51st playthrough of the JRPG before it's even out",
+   "game": "Final Fantasy VII Revelation",
+   "event": "final fantasy 7 revelation director playing 51st time",
+   "msg": 2160
   }
  ],
  "pending": {
-  "d2928a288034": {
-   "url": "https://www.eurogamer.net/armored-core-6-steam-player-numbers-boost-prisoners-vigil-reveal",
-   "source": "Eurogamer",
-   "title": "Armored Core 6 Fires of Rubicon quadruples its player numbers on Steam following the reveal of Prisoner's Vigil",
-   "summary": "The reveal of Armored Core Prisoner's Vigil at The Game Awards 2026 last Friday was one of the show's biggest surprises. We'd suspected FromSoftware to be making an announcement, but we didn't expect that to be a new Armored Core game. Read more",
-   "content": "",
-   "image": "https://assetsio.gnwcdn.com/armored-core-prisoner-vigil.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "ts": 1797413440.62013,
-   "msg": 1805
-  },
-  "e27102a8ac1e": {
-   "url": "https://www.eurogamer.net/fire-emblem-fortunes-weave-expansion-pass-gods-restrictions",
-   "source": "Eurogamer",
-   "title": "Fire Emblem: Fortunes Weave's second Expansion Pass update is live now, and lets you \"enlist the aid of powerful gods\", but there's a catch",
-   "summary": "As Nintendo teased last week , Wave 2 of the Fire Emblem: Fortune's Weave Expansion Pass is now live. The downloadable content, which arrives as part of the 1.2.0 update, is available to add to your game right now. As promised in previous updates, this new bit of the Expansion Pass allows you to recruit Aurora, Smyrnos, and Jurah into your teams and make use of them in battle. But there's a pretty big catch. Read more",
-   "content": "",
-   "image": "https://assetsio.gnwcdn.com/fire-emblem-dlc-2.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "ts": 1797417105.0150332,
-   "msg": 1806
-  },
-  "8b316657fab1": {
-   "url": "https://www.videogameschronicle.com/news/saros-actor-rahul-kohli-says-discrimination-makes-him-not-want-to-star-in-any-more-games-i-dont-like-the-community/",
-   "source": "VGC",
-   "title": "Saros actor Rahul Kohli says discrimination makes him not want to star in any more games: ‘I don’t like the community’",
-   "summary": "\"If you're a minority or a woman, they've got chainsaws out\", the award nominated actor says",
-   "content": "If you're a minority or a woman, they've got chainsaws out\", the award nominated actor says… Source",
-   "image": "https://www.videogameschronicle.com/files/2025/03/saros.jpg",
-   "ts": 1797417106.6146119,
-   "msg": 1807
-  },
-  "7c0b2477ffe6": {
-   "url": "https://insider-gaming.com/gray-zone-warfare-festive-update-operation-jingle-shells/",
-   "source": "Insider Gaming",
-   "title": "Gray Zone Warfare Gets First-Ever Festive Update in Operation Jingle Shells",
-   "summary": "Gray Zone Warfare's first-ever festive update is here, with the Operational Jingle Shells event going live across Lamang. The post Gray Zone Warfare Gets First-Ever Festive Update in Operation Jingle Shells appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1797419771.2815592,
-   "msg": 1808
-  },
   "19a9acc75e16": {
    "url": "https://www.eurogamer.net/until-dawn-2-frame-rate-graphics-modes-ps5-pro",
    "source": "Eurogamer",
@@ -11645,7 +11578,47 @@
    "image": "https://www.gematsu.com/wp-content/uploads/2026/12/P4R-PV_12-23-26.jpg",
    "ts": 1798082108.7988505,
    "msg": 2156
+  },
+  "8b569886b8e6": {
+   "url": "https://www.eurogamer.net/fortnite-ftc-settlement-refunds-v-bucks-dark-patterns",
+   "source": "Eurogamer",
+   "title": "Some Fortnite players are waking up to V-Buck refunds as Epic faces consequences of old FTC legal battle",
+   "summary": "Some Fortnite players have started receiving refunds as a result of a legal settlement between Epic Games and the US Federal Trade Commission (FTC) over a dispute about Fortnite's \"dark patterns\". Read more",
+   "content": "",
+   "image": "https://assetsio.gnwcdn.com/fortnite-runners-keyart-webheader.jpeg?width=690&quality=85&format=jpg&auto=webp",
+   "ts": 1798108272.6783943,
+   "msg": 2157
+  },
+  "72a924601fd7": {
+   "url": "https://www.eurogamer.net/crimson-desert-switch-2-pearl-abyss-new-mmo",
+   "source": "Eurogamer",
+   "title": "Crimson Desert is coming to Switch 2, and studio Pearl Abyss is making a brand new \"Desert MMO\"",
+   "summary": "Pearl Abyss's CEO Heo Jin-young has announced its next project will be another MMO set in the Desert franchise. This comes after the smash success of single-player open-world RPG Crimson Desert, and after the long-running success of Black Desert Online. Read more",
+   "content": "",
+   "image": "https://assetsio.gnwcdn.com/crimson-desert-screen-crop-1.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "ts": 1798108369.8302462,
+   "msg": 2158
+  },
+  "52b77b03ddcf": {
+   "url": "https://www.gamesradar.com/games/destiny/bungie-isnt-trying-to-save-the-franchise-by-unvaulting-destiny-2-content-communications-lead-says-its-to-do-right-by-players-while-prepping-for-our-future/",
+   "source": "GamesRadar",
+   "title": "Bungie isn't trying to \"save the franchise\" by unvaulting Destiny 2 content, comms lead says",
+   "summary": "\"Hope it's a nice experience while folks await what is to come\"",
+   "content": "<p>I'm GamesRadar+'s Deputy News Editor, working alongside the rest of the news team to deliver cool gaming stories that we love. After spending more hours than I can count filling The University of Sheffield's student newspaper with Pokemon and indie game content, and picking up a degree in Journalism Studies, I started my career at GAMINGbible where I worked as a journalist for over a year and a half. I then became TechRadar Gaming's news writer, where I sourced stories and wrote about all sorts of intriguing topics. In my spare time, you're sure to find me on my Nintendo Switch or PS5 playing through story-driven RPGs like Xenoblade Chronicles and Persona 5 Royal, nuzlocking old Pokemon games, or going for a Victory Royale in Fortnite.</p> As Bungie plans to unvault Destiny 2 content following the game's final content update earlier this year, communications lead Dylan \"dmg04\" Gafner says it's not about trying to \"'save the franchise,'\" but instead \"do right\" by fans. Destiny 2 got its final content update back in June, but come September, Bungie outlined plans to unvault its old content – including campaigns and raids – all of which head of product Josh Deane called \"what's rightfully yours.\" The devs explained that the plan is to bring it up to \"the stability and gameplay standards of Destiny 2 today,\" and while it was noted that vaulting the content in the first place was a misstep, \"we can acknowledge its impact and do the work to make it right by restoring these important parts of Destiny's history.\" It's certainly one positive to come from an otherwise pretty dire situation for fans of the series. After all, there's no confirmation that Bungie is working on Destiny 3 , and Destiny 2 had been dwindling for some time before the devs called it on its big updates. Over on Twitter, one user has been comparing Destiny 2's player stats this year to rival shooter Warframe, and questioning whether the unvaulting plans are \"really enough to save the franchise at this point\" – but according to Gafner, that's not really the point. \"The goal of unvaulting isn't to 'save the franchise,'\" the principal communications manager responds . \"It's to do right by players while prepping for our future. World domination takes time. Hope it's a nice experience while folks await what is to come.\" The mention of \"what is to come\" is interesting – back in September, Bungie mentioned wanting to \"build a stronger long-term future for Destiny\" while noting that \"we are not done\" with the series. It sounded like unvaulting Destiny 2 content was just the start of that, and Gafner's latest comments suggest as such, too. So, is Destiny 3 happening? We'll just have to wait and see, but Bungie clearly still wants to inspire hope amongst the fanbase, despite it all. Bungie chief teases \"forever home for Guardians beyond Destiny 2,\" reports \"highest in-game satisfaction\" ever for Marathon after PvE update.",
+   "image": "https://cdn.mos.cms.futurecdn.net/nLm9wkvt6y8gyE2vr3WMz-1920-80.jpg",
+   "ts": 1798108371.4296813,
+   "msg": 2159
+  },
+  "7f7753507b39": {
+   "url": "https://www.gamesradar.com/games/final-fantasy/final-fantasy-7-revelation-director-is-now-on-his-51st-playthrough-of-the-jrpg-but-hes-only-completed-the-original-4-or-5-times/",
+   "source": "GamesRadar",
+   "title": "Final Fantasy 7 Revelation lead is on his 51st playthrough of the JRPG before it's even out",
+   "summary": "He wants to get the trilogy-ender right",
+   "content": "<p>Anthony is an Irish entertainment and games journalist, now based in Glasgow. He previously served as Senior Anime Writer at Dexerto and News Editor at The Digital Fix, on top of providing work for Variety, IGN, Den of Geek, PC Gamer, and many more. Besides Studio Ghibli, horror movies, and The Muppets, he enjoys action-RPGs, heavy metal, and pro-wrestling. He interviewed Animal once, not that he won’t stop going on about it or anything.</p> No matter how much you enjoy Final Fantasy 7 Revelation when it comes out, you'll be hard pressed to play it more than the JRPG's director. Naoki Hamaguchi has been playing the upcoming release over and over and over to make sure it's up to snuff, racking up playthroughs all the while. A new interview with Game Informer gives us an update on his total number of runs in the climax to the remake trilogy. \"Once I said I'd played [Final Fantasy 7] Revelation 44 times, and it became a topic on social media,\" he laughs. \"I'm currently on my 51st playthrough,\" he declares. 51. Fifty-one. He was into the 40s in May of this year , meaning he's gotten through around another six goes over the last seven months. That may seem like a lot of time, but these playthroughs will be for refinement purposes. Checking for bugs and tightening up the mechanics and gameplay across every avenue possible. By now, I'm guessing the team has locked a significant amount of the game, such as cinematics and a number of encounters and other sections. He's probably just scanning for last minute changes that need to be made. Or he just loves playing it so much. There's probably something bittersweet about Revelation, since it ends the Final Fantasy 7 Remake as a whole. Hamaguchi gave a decade of his life and career to re-doing one of the most beloved JRPGs of all time. And now, the road started by Final Fantasy 7 Remake in 2020 is coming to an end. Cloud and Sephiroth will battle for the faith of Gaia, and then the story will be done. Once Hamaguchi and the other developers go gold, that's it. He and his team start moving onto whatever's next for them. It must be an odd feeling. Oh, and how many times has he completed the original? \"Four or five,\" he says, and he's watched Advent Children three or four times. I've definitely seen Advent Children more than him. Come on, Hamaguchi, get on my level. Even Final Fantasy 7 Remake doubters are \"glad\" it's split into 3 parts now, director believes after a \"turbulent\" reaction to the trilogy.",
+   "image": "https://cdn.mos.cms.futurecdn.net/9WraauTXtvt6PyL8Xgn8ia-1920-80.jpg",
+   "ts": 1798108373.1032512,
+   "msg": 2160
   }
  },
- "updated_at": "2026-12-24T03:19:04Z"
+ "updated_at": "2026-12-24T10:36:49Z"
 }
