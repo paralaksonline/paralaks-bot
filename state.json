@@ -1,25 +1,6 @@
 {
  "telegram_offset": 990434175,
  "seen": {
-  "efd9642d57ab": 1796859542.3377845,
-  "a42bb0f8ebcd": 1796859543.9029243,
-  "7b6c7c7e5df0": 1796859543.9029913,
-  "b3bd3501022d": 1796859545.4485047,
-  "be36b1c8ec31": 1796859546.991613,
-  "f9e63c23fbbd": 1796859548.525112,
-  "9d1054753b7d": 1796863501.3562975,
-  "7fee493cbd1c": 1796863501.3562975,
-  "571f10a7ae6a": 1796863501.3562975,
-  "467077bf7bd0": 1796863629.0824656,
-  "f95f28162ec1": 1796863630.7653747,
-  "e3b8df4e644a": 1796863632.4802704,
-  "932db7a3046c": 1796863634.147854,
-  "52a1c0beeb43": 1796870238.7458858,
-  "7fce20eae264": 1796870402.665098,
-  "d0c4397a7d73": 1796870404.2331014,
-  "d8fb70e5a093": 1796870405.760317,
-  "094078e34eac": 1796870407.2981236,
-  "894c7c66a746": 1796870408.8176448,
   "41f281001195": 1796876382.7626917,
   "d7aef002466e": 1796876382.7627263,
   "f1c63997217f": 1796882850.8842757,
@@ -2124,135 +2105,20 @@
   "0a8ae8e257cc": 1798062825.4910452,
   "2209b4259304": 1798062825.4911268,
   "0993874d4280": 1798062827.099516,
-  "b92a8faaf0cb": 1798067343.5902524
+  "b92a8faaf0cb": 1798067343.5902524,
+  "f74147a08dff": 1798081967.2227743,
+  "9a3ed2029671": 1798081967.2227743,
+  "7a1bb8de5713": 1798081967.2227743,
+  "786bf6b06b99": 1798082105.141011,
+  "26d1359dd0b2": 1798082106.7885659,
+  "c1ae4a59b8f0": 1798082108.3941631,
+  "928fb0c3d725": 1798082108.3942356,
+  "1817b5444ba2": 1798082109.9989421,
+  "39cb517716e6": 1798082109.99901,
+  "4ff096539cd7": 1798082109.9990287,
+  "fd18e4d63fa1": 1798082109.999036
  },
  "sent": [
-  {
-   "id": "efd9642d57ab",
-   "ts": 1796859542.7028062,
-   "source": "IGN",
-   "title": "Path of Exile 2 Gets Massive Class Nerfs Ahead of Launch and the Community Is Celebrating",
-   "game": "Path of Exile 2",
-   "event": "path of exile 2 class nerfs ahead of launch",
-   "msg": 1342
-  },
-  {
-   "id": "7b6c7c7e5df0",
-   "ts": 1796859544.248378,
-   "source": "GamesRadar",
-   "title": "The Witcher 4 and Cyberpunk 2 are made \"by people\" for \"everything the player sees and experiences\"",
-   "game": "The Witcher 4",
-   "event": "cd projekt red specifies human made content for future games",
-   "msg": 1343
-  },
-  {
-   "id": "b3bd3501022d",
-   "ts": 1796859545.7914793,
-   "source": "Gematsu",
-   "title": "City Connection launches ‘irem Revival’ brand, teases three upcoming games",
-   "game": "",
-   "event": "city connection launches irem revival brand",
-   "msg": 1344
-  },
-  {
-   "id": "be36b1c8ec31",
-   "ts": 1796859547.3249826,
-   "source": "Polygon",
-   "title": "Inscryption Creator Reveals Spiritual Sequel Steam Release in April 2027",
-   "game": "Pony Island 2: Panda Circus",
-   "event": "pony island 2 panda circus release date announced",
-   "msg": 1345
-  },
-  {
-   "id": "f9e63c23fbbd",
-   "ts": 1796859548.8678071,
-   "source": "Gematsu",
-   "title": "Street Fighter 6 sales top eight million",
-   "game": "Street Fighter 6",
-   "event": "street fighter 6 sales surpass 8 million",
-   "msg": 1346
-  },
-  {
-   "id": "467077bf7bd0",
-   "ts": 1796863629.5652502,
-   "source": "IGN",
-   "title": "The Elder Scrolls 3: Morrowind Joins Several Other Original Xbox Games in Getting Achievements",
-   "game": "The Elder Scrolls III: Morrowind",
-   "event": "morrowind original xbox games get achievements",
-   "msg": 1347
-  },
-  {
-   "id": "f95f28162ec1",
-   "ts": 1796863631.2801526,
-   "source": "Gematsu",
-   "title": "Hand-drawn polar action adventure game Kohana: The Northern Cry announced for PC",
-   "game": "Kohana: The Northern Cry",
-   "event": "kohana the northern cry announced pc",
-   "msg": 1348
-  },
-  {
-   "id": "e3b8df4e644a",
-   "ts": 1796863632.9477394,
-   "source": "Gematsu",
-   "title": "Lost & Found: A This Bed We Made Story now available for PS5",
-   "game": "Lost & Found: A This Bed We Made Story",
-   "event": "lost and found ps5 version released",
-   "msg": 1349
-  },
-  {
-   "id": "932db7a3046c",
-   "ts": 1796863634.6084206,
-   "source": "Gematsu",
-   "title": "‘Playful colony builder’ Alien Architects announced for PC",
-   "game": "Alien Architects",
-   "event": "alien architects announced for pc",
-   "msg": 1350
-  },
-  {
-   "id": "7fce20eae264",
-   "ts": 1796870403.0329845,
-   "source": "Gematsu",
-   "title": "Rizz Dungeon: Skeleton Key to My Heart launches February 9, 2027",
-   "game": "Rizz Dungeon: Skeleton Key to My Heart",
-   "event": "rizz dungeon skeleton key to my heart release date",
-   "msg": 1351
-  },
-  {
-   "id": "d0c4397a7d73",
-   "ts": 1796870404.5601935,
-   "source": "Gematsu",
-   "title": "Cozy magic decorating game Design & Conjure launches April 23, 2027 for PS5, Xbox Series, Switch, and PC",
-   "game": "Design & Conjure",
-   "event": "design and conjure release date announced",
-   "msg": 1352
-  },
-  {
-   "id": "d8fb70e5a093",
-   "ts": 1796870406.0980084,
-   "source": "Gematsu",
-   "title": "Pixel art survival horror game Zero Hope announced for PC",
-   "game": "Zero Hope",
-   "event": "zero hope announced for pc",
-   "msg": 1353
-  },
-  {
-   "id": "094078e34eac",
-   "ts": 1796870407.61753,
-   "source": "GamesRadar",
-   "title": "Palworld communications lead reacts to Pocketpair not receiving any award nominations in 2026",
-   "game": "Palworld",
-   "event": "palworld dev responds to game awards nomination snub",
-   "msg": 1354
-  },
-  {
-   "id": "894c7c66a746",
-   "ts": 1796870409.1482265,
-   "source": "PC Gamer",
-   "title": "The Game Awards premieres live on Thursday, here's exactly when and where to watch and what to expect",
-   "game": "",
-   "event": "the game awards 2026 schedule and expectations",
-   "msg": 1355
-  },
   {
    "id": "d7aef002466e",
    "ts": 1796876383.09948,
@@ -8750,39 +8616,36 @@
    "game": "",
    "event": "palworld dev predicts future survival games",
    "msg": 2153
+  },
+  {
+   "id": "786bf6b06b99",
+   "ts": 1798082105.5884168,
+   "source": "IGN",
+   "title": "5 Ways GTA 6 Out-Horizons Forza (and One Important Way it Doesn’t)",
+   "game": "Grand Theft Auto VI",
+   "event": "gta 6 compared to forza horizon gameplay",
+   "msg": 2154
+  },
+  {
+   "id": "26d1359dd0b2",
+   "ts": 1798082107.194035,
+   "source": "IGN",
+   "title": "Activision Says Modern Warfare 4 Delivered 'Meaningful' Year-Over-Year Growth for Call of Duty, So... Is the Franchise Actually Failing?",
+   "game": "Call of Duty: Modern Warfare 4",
+   "event": "activision discusses call of duty annual growth",
+   "msg": 2155
+  },
+  {
+   "id": "928fb0c3d725",
+   "ts": 1798082108.798847,
+   "source": "Gematsu",
+   "title": "Persona 4 Revival ‘Costume Change Vol. 2’ trailer",
+   "game": "Persona 4 Revival",
+   "event": "persona 4 revival costume change vol 2 trailer",
+   "msg": 2156
   }
  ],
  "pending": {
-  "f37e4e7e7f38": {
-   "url": "https://www.gematsu.com/2026/12/persona-4-revival-costume-change-vol-1-trailer",
-   "source": "Gematsu",
-   "title": "Persona 4 Revival ‘Costume Change Vol. 1’ trailer",
-   "summary": "ATLUS has released a new trailer for Persona 4 Revival introducing the first set of …",
-   "content": "ATLUS has released a new trailer for Persona 4 Revival introducing the first set of … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/P4R-Costumes_12-15-26.jpg",
-   "ts": 1797385166.2752023,
-   "msg": 1802
-  },
-  "d2b7f4f231cf": {
-   "url": "https://www.gamesradar.com/games/the-witcher/cd-projekt-red-says-its-too-early-to-say-if-the-witcher-4-will-be-on-switch-2-but-we-want-our-releases-to-reach-the-broadest-possible-audiences/",
-   "source": "GamesRadar",
-   "title": "CD Projekt Red says it's \"too early\" to say if The Witcher 4 will be on Switch 2",
-   "summary": "The Witcher 4's Game Awards trailer didn't include a Switch 2 logo",
-   "content": "null CD Projekt Red fans were quick to notice that The Witcher 4's showing at The Game Awards 2026 was missing the Switch 2 logo that would indicate the upcoming RPG is coming to Nintendo's current console. Whatever is or isn't happening behind the scenes between Nintendo and CDPR, however, the studio now says it's too early to say whether The Witcher 4 will be on Switch 2 at all. For some context, The Witcher 3 first came to the original Switch in 2019, a couple of years after the Switch's launch. Meanwhile, CDPR's more current RPG, Cyberpunk 2077, was a Switch 2 launch title. Together, this sets up a pretty strong precedent for future CDPR games to launch on Nintendo platforms, but it's unclear if that'll be the case with The Witcher 4. \"It’s too early to talk about the availability of The Witcher 4 on the Nintendo Switch 2,\" CDPR chief financial officer Piotr Nielubowicz told investors during the company's latest earnings call ( transcript ). \"But you know our approach – as a rule, we want our releases to reach the broadest possible audiences.\" Nintendo consoles have been a challenge for AAA developers since the Wii due to technical limitations compared to their contemporaries. The Switch and Switch 2 have been particularly challenging due to the fact that they can be docked and undocked for mobile play, confining the CPU, GPU, and other internal components to a very small form factor. That said, The Witcher 3 and Cyberpunk 2077 are great examples of games you wouldn't think possible on a mobile console somehow running at an acceptable frame rate despite significant visual tradeoffs. If I had to put money on it, I'd guess that The Witcher 4 will eventually come to Switch 2, but it's very possible it'll skip the console when it launches in 2028. It's easy to achieve performance parity across consoles like PS5 and Xbox Series X, but the Switch 2 could require a lot more time and resources to get the job done. It sounds like CDPR is keen on a Switch 2 version, it's just unclear if and when it'll be able to get one that's up to its and Nintendo's quality standards. The Witcher 4 devs say Geralt's story isn't done, but \"his role is changing\" as Ciri takes over",
-   "image": "https://cdn.mos.cms.futurecdn.net/b8nyaGhHxxyrYLuenzgzej-1920-80.jpg",
-   "ts": 1797385167.8157089,
-   "msg": 1803
-  },
-  "df68f971f4ad": {
-   "url": "https://www.gematsu.com/2026/12/pragmata-sales-top-three-million",
-   "source": "Gematsu",
-   "title": "PRAGMATA sales top three million",
-   "summary": "Total sales for science-fiction hacking action adventure game PRAGMATA have surpassed three million units, Capcom …",
-   "content": "Total sales for science-fiction hacking action adventure game PRAGMATA have surpassed three million units, Capcom … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/PRAGMATA-Sales_12-15-26_Artwork.jpg",
-   "ts": 1797390293.2469049,
-   "msg": 1804
-  },
   "d2928a288034": {
    "url": "https://www.eurogamer.net/armored-core-6-steam-player-numbers-boost-prisoners-vigil-reveal",
    "source": "Eurogamer",
@@ -11752,7 +11615,37 @@
    "image": "https://cdn.mos.cms.futurecdn.net/4RsG2jnuEHkDATLMFKwYQW-1920-80.jpg",
    "ts": 1798067343.9279501,
    "msg": 2153
+  },
+  "786bf6b06b99": {
+   "url": "https://www.ign.com/articles/5-ways-gta-6-out-horizons-forza-and-one-important-way-it-doesnt",
+   "source": "IGN",
+   "title": "5 Ways GTA 6 Out-Horizons Forza (and One Important Way it Doesn’t)",
+   "summary": "How GTA 6 puts the auto in Grand Theft Auto better than any other game in the series.",
+   "content": "It’s been a quarter of a century since 2001’s Grand Theft Auto III introduced us to the beginnings of its off-brand automotive universe. 25 years on it’s become a fully fleshed-out fake car industry like no other. A full spectrum of bogus global brands that riff on the recognisable rides from one or more real-world manufacturers. Multiple generations of the same model across game eras, mirroring what happens in the real car business. Hell, we have fantasy cars in GTA with digital lineages as long as some of the actual cars that inspired them. Dodge produced its iconic Viper for just over 25 years. Rockstar has been making its fan-favourite Banshee for almost the same length of time. Now, needing to craft fake cars isn’t a phenomenon that’s exclusive to GTA games. All open-world action games that don’t use licensed vehicles need to fashion entire fleets of fantasy automobiles to give players something to drive around in. In the world of GTA, this means everything from Banshees to Bison, Blistas to Buffalos, and Burritos to Bobcats. They’ve become names I recognise just as readily as their real-world equivalents. In contrast, I honestly don’t think I could name you a single car from any of GTA’s sandbox peers. Picking up from the work established in GTA 5 and GTA Online – especially 2021’s Los Santos Tuners update for the latter – GTA 6 represents a series peak in terms of the incredible world of car culture crafted within it. It’s so good, in fact, that it actually challenges open-world racing juggernauts like the Forza Horizon series in a number of ways. 1: Vehicle Damage I would expect that, by now, anyone with a general enthusiasm for driving games that utilise real-world, licensed vehicles is aware of the limits developers face when seeking to pulverise – or even put a dent in – a car company’s precious products. It’s almost hard to believe there once was a time you could pump endless bullets into, say, a fully branded Toyota MR2 and burn it to a crisp – like in 2002’s The Getaway. That would absolutely never, ever happen today. Nonetheless, GTA 6’s vehicle damage is in a whole different class to the kind you find in open-world driving games like the Forza Horizon series. Without the limitations of licensing, GTA 6 can afford to go all on a damage system surprisingly similar to the smashtacular soft-body consequences of Bugbear’s much-loved demolition derby sim Wreckfest. Panels spectacularly crumple, parts are completely shed, and even entire wheels are flung off – leaving you grinding rotors along the asphalt until they glow red. Based on precedent, a dynamic damage system as nuanced as the one we find in GTA 6 is unfortunately not something real-world car companies are likely to ever agree to, but that’s a huge shame considering how much authenticity and credibility it adds to the driving. 2: Vehicle Detail As a known lover of the Forza Horizon series since its inception, I absolutely cannot pretend that I think Forza Horizon 6 is anything less than an incredible-looking game. However, I also can’t pretend that GTA 6 hasn’t also blown me away in terms of the car detail it manages to convey – which extends to fully modelled undercarriages with working drive shafts, and even working indicators. More importantly, however, GTA 6 also succeeds massively in making cars feel like they have a history that more accurately reflects the amount of time that passed since they were built. Forza Horizon’s approach of reflecting cars in museum-quality condition is understandable given that’s entirely consistent with the tone of the series to date, but I have to say it’d be nice to acquire old cars that had internal wear, and/or a patina that more authentically reflected their age. It’s certainly true that the long-established livery customisation tools of something like Forza Horizon 6 does allow us to create and apply finishes to cars that can indeed simulate rust, weathering, and paint deterioration, but that isn’t quite the same as a",
+   "image": "https://assets-prd.ignimgs.com/2026/12/23/gta-6-petrolheads-18-1798021870838.png",
+   "ts": 1798082105.5884252,
+   "msg": 2154
+  },
+  "26d1359dd0b2": {
+   "url": "https://www.ign.com/articles/activision-says-modern-warfare-4-delivered-meaningful-year-over-year-growth-for-call-of-duty-so-is-the-franchise-actually-failing",
+   "source": "IGN",
+   "title": "Activision Says Modern Warfare 4 Delivered 'Meaningful' Year-Over-Year Growth for Call of Duty, So... Is the Franchise Actually Failing?",
+   "summary": "Call of Duty sales appear to be down and fans seem to be checked out. Are we witnessing the fall of a gaming empire?",
+   "content": "From 2009 - 2024, Call of Duty was either the number one or number two best selling game of the year. In the instances where it was number two, it was either outsold by a historic release from Rockstar Games or Hogwarts Legacy, which went on to become a gargantuan success with mass appeal. However, in 2025, Call of Duty’s position on the sales charts took a tumble: it stumbled to number 5 on the charts, falling behind games like Battlefield 6, Borderlands 4, and even Monster Hunter Wilds. Black Ops 7 was not well-received, and for those who were looking toward a new shooter game that year, Battlefield 6 was more appealing. But hey, we all have our off years, right? When Modern Warfare 4 was announced, there was hope that it would fare better due to a longer development cycle; unfortunately, despite garnering the best reviews the franchise has seen in over a decade largely due to a killer campaign , it is currently the fifth best-selling game of the year. At the time of writing, it's being outsold by GTA 6 (no surprise), NBA 2K27, Resident Evil Requiem, and The Legend of Zelda: Ocarina of Time remake. That last game is noteworthy, as Activision’s CMO, Tyler Bahl, suggested just before MW4’s launch that Call of Duty and GTA 6 would be the year's two biggest games… and Zelda would pose no competition . Those comments have been the subject of mockery ever since Circana revealed sales data for November last week. The official Call of Duty social page made matters worse for itself when it chimed in under a Twitter post from Rhys Elliot, Head of Market Analysis at Alinea Analytics. Elliot shared a chart of the 15 best-selling games of the year, which excluded Call of Duty. The game’s official page responded, unprompted, to note that Elliot had previously stated that Call of Duty is intentionally excluded in Alinea’s analysis. @superhys @alineaanalytics Please note, similar to a previous post, Call of Duty is not included in this analysis. https://t.co/t86CTcpEMQ — Call of Duty (@CallofDuty) December 19, 2026 Speaking with IGN, Elliot noted that Alinea doesn’t factor in Call of Duty to its analysis due to the fact that multiple games are included in the franchise’s “Call of Duty HQ” app. Essentially, it’s difficult to figure out how each Call of Duty game is doing, because there are several games stacked on top of each other inside of a single app. Some felt that Call of Duty’s response was a bit bizarre, especially since it’s such a commercial monster. It’s not common for a gaming company to poke its head up and announce why it wasn’t included in a chart of sales estimates from an analyst. Others suggested that this kind of reply was unnecessary if Call of Duty isn’t going to actually provide its own data. Call of Duty used to share sales figures or revenue amounts after a game’s launch, but eventually shifted to player engagement stats when the series was added to Game Pass. Now that there’s no Game Pass release, we get none of these data points. Some feel like Call of Duty is hiding a decline in performance, which has caused players to grow frustrated over issues with transparency. So, what’s going on? Has Call of Duty lost its touch? Are we witnessing the fall of an empire in real time, or are all of these other games just massively outperforming by their own standards? The answer is a bit complicated. In a statement to IGN, an Activision spokesperson confirmed that Modern Warfare 4 delivered “meaningful year-over-year” growth for the franchise and celebrated the game’s critical reception. “Call of Duty: Modern Warfare 4 has delivered meaningful year-over-year growth for the Call of Duty franchise and is our most acclaimed release in more than a decade,” the spokesperson said. “We’re proud of the response from players and critics, and remain focused on supporting the game with a robust roadmap of new content and experiences.” The statement continued: “Season 2 of Modern Warfare 4 will bring one of our largest map expansions yet, a",
+   "image": "https://assets-prd.ignimgs.com/2026/10/28/codmw4thumb-1793203710340.png",
+   "ts": 1798082107.1940415,
+   "msg": 2155
+  },
+  "928fb0c3d725": {
+   "url": "https://www.gematsu.com/2026/12/persona-4-revival-costume-change-vol-2-trailer",
+   "source": "Gematsu",
+   "title": "Persona 4 Revival ‘Costume Change Vol. 2’ trailer",
+   "summary": "ATLUS has released a new trailer for Persona 4 Revival introducing the second set of …",
+   "content": "ATLUS has released a new trailer for Persona 4 Revival introducing the second set of … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/P4R-PV_12-23-26.jpg",
+   "ts": 1798082108.7988505,
+   "msg": 2156
   }
  },
- "updated_at": "2026-12-23T23:12:59Z"
+ "updated_at": "2026-12-24T03:19:04Z"
 }
