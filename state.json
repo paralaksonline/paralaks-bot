@@ -1,76 +1,6 @@
 {
  "telegram_offset": 990434175,
  "seen": {
-  "c8a6de2b5ece": 1796981290.6351607,
-  "deb4e6a45b27": 1796981290.6351607,
-  "3bb455f7559b": 1796981290.6351607,
-  "a850452dd3d1": 1796981363.6408448,
-  "bab3852607b0": 1796981365.3502257,
-  "82bfc1bf9549": 1796981367.0378923,
-  "5bf551b7288d": 1796981368.716572,
-  "2d63e9879852": 1796981368.7166374,
-  "0145fdec8a53": 1796981368.7166455,
-  "0e733426fa4f": 1796981370.398991,
-  "655b5bcfdf78": 1796987237.963127,
-  "0f83aba3934a": 1796987237.963127,
-  "49b1d416bd5a": 1796987237.963127,
-  "03545384552d": 1796987237.963127,
-  "5a13de85564d": 1796987271.8549385,
-  "6b54dad43e4f": 1796987273.476065,
-  "36fae2abb8e5": 1796987273.476158,
-  "8a580fdab506": 1796987275.0856626,
-  "5a2a1486c0bd": 1796987276.765045,
-  "0617266cf7ae": 1796987276.7651289,
-  "7696761dafb7": 1796992311.0875044,
-  "50053e5d9e75": 1796992311.0875044,
-  "78217b8216a3": 1796992311.0875044,
-  "60777ad3e570": 1796992324.0117574,
-  "008a4e32175d": 1796992325.6657195,
-  "8a8d7979bcb9": 1796992328.4235551,
-  "29c22deff640": 1796992330.0922854,
-  "9b6c57c530e6": 1796992331.9349546,
-  "2569abbdaf29": 1796992333.8185036,
-  "143dac8bd7f9": 1796992335.4438195,
-  "48272bd9fbcd": 1796992337.0848489,
-  "9c12c1d97326": 1796992365.4254298,
-  "04b6b34f84da": 1796992367.0932915,
-  "e65c421cf2d1": 1796992367.0934055,
-  "9101c4836199": 1796992367.093418,
-  "6c11fc93b41b": 1796992368.730597,
-  "16986bcb0355": 1796992370.5376632,
-  "b84dea46475e": 1796999003.2836878,
-  "454d7654d91b": 1796999003.2836878,
-  "dd6064822e85": 1796999003.2836878,
-  "5903be9336d9": 1796999003.2836878,
-  "94e7031e1b98": 1796999027.071666,
-  "b203193baf36": 1796999028.6472714,
-  "3d51d4888a46": 1796999030.2233355,
-  "a2a98cbacd24": 1796999041.9826908,
-  "efed078ef494": 1796999043.6387842,
-  "706763302007": 1796999045.4177732,
-  "cd36c2c3cb55": 1796999047.166025,
-  "1bc71ead3ebd": 1796999048.782636,
-  "af570c143b56": 1796999095.7192273,
-  "bdaef940811e": 1796999095.7192564,
-  "17870af9f69f": 1796999095.7192624,
-  "ee5c9751fcc1": 1797004591.2861927,
-  "9cf7e62e8f75": 1797004591.2861927,
-  "039a297ae1ab": 1797004749.8003461,
-  "089d501cf2e9": 1797004751.481031,
-  "eddcdeb8eadb": 1797004753.1776242,
-  "c980ae616198": 1797004755.9346333,
-  "7b90db933237": 1797004758.4533296,
-  "d1c5bcaf5c7e": 1797004761.2549179,
-  "3ceda760b9ed": 1797004761.2549946,
-  "a9cad77cf82b": 1797004762.853046,
-  "cec885ae58ac": 1797004802.5482023,
-  "a31e1fff60c4": 1797004804.166086,
-  "97be891b7bde": 1797004804.166485,
-  "02083ee0b2d1": 1797004805.7966466,
-  "1a62258cbaf2": 1797004805.796742,
-  "cc1b9d59d08e": 1797004817.9128592,
-  "5b9b93f6a234": 1797004819.7781744,
-  "7f9521056eb7": 1797004823.9094384,
   "987faf69a202": 1797009328.048913,
   "a556aeb2126e": 1797009328.048913,
   "8de6d648327d": 1797009328.048913,
@@ -1810,351 +1740,29 @@
   "2294a5423c63": 1798190496.4971325,
   "efa9055e682f": 1798190496.4971325,
   "63dc9844e7ef": 1798190496.4971325,
-  "5b2d0383cbf5": 1798190513.5931518
+  "5b2d0383cbf5": 1798190513.5931518,
+  "f83b31a9f519": 1798217040.5194757,
+  "9ff95a2d7f5f": 1798217040.5194757,
+  "58bfd420bd40": 1798217040.5194757,
+  "e9f4a219e4bf": 1798217040.5194757,
+  "f44f2aee7f11": 1798217040.5194757,
+  "64d9e0ba3d4b": 1798217040.5194757,
+  "c8d7ef570492": 1798217290.2297924,
+  "f77b76f31998": 1798217290.229827,
+  "bfebe5076ebc": 1798217290.2298381,
+  "0f50ec05cc4a": 1798217290.2298439,
+  "57ee94e2ab7a": 1798217290.2298496,
+  "0f97f76d42b6": 1798217290.2298553,
+  "04f4c30c24fa": 1798217292.0265973,
+  "3246d21467ec": 1798217293.6330228,
+  "9e3288aa023c": 1798217307.481322,
+  "9550d481185a": 1798217307.481359,
+  "f6df893f3a84": 1798217307.4813683,
+  "0e0fce3135ef": 1798217307.4813738,
+  "f1b74f7d8e91": 1798217307.481379,
+  "a79cfb8a4580": 1798217307.4813848
  },
  "sent": [
-  {
-   "id": "a850452dd3d1",
-   "ts": 1796981364.1501167,
-   "source": "Gematsu",
-   "title": "Nekome: Nazi Hunter launches in early 2027",
-   "game": "Nekome: Nazi Hunter",
-   "event": "nekome nazi hunter launches in early 2027",
-   "msg": 1468
-  },
-  {
-   "id": "bab3852607b0",
-   "ts": 1796981365.8378012,
-   "source": "Gematsu",
-   "title": "Fantasy action adventure RPG Dawnfire announced for PS5, Xbox Series, Switch 2, and PC",
-   "game": "Dawnfire",
-   "event": "dawnfire action adventure rpg announced",
-   "msg": 1469
-  },
-  {
-   "id": "82bfc1bf9549",
-   "ts": 1796981367.5164526,
-   "source": "IGN",
-   "title": "New Forza Horizon 6 Expansion is Set on Okinawa, Introduces Free Underglow for All Players",
-   "game": "Forza Horizon 6",
-   "event": "forza horizon 6 okinawa expansion announced",
-   "msg": 1470
-  },
-  {
-   "id": "0145fdec8a53",
-   "ts": 1796981369.1989048,
-   "source": "Eurogamer",
-   "title": "Former BioWare devs say studio's closure and cancellation of Mass Effect 5 was \"sad\", but creates a \"void\" for their game Exodus to fill",
-   "game": "Exodus",
-   "event": "former bioware devs talk about exodus and studio closure",
-   "msg": 1471
-  },
-  {
-   "id": "0e733426fa4f",
-   "ts": 1796981371.4435642,
-   "source": "Insider Gaming",
-   "title": "400 Cat Shelters Built to Celebrate PUBG United 2026",
-   "game": "PUBG Mobile",
-   "event": "pubg united 2026 event builds cat shelters in istanbul",
-   "msg": 1472
-  },
-  {
-   "id": "5a13de85564d",
-   "ts": 1796987272.2759492,
-   "source": "Eurogamer",
-   "title": "The Duskbloods is getting a limited edition Nintendo Switch 2 for $520, an amiibo, and a big Collector's Edition",
-   "game": "The Duskbloods",
-   "event": "the duskbloods limited edition switch 2 announced",
-   "msg": 1473
-  },
-  {
-   "id": "36fae2abb8e5",
-   "ts": 1796987273.8855708,
-   "source": "Eurogamer",
-   "title": "Untitled Goose Game and Big Walk developer calls for an Xbox boycott on stage at The Game Awards: \"Free Palestine\"",
-   "game": "Big Walk",
-   "event": "developer calls for xbox boycott at tga",
-   "msg": 1474
-  },
-  {
-   "id": "8a580fdab506",
-   "ts": 1796987275.5649374,
-   "source": "Insider Gaming",
-   "title": "Opinion: Team Falcons’ kyousuke Failure is as Damning as it is Predictable",
-   "game": "Counter-Strike",
-   "event": "team falcons benches kyousuke and karrigan",
-   "msg": 1475
-  },
-  {
-   "id": "60777ad3e570",
-   "ts": 1796992324.465584,
-   "source": "IGN",
-   "title": "Why GTA 6 Fans Think an Easter Egg Hints at a GTA 4 Remaster or Liberty City Expansion",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 easter egg hints gta 4 remaster",
-   "msg": 1476
-  },
-  {
-   "id": "008a4e32175d",
-   "ts": 1796992327.223416,
-   "source": "IGN",
-   "title": "Ready or Not Spinoff Warrants Does What GTA 6 Did So Well but on a Much More Focused Scale",
-   "game": "Warrants",
-   "event": "ready or not spinoff warrants announced",
-   "msg": 1477
-  },
-  {
-   "id": "8a8d7979bcb9",
-   "ts": 1796992328.8921533,
-   "source": "GamesRadar",
-   "title": "Clair Obscur: Expedition 33 director asks Capcom an important question – \"Still no Devil May Cry 6?\"",
-   "game": "Devil May Cry 6",
-   "event": "expedition 33 director asks capcom about devil may cry 6",
-   "msg": 1478
-  },
-  {
-   "id": "29c22deff640",
-   "ts": 1796992330.7348342,
-   "source": "Insider Gaming",
-   "title": "Final Fantasy 7 Revelation PC Specs Revealed",
-   "game": "Final Fantasy VII Revelation",
-   "event": "final fantasy 7 revelation pc system requirements revealed",
-   "msg": 1479
-  },
-  {
-   "id": "9b6c57c530e6",
-   "ts": 1796992332.6183844,
-   "source": "IGN",
-   "title": "Microsoft Issues Statement in Response to Big Walk Dev's Xbox Boycott Speech at The Game Awards",
-   "game": "Big Walk",
-   "event": "microsoft responds to xbox boycott speech at tga",
-   "msg": 1480
-  },
-  {
-   "id": "2569abbdaf29",
-   "ts": 1796992334.2437007,
-   "source": "GamesRadar",
-   "title": "Fittingly, Star Wars: KOTOR Remake calls on a Mass Effect and Dragon Age actor to voice its protagonist",
-   "game": "Star Wars: Knights of the Old Republic Remake",
-   "event": "kotor remake voice actors revealed",
-   "msg": 1481
-  },
-  {
-   "id": "143dac8bd7f9",
-   "ts": 1796992335.88472,
-   "source": "IGN",
-   "title": "BioShock Memento Mori: Five Major Details From the Trailer Explained",
-   "game": "BioShock: Memento Mori",
-   "event": "bioshock memento mori trailer breakdown",
-   "msg": 1482
-  },
-  {
-   "id": "9c12c1d97326",
-   "ts": 1796992365.8931668,
-   "source": "GamesRadar",
-   "title": "GTA 6 fans furious as The Game Awards casually spoil one of Rockstar's final missions with 0 warning",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 fans furious over game awards spoilers",
-   "msg": 1483
-  },
-  {
-   "id": "9101c4836199",
-   "ts": 1796992367.5304868,
-   "source": "PC Gamer",
-   "title": "WoW: Forever nerfs its first raids' melee damage by 25%: 'Raid encounters should generally be approachable'",
-   "game": "World of Warcraft",
-   "event": "world of warcraft forever nerfs raid melee damage",
-   "msg": 1484
-  },
-  {
-   "id": "6c11fc93b41b",
-   "ts": 1796992369.337528,
-   "source": "Insider Gaming",
-   "title": "You ‘Have To Play’ Witcher 3 Before Witcher 4, Official Account Says",
-   "game": "The Witcher 4",
-   "event": "cd projekt recommends playing witcher 3 before witcher 4",
-   "msg": 1485
-  },
-  {
-   "id": "94e7031e1b98",
-   "ts": 1796999027.4471514,
-   "source": "IGN",
-   "title": "Final Fantasy 7 Revelation Brings Back Level 4 Limit Breaks Like Omnislash As Well As Iconic Summon Knights of the Round Table",
-   "game": "Final Fantasy VII Revelation",
-   "event": "final fantasy 7 revelation gameplay details",
-   "msg": 1486
-  },
-  {
-   "id": "b203193baf36",
-   "ts": 1796999029.023213,
-   "source": "IGN",
-   "title": "Knights of the Old Republic's Story Remains Part of Star Wars Legends, Despite Remake",
-   "game": "Star Wars: Knights of the Old Republic Remake",
-   "event": "kotor remake canon status star wars legends",
-   "msg": 1487
-  },
-  {
-   "id": "3d51d4888a46",
-   "ts": 1796999040.7825792,
-   "source": "PC Gamer",
-   "title": "Valve is giving coal to toxic players for Deadlock's Christmas update: 'Santa's gifts only come to those who wound up on the Nice List'",
-   "game": "Deadlock",
-   "event": "deadlock christmas update toxic players coal",
-   "msg": 1488
-  },
-  {
-   "id": "a2a98cbacd24",
-   "ts": 1796999042.4386716,
-   "source": "Insider Gaming",
-   "title": "K-pop Group IVE Kick Off PUBG Mobile Global Championship",
-   "game": "PUBG Mobile",
-   "event": "ive pubg mobile global championship istanbul",
-   "msg": 1489
-  },
-  {
-   "id": "efed078ef494",
-   "ts": 1796999044.2176573,
-   "source": "GamesRadar",
-   "title": "After a banner year for Capcom, the publisher went home empty-handed at The Game Awards",
-   "game": "",
-   "event": "capcom no wins at the game awards",
-   "msg": 1490
-  },
-  {
-   "id": "706763302007",
-   "ts": 1796999045.9658813,
-   "source": "Insider Gaming",
-   "title": "Gray Zone Warfare and Tarkov Launch Landmark Collaboration",
-   "game": "",
-   "event": "escape from tarkov gray zone warfare collaboration",
-   "msg": 1491
-  },
-  {
-   "id": "cd36c2c3cb55",
-   "ts": 1796999047.5825431,
-   "source": "PC Gamer",
-   "title": "Unreal Engine 5.9 is here, and surprise surprise, it's stuffed with generative AI tools—although games can run in web browsers now, so that's pretty cool",
-   "game": "",
-   "event": "unreal engine 5 9 released ai tools",
-   "msg": 1492
-  },
-  {
-   "id": "1bc71ead3ebd",
-   "ts": 1796999049.2157829,
-   "source": "Insider Gaming",
-   "title": "Injustice 3 Roster—All Characters & Fighters",
-   "game": "Injustice 3",
-   "event": "injustice 3 roster details",
-   "msg": 1493
-  },
-  {
-   "id": "039a297ae1ab",
-   "ts": 1797004750.2808478,
-   "source": "IGN",
-   "title": "CD Projekt Red on Making The Witcher 4’s Ciri Distinct From Geralt: ‘She Has the Capacity to Sometimes Be a Little Bit Cruel’",
-   "game": "The Witcher 4",
-   "event": "cd projekt red details ciri in witcher 4",
-   "msg": 1494
-  },
-  {
-   "id": "089d501cf2e9",
-   "ts": 1797004751.9774907,
-   "source": "IGN",
-   "title": "Fans React to Persona 6 Character Tease and Debate Whether We Saw the Velvet Room",
-   "game": "Persona 6",
-   "event": "persona 6 teaser fan reactions velvet room",
-   "msg": 1495
-  },
-  {
-   "id": "eddcdeb8eadb",
-   "ts": 1797004754.7345293,
-   "source": "IGN",
-   "title": "Where Is The Witcher 4 Set? Everything We Know About the Map and World",
-   "game": "The Witcher 4",
-   "event": "the witcher 4 map and setting details",
-   "msg": 1496
-  },
-  {
-   "id": "c980ae616198",
-   "ts": 1797004757.2532027,
-   "source": "IGN",
-   "title": "Armored Core: Prisoner’s Vigil – Everything FromSoftware Told Us About Its Biggest Mech Game Yet, Including New Lore, Weapons, and Co-Op Multiplayer",
-   "game": "Armored Core: Prisoner’s Vigil",
-   "event": "armored core prisoners vigil details and interview",
-   "msg": 1497
-  },
-  {
-   "id": "7b90db933237",
-   "ts": 1797004760.0547996,
-   "source": "IGN",
-   "title": "Every Difference and Similarity We Spotted in Star Wars: Knights of the Old Remake So Far",
-   "game": "Star Wars: Knights of the Old Republic Remake",
-   "event": "kotor remake differences and similarities breakdown",
-   "msg": 1498
-  },
-  {
-   "id": "3ceda760b9ed",
-   "ts": 1797004761.6529167,
-   "source": "Polygon",
-   "title": "Honkai Star Rail version 4.8 livestream codes",
-   "game": "Honkai: Star Rail",
-   "event": "honkai star rail version 4 8 livestream codes",
-   "msg": 1499
-  },
-  {
-   "id": "a9cad77cf82b",
-   "ts": 1797004763.2720554,
-   "source": "IGN",
-   "title": "The Witcher 4’s Game Director on a GTA 5 to GTA 6-Style Generation Leap: ‘For Sure the Scale, the Fidelity’",
-   "game": "The Witcher 4",
-   "event": "witcher 4 director promises generational leap",
-   "msg": 1500
-  },
-  {
-   "id": "cec885ae58ac",
-   "ts": 1797004802.9659903,
-   "source": "GamesRadar",
-   "title": "Spyro: A Realm Beyond pre-orders are live, with 10 exclusive skins up for grabs",
-   "game": "Spyro: A Realm Beyond",
-   "event": "spyro a realm beyond pre-orders live",
-   "msg": 1501
-  },
-  {
-   "id": "97be891b7bde",
-   "ts": 1797004804.5965307,
-   "source": "Polygon",
-   "title": "Denshattack! team teases no Denshattack! 2...",
-   "game": "Denshattack!",
-   "event": "denshattack dev working on something big",
-   "msg": 1502
-  },
-  {
-   "id": "1a62258cbaf2",
-   "ts": 1797004816.7127678,
-   "source": "VGC",
-   "title": "Fanatical’s Winter Sale has started, including big discounts on the entire Ace Attorney series",
-   "game": "",
-   "event": "fanatical winter sale ace attorney discounts",
-   "msg": 1503
-  },
-  {
-   "id": "cc1b9d59d08e",
-   "ts": 1797004818.5780444,
-   "source": "Insider Gaming",
-   "title": "New Details on The Lord of the Rings: Legolas Revealed",
-   "game": "The Lord of the Rings: Legolas",
-   "event": "the lord of the rings legolas new details revealed",
-   "msg": 1504
-  },
-  {
-   "id": "5b9b93f6a234",
-   "ts": 1797004822.7093163,
-   "source": "GamesRadar",
-   "title": "CD Projekt Red responds to fan request from 6 years ago with The Witcher 4's Lady Gaga reveal",
-   "game": "The Witcher 4",
-   "event": "the witcher 4 lady gaga reveal response",
-   "msg": 1505
-  },
   {
    "id": "052ad03040de",
    "ts": 1797009368.6815908,
@@ -7572,39 +7180,36 @@
    "game": "Resident Evil Requiem",
    "event": "capcom discusses leon kennedy character development",
    "msg": 2171
+  },
+  {
+   "id": "0f97f76d42b6",
+   "ts": 1798217290.8265054,
+   "source": "Insider Gaming",
+   "title": "Insider Gaming’s Best Indie Game of the Year 2026",
+   "game": "",
+   "event": "insider gaming announces indie goty winner 2026",
+   "msg": 2172
+  },
+  {
+   "id": "04f4c30c24fa",
+   "ts": 1798217292.432905,
+   "source": "VGC",
+   "title": "The Witcher 3 Songs of the Past looks set to be one of the most impressive DLCs in recent memory",
+   "game": "The Witcher 3: Wild Hunt",
+   "event": "the witcher 3 songs of the past dlc preview",
+   "msg": 2173
+  },
+  {
+   "id": "a79cfb8a4580",
+   "ts": 1798217307.8427896,
+   "source": "Polygon",
+   "title": "The Witcher 3 Creators Reveal Why Their Biggest Games Won't Ever Be Truly Finished",
+   "game": "The Witcher 3: Wild Hunt",
+   "event": "cd projekt red on witcher 3 ongoing development",
+   "msg": 2174
   }
  ],
  "pending": {
-  "ffbcd3d09875": {
-   "url": "https://www.videogameschronicle.com/news/nintendo-is-reportedly-toughening-its-switch-eshop-guidelines-to-prevent-slop-and-clone-games/",
-   "source": "VGC",
-   "title": "Nintendo is reportedly toughening its Switch eShop guidelines to prevent ‘slop’ and clone games",
-   "summary": "The new guidelines are said to be starting next month",
-   "content": "The new guidelines are said to be starting next month… Source",
-   "image": "https://www.videogameschronicle.com/files/2019/04/swi.3.jpg",
-   "ts": 1797428422.1526372,
-   "msg": 1826
-  },
-  "d3262c2e5ff5": {
-   "url": "https://www.gematsu.com/2026/12/palworld-palfarm-reveals-new-details-in-developer-interview",
-   "source": "Gematsu",
-   "title": "Palworld: Palfarm reveals new details in developer interview",
-   "summary": "Pocketpair has released a new developer interview and screenshots for cozy farming life simulation game …",
-   "content": "Pocketpair has released a new developer interview and screenshots for cozy farming life simulation game … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Palworld-Palfarm_2026_12-16-26_003.jpg",
-   "ts": 1797428542.559537,
-   "msg": 1828
-  },
-  "3d3a7f8eb200": {
-   "url": "https://www.pcgamer.com/games/action/vampire-survivors-has-announced-what-its-final-update-will-be-because-were-stupid-enough-to-announce-something-like-this/",
-   "source": "PC Gamer",
-   "title": "Vampire Survivors has announced what its final update will be because 'we're stupid enough to announce something like this'",
-   "summary": "\"This time we're not even trying to hide how much content we packed into the expansion.\"",
-   "content": "<p>Elie is a news writer with an unhealthy love of horror games—even though their greatest fear is being chased. When they're not screaming or hiding, there's a good chance you'll find them testing their metal in metroidvanias or just admiring their Pokemon TCG collection. Elie has previously worked at TechRadar Gaming as a staff writer and studied at JOMEC in International Journalism and Documentaries – spending their free time filming short docs about Smash Bros. or any indie game that crossed their path.</p> All good things must come to an end—a Colin the Caterpillar cake, that one season of True Detective, and now Vampire Survivors . I woke up today to see poncle's announcement that, five years since its release, it's preparing its last update for February of next year. \"Aren't you all surprised by our Final Update?\" Luca Galante, aka the Poncle and creator of Vampire Survivors, says in an update post . \"Honestly, I think that by now you should know we're stupid enough to announce something like this, so I'm actually not expecting to surprise anyone.\" (Image credit: poncle) You're right, I'm not very surprised, not even at the fact that Vampire Survivors' last update will be none other than a Terraria collab—that's just like a right of passage for indie games. \"This time we're not even trying to hide how much content we packed into the expansion: an outrageous amount. From the silliest to the most legendary weapon, from the most humble to the most epic character armour: it was just impossible to hold back creativity when the source material is so vast and well-loved. Keep an eye on our socials or Discord if you want to know in advance what makes every new weapon unique and how exploration will play a major role in Final Update.\" This update will add over 30 new characters from Terraria, each with their own benefits, such as: Lion Pines: Gold boosts his MoveSpeed and Verdant Souls increases his luck Guide Massimo: Gains luck from Gold and Growth from Verdant Souls Nurse Lisa: She can share her healing with nearby allies, gains Growth from Verdant Souls, and Luck from Gold Dryad Rosalva: Verdant Souls boosts Rosalva's Thorns, and Corrupt and Flesh Souls increases her Curse (Image credit: poncle) There are also over 80 new weapons—such as the legendary Meowmere and the Stardust Dragon Staff—new music tracks, and an Everchanging Stage. \"Journey from the Forest to the Underworld through jungles, deserts, snowfields, and caverns. Biomes shift position between runs, and the terrain within them reshuffles too.\" But while this is indeed the final update, Poncle is going to kit Vampire Survivors out with plenty of quality-of-life changes before the end of next year. There'll be \"hundreds of new achievements\" and all the current achievements from post 1.0 updates are now \"in their own group, which will keep expanding until the update cycles are over,\" Poncle explains. \"If you already had unlocked them in-game, it might take some 15 minutes to get through the Steam notification for all of them, sorry.\" Poncle is also getting started on official modding support for Vampire Survivors: \"We now have a small dedicated team that will work on mods in parallel with the updates team, which also works in parallel with the expansions team, which works in parallel with the porting team. There are a lot of us.\" There'll also be a few more patches after the final update: 1.19 Pyroclasm will complete the Pickup cycle, 1.20 is the fourth Poncle expansion, and 1.21 Final Fight will complete the Recycled and Darkanas cycles. After that, Poncle will finally be finished with Vampire Survivors: \"That's it, nothing more after that. Absolutely nothing. Niente. Rien. Nada.\" 2026 games : All the upcoming games Best PC games : Our all-time favorites Free PC games : Freebie fest Best FPS games : Finest gunplay Best RPGs : Grand adventures Best co-op games : Better together",
-   "image": "https://cdn.mos.cms.futurecdn.net/X9yXbHMLjxpGzH46Tkohy-1920-80.png",
-   "ts": 1797431492.7288177,
-   "msg": 1834
-  },
   "ccde643ac027": {
    "url": "https://www.polygon.com/palworld-v1-1-side-by-side-update-patch-notes/",
    "source": "Polygon",
@@ -10574,7 +10179,37 @@
    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/03/resident-evil-requiem-mods.jpg",
    "ts": 1798165717.7696476,
    "msg": 2171
+  },
+  "0f97f76d42b6": {
+   "url": "https://insider-gaming.com/insider-gaming-best-indie-game-of-the-year-2026/",
+   "source": "Insider Gaming",
+   "title": "Insider Gaming’s Best Indie Game of the Year 2026",
+   "summary": "It's time to recognize the games that can't boast huge budgets but still blow us away, and Insider Gaming has chosen its Indie GOTY winner. The post Insider Gaming’s Best Indie Game of the Year 2026 appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1798217290.8265128,
+   "msg": 2172
+  },
+  "04f4c30c24fa": {
+   "url": "https://www.videogameschronicle.com/features/the-witcher-3-songs-of-the-past-looks-set-to-be-one-of-the-most-impressive-dlcs-in-recent-memory/",
+   "source": "VGC",
+   "title": "The Witcher 3 Songs of the Past looks set to be one of the most impressive DLCs in recent memory",
+   "summary": "2027 Preview: CD Projekt Red is going all-in on its expansion, which bodes well for fans",
+   "content": "2027 Preview: CD Projekt Red is going all-in on its expansion, which bodes well for fans… Source",
+   "image": "https://www.videogameschronicle.com/files/2026/09/the-witcher-3-songs-of-the-past.jpg",
+   "ts": 1798217292.4329114,
+   "msg": 2173
+  },
+  "a79cfb8a4580": {
+   "url": "https://www.polygon.com/witcher-3-ongoing-game-interview-cdpr/",
+   "source": "Polygon",
+   "title": "The Witcher 3 Creators Reveal Why Their Biggest Games Won't Ever Be Truly Finished",
+   "summary": "The Witcher 3: Wild Hunt won Best Ongoing Game at the 2026 Game Awards. CDPR tells Polygon how the studio approaches always-on development.",
+   "content": "First released in 2015, The Witcher 3 is still widely regarded as one of the best open-world games ever made. In September of this year, CDPR released The Witcher 3: Wild Hunt — Remastered , a version of the game built for PlayStation 5 and Xbox Series X that included both expansions and added a whole bunch of other improvements. For a minute there, before the Zelda: Ocarina of Time and Grand Theft Auto 6 double-header, The Witcher 3 ’s remaster was the highest-reviewed game of 2026 .",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/tw3re_launch_character_close_up_geralt_pc_16x9_clean.png",
+   "ts": 1798217307.8427944,
+   "msg": 2174
   }
  },
- "updated_at": "2026-12-25T09:25:48Z"
+ "updated_at": "2026-12-25T16:52:23Z"
 }
