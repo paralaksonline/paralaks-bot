@@ -1,39 +1,6 @@
 {
  "telegram_offset": 990434175,
  "seen": {
-  "3e375665c8cb": 1797089975.8909824,
-  "2d916f255aa1": 1797089975.8909824,
-  "69fd0cfc42ad": 1797089987.3143792,
-  "f611c04e4777": 1797089988.9320986,
-  "948043a66fb5": 1797089990.5531325,
-  "4990dc8949cd": 1797089992.1594617,
-  "c41b24669154": 1797089992.1595335,
-  "7043ac9bb3bc": 1797089992.159545,
-  "8febd064a607": 1797089993.7639704,
-  "2203b9108ded": 1797093688.9868731,
-  "1a8367957b90": 1797093688.9868731,
-  "610afcac37dd": 1797093688.9868731,
-  "1c7eb1a2630d": 1797093701.5916972,
-  "9c17158ab56d": 1797093703.2875059,
-  "0a01f626a856": 1797093704.969286,
-  "a0fadd2ee971": 1797093706.6871753,
-  "10b51e11b557": 1797093708.3876786,
-  "00ab793ea29a": 1797093710.1148407,
-  "d272d0d1fab4": 1797093711.7925348,
-  "53bbb1813a19": 1797093713.6297593,
-  "d804f128ca23": 1797097505.5735006,
-  "ce759da69459": 1797097505.5735006,
-  "fcf6e679b1b0": 1797097548.619688,
-  "aa5fc1e3e824": 1797097548.6197221,
-  "a5cbe9dc24f8": 1797097550.3325424,
-  "ab70efba6fcd": 1797097550.3326204,
-  "a00a12928a72": 1797097551.9281404,
-  "217df7c92170": 1797100737.1619177,
-  "c794dc75669d": 1797100749.8379917,
-  "af1e41a00f4c": 1797100751.6814992,
-  "bd0f93ba19f6": 1797100753.503839,
-  "be45f71623e8": 1797100755.2209508,
-  "85c08334d1fc": 1797100757.0200307,
   "59c5278ffa04": 1797105416.6376169,
   "ee4198a52182": 1797105425.4190328,
   "a4a5ce37b986": 1797105425.4190624,
@@ -1697,189 +1664,34 @@
   "6af72e17fa0c": 1798296085.83927,
   "008156030455": 1798296085.8392744,
   "2838db1c007b": 1798296087.447651,
-  "facd5734f39d": 1798296087.4477723
+  "facd5734f39d": 1798296087.4477723,
+  "5fd5e8e8e761": 1798311918.5585501,
+  "6a9e9e2ed942": 1798311918.5585501,
+  "25ea6781277e": 1798311918.5585501,
+  "f0b90b972f04": 1798311918.5585501,
+  "e0d5d4537474": 1798311918.5585501,
+  "4f4d92670e77": 1798311918.5585501,
+  "f9da657290d2": 1798311918.5585501,
+  "29a3e5b2dc5f": 1798311918.5585501,
+  "04ce245e6448": 1798311918.5585501,
+  "179a39ac3b5a": 1798311968.7274015,
+  "97b10af49457": 1798311968.7274356,
+  "3402dcfab31d": 1798311968.7274425,
+  "ac4b8c863bc6": 1798311968.7274477,
+  "2726a81f14f5": 1798311968.7274516,
+  "2fe39380b4ed": 1798311968.727455,
+  "b0d3862d9554": 1798311968.7274706,
+  "c02d3f72d19a": 1798311970.4111004,
+  "985371a5ee99": 1798312194.545756,
+  "68bbf3ff6f12": 1798312194.545793,
+  "a80e6f0ba568": 1798312196.2109709,
+  "d50009da704b": 1798312196.2110486,
+  "e3f6887620f8": 1798312197.9265275,
+  "1203ae842f19": 1798312197.9266078,
+  "326d773b705b": 1798312199.607845,
+  "fefea86adbc2": 1798312199.6079533
  },
  "sent": [
-  {
-   "id": "69fd0cfc42ad",
-   "ts": 1797089987.7319486,
-   "source": "IGN",
-   "title": "GTA 6 Is Nothing Like GTA 5 – and I Love It for That",
-   "game": "GTA 6",
-   "event": "gta 6 differs from gta 5 impressions",
-   "msg": 1563
-  },
-  {
-   "id": "f611c04e4777",
-   "ts": 1797089989.3530047,
-   "source": "GamesRadar",
-   "title": "The Witcher 4 reaches 1 million wishlists in under 24 hours since its Lady Gaga reveal",
-   "game": "The Witcher 4",
-   "event": "the witcher 4 reaches 1 million wishlists in 24 hours",
-   "msg": 1564
-  },
-  {
-   "id": "948043a66fb5",
-   "ts": 1797089990.959341,
-   "source": "PC Gamer",
-   "title": "Mandrake is the only rural life sim in which the rivers will loudly object to overfishing: 'It rather resents the whole affair'",
-   "game": "Mandrake",
-   "event": "mandrake rural life sim announced",
-   "msg": 1565
-  },
-  {
-   "id": "7043ac9bb3bc",
-   "ts": 1797089992.5638468,
-   "source": "GamesRadar",
-   "title": "Star Wars Knights of the Old Republic Remake isn't here to \"take the narrative in a new direction\"",
-   "game": "Star Wars: Knights of the Old Republic Remake",
-   "event": "star wars kotor remake narrative will stay faithful",
-   "msg": 1566
-  },
-  {
-   "id": "8febd064a607",
-   "ts": 1797089994.1780388,
-   "source": "Polygon",
-   "title": "Fortnite Officially Reveals Big Plans for the Future",
-   "game": "Fortnite",
-   "event": "fortnite major UI and style overhaul announced",
-   "msg": 1567
-  },
-  {
-   "id": "1c7eb1a2630d",
-   "ts": 1797093702.0874035,
-   "source": "Gematsu",
-   "title": "Digimon Story: Time Stranger expansion ‘A Hero’s Eternal Legacy’ – ‘Story’ trailer",
-   "game": "Digimon Story: Time Stranger",
-   "event": "digimon story time stranger expansion story trailer",
-   "msg": 1568
-  },
-  {
-   "id": "9c17158ab56d",
-   "ts": 1797093703.7691653,
-   "source": "Gematsu",
-   "title": "Romance of the Three Kingdoms XV announced",
-   "game": "Romance of the Three Kingdoms XV",
-   "event": "romance of the three kingdoms xv announced",
-   "msg": 1569
-  },
-  {
-   "id": "0a01f626a856",
-   "ts": 1797093705.487065,
-   "source": "PC Gamer",
-   "title": "Undead Labs studio head says that surviving the summer after Xbox's departure 'was like catching falling knives every day'",
-   "game": "",
-   "event": "undead labs studio head discusses xbox departure",
-   "msg": 1570
-  },
-  {
-   "id": "a0fadd2ee971",
-   "ts": 1797093707.1875677,
-   "source": "Polygon",
-   "title": "Fortnite Officially Reveals Winterfest 2026 with 2-Minute Trailer",
-   "game": "Fortnite",
-   "event": "fortnite winterfest 2026 revealed",
-   "msg": 1571
-  },
-  {
-   "id": "10b51e11b557",
-   "ts": 1797093708.914714,
-   "source": "PC Gamer",
-   "title": "Resident Evil Fragments is the lore drop I've been craving from Capcom—here's what I think we'll see in the anthology series",
-   "game": "Resident Evil",
-   "event": "resident evil fragments anthology series details",
-   "msg": 1572
-  },
-  {
-   "id": "00ab793ea29a",
-   "ts": 1797093710.5924058,
-   "source": "Polygon",
-   "title": "Naughty Dog Veteran on GTA 6: ‘They’re Skating to Where We’ve Been for a Very Long Time’",
-   "game": "Grand Theft Auto VI",
-   "event": "naughty dog veteran compares crossfire and gta 6",
-   "msg": 1573
-  },
-  {
-   "id": "d272d0d1fab4",
-   "ts": 1797093712.4296362,
-   "source": "Insider Gaming",
-   "title": "EXCLUSIVE: New Details on ‘VALORANT Extraction Shooter’ Revealed",
-   "game": "Valorant",
-   "event": "valorant extraction shooter spin off details leaked",
-   "msg": 1574
-  },
-  {
-   "id": "53bbb1813a19",
-   "ts": 1797093714.1957362,
-   "source": "Polygon",
-   "title": "Wolverine’s Ending Was Filmed Multiple Ways, Leaving Narrative Room for a Sequel",
-   "game": "Marvel's Wolverine",
-   "event": "marvels wolverine ending filmed multiple ways for sequel",
-   "msg": 1575
-  },
-  {
-   "id": "aa5fc1e3e824",
-   "ts": 1797097549.1324372,
-   "source": "Insider Gaming",
-   "title": "NAVI and FURIA to Contest PGL Singapore Major Grand Final",
-   "game": "Counter-Strike 2",
-   "event": "navi furia pgl singapore major grand final",
-   "msg": 1576
-  },
-  {
-   "id": "ab70efba6fcd",
-   "ts": 1797097550.7279942,
-   "source": "PC Gamer",
-   "title": "House House pulls Untitled Goose Game from Xbox store, donates revenue to BDS movement",
-   "game": "Untitled Goose Game",
-   "event": "untitled goose game pulled xbox store bds",
-   "msg": 1577
-  },
-  {
-   "id": "c794dc75669d",
-   "ts": 1797100750.4813864,
-   "source": "PC Gamer",
-   "title": "Grand Theft Auto: Vice City review (2003)",
-   "game": "Grand Theft Auto: Vice City",
-   "event": "gta vice city 2003 review",
-   "msg": 1578
-  },
-  {
-   "id": "af1e41a00f4c",
-   "ts": 1797100752.3037202,
-   "source": "GamesRadar",
-   "title": "Star Wars: Knights of the Old Republic 2 lead \"would be very sad\" if the KOTOR Remake messed around with the dialogue",
-   "game": "Star Wars: Knights of the Old Republic Remake",
-   "event": "kotor remake dialogue changes discussion",
-   "msg": 1579
-  },
-  {
-   "id": "bd0f93ba19f6",
-   "ts": 1797100754.0208473,
-   "source": "Polygon",
-   "title": "Nintendo Always Gets Snubbed at the Game Awards",
-   "game": "",
-   "event": "nintendo at the game awards opinion",
-   "msg": 1580
-  },
-  {
-   "id": "be45f71623e8",
-   "ts": 1797100755.8199356,
-   "source": "PC Gamer",
-   "title": "CD Projekt Red adds modders to Cyberpunk 2077 credits 'who contributed to foundations, tooling, or documentation of modding our game'",
-   "game": "Cyberpunk 2077",
-   "event": "cyberpunk 2077 credits add modders",
-   "msg": 1581
-  },
-  {
-   "id": "85c08334d1fc",
-   "ts": 1797100757.585212,
-   "source": "Eurogamer",
-   "title": "Crimson Desert's latest update lets you hire 100 Greymanes and finally fills your wedding with guests",
-   "game": "Crimson Desert",
-   "event": "crimson desert update hires greymanes",
-   "msg": 1582
-  },
   {
    "id": "a4a5ce37b986",
    "ts": 1797105425.9781666,
@@ -6712,69 +6524,63 @@
    "game": "Fable",
    "event": "playground games fable preview and release window",
    "msg": 2183
+  },
+  {
+   "id": "b0d3862d9554",
+   "ts": 1798311969.2109895,
+   "source": "VGC",
+   "title": "Virtua Fighter Crossroads looks like the fighting game to watch in 2027",
+   "game": "Virtua Fighter Crossroads",
+   "event": "virtua fighter crossroads 2027 preview details",
+   "msg": 2184
+  },
+  {
+   "id": "c02d3f72d19a",
+   "ts": 1798311970.9327412,
+   "source": "Polygon",
+   "title": "007 First Light Underwent A Major Late-Development Overhaul After Disappointing Feedback",
+   "game": "007 First Light",
+   "event": "007 first light overhaul after feedback",
+   "msg": 2185
+  },
+  {
+   "id": "68bbf3ff6f12",
+   "ts": 1798312195.010855,
+   "source": "IGN",
+   "title": "What to Expect From Nintendo in 2027",
+   "game": "",
+   "event": "nintendo 2027 expectations and upcoming games preview",
+   "msg": 2186
+  },
+  {
+   "id": "d50009da704b",
+   "ts": 1798312196.72641,
+   "source": "GamesRadar",
+   "title": "PS6 might not be as expensive as you'd think at launch, analyst predicts",
+   "game": "",
+   "event": "ps6 launch price prediction by analyst",
+   "msg": 2187
+  },
+  {
+   "id": "1203ae842f19",
+   "ts": 1798312198.4077249,
+   "source": "PC Gamer",
+   "title": "Thief: The Tarnished Mirror is the best official addition to Thief in 26 years, but we owe it all to the fan missions",
+   "game": "Thief: The Tarnished Mirror",
+   "event": "thief the tarnished mirror released as official addition",
+   "msg": 2188
+  },
+  {
+   "id": "fefea86adbc2",
+   "ts": 1798312200.1254942,
+   "source": "PC Gamer",
+   "title": "Spike Chunsoft says it will take 'firm action' against leaked Danganrona 2x2 footage and 'pursue further legal action' in the most serious cases",
+   "game": "Danganronpa 2x2",
+   "event": "spike chunsoft legal action against danganronpa leaks",
+   "msg": 2189
   }
  ],
  "pending": {
-  "ebb21b361c74": {
-   "url": "https://www.polygon.com/armatus-launch-trrailer-fyi/",
-   "source": "Polygon",
-   "title": "2027's Most Exciting New Action Game Mixes Gears of War With Hades and Destiny",
-   "summary": "Armatus, the latest game from the developers of Godfall, looks to blow the doors off of 2027 in a few weeks.",
-   "content": "For fans of high-octane action games, 2026 was one hell of a good time. Phantom Blade Zero , Gears of War: E-Day , Ace Combat 8: Wings of Theve , and plenty more offered plenty of spectacular thrills. That trend isn’t slowing down in 2027; in fact, it’s continuing straight into January.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/armatus-shooting-demon.jpg",
-   "ts": 1797441099.9553537,
-   "msg": 1844
-  },
-  "87411f2c7303": {
-   "url": "https://www.gamesradar.com/games/mass-effect/mass-effect-actor-wants-someone-to-buy-the-ip-and-bring-the-og-cast-back-just-like-the-kotor-remake-we-would-all-step-back-in-a-heartbeat/",
-   "source": "GamesRadar",
-   "title": "Mass Effect actor wants \"someone to buy\" the IP and bring the cast back, just like the KOTOR Remake",
-   "summary": "BioWare's closure was \"crushing\"",
-   "content": "<p>Anthony is an Irish entertainment and games journalist, now based in Glasgow. He previously served as Senior Anime Writer at Dexerto and News Editor at The Digital Fix, on top of providing work for Variety, IGN, Den of Geek, PC Gamer, and many more. Besides Studio Ghibli, horror movies, and The Muppets, he enjoys action-RPGs, heavy metal, and pro-wrestling. He interviewed Animal once, not that he won’t stop going on about it or anything.</p> As we continue to lament the closure of BioWare back in October , solidarity is growing for the movement to save Mass Effect 5 , or the series. Now one of the voice actors from the third installment, and a prominent performer in the industry, has added herself to the efforts. In an interview with Radio Times , Alix Wilton Regan, the actor behind Samantha Traynor in Mass Effect 3 among many other roles, spoke about how the studio being shut down impacted her. \"It was awful. I mean, it was crushing,\" she says of when she heard it had happened. \"For whatever people think of their last few games, BioWare is a titan of the video game industry,\" she adds. \"Many of the studios that are operating today and that are doing these big RPG worlds, they stand on the shoulders of the BioWare that went before them.\" With the sad closure of BioWare, Mass Effect actor Alix Wilton Regan calls for a revival of Mass Effect to honour its legacy.#BioWare #MassEffect #AlixWiltonRegan #TombRaider #LaraCroft https://t.co/kDTrOexx1P December 14, 2026 She's got a point. Whether it be CD Projekt Red with The Witcher and Cyberpunk or Sandfall Entertainment and Clair Obscur: Expedition 33 , or even Larian Studios for Baldur's Gate 3 and the Divinity series, they all owe a debt to the consistent boundary-pushing of BioWare's developers. From the Star Wars: Knights of the Old Republic games to the OG Mass Effect and Dragon Age trilogies, the studio defined many ideas around branching narrative design and worldbuilding that have been often duplicated but never replicated. Even what we know about Mass Effect 5 - that it would've involved multiverse mechanics to some degree - is just another example of how the team pushed the envelope. With fans coming out in force to implore franchise owner EA to either resurrect the fifth installment or sell on the property, Wilton Regan is clear that she's ready to take the phone call for a return. \"I want someone to buy the Mass Effect IP and call us all back into the fold,\" she states. \"We would all step back in a heartbeat.\" Sounds a lot like the reunion accompanying the KOTOR remake . I'm not holding my breath and I don't think anyone else should either, but remarkable things do happen. Have some faith, and maybe one day we'll be exploring the galaxy in the Normandy once again. Mass Effect's male Commander Shepard says \"in the face of BioWare's closure, it's been wonderful to watch Mass Effect fans coming together\" for Save Mass Effect",
-   "image": "https://cdn.mos.cms.futurecdn.net/vuVdC3v4yZuFejXoCUvyeE-1920-80.jpg",
-   "ts": 1797443343.7845929,
-   "msg": 1845
-  },
-  "85ae4edb8f38": {
-   "url": "https://insider-gaming.com/lck-awards-2026-results-faker-wins-nothing-for-first-time/",
-   "source": "Insider Gaming",
-   "title": "LCK Awards 2026 Results: Faker Wins Nothing For First Time",
-   "summary": "For the first time in six years of the LCK Awards, Faker has not won a single trophy as Gen.G and Chovy cleaned up instead The post LCK Awards 2026 Results: Faker Wins Nothing For First Time appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1797443349.3068285,
-   "msg": 1846
-  },
-  "c8fd5ed24e18": {
-   "url": "https://www.polygon.com/watch-dogs-legion-remaster-directors-cut-2027/",
-   "source": "Polygon",
-   "title": "Watch Dogs Reportedly Set to Return in 2027",
-   "summary": "According to reporter Stephen Totilo, Watch Dogs: Legion is getting a Director’s Cut.",
-   "content": "We may not have seen the last of Watch Dogs . Ubisoft is reportedly “retooling” its 2020 open-world game Watch Dogs: Legion for a new release. Insider Gaming first reported earlier this year that the game would receive a “director’s cut” of some kind , and reporter Stephen Totilo recently corroborated that rumor.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/6643305/WD2_art_marcusrooftop_e3_160613_230pm_1465823196.0.jpg",
-   "ts": 1797443351.0683231,
-   "msg": 1847
-  },
-  "ec75176aa41c": {
-   "url": "https://www.pcgamer.com/games/fps/marathons-fantastic-symbiosis-update-sets-the-stage-for-a-true-bungie-comeback/",
-   "source": "PC Gamer",
-   "title": "Marathon's fantastic Symbiosis update sets the stage for a true Bungie comeback",
-   "summary": "Bungie's new FPS had a turbulent first year, but it has only gotten better in Symbiosis.",
-   "content": "null In a more perfect world, we'd be celebrating Marathon earning a proper spot on PC Gamer's GOTY list. But I knew better than to make a case for it to the wider group—not many of my coworkers played the best multiplayer FPS that came out this year, and several of those who did bounced off of it pretty hard. So I'm left to defend its honor as my 2026 personal pick. Honestly I wasn't sure my heart was in it either, because, after a passionate 80-hour love affair that culminated in a 90% review , I had barely fired Marathon up in months. Personal Pick (Image credit: Future) In addition to our main Game of the Year Awards 2026 , each member of the PC Gamer team is shining a spotlight on a game they loved this year. We'll post new personal picks each day throughout the rest of the month. You can find them all here . There's this thing that can happen with live-service games where, if you take a long break from one, you start to feel self conscious about your relationship with it. Can I really argue for Marathon's greatness if I'm not playing it actively? Is that distance an indictment of its quality? It's not, I've decided, but that hesitation to go back does speak to how I've learned to enjoy extraction shooters as mainly group activities. Marathon has sublime gunplay, superb art, truly standout maps, and it does environmental storytelling better than any multiplayer shooter ever. It's got crippling debt, drinkable cheeseburgers, and guns that look like weaponized iPads. I love moving and shooting and being in Marathon, but it's also hard to succeed consistently, and therefore easy to get discouraged. So Marathon became a game I only wanted to play with friends, and when friends stopped playing, so did I. The same has become true of every other \"sweaty\" shooter I love—I haven't played a solo round of Hunt: Showdown in years, and the last time I solo queued in Rainbow Six Siege was total misery. These games just don't click without real teamwork. Then, Symbiosis dropped last week. Bungie's big December update is part one of a larger effort to transition Marathon from purely an extraction shooter to a persistent virtual place that's closer in shape to Destiny. Marathon now has a social hub, team deathmatch, and a dedicated PvE roguelite mode called Expedition, and I'm kinda floored by how good all of them are. I have been thoroughly re-Marathon pilled, sinking another 20 hours into it in just a few days. The game is definitely a continuing work-in-progress, but I've never felt better about its future. (Image credit: Bungie) It's not a sprint, it's a… I was skeptical that a PvE mode would work for Marathon given how sparsely its UESC troops are used in Extraction, but Bungie has done the work to make Expedition a challenging and rewarding alternative to the paranoid intensity of PvP. It's also easy to enjoy as a solo player with random teammates, which is a huge win for me specifically. It's not just Extraction with no hostile players, as each map has been reworked with new boss encounters, objective types, and Expedition-only rewards on the map. Flash boosts, PvE-exclusive power-ups earned by clearing bot encounters or exploring far-off corners of the map, grant powerful perks that persist through a run and upgrade over time, not unlike a pick-three upgrade tree in Vampire Survivors. A single run of three missions can take between 60 to 90 minutes, but you can optionally keep a run going for hours longer to increase the rarity of your eventual rewards. By the end of one three-mission streak, I was so overpowered that I easily trounced the new Tick Queen boss with a gun that almost never has to reload. (Image credit: Bungie) The lack of PvP certainly sacrifices the tension of launch Marathon, but it delivers valuable things that this game didn't have nine months ago: Consistency, intuitive cooperation, and something fun to do when you don't want to be stressed out. Even though I'm still drawn to the bloodlust of Extraction, I didn",
-   "image": "https://cdn.mos.cms.futurecdn.net/5MZcYJv7KoVLMW7VULyf4X-1920-80.jpg",
-   "ts": 1797445425.6798544,
-   "msg": 1848
-  },
-  "e02ececaab08": {
-   "url": "https://www.eurogamer.net/pragmata-sold-over-3-million-capcom",
-   "source": "Eurogamer",
-   "title": "Pragmata has sold over 3 million copies so far, continuing Capcom's generational hot streak",
-   "summary": "Capcom's generational hot streak reached a boiling point this year. Case in point, the publisher today announced that its action-adventure game Pragmata has sold over 3m copies since its release in April 2026. Read more",
-   "content": "",
-   "image": "https://assetsio.gnwcdn.com/20260528120351-01KSQ41K7ZKNVSKWSAHS6ZYS3X.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "ts": 1797448331.2919707,
-   "msg": 1849
-  },
   "01f964f97ba2": {
    "url": "https://www.pcgamer.com/games/rpg/as-we-wait-the-elder-scrolls-6-the-developers-of-skyrims-best-imitator-have-knocked-out-a-whole-new-game/",
    "source": "PC Gamer",
@@ -9714,7 +9520,67 @@
    "image": "https://www.videogameschronicle.com/files/2026/08/FABLE_Gamescom2026_OfficialQuestGameplay_Screenshot_Clocktower_4K-b2e38a027c63f036b4d6-1536x864-1.jpg",
    "ts": 1798296086.2475307,
    "msg": 2183
+  },
+  "b0d3862d9554": {
+   "url": "https://www.videogameschronicle.com/features/virtua-fighter-crossroads-looks-like-the-fighting-game-to-watch-in-2027/",
+   "source": "VGC",
+   "title": "Virtua Fighter Crossroads looks like the fighting game to watch in 2027",
+   "summary": "2027 Preview: Virtua Fighter Crossroads is set to be the freshest fighting game in years",
+   "content": "2027 Preview: Virtua Fighter Crossroads is set to be the freshest fighting game in years… Source",
+   "image": "https://www.videogameschronicle.com/files/2026/06/Virtua-Fighter-Crossroads-10.jpg",
+   "ts": 1798311969.2109945,
+   "msg": 2184
+  },
+  "c02d3f72d19a": {
+   "url": "https://www.polygon.com/007-first-light-development-overhaul/",
+   "source": "Polygon",
+   "title": "007 First Light Underwent A Major Late-Development Overhaul After Disappointing Feedback",
+   "summary": "The social-focused gameplay sections of 007 First Light gave IO Interactive some trouble before launch, the studio told Polygon in an interview.",
+   "content": "IO Interactive released 007 First Light to positive reviews in May and even went on to snag a Game of the Year nomination at The Game Awards 2026 . In an interview with Polygon earlier this month, though, developers revealed that the James Bond game went through a major overhaul in the final stages of development.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/05/007-first-light-cast-cameos-patrick-gibson.jpg",
+   "ts": 1798311970.9327462,
+   "msg": 2185
+  },
+  "68bbf3ff6f12": {
+   "url": "https://www.ign.com/articles/what-to-expect-from-nintendo-in-2027",
+   "source": "IGN",
+   "title": "What to Expect From Nintendo in 2027",
+   "summary": "From Metroid Ravenous and an open-world Kirby game, to The Duskbloods and the possibility of a new Mario Party, 2027 is going to be another big year for Nintendo.",
+   "content": "It’s my favorite moment of the year: Nintendo predictions time. 2026 was the first full year of the Switch 2, and Nintendo delivered a really strong lineup of exclusives including Pokemon Pokopia, Splatoon Raiders, Fire Emblem: Fortune’s Weave, and The Legend of Zelda: Ocarina of Time. But now it’s time to turn the page to 2027, and while we know Nintendo’s roadmap for the first quarter of the year, the rest is largely a mystery. With some notable exceptions, Nintendo’s playbook this generation is to hold off on revealing a game until it’s just a few months out from release, meaning the lineup could hold some pretty big surprises. Here’s what to expect from Nintendo in 2027. Nintendo in 2027: What’s Already On the Books This is my fourth year writing this annual article, and I always like to start by recapping everything we already know is on the way. There are several projects on the books, as even in its new hardware generation, Nintendo remains very consistent in publishing a game basically every single month. That starts at the end of January, when Metroid Ravenous comes to Switch 2 on the 28th. This is developer MercurySteam’s followup to 2021’s excellent Metroid Dread, and it looks to be flipping that game’s core concept on its head. Dread focused on running away from dangerous enemies and the tension those sequences produced, while my read on Ravenous is that it’s about running toward enemies to give Samus enough energy to keep moving. I’m hoping Ravenous builds an urgent sense of forward momentum as Samus tears through this new alien world. Three amiibo are also coming out alongside Ravenous, including Samus, a Chozo statue, and a version of Samus’ Metroid Suit that’s only available in Ravenous’ special edition. Hyrule Warriors: Age of Calamity - Definitive Edition comes to Switch 2 on February 25. It includes the base game from 2020 and all of the Expansion Pass DLC, but the most important update is the enhanced framerate. I loved Age of Calamity’s musou action on the original Switch, but the game was a slideshow at times, so I can’t wait to return to it on the more powerful hardware. If you already own the Nintendo Switch version, this upgrade costs $29.99, which is disappointingly more expensive than the standard Nintendo Switch 2 Edition pricing. The different approach is likely because Koei Tecmo is the primary publisher of Hyrule Warriors in Japan, with Nintendo publishing it worldwide. At least it’s still a nicer deal than having to pay full price again, which has been an unfortunate trend with some third-party publishers on Switch 2. On March 4 – one day after the Switch and Breath of the Wild turn 10 years old – Kirby gets an open world game of his own in Kirby and the World Beyond . We don’t know the full extent of this world just yet, but given the trailers we’ve seen so far and the fact that Nintendo is describing it as Kirby’s “first free-roaming 3D adventure,” it seems that exploration will be at the forefront of the adventure. The most recent trailer gives us a glimpse of the world map, and it looks enormous. We’ve seen new twists on old powers that will shake up traversal – like Kirby surfing with his classic Cutter ability – as he tears down the enormous walls that separate each new area. On the same day, Nintendo is releasing pink Kirby-themed Joy-Con 2 controllers to pair with the game. Our final firm date of 2027 is for The Duskbloods , which hits Switch 2 on March 18. This collaboration between FromSoftware and Nintendo is unlike anything either company has done on their own, and after playing the demo back in August, I’m very excited for its unique blend of FromSoft combat and scoring mechanics inspired by tabletop board games. The result – so far – feels like FromSoftware’s take on a Nintendo party game, which is not something I ever thought I’d say. There’s also a special edition Switch 2 console and a Duskbloods amiibo coming on the same day. Nintendo has two big RPGs coming sometime in 2027. X",
+   "image": "https://assets-prd.ignimgs.com/2026/12/18/whattoexpect-nintendo-2027-blogroll-1797581383831.jpg",
+   "ts": 1798312195.0108693,
+   "msg": 2186
+  },
+  "d50009da704b": {
+   "url": "https://www.gamesradar.com/platforms/ps5/ps6-might-not-be-as-expensive-as-youd-think-at-launch-analyst-predicts-expecting-sony-to-lock-in-its-most-engaged-players/",
+   "source": "GamesRadar",
+   "title": "PS6 might not be as expensive as you'd think at launch, analyst predicts",
+   "summary": "\"It might be a multi-device platform\"",
+   "content": "<p>Kaan freelances for various websites including Rock Paper Shotgun, Eurogamer, and this one, Gamesradar. He particularly enjoys writing about spooky indies, throwback RPGs, and anything that's vaguely silly. Also has an English Literature and Film Studies degree that he'll soon forget.</p> As prices for current generation consoles surge with no end in sight, one industry analyst doesn't expect the PS6 to release with an eye-wateringly expensive price tag, simply because Sony might want to \"lock in\" the most dedicated PlayStation players as early as possible. The ongoing component crisis has had a huge knock on effect for consoles and pretty much every other electronic consumer device, mostly thanks to AI data centres eating up the world's supply of RAM in such massive quantities. AI companies are securing components that haven't been made yet for data centres that also haven't been built yet, and that's leading to huge price hikes and stock shortages for console makers. The PS5 and Xbox Series X|S have both shot up in price over the last few years, for example. In the latest issue of Edge Magazine out today - December 26th - Omdia senior analyst James McWhirter says he believes Sony will subsidise the price of its next-gen PlayStation console, perhaps even more so than usual, in an effort to get players in the door and spending money on games as quickly as possible. \"It might be a multi-device platform, like a handheld and a console - and you can't put a disc in a handheld,\" McWhirter says. That would make sense considering Sony's hugely controversial decision to ditch discs starting in 2028. \"That might become more important if console hardware continues to be supply-constrainted.\" As for the PS6's price point, McWhirter expects \"PlayStation to be really hungry to lock in its most engaged players\" by probably doing \"something similar to Nintendo's strategy [with Switch 2] and subsidise the hell out of the console early on, just to lock in those high spending players.\" Console manufacturers almost always sell their gaming machines at a loss, instead relying on game sales and microtransactions to make up the difference as the generation rolls onward. With the increasing cost of components, the question now is how much of a loss these companies are willing to swallow. Sony is considering pushing the PS6 to 2028 or 2029, \"some analysts believe,\" according to Embracer Group",
+   "image": "https://cdn.mos.cms.futurecdn.net/CxQzFqwwFo7mXkwy6v6zWT-1920-80.jpg",
+   "ts": 1798312196.7264135,
+   "msg": 2187
+  },
+  "1203ae842f19": {
+   "url": "https://www.pcgamer.com/games/sim/thief-the-tarnished-mirror-is-the-best-official-addition-to-thief-in-26-years-but-we-owe-it-all-to-the-fan-missions/",
+   "source": "PC Gamer",
+   "title": "Thief: The Tarnished Mirror is the best official addition to Thief in 26 years, but we owe it all to the fan missions",
+   "summary": "Total fan mission victory.",
+   "content": "<p><br></p> Personal Pick (Image credit: Future) In addition to our main Game of the Year Awards 2026 , each member of the PC Gamer team is shining a spotlight on a game they loved this year. We'll post new personal picks each day throughout the rest of the month. You can find them all here . Thief: The Dark Project Remastered would have been a knockout worthy of our game of the year list even if it hadn't come with a surprise new expansion pack, The Tarnished Mirror, but goddamn was it a spectacular expansion. Nightdive brought on Feuillade Industries, a group of modders who had individually been part of Thief's fan mission community for years, but hit like a bolt from the blue in 2023 with their collaborative project, The Black Parade. For a good analogue to Thief FMs, I'd point to the communities around Doom and Source modding. There's another few Thief games' worth of stealth exploration hosted on forums like TTLG and Thief Guild . It can be tough to know where to start, with even the best of the best accounting for more worthwhile missions than the average Thief fan has time to take in. But It's something that's blunted the pain of assorted IP owners doing so little with Thief over the past 20 years. Looking Glass, Nightdive Looking Glass, Nightdive Looking Glass, Nightdive Looking Glass, Nightdive Looking Glass, Nightdive Most FMs present as further episodic adventures of Thief protagonist Garrett, and even Doom 3-based The Dark Mod ⁠—which ostensibly introduces a new setting⁠—is so Thief with the serial numbers filed off, you can kinda just pretend it's more Thief. Fables of the Penitent Thief by Arkane designer Dana Nightingale or the recent Selection Day stand out as notable experiments in something outside the bounds of Thief's rules and assumptions. The Black Parade is a full game's worth of FMs, a Thief prequel starring newcomer Hume, a sort of Garrett Wario to drive this gaiden game. The Black Parade whips ass . It is one of my favorite immersive sim/stealth game campaigns, and its best levels challenge their direct inspirations from the official games in terms of quality and imagination. I love Thief 1's seventh mission, The Sword, a heist on what turns out to be a surreal funhouse mansion that's bigger on the inside. The Black Parade's homage, Where Old Faces Fade, brilliantly delivers on the concept in shocking, thrilling ways⁠—it's one of my very favorite levels in any game. Having a team of celebrated FM authors create an official campaign feels like a well-deserved acknowledgement of how they've kept Thief alive all these years. Much love to Hume's actor and all the many modders who trotted out their best Garrett impersonations for their FMs' intro cutscenes, but it's such a special treat to have the big man himself, Stephen Russell, in to voice Garrett again. Still got it Nightdive Nightdive Nightdive Nightdive Nightdive Nightdive Nightdive Nightdive Nightdive The Tarnished Mirror's campaign itself is⁠—I don't want to say easy ⁠—but gentle compared to hardcore FMs like The Black Parade, or even the harder missions of the OG Thief campaigns. There was only one stealth set piece that really stood out to me as a unique challenge comparable to the nest of guards around Constantine's sword or the Thieves' Guild casino in the base game. But I don't necessarily think that's a problem: Feuillade's developers have expressed that they wanted The Tarnished Mirror to be able to serve as an introduction to FMs, particularly for people coming to the Thief series for the first time with the remaster. And while minimal completion of these levels is more approachable than with a lot of FMs, The Tarnished Mirror's missions have a high skill ceiling when it comes to exploration and 100% completion. These levels are huge, dense, and substantial. I already want to run the campaign back to find more secrets. The first mission, A Lone Vessel Docked, is a new favorite open city mission for me—It's about equal with Thief 2's fan-fa",
+   "image": "https://cdn.mos.cms.futurecdn.net/sGAFEK9vNZoD6zuPFq78Q3-1920-80.jpg",
+   "ts": 1798312198.4077358,
+   "msg": 2188
+  },
+  "fefea86adbc2": {
+   "url": "https://www.pcgamer.com/games/visual-novel/spike-chunsoft-says-it-will-take-firm-action-against-leaked-danganrona-2x2-footage-and-pursue-further-legal-action-in-the-most-serious-cases/",
+   "source": "PC Gamer",
+   "title": "Spike Chunsoft says it will take 'firm action' against leaked Danganrona 2x2 footage and 'pursue further legal action' in the most serious cases",
+   "summary": "\"We will not tolerate actions that compromise the expectations of those eagerly anticipating this title.\"",
+   "content": "<p><br></p> Remember that Danganronpa 2: Goodbye Despair remaster that was announced last year ? Unlike most revivals of an old game, it's not exactly clear what players can expect from it, as there's an alternate story mode and a larger, 3D map to explore in the updated visual novel. If all that sounds exciting to you, you're not alone, but Spike Chunsoft has warned fans not to get so excited that they go around sharing the recent leaks . \"We have become aware that numerous videos and images containing footage of Danganronpa 2x2, which appear to have been obtained through unauthorized means, are currently circulating online,\" reads a post on X from the company. The statement urges fans not to watch or repost anything, as you might expect, and then warns against consequences for those who plan to share the leaks anyway. To all the fans who have been wholeheartedly supporting Danganronpa 2×2, we sincerely apologize for the concern this may cause, and we appreciate your understanding and cooperation. https://t.co/Zlon77TRD4 December 26, 2026 \"Should we identify such infringements, we will take firm action, including requesting the removal of the content from the platforms on which it appears. In cases involving particularly serious or malicious violations, we will pursue further legal action, including seeking the disclosure of uploader information through appropriate legal procedures.\" In other words, expect a DMCA notice for a one-off or more substantial legal action if you're caught distributing lots of leaks. Danganronpa creator Kazutaka Kodaka quote-reposted Spike Chunsoft's statement, saying, \"Please report any misconduct to Spike Chunsoft. Anyone who engages in or gets involved in such activities will inevitably suffer misfortune due to my cursed technique.\" Frankly, I'm much more terrified of Kodaka's \"cursed technique\" than anything else. Leaks are always a bummer for the creatives involved, and it's been a big year for that particular flavor of bummer, so if you're a Danganronpa enjoyer who had any details spoiled through this wave of leaks, you have my sympathies. If I were you, I'd hide under a rock until I'd mastered the cursed technique myself. 2027 games : All the upcoming games Best PC games : Our all-time favorites Free PC games : Freebie fest Best FPS games : Finest gunplay Best RPGs : Grand adventures Best co-op games : Better together",
+   "image": "https://cdn.mos.cms.futurecdn.net/doShtavqabstaSj9f5AoX-1920-80.png",
+   "ts": 1798312200.1254978,
+   "msg": 2189
   }
  },
- "updated_at": "2026-12-26T14:45:22Z"
+ "updated_at": "2026-12-26T19:13:56Z"
 }
