@@ -1,18 +1,6 @@
 {
  "telegram_offset": 990434175,
  "seen": {
-  "5d11c9ea7df6": 1797027897.4352171,
-  "853b965b3880": 1797027899.0001795,
-  "c6e27b806907": 1797027900.5328205,
-  "7e8f617d8732": 1797027900.532916,
-  "5957ceff0215": 1797031942.840773,
-  "f69531cf0167": 1797031944.6185389,
-  "bdbd50dbbf99": 1797031946.371277,
-  "b9c5dafd332e": 1797031946.3713512,
-  "8f94a50dcb86": 1797035599.9670243,
-  "3902128b2675": 1797035603.3234465,
-  "8e1722310c52": 1797035605.1791353,
-  "ddfae2872690": 1797035605.179198,
   "f848778fd869": 1797042198.7193067,
   "90bb5aa7f87a": 1797042198.7193067,
   "33adb8cfdaf8": 1797042204.7188969,
@@ -1700,72 +1688,17 @@
   "51555b45ffd1": 1798234808.0102541,
   "b73126a9bfb4": 1798234808.0103536,
   "42847d98e7c1": 1798234808.0103605,
-  "c5fe563f2193": 1798234824.3266795
+  "c5fe563f2193": 1798234824.3266795,
+  "76afde68d86b": 1798249511.7066638,
+  "a0c8378245b0": 1798249511.7066638,
+  "d22abd24447c": 1798249511.7066638,
+  "2c2d3f2df5fb": 1798249557.3047075,
+  "0086b1ebf0a1": 1798249557.3047416,
+  "7047b55c8f66": 1798249557.3047495,
+  "a569dd0a320c": 1798249557.3047574,
+  "a05727a4ddbb": 1798249557.3047626
  },
  "sent": [
-  {
-   "id": "5d11c9ea7df6",
-   "ts": 1797027897.8000538,
-   "source": "IGN",
-   "title": "Spyro: A Realm Beyond - Here’s What Comes in Each Edition",
-   "game": "Spyro: A Realm Beyond",
-   "event": "spyro a realm beyond editions detailed",
-   "msg": 1543
-  },
-  {
-   "id": "853b965b3880",
-   "ts": 1797027899.3326986,
-   "source": "IGN",
-   "title": "This Awesome Duskbloods-Themed Switch 2 Is Now Available to Preorder",
-   "game": "Duskbloods",
-   "event": "duskbloods themed switch 2 preorders open",
-   "msg": 1544
-  },
-  {
-   "id": "7e8f617d8732",
-   "ts": 1797027900.8601193,
-   "source": "GamesRadar",
-   "title": "State of Decay 3 head says surviving Xbox departure was \"like catching falling knives every day\"",
-   "game": "State of Decay 3",
-   "event": "state of decay 3 dev on xbox departure",
-   "msg": 1545
-  },
-  {
-   "id": "5957ceff0215",
-   "ts": 1797031943.4184158,
-   "source": "IGN",
-   "title": "Path of Exile 2 Review So Far",
-   "game": "Path of Exile 2",
-   "event": "path of exile 2 review so far",
-   "msg": 1546
-  },
-  {
-   "id": "f69531cf0167",
-   "ts": 1797031945.1711693,
-   "source": "GamesRadar",
-   "title": "Blizzard \"argued constantly\" over Diablo 3's skill system, says ex-lead: \"Just do it like Diablo 2\"",
-   "game": "Diablo III",
-   "event": "blizzard argued over diablo 3 skill system",
-   "msg": 1547
-  },
-  {
-   "id": "3902128b2675",
-   "ts": 1797035603.97901,
-   "source": "Steam",
-   "title": "Team Fortress 2 Update Released",
-   "game": "Team Fortress 2",
-   "event": "team fortress 2 receives new update",
-   "msg": 1548
-  },
-  {
-   "id": "ddfae2872690",
-   "ts": 1797035605.5935767,
-   "source": "Insider Gaming",
-   "title": "Roger Craig Smith Is Batman in Injustice 3, Succeeding Kevin Conroy",
-   "game": "Injustice 3",
-   "event": "roger craig smith voices batman in injustice 3",
-   "msg": 1549
-  },
   {
    "id": "33adb8cfdaf8",
    "ts": 1797042205.1693816,
@@ -6832,19 +6765,18 @@
    "game": "TOEM 2",
    "event": "toem 2 developer interview cut content",
    "msg": 2176
+  },
+  {
+   "id": "a05727a4ddbb",
+   "ts": 1798249557.630477,
+   "source": "Gematsu",
+   "title": "Japanese game creators discuss 2027 ambitions",
+   "game": "",
+   "event": "japanese game creators discuss 2027 ambitions",
+   "msg": 2177
   }
  ],
  "pending": {
-  "453ed59cc753": {
-   "url": "https://www.pcgamer.com/games/rpg/path-of-exile-2-dev-details-post-launch-fixes-as-players-complain-that-its-endgame-is-too-hard-there-were-quite-a-few-things-in-the-endgame-that-didnt-get-enough-balance-attention-before-launch/",
-   "source": "PC Gamer",
-   "title": "Path of Exile 2 dev details post launch fixes as players complain that its endgame is too hard: 'There were quite a few things in the endgame that didn't get enough balance attention before launch'",
-   "summary": "Changes will be implemented \"over the coming days\".",
-   "content": "<p>Rick has been fascinated by PC gaming since he was seven years old, when he used to sneak into his dad's home office for covert sessions of Doom. He grew up on a diet of similarly unsuitable games, with favourites including Quake, Thief, Half-Life and Deus Ex. Between 2013 and 2022, Rick was games editor of Custom PC magazine and associated website <a href=\"http://bit-tech.net/\" target=\"_blank\">bit-tech.net</a>. But he's always kept one foot in freelance games journalism, writing for publications like Edge, Eurogamer, the Guardian and, naturally, PC Gamer. While he'll play anything that can be controlled with a keyboard and mouse, he has a particular passion for first-person shooters and immersive sims.</p> Path of Exile 2 stomped into 1.0 earlier this month, and what a monster launch it was. Grinding Gear's sequel reached a new peak concurrent of 682,000 players over the weekend according to SteamDB, while only Valve staples Dota 2 and Counter-Strike 2 beat it in terms of daily active users. Yet while it was a big launch, it wasn't a perfect one, and Grinding Gear has already identified numerous areas where the 1.0 version could do with some sprucing up. Chief among these is Path of Exile 2's 'Conquerors of Wraeclast' endgame mode, which essentially turns Path of Exile 2 into an RTS with army recruitment, tactical battles and sieges. As digital digestifs go, it's wildly ambitious. But in a blog posted on its website, Grinding Gear concedes that it arrived in a less-than-ideal state: \"There were quite a few things in the endgame that didn't get enough balance attention before launch,\" Grinding Gear writes. \"So there are a lot of changes happening here.\" Basically, players have reported that the endgame is too hard, so Grinding Gear is implementing numerous changes to make it easier. For starters, the cost of purchasing and upgrading units has been halved, while Grinding Gear has added several tougher variants of troops that can be recruited as you progress. In addition, the endgame's final battle is being made less punishing by nerfing its vampiric foes. \"Vampires implicitly gain more power the more Vampires you have placed on the battlefield,\" the developer writes. \"This no longer applies to vampires in the enemy army, but still applies to any in your army.\" I always thought growing more powerful in numbers was typically a zombie trait. But I suppose two vampires are more dangerous than one. On top of this, the endgame is also getting some new maps. Or rather, maps that were supposed to be in the 1.0 launch, but weren't because Grinding Gear says they suffered from \"significant problems\". Grinding Gear doesn't specify what these problems were. But presumably they've been resolved, because these maps are now being introduced into the ARPG. Outside of the endgame, Grinding Gear is making some tweaks to its new Shadow and Duelist classes. The former has been given various buffs to make it better at fighting multiple targets, while the latter's Cyclone ability has been made more damaging and quicker to channel. Grinding Gear notes that it plans further adjustments for the Duelist, but it has \"not yet fully investigated\" what needs to be done to improve the class, so I imagine we'll see a more radical overhaul in a later update. But these initial tweaks, plus all the endgame changes, will be implemented \"over the coming days\", so you can expect Path of Exile 2's endgame to be a little less brutal by the time Christmas rolls around. 2026 games : All the upcoming games Best PC games : Our all-time favorites Free PC games : Freebie fest Best FPS games : Finest gunplay Best RPGs : Grand adventures Best co-op games : Better together",
-   "image": "https://cdn.mos.cms.futurecdn.net/PhVjZbGy2wt3kcRcFUPNc7-1920-80.jpg",
-   "ts": 1797431497.9321616,
-   "msg": 1837
-  },
   "5bf4aa4a67ed": {
    "url": "https://insider-gaming.com/team-liquid-confirms-valorant-2027-roster/",
    "source": "Insider Gaming",
@@ -9834,7 +9766,17 @@
    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/ss_3ca2aae60b48796a57582034ff98c2e0ac0ca0b4-1920x1080.jpg",
    "ts": 1798234806.810157,
    "msg": 2176
+  },
+  "a05727a4ddbb": {
+   "url": "https://www.gematsu.com/2026/12/japanese-game-creators-discuss-2027-ambitions",
+   "source": "Gematsu",
+   "title": "Japanese game creators discuss 2027 ambitions",
+   "summary": "Famitsu has published the 2027 edition of its annual end-of-year interviews with Japanese game creators. …",
+   "content": "Famitsu has published the 2027 edition of its annual end-of-year interviews with Japanese game creators. Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Famitsu-Creator-Interviews-2027_12-25-26.jpg",
+   "ts": 1798249557.6304815,
+   "msg": 2177
   }
  },
- "updated_at": "2026-12-25T21:44:18Z"
+ "updated_at": "2026-12-26T01:49:53Z"
 }
