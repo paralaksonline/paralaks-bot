@@ -1,25 +1,6 @@
 {
  "telegram_offset": 990434175,
  "seen": {
-  "30465f5179cf": 1797064336.5530713,
-  "0b10ec3d7dfc": 1797069445.2095747,
-  "300c36ce608f": 1797069445.2095747,
-  "efff29560ffc": 1797069445.2095747,
-  "6ccac8904525": 1797073048.3579679,
-  "3685a2e2dccf": 1797076783.9532661,
-  "c2a85f0e5e28": 1797076785.7277975,
-  "0214d1bea078": 1797076787.4371617,
-  "d470099c202d": 1797080942.8649712,
-  "e6576a46be4a": 1797080942.8649712,
-  "1d879a98685e": 1797080942.8649712,
-  "ae763e88f31b": 1797080942.8649712,
-  "d9ca65dc561d": 1797080952.6823926,
-  "9653eeb713a3": 1797080952.682421,
-  "69fd37babca7": 1797080955.5543733,
-  "c0c42cf96967": 1797085954.6682286,
-  "7bff97e01c2f": 1797085956.412485,
-  "6590bee9fd50": 1797085958.0572171,
-  "73c5b7e527ca": 1797085959.7134068,
   "3e375665c8cb": 1797089975.8909824,
   "2d916f255aa1": 1797089975.8909824,
   "69fd0cfc42ad": 1797089987.3143792,
@@ -1692,90 +1673,33 @@
   "6665d58133bc": 1798271447.2498121,
   "31f137542d40": 1798271449.0331326,
   "9721538d0049": 1798271450.9298909,
-  "7b2fef8e29ae": 1798271450.9300358
+  "7b2fef8e29ae": 1798271450.9300358,
+  "2c8315c4eb80": 1798295852.2998662,
+  "38fe84f415d0": 1798295852.2998662,
+  "3810c2079224": 1798295852.2998662,
+  "ff344138fe94": 1798295852.2998662,
+  "3411f9065161": 1798295852.2998662,
+  "5a6121c4e78c": 1798295852.2998662,
+  "d76aca2a7096": 1798295852.2998662,
+  "9a2fb367c6ed": 1798295852.2998662,
+  "d151f411df64": 1798295912.282342,
+  "bc5a892d14c8": 1798295912.282375,
+  "b918d7c38437": 1798295912.2823815,
+  "dbce81234372": 1798295912.2823856,
+  "4073880915dc": 1798295912.2823892,
+  "6089cefa92b5": 1798295913.8182282,
+  "b50b9080a9af": 1798295915.445331,
+  "142697357d12": 1798295915.4454505,
+  "ac9c23db558c": 1798296083.0152574,
+  "c3e65ce87320": 1798296085.8391862,
+  "27b9a9b319bf": 1798296085.839259,
+  "a112eb9602a8": 1798296085.8392644,
+  "6af72e17fa0c": 1798296085.83927,
+  "008156030455": 1798296085.8392744,
+  "2838db1c007b": 1798296087.447651,
+  "facd5734f39d": 1798296087.4477723
  },
  "sent": [
-  {
-   "id": "3685a2e2dccf",
-   "ts": 1797076784.5276706,
-   "source": "Eurogamer",
-   "title": "007 First Light tops 5 million sales",
-   "game": "007 First Light",
-   "event": "007 first light reaches 5 million sales",
-   "msg": 1554
-  },
-  {
-   "id": "c2a85f0e5e28",
-   "ts": 1797076786.2370465,
-   "source": "GamesRadar",
-   "title": "The Witcher 4 devs tease \"some truly humongous choices,\" and CD Projekt even \"tracks how you play\"",
-   "game": "The Witcher 4",
-   "event": "the witcher 4 developers tease massive choices",
-   "msg": 1555
-  },
-  {
-   "id": "0214d1bea078",
-   "ts": 1797076787.9536078,
-   "source": "Eurogamer",
-   "title": "Xbox employees' confidence in leadership is falling, according to leaked internal survey",
-   "game": "",
-   "event": "xbox employee confidence in leadership drops leaked survey",
-   "msg": 1556
-  },
-  {
-   "id": "9653eeb713a3",
-   "ts": 1797080954.3542526,
-   "source": "PC Gamer",
-   "title": "The developers of Exodus are 'sad' about BioWare's closure, but want to think of it as more of an 'opportunity': 'We would love someday to be a titan in the industry'",
-   "game": "Exodus",
-   "event": "exodus developers interview bioware comments",
-   "msg": 1557
-  },
-  {
-   "id": "69fd37babca7",
-   "ts": 1797080956.0843976,
-   "source": "Eurogamer",
-   "title": "Ali-A video claiming his creator code would unlock Fortnite's rumoured Infinite Token pulled after Epic calls it \"misleading\"",
-   "game": "Fortnite",
-   "event": "epic games removes misleading ali a fortnite video",
-   "msg": 1558
-  },
-  {
-   "id": "c0c42cf96967",
-   "ts": 1797085955.2123594,
-   "source": "Polygon",
-   "title": "Denshattack! Director Shuts Down Sequel Talk, Teases Something New for 2027",
-   "game": "Denshattack!",
-   "event": "denshattack director rejects sequel plans new project 2027",
-   "msg": 1559
-  },
-  {
-   "id": "7bff97e01c2f",
-   "ts": 1797085956.85708,
-   "source": "PC Gamer",
-   "title": "One of the BioShock remake's 'starting points' was to ask Ken Levine 'What do you wish you could have done better in the original game?'",
-   "game": "BioShock",
-   "event": "bioshock remake developers asked ken levine for input",
-   "msg": 1560
-  },
-  {
-   "id": "6590bee9fd50",
-   "ts": 1797085958.513295,
-   "source": "GamesRadar",
-   "title": "GTA 6 left Rob Nelson \"frustrated\" during 100-hour playthroughs as he couldn't do or see everything",
-   "game": "Grand Theft Auto VI",
-   "event": "rob nelson discusses gta 6 playthrough scale",
-   "msg": 1561
-  },
-  {
-   "id": "73c5b7e527ca",
-   "ts": 1797085960.1569016,
-   "source": "Polygon",
-   "title": "Control Resonant Director Reveals Remedy Planned Its Major Protagonist Switch From the Beginning",
-   "game": "Control Resonant",
-   "event": "control resonant protagonist switch was planned from beginning",
-   "msg": 1562
-  },
   {
    "id": "69fd0cfc42ad",
    "ts": 1797089987.7319486,
@@ -6752,49 +6676,45 @@
    "game": "Escape from Tarkov",
    "event": "escape from tarkov 1.4 update patch notes",
    "msg": 2179
+  },
+  {
+   "id": "4073880915dc",
+   "ts": 1798295912.6181111,
+   "source": "Polygon",
+   "title": "‘We Just Killed God…’: Inside the Development of 2026’s Most Exciting Game Reveal",
+   "game": "Veera",
+   "event": "visai games details veera development",
+   "msg": 2180
+  },
+  {
+   "id": "6089cefa92b5",
+   "ts": 1798295914.2451947,
+   "source": "GamesRadar",
+   "title": "Persona and Metaphor: ReFantazio director says his next game is \"still some time away\"",
+   "game": "",
+   "event": "katsura hashino next game still far away",
+   "msg": 2181
+  },
+  {
+   "id": "ac9c23db558c",
+   "ts": 1798296084.639085,
+   "source": "GamesRadar",
+   "title": "Rockstar Games raises hopes for GTA 6 Online's RP servers after trademarking \"SixM\"",
+   "game": "Grand Theft Auto VI",
+   "event": "rockstar games trademarks sixm for gta online",
+   "msg": 2182
+  },
+  {
+   "id": "008156030455",
+   "ts": 1798296086.2475274,
+   "source": "VGC",
+   "title": "After years of delays, will Playground’s Fable deliver the same magic as Lionhead’s classics?",
+   "game": "Fable",
+   "event": "playground games fable preview and release window",
+   "msg": 2183
   }
  ],
  "pending": {
-  "ff4f1cfb08f5": {
-   "url": "https://insider-gaming.com/star-wars-knights-of-the-old-republic-almost-pulled-the-game-awards/",
-   "source": "Insider Gaming",
-   "title": "Star Wars: Knights of the Old Republic Was Almost Pulled From The Game Awards Unless They Paid",
-   "summary": "After its trailer was leaked by Xbox, Star Wars: Knights of the Old Republic was nearly pulled from The Game Awards. The post Star Wars: Knights of the Old Republic Was Almost Pulled From The Game Awards Unless They Paid appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1797434182.8657174,
-   "msg": 1840
-  },
-  "da0c49433ea4": {
-   "url": "https://www.polygon.com/steam-replay-2026-games-summary-spotify-wrapped/",
-   "source": "Polygon",
-   "title": "Steam Replay 2026 Is Officially Live, and Here’s How to See Your Year in Games",
-   "summary": "Steam just released its Replay 2026 letting users see their playing habits for the last year.",
-   "content": "It’s the end of the year, a time for self-reflection as we look back on how we spent our ephemeral existence in 2026; most importantly, it's time to find out which v ideo games we played the most. Valve just released its Steam Replay 2026, a year-end summary that lets users see their play habits on the platform. The wrap-up can be accessed in the Steam launcher, the mobile app, or directly at the Steam website .",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/06/polygon-steam-stock-art-bloom-v2.jpg",
-   "ts": 1797436530.1881254,
-   "msg": 1841
-  },
-  "e6f9550fe858": {
-   "url": "https://www.gamesradar.com/games/action/after-14-years-star-citizen-devs-are-finally-releasing-a-game-a-spin-off-to-their-unfinished-space-mmo-thats-also-been-over-a-decade-in-the-making/",
-   "source": "GamesRadar",
-   "title": "After 14 years, Star Citizen devs are finally releasing a game",
-   "summary": "Squadron 42 is finally launching to show us what Mark Hamill, Henry Cavill, and the rest of the all-star cast have been up to",
-   "content": "null It's been 14 years since Star Citizen was first revealed, and developer Cloud Imperium Games still hasn't given any indication about when its epic space MMO will finally escape the realm of betas and early access. Fear not, though, because the studio is finally making plans to actually release a game: the narrative-driven spin-off, Squadron 42, launches in 2027. Squadron 42 launches for PC on June 30, 2027, to be precise. The game is a spiritual successor to Wing Commander, a series led by Cloud Imperium head Chris Roberts, and you'll see plenty of that DNA here as you pilot starfighters in combat and live alongside the rest of the crew of a massive capital ship in between missions. \"Blending spectacular, expansive set pieces with intimate, character-driven narratives,\" the official press releases enthuses, \"Squadron 42 channels the scale and drama of a blockbuster space epic into an interactive experience, putting players at the center of the action. From piloting combat ships and engaging in intense space battles to fighting on foot and exploring capital ships, space stations and frontier outposts, players will face a wide range of challenges that call for skill, strategy and quick thinking.\" The devs tease that – as in Wing Commander – the story may play out differently depending on your choices or how missions go in the campaign. The narrative is led by an all-star cast, several of which previously appeared in the FMV-driven parts of the Wing Commander series. The stars include \"Mark Hamill, Gary Oldman, Gillian Anderson, Ben Mendelsohn, Henry Cavill, Andy Serkis, John Rhys-Davies, Jonathan Bailey, Mark Strong, Alix Wilton Regan, Damson Idris, Liam Cunningham, Jane Perry and more.\" For me, a single-player Wing Commander tribute is a much more compelling pitch than whatever Star Citizen is at this point, but there's a dedicated cult of deep-pocketed players still awaiting word on when the MMO will reach its ultimate form. Certainly, Cloud Imperium Games needs a bit of a PR win at this point, as $1 billion later, Star Citizen hasn't been impressing anyone in the latest dev streams . Here's hoping Squadron 42 is worthwhile. These are the best space games available today.",
-   "image": "https://cdn.mos.cms.futurecdn.net/montZ77Btm4tNsd3DhGUEh-1920-80.jpg",
-   "ts": 1797438355.1956146,
-   "msg": 1842
-  },
-  "537d51cba855": {
-   "url": "https://www.pcgamer.com/games/the-witcher/why-the-witcher-4-is-doubling-down-on-schools-even-though-author-andrzej-sapkowski-calls-them-unworthy-of-development-and-narratively-incorrect/",
-   "source": "PC Gamer",
-   "title": "Why The Witcher 4 is doubling down on schools even though author Andrzej Sapkowski calls them 'unworthy of development and narratively incorrect'",
-   "summary": "Game director Sebastian Kalemba loves the \"world building of this concept\".",
-   "content": "null CDPR is continuing to develop the concept of Witcher schools in The Witcher 4 , after they played a significant role in the previous game—but they aren't really part of the books. The whole idea was spawned from a throwaway line in The Last Wish, which author Andrzej Sapkowski now considers a mistake . \"A single sentence about some 'school of the Wolf' mysteriously made its way into The Last Wish,\" Sapkowski explained in a Reddit AMA back in 2025. \"I later deemed it unworthy of development and narratively incorrect, even detrimental to the plot. Therefore, later I never included or referenced any Witcher Gryffindors or Slytherins again. Never.\" This hasn't turned CDPR off the idea, though, and now we're getting to meet Witchers from other schools. \"Introducing a new Witcher from School of Griffin is a big thing for us because we want to make schools a real thing,\" game director Sebastian Kalemba recently told us. \"A school is not only a medallion, but it's everything else too.\" He goes on to explain how the character of the Griffin school differs from the other schools because of their connection to royalty—\"they are supported by the king\"—which makes it their duty to slay any monsters that appear. And because they are from the northern kingdom of Kovir, \"a hazardous place\" with bigger monsters, their fighting style and gear reflects that. It gives CDPR a way to make Witchers feel less homogenous and mechanically diverse. So Kalemba isn't fazed by Sapkowski's comments. \"You know, Andrzej, I adore him, and he created an amazing world, but the way we approach the books and our games for us is canon. So when Andrzej leaves us some breadcrumbs, it's great.\" He doesn't see it as changing the lore established by Sapkowski, rather it's an expansion of a concept that the author did hint at—even if he now regrets it. Sapkowski didn't need to go into detail about Witcher schools because it didn't serve the plot, but for the games, says Kalemba, \"the concept of schools is extremely valuable\". \"I love the aspect of world building in this concept,\" Kalemba continues. \"Because the environment, the surroundings and the challenges that come from the place kind of define you. So there is this synergy between Griffins and Kovir. You can tell that they have heavier swords. What's the reason behind this? Because there are monsters that have shell skin.\" The schools also allow CDPR to maintain the RPG concept of classes, too, even in a game that doesn't have an overt class system. It's something Sapkowski never had to consider, but is a significant boon for a videogame. The Witcher 4 isn't expected to release until 2028, but we'll undoubtedly hear a bit more about its approach to the schools before then. 2026 games : All the upcoming games Best PC games : Our all-time favorites Free PC games : Freebie fest Best FPS games : Finest gunplay Best RPGs : Grand adventures Best co-op games : Better together",
-   "image": "https://cdn.mos.cms.futurecdn.net/h6CBcER4ecWGTSWuwNkjT-1920-80.jpg",
-   "ts": 1797438356.7343175,
-   "msg": 1843
-  },
   "ebb21b361c74": {
    "url": "https://www.polygon.com/armatus-launch-trrailer-fyi/",
    "source": "Polygon",
@@ -9754,7 +9674,47 @@
    "image": null,
    "ts": 1798271449.7297785,
    "msg": 2179
+  },
+  "4073880915dc": {
+   "url": "https://www.polygon.com/veera-visai-games-interview/",
+   "source": "Polygon",
+   "title": "‘We Just Killed God…’: Inside the Development of 2026’s Most Exciting Game Reveal",
+   "summary": "Visai Games reveals how its latest game, the perspective-shifting Veera, was born from a love of Captain Toad and Indian history.",
+   "content": "“Before Venba , me and the art director, Sam, were trying to make big action-adventure games, Visai Games creative director Abhi told Polygon in an interview following The Game Awards. “So, for people outside, it's a shift from Venba , but Venba was a shift for us .”",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/veera-child-and-adult.jpg",
+   "ts": 1798295912.618117,
+   "msg": 2180
+  },
+  "6089cefa92b5": {
+   "url": "https://www.gamesradar.com/games/persona/persona-and-metaphor-refantazio-director-says-his-next-game-is-still-some-time-away-but-hes-hoping-to-evolve-the-jrpg-genre/",
+   "source": "GamesRadar",
+   "title": "Persona and Metaphor: ReFantazio director says his next game is \"still some time away\"",
+   "summary": "Katsura Hashino has ambitions for a JRPG 3.0",
+   "content": "<p>Kaan freelances for various websites including Rock Paper Shotgun, Eurogamer, and this one, Gamesradar. He particularly enjoys writing about spooky indies, throwback RPGs, and anything that's vaguely silly. Also has an English Literature and Film Studies degree that he'll soon forget.</p> Don't expect to hear about the next game from Katsura Hashino ( Metaphor: ReFantazio , modern Persona ) anytime soon. The genre pioneer says the reveal of his upcoming project isn't close, but he still has ambitions for a JRPG 3.0 of sorts. Speaking to Famitsu in a year-end interview featuring well over 100 Japanese game developers, Hashino sheds a little bit of light about his unannounced future game. \"If we consider early computer RPGs as JRPG 1.0, and those that have enhanced immersion through the evolution of presentation and narrative as 2.0, then from here we want to aim for 3.0,\" he explains. (Thanks, Genki !) \"We hope to deliver the future JRPG from now on, which further evolves the unique strengths of our games, to even more people, including those who have supported Atlus' RPGs up until now,\" Hashino continues. Exactly what that looks like is up in the air for now, but it also sounds like Hashino is involved in more than one project at the moment. \"While working on several titles, I'm focusing on directing a new RPG that I hope will captivate you more than ever before. The announcement is still some time away, but please look forward to it,\" he says. While we don't know too much about his next game, whatever Hashino's cooking likely isn't explicitly related to Persona. After directing the high-school-centric series from Persona 3 up until Persona 5, the famed game creator actually left P-Studio behind to open another development house within Atlus, which eventually put out the spectacular Metaphor: ReFantazio in 2024. A sequel to that fantasy epic would certainly make a lot of sense, though I also wouldn't be surprised to see another original world. This also isn't the first time Hashino's laid out plans for a JRPG 3.0, either. Last year, he explained \"there will be a greater dimension to these games and they'll change the genre's structure and presentation at a fundamental level.\" Persona 4 Revival devs have \"gone to great lengths\" to preserve the JRPG's vibes while updating the visuals: \"We have the utmost respect and love for that game\"",
+   "image": "https://cdn.mos.cms.futurecdn.net/WY3jEqrmBGs7iF9itYomwS-1920-80.jpg",
+   "ts": 1798295914.2451997,
+   "msg": 2181
+  },
+  "ac9c23db558c": {
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/rockstar-games-and-take-two-raise-hopes-for-gta-6-onlines-roleplay-servers-after-trademarking-sixm/",
+   "source": "GamesRadar",
+   "title": "Rockstar Games raises hopes for GTA 6 Online's RP servers after trademarking \"SixM\"",
+   "summary": "Potentially a follow-up to GTA Online's FiveM",
+   "content": "<p>Kaan freelances for various websites including Rock Paper Shotgun, Eurogamer, and this one, Gamesradar. He particularly enjoys writing about spooky indies, throwback RPGs, and anything that's vaguely silly. Also has an English Literature and Film Studies degree that he'll soon forget.</p> Take-Two Interactive - the company that owns Rockstar Games and, subsequently, GTA 6 - has filed to trademark something called SixM, which very much sounds like a follow-up to one of GTA 5 Online's biggest roleplay servers. Take-Two seems to have filed applications for the trademark in both the UK and the US earlier this week. The UK filing specifically mentions it's related to \"computer software for the administration of online games,\" just in case the SixM name wasn't a big enough clue. For those unlucky enough to have never been blessed by GTA RP, FiveM and RedM were essentially modded and community-organized multiplayer platforms that let people experience GTA Online and Red Dead Online in ways that the developers never officially allowed for. You could go undercover as a cop, policing other players, or just roleplay as an everyday NPC if you fancied. In 2023, Rockstar Games announced that it had acquired Cfx.re , the team behind those popular multiplayer projects. At the time, Cfx said the partnership was purely focused on FiveM and RedM, and told folks to \"not ask us about the next GTA!\" Now that GTA 6 is finally in our hands and now that trademarks seemingly related to GTA 6 RP are out in the wild, it sure looks like the Cfx folks are cooking something for the game's inevitable online component. Rockstar hasn't announced anything to do with GTA 6's multiplayer yet, but a recent report alleged that its online mode won't be ready to launch for at least the next six months . GTA 6 players sent Boobie Ike's actor \"hate messages\" and death threats because his character is \"very disrespectful\" to Lucia",
+   "image": "https://cdn.mos.cms.futurecdn.net/kXxRcs5m5M3ZTbzPSUWyRD-1920-80.jpg",
+   "ts": 1798296084.6390898,
+   "msg": 2182
+  },
+  "008156030455": {
+   "url": "https://www.videogameschronicle.com/features/fable-2027/",
+   "source": "VGC",
+   "title": "After years of delays, will Playground’s Fable deliver the same magic as Lionhead’s classics?",
+   "summary": "2027 Preview: After numerous delays Fable is finally, definitely, probably coming in February",
+   "content": "2027 Preview: After numerous delays Fable is finally, definitely, probably coming in February… Source",
+   "image": "https://www.videogameschronicle.com/files/2026/08/FABLE_Gamescom2026_OfficialQuestGameplay_Screenshot_Clocktower_4K-b2e38a027c63f036b4d6-1536x864-1.jpg",
+   "ts": 1798296086.2475307,
+   "msg": 2183
   }
  },
- "updated_at": "2026-12-26T07:54:46Z"
+ "updated_at": "2026-12-26T14:45:22Z"
 }
