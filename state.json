@@ -1,17 +1,6 @@
 {
  "telegram_offset": 990434176,
  "seen": {
-  "e35d7f7ad1da": 1797198173.7189527,
-  "d46e8505fc3c": 1797198189.5410006,
-  "a28215392bc2": 1797198189.541029,
-  "64ebf6718de0": 1797198192.0088913,
-  "6ccdeb5d2c74": 1797198192.0089707,
-  "9bed88537159": 1797198193.8570108,
-  "9084e09118ad": 1797198195.716747,
-  "69f90f5d3392": 1797198195.7169192,
-  "0d4621c746b2": 1797202027.5939417,
-  "959b44d7dc57": 1797202029.4526963,
-  "47f44cfc253e": 1797202031.1320007,
   "c7ee2efb59ed": 1797205357.0806162,
   "e6b3fccea10f": 1797205357.080644,
   "343899e2a04d": 1797209360.881881,
@@ -1690,72 +1679,17 @@
   "327a4d48a5cb": 1798401583.358854,
   "dc06202ecd27": 1798401583.358861,
   "c50cbeca9d12": 1798401585.0347733,
-  "f0a27b219a4a": 1798401585.0348675
+  "f0a27b219a4a": 1798401585.0348675,
+  "434ae8a05b49": 1798413950.4906862,
+  "ed7a2bc88289": 1798413950.4906862,
+  "b81c603debdf": 1798413950.4906862,
+  "929bae3c503d": 1798413950.4906862,
+  "5eb508a3a143": 1798413970.5748613,
+  "15456e6f6605": 1798413970.5748951,
+  "bc60adaf023f": 1798413970.574902,
+  "48e62dbe5b23": 1798413972.3390262
  },
  "sent": [
-  {
-   "id": "a28215392bc2",
-   "ts": 1797198190.808763,
-   "source": "Insider Gaming",
-   "title": "Rocket League Hall of Fame Adds Kaydop, Turbopolsa, and jstn.",
-   "game": "Rocket League",
-   "event": "rocket league hall of fame inductees",
-   "msg": 1619
-  },
-  {
-   "id": "6ccdeb5d2c74",
-   "ts": 1797198192.6568859,
-   "source": "Insider Gaming",
-   "title": "Get a Free VALORANT Gun Buddy For Watching Valkyrae’s Tournament",
-   "game": "VALORANT",
-   "event": "valorant free gun buddy event",
-   "msg": 1620
-  },
-  {
-   "id": "9bed88537159",
-   "ts": 1797198194.516629,
-   "source": "Insider Gaming",
-   "title": "The Witcher 4 Director: Lady Gaga Wasn’t Stunt Casting",
-   "game": "The Witcher 4",
-   "event": "the witcher 4 director comments lady gaga casting",
-   "msg": 1621
-  },
-  {
-   "id": "69f90f5d3392",
-   "ts": 1797198196.382957,
-   "source": "Insider Gaming",
-   "title": "GTA 6 Drove Red Dead Redemption 2, GTA 4 to New Peak Player Counts",
-   "game": "",
-   "event": "gta 6 launch boosts player counts for old rockstar games",
-   "msg": 1622
-  },
-  {
-   "id": "0d4621c746b2",
-   "ts": 1797202028.252571,
-   "source": "Insider Gaming",
-   "title": "Escape from Tarkov Down ‘Indefinitely’ As Battlestate Prepares Compensation",
-   "game": "Escape from Tarkov",
-   "event": "escape from tarkov server outage compensation",
-   "msg": 1623
-  },
-  {
-   "id": "959b44d7dc57",
-   "ts": 1797202029.931885,
-   "source": "Polygon",
-   "title": "Fortnite Officially Teams Up With Avengers: Doomsday for Exclusive Trailer",
-   "game": "Fortnite",
-   "event": "fortnite avengers doomsday crossover trailer revealed",
-   "msg": 1624
-  },
-  {
-   "id": "47f44cfc253e",
-   "ts": 1797202032.1989365,
-   "source": "Insider Gaming",
-   "title": "Tarkov’s Esports Fans Pen Open Letter to Battlestate Games Amid Arena Silence",
-   "game": "Escape from Tarkov: Arena",
-   "event": "tarkov arena esports fans write open letter",
-   "msg": 1625
-  },
   {
    "id": "004c65066311",
    "ts": 1797209361.2979383,
@@ -6354,19 +6288,18 @@
    "game": "Vindictus: Defying Fate",
    "event": "vindictus defying fate open beta test january",
    "msg": 2205
+  },
+  {
+   "id": "bc60adaf023f",
+   "ts": 1798413971.1389143,
+   "source": "Polygon",
+   "title": "Fortnite's Final Fantasy 7 Remake Collab Is Packed with Skins, Insider Says",
+   "game": "Fortnite",
+   "event": "fortnite final fantasy 7 collab skins leaked",
+   "msg": 2206
   }
  ],
  "pending": {
-  "6c6cba1925e5": {
-   "url": "https://www.gematsu.com/2026/12/the-legend-of-heroes-trails-beyond-the-horizon-ii-announced-for-ps5-switch-2-and-pc",
-   "source": "Gematsu",
-   "title": "The Legend of Heroes: Trails beyond the Horizon II announced for PS5, Switch 2, and PC",
-   "summary": "Falcom has announced The Legend of Heroes: Trails beyond the Horizon II for PlayStation 5, …",
-   "content": "Falcom has announced The Legend of Heroes: Trails beyond the Horizon II for PlayStation 5… Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Trails-Beyond-Horizon-2-Ann_12-17-26.jpg",
-   "ts": 1797484706.483622,
-   "msg": 1866
-  },
   "f6bb60e3eba6": {
    "url": "https://www.gematsu.com/2026/12/the-legend-of-heroes-trails-in-the-sky-the-3rd-and-the-legend-of-heroes-trails-from-zero-remakes-announced",
    "source": "Gematsu",
@@ -9356,7 +9289,17 @@
    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/vindictus-defying-fate-new-trailer-screenshots-5.png",
    "ts": 1798401585.4734433,
    "msg": 2205
+  },
+  "bc60adaf023f": {
+   "url": "https://www.polygon.com/fortnite-final-fantasy-7-ff7-remake-collab-january-2027/",
+   "source": "Polygon",
+   "title": "Fortnite's Final Fantasy 7 Remake Collab Is Packed with Skins, Insider Says",
+   "summary": "An insider claims that at least six Final Fantasy 7 Remake characters are coming to Fortnite in the upcoming collaboration.",
+   "content": "The year is starting on the right foot for Final Fantasy fans, as the franchise expands its collaborations and crosses a new frontier. This January, Final Fantasy 7 Remake makes its way to the popular battle royale, Fortnite .",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/sephiroth-fortnite.jpg",
+   "ts": 1798413971.138919,
+   "msg": 2206
   }
  },
- "updated_at": "2026-12-27T20:03:41Z"
+ "updated_at": "2026-12-27T23:30:07Z"
 }
