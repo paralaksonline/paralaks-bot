@@ -1,28 +1,6 @@
 {
  "telegram_offset": 990434176,
  "seen": {
-  "eebd09a7a5cc": 1797178975.820731,
-  "8e012132dee1": 1797179050.4065828,
-  "bd6265f5c0ed": 1797179052.3219497,
-  "6058fb6abe8d": 1797179054.031022,
-  "3f63fd9e80d6": 1797183142.3764005,
-  "1d7a8a200d7c": 1797183223.6493711,
-  "9281b5a5d061": 1797183225.4318366,
-  "9f9bbac55060": 1797186619.469495,
-  "ed6322fd82b2": 1797186621.0442383,
-  "9f252e67e7be": 1797186622.744682,
-  "39154332ecfa": 1797186624.3048112,
-  "2ae70540d005": 1797186625.8523476,
-  "5a8665546ad1": 1797186625.8527186,
-  "5e4ebbb60dd0": 1797191240.2313085,
-  "1e5accb463e9": 1797191240.2313085,
-  "0160e9102a80": 1797191287.044169,
-  "ba10d86cac78": 1797191288.7466059,
-  "8b9f157b7278": 1797191290.4345798,
-  "6d1130a22b06": 1797191292.776562,
-  "4a30db196b17": 1797191294.484589,
-  "e79eae84ade9": 1797191296.1648107,
-  "bd9106dfa6b4": 1797191297.8521256,
   "e35d7f7ad1da": 1797198173.7189527,
   "d46e8505fc3c": 1797198189.5410006,
   "a28215392bc2": 1797198189.541029,
@@ -1688,153 +1666,33 @@
   "e33bee7e4eb1": 1798385175.5069163,
   "85760fe90f24": 1798385177.0407984,
   "c0e71290a42d": 1798385178.7175865,
-  "4c9026d1fbe8": 1798385178.7176576
+  "4c9026d1fbe8": 1798385178.7176576,
+  "dce16780c913": 1798401320.1755896,
+  "2d1876b4895c": 1798401320.1755896,
+  "3e214258fcf9": 1798401320.1755896,
+  "775141f7347e": 1798401320.1755896,
+  "e21554db0ccc": 1798401320.1755896,
+  "545a76f04cf2": 1798401320.1755896,
+  "d5c94f7f2ed7": 1798401320.1755896,
+  "795386795e3d": 1798401320.1755896,
+  "df693e95da56": 1798401550.7521713,
+  "a1cfba8cbead": 1798401550.7522047,
+  "0359f328e8e2": 1798401550.752217,
+  "b002e684548e": 1798401550.7522228,
+  "f617137a90aa": 1798401550.7522273,
+  "0ec3b83f6cf7": 1798401552.474187,
+  "ae714be0a07c": 1798401554.1021624,
+  "2936ef55af36": 1798401554.1022415,
+  "f3715d8a0f38": 1798401583.3587835,
+  "98ba090cf52c": 1798401583.3588188,
+  "84632cd2b099": 1798401583.3588314,
+  "713c2882eb62": 1798401583.3588474,
+  "327a4d48a5cb": 1798401583.358854,
+  "dc06202ecd27": 1798401583.358861,
+  "c50cbeca9d12": 1798401585.0347733,
+  "f0a27b219a4a": 1798401585.0348675
  },
  "sent": [
-  {
-   "id": "8e012132dee1",
-   "ts": 1797179051.1218307,
-   "source": "Eurogamer",
-   "title": "Injustice 3's new Batman, Roger Craig Smith, will reportedly voice the Dark Knight in Rocksteady's next Arkham game, too",
-   "game": "",
-   "event": "roger craig smith voicing batman in next games",
-   "msg": 1603
-  },
-  {
-   "id": "bd6265f5c0ed",
-   "ts": 1797179052.8309069,
-   "source": "PC Gamer",
-   "title": "Marathon is getting PvE Cryo Archive later this month and a new map in March next year: 'This one's definitely leaning more into the \"alien and weird\"'",
-   "game": "Marathon",
-   "event": "marathon pve mode and roadmap announced",
-   "msg": 1604
-  },
-  {
-   "id": "6058fb6abe8d",
-   "ts": 1797179055.735099,
-   "source": "PC Gamer",
-   "title": "Streamer finally free from her torment after 799 consecutive days of trashing the same Armored Core 6 boss",
-   "game": "Armored Core 6: Fires of Rubicon",
-   "event": "streamer beats armored core boss for 799 days",
-   "msg": 1605
-  },
-  {
-   "id": "1d7a8a200d7c",
-   "ts": 1797183224.2317173,
-   "source": "PC Gamer",
-   "title": "Anthony Gallegos, creative director of Subnautica 2, has 1,200 hours in Rainbow Six Siege: 'Because I work on Subnautica, people are like, oh, that dude must be some pacifist or something'",
-   "game": "Subnautica 2",
-   "event": "subnautica 2 director talks gaming habits",
-   "msg": 1606
-  },
-  {
-   "id": "9f9bbac55060",
-   "ts": 1797186619.8440912,
-   "source": "Polygon",
-   "title": "Post Malone's Weird Card Game Announcement Actually Makes A Lot Of Sense",
-   "game": "Sundown",
-   "event": "post malone card game announcement explained",
-   "msg": 1607
-  },
-  {
-   "id": "ed6322fd82b2",
-   "ts": 1797186621.5445633,
-   "source": "Insider Gaming",
-   "title": "LCK Midlaner ShowMaker Announces He’ll Retire in 2027",
-   "game": "League of Legends",
-   "event": "showmaker announces retirement in 2027",
-   "msg": 1608
-  },
-  {
-   "id": "9f252e67e7be",
-   "ts": 1797186623.104624,
-   "source": "PC Gamer",
-   "title": "GTA 6's star-studded album has topped the charts, but its original score is just as deserving of praise",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 soundtrack and score praise",
-   "msg": 1609
-  },
-  {
-   "id": "39154332ecfa",
-   "ts": 1797186624.6522582,
-   "source": "GamesRadar",
-   "title": "Ex-BioWare legends and Exodus developers want to fill the void left by Mass Effect studio closure",
-   "game": "Exodus",
-   "event": "exodus devs on filling mass effect void",
-   "msg": 1610
-  },
-  {
-   "id": "5a8665546ad1",
-   "ts": 1797186626.299308,
-   "source": "Insider Gaming",
-   "title": "Simpsons: Hit & Run Gameplay Reveal Set for April 19, 2027",
-   "game": "The Simpsons: Hit & Run",
-   "event": "simpsons hit and run gameplay reveal date announced",
-   "msg": 1611
-  },
-  {
-   "id": "0160e9102a80",
-   "ts": 1797191287.5464916,
-   "source": "GamesRadar",
-   "title": "Pragmata was so bad early that Capcom's own QA team said, \"Give back the development time you used\"",
-   "game": "Pragmata",
-   "event": "pragmata early development qa team feedback capcom",
-   "msg": 1612
-  },
-  {
-   "id": "ba10d86cac78",
-   "ts": 1797191289.2344782,
-   "source": "PC Gamer",
-   "title": "If you're having trouble navigating Thief Remastered, one modder already has a great QoL compass mod",
-   "game": "Thief Remastered",
-   "event": "thief remastered compass quality of life mod",
-   "msg": 1613
-  },
-  {
-   "id": "8b9f157b7278",
-   "ts": 1797191291.5764732,
-   "source": "Insider Gaming",
-   "title": "Tekkz Crowned EA Sports FC 27 UEFA eEURO 2026 Champion",
-   "game": "EA Sports FC 27",
-   "event": "tekkz wins ea sports fc 27 uefa eeuro 2026",
-   "msg": 1614
-  },
-  {
-   "id": "6d1130a22b06",
-   "ts": 1797191293.2844772,
-   "source": "Gematsu",
-   "title": "This Week’s Japanese Game Releases: Silver Palace, SUNSOFT is Back! Retro Game Selection 2, more",
-   "game": "",
-   "event": "this week japanese game releases silver palace",
-   "msg": 1615
-  },
-  {
-   "id": "4a30db196b17",
-   "ts": 1797191294.964677,
-   "source": "VGC",
-   "title": "GTA 6 Gliding Man mystery: All fire tower locations, clues and shed code explained",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 gliding man mystery guide locations clues",
-   "msg": 1616
-  },
-  {
-   "id": "e79eae84ade9",
-   "ts": 1797191296.651996,
-   "source": "PC Gamer",
-   "title": "Was Doom really 3D or was it '2.5D'? The creators of the most influential FPS ever discuss their bold promise to create 'the biggest PC breakthrough ever'",
-   "game": "Doom",
-   "event": "doom creators discuss early development 3d tech history",
-   "msg": 1617
-  },
-  {
-   "id": "bd9106dfa6b4",
-   "ts": 1797191298.5402584,
-   "source": "Insider Gaming",
-   "title": "FURIA and FalleN Crowned PGL Major Singapore 2026 Champions",
-   "game": "Counter-Strike 2",
-   "event": "furia fallen win pgl major singapore 2026 championship",
-   "msg": 1618
-  },
   {
    "id": "a28215392bc2",
    "ts": 1797198190.808763,
@@ -6451,49 +6309,54 @@
    "game": "Project G.G.",
    "event": "platinumgames project gg put on hold",
    "msg": 2195
+  },
+  {
+   "id": "f617137a90aa",
+   "ts": 1798401551.2740946,
+   "source": "VGC",
+   "title": "Will Resident Evil Veronica finally give the Dreamcast classic the mainstream recognition it deserves?",
+   "game": "Resident Evil Code: Veronica",
+   "event": "resident evil veronica preview and mainstream recognition",
+   "msg": 2201
+  },
+  {
+   "id": "0ec3b83f6cf7",
+   "ts": 1798401552.9020133,
+   "source": "GamesRadar",
+   "title": "Ex-PlayStation boss wants Xbox to get \"its mojo back\" because the competition will be good for Sony",
+   "game": "",
+   "event": "shawn layden wants xbox to get mojo back",
+   "msg": 2202
+  },
+  {
+   "id": "2936ef55af36",
+   "ts": 1798401554.579904,
+   "source": "IGN",
+   "title": "What to Expect From Xbox in 2027",
+   "game": "",
+   "event": "what to expect from xbox in 2027 preview",
+   "msg": 2203
+  },
+  {
+   "id": "dc06202ecd27",
+   "ts": 1798401583.8346546,
+   "source": "PC Gamer",
+   "title": "VRChat hits a new all-time concurrent player count peak on Steam for the holidays, nearly a decade after release",
+   "game": "VRChat",
+   "event": "vrchat hits new peak concurrent player count",
+   "msg": 2204
+  },
+  {
+   "id": "f0a27b219a4a",
+   "ts": 1798401585.4734395,
+   "source": "Polygon",
+   "title": "Vindictus: Defying Fate Team Surprised by Western Love of Beautiful Characters",
+   "game": "Vindictus: Defying Fate",
+   "event": "vindictus defying fate open beta test january",
+   "msg": 2205
   }
  ],
  "pending": {
-  "61b491a6a4b7": {
-   "url": "https://insider-gaming.com/rand-miller-departing-cyan-worlds/",
-   "source": "Insider Gaming",
-   "title": "Rand Miller, Creator of Myst, Departing Cyan Worlds",
-   "summary": "A legend in the gaming industry, Rand Miller, creator of Myst, is retiring from his CEO role at Cyan Worlds, the studio he co-founded. The post Rand Miller, Creator of Myst, Departing Cyan Worlds appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1797457437.964847,
-   "msg": 1856
-  },
-  "2e0aed64cad0": {
-   "url": "https://www.pcgamer.com/games/halo/activisions-new-halo-studio-brings-back-an-old-halo-veteran-to-help-shape-the-next-halo-game/",
-   "source": "PC Gamer",
-   "title": "Activision's new Halo studio brings back an old Halo veteran to help 'shape the next Halo game'",
-   "summary": "CJ Cowan worked on several early Halo games, and also held a key narrative role on Destiny and The Taken King.",
-   "content": "null Activision announced earlier this month that the Halo franchise will be carried into the future by Methodical Games , which is stepping in for Halo Studios following its gutting in the big Xbox \" reset \" that saw 3,200 people put out of work and four studios cut loose. Today Activision revealed that it's bringing back an old-time Halo guy to serve as Methodical's new narrative design director: CJ Cowan, who joined Bungie in 2003 and worked on early Halo games and the original Destiny. \"CJ Cowan is now narrative design director at Methodical Games, where he is helping shape the next Halo game for Activision. A 13-year veteran of Bungie, Cowan joined the studio in 2003 and was an early member of the team that brought the Halo universe to life,\" Activision said. \"He contributed to Halo 2, Halo 3, Halo 3: ODST and Halo: Reach, serving as director of cinematics on the latter three titles. He later led story development on Destiny and Destiny: The Taken King.\" Halo isn't Destiny, but even so it's the last credit in that list that might have people particularly excited. \"Long before Destiny 2 hit the high points of Forsaken, The Witch Queen, or The Final Shape—hell, before there was even a Destiny 2—The Taken King was peak Destiny,\" PC Gamer's Lincoln Carpenter wrote in 2025 . \"Aboard the Dreadnought, the titanic flagship spacecraft of the Hive God Oryx, the first game finally hit its stride, providing a compelling villain, an imminently repeatable public event in the Court of Oryx, and the Book of Sorrows: An in-game lore tome that turned Destiny's melange of proper nouns into a proper mythology.\" Obviously that was a team effort at Bungie, but Cowan's LinkedIn indicates he was story lead at Bungie for most of 2015, eventually becoming creative lead for story, a role he held until his departure in April 2016. That's a key storytelling position through, as Lincoln put it, a period of peak Destiny. \"Going back to the world of Halo after all these years is not something I planned on or anticipated until very recently, but these characters are dear to my heart, and I know they still have stories to tell,\" Cowan wrote in a LinkedIn update. \"I'm honored to help tell them.\" Unfortunately, the future isn't so bright for Halo Studios, which continues to suffer fallout from those Xbox cuts. A Variety report says studio chief Pierre Hintze is leaving; in his place, the studio will be led by executive producer Damon Conn and director of operations Angela Hession. Kwizly poll: How many games did you finish this year? Grand Theft Auto 6 GTA 6 guide : One-stop info shop GTA 6 cars : The fastest and flashest GTA 6 unique weapons : The best to grab early Criminal profiles : GTA 6's honor system How to steal cars : All the ways to boost a ride",
-   "image": "https://cdn.mos.cms.futurecdn.net/SLGMFExnW498xQC6pKYE6L-1920-80.jpg",
-   "ts": 1797461798.87178,
-   "msg": 1863
-  },
-  "b455c01972c3": {
-   "url": "https://www.gamesradar.com/games/the-witcher/cd-projekt-red-would-have-had-to-rewrite-the-witcher-4s-aurelia-vanderhoff-if-lady-gaga-didnt-accept-because-the-villain-was-designed-around-her-persona/",
-   "source": "GamesRadar",
-   "title": "CD Projekt Red \"would have had to rewrite\" The Witcher 4's Aurelia if Lady Gaga didn't accept",
-   "summary": "\"Lady Gaga is an extremely talented person, and she's even more picky\"",
-   "content": "null One of the biggest highlights, surprisingly, of The Witcher 4's new trailer from The Game Awards 2026 was the reveal of none other than Lady Gaga as one of the RPG sequel's central antagonists, Aurelia Vanderhoff. Right from the jump, the casting made perfect sense. Lady Gaga is a talented and acclaimed actor outside of her chart-topping career in music, and Aurelia's duality as a sophisticated, intelligent maneater is the perfect match for the artist behind the iconic pop album The Fame Monster. Talking to Game Informer , The Witcher 4 game director Sebastian Kalemba says Lady Gaga's persona was so influential to the conception of Aurelia that the character would've had to have been re-written if the singer turned down the role. \"Lady Gaga is an extremely talented person, and she's even more picky, so we were designing the character in a way that fits her presence and the way she senses the world and shapes the world around her,\" says Kalemba. \"It was an extremely crafted character. Like, we would have had to rewrite it if Lady Gaga hadn't accepted.\" Not a whole lot is known about Aurelia at this point, but CDPR has confirmed that she's an original character being introduced in The Witcher 4, never before seen or mentioned in previous games, comics, or books. As the Nilfgaardian governor of Cintra, she's a major foil to new protagonist Ciri and presumably is one of the main bad guys of the game. What can I say? She's got quite the poker face. The Witcher 4 devs say Geralt's story isn't done, but \"his role is changing\" as Ciri takes over",
-   "image": "https://cdn.mos.cms.futurecdn.net/b8nyaGhHxxyrYLuenzgzej-1920-80.jpg",
-   "ts": 1797471562.5889487,
-   "msg": 1864
-  },
-  "f64be130ab1f": {
-   "url": "https://www.gematsu.com/2026/12/melty-blood-type-lumina-shipments-and-digital-sales-top-700000",
-   "source": "Gematsu",
-   "title": "Melty Blood: Type Lumina shipments and digital sales top 700,000",
-   "summary": "Total shipments and digital sales for Melty Blood: Type Lumina have surpassed 700,000 units worldwide, …",
-   "content": "Total shipments and digital sales for Melty Blood: Type Lumina have surpassed 700,000 units worldwide… Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Melty-Blood-Tpe-Lumina-Sales_12-16-26.jpg",
-   "ts": 1797481923.6406174,
-   "msg": 1865
-  },
   "6c6cba1925e5": {
    "url": "https://www.gematsu.com/2026/12/the-legend-of-heroes-trails-beyond-the-horizon-ii-announced-for-ps5-switch-2-and-pc",
    "source": "Gematsu",
@@ -9443,7 +9306,57 @@
    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/project-gg-teaser.png",
    "ts": 1798385179.0946026,
    "msg": 2195
+  },
+  "f617137a90aa": {
+   "url": "https://www.videogameschronicle.com/features/will-resident-evil-veronica-finally-give-the-dreamcast-classic-the-mainstream-recognition-it-deserves/",
+   "source": "VGC",
+   "title": "Will Resident Evil Veronica finally give the Dreamcast classic the mainstream recognition it deserves?",
+   "summary": "2027 Preview: Capcom is keen to introduce Claire's adventure to a new generation of players",
+   "content": "2027 Preview: Capcom is keen to introduce Claire's adventure to a new generation of players… Source",
+   "image": "https://www.videogameschronicle.com/files/2026/12/resident-evil-veronica-1.jpg",
+   "ts": 1798401551.274099,
+   "msg": 2201
+  },
+  "0ec3b83f6cf7": {
+   "url": "https://www.gamesradar.com/platforms/xbox-series-x/ex-playstation-boss-wants-xbox-to-get-its-mojo-back-because-the-competition-will-be-good-for-sony-that-will-make-both-of-them-stronger/",
+   "source": "GamesRadar",
+   "title": "Ex-PlayStation boss wants Xbox to get \"its mojo back\" because the competition will be good for Sony",
+   "summary": "Shawn Layden wants healthy rivalry between the consoles",
+   "content": "<p>Kaan freelances for various websites including Rock Paper Shotgun, Eurogamer, and this one, Gamesradar. He particularly enjoys writing about spooky indies, throwback RPGs, and anything that's vaguely silly. Also has an English Literature and Film Studies degree that he'll soon forget.</p> Former PlayStation boss Shawn Layden thinks healthy competition between the three console makers can only be a good thing, and that's why he hopes Xbox can get back on track and give Sony some much needed opposition. Team Xbox has been through its fair share of hurdles since the launch of the Xbox One and PS4 more than a decade ago, and the brand is inarguably stuck in third place as far as console sales go. But that's necessarily a good thing for gamers on any platform, according to Layden. Speaking to the Kit and Krysta podcast , Sony Interactive Entertainment's former leader said he never thought about console rivalries through the lens of making another company lose. \"That's not what this is about at all,\" he explains. Instead, competition is about \"pushing each other\" to do better. \"I think that's why it's so important to have two or three strong platforms in the marketplace because they push against each other. And one of my concerns about the current state of affairs is that we don't have a good Muhammad Ali [and] Joe Frasier kind of diad anymore,\" he adds. Turning his gaze to Nintendo, Layden said the company has \"always been strong\" but it sort of operates in its own lane. \"Let's be honest, Nintendo kind of has its own world and gravity works a certain way over there.\" The Nintendo Switch and Switch 2 aren't always competing in the same way that PlayStation and Xbox do, then. \"And Xbox and PlayStation have always kind of been the team A, team B kind of thing. And I really hope Xbox gets its mojo back on being a platform and being a good foil, a good competitor to PlayStation because that will make both of them stronger,\" he continues. New Xbox CEO Asha Sharma made some big changes to the business when she took over Microsoft's gaming division at the start of the year. That internal \"reset\" led to massive job cuts and studio divestments , as well as a messy return to console exclusives and more partnerships with Hollywood to adapt Halo, Warcraft and more . Xbox forms Xbox Pictures to \"reach fans beyond gameplay through film and television adaptations\" but will remain hands-off",
+   "image": "https://cdn.mos.cms.futurecdn.net/RKDGUuF44k94Zony2NSYha-1920-80.jpg",
+   "ts": 1798401552.902017,
+   "msg": 2202
+  },
+  "2936ef55af36": {
+   "url": "https://www.ign.com/articles/what-to-expect-from-xbox-in-2027",
+   "source": "IGN",
+   "title": "What to Expect From Xbox in 2027",
+   "summary": "Fable, Project Helix, Fallout 3 Remaster and The Elder Scrolls 6: Sentinel. Here's what to expect from Xbox in 2027.",
+   "content": "I already played the “There’s never a dull moment with Xbox” card in my introduction to last year’s What to Expect from Xbox in 2026 preview – which indeed turned out to be true, to say the least – and so how can I best open this year’s look-ahead piece as Xbox enters its second quarter-century of existence ? I suppose I’ll start by asking this fundamental question: can Microsoft have a concrete plan and then actually stick to it? In last year’s version of this piece, I wrote that “consumer confidence in the Xbox brand is at an all-time low,” and I also mentioned “repeated mass layoffs, game cancellations, [and] studio closures.” Sadly, every single one of those words still applies heading into 2027. Longtime Xbox boss Phil Spencer retired and was replaced by gaming rookie Asha Sharma, a business-savvy executive whose resume includes Instacart, Meta, and Microsoft’s AI division. She immediately started flipping tables, which, let’s be honest, Xbox probably needs. I’ve written extensively about all of that, but in short, she has so far: lowered the price of Xbox Game Pass Ultimate back down to a more sane $23 per month, threw the unpopular “This is an Xbox” marketing campaign in the trash , killed Avowed 2 in favor of a new Fallout game from the makers of New Vegas, signed Hideo Kojima’s Metal Gear spiritual successor Physint after Sony walked away from the project, handed Halo over to Activision after Halo Studios ( nee 343 Industries ) had shipped exactly one original game in the franchise in the past decade, and most importantly to Xbox fans, pledged a return to exclusives . Unfortunately, the downside to all of that is that it was also accompanied by thousands of layoffs and five studios being spun out of Microsoft , with one of those likely to shut down entirely . Oh, and the damn consoles keep getting more expensive – though that problem is industry - wide . So where does that leave Xbox fans heading into 2027? We got new entries in the Forza Horizon, Halo, and Gears of War franchises in 2026, with Forza Horizon 6 and Gears of War: E-Day in particular each being spectacularly good . That leaves Fable as the lone member of Microsoft’s Big Four that hasn’t seen the light of day yet, but good news: after numerous delays , Fable’s day is coming – on February 23, 2027, to be exact. And now that Xbox is back in the business of exclusives, there’s probably no better way to get the year started than with Playground Games’s eagerly anticipated return to Albion…except, whoops ! It’s shipping day-and-date on PS5, as it was announced just before Sharma and company showed up and started trying to put the multiplatform toothpaste back in the tube. As such, Xbox couldn’t quietly pull it from PlayStation, as rumors suggest it did with Gears of War: E-Day. Still, Fable looks (and plays ) brilliantly so far, and developer Playground Games’s track record is impeccable. My hopes are incredibly high for the first mainline entry in this action/adventure/RPG series since 2010. And speaking of Playground, the decorated British studio is dropping its first expansion for the Japan-set Forza Horizon 6 – and a PS5 port – in January. Hopefully the Horizon team has also taken this development time to get its shit together after ignoring the constructive cries of its community for months. Forza Horizon is Xbox’s biggest moneymaker not named Minecraft or Call of Duty these days, so with new content and a PS5 user base that’s already shown how willing it is to embrace this franchise , 2027 could be a great year for Forza Horizon fans. One confirmed Xbox console exclusive due out in 2027 is inXile’s first-person steampunk RPG Clockwork Revolution. This is a studio whose roots go all the way back to the Fallout precursor Wasteland (including, more recently, Wasteland 3). There are plenty of good reasons to be optimistic about this one, namely that we finally get to see what this talented, veteran role-playing game developer can do with a budget bigger than",
+   "image": "https://assets-prd.ignimgs.com/2026/12/18/whattoexpect-xbox-2027-blogroll-1797581652763.jpg",
+   "ts": 1798401554.5799167,
+   "msg": 2203
+  },
+  "dc06202ecd27": {
+   "url": "https://www.pcgamer.com/games/vr/vrchat-hits-a-new-all-time-concurrent-player-count-peak-on-steam-for-the-holidays-nearly-a-decade-after-release/",
+   "source": "PC Gamer",
+   "title": "VRChat hits a new all-time concurrent player count peak on Steam for the holidays, nearly a decade after release",
+   "summary": "The virtual hangout tool continues its tradition of smashing records right around the new year.",
+   "content": "<p><br></p> As we exit the holiday season this year, let's not forget the true spirit of your winter holiday tradition of choice: receiving and trying out expensive gadgets. I assume that most sacred of communal rituals is why VRChat, that game where space marines and muppets hang out with Kamen Rider, smashes its own player count records every new year as people rush to test their new headsets. The big '26 is no exception, according to SteamDB . Just yesterday it hit a new high of 89,979, just barely smooching the edge of that 90,000 mark. A glance at SteamDB's charts demonstrates the upward player count trajectory the game has enjoyed since its release all the way back in Feb 2017, and even as I write this it sits at a sizable 58,820. Not bad for a game that's nearly 10 years old—and we've come a long way since a 40,000 player peak was such a surprise it was mistaken for a DDoS attack . If anything, I suppose it shows that there will always be a huge audience for games which are hardly games at all but rather ways to connect with strangers from all over the world—even better if you can present yourself as Hatsune Miku. It's also one of the biggest VR-focused games on Steam, though you don't need VR nor Steam to play it. The game also appears to be leaning in to the whole phenomenon of New Year's Eve festivities, as a virtual concert featuring rapper bbno$ will take place live and in-game on the holiday. I guess we've come a long way since it was such a shock to see Korn in AdventureQuest , Marshmello in Fortnite , or indeed, bbno$ in Peak . 2027 games : All the upcoming games Best PC games : Our all-time favorites Free PC games : Freebie fest Best FPS games : Finest gunplay Best RPGs : Grand adventures Best co-op games : Better together",
+   "image": "https://cdn.mos.cms.futurecdn.net/4sgVtbLV9VBukK9pLVFQDd-1920-80.png",
+   "ts": 1798401583.834659,
+   "msg": 2204
+  },
+  "f0a27b219a4a": {
+   "url": "https://www.polygon.com/vindictus-defying-fate-global-approach/",
+   "source": "Polygon",
+   "title": "Vindictus: Defying Fate Team Surprised by Western Love of Beautiful Characters",
+   "summary": "The new ARPG goes into open beta in January, and is optimized for global appeal.",
+   "content": "Do Western players enjoy “beautiful” characters? The team behind Vindictus , known in South Korea as Mabinogi Heroes , wasn’t quite sure when they first imported the MMORPG to the States. Surely Western players would be more interested in “wilder” characters?",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/vindictus-defying-fate-new-trailer-screenshots-5.png",
+   "ts": 1798401585.4734433,
+   "msg": 2205
   }
  },
- "updated_at": "2026-12-27T15:30:17Z"
+ "updated_at": "2026-12-27T20:03:41Z"
 }
