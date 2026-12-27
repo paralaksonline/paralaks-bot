@@ -1,33 +1,6 @@
 {
- "telegram_offset": 990434175,
+ "telegram_offset": 990434176,
  "seen": {
-  "f4aacc084963": 1797152087.8844972,
-  "d460a639ee27": 1797157066.9061735,
-  "d92e7b52f5a6": 1797157066.9061735,
-  "926a483b074d": 1797157156.108826,
-  "163b2b074b10": 1797157157.8094294,
-  "9a820b2595bc": 1797162016.7803829,
-  "e47fd690a81e": 1797162152.4016993,
-  "a3a1122f087f": 1797162154.267555,
-  "77c411ba2a96": 1797165768.631907,
-  "6671027846a8": 1797165770.330365,
-  "b2d6ba6a55e3": 1797165771.9993973,
-  "2c8f6e009fdc": 1797170939.9074857,
-  "3d775987f60c": 1797170939.9074857,
-  "f690869a66cd": 1797170969.8934927,
-  "32b5099a9c2f": 1797170971.513099,
-  "9e8db8655751": 1797170973.1809936,
-  "d4f7c46c8c0f": 1797170973.181114,
-  "75e364c05dbd": 1797170974.8952599,
-  "edca8340f067": 1797170974.895348,
-  "bf2181526e73": 1797170974.8953593,
-  "0404b8b65736": 1797175084.8918495,
-  "2e131d76743a": 1797175086.5646899,
-  "d7f27ab323ff": 1797175099.6721451,
-  "2c3bf3aac0bd": 1797175102.4568841,
-  "ae85f74e31bc": 1797175102.4569528,
-  "7ae2bde081d2": 1797175102.456961,
-  "d14411c392a7": 1797175104.0640688,
   "eebd09a7a5cc": 1797178975.820731,
   "8e012132dee1": 1797179050.4065828,
   "bd6265f5c0ed": 1797179052.3219497,
@@ -1689,135 +1662,35 @@
   "785a6e8896dc": 1798336633.4418137,
   "f8f4060b4b7d": 1798336651.4874015,
   "5beb4cdb6c84": 1798359293.0215871,
-  "9da2d0224d79": 1798359293.0215871
+  "9da2d0224d79": 1798359293.0215871,
+  "b4907ef2bf37": 1798385070.376743,
+  "868ddc308d02": 1798385070.376743,
+  "20ec99dbef87": 1798385070.376743,
+  "8b372216ba30": 1798385070.376743,
+  "348c69574a35": 1798385070.376743,
+  "cd815a795f7e": 1798385070.376743,
+  "c457839afe40": 1798385070.376743,
+  "aca03085a702": 1798385070.376743,
+  "50017c10b62d": 1798385070.376743,
+  "b7ce6c65fe78": 1798385070.376743,
+  "344ea196b406": 1798385133.063481,
+  "374ecc224992": 1798385133.063524,
+  "25c7a081795b": 1798385133.0635319,
+  "2b369fe5bf9f": 1798385133.0635371,
+  "26649871f976": 1798385133.063545,
+  "c55636d27874": 1798385133.0635495,
+  "fa5688da3655": 1798385134.6883934,
+  "a219a70fc44a": 1798385137.7800372,
+  "7873be091704": 1798385173.9239829,
+  "de4684cca2ad": 1798385173.9240158,
+  "0caaf3f19911": 1798385173.9240327,
+  "e8e160598018": 1798385173.9240446,
+  "e33bee7e4eb1": 1798385175.5069163,
+  "85760fe90f24": 1798385177.0407984,
+  "c0e71290a42d": 1798385178.7175865,
+  "4c9026d1fbe8": 1798385178.7176576
  },
  "sent": [
-  {
-   "id": "f4aacc084963",
-   "ts": 1797152088.472424,
-   "source": "Insider Gaming",
-   "title": "Team Falcons PUBG: “We’re limit testing a bit more and not being scared of making mistakes”",
-   "game": "PUBG: Battlegrounds",
-   "event": "team falcons pubg global championship interview",
-   "msg": 1589
-  },
-  {
-   "id": "926a483b074d",
-   "ts": 1797157156.6092865,
-   "source": "Insider Gaming",
-   "title": "GodLike PUBG Interview: “We will keep surprising you guys”",
-   "game": "PUBG: Battlegrounds",
-   "event": "godlike esports pubg pgc interview",
-   "msg": 1590
-  },
-  {
-   "id": "e47fd690a81e",
-   "ts": 1797162153.067434,
-   "source": "Insider Gaming",
-   "title": "Virtus.pro PUBG Roster Speak About their Dominance, Meta Changes, and Overcoming RNG",
-   "game": "PUBG: Battlegrounds",
-   "event": "virtus pro pubg roster interview",
-   "msg": 1591
-  },
-  {
-   "id": "a3a1122f087f",
-   "ts": 1797162154.8912215,
-   "source": "Eurogamer",
-   "title": "The Witcher 4 racks up 1 million wishlists in less than a day after Lady Gaga reveal",
-   "game": "The Witcher 4",
-   "event": "the witcher 4 reaches 1 million wishlists",
-   "msg": 1592
-  },
-  {
-   "id": "77c411ba2a96",
-   "ts": 1797165769.1301,
-   "source": "Eurogamer",
-   "title": "Phasmophobia's final update of 2026 reworks 42 Edgefield Road and brings back Krampus",
-   "game": "Phasmophobia",
-   "event": "phasmophobia edgefield road rework krampus return",
-   "msg": 1593
-  },
-  {
-   "id": "6671027846a8",
-   "ts": 1797165770.7992728,
-   "source": "GamesRadar",
-   "title": "Red Dead Redemption 2 taught Rockstar to be \"really clear\" in GTA 6",
-   "game": "Grand Theft Auto VI",
-   "event": "rockstar rdr2 lessons gta 6 development",
-   "msg": 1594
-  },
-  {
-   "id": "b2d6ba6a55e3",
-   "ts": 1797165772.4700756,
-   "source": "PC Gamer",
-   "title": "EVE Online suffers data breach with player identities compromised, and the community worries this may put in-game spy networks at risk: 'someone could use this information to work out which characters are yours'",
-   "game": "EVE Online",
-   "event": "eve online data breach player identities compromised",
-   "msg": 1595
-  },
-  {
-   "id": "f690869a66cd",
-   "ts": 1797170970.3129668,
-   "source": "IGN",
-   "title": "One of GTA 6’s Best Side Quest Could Not Happen Without Lucia in the Driver’s Seat",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 lucia side quest details",
-   "msg": 1596
-  },
-  {
-   "id": "32b5099a9c2f",
-   "ts": 1797170971.980837,
-   "source": "GamesRadar",
-   "title": "The Witcher 4 dev says it \"was really important\" to prop up Ciri \"without pushing Geralt down\"",
-   "game": "The Witcher 4",
-   "event": "the witcher 4 ciri geralt narrative balance",
-   "msg": 1597
-  },
-  {
-   "id": "d4f7c46c8c0f",
-   "ts": 1797170973.695104,
-   "source": "Insider Gaming",
-   "title": "Twisted Minds win PUBG Global Championship 2026",
-   "game": "PUBG: Battlegrounds",
-   "event": "twisted minds wins pubg global championship 2026",
-   "msg": 1598
-  },
-  {
-   "id": "0404b8b65736",
-   "ts": 1797175085.3645704,
-   "source": "PC Gamer",
-   "title": "'GZDoom is officially dead': GitHub page for the popular Doom sourceport gets archived one year after dramatic community split",
-   "game": "Doom",
-   "event": "gzdoom github page officially archived",
-   "msg": 1599
-  },
-  {
-   "id": "2e131d76743a",
-   "ts": 1797175098.4720213,
-   "source": "GamesRadar",
-   "title": "Path of Exile 2's 1.0 free to play launch reaches almost 630,000 concurrent players on Steam",
-   "game": "Path of Exile 2",
-   "event": "path of exile 2 steam concurrent players peak",
-   "msg": 1600
-  },
-  {
-   "id": "d7f27ab323ff",
-   "ts": 1797175101.25677,
-   "source": "PC Gamer",
-   "title": "Dawn of War 4 has made me embrace evil, immortal machines",
-   "game": "Warhammer 40,000: Dawn of War IV",
-   "event": "dawn of war 4 preview impressions",
-   "msg": 1601
-  },
-  {
-   "id": "7ae2bde081d2",
-   "ts": 1797175102.8639553,
-   "source": "GamesRadar",
-   "title": "GTA 6's earnest love story is \"actually very Grand Theft Auto,\" Rockstar boss says",
-   "game": "Grand Theft Auto VI",
-   "event": "rockstar discusses gta 6 love story",
-   "msg": 1602
-  },
   {
    "id": "8e012132dee1",
    "ts": 1797179051.1218307,
@@ -6524,69 +6397,63 @@
    "game": "Danganronpa 2x2",
    "event": "spike chunsoft legal action against danganronpa leaks",
    "msg": 2189
+  },
+  {
+   "id": "c55636d27874",
+   "ts": 1798385133.4882836,
+   "source": "GamesRadar",
+   "title": "Naughty Dog reportedly eyes up a late 2027 release window for Intergalactic: The Heretic Prophet",
+   "game": "Intergalactic: The Heretic Prophet",
+   "event": "intergalactic the heretic prophet late 2027 release window",
+   "msg": 2190
+  },
+  {
+   "id": "fa5688da3655",
+   "ts": 1798385136.579906,
+   "source": "Insider Gaming",
+   "title": "GTA 6 Update Has Secretly Fixed Vignette Effect, Dataminer Claims",
+   "game": "Grand Theft Auto VI",
+   "event": "gta 6 update secretly fixes vignette effect",
+   "msg": 2191
+  },
+  {
+   "id": "e8e160598018",
+   "ts": 1798385174.3067973,
+   "source": "VGC",
+   "title": "Kirby and the World Beyond looks set to fulfil the 3D Kirby promise that Forgotten Land started",
+   "game": "Kirby and the World Beyond",
+   "event": "kirby and the world beyond open world preview",
+   "msg": 2192
+  },
+  {
+   "id": "e33bee7e4eb1",
+   "ts": 1798385175.8406687,
+   "source": "GamesRadar",
+   "title": "Devil May Cry and Dragon's Dogma director Hideaki Itsuno hopes to announce his new game in 2027",
+   "game": "",
+   "event": "hideaki itsuno target 2027 for new game announcement",
+   "msg": 2193
+  },
+  {
+   "id": "85760fe90f24",
+   "ts": 1798385177.5174692,
+   "source": "Polygon",
+   "title": "Don't Expect A Metaphor: ReFantazio Follow Up Announcement Anytime Soon",
+   "game": "Metaphor: ReFantazio",
+   "event": "katsura hashino new rpg not ready for announcement",
+   "msg": 2194
+  },
+  {
+   "id": "4c9026d1fbe8",
+   "ts": 1798385179.0945992,
+   "source": "Polygon",
+   "title": "Move Over, Scalebound. PlatinumGames Shelved Another Promising Project",
+   "game": "Project G.G.",
+   "event": "platinumgames project gg put on hold",
+   "msg": 2195
   }
  ],
  "pending": {
-  "01f964f97ba2": {
-   "url": "https://www.pcgamer.com/games/rpg/as-we-wait-the-elder-scrolls-6-the-developers-of-skyrims-best-imitator-have-knocked-out-a-whole-new-game/",
-   "source": "PC Gamer",
-   "title": "As we wait The Elder Scrolls 6, the developers of Skyrim's best imitator have knocked out a whole new game",
-   "summary": "Tainted Grail: A King Foretold comes out next year.",
-   "content": "<p>Rick has been fascinated by PC gaming since he was seven years old, when he used to sneak into his dad's home office for covert sessions of Doom. He grew up on a diet of similarly unsuitable games, with favourites including Quake, Thief, Half-Life and Deus Ex. Between 2013 and 2022, Rick was games editor of Custom PC magazine and associated website <a href=\"http://bit-tech.net/\" target=\"_blank\">bit-tech.net</a>. But he's always kept one foot in freelance games journalism, writing for publications like Edge, Eurogamer, the Guardian and, naturally, PC Gamer. While he'll play anything that can be controlled with a keyboard and mouse, he has a particular passion for first-person shooters and immersive sims.</p> Tainted Grail: The Fall of Avalon is the best Elder Scrolls game that isn't an Elder Scrolls game: an open-world RPG based on Arthurian Legend, Tainted Grail takes the ball Bethesda left gathering dust in the corner for fifteen years and runs with it. It provides a similar first-person, open-world roleplaying experience, but in a world with a more distinctive fantasy flavour and some truly intriguing quests. Released in 2025, The Fall of Avalon thoroughly deserved a follow-up. But I didn't expect to see one quite so soon. Whatever's in the Tainted Grail must be some form of energy drink, because developer Questline has announced a new game due to release just two years after the last one. Tainted Grail: A King Foretold is a \"complete, standalone adventure\" that transports players from Avalon to a place called Tuathan, which Questline describes as \"a realm of immortals\". It'll have a similar structure to Fall of Avalon, but expands upon its ideas in several ways, introducing new traversal, crafting and progression systems. What's most immediately striking about a King Foretold, however, is its world design, which seems to be a whole lot weirder than The Fall of Avalon. The reveal trailer shows a realm dotted with floating islands, upside-down castles, and strange, thorny growths. If The Fall of Avalon was channeling Skyrim, A King Foretold definitely leans more toward Morrowind, which is instantly appealing to Elder Scrolls sickos like myself. Tuathan is also a far more vertical world than Avalon, which means you'll get new ways to cut about it. These include a spectral whip you can use to climb to higher vantage points, as well as the ability to simply fly around. A King Foretold will be the final game in Questline's Tainted Grail series, with the studio presumably moving on to something else once it's launched. In a Steam post , the developer explains it \"was supposed to be a DLC, but as we worked, it became more and more ambitious with every addition, and we just couldn't stop.\" The full experience will be 20-25 hours long and will feature 50 dungeons to explore. Questline hasn't specified a release date yet, but it's expecting to launch A King Foretold in spring 2027. 2026 games : All the upcoming games Best PC games : Our all-time favorites Free PC games : Freebie fest Best FPS games : Finest gunplay Best RPGs : Grand adventures Best co-op games : Better together",
-   "image": "https://cdn.mos.cms.futurecdn.net/KPNWYgUS5YhrwigwuYwG8c-1920-80.jpg",
-   "ts": 1797448332.9676707,
-   "msg": 1850
-  },
-  "3acaf92d95ff": {
-   "url": "https://www.gematsu.com/2026/12/marathon-free-starter-edition-announced",
-   "source": "Gematsu",
-   "title": "Marathon ‘Free Starter Edition’ announced",
-   "summary": "Bungie has announced a “Free Starter Edition” of Marathon, which will launch alongside the game’s …",
-   "content": "Bungie has announced a “Free Starter Edition” of Marathon, which will launch alongside the game’s … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Marathon-F2P_12-16-26.jpg",
-   "ts": 1797448334.6270468,
-   "msg": 1851
-  },
-  "2a04de954412": {
-   "url": "https://www.polygon.com/splitgate-2-arena-reloaded-halo-with-portals-steam-shooter-1047/",
-   "source": "Polygon",
-   "title": "Dev Apologizes For Every Game It Ever Made, Says Next Shooter Will Be Free",
-   "summary": "Executives at 1047 say they know they messed up with Splitgate and Empulse, and promise to do better on future FPS releases",
-   "content": "Video game studio 1047 Games has had a rough few years. The developer, best known for its sci-fi shooter Splitgate and its 2025 sequel , turned a shaky PC release in 2018 into a console hit in 2021 , where over 10 million players were intrigued by the \" it's Halo , but with portals \" pitch. Five years later, and after an attempted game \"unlaunch,\" a team of almost 200 developers has been whittled down to a mere 25 employees. Empulse, the fast-paced mech shooter 1047 launched in the summer of 2026, flopped hard — dedicated servers were shut down in August, and the Steam version shows a 24-hour peak of four concurrent players in Empulse 's peer-to-peer servers. This succession of events led co-founders Ian Proulx and Nicholas Bagamian to share a lengthy post-mortem on the studio’s website that attempts to explain every misstep along the way .",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/05/empulse-key-art.png",
-   "ts": 1797450741.9549289,
-   "msg": 1852
-  },
-  "7d6e538cad2a": {
-   "url": "https://insider-gaming.com/halo-studios-and-methodical-games-make-major-leadership-changes/",
-   "source": "Insider Gaming",
-   "title": "Halo Studios and Methodical Games Make Major Leadership Changes",
-   "summary": "Leadership changes have come to Methodical Games and Halo Studios shortly after the announcement of the new Halo work split. The post Halo Studios and Methodical Games Make Major Leadership Changes appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1797452859.4471664,
-   "msg": 1853
-  },
-  "ff12ac5aecb9": {
-   "url": "https://www.ign.com/articles/what-to-expect-from-gta-6-in-2027",
-   "source": "IGN",
-   "title": "What to Expect from GTA 6 in 2027",
-   "summary": "Grand Theft Auto 6 may have already launched on console, but there's still plenty more to come from Rockstar's latest. From \"sideways expansion\", story DLC, a PC version, and Online, here's what to expect from GTA 6 in 2027.",
-   "content": "I’m not sure if you noticed, but Grand Theft Auto 6 recently launched. A record-setting hit from both a critical and commercial standpoint, many of us are still working our way through its vast, dense open world and Jason and Lucia’s story that blazes across it. But, despite still being in the midst of enjoying it, that’s not going to stop us from being a little greedy. Plenty of unknowns remain about the future of GTA 6, whether that's story DLC, a PC release, or the presumed addition of an online multiplayer component. So, let’s have a little fun speculating a little about what we can maybe expect to see from Rockstar in 2027. PC Release The most obvious next step in GTA 6’s lifespan would appear to be a PC release. Historically, Rockstar has tended to wait between 12 and 18 months after the initial console release before launching its games on PC — GTA 5 originally arrived on PS3 and Xbox 360 on September 13, 2013, before coming to Windows on April 14, 2015. Red Dead Redemption 2 made the same move on November 5, 2019, following its October 26, 2018, PS4 and Xbox One launch. But could the wait be much shorter for PC players this time around? Reportedly, it might be as early as the first quarter of 2027 , as four separate sources told GamesBeat back in October. That may sound surprisingly soon, but GTA 6 has launched into a different video games industry and technological world as a whole. The race to illegally port or “vibecode” an AI-generated PC version of GTA 6 has been on since its November 19 release, with Rockstar quick to shut down any attempts. The developer will surely be eager to get its version out before imitations become even more prevalent. Could that much-desired 60fps option also be unlocked on Windows? Many also subscribe to the theory that whatever GTA 6’s version of GTA Online looks like will arrive alongside, or at least shortly after, that PC release. GTA Online GTA 6 Online, GTA Online 2, or simply GTA Online. Whatever it may be called, it remains the biggest unknown about Rockstar’s latest. It’s safe to assume that it’s happening, despite no official confirmation from the studio of its existence — the current version of GTA Online rakes in so much money that leaving that opportunity on the table would be a bigger crime than any committed in the game — but when? The truth is, there’s no pressure on Rockstar at all to rush this. GTA 6 has already made over $5 billion, which should just about be enough to keep the lights on, meaning Online can be polished ahead of its release. It’s not like the studio’s track record with launching live-service components is squeaky clean, either. The original GTA Online’s first few weeks and months were plagued with issues, rendering it virtually unplayable at release. There’s no denying that lessons have been learned since then, though, turning the mode into the behemoth it is today. Rockstar, and players, will be hoping those teachings have been put to use this time around to deliver a top-tier experience from day one. Leonida feels primed for living a second life in. The possibilities that come to mind are as exciting as they are plentiful, from riding around in gangs of four and holding up banks, to hosting mini golf tournaments that will no doubt get far more heated than they should be — golf clubs can and will be used as vehicles to enact blunt force trauma. Me? I simply plan on popping to the nearest salon, buying the best Paul Newman-esque moustache I can, and becoming Vice City’s number one pool hustler. The systems already embedded into the single-player story should translate perfectly to a multiplayer experience. Each member of your crew can take on different aspects of a heist, thanks to the number of varied options to approach each. One can watch the door for cops and hold them off if they turn up, as one threatens staff members to unload the cash onto the desk, all while somebody else has stealthed their way into the backrooms to wipe the security camera f",
-   "image": "https://assets-prd.ignimgs.com/2026/12/15/lookback-lookforward-gta6-blogroll-1797342625891.jpg",
-   "ts": 1797455316.5844288,
-   "msg": 1854
-  },
-  "7ac8ddbe2ce8": {
-   "url": "https://www.ign.com/articles/world-of-warcraft-forevers-hardcore-mode-launches-february-4",
-   "source": "IGN",
-   "title": "World of Warcraft Forever's Hardcore Mode Launches February 4",
-   "summary": "World of Warcraft Classic's Hardcore ruleset has been one of the most popular ways to play the game ever since it came out in 2023, especially among streamers. Now, World of Warcraft Forever will finally get its own Hardcore ruleset on February 4.",
-   "content": "World of Warcraft Classic's Hardcore ruleset has been one of the most popular ways to play the game ever since it came out in 2023, especially among streamers. Now, World of Warcraft Forever will finally get its own Hardcore ruleset on February 4. Blizzard posted the news on Twitter, announcing the new ruleset is coming to the game with a gif of an Undead character walking next to an Abomination that looks a lot like Gordo in the Tirisfal Glades. Blizzard has also a blog post with a few details about how Hardcore is going to work in Forever, and it's quite similar to how it works in Classic. If you start a Hardcore character, it'll exist on an exclusive Hardcore server and, to put it simply, if you die, your character is dead for good. You can't run back to your corpse, and you can't be resurrected by other players or yourself (assuming you're a Shaman with Reincarnation or have a Soulstone). Blizzard also changed some mechanics for Hardcore characters, such as a 24-hour dungeon lockout for players under level 60, along with taking away Paladins' ability to use their Hearthstone while bubbled. Make peace with your mortality 🪦 The Hardcore Ruleset launches in WoW: Forever on Feb 4! https://t.co/0rHdYfsvmr — World of Warcraft (@Warcraft) December 16, 2026 Importantly, though, WoW Forever is very much not WoW Classic. The team hasn't been shy about changing mechanics, and it's no different for Hardcore. Along with a traditional Hardcore mode, Blizzard is also adding a Self-Found mode. This kind of mode has been a thing in ARPGs like Path of Exile 2 and Diablo for years, and it essentially turns off trading with other players in any way. The only difference is that you'll still be able to play with other people. Instead, it looks like you select the option at character creation, and your character will have a buff that enables Self-Found mode. While active, you won't be able to send or receive mail, use the Auction House, or trade with other players – which includes Enchanting. However, unlike similar modes in some ARPGs, you can turn it off by visiting a vendor in each of the major cities, though you won't be able to turn it back on. Blizzard will also be adding some new Legacy achievements, along with new player titles. WoW streamer MrGM found some of these achievements and posted them on Twitter , and they apparently include reaching different levels while playing Hardcore, along with beating certain dungeon and quest enemies. Hardcore was huge for Classic when it first came out, and if anything, Forever is going to make it even more popular. After all, Forever is still fresh off of the biggest launch in WoW history , and this February 4 update should give it another shot in the arm when it comes out. Hopefully by then Blizzard will have the progression and balance of WoW Forever figured out , particularly when it comes to dungeons and the economy.",
-   "image": "https://assets-prd.ignimgs.com/2026/11/05/rulesetsthumb-1793902309981.png",
-   "ts": 1797455318.3523316,
-   "msg": 1855
-  },
   "61b491a6a4b7": {
    "url": "https://insider-gaming.com/rand-miller-departing-cyan-worlds/",
    "source": "Insider Gaming",
@@ -9526,7 +9393,57 @@
    "image": "https://cdn.mos.cms.futurecdn.net/doShtavqabstaSj9f5AoX-1920-80.png",
    "ts": 1798312200.1254978,
    "msg": 2189
+  },
+  "fa5688da3655": {
+   "url": "https://insider-gaming.com/gta-6-vignette-effect-update-dataminer/",
+   "source": "Insider Gaming",
+   "title": "GTA 6 Update Has Secretly Fixed Vignette Effect, Dataminer Claims",
+   "summary": "Grand Theft Auto 6's next update might enable a hidden setting that players will be very grateful for, according to a dataminer. The post GTA 6 Update Has Secretly Fixed Vignette Effect, Dataminer Claims appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1798385136.5799117,
+   "msg": 2191
+  },
+  "e8e160598018": {
+   "url": "https://www.videogameschronicle.com/features/kirby-and-the-world-beyond/",
+   "source": "VGC",
+   "title": "Kirby and the World Beyond looks set to fulfil the 3D Kirby promise that Forgotten Land started",
+   "summary": "2027 Preview: Kirby's next 3D game promises to finally be a fully open-world adventure",
+   "content": "2027 Preview: Kirby's next 3D game promises to finally be a fully open-world adventure… Source",
+   "image": "https://www.videogameschronicle.com/files/2026/09/kirby-and-the-world-beyond.jpg",
+   "ts": 1798385174.3068023,
+   "msg": 2192
+  },
+  "e33bee7e4eb1": {
+   "url": "https://www.gamesradar.com/games/devil-may-cry/after-leaving-capcom-devil-may-cry-and-dragons-dogma-director-hideaki-itsuno-hopes-to-announce-his-all-new-action-game-in-2027/",
+   "source": "GamesRadar",
+   "title": "Devil May Cry and Dragon's Dogma director Hideaki Itsuno hopes to announce his new game in 2027",
+   "summary": "\"I'll do my best\"",
+   "content": "<p>Kaan freelances for various websites including Rock Paper Shotgun, Eurogamer, and this one, Gamesradar. He particularly enjoys writing about spooky indies, throwback RPGs, and anything that's vaguely silly. Also has an English Literature and Film Studies degree that he'll soon forget.</p> After putting out countless hits at Capcom over the course of three decades, Hideaki Itsuno is hoping to announce a new game in 2027. The celebrated developer was in the director's chair for almost every Devil May Cry game and both Dragon's Dogma RPGs during his 30-year tenure at Capcom, but he eventually waved goodbye to the company in 2024 to make games in a \"new environment.\" Soon after, he announced the formation of LightSpeed Japan Studio together with tech conglomerate Tencent. Not much is currently known about Itsuno's next project, but speaking to Famitsu in quotes translated by Gematsu , he says his ambitions for the new year include a proper game reveal. \"I'll do my best to announce our new project to everyone as soon as possible! It's been over two years since the team was established, so I'd like to finally announce something more concrete before long,\" he explains when asked about his 2027 plans. \"Development on our new action game is going well. The characters are starting to come to life!\" Itsuno first became a household name after taking over the director's duties on Devil May Cry 2, which was going through a bumpy production cycle at the time, turning things around to deliver one of the best action games in the beloved series. Years later, Dragon's Dogma eventually became a cult classic and spawned an even stranger sequel, Dragon's Dogma 2. \"We're building a creative environment that combines diverse cultural perspectives with cutting-edge technology,\" Itsuno said last year . \"Our focus is on developing gameplay elements that offer players entirely new experiences—the kind of innovations that make players say 'I've never seen that in a game before.'\" Clair Obscur: Expedition 33 director asks Capcom what we've all been thinking – \"Still no Devil May Cry 6?\"",
+   "image": "https://cdn.mos.cms.futurecdn.net/nz6Hc7fHYZm4A4hpLvVQqT-1920-80.jpg",
+   "ts": 1798385175.8406723,
+   "msg": 2193
+  },
+  "85760fe90f24": {
+   "url": "https://www.polygon.com/metaphor-refantazio-director-new-project/",
+   "source": "Polygon",
+   "title": "Don't Expect A Metaphor: ReFantazio Follow Up Announcement Anytime Soon",
+   "summary": "Katsura Hashino confirmed he's directing a new RPG, but he isn't ready to announce it just yet",
+   "content": "The director of Metaphor: ReFantazio briefly teased his next project, confirming that he is working on another JRPG. Unfortunately, he also hinted that the project is still a ways off and that we shouldn't expect an announcement anytime soon.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/ar6kim-1.jpg",
+   "ts": 1798385177.517473,
+   "msg": 2194
+  },
+  "4c9026d1fbe8": {
+   "url": "https://www.polygon.com/platinum-games-cancels-project-gg/",
+   "source": "Polygon",
+   "title": "Move Over, Scalebound. PlatinumGames Shelved Another Promising Project",
+   "summary": "Development of Project G.G., one of the final games Hideki Kamiya worked on at PlatinumGames, has been put on hold",
+   "content": "Ever since Hideki Kamiya left PlatinumGames in 2023 to work on a new Okami game with Capcom, fans have been wondering about the status of Project G.G., an original game that he was working on before his departure. Unfortunately, it can be added to the list of infamous canceled PlatinumGames titles, as the studio recently confirmed that Project G.G. has been put on hold indefinitely.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/project-gg-teaser.png",
+   "ts": 1798385179.0946026,
+   "msg": 2195
   }
  },
- "updated_at": "2026-12-27T08:18:48Z"
+ "updated_at": "2026-12-27T15:30:17Z"
 }
