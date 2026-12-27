@@ -1,8 +1,6 @@
 {
  "telegram_offset": 990434175,
  "seen": {
-  "64bd5b27cae2": 1797131225.3044505,
-  "538819ee09af": 1797137787.2459648,
   "f4aacc084963": 1797152087.8844972,
   "d460a639ee27": 1797157066.9061735,
   "d92e7b52f5a6": 1797157066.9061735,
@@ -1689,27 +1687,11 @@
   "022a8b1a829b": 1798325090.275705,
   "64114ce3ae11": 1798336633.4418137,
   "785a6e8896dc": 1798336633.4418137,
-  "f8f4060b4b7d": 1798336651.4874015
+  "f8f4060b4b7d": 1798336651.4874015,
+  "5beb4cdb6c84": 1798359293.0215871,
+  "9da2d0224d79": 1798359293.0215871
  },
  "sent": [
-  {
-   "id": "64bd5b27cae2",
-   "ts": 1797131225.762836,
-   "source": "PC Gamer",
-   "title": "The Witcher 4's narrative director says, 'The books are our Bible'",
-   "game": "The Witcher 4",
-   "event": "the witcher 4 narrative director books bible",
-   "msg": 1587
-  },
-  {
-   "id": "538819ee09af",
-   "ts": 1797137787.5872118,
-   "source": "PC Gamer",
-   "title": "Sega wants you to vote on which games will be brought 'back into the spotlight' in the 'Sega Universe'",
-   "game": "",
-   "event": "sega surveys players on dormant franchises",
-   "msg": 1588
-  },
   {
    "id": "f4aacc084963",
    "ts": 1797152088.472424,
@@ -9546,5 +9528,5 @@
    "msg": 2189
   }
  },
- "updated_at": "2026-12-27T02:01:25Z"
+ "updated_at": "2026-12-27T08:18:48Z"
 }
