@@ -1,25 +1,6 @@
 {
- "telegram_offset": 990434176,
+ "telegram_offset": 990434177,
  "seen": {
-  "4818b978dce7": 1797222613.3619776,
-  "eb9847ec385d": 1797222644.080244,
-  "4c8f61d27455": 1797239616.2429364,
-  "3f6c60523a72": 1797239800.45577,
-  "9ced1e258af4": 1797246803.4387827,
-  "b25f066a2caf": 1797246803.4387827,
-  "36bf8b21f461": 1797246803.4387827,
-  "862495222010": 1797246803.4387827,
-  "a13603802b4f": 1797246803.4387827,
-  "d1b60d34ff96": 1797246803.4387827,
-  "1358ae44e075": 1797246803.4387827,
-  "d06f027d2cec": 1797246925.68152,
-  "0e3b97165d48": 1797246927.4278114,
-  "4a58623422a1": 1797246929.2342305,
-  "0a059cd8cfe5": 1797246929.2343104,
-  "e2bdc880fce7": 1797246929.2343185,
-  "5147b88eaf43": 1797246931.0472665,
-  "fd4e9eb0e823": 1797246932.9265592,
-  "2ae7bf717408": 1797246932.926667,
   "d9f9dd650d38": 1797253210.2963505,
   "c0d8a92a88bb": 1797253210.2963505,
   "f3d862125a70": 1797253210.2963505,
@@ -1678,72 +1659,14 @@
   "a7a68e8f3222": 1798426996.456308,
   "f3fa3c4689dc": 1798426996.456308,
   "6cadd3d5818d": 1798426996.456308,
-  "4c84d309688a": 1798427003.948429
+  "4c84d309688a": 1798427003.948429,
+  "2073873a5c6c": 1798456390.8620307,
+  "4f62a6939e25": 1798456390.8620307,
+  "fb61cd46ef90": 1798456415.9906988,
+  "70dedb9538a3": 1798456415.9907408,
+  "d2221c90d6d4": 1798456415.9907496
  },
  "sent": [
-  {
-   "id": "eb9847ec385d",
-   "ts": 1797222644.4843261,
-   "source": "Polygon",
-   "title": "Ubisoft Is Officially Shutting Down Its New Rainbow Six Game in 2027",
-   "game": "Rainbow Six Mobile",
-   "event": "rainbow six mobile shutting down 2027",
-   "msg": 1631
-  },
-  {
-   "id": "3f6c60523a72",
-   "ts": 1797239801.031958,
-   "source": "IGN",
-   "title": "Microsoft Issues Statement After AI Moderation Incorrectly Banned Xbox Users for Unlocking Profanity-Riddled GTA 6 Achievement",
-   "game": "Grand Theft Auto VI",
-   "event": "microsoft ai bans xbox users gta 6 achievement",
-   "msg": 1639
-  },
-  {
-   "id": "d06f027d2cec",
-   "ts": 1797246926.2276764,
-   "source": "Eurogamer",
-   "title": "Escape from Tarkov still unplayable as sudden maintenance \"extended indefinitely\"",
-   "game": "Escape from Tarkov",
-   "event": "escape from tarkov maintenance extended indefinitely",
-   "msg": 1640
-  },
-  {
-   "id": "0e3b97165d48",
-   "ts": 1797246928.0341115,
-   "source": "Eurogamer",
-   "title": "Halo: Campaign Evolved gets Firefight mode tomorrow, but it feels a bit overshadowed by Halo Studios' grim recent history",
-   "game": "Halo: Campaign Evolved",
-   "event": "halo campaign evolved gets firefight mode update",
-   "msg": 1641
-  },
-  {
-   "id": "e2bdc880fce7",
-   "ts": 1797246929.8471773,
-   "source": "Eurogamer",
-   "title": "Star Wars Knights of the Old Republic Remake has no 'Day One' Game Pass deal signed yet, says Saber CCO, despite what that leaked trailer says",
-   "game": "Star Wars: Knights of the Old Republic Remake",
-   "event": "kotor remake no game pass deal signed confirms saber",
-   "msg": 1642
-  },
-  {
-   "id": "5147b88eaf43",
-   "ts": 1797246931.726438,
-   "source": "Eurogamer",
-   "title": "Path of Exile 2 breaks player records as full 1.0 launch arrives, reaching nearly 1 million concurrent players across all platforms",
-   "game": "Path of Exile 2",
-   "event": "path of exile 2 breaks player records with 1.0 launch",
-   "msg": 1643
-  },
-  {
-   "id": "2ae7bf717408",
-   "ts": 1797246933.6569574,
-   "source": "Polygon",
-   "title": "Magic Fans Complain About the Game's Biggest Tournament Becoming 'Pay to Win'",
-   "game": "Magic: The Gathering Arena",
-   "event": "magic the gathering arena pro tour format backlash",
-   "msg": 1644
-  },
   {
    "id": "c83d77d4a992",
    "ts": 1797253224.0443678,
@@ -6252,19 +6175,18 @@
    "game": "Grand Theft Auto VI",
    "event": "emergency doctors ask rockstar remove hospital violence gta 6",
    "msg": 2207
+  },
+  {
+   "id": "d2221c90d6d4",
+   "ts": 1798456416.3742561,
+   "source": "Eurogamer",
+   "title": "Kingdom Hearts 4 will finish development and launch in 2027, says co-director",
+   "game": "Kingdom Hearts 4",
+   "event": "kingdom hearts 4 release window set for 2027",
+   "msg": 2208
   }
  ],
  "pending": {
-  "8f544b60d5d7": {
-   "url": "https://www.gematsu.com/2026/12/gungrave-gore-blood-heat-launches-march-25-2027",
-   "source": "Gematsu",
-   "title": "Gungrave G.O.R.E: Blood Heat launches March 25, 2027",
-   "summary": "Gungrave G.O.R.E: Blood Heat, the fully rebuilt version of Gungrave G.O.R.E, will launch for PlayStation …",
-   "content": "Gungrave G.O.R.E: Blood Heat, the fully rebuilt version of Gungrave G.O.R.E, will launch for PlayStation … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Gungrave-GORE-Date_12-17-26.jpg",
-   "ts": 1797493611.82547,
-   "msg": 1868
-  },
   "3a9a5773fc52": {
    "url": "https://www.eurogamer.net/vampire-survivors-final-update-expansion-details",
    "source": "Eurogamer",
@@ -9256,5 +9178,5 @@
    "msg": 2207
   }
  },
- "updated_at": "2026-12-28T03:07:20Z"
+ "updated_at": "2026-12-28T11:17:32Z"
 }
