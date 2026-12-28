@@ -1,21 +1,6 @@
 {
  "telegram_offset": 990434176,
  "seen": {
-  "c7ee2efb59ed": 1797205357.0806162,
-  "e6b3fccea10f": 1797205357.080644,
-  "343899e2a04d": 1797209360.881881,
-  "f9f53c762fba": 1797209360.881911,
-  "004c65066311": 1797209360.8819168,
-  "138fd3d7666e": 1797209362.4980729,
-  "fbdf1571798f": 1797209364.3245945,
-  "e55803e8b185": 1797216195.5063195,
-  "604f844ede6b": 1797216195.5063195,
-  "a0552c0e6fef": 1797216195.5063195,
-  "7b8b5d24b9f9": 1797216195.5063195,
-  "8394ecd37d06": 1797216195.5063195,
-  "9897ef06aa6e": 1797216195.5063195,
-  "7febb0d77b2d": 1797216199.8780482,
-  "d44728346773": 1797216203.6091979,
   "4818b978dce7": 1797222613.3619776,
   "eb9847ec385d": 1797222644.080244,
   "4c8f61d27455": 1797239616.2429364,
@@ -1687,54 +1672,15 @@
   "5eb508a3a143": 1798413970.5748613,
   "15456e6f6605": 1798413970.5748951,
   "bc60adaf023f": 1798413970.574902,
-  "48e62dbe5b23": 1798413972.3390262
+  "48e62dbe5b23": 1798413972.3390262,
+  "5f741d73854f": 1798426996.456308,
+  "2141273001ba": 1798426996.456308,
+  "a7a68e8f3222": 1798426996.456308,
+  "f3fa3c4689dc": 1798426996.456308,
+  "6cadd3d5818d": 1798426996.456308,
+  "4c84d309688a": 1798427003.948429
  },
  "sent": [
-  {
-   "id": "004c65066311",
-   "ts": 1797209361.2979383,
-   "source": "IGN",
-   "title": "Fortnite Dev Calls Ali-A Infinite Token Video 'Misleading,' Confirms It Has Been Taken Down",
-   "game": "Fortnite",
-   "event": "epic games takes down misleading fortnite video",
-   "msg": 1626
-  },
-  {
-   "id": "138fd3d7666e",
-   "ts": 1797209363.124498,
-   "source": "Insider Gaming",
-   "title": "Gentle Mates Win RLCS Club Championship 2027 Kick-Off",
-   "game": "Rocket League",
-   "event": "gentle mates wins rlcs club championship 2027",
-   "msg": 1627
-  },
-  {
-   "id": "fbdf1571798f",
-   "ts": 1797209364.7239323,
-   "source": "IGN",
-   "title": "nWay, Dev Behind Power Rangers: Battle for the Grid, Is Shutting Down",
-   "game": "Power Rangers: Battle for the Grid",
-   "event": "nway studio shuts down",
-   "msg": 1628
-  },
-  {
-   "id": "7febb0d77b2d",
-   "ts": 1797216202.409051,
-   "source": "VGC",
-   "title": "Should you kill or spare Halifax in GTA 6?",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 halifax choice guide",
-   "msg": 1629
-  },
-  {
-   "id": "d44728346773",
-   "ts": 1797216204.0096464,
-   "source": "PC Gamer",
-   "title": "Thief's light-touch steampunk works because it makes industrialization and technology seem threatening: 'It's an invasion from the future'",
-   "game": "Thief",
-   "event": "thief steampunk design perspective interview",
-   "msg": 1630
-  },
   {
    "id": "eb9847ec385d",
    "ts": 1797222644.4843261,
@@ -6297,19 +6243,18 @@
    "game": "Fortnite",
    "event": "fortnite final fantasy 7 collab skins leaked",
    "msg": 2206
+  },
+  {
+   "id": "4c84d309688a",
+   "ts": 1798427004.4447627,
+   "source": "IGN",
+   "title": "Emergency Doctors Say They Want Violent Hospital Missions Removed From GTA 6 in Letter to Rockstar",
+   "game": "Grand Theft Auto VI",
+   "event": "emergency doctors ask rockstar remove hospital violence gta 6",
+   "msg": 2207
   }
  ],
  "pending": {
-  "f6bb60e3eba6": {
-   "url": "https://www.gematsu.com/2026/12/the-legend-of-heroes-trails-in-the-sky-the-3rd-and-the-legend-of-heroes-trails-from-zero-remakes-announced",
-   "source": "Gematsu",
-   "title": "The Legend of Heroes: Trails in the Sky the 3rd and The Legend of Heroes: Trails from Zero remakes announced",
-   "summary": "Falcom has greenlit full-scale remakes of The Legend of Heroes: Trails in the Sky the …",
-   "content": "Falcom has greenlit full-scale remakes of The Legend of Heroes: Trails in the Sky the … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Trails-3rd-Zero-Remakes-Ann_12-17-26.jpg",
-   "ts": 1797484708.2970276,
-   "msg": 1867
-  },
   "8f544b60d5d7": {
    "url": "https://www.gematsu.com/2026/12/gungrave-gore-blood-heat-launches-march-25-2027",
    "source": "Gematsu",
@@ -9299,7 +9244,17 @@
    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/sephiroth-fortnite.jpg",
    "ts": 1798413971.138919,
    "msg": 2206
+  },
+  "4c84d309688a": {
+   "url": "https://www.ign.com/articles/emergency-doctors-say-they-want-violent-hospital-missions-removed-from-gta-6-in-letter-to-rockstar",
+   "source": "IGN",
+   "title": "Emergency Doctors Say They Want Violent Hospital Missions Removed From GTA 6 in Letter to Rockstar",
+   "summary": "The American College of Emergency Physicians (ACEP) has called on Rockstar Games to remove violent missions featuring health care workers from GTA 6 and designate hospitals in Vice City as \"protected environments.\"",
+   "content": "The American College of Emergency Physicians (ACEP) has called on Rockstar Games to remove violent missions featuring health care workers from GTA 6 and designate hospitals in Vice City as \"protected environments.\" The organization, which represents 38,000 members, published a public letter December 15, 2026, saying it was \"alarmed and dismayed by the depiction of violence against health care workers and patients\" in a GTA 6 hospital. In an attempt to \"urge Rockstar Games to stand with us,\" president and emergency physician Dr. Ryan A. Stanton directly addressed studio founder and president Sam Houser when asking to have the content in question pulled. The ACEP outlined three ways it has asked the GTA 6 developers to take action. These include removing missions and scenarios that \"encourage violence within hospitals or against health care workers,\" altering hospitals to be safe zones where violence is not permitted, and \"publicly acknowledging the epidemic of workplace violence against health care workers and expressing support for their safety.\" It added that, for the health care workers it believes are affected by this kind of violence, \"this is not a game.\" \"Every day, emergency physicians, nurses, and other health care professionals face threats and physical assaults while fulfilling our commitment to care for anyone, at any time,\" the letter continued. \"At a time when we are fighting to protect our workforce and patients, the normalization and trivialization of violence within hospitals for entertainment is unacceptable. This is not a broader debate about violence in video games. This is about corporate responsibility and respect for those who serve as our nation's health care safety net. \"ACEP stands ready to meet with Rockstar Games to discuss these concerns and how your company can leverage its considerable platform to be part of the solution. Hospitals should be places of healing, not targets of violence. No health care professional should have to risk their own life to save someone else's.\" Warning! Spoilers for GTA 6 Chapter 1 follow. Which GTA 6 mission incurred the wrath of the ACEP was not specifically mentioned in Stanton's letter, but we have at least one guess. The closing moments of the game's first chapter see players take control of both Jason and Lucia in a mission set in Vice City Hospital called 'Discharge Time.' It's here that Jason is being treated for some serious injuries before Lucia shows up to check him out early, but it doesn't take long before a hail of bullets flies in their direction. GTA 6 features a robust morality-based system that keeps track of player behavior as the story unravels. Killing civilians, among many other things, is one way many to get Jason and Lucia's Criminal Profile to trend in a more negative direction, with relationships with other character up to be affected depending on how careful you are. Theoretically, Rockstar could give in to the ACEP's demands, though adding hospitals to its list of safe zones and reworking Discharge Time would likely be an enormously complicated and costly task. \"According to the U.S. Bureau of Labor Statistics, health care and social assistance had the highest rate of significant nonfatal workplace violence injuries of any private industry sector in 2021–2022, accounting for nearly 73% of these injuries and occurring at nearly five times the private industry average,\" an early portion of the letter said. \"Our nation's emergency departments are on the front lines of this epidemic. A 2024 ACEP poll found that 91% of emergency physicians reported that they or a colleague had been threatened or attacked in the preceding year, with 71% reporting that violence was increasing.\" Attempts to link Grand Theft Auto to real violence are nothing new for Rockstar. Miami-Dade Sheriff Rosie Cordero-Stutz and Commissioner Juan Carlos Bermudez argued against celebrating GTA in Miami , which the fictional location of Vice City is based on, before an extensive bu",
+   "image": "https://assets-prd.ignimgs.com/2026/11/27/gta-6-jason-and-lucia-1795799950723.jpg",
+   "ts": 1798427004.4447682,
+   "msg": 2207
   }
  },
- "updated_at": "2026-12-27T23:30:07Z"
+ "updated_at": "2026-12-28T03:07:20Z"
 }
