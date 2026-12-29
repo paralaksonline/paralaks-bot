@@ -1,38 +1,6 @@
 {
  "telegram_offset": 990434177,
  "seen": {
-  "62b15deab5a6": 1797284705.5813353,
-  "c1f6c76cf00c": 1797284705.5813353,
-  "7b732a7ab4a2": 1797284705.5813353,
-  "b02165681489": 1797284705.5813353,
-  "ca5d97ef2e0e": 1797284705.5813353,
-  "9879d08037a7": 1797284843.5649397,
-  "3520d1dad38d": 1797284845.2647884,
-  "9476f751f483": 1797284847.6305497,
-  "c6f247fd8b57": 1797284847.6310568,
-  "47581fbfc3f6": 1797284849.3241775,
-  "ffd777cef71a": 1797288998.4487257,
-  "fee291a3b89d": 1797288998.4487257,
-  "5632ede48874": 1797288998.4487257,
-  "a4d6724e7bf7": 1797288998.4487257,
-  "d83150c1b36e": 1797289156.6498954,
-  "ec04f00d2cb5": 1797289158.3669522,
-  "782d538df6fd": 1797289160.0300686,
-  "38ee6702510e": 1797289160.0300877,
-  "9fc4a130b59c": 1797289161.7214358,
-  "7ea5f0d1826b": 1797289163.4226556,
-  "504944c0d476": 1797289165.2306595,
-  "23561f996918": 1797292942.3620255,
-  "3eab09e22bd7": 1797292944.0497715,
-  "680eb609613c": 1797292945.726986,
-  "d227b0a26e11": 1797292947.4202266,
-  "4d78df277295": 1797298843.8148277,
-  "531c3e1fa479": 1797298843.8148277,
-  "d1c9c33920a4": 1797298966.24827,
-  "8e0668564d44": 1797298966.248308,
-  "97faecbd9097": 1797298967.9164023,
-  "fc601b976b3f": 1797298969.5400379,
-  "584653e4547d": 1797304983.7531216,
   "034619525d03": 1797311405.2405126,
   "45d2c63bb4be": 1797311406.8247662,
   "25f5360f6db0": 1797330432.1264446,
@@ -1550,144 +1518,14 @@
   "980f67cfd7e0": 1798493638.503618,
   "488957c83bab": 1798493638.5036268,
   "c4cf00878789": 1798493638.5036325,
-  "4b67aa1772c4": 1798493640.0177736
+  "4b67aa1772c4": 1798493640.0177736,
+  "37bb1cf1fb3c": 1798516704.014215,
+  "17945713261a": 1798516704.014215,
+  "d4812a25246b": 1798516840.1244931,
+  "aaf66dbce018": 1798516840.1245275,
+  "cc74ba5b5707": 1798516840.1245337
  },
  "sent": [
-  {
-   "id": "9879d08037a7",
-   "ts": 1797284844.064686,
-   "source": "IGN",
-   "title": "Star Wars: KOTOR Remake Directors Confirm No AI Is Being Used in the Game's Development, Even for Coding",
-   "game": "Star Wars: Knights of the Old Republic Remake",
-   "event": "kotor remake confirms no ai used",
-   "msg": 1709
-  },
-  {
-   "id": "3520d1dad38d",
-   "ts": 1797284846.4304526,
-   "source": "Insider Gaming",
-   "title": "Escape from Tarkov Comes Back Online Quietly After 28-Hour Outage",
-   "game": "Escape from Tarkov",
-   "event": "escape from tarkov back online after outage",
-   "msg": 1710
-  },
-  {
-   "id": "c6f247fd8b57",
-   "ts": 1797284848.1240802,
-   "source": "Polygon",
-   "title": "'GTA 6' Fans Are Using Poop Sprays To Pull Off Perfect Robberies",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 manure spray robbery tactic",
-   "msg": 1711
-  },
-  {
-   "id": "d83150c1b36e",
-   "ts": 1797289157.1668718,
-   "source": "GamesRadar",
-   "title": "Epic Games COO reckons AI could make a GTA 6 as you mostly need people for \"human validation of fun\"",
-   "game": "",
-   "event": "epic games coo on ai game development",
-   "msg": 1712
-  },
-  {
-   "id": "ec04f00d2cb5",
-   "ts": 1797289158.8299897,
-   "source": "GamesRadar",
-   "title": "Mina the Hollower devs were \"absolutely\" nervous about making a game that doesn't play like Zelda",
-   "game": "Mina the Hollower",
-   "event": "mina the hollower devs on zelda comparisons",
-   "msg": 1713
-  },
-  {
-   "id": "38ee6702510e",
-   "ts": 1797289160.5213566,
-   "source": "GamesRadar",
-   "title": "Mass Effect's male Commander Shepard says \"it's been wonderful\" seeing Save Mass Effect movement",
-   "game": "Mass Effect",
-   "event": "mark meer praises save mass effect movement",
-   "msg": 1714
-  },
-  {
-   "id": "9fc4a130b59c",
-   "ts": 1797289162.2225773,
-   "source": "Polygon",
-   "title": "KOTOR Remake’s Cast Knows the Stakes Are High: ‘The Pressure Is Huge’",
-   "game": "Star Wars: Knights of the Old Republic Remake",
-   "event": "kotor remake cast discusses project pressure",
-   "msg": 1715
-  },
-  {
-   "id": "7ea5f0d1826b",
-   "ts": 1797289164.0305824,
-   "source": "Insider Gaming",
-   "title": "Vejrgang Escapes FC Pro Open Group Stage Despite Points Deduction",
-   "game": "EA Sports FC 27",
-   "event": "vejrgang qualifies in fc pro open despite deduction",
-   "msg": 1716
-  },
-  {
-   "id": "23561f996918",
-   "ts": 1797292942.8496501,
-   "source": "IGN",
-   "title": "Injustice 3: Here’s What Comes in Each Edition",
-   "game": "Injustice 3",
-   "event": "injustice 3 game editions revealed",
-   "msg": 1717
-  },
-  {
-   "id": "3eab09e22bd7",
-   "ts": 1797292944.5268464,
-   "source": "IGN",
-   "title": "Infinity Ward Co-Studio Head Jack O'Hara Talks Call of Duty Live-Service, Remasters, and Much More",
-   "game": "Call of Duty",
-   "event": "infinity ward talks call of duty live service remasters",
-   "msg": 1718
-  },
-  {
-   "id": "680eb609613c",
-   "ts": 1797292946.2200968,
-   "source": "IGN",
-   "title": "Elden Ring Is Finally Participating in Xbox Disc to Digital Program",
-   "game": "Elden Ring",
-   "event": "elden ring joins xbox disc to digital program",
-   "msg": 1719
-  },
-  {
-   "id": "8e0668564d44",
-   "ts": 1797298966.7162507,
-   "source": "IGN",
-   "title": "Epic Games COO Says Making a Game Like GTA 6 Is 'Not Out of Reach' for AI",
-   "game": "GTA 6",
-   "event": "epic games coo says ai could make gta 6",
-   "msg": 1720
-  },
-  {
-   "id": "97faecbd9097",
-   "ts": 1797298968.3398945,
-   "source": "GamesRadar",
-   "title": "Lady Gaga's Witcher 4 character is \"extremely smart\" and \"strategic\" but devours \"people like pizza\"",
-   "game": "The Witcher 4",
-   "event": "lady gaga witcher 4 character details revealed",
-   "msg": 1721
-  },
-  {
-   "id": "fc601b976b3f",
-   "ts": 1797298969.9597719,
-   "source": "Gematsu",
-   "title": "SNES – Nintendo Classics adds Dragon View, Mr. Nutz, and Umihara Kawase",
-   "game": "",
-   "event": "snes nintendo classics adds three new games",
-   "msg": 1722
-  },
-  {
-   "id": "584653e4547d",
-   "ts": 1797304984.3295672,
-   "source": "IGN",
-   "title": "Call of Duty: Modern Warfare 4 Almost Didn't Include Shipment",
-   "game": "Call of Duty: Modern Warfare 4",
-   "event": "modern warfare 4 shipment map inclusion detail",
-   "msg": 1723
-  },
   {
    "id": "034619525d03",
    "ts": 1797311405.6246545,
@@ -5611,19 +5449,18 @@
    "game": "Grand Theft Auto VI",
    "event": "doctors urge rockstar to change gta 6 hospital mechanics",
    "msg": 2220
+  },
+  {
+   "id": "cc74ba5b5707",
+   "ts": 1798516840.6894484,
+   "source": "IGN",
+   "title": "Actor Sues Rockstar Games, Alleges Dev Used His Likeness for GTA 6 Character Boobie",
+   "game": "Grand Theft Auto VI",
+   "event": "actor sues rockstar over gta 6 character likeness",
+   "msg": 2221
   }
  ],
  "pending": {
-  "fdd30b1802d3": {
-   "url": "https://www.eurogamer.net/the-witcher-4-iorveth-returns-cd-projekt-red",
-   "source": "Eurogamer",
-   "title": "After being snubbed in The Witcher 3, CD Projekt Red is doing Iorveth justice and making him a key character in The Witcher 4",
-   "summary": "Aside from Lady Gaga's reveal as Orellia , arguably the biggest The Witcher 4 news from The Game Awards 2026 was the return of Iorveth (Iorweth), the Elven rebel who played a major role in The Witcher 2: Assassins of Kings . Read more",
-   "content": "",
-   "image": "https://assetsio.gnwcdn.com/Iorveth-witcher-4.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "ts": 1797512058.6374028,
-   "msg": 1875
-  },
   "b8217570a4f2": {
    "url": "https://www.gematsu.com/2026/12/muramasa-revenant-blades-the-tale-of-bakaneko-the-white-snake-gameplay",
    "source": "Gematsu",
@@ -8613,7 +8450,17 @@
    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/vs-youtube-1gta6-mission20-dischargetimeps5pro4k-youtube-3-26-1.jpg",
    "ts": 1798493638.817646,
    "msg": 2220
+  },
+  "cc74ba5b5707": {
+   "url": "https://www.ign.com/articles/actor-sues-rockstar-games-alleges-dev-used-his-likeness-for-gta-6-character-boobie",
+   "source": "IGN",
+   "title": "Actor Sues Rockstar Games, Alleges Dev Used His Likeness for GTA 6 Character Boobie",
+   "summary": "Actor George Anthony Richardson has sued Rockstar Games, alleging the developer used his likeness in GTA 6 for Boobie.",
+   "content": "Actor George Anthony Richardson has sued Rockstar Games, alleging the developer used his likeness in GTA 6 for Boobie. Richardson launched the lawsuit in New York last week, according to TMZ . The basis for the suit hinges on the allegation that Rockstar violated a deal with him by using his likeness to create one of GTA 6's most recognizable characters. Warning! Light spoilers for GTA 6 Chapter 3 follow. The character in question is Boobie Ike, a character described by the developers as a \"Vice City legend.\" Players are properly introduced to him in Chapter 3, where he is introduced as the owner of the Jack of Hearts strip club, but there's a good chance you've seen his face long before now. An important name during his section of the story, he can also be seen featured as one of the few faces gracing GTA 6's box art. You can find him on the middle right side of the art. Actor Mike Forbs is credited for playing Boobie in the final build that released to the public back in November, but fans know all too well that Rockstar spent a long, long time developing its big-budget return to Vice City. Richardson said he began working with the team in June 2022, working on things like motion capture, voice work, and other performances. In his lawsuit, he claimed that, while he was paid for his work, Rockstar took things one step further without his permission. He alleged the studio used \"identifiable facial, physical, and performance characteristics\" that were not included in the original negotiated terms. Richardson also said that he was told by a casting director that Rockstar had not based Boobie's look on his likeness and that his credit would not be updated in GTA 6. He is specifically suing the studio and related parties for breach of contract, unjust enrichment, and more. GTA 6 launched last month and has somehow found itself in a conversation that already feels eerily familiar. Actress Lindsay Lohan reportedly expressed interest in suing Rockstar for allegedly using her likeness in GTA 5 back in 2013 before committing to legal action in 2014 . A series of events later, that lawsuit was finally dismissed in 2016 . Now, with GTA 6, Richardson aims to take Rockstar back to court for similar reasons. For now, Rockstar has not publicly commented on the matter. For more, you can read about some of the toxicity Forbs has dealt with in the aftermath of the game's gargantuan launch . You can also read about the actor who thinks games are a waste of time , and you can check out the letter emergency physicians sent to Rockstar earlier this month. We’ve got the Official Grand Theft Auto 6 guide here on IGN, complete with comprehensive walkthroughs for every chapter and mission. No matter where you are in the story, you’ll want to check our guides to Chapter 1 Missables , Chapter 2 Missables , Chapter 3 Missables , and Chapter 4 Missables before moving on. Our guides and interactive map can also help you track down Standout Vehicles and Unique Weapon Variants , plus animals for Fishing and Hunting , collectibles like Discovered Styles , 1010 Murals , WAiNK Locations , and much more. Photo by Monica Schipper/Getty Images.",
+   "image": "https://assets-prd.ignimgs.com/2026/12/28/boobie-1798502014225.png",
+   "ts": 1798516840.6894555,
+   "msg": 2221
   }
  },
- "updated_at": "2026-12-28T21:37:55Z"
+ "updated_at": "2026-12-29T04:04:37Z"
 }
