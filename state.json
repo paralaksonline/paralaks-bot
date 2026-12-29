@@ -1,38 +1,6 @@
 {
  "telegram_offset": 990434177,
  "seen": {
-  "034619525d03": 1797311405.2405126,
-  "45d2c63bb4be": 1797311406.8247662,
-  "25f5360f6db0": 1797330432.1264446,
-  "189f90a89dc1": 1797330432.1264446,
-  "985d18d4bedb": 1797330549.9610531,
-  "dfc93d112f8b": 1797330551.5260618,
-  "d95b13468935": 1797336050.5265505,
-  "6657ff7016b7": 1797336050.5265505,
-  "599e1b80bfb0": 1797336050.5265505,
-  "fcaaca53593e": 1797336050.5265505,
-  "853292e47466": 1797336050.5265505,
-  "67b37262ec96": 1797336050.5265505,
-  "01f4bce612c5": 1797336050.5265505,
-  "c2140abb6f13": 1797336050.5265505,
-  "db82dca1fa5a": 1797336050.5265505,
-  "8697d4c89592": 1797336050.5265505,
-  "2ea170b429a0": 1797336101.6970706,
-  "0a96d234abed": 1797336103.4270182,
-  "2bba2d861368": 1797336105.0844579,
-  "d8396cef2d95": 1797336105.0845563,
-  "b1e34a90adca": 1797336105.0845652,
-  "92c4b1c55a68": 1797336106.7711825,
-  "89bc1b2b18a3": 1797336110.3988898,
-  "b83a21d65a46": 1797336112.2231016,
-  "ad54c03f7896": 1797336132.724999,
-  "6fe8365b3cf8": 1797336132.725031,
-  "1176de7836fe": 1797336134.3905616,
-  "359749e702a8": 1797336136.0605943,
-  "564f8d388a0d": 1797336136.0606577,
-  "112f794bb462": 1797336136.060665,
-  "5f665b1d8604": 1797336137.7039268,
-  "cab6547ac149": 1797336139.6348765,
   "fc0a7ce9d250": 1797342129.1456964,
   "f96ebf475cb6": 1797342129.1456964,
   "b19ddf0ad806": 1797342129.1456964,
@@ -1523,126 +1491,22 @@
   "17945713261a": 1798516704.014215,
   "d4812a25246b": 1798516840.1244931,
   "aaf66dbce018": 1798516840.1245275,
-  "cc74ba5b5707": 1798516840.1245337
+  "cc74ba5b5707": 1798516840.1245337,
+  "d91479a29853": 1798545841.3676448,
+  "cb9e9bb4dd44": 1798545854.886524,
+  "180c8624ccd3": 1798545854.886561,
+  "38b8b0b2f959": 1798545856.7035055,
+  "9784726b0169": 1798545856.7035966,
+  "08fcc11a94ab": 1798545856.703604,
+  "db6858d593ae": 1798545856.7036104,
+  "be200d44eb11": 1798545856.703615,
+  "53707bd1a85d": 1798545856.7036214,
+  "777b7f0ea4af": 1798545870.769401,
+  "4edbde757ec4": 1798545872.4740913,
+  "db8258b0e6dd": 1798545872.474182,
+  "7441be8cdc7a": 1798545872.4741895
  },
  "sent": [
-  {
-   "id": "034619525d03",
-   "ts": 1797311405.6246545,
-   "source": "Gematsu",
-   "title": "Danganronpa 2×2 details Free Time Events, Island Mode",
-   "game": "Danganronpa 2×2",
-   "event": "danganronpa 2x2 island mode details revealed",
-   "msg": 1724
-  },
-  {
-   "id": "45d2c63bb4be",
-   "ts": 1797311407.1922858,
-   "source": "Gematsu",
-   "title": "Medabots Classics Plus for PC now available in Japan",
-   "game": "Medabots Classics Plus",
-   "event": "medabots classics plus released on pc in japan",
-   "msg": 1725
-  },
-  {
-   "id": "985d18d4bedb",
-   "ts": 1797330550.3259382,
-   "source": "Eurogamer",
-   "title": "Geralt may be back in The Witcher 4, but that doesn't mean you're going to be able to play as him",
-   "game": "The Witcher 4",
-   "event": "witcher 4 geralt return not playable",
-   "msg": 1726
-  },
-  {
-   "id": "2ea170b429a0",
-   "ts": 1797336102.2268867,
-   "source": "VGC",
-   "title": "As Power Rangers: Battle for the Grid prepares to be delisted, its studio is closing down",
-   "game": "Power Rangers: Battle for the Grid",
-   "event": "nway studio closing down",
-   "msg": 1734
-  },
-  {
-   "id": "0a96d234abed",
-   "ts": 1797336103.8843453,
-   "source": "Gematsu",
-   "title": "Nippon Ichi Software UNTITLED// Lite set for December 17",
-   "game": "",
-   "event": "nippon ichi software untitled lite broadcast set",
-   "msg": 1735
-  },
-  {
-   "id": "b1e34a90adca",
-   "ts": 1797336105.571074,
-   "source": "Eurogamer",
-   "title": "Final Fantasy 7 Revelation specs reveal the game needs \"250GB or more\" SSD space, 40GB more than even GTA 6",
-   "game": "Final Fantasy VII Revelation",
-   "event": "final fantasy 7 revelation system specs 250gb ssd",
-   "msg": 1736
-  },
-  {
-   "id": "92c4b1c55a68",
-   "ts": 1797336109.198756,
-   "source": "PC Gamer",
-   "title": "Palworld 1.1 brings better base management and lets you recruit every Tower Boss as a companion: 'We've focused on adding things you've been asking us for'",
-   "game": "Palworld",
-   "event": "palworld update 1 1 released base management",
-   "msg": 1737
-  },
-  {
-   "id": "89bc1b2b18a3",
-   "ts": 1797336111.0229948,
-   "source": "Insider Gaming",
-   "title": "“xmpl is the GOAT” – Twisted Minds on their PUBG Global Championship 2026 Victory",
-   "game": "PUBG: Battlegrounds",
-   "event": "twisted minds wins pubg global championship 2026",
-   "msg": 1738
-  },
-  {
-   "id": "6fe8365b3cf8",
-   "ts": 1797336133.1904464,
-   "source": "Eurogamer",
-   "title": "Star Wars: Knights of The Old Republic Remake does not use AI, \"only humans,\" says developer",
-   "game": "Star Wars: Knights of the Old Republic Remake",
-   "event": "kotor remake developer avoids generative ai",
-   "msg": 1739
-  },
-  {
-   "id": "1176de7836fe",
-   "ts": 1797336134.8604898,
-   "source": "PC Gamer",
-   "title": "After a chain of bug-ridden patches, WoW'll be slowing down its breakneck pace: 'quantity and frequency of updates don't mean much if quality suffers'",
-   "game": "World of Warcraft",
-   "event": "world of warcraft delays patches for quality",
-   "msg": 1740
-  },
-  {
-   "id": "112f794bb462",
-   "ts": 1797336136.5038106,
-   "source": "GamesRadar",
-   "title": "Xbox app opens in under 2 seconds on PC and uses 70% less memory, leaving Epic and Steam in dust",
-   "game": "",
-   "event": "pc xbox app rewritten in rust performs faster",
-   "msg": 1741
-  },
-  {
-   "id": "5f665b1d8604",
-   "ts": 1797336138.434756,
-   "source": "GamesRadar",
-   "title": "Like BG3 revived RPGs, Heroes of Might & Magic: Olden Era dev says \"the cycle begins anew\" with TBS",
-   "game": "Heroes of Might & Magic: Olden Era",
-   "event": "heroes of might and magic olden era dev interview",
-   "msg": 1742
-  },
-  {
-   "id": "cab6547ac149",
-   "ts": 1797336140.1051843,
-   "source": "Polygon",
-   "title": "The Game Awards’ Biggest Reveal Makes Its Original Trilogy Under $10",
-   "game": "Phoenix Wright: Ace Attorney Trilogy",
-   "event": "ace attorney trilogy discounted following new game announcement",
-   "msg": 1743
-  },
   {
    "id": "2d73a8572152",
    "ts": 1797342139.9478712,
@@ -5458,29 +5322,27 @@
    "game": "Grand Theft Auto VI",
    "event": "actor sues rockstar over gta 6 character likeness",
    "msg": 2221
+  },
+  {
+   "id": "180c8624ccd3",
+   "ts": 1798545855.5033612,
+   "source": "Insider Gaming",
+   "title": "What Were The Most-Watched Esports Tournaments in 2026?",
+   "game": "",
+   "event": "most watched esports tournaments 2026 esports charts",
+   "msg": 2222
+  },
+  {
+   "id": "777b7f0ea4af",
+   "ts": 1798545871.2739718,
+   "source": "Polygon",
+   "title": "Resident Evil Requiem Producer Wants to Tell the Stories of More Characters From the Franchise",
+   "game": "Resident Evil Requiem",
+   "event": "resident evil requiem producer wants more character stories",
+   "msg": 2223
   }
  ],
  "pending": {
-  "b8217570a4f2": {
-   "url": "https://www.gematsu.com/2026/12/muramasa-revenant-blades-the-tale-of-bakaneko-the-white-snake-gameplay",
-   "source": "Gematsu",
-   "title": "Muramasa: Revenant Blades ‘The Tale of Bakaneko / the White Snake’ gameplay",
-   "summary": "Publisher Marvelous and developer Vanillaware have released a new gameplay video of side-scrolling action RPG …",
-   "content": "Publisher Marvelous and developer Vanillaware have released a new gameplay video of side-scrolling action RPG … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Muramasa-Bakaneko-White-Snake-Play_12-17-26.jpg",
-   "ts": 1797515346.7568748,
-   "msg": 1883
-  },
-  "9f3a58425c6c": {
-   "url": "https://www.gematsu.com/2026/12/fate-extra-record-characters-trailer-tohsaka-faction",
-   "source": "Gematsu",
-   "title": "Fate/EXTRA Record characters trailer – Tohsaka Faction",
-   "summary": "Publisher Aniplex and developers Meteorise and TYPE-MOON have released a new trailer for Fate/EXTRA Record, …",
-   "content": "Publisher Aniplex and developers Meteorise and TYPE-MOON have released a new trailer for Fate/EXTRA Record… Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Fate-EXTRA-PV_12-17-26.jpg",
-   "ts": 1797515348.319768,
-   "msg": 1884
-  },
   "0fc7643ac0cf": {
    "url": "https://www.gematsu.com/2026/12/storybook-series-the-liar-princess-the-cruel-king-announced-for-ps5-switch-2-and-switch",
    "source": "Gematsu",
@@ -8460,7 +8322,27 @@
    "image": "https://assets-prd.ignimgs.com/2026/12/28/boobie-1798502014225.png",
    "ts": 1798516840.6894555,
    "msg": 2221
+  },
+  "180c8624ccd3": {
+   "url": "https://insider-gaming.com/most-watched-esports-tournaments-2026/",
+   "source": "Insider Gaming",
+   "title": "What Were The Most-Watched Esports Tournaments in 2026?",
+   "summary": "Esports Charts has revealed the most-watched esports tournaments in 2026, with MLBB, League of Legends, and Counter-Strike 2 leading the way The post What Were The Most-Watched Esports Tournaments in 2026? appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1798545855.5033681,
+   "msg": 2222
+  },
+  "777b7f0ea4af": {
+   "url": "https://www.polygon.com/resident-evil-requiem-producer-new-characters/",
+   "source": "Polygon",
+   "title": "Resident Evil Requiem Producer Wants to Tell the Stories of More Characters From the Franchise",
+   "summary": "Producer Masato Kumazawa envisions a future where the stories of new characters bring out the appeal of Resident Evil.",
+   "content": "Capcom’s most enduring franchises have always done a good job of establishing lore, going back to the old Mega Man games and Street Fighter 2 . The characters and places the developers create linger in our minds long after the credits roll, and we look forward to the next time we get to interact with them. But a few superstar characters always feature most prominently, which means players may have to wait a long while before seeing some of their favorite protagonists and side characters reappear.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/03/nvidia-dlss-5-reveal-_-resident-evil-requiem-0-14-screenshot.jpeg",
+   "ts": 1798545871.2739763,
+   "msg": 2223
   }
  },
- "updated_at": "2026-12-29T04:04:37Z"
+ "updated_at": "2026-12-29T12:08:27Z"
 }
