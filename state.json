@@ -1,78 +1,6 @@
 {
  "telegram_offset": 990434177,
  "seen": {
-  "8816329efb9f": 1797410314.2968054,
-  "c740344f99df": 1797410314.2968054,
-  "26c891454c22": 1797410314.2968054,
-  "8ccfb4953d06": 1797413435.6350062,
-  "d2928a288034": 1797413440.0911303,
-  "0ec372709844": 1797416770.618763,
-  "e27102a8ac1e": 1797417104.5055878,
-  "a3c961388254": 1797417106.2151196,
-  "8b316657fab1": 1797417106.2151866,
-  "f96926397766": 1797419758.7327015,
-  "c8e55a364754": 1797419758.7327015,
-  "6a87fd96195c": 1797419758.7327015,
-  "6ac9cc406b97": 1797419767.073512,
-  "7c0b2477ffe6": 1797419767.0735493,
-  "b502d1d06633": 1797419772.4816546,
-  "da2a6230a10e": 1797419772.4817228,
-  "5b62c2d73c94": 1797422310.8972418,
-  "85489d5ba90d": 1797422310.8972418,
-  "8d5470a0c1d8": 1797422439.9743342,
-  "24fb2b3e13b3": 1797422439.9743638,
-  "19a9acc75e16": 1797422439.97437,
-  "6e866ef2c4f9": 1797422441.7430062,
-  "9efaff576c4a": 1797422441.743074,
-  "0897c802bb10": 1797422441.7430844,
-  "a4ebd45dbfab": 1797422443.5721807,
-  "105664140eb7": 1797422445.3292265,
-  "5e17acbc1d76": 1797425081.9237576,
-  "9814473c4193": 1797425130.5855415,
-  "aeaea890df26": 1797425130.5855753,
-  "eb9a4898d4bb": 1797425130.5855815,
-  "e11130c53ce2": 1797425132.2195241,
-  "cb2cf70fcf54": 1797425132.219608,
-  "40f252b69797": 1797425132.2196152,
-  "519c9e5c6f03": 1797425132.219623,
-  "cd7819a7d4ce": 1797425133.8450966,
-  "4fcba0184e0e": 1797425156.622021,
-  "aeecf503afc8": 1797425156.622058,
-  "b945ff00c46c": 1797425158.3338811,
-  "c6492a061f52": 1797425159.958926,
-  "24238b240ef5": 1797428397.216799,
-  "5c4c1f418c9a": 1797428397.216799,
-  "77419be7e096": 1797428416.7774818,
-  "a0b08ac5abd3": 1797428416.7775183,
-  "8b07870028db": 1797428416.777526,
-  "47beb88d60f2": 1797428418.4773977,
-  "017578746e68": 1797428420.0870657,
-  "e7783674c232": 1797428421.7128496,
-  "269a05a89661": 1797428421.712929,
-  "ffbcd3d09875": 1797428421.7129476,
-  "c792fa61614a": 1797428540.204242,
-  "ab1b67312bcb": 1797428540.2042718,
-  "d3262c2e5ff5": 1797428542.054379,
-  "50c97b71dcae": 1797431343.1272423,
-  "c278091c7209": 1797431492.2188022,
-  "af48edb342f9": 1797431492.218835,
-  "3d3a7f8eb200": 1797431492.2188418,
-  "ccde643ac027": 1797431493.9289362,
-  "5d8b0c53792d": 1797431495.6016915,
-  "453ed59cc753": 1797431497.4290931,
-  "867c95f108d4": 1797431499.1322956,
-  "98393b87ec27": 1797431499.1324172,
-  "5bf4aa4a67ed": 1797431581.7876031,
-  "3c7ddebbc8e2": 1797434145.4136598,
-  "4643f42b941e": 1797434145.4136598,
-  "b9fd33d58b55": 1797434170.5745473,
-  "98855b60ca28": 1797434172.1065564,
-  "dd40376fc217": 1797434172.1066406,
-  "ff4f1cfb08f5": 1797434172.1066482,
-  "7e440d3550dc": 1797434184.0658321,
-  "4b773859b53b": 1797434184.065909,
-  "ec0efb121e08": 1797434184.065926,
-  "43baf204a4b0": 1797434184.0659323,
   "36c09b38041d": 1797436529.6253178,
   "da0c49433ea4": 1797436529.6253474,
   "14c5fd078f28": 1797436531.388239,
@@ -1403,243 +1331,31 @@
   "177b7d5a5d69": 1798592809.396876,
   "cba016d78057": 1798592811.166197,
   "cb98e085058c": 1798617038.0318828,
-  "7a92f9a3950a": 1798617275.804507
+  "7a92f9a3950a": 1798617275.804507,
+  "26999ed93457": 1798645410.334822,
+  "d7e3c520d9ef": 1798645410.334822,
+  "8c95856faec8": 1798645410.334822,
+  "c0a40a66b324": 1798645410.334822,
+  "260a314c45f0": 1798645410.334822,
+  "8133299cacdb": 1798645410.334822,
+  "cacdea21dc70": 1798645564.1772149,
+  "c5451adb591f": 1798645565.861263,
+  "ce61b4537155": 1798645567.4843905,
+  "77a1fdb6d50c": 1798645569.3092985,
+  "fe1eabf3ef12": 1798645569.309381,
+  "86c47ef91078": 1798645569.309394,
+  "c7da7f7de8f1": 1798645569.3094034,
+  "67c72dda32be": 1798645569.3094108,
+  "fcd2f1a47a3b": 1798645623.8586502,
+  "6e59b4fd24a3": 1798645623.858684,
+  "a541744540ee": 1798645625.506555,
+  "6e6a689d7ef3": 1798645625.5066245,
+  "713d317d4854": 1798645627.108217,
+  "3b535ed85ff1": 1798645628.7087345,
+  "425a99a2c659": 1798645628.7088494,
+  "3a19dcc00233": 1798645628.7088592
  },
  "sent": [
-  {
-   "id": "d2928a288034",
-   "ts": 1797413440.6201258,
-   "source": "Eurogamer",
-   "title": "Armored Core 6 Fires of Rubicon quadruples its player numbers on Steam following the reveal of Prisoner's Vigil",
-   "game": "Armored Core VI: Fires of Rubicon",
-   "event": "armored core 6 player count surges after prisoners vigil reveal",
-   "msg": 1805
-  },
-  {
-   "id": "e27102a8ac1e",
-   "ts": 1797417105.0150247,
-   "source": "Eurogamer",
-   "title": "Fire Emblem: Fortunes Weave's second Expansion Pass update is live now, and lets you \"enlist the aid of powerful gods\", but there's a catch",
-   "game": "Fire Emblem: Fortune's Weave",
-   "event": "fire emblem fortunes weave expansion pass wave 2 update",
-   "msg": 1806
-  },
-  {
-   "id": "8b316657fab1",
-   "ts": 1797417106.614607,
-   "source": "VGC",
-   "title": "Saros actor Rahul Kohli says discrimination makes him not want to star in any more games: ‘I don’t like the community’",
-   "game": "Saros",
-   "event": "saros actor rahul kohli criticizes gaming community discrimination",
-   "msg": 1807
-  },
-  {
-   "id": "7c0b2477ffe6",
-   "ts": 1797419771.281556,
-   "source": "Insider Gaming",
-   "title": "Gray Zone Warfare Gets First-Ever Festive Update in Operation Jingle Shells",
-   "game": "Gray Zone Warfare",
-   "event": "gray zone warfare festive update operation jingle shells",
-   "msg": 1808
-  },
-  {
-   "id": "19a9acc75e16",
-   "ts": 1797422440.5428867,
-   "source": "Eurogamer",
-   "title": "Until Dawn 2 isn't going to run at 60fps even on PS5 Pro, though it should at least look better",
-   "game": "Until Dawn 2",
-   "event": "until dawn 2 30fps ps5 pro",
-   "msg": 1809
-  },
-  {
-   "id": "0897c802bb10",
-   "ts": 1797422442.3720555,
-   "source": "Eurogamer",
-   "title": "Witcher 4 devs don't just cast celebrities for the sake of it: CDPR starts with the writing then attaches talent to \"elevate it even more\"",
-   "game": "The Witcher 4",
-   "event": "the witcher 4 celebrity casting process",
-   "msg": 1810
-  },
-  {
-   "id": "a4ebd45dbfab",
-   "ts": 1797422444.129141,
-   "source": "Eurogamer",
-   "title": "Between the recording-breaking launch of GTA 6 and a renewed love for single-player, CD Projekt Red feels confident in The Witcher 4",
-   "game": "The Witcher 4",
-   "event": "cd projekt red confident in the witcher 4",
-   "msg": 1811
-  },
-  {
-   "id": "eb9a4898d4bb",
-   "ts": 1797425131.0194254,
-   "source": "Gematsu",
-   "title": "Muramasa: Revenant Blades ‘The Tale of Kisuke’ gameplay",
-   "game": "Muramasa: Revenant Blades",
-   "event": "muramasa revenant blades kisuke gameplay trailer",
-   "msg": 1812
-  },
-  {
-   "id": "519c9e5c6f03",
-   "ts": 1797425132.6449559,
-   "source": "IGN",
-   "title": "Rockstar Releases GTA 6's NSFW Real Dimez Song With a Fun Easter Egg That Makes One Version of the Lyrics Official Canon",
-   "game": "Grand Theft Auto VI",
-   "event": "rockstar releases gta 6 real dimez song officially",
-   "msg": 1813
-  },
-  {
-   "id": "cd7819a7d4ce",
-   "ts": 1797425134.2817268,
-   "source": "Polygon",
-   "title": "All DC Comics Characters Officially Confirmed in Injustice 3 (So Far)",
-   "game": "Injustice 3",
-   "event": "injustice 3 confirmed dc characters list",
-   "msg": 1814
-  },
-  {
-   "id": "aeecf503afc8",
-   "ts": 1797425157.1337802,
-   "source": "PC Gamer",
-   "title": "World of Warcraft: Forever will continue to nerf its 'prohibitively expensive' raids, as pricey consumables could also see further adjustments",
-   "game": "World of Warcraft",
-   "event": "world of warcraft forever raid nerfs announced",
-   "msg": 1815
-  },
-  {
-   "id": "b945ff00c46c",
-   "ts": 1797425158.7587914,
-   "source": "Polygon",
-   "title": "The Witcher 4 Director Officially Confirms the Game Will Address Ciri's Big Controversy",
-   "game": "The Witcher 4",
-   "event": "the witcher 4 director addresses ciri trial of grasses controversy",
-   "msg": 1816
-  },
-  {
-   "id": "c6492a061f52",
-   "ts": 1797425160.3848944,
-   "source": "GamesRadar",
-   "title": "Mass Effect veterans promise not to forget the feedback as new RPG Exodus hits 1 million wishlists",
-   "game": "Exodus",
-   "event": "exodus hits one million wishlists",
-   "msg": 1817
-  },
-  {
-   "id": "8b07870028db",
-   "ts": 1797428417.277267,
-   "source": "IGN",
-   "title": "BioWare Co-Founder Says the Canadian Government's Interest in Saving the Studio Has Died Down",
-   "game": "",
-   "event": "bioware co founder canadian government support",
-   "msg": 1823
-  },
-  {
-   "id": "47beb88d60f2",
-   "ts": 1797428418.886927,
-   "source": "GamesRadar",
-   "title": "Witcher 4 devs couldn't wait to bring \"red flag\" Iorveth back, but \"needed a bigger stage\" first",
-   "game": "The Witcher 4",
-   "event": "witcher 4 iorveth return details",
-   "msg": 1824
-  },
-  {
-   "id": "017578746e68",
-   "ts": 1797428420.5127392,
-   "source": "Eurogamer",
-   "title": "Grand Theft Auto 6 is no mockery of \"weird Florida\" - it's a loving homage",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 florida homage gameplay impressions",
-   "msg": 1825
-  },
-  {
-   "id": "ffbcd3d09875",
-   "ts": 1797428422.1526334,
-   "source": "VGC",
-   "title": "Nintendo is reportedly toughening its Switch eShop guidelines to prevent ‘slop’ and clone games",
-   "game": "",
-   "event": "nintendo eshop guidelines updated against clone games",
-   "msg": 1826
-  },
-  {
-   "id": "ab1b67312bcb",
-   "ts": 1797428540.8542562,
-   "source": "Insider Gaming",
-   "title": "Electronic Arts To Be Folded Into ‘Savvy Entertainment’ Brand Backed by Saudi PIF",
-   "game": "",
-   "event": "ea folded into savvy entertainment brand",
-   "msg": 1827
-  },
-  {
-   "id": "d3262c2e5ff5",
-   "ts": 1797428542.5595324,
-   "source": "Gematsu",
-   "title": "Palworld: Palfarm reveals new details in developer interview",
-   "game": "Palworld: Palfarm",
-   "event": "palworld palfarm new details revealed interview",
-   "msg": 1828
-  },
-  {
-   "id": "3d3a7f8eb200",
-   "ts": 1797431492.7288132,
-   "source": "PC Gamer",
-   "title": "Vampire Survivors has announced what its final update will be because 'we're stupid enough to announce something like this'",
-   "game": "Vampire Survivors",
-   "event": "vampire survivors announces final update",
-   "msg": 1834
-  },
-  {
-   "id": "ccde643ac027",
-   "ts": 1797431494.4015782,
-   "source": "Polygon",
-   "title": "Palworld’s Side By Side Update Officially Arrives With Big Changes",
-   "game": "Palworld",
-   "event": "palworld side by side update released",
-   "msg": 1835
-  },
-  {
-   "id": "5d8b0c53792d",
-   "ts": 1797431496.2289822,
-   "source": "Gematsu",
-   "title": "DokeV launches in 2028 for PS5, Xbox Series, and PC; gameplay trailer",
-   "game": "DokeV",
-   "event": "dokev launches 2028 gameplay trailer",
-   "msg": 1836
-  },
-  {
-   "id": "453ed59cc753",
-   "ts": 1797431497.932157,
-   "source": "PC Gamer",
-   "title": "Path of Exile 2 dev details post launch fixes as players complain that its endgame is too hard: 'There were quite a few things in the endgame that didn't get enough balance attention before launch'",
-   "game": "Path of Exile 2",
-   "event": "path of exile 2 endgame balance fixes",
-   "msg": 1837
-  },
-  {
-   "id": "5bf4aa4a67ed",
-   "ts": 1797431582.4959693,
-   "source": "Insider Gaming",
-   "title": "Team Liquid Confirms Valorant 2027 Roster",
-   "game": "Valorant",
-   "event": "team liquid confirms valorant 2027 roster",
-   "msg": 1838
-  },
-  {
-   "id": "b9fd33d58b55",
-   "ts": 1797434170.9064214,
-   "source": "GamesRadar",
-   "title": "24 years since changing PS2 history, \"enhanced\" Ratchet and Clank lands on PS5 and PS4 with extra features and more",
-   "game": "Ratchet & Clank",
-   "event": "ratchet and clank enhanced release ps4 ps5",
-   "msg": 1839
-  },
-  {
-   "id": "ff4f1cfb08f5",
-   "ts": 1797434182.8657131,
-   "source": "Insider Gaming",
-   "title": "Star Wars: Knights of the Old Republic Was Almost Pulled From The Game Awards Unless They Paid",
-   "game": "Star Wars: Knights of the Old Republic",
-   "event": "kotor remake almost pulled from game awards",
-   "msg": 1840
-  },
   {
    "id": "da0c49433ea4",
    "ts": 1797436530.1881208,
@@ -4780,79 +4496,72 @@
    "game": "007: First Light",
    "event": "007 first light actor patrick gibson interview",
    "msg": 2233
+  },
+  {
+   "id": "cacdea21dc70",
+   "ts": 1798645564.6611307,
+   "source": "IGN",
+   "title": "GTA 6 Fans Believe Rockstar Quietly Made It Harder to Maintain Relationship Level in a Recent Patch",
+   "game": "Grand Theft Auto VI",
+   "event": "gta 6 relationship level nerf discovered",
+   "msg": 2234
+  },
+  {
+   "id": "c5451adb591f",
+   "ts": 1798645566.2842624,
+   "source": "IGN",
+   "title": "Metro Author Hits Back as Russia Designates Developer 4A Games an 'Undesirable' Organization",
+   "game": "",
+   "event": "russia declares 4a games undesirable organization",
+   "msg": 2235
+  },
+  {
+   "id": "ce61b4537155",
+   "ts": 1798645568.1091752,
+   "source": "Insider Gaming",
+   "title": "STALKER 2’s Second DLC Teased With 2027 Window",
+   "game": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
+   "event": "stalker 2 second dlc teased for 2027",
+   "msg": 2236
+  },
+  {
+   "id": "6e59b4fd24a3",
+   "ts": 1798645624.3064263,
+   "source": "Gematsu",
+   "title": "Zenless Zone Zero version 3.5 update ‘In Our Times’ launches January 13, 2027",
+   "game": "Zenless Zone Zero",
+   "event": "zenless zone zero version 3.5 update launch date",
+   "msg": 2237
+  },
+  {
+   "id": "6e6a689d7ef3",
+   "ts": 1798645625.9080749,
+   "source": "Eurogamer",
+   "title": "Valve's Best of 2026 list confirms Steam's most played games of 2026 were mostly old ones",
+   "game": "Steam",
+   "event": "valve best of 2026 steam most played games list",
+   "msg": 2238
+  },
+  {
+   "id": "713d317d4854",
+   "ts": 1798645627.5086064,
+   "source": "Polygon",
+   "title": "Control Resonant Director Hints Remedy Isn’t Done With Alan Wake",
+   "game": "Alan Wake",
+   "event": "control resonant director hints at alan wake 3",
+   "msg": 2239
+  },
+  {
+   "id": "3a19dcc00233",
+   "ts": 1798645629.220661,
+   "source": "GamesRadar",
+   "title": "Devs hope GTA 6 gives other games the confidence to be weird",
+   "game": "GTA 6",
+   "event": "devs hope gta 6 gives other games confidence",
+   "msg": 2240
   }
  ],
  "pending": {
-  "f2257cb86cbb": {
-   "url": "https://www.gematsu.com/2026/12/stranger-than-heaven-prologue-demo-now-available-for-ps5-xbox-series",
-   "source": "Gematsu",
-   "title": "STRANGER THAN HEAVEN ‘Prologue Demo’ now available for PS5, Xbox Series",
-   "summary": "A “Prologue Demo” for 50-year action adventure saga STRANGER THAN HEAVEN is now available for …",
-   "content": "A “Prologue Demo” for 50-year action adventure saga STRANGER THAN HEAVEN is now available for … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/STRANGER-HEAVEN-Demo_12-17-26.jpg",
-   "ts": 1797518080.377271,
-   "msg": 1895
-  },
-  "5230e019e403": {
-   "url": "https://www.polygon.com/marathon-free-edition-release-2027-bungie/",
-   "source": "Polygon",
-   "title": "Bungie’s Marathon Officially Gets a Free Edition in 2027",
-   "summary": "PlayStation extraction shooter Marathon is getting a free edition in 2027 to celebrate the game’s first anniversary",
-   "content": "Marathon has been undergoing some major changes since its release earlier this year, most recently with the Symbiosis update . The update added new PvE elements to Bungie's extraction shooter and sparked renewed interest in the game. An Open Play Week during the update's launch further boosted interest, letting players try Marathon for free for a limited time. Bungie now plans to extend that opportunity with a free edition of the game coming in 2027.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/symbiosis_sunken_reservoir.jpg",
-   "ts": 1797520931.4491336,
-   "msg": 1896
-  },
-  "3deac4f33188": {
-   "url": "https://www.ign.com/articles/stage-fright-from-the-overcooked-team-is-my-new-favorite-2-player-mandatory-co-op-game-ign-preview",
-   "source": "IGN",
-   "title": "Stage Fright, From the Overcooked Team, Is My New Favorite 2-Player-Mandatory Co-op Game | IGN Preview",
-   "summary": "For the past year or so, my teenage daughter and I have been on a co-op kick together. We’ve run through all three of Hazelight’s co-op games, and we’re currently working our way through Reanimal. And now that I’ve had the privilege of playing a delightful hour of Stage Fright, the new two-players-required co-op puzzle/adventure from Ghost Town Games, the makers of Overcooked, I know exactly what my daughter and I will be playing next.",
-   "content": "Key Preview Takeaways: Puzzles are a bit more in-depth than what's found in Hazelight's two-player-mandatory co-op games. The visual style is charming, like a mix between Wallace & Gromit and The Peanuts. It's only launching on Switch and PC to start with. Hopefully Xbox and PlayStation will be along soon after. For the past year or so, my teenage daughter and I have been on a co-op kick together. We’ve run through all three of Hazelight’s co-op games, and we’re currently working our way through Reanimal. And now that I’ve had the privilege of playing a delightful hour of Stage Fright, the new two-players-required co-op puzzle/adventure from Ghost Town Games, the makers of Overcooked, I know exactly what my daughter and I will be playing next. Stage Fright is a coming-of-age story about two childhood friends who are now teenagers that have just spent their first school year apart after they went to different colleges. When they reconvene in the summer, Drew (the posh one) brings a new friend, Charlie, along for their adventures with Blake. All is well…momentarily, anyway. Until Charlie ends up locked in a different dimension, leaving old friends Drew and Blake to rescue him. That other-dimensionality factors heavily into gameplay, as you’ll find doors that take you between our dimension and the spirit realm. You’ll play in split-screen nearly all the time, even if you’re both in the same dimension, as you’ll frequently need to split up to tackle Stage Fright’s myriad puzzles. Ah yes, those puzzles. They’re not at The Witness level or anything, but they are definitely a step up above what you’d find in the likes of Split Fiction or It Takes Two. It’s a mix of escape room-style challenges and more physical sync-up-your-movements scenarios. My hour focused more on the former, as my co-op partner and I had to solve a series of locked-door and item-related puzzles to try and get our hands on a press pass that a reporter was hoarding. Ultimately, she wanted us to essentially do her job for her, figuring out which suspects to match with a handful of crimes. To do that, we needed to get through an entire floor’s worth of locked doors to get to the items and talk to the people behind them. The trick, though, was that every lock was different. One was a straight four-digit number. Another required us to “draw” a specific picture using one continuous line. One involved doing actual math. Another had us decipher a series of directional clues. I was courteously provided a notepad by the developers, and I took advantage of it! I certainly found it useful to help work through some of the trickier puzzles, and if the rest of the game is anything like the section I played – and it may or may not be, as the trailer shows off quite the montage of different scenarios – then you might want to keep a notepad handy too. Visually, Stage Fright has a very adorable art style, with characters that remind me of a cross between Wallace & Gromit and The Peanuts. And, no doubt by virtue of its British development team, its world and characters have an easygoing British charm to them too. Honestly, I was sold after my hour. While a release date hasn’t been announced yet, the good news is that we shouldn’t have long to wait, as Ghost Town told me that Stage Fright will be out in early 2027. It’s only coming to PC and Nintendo Switch at launch, but I got the sense from the developers that it might find its way to PS5 and/or Xbox as well. My daughter and I will play it wherever we can on day-one. I can’t wait to play more. While you're here, check out these recent previews of other big upcoming games we've checked out recently! Subnautica 2's 2.0 \"Tar Trek\" update Vampire: The Masquerade – Eternal Whispers Exodus",
-   "image": "https://assets-prd.ignimgs.com/2026/12/17/stagefright-1797474315345.jpg",
-   "ts": 1797523440.4841015,
-   "msg": 1897
-  },
-  "6629579165f2": {
-   "url": "https://www.pcgamer.com/games/vr/thief-vr-developer-entered-administration-after-making-gbp100-000-instead-of-the-gbp2-million-it-expected/",
-   "source": "PC Gamer",
-   "title": "Thief VR developer entered administration after making £100,000 instead of the £2 million it expected",
-   "summary": "Maze Theory Limited sold its business and assets for just £40,000 …. to another company called Maze Theory.",
-   "content": "<p>Rick has been fascinated by PC gaming since he was seven years old, when he used to sneak into his dad's home office for covert sessions of Doom. He grew up on a diet of similarly unsuitable games, with favourites including Quake, Thief, Half-Life and Deus Ex. Between 2013 and 2022, Rick was games editor of Custom PC magazine and associated website <a href=\"http://bit-tech.net/\" target=\"_blank\">bit-tech.net</a>. But he's always kept one foot in freelance games journalism, writing for publications like Edge, Eurogamer, the Guardian and, naturally, PC Gamer. While he'll play anything that can be controlled with a keyboard and mouse, he has a particular passion for first-person shooters and immersive sims.</p> Back in May, Thief VR: Legacy of Shadow developer Maze Theory entered administration after one of its games made just £100,000 of a forecasted £2 million in revenue. Now, Maze Theory's holding company, Maze Theory Games Group, has entered voluntary liquidation. Despite this, Maze Theory the studio is still open, with its assets purchased for just £40,000 by another company sharing the Maze Theory name. As reported by talkesport , Maze Theory borrowed £800,000 (approx. $1.03 million), against forecasted revenue of one of its own games (likely Thief VR, but the game in question is not specifically named). But this unnamed game's publishers reported that revenue was \"materially below expectations\", specifically generating £100,000—far less than the anticipated £2 million. Repayment of the loan was supposed to start in February and March 2026, but the revenue shortfall seemingly made this unviable. Maze Theory attempted to raise funds from its shareholders to keep the company afloat, but failed to do so and issued a notice of default on March 25. Maze Theory Games Ltd entered administration in May. But the business and assets were sold on the same day to Maze Theory Games Studio Ltd—which was incorporated on April 23—for £40,000. According to the administrators, this new company was formed by the old company's secured lenders and connected by directors James Moore and Philip White. This new company is continuing operations, having released the VR tie-in Project Hail Mary: Journey Among the Stars on Meta Quest and other VR platforms last month, with a PC release due in January next year. This isn't Maze Theory's first administrative rodeo. Another company, Maze Theory Ltd, entered administration in December 2023, which led to the creation of Maze Theory Games—the company which had its business and assets acquired in May this year. According to talkesport, the current iteration of Maze Theory has carried over the 16 staff that were employed and taken on the previous company debt, but it owes over £100,000 to the UK's tax authority, and while preferential creditors will receive some money, unsecured creditors are not expected to receive a dividend from the process. Thief VR was released in December last year, published by Vertigo Games. While not an entirely uninteresting idea, it wasn't really what Thief fans wanted from the series. Luckily, this year brought us Thief: The Dark Project Remastered , which gave us a brilliant overhaul of the original game plus four new, quintessentially Thief-y levels to explore. 2027 games : All the upcoming games Best PC games : Our all-time favorites Free PC games : Freebie fest Best FPS games : Finest gunplay Best RPGs : Grand adventures Best co-op games : Better together",
-   "image": "https://cdn.mos.cms.futurecdn.net/DEtwXBC52NCfatbvHrc2RG-1920-80.jpg",
-   "ts": 1797523442.0619166,
-   "msg": 1898
-  },
-  "9b320af0fb24": {
-   "url": "https://www.gamesradar.com/games/action-rpg/first-big-update-for-path-of-exile-2-1-0-makes-the-final-boss-even-harder-and-mercifully-fixes-co-op/",
-   "source": "GamesRadar",
-   "title": "First big update for Path of Exile 2 1.0 makes the final boss even harder and mercifully fixes co-op",
-   "summary": "Grinding Gear Games wants to make sure you're sweating",
-   "content": "<p>Anthony is an Irish entertainment and games journalist, now based in Glasgow. He previously served as Senior Anime Writer at Dexerto and News Editor at The Digital Fix, on top of providing work for Variety, IGN, Den of Geek, PC Gamer, and many more. Besides Studio Ghibli, horror movies, and The Muppets, he enjoys action-RPGs, heavy metal, and pro-wrestling. He interviewed Animal once, not that he won’t stop going on about it or anything.</p> The first major Path of Exile 2 patch post-release of 1.0 is here, and it's actually making a climactic encounter harder. A number of changes heralded by Grinding Gear Games are included, amid a host of fixes for the popular action-RPG. In what definitely feels like a rarity among updates for games like this, the biggest change is actually that the final battle is being made harder, per the patch notes . Two phases, the second and third, of the last boss of the sixth act have been tweaked to \"be more challenging,\" because apparently it wasn't tough enough. At the same time, issues within the battle have been remedied to make it fairer, since there were incidents of \"invisible damage\" happening to the player and one of the attacks had no cooldown. Just rude, frankly, and the kind of things that can be supremely frustrating, especially if they cost you a run that was going well otherwise. By the same token, several moves from Lumerius have been nerfed for the second phase of that battle. His cannon fire and beam barrage moves won't zero straight in on you any more. I'd expect them to still be relatively hard to avoid, but you should find dodging them a little easier now. On the more technical side, the power to log into multiple accounts for local co-op on PS5 has been switched back on. Honestly, the fact this is a feature makes me happy, and I'm willing to bet a decent chunk of the community is enjoying the game this way. Several things that were listed in a recent post from Grinding Gear Games are implemented here too. The two new, stronger kinds of troops are added, and the price for recruiting any has been halved. Ten, count them, ten maps for the endgame that were taken off for the launch of 1.0 to make some adjustments have been re-added. They join three new hideouts that'll be spread randomly across the world. Naturally, there are a bunch of fixes and more minor adjustments as well. There were a couple of patches between the release of 1.0 and this, but they were quite a bit smaller and more predicated on hotfixes. It's all go in Wraeclast right now, that's for sure. After 4 days, Path of Exile 2 martyr wins race to get a 1.0 character to level 100 and sacrifice them so everyone else in the RPG gets a free skill point: \"Legend behavior\"",
-   "image": "https://cdn.mos.cms.futurecdn.net/47eUjFs2QS7yY4LBQuUXqm-1920-80.jpg",
-   "ts": 1797523443.74844,
-   "msg": 1899
-  },
-  "9436873b8882": {
-   "url": "https://www.gamesradar.com/games/open-world/were-still-alive-the-witcher-4-lead-says-gta-6-proves-there-is-still-a-desire-for-a-really-good-story-in-single-player-games/",
-   "source": "GamesRadar",
-   "title": "\"We're still alive\": The Witcher 4 lead says GTA 6 wins are \"really good\" for single-player games",
-   "summary": "Rockstar is a rockstar to CD Projekt Red, it seems",
-   "content": "<p>Jasmine is a Senior Staff Writer at GamesRadar+. Raised in Hong Kong and having graduated with an English Literature degree from Queen Mary, University of London, she started her games journalism career as a freelancer with TheGamer and Tech Radar Gaming before joining GamesRadar+ full-time in 2023. (You might also have seen a few of her shorter reviews printed in SFX Magazine!)</p><p>As part of the Features team, her duties include attending game previews and key international conferences such as Gamescom and Digital Dragons in between regular interviews, opinion pieces, and the occasional news or guides stint. In her spare time, you'll likely find Jasmine thinking/talking about Resident Evil, purchasing another book she's unlikely to read, or complaining about the weather.</p> GTA 6 's monumental success at The Game Awards 2026 was a victory for single-player games in general, according to The Witcher 4 production director Małgorzata Mitręga. Speaking to Eurogamer after the show, Mitręga described her emotional response to the moment: \"Words were said about the value of single-player games. It was like, 'ah my heart, we're still alive'!\" With CD Projekt Red's The Witcher 4 being not only a most-wanted upcoming PS5 game of the next two years, but a similar solo experience through a massive open world, Rockstar Games' \"success is really important\" to her. \"It was really good,\" said Mitręga; \"you could tell from the audience and community that there is still a desire for a really good story you can jump into,\" as well as excitement for \"everything around the story. The side quests, the world, gameplay choices you make.\" She's not wrong there; Rockstar came away from The Game Awards with eight of its nine nominations, including the coveted Game of the Year trophy. In a time where the validity of single-player games seems constantly in question, it's certainly heartening to see how one studio's victories inspire others not to give up hope. Not every game needs a live service battle pass element to stand the test of time, kids! The Witcher 4 devs couldn't wait to bring \"red flag\" Iorveth out of Witcher 2 retirement, but he \"needed a bigger stage\" to shine on first",
-   "image": "https://cdn.mos.cms.futurecdn.net/c65cfk95Vcc6eGXEWCtAK7-1920-80.jpg",
-   "ts": 1797523445.3107986,
-   "msg": 1900
-  },
-  "e2801d71be6b": {
-   "url": "https://www.polygon.com/atomic-heart-the-cube-hands-on-preview/",
-   "source": "Polygon",
-   "title": "Atomic Heart's Destiny Alternative Is a Radical Departure For Multiplayer Shooters",
-   "summary": "Atomic Heart: The Cube is an upcoming multiplayer shared-world shooter set in the Atomic Heart universe. Read our hands-on preview for more.",
-   "content": "Atomic Heart: The Cube , the multiplayer shooter that took home the 2026 Game Award for Most Butt Shots in a Single Trailer , takes a radical stance for its genre: The story is the most important part here.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/22.png",
-   "ts": 1797523508.0824656,
-   "msg": 1901
-  },
   "f83143293192": {
    "url": "https://www.polygon.com/mega-man-dual-override-release-date-2027/",
    "source": "Polygon",
@@ -7782,7 +7491,77 @@
    "image": "https://cdn.mos.cms.futurecdn.net/DoTAkfcg3KWfvEgNRNGcQS-1920-80.jpg",
    "ts": 1798592809.9660852,
    "msg": 2233
+  },
+  "cacdea21dc70": {
+   "url": "https://www.ign.com/articles/relationship-level-patch-gta-6",
+   "source": "IGN",
+   "title": "GTA 6 Fans Believe Rockstar Quietly Made It Harder to Maintain Relationship Level in a Recent Patch",
+   "summary": "One of the more prolific Rockstar fan accounts has been digging through the game’s metadata lately and they believe Rockstar quietly nerfed relationship activity boosts in GTA 6, making it harder to maintain a high relationship level between Jason and Lucia.",
+   "content": "One of the more prolific Rockstar fan accounts has been digging through the game’s metadata lately and they believe Rockstar quietly nerfed relationship activity boosts in GTA 6 , making it harder to maintain a high relationship level between Jason and Lucia. The claim comes from Tex2 on the GTA Forums , in a thread created for players to air their frustrations with the game. \"I would say what sucks is that R* nerfed the relationship system in one of the latest patches without mentioning it,\" Tex2 said. \"They nerfed the points you get from a lot of activities and dropped the decay timer from six in-game hours to three. The timer pauses at home, and checking in resets it.\" According to Tex2, it takes around 15 minutes in real-time for the option to “check in” with your partner to appear if you split up after being out together. Using this option resets the timer on the relationship deterioration, but if the player’s napkin math is correct, that means you lose a few points before you can reset it if you happen to split up. (We've got a full guide to GTA 6's relationship system right here .) It’s an interesting one. I played the game before launch and didn’t ever feel like I needed to try particularly hard to keep the relationship at max level. I even finished many of the solo activities like hunting — which requires you to spend long hours apart, potentially deteriorating your relationship — before finishing the game. Fans seem pretty annoyed with the apparent change for the most part, although it's worth noting that Rockstar has yet to confirm any change at all. “It needed to be harder to lose points, weird change,” said one person on X / Twitter . “So they made it even harder to keep the relationship high? I'm already at 3/4 despite spending days [upon] days doing missions together, being affectionate, buying things for the other person, everything imaginable,” said another . “And they made it take even LONGER to raise the relationship?” One person suggested people give Rockstar mass feedback through the support ticket function with constructive feedback to encourage them to revert the changes. One comment with almost 1,000 likes had stronger words: “Never seen developers so obsessed with making their games LESS fun and MORE tedious.” It’s fascinating because none of this is even confirmed. IGN has reached out to Rockstar for comment, but it’s unlikely we’ll hear back until people are back in the office mid-January. We’ve got the Official GTA 6 guide here on IGN, complete with comprehensive walkthroughs for every chapter and mission. No matter where you are in the story, you’ll want to check our guides to Chapter 1 Missables , Chapter 2 Missables , Chapter 3 Missables , and Chapter 4 Missables before moving on. Our guides and interactive map can also help you track down Standout Vehicles and Unique Weapon Variants , plus collectibles like Discovered Styles and much more.",
+   "image": "https://assets-prd.ignimgs.com/2026/12/30/gtavi-16-1798633158366.jpg",
+   "ts": 1798645564.6611352,
+   "msg": 2234
+  },
+  "c5451adb591f": {
+   "url": "https://www.ign.com/articles/metro-4a-games-designated-undesirable-russian-justice-ministry",
+   "source": "IGN",
+   "title": "Metro Author Hits Back as Russia Designates Developer 4A Games an 'Undesirable' Organization",
+   "summary": "The developer of the Metro series of first-person shooters, 4A Games, has been flagged as an “undesirable” organization by Russian authorities. The Ukranian-founded, Malta-registered studio has been added to a list of banned groups by the Russian Justice Ministry.",
+   "content": "The developer of the Metro series of first-person shooters, 4A Games, has been flagged as an “undesirable” organization by Russian authorities. The Ukranian-founded, Malta-registered studio has been added to a list of banned groups by the Russian Justice Ministry. The news comes from Russian news outlet Mediazona , which was itself blocked in Russia in 2022 after the outlet refused to follow wartime censorship rules over its coverage of the invasion of Ukraine. While there was no publicly stated reason for the 4A Games blacklist, the filing went live on December 17, 2026. Anyone who works with 4A Games now faces up to four years in prison under Russian law, and organizers can be sentenced up to six years. The Metro studio was founded in 2005 in Kyiv, but relocated to Malta in 2014. Many of 4A Games’ developers are still based in Ukraine. To date, the Metro series has sold over 50 million copies. The next game in the series, Metro 2039 , is due to launch on February 4, 2027. The Metro series is adapted from the post-apocalyptic novels written by exiled Russian author and journalist Dmitry Glukhovsky . Glukhovsky himself has been sentenced in absentia to eight years in Russian prison and designated a “foreign agent” for his critical comments about the invasion of Ukraine. Following the news of the blacklist against 4A Games, Glukhovsky took to X / Twitter to criticize the Russian government once again. “Russia bans Metro 2039,” he said. “The Russian government has just declared 4A Games studio ‘unwanted’ in Russia, making buying of the Metro 2039 and other Metro games, as well as posting or streaming about them illegal in Russia. Ironic: the Metro saga tells precisely the story of dictatorships suppressing the truths. Does one certain dictatorship recognise itself in the mirror?” The Metro games follow the story of the Russian populace forced to live underground in the nuclear-proof metro tunnels after a horrific and needless war ravaged the surface, making it toxic and inhospitable to life. Shortly after invading Ukraine, the Russian parliament passed a bill imposing up to 15 years in jail for anyone spreading \"fake news\" about the war in Ukraine. Glukhovsky remains a writer and consultant on the Metro games. Metro 2039 disappeared from Russian storefronts earlier this year. It now joins Stalker 2 as a blacklisted title in Russia, and fans of either series could face penalties for streaming or promoting titles banned by the Justice Ministry. Most major console makers and Western publishers — including Xbox, PlayStation, Nintendo, EA, Ubisoft, and Take-Two — halted game sales and shipments in Russia starting in March 2022 after the full-scale invasion of Ukraine. IGN interviewed Dmitry Glukhovsky earlier this month . He spoke about Metro 2039, the invasion of Ukraine, and his life in exile. Here's a snippet that feels all the more relevant now: Glukhovsky told me that he typically develops each game’s protagonist and main characters, while 4A handles side stories, quests, level design, and the rest of the more developer-facing stuff. But when he pitched his darker ideas for something like 2039 before, Glukhovsky’s bleaker suggestions were initially rejected by the development team. “They found it too dark. And then when the war hit, they said, like, ‘We want to do this story, actually. Now we understand what it's all about. Now it's not too dark.’ They ended up choosing the darkest story that I pitched them.\"",
+   "image": "https://assets-prd.ignimgs.com/2026/12/30/metro-main-1798634644001.jpg",
+   "ts": 1798645566.2842672,
+   "msg": 2235
+  },
+  "ce61b4537155": {
+   "url": "https://insider-gaming.com/stalker-2-dlc-trailer-uploaded-gsc-game-world/",
+   "source": "Insider Gaming",
+   "title": "STALKER 2’s Second DLC Teased With 2027 Window",
+   "summary": "GSC Game World has shared a five-minute teaser for what is presumably the next STALKER 2 DLC, releasing in 2027. The post STALKER 2’s Second DLC Teased With 2027 Window appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1798645568.1091807,
+   "msg": 2236
+  },
+  "6e59b4fd24a3": {
+   "url": "https://www.gematsu.com/2026/12/zenless-zone-zero-version-3-5-update-in-our-times-launches-january-13-2027",
+   "source": "Gematsu",
+   "title": "Zenless Zone Zero version 3.5 update ‘In Our Times’ launches January 13, 2027",
+   "summary": "The version 3.5 update for Zenless Zone Zero, dubbed “In Our Times,” will launch on …",
+   "content": "The version 3.5 update for Zenless Zone Zero, dubbed “In Our Times,” will launch on … Source",
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Zenless-Zone-Zero_2026_12-30-26_021.jpg",
+   "ts": 1798645624.306431,
+   "msg": 2237
+  },
+  "6e6a689d7ef3": {
+   "url": "https://www.eurogamer.net/steam-best-of-2026-most-played-top-sellers",
+   "source": "Eurogamer",
+   "title": "Valve's Best of 2026 list confirms Steam's most played games of 2026 were mostly old ones",
+   "summary": "Valve's Best of 2026 list shows that Steam players spent much of 2026 going back to older games. Read more",
+   "content": "",
+   "image": "https://assetsio.gnwcdn.com/Screenshot-2026-12-30-at-14.44.12.png?width=690&quality=85&format=jpg&auto=webp",
+   "ts": 1798645625.9080787,
+   "msg": 2238
+  },
+  "713d317d4854": {
+   "url": "https://www.polygon.com/control-resonant-alan-wake-3-director-tease-remedy/",
+   "source": "Polygon",
+   "title": "Control Resonant Director Hints Remedy Isn’t Done With Alan Wake",
+   "summary": "Control Resonant lead teases Remedy boss Sam Lake is focused on Alan Wake, hinting at a third game",
+   "content": "Following the release of Control Resonant this year, Remedy fans are already eagerly theorizing what could be next from the celebrated developer. Most are hopeful for a return to Alan Wake , the horror series that began with the original 2010 title before getting a long-awaited sequel in 2023. Since the first Control, Remedy has tended to tease its next project in subsequent games. That is true of Control Resonant , which seems to hint at a future Alan Wake project . Now, the game's director may have added fuel to the fire.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/24732738/alan_wake_2_green.jpg",
+   "ts": 1798645627.5086098,
+   "msg": 2239
+  },
+  "3a19dcc00233": {
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/devs-hope-gta-6-gives-other-games-the-confidence-to-be-weird-you-dont-have-to-sand-off-the-weirdness-or-the-meanness-or-the-stupid-s-in-order-to-have-broad-appeal/",
+   "source": "GamesRadar",
+   "title": "Devs hope GTA 6 gives other games the confidence to be weird",
+   "summary": "\"I hope that other games can take inspiration from the way that it lets the player fail\"",
+   "content": "null A number of developers hope that the success of GTA 6 despite all its peculiarities gives games the confidence to get weird with it. Despite being the biggest AAA game on the planet, Rockstar Games' latest game is anything but a safe AAA release. GTA 6 is filled to the brim with friction points, unique systems, and a litany of weird side missions that very much don't fit the realism of the world its presenting. Rockstar Games has been so particular with every detail and snuck in a ton of small things that feel wholly unique to the non-indie game world. And that's precisely what other developers love so much about it Speaking to GamesRadar+ , Aysha U. Farah, writer and narrative designer on Life is Strange: Double Exposure says, \"I hope the lasting impact this game has is people from AAA to indie remembering that you don't have to sand off the weirdness or the meanness or the stupid shit in order to have broad appeal.\" She adds, \"you just have to make something that is genuinely, authentically the thing you want to make,\" although, she acknowledges \"having a billion dollars helps\" adding, \"what I mean is: be confident.\" Former Valorant developer turned Soft Rains co-founder Jules Glegg echoes this sentiment, saying, \"I hope to see even more games outside the sim genre take on these elements where there's always just a little bit more depth of consequence to your micro decisions than you expect, so things can always spiral in totally unique and memorable ways.\" She praises the game's emergent storytelling and sees a lot of elements from games affectionately labelled \"for sickos\" like Caves of Qud or Rimworld reflected in Rockstar's latest. Elsewhere, Steven Coates, lead technical designer on Old School RuneScape praises the ability for the player to completely mess things up. \"I hope that other games can take inspiration from the way that it lets the player fail\" Coates says, praising the fact that in-game missions can go completely differently based on performances and choices made in earlier missions (the Act 3 heist being the perfect example of this). Coates adds, \"It's really easy as a designer to feel that you need to offer players the same experience, when choice isn't the game's core identity, to let their playthroughs all play out in the same way, but some of the game's most critical moments become so much more hard-hitting when you realize that you were responsible for what went down.\" Rockstar devs didn't want GTA 6's postgame to feel like GTA 4's \"purgatory,\" because that \"didn't make sense\" for Jason and Lucia",
+   "image": "https://cdn.mos.cms.futurecdn.net/JZhMemqi2SKHXVMiWv92FN-1920-80.jpg",
+   "ts": 1798645629.2206645,
+   "msg": 2240
   }
  },
- "updated_at": "2026-12-30T07:58:30Z"
+ "updated_at": "2026-12-30T15:51:05Z"
 }
