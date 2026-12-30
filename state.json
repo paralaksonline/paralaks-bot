@@ -1,32 +1,6 @@
 {
  "telegram_offset": 990434177,
  "seen": {
-  "80782d357a07": 1797368063.0271423,
-  "2cf80f6a28fd": 1797368063.0271423,
-  "65154fa13bff": 1797368315.6823854,
-  "2bd1fdc84e3b": 1797368317.6558783,
-  "70edc2f5c7a5": 1797368317.6559768,
-  "9f1dfc47b1d9": 1797368319.4747915,
-  "3d3e28a319a2": 1797371963.3047495,
-  "42cd673add1e": 1797371963.3047495,
-  "9e628daa2294": 1797371963.3047495,
-  "b370acff2200": 1797371970.7320926,
-  "7540c9e92beb": 1797371972.9105294,
-  "3fc6c5d7cf1d": 1797371974.4365313,
-  "a7fd0ba41664": 1797376293.4556513,
-  "3adfdbe2dfc6": 1797376293.4556513,
-  "42772a959330": 1797376338.022866,
-  "33e6de8140dd": 1797376339.6118767,
-  "16fd55ca8c36": 1797376339.6119552,
-  "9a1e77842d3b": 1797376341.1446748,
-  "06c5db463042": 1797376341.1447935,
-  "590e5e4ed7ed": 1797376342.687689,
-  "1de8dbc2fef1": 1797376344.3446743,
-  "97d4dda3c027": 1797376344.3447537,
-  "39c15fc8c915": 1797380810.96864,
-  "06f143250aef": 1797380889.4398553,
-  "2b4822180e17": 1797380889.4398835,
-  "625ec8f2bd47": 1797380891.0846367,
   "0010823809ca": 1797385165.9339242,
   "f37e4e7e7f38": 1797385165.9339547,
   "d2b7f4f231cf": 1797385167.4753187,
@@ -1428,99 +1402,16 @@
   "e7a64d8a81fb": 1798574086.1682873,
   "a2d87999ecd7": 1798574086.1682982,
   "6bcd2a22c793": 1798574087.8050947,
-  "ced74cf9fa1c": 1798574087.8051758
+  "ced74cf9fa1c": 1798574087.8051758,
+  "57a316c7d9a4": 1798592790.1985464,
+  "4a791035b8ac": 1798592807.62052,
+  "f35309309d40": 1798592807.620547,
+  "d9f7a534678f": 1798592809.3967957,
+  "69dc9b1ff2ff": 1798592809.3968701,
+  "177b7d5a5d69": 1798592809.396876,
+  "cba016d78057": 1798592811.166197
  },
  "sent": [
-  {
-   "id": "65154fa13bff",
-   "ts": 1797368316.4557526,
-   "source": "Insider Gaming",
-   "title": "1047 Games Addresses Multiple Failures and Promises More Games",
-   "game": "Splitgate",
-   "event": "1047 games addresses failures and promises future games",
-   "msg": 1792
-  },
-  {
-   "id": "70edc2f5c7a5",
-   "ts": 1797368318.2746847,
-   "source": "GamesRadar",
-   "title": "The Witcher 4 devs say Geralt's story isn't done, but \"his role is changing\" as Ciri takes over",
-   "game": "The Witcher 4",
-   "event": "the witcher 4 developers discuss geralt and ciri roles",
-   "msg": 1793
-  },
-  {
-   "id": "b370acff2200",
-   "ts": 1797371971.7104263,
-   "source": "Insider Gaming",
-   "title": "Watch Dogs: Legion is Set to Return with a Director’s Cut Including New Content",
-   "game": "Watch Dogs: Legion",
-   "event": "watch dogs legion directors cut announced",
-   "msg": 1794
-  },
-  {
-   "id": "7540c9e92beb",
-   "ts": 1797371973.23639,
-   "source": "Polygon",
-   "title": "Professor Layton and the New World of Steam Review: A Baffling, Illogical Mess",
-   "game": "Professor Layton and the New World of Steam",
-   "event": "professor layton new world of steam review",
-   "msg": 1795
-  },
-  {
-   "id": "42772a959330",
-   "ts": 1797376338.4117322,
-   "source": "IGN",
-   "title": "Path of Exile 2 Players Are Realizing They'll Have to Play a Long Campaign Over and Over",
-   "game": "Path of Exile 2",
-   "event": "path of exile 2 campaign repetitive for seasonal play",
-   "msg": 1796
-  },
-  {
-   "id": "16fd55ca8c36",
-   "ts": 1797376339.944549,
-   "source": "IGN",
-   "title": "An AI Mod Fixed Oblivion Remastered's PC Performance. Why Didn't Bethesda?",
-   "game": "The Elder Scrolls IV: Oblivion Remastered",
-   "event": "oblivion remastered ai mod fixes pc performance",
-   "msg": 1797
-  },
-  {
-   "id": "06c5db463042",
-   "ts": 1797376341.48759,
-   "source": "GamesRadar",
-   "title": "Analyst predicts Microsoft will \"kick off plans to spin off Xbox\" in 2027",
-   "game": "",
-   "event": "analyst predicts microsoft will spin off xbox in 2027",
-   "msg": 1798
-  },
-  {
-   "id": "590e5e4ed7ed",
-   "ts": 1797376343.1445458,
-   "source": "Insider Gaming",
-   "title": "Everything New in Rocket League Season 25",
-   "game": "Rocket League",
-   "event": "rocket league season 25 details announced",
-   "msg": 1799
-  },
-  {
-   "id": "2b4822180e17",
-   "ts": 1797380889.8845544,
-   "source": "GamesRadar",
-   "title": "JRPG dev Falcom cracks down on \"unofficial translations\"",
-   "game": "",
-   "event": "nihon falcom targets unofficial translations",
-   "msg": 1800
-  },
-  {
-   "id": "625ec8f2bd47",
-   "ts": 1797380891.500369,
-   "source": "PC Gamer",
-   "title": "Steam Replay returns to shame us with the number of hours we spent in idle and incremental games",
-   "game": "",
-   "event": "steam replay annual review released",
-   "msg": 1801
-  },
   {
    "id": "f37e4e7e7f38",
    "ts": 1797385166.275197,
@@ -4904,29 +4795,27 @@
    "game": "Clair Obscur: Expedition 33",
    "event": "ex playstation boss praises clair obscur expedition 33",
    "msg": 2231
+  },
+  {
+   "id": "f35309309d40",
+   "ts": 1798592808.1966665,
+   "source": "PC Gamer",
+   "title": "Steam slop is a problem, but stricter Valve curation is a fraught solution",
+   "game": "",
+   "event": "steam curation quality issue discussion valve",
+   "msg": 2232
+  },
+  {
+   "id": "177b7d5a5d69",
+   "ts": 1798592809.9660785,
+   "source": "PC Gamer",
+   "title": "Playing James Bond in a videogame 'felt the closest thing to theater,' says 007: First Light lead Patrick Gibson",
+   "game": "007: First Light",
+   "event": "007 first light actor patrick gibson interview",
+   "msg": 2233
   }
  ],
  "pending": {
-  "d7b2c6722c5f": {
-   "url": "https://www.gematsu.com/2026/12/disgaea-7-vows-of-the-virtueless-dlc-even-more-bonus-stories-and-ultimate-edition-announced",
-   "source": "Gematsu",
-   "title": "Disgaea 7: Vows of the Virtueless DLC ‘Even More Bonus Stories’ and Ultimate Edition announced",
-   "summary": "Nippon Ichi Software and NIS America have released new content for Disgaea 7: Vows of the …",
-   "content": "Nippon Ichi Software and NIS America have released new content for Disgaea 7: Vows of the … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Disgaea-7-Bonus-DLC_12-17-26.jpg",
-   "ts": 1797518004.1378796,
-   "msg": 1893
-  },
-  "cdad6681a0d4": {
-   "url": "https://www.gematsu.com/2026/12/bloodstained-the-scarlet-engagement-artplay-presents-episode-1-story-and-characters-video",
-   "source": "Gematsu",
-   "title": "Bloodstained: The Scarlet Engagement ‘ArtPlay Presents Episode 1: Story and Characters’ video",
-   "summary": "Publisher 505 Games and developer ArtPlay have released the first video in the the “ArtPlay …",
-   "content": "Publisher 505 Games and developer ArtPlay have released the first video in the the “ArtPlay … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Bloodstained-2_12-17-26.jpg",
-   "ts": 1797518078.6172504,
-   "msg": 1894
-  },
   "f2257cb86cbb": {
    "url": "https://www.gematsu.com/2026/12/stranger-than-heaven-prologue-demo-now-available-for-ps5-xbox-series",
    "source": "Gematsu",
@@ -7906,7 +7795,27 @@
    "image": "https://cdn.mos.cms.futurecdn.net/r4ngu6QqGaPNKvEq7jxtYn-1920-80.jpg",
    "ts": 1798574088.2825978,
    "msg": 2231
+  },
+  "f35309309d40": {
+   "url": "https://www.pcgamer.com/games/over-35-000-games-released-on-steam-this-year-but-most-people-only-played-a-few-where-do-we-go-from-here/",
+   "source": "PC Gamer",
+   "title": "Steam slop is a problem, but stricter Valve curation is a fraught solution",
+   "summary": "Over 35,000 games released on Steam this year. Where do we go from here?",
+   "content": "<p>Tyler grew up in Silicon Valley during the '80s and '90s, playing games like Zork and Arkanoid on early PCs. He was later captivated by Myst, SimCity, Civilization, Command & Conquer, all the shooters they call \"boomer shooters\" now, and PS1 classic Bushido Blade (that's right: he had Bleem!). Tyler joined PC Gamer in 2011, and today he's focused on the site's news coverage. His hobbies include amateur boxing and adding to his 1,200-plus hours in Rocket League.</p> According to SteamDB , approximately 35,000 games released on Steam this year compared to 21,000 last year. Among other new tools which accelerate game development, AI is the obvious reason for the increased volume of games. Valve has struggled to keep up with the submissions, cancelling a planned Next Fest demo event while it hires more staff to help inexperienced developers get their games through the approval process. I have some sympathy for Valve's predicament. Back when Steam Direct was introduced, allowing anyone with $100 to publish a game on Steam, I was harshly critical of the decision, predicting the same slopification of the platform being criticized today (except in 2017 terms). As similar calls for stricter Steam entry requirements now come in response to AI, I have to admit that I was wrong back then. Steam did wind up hosting a lot of low-effort junk after introducing self-publishing, but I don't think Steam would be better today with its old Greenlight system, where developers had to lobby users for permission to publish their games, or with Valve employees deciding which games are good enough to sell, a system which favored big publishers when it was in place. In fact, it's now controversial when Valve opts not to sell a game, as seen with Horses this year. If Valve decreed tomorrow that it will start inspecting every game front-to-back and deciding which have too much AI in them or aren't 'good enough,' I think it'd be a disaster. Imagine making a game in good faith with the expectation that you'll be able to sell it on the largest PC game store, and then being denied because a Valve employee thought your art looked too AI-ish, or because your writing didn't get a passing grade from Pangram, the 'AI detector' that currently has the literary world at each other's throats. Valve could take a stand against only the most egregious cloning, but even then it would have to be so judicious that I wonder if it's worth it. Making games that look a lot like other games is how new genres form. Look, for instance, at all the Vampire Survivors clones, now called 'survivors-likes.' (If this were 2016, Vampire Survivors itself would still be sitting in the Greenlight queue.) Plus, disputes about who was first to an idea are inevitable. The makers of two 'needle in a haystack' games are already doing that dance . If we're lucky, we'll exit this phase when AI costs increase and slop-makers realize there's no return on pumping out half-assed clones. I don't envy game developers facing a crowded market full of Claude-powered clones, but I think they'd be worse off if the Steam approval process took even longer and their games could be rejected because a qualitative assessment determined that they look too much like other games, or just aren't good enough. If we're lucky, we'll exit this phase when AI costs increase and slop-makers realize there's no return on pumping out half-assed clones. We can hope. If there's good news for us, it's that even amid all the doom and gloom, there are loads of new games worth playing every year. We had no problem filling our Game of the Year Awards with recommendations, and kept adding awards even after we'd sent the magazine to the printers to stuff in late-in-the-year bangers Thief: The Dark Project Remastered, Queen's Domain, and Warhammer 40,000: Dawn of War 4. As we enter 2027, we're thinking about new ways to find and recommend great games at PC Gamer. We'll of course continue to publish scored reviews , but it takes time to ",
+   "image": "https://cdn.mos.cms.futurecdn.net/dwUezZmNHw6q3fGa9eTTVb-1920-80.jpg",
+   "ts": 1798592808.1966968,
+   "msg": 2232
+  },
+  "177b7d5a5d69": {
+   "url": "https://www.pcgamer.com/games/action/playing-james-bond-in-a-videogame-felt-the-closest-thing-to-theater-says-007-first-light-lead-patrick-gibson/",
+   "source": "PC Gamer",
+   "title": "Playing James Bond in a videogame 'felt the closest thing to theater,' says 007: First Light lead Patrick Gibson",
+   "summary": "Patrick Gibson talks being Bond in videogame form.",
+   "content": "null IO Interactive's 007 First Light brought the developer's signature style for stealth-action and improvisational gameplay to the spectacle-driven universe of James Bond. Nominated for several awards at The Game Awards 2026, including Game of the Year, Best Performance, and much more, IO Interactive's first attempt at a James Bond spy game received great acclaim and strong sales, proving that a James Bond game can focus on more than just shoot-'em-up gameplay and replaying the greatest hits of the franchise's 60-year history. Ahead of The Game Awards 2026, we got an early look at the new round of content coming to IO Interactive's Bond game, along with the opportunity to chat with the developers from IOI, including lead actor Patrick Gibson, about the making of First Light. In addition to sharing what the positive response has meant to them, the team also explained how the seven-year project opened up new ways to tell Bond's origin story. One of the great successes of 007: First Light is that it's a Bond videogame that truly aims to deliver a more complete experience of being James Bond. While most other Bond videogames focus on action, First Light takes a more holistic approach to being an international super spy, leading players on missions where they have to use their gadgets, quick wits, social engineering, and, yes, shooting skills to succeed. Along with focusing on Bond's origin story and how he earned the codename, it embraces the medium's focus on interactivity to make players feel in control of how James Bond solves objectives. In that way, 007: First Light delivers a true to form Bond experience that feels unique to videogames. For lead actor Patrick Gibson, playing James Bond was a first for him on many levels. But in particular, it was his first time working on a videogame, which led to a crash course in videogame development and one of his most unique work experiences. \"When we started, I'd never played a pre-existing character before, and that was a big thing for me,\" said lead actor Patrick Gibson. \"Just getting to work in this medium where you have the motion capture dots on you, and you're in this empty [mo-cap] space called the volume, and you're acting with other actors, it definitely felt the closest thing to theater. It's a really rewarding experience because you also have to use your imagination so much more, and it was pretty cool.\" \"By the end of a day, you'd be acting out scenes in Mauritania, then we'd be at a gala in London, in a casino, and then like the top of a mountain—you'll do all this in a day, and you leave really feeling like you've been to those places, and that's a really exciting thing as an actor, but for this medium, it really just adds a whole other dimension,\" he continued. \"It's very physical because you can just move around in space. You don't sit with cameras, and we could shoot up to like 18 pages max a day, and again, that's something that you don't really get the option of that often for other mediums. So it's really rewarding, and yeah, and I love that.\" (Image credit: IO Interactive) In addition to handling larger spectacle encounters, narrative-driven gameplay beats, and intense gunfights, 007: First Light also focuses heavily on the moment-to-moment social interactions and minor action beats Bond has across his missions. In addition to social deduction and stealthy sneaking, First Light turns Bond's quick wits into a legit gameplay maneuver with the bluff skill. When activated, the super spy will toss out a slick one-liner to distract or otherwise confuse guards to avoid suspicion—effectively letting players engage tactical charisma to give the enemies the slip. For the developers, nailing the bluff was tricky, but well worth the effort. According to Gibson, working on the various lines for the bluff skill cemented his view on the differences between acting in videogames and acting in film and TV. \"One of the most satisfying and enjoyable parts of doing something like thi",
+   "image": "https://cdn.mos.cms.futurecdn.net/DoTAkfcg3KWfvEgNRNGcQS-1920-80.jpg",
+   "ts": 1798592809.9660852,
+   "msg": 2233
   }
  },
- "updated_at": "2026-12-29T19:58:44Z"
+ "updated_at": "2026-12-30T01:10:46Z"
 }
