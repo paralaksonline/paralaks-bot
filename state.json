@@ -1,14 +1,6 @@
 {
  "telegram_offset": 990434177,
  "seen": {
-  "0010823809ca": 1797385165.9339242,
-  "f37e4e7e7f38": 1797385165.9339547,
-  "d2b7f4f231cf": 1797385167.4753187,
-  "4123b6c92f73": 1797387837.8511014,
-  "df68f971f4ad": 1797390292.851576,
-  "cd823a002bf3": 1797397913.635666,
-  "2f98853c10a1": 1797400493.4851224,
-  "44bb4614da3c": 1797406843.108494,
   "8816329efb9f": 1797410314.2968054,
   "c740344f99df": 1797410314.2968054,
   "26c891454c22": 1797410314.2968054,
@@ -1409,36 +1401,11 @@
   "d9f7a534678f": 1798592809.3967957,
   "69dc9b1ff2ff": 1798592809.3968701,
   "177b7d5a5d69": 1798592809.396876,
-  "cba016d78057": 1798592811.166197
+  "cba016d78057": 1798592811.166197,
+  "cb98e085058c": 1798617038.0318828,
+  "7a92f9a3950a": 1798617275.804507
  },
  "sent": [
-  {
-   "id": "f37e4e7e7f38",
-   "ts": 1797385166.275197,
-   "source": "Gematsu",
-   "title": "Persona 4 Revival ‘Costume Change Vol. 1’ trailer",
-   "game": "Persona 4 Revival",
-   "event": "persona 4 revival costume change vol 1 trailer",
-   "msg": 1802
-  },
-  {
-   "id": "d2b7f4f231cf",
-   "ts": 1797385167.8157048,
-   "source": "GamesRadar",
-   "title": "CD Projekt Red says it's \"too early\" to say if The Witcher 4 will be on Switch 2",
-   "game": "The Witcher 4",
-   "event": "the witcher 4 switch 2 release undecided",
-   "msg": 1803
-  },
-  {
-   "id": "df68f971f4ad",
-   "ts": 1797390293.246899,
-   "source": "Gematsu",
-   "title": "PRAGMATA sales top three million",
-   "game": "Pragmata",
-   "event": "pragmata sales surpass three million units",
-   "msg": 1804
-  },
   {
    "id": "d2928a288034",
    "ts": 1797413440.6201258,
@@ -7817,5 +7784,5 @@
    "msg": 2233
   }
  },
- "updated_at": "2026-12-30T01:10:46Z"
+ "updated_at": "2026-12-30T07:58:30Z"
 }
