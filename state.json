@@ -1,21 +1,6 @@
 {
  "telegram_offset": 990434177,
  "seen": {
-  "48bfbe5e1d73": 1797459697.872691,
-  "2e0aed64cad0": 1797461798.2287536,
-  "cbc39aae3b7c": 1797461800.071897,
-  "b162637f7593": 1797461800.0719821,
-  "675876b2757a": 1797463376.4011467,
-  "0ef321d08630": 1797463467.6562972,
-  "c1b443e167db": 1797463467.6563275,
-  "f3e0009fc717": 1797468111.2334023,
-  "7a51dbfd172a": 1797468111.233438,
-  "ce9853e52b47": 1797468111.2334454,
-  "ecb8041d1c11": 1797468111.2334495,
-  "4ff40cb9266d": 1797468111.2334526,
-  "f7cee3dc44ee": 1797471518.9570246,
-  "b455c01972c3": 1797471562.1304064,
-  "75abe94ec633": 1797471563.7890744,
   "05da64834069": 1797474172.1209126,
   "ab06721e1e76": 1797477071.1419532,
   "d6fa9044d911": 1797477071.141987,
@@ -1297,36 +1282,15 @@
   "61680d0efc81": 1798666959.011438,
   "e0432732b526": 1798666959.011508,
   "b70c43c63b08": 1798666959.0115163,
-  "41e1b3c17438": 1798666959.0115325
+  "41e1b3c17438": 1798666959.0115325,
+  "96e6fdc92f79": 1798682340.959428,
+  "6c782845612a": 1798682378.4572318,
+  "8f9ac9f3ae58": 1798682380.0807946,
+  "340d4981ccba": 1798682380.0808609,
+  "16d40c5ac920": 1798682380.0808783,
+  "bc91b55712f3": 1798682380.080885
  },
  "sent": [
-  {
-   "id": "48bfbe5e1d73",
-   "ts": 1797459700.5264719,
-   "source": "Gematsu",
-   "title": "Mega Man: Dual Override launches April 23, 2027",
-   "game": "Mega Man: Dual Override",
-   "event": "mega man dual override release date announced",
-   "msg": 1857
-  },
-  {
-   "id": "2e0aed64cad0",
-   "ts": 1797461798.8717718,
-   "source": "PC Gamer",
-   "title": "Activision's new Halo studio brings back an old Halo veteran to help 'shape the next Halo game'",
-   "game": "Halo",
-   "event": "cj cowan returns to help shape next halo game",
-   "msg": 1863
-  },
-  {
-   "id": "b455c01972c3",
-   "ts": 1797471562.5889382,
-   "source": "GamesRadar",
-   "title": "CD Projekt Red \"would have had to rewrite\" The Witcher 4's Aurelia if Lady Gaga didn't accept",
-   "game": "The Witcher 4",
-   "event": "cd projekt red lady gaga aurelia witcher 4",
-   "msg": 1864
-  },
   {
    "id": "f64be130ab1f",
    "ts": 1797481923.640613,
@@ -4395,19 +4359,18 @@
    "game": "Grand Theft Auto VI",
    "event": "veteran developer praises gta 6 design",
    "msg": 2244
+  },
+  {
+   "id": "6c782845612a",
+   "ts": 1798682378.880692,
+   "source": "Polygon",
+   "title": "The Blood of Dawnwalker’s Timer Is Here To Stay, but It Could Look Very Different in Future Games",
+   "game": "The Blood of Dawnwalker",
+   "event": "the blood of dawnwalker timer mechanic detailed",
+   "msg": 2245
   }
  ],
  "pending": {
-  "63c80c8bfa9f": {
-   "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4-wont-ignore-the-the-witcher-3s-multiple-endings-we-have-a-solution-to-that/",
-   "source": "PC Gamer",
-   "title": "The Witcher 4 won't ignore the The Witcher 3's multiple endings: 'we have a solution to that'",
-   "summary": "CD Projekt isn't ready to talk about it just now, but the conjunction of the spheres may play a role.",
-   "content": "<p>Rick has been fascinated by PC gaming since he was seven years old, when he used to sneak into his dad's home office for covert sessions of Doom. He grew up on a diet of similarly unsuitable games, with favourites including Quake, Thief, Half-Life and Deus Ex. Between 2013 and 2022, Rick was games editor of Custom PC magazine and associated website <a href=\"http://bit-tech.net/\" target=\"_blank\">bit-tech.net</a>. But he's always kept one foot in freelance games journalism, writing for publications like Edge, Eurogamer, the Guardian and, naturally, PC Gamer. While he'll play anything that can be controlled with a keyboard and mouse, he has a particular passion for first-person shooters and immersive sims.</p> The Witcher 4 is all about protagonist Ciri striking out on her own on the path as a professional monster hunter, inspired by her adoptive dad Geralt of Rivia. But if you've played its predecessor The Witcher 3: Wild Hunt , you may know that this is not necessarily the fate the game has in store for the errant heiress to Cintra's throne. There are multiple ways Ciri's story can conclude, and CD Projekt could only pick one of them as the canonical ending. At least, that's how things seemed . But according to The Witcher 4's game director Sebastian Kalemba, the sequel will not simply ignore the alternative conclusions to Wild Hunt. Speaking to PC Gamer's Joshua Wolens, Kalemba revealed the studio has a plan in mind to factor in The Witcher 3's branching endings. \"We have many discussions about actually how to relate to endings. And we have a solution for that.\" Sadly, Kalemba wasn't willing to discuss exactly what this solution was. But he did infer that it's related to the conjunction of the spheres—a cataclysmic event that occurred 1,500 years before the events of the Witcher novels, and which returns in The Witcher 4's story. \"When it comes to [The] Witcher 3 endings and conjunction, you cannot simply stop—or at least that's the state of their knowledge right? People living in this world—you cannot stop a cosmic event as a conjunction, and it will always come with cycles. And it was the most important motivator for forming Witchers at some point by mages, because [of the] monsters that were connected to it,\" Kalemba says. \"You can maybe pause it for some time, but you cannot fully stop it. Like a poem, right? It has its own rhymes, and it repeats.\" The conjunction is a destabilising event that can alter the entire world of The Witcher, reshaping countries, spewing forth new monsters, and more. So will this give CD Projekt the excuse it needs to make all three of The Witcher 3's endings viable? Kalemba doesn't say. But he does say that the conjunction is important for defining her character in another sense. \"The way we perceive Ciri in [the cinematic] trailer is not that we're actually picturing her like she's a messiah who's going to stop [the conjunction]. No, it's actually about finding out [her] place in that very moment.\" Another important aspect of The Witcher 4's story, according to Kalemba, is showing that treading the path of a witcher comes with a price. \"One of the themes is becoming the Witcher and that will be heavy,\" he says. \"For example, you notice in the trailer when there's the moment of eye transformation? How painful it is? So there is a cost, obviously, in this world, right? There's nothing for free, and you will have to pay the cost for becoming one.\" CD Projekt might not yet be ready to explain precisely how The Witcher 4 will account for the third game's endings. But we do know a lot more about the sequel than we did only a few weeks ago. Since The Game Awards, we've learned that The Witcher 2's Iorveth is coming back and the different Witcher schools will play a major role in the sequel. Oh, and Lady Gaga is in it . No big deal. 2027 games : All the upcoming games Best PC games : Our all-time favorites Free PC games : Freebie fest Best FPS games : Finest gunplay Best RPGs : Grand adventures Best",
-   "image": "https://cdn.mos.cms.futurecdn.net/eEB2SePjUz5osfXraU5HwA-1920-80.jpg",
-   "ts": 1797526237.5077553,
-   "msg": 1906
-  },
   "31dac4b28872": {
    "url": "https://www.ign.com/articles/china-bans-gta-6-livestreaming",
    "source": "IGN",
@@ -7397,7 +7360,17 @@
    "image": "https://cdn.mos.cms.futurecdn.net/WXcVqu7yt4KSLhe4AgGHGA-1920-80.jpg",
    "ts": 1798666957.8113272,
    "msg": 2244
+  },
+  "6c782845612a": {
+   "url": "https://www.polygon.com/the-blood-of-dawnwalker-timer-mechnic-rebel-wolves-interview-goty-talks/",
+   "source": "Polygon",
+   "title": "The Blood of Dawnwalker’s Timer Is Here To Stay, but It Could Look Very Different in Future Games",
+   "summary": "The Blood of Dawnwalker director Konrad Tomaszkiewicz chats with Polygon about crafting the RPG's controversial time mechanic.",
+   "content": "You have to find your adoptive daughter, but you’d rather just play Gwent .",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/the-blood-of-dawnwalker-key-art-cropped-c8c4fe705a6e6419aeadd7b25e9aa1f9.jpg",
+   "ts": 1798682378.8806949,
+   "msg": 2245
   }
  },
- "updated_at": "2026-12-30T21:46:34Z"
+ "updated_at": "2026-12-31T02:03:34Z"
 }
