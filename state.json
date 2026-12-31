@@ -1,14 +1,6 @@
 {
  "telegram_offset": 990434177,
  "seen": {
-  "05da64834069": 1797474172.1209126,
-  "ab06721e1e76": 1797477071.1419532,
-  "d6fa9044d911": 1797477071.141987,
-  "f64be130ab1f": 1797481923.1951897,
-  "6c6cba1925e5": 1797484705.6291807,
-  "f6bb60e3eba6": 1797484707.683736,
-  "b51802396037": 1797493474.9988947,
-  "8f544b60d5d7": 1797493611.3573353,
   "60046521d450": 1797499508.1790516,
   "f07ee6dd461e": 1797502404.5862358,
   "3384d573dff5": 1797502497.5118585,
@@ -1288,45 +1280,12 @@
   "8f9ac9f3ae58": 1798682380.0807946,
   "340d4981ccba": 1798682380.0808609,
   "16d40c5ac920": 1798682380.0808783,
-  "bc91b55712f3": 1798682380.080885
+  "bc91b55712f3": 1798682380.080885,
+  "34bd34615c63": 1798707903.4486341,
+  "b727c8e98883": 1798707903.4486341,
+  "dd3ce3a8a56a": 1798707943.1183772
  },
  "sent": [
-  {
-   "id": "f64be130ab1f",
-   "ts": 1797481923.640613,
-   "source": "Gematsu",
-   "title": "Melty Blood: Type Lumina shipments and digital sales top 700,000",
-   "game": "Melty Blood: Type Lumina",
-   "event": "melty blood type lumina sales surpass 700000 units",
-   "msg": 1865
-  },
-  {
-   "id": "6c6cba1925e5",
-   "ts": 1797484706.4836144,
-   "source": "Gematsu",
-   "title": "The Legend of Heroes: Trails beyond the Horizon II announced for PS5, Switch 2, and PC",
-   "game": "The Legend of Heroes: Trails beyond the Horizon II",
-   "event": "the legend of heroes trails beyond the horizon ii announced",
-   "msg": 1866
-  },
-  {
-   "id": "f6bb60e3eba6",
-   "ts": 1797484708.297023,
-   "source": "Gematsu",
-   "title": "The Legend of Heroes: Trails in the Sky the 3rd and The Legend of Heroes: Trails from Zero remakes announced",
-   "game": "The Legend of Heroes",
-   "event": "trails in the sky 3rd and trails from zero remakes announced",
-   "msg": 1867
-  },
-  {
-   "id": "8f544b60d5d7",
-   "ts": 1797493611.8254635,
-   "source": "Gematsu",
-   "title": "Gungrave G.O.R.E: Blood Heat launches March 25, 2027",
-   "game": "Gungrave G.O.R.E: Blood Heat",
-   "event": "gungrave gore blood heat release date announced",
-   "msg": 1868
-  },
   {
    "id": "3a9a5773fc52",
    "ts": 1797502497.8282871,
@@ -7372,5 +7331,5 @@
    "msg": 2245
   }
  },
- "updated_at": "2026-12-31T02:03:34Z"
+ "updated_at": "2026-12-31T09:09:38Z"
 }
