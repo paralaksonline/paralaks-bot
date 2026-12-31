@@ -1,76 +1,6 @@
 {
  "telegram_offset": 990434178,
  "seen": {
-  "e35c8467bb59": 1797528006.324431,
-  "34651fbc524d": 1797528006.324431,
-  "ccfc8ee10385": 1797528006.324431,
-  "31dac4b28872": 1797528250.6839514,
-  "a49d60fac5c2": 1797528252.5119193,
-  "da7cc73254be": 1797528254.273101,
-  "8d69bf01fa30": 1797528254.2731779,
-  "462393fd3b61": 1797528254.2732,
-  "13ac7dc055d5": 1797528254.2732053,
-  "d861e28266fe": 1797528256.0170586,
-  "862be882a690": 1797528256.0171447,
-  "f3ee45f9ba72": 1797528328.8817925,
-  "0174bee87e17": 1797528328.881827,
-  "28430209b520": 1797528330.6563346,
-  "49933a666e9b": 1797528332.4299061,
-  "0be36ddb84ba": 1797530520.0840664,
-  "2bba22f051a8": 1797530520.0840998,
-  "f836d1d37ac6": 1797530563.119086,
-  "9510b843d472": 1797530563.1191611,
-  "37818a59ae2b": 1797530564.821449,
-  "21f8e389a783": 1797530564.821522,
-  "25565ca6801c": 1797530566.52748,
-  "316b46a67346": 1797530566.527539,
-  "be1477360cf3": 1797530650.6445775,
-  "3b48562ff3b2": 1797530652.3592548,
-  "62570eefe040": 1797530652.3593152,
-  "5eab6282acd9": 1797532103.368412,
-  "b4f66c4de9f5": 1797532103.368412,
-  "7db6cda8f1e1": 1797532161.0786898,
-  "128804874215": 1797532162.8861778,
-  "442aeda20012": 1797532164.525086,
-  "70872ca350fa": 1797532166.095195,
-  "368bf07dec98": 1797535019.8432767,
-  "adb7446601c8": 1797535019.8432767,
-  "4911cd0f2dbe": 1797535019.8432767,
-  "9ce1abcd9d46": 1797535143.973573,
-  "e9d82e613aef": 1797535145.8521676,
-  "60af717c6920": 1797535145.8522477,
-  "356c92abe5eb": 1797535147.4943519,
-  "82756cd0e75c": 1797535147.4944649,
-  "5e2b180d7d7f": 1797535147.494481,
-  "1ab66f1c2438": 1797537188.5892563,
-  "ce5c122922d4": 1797537188.5892563,
-  "1db343dc2406": 1797537188.5892563,
-  "0dd5cc03c1c2": 1797537322.9338555,
-  "fbc3453c1844": 1797537324.7968493,
-  "d1fa68d47beb": 1797537326.4598532,
-  "edfd112d2fe7": 1797537326.4600184,
-  "366db86d11da": 1797537326.4600291,
-  "70853dd73a11": 1797537328.1655712,
-  "ec9bce2ce88d": 1797537328.1656716,
-  "b39383998589": 1797537328.1656823,
-  "52222857002d": 1797539193.278393,
-  "1673a512cd76": 1797539235.215011,
-  "f8ee1b3774ee": 1797541494.5709987,
-  "3a9a3c5b2774": 1797541585.100034,
-  "e41db41fa6a3": 1797541586.9190814,
-  "01ebb1de38e7": 1797541588.7531333,
-  "cc878887fcdf": 1797541590.5889237,
-  "b362eaed033d": 1797541590.5890045,
-  "fe599f508bde": 1797543754.048473,
-  "4bb73e57d014": 1797543755.6202936,
-  "7ac70dde2d11": 1797543755.6203704,
-  "81b26216800e": 1797543757.1891184,
-  "d24d176f6857": 1797543757.1892066,
-  "f4b75fadab35": 1797543757.1892173,
-  "e15e45be8c7b": 1797545912.0715969,
-  "c03cef7933a5": 1797545912.0716276,
-  "b6d6fab99d6f": 1797545913.78664,
-  "cebb42522780": 1797545915.4678357,
   "3afe8e42da85": 1797547809.372402,
   "7bba30a0f985": 1797548040.2867048,
   "c2460b2ddb02": 1797549478.5371938,
@@ -1216,270 +1146,26 @@
   "f59c1eda4756": 1798736954.3898985,
   "deb8dd75d51b": 1798736956.1201053,
   "79dbf15249e8": 1798736957.8036587,
-  "5655d78d013a": 1798736959.495918
+  "5655d78d013a": 1798736959.495918,
+  "165c2d7fdf53": 1798756691.1904747,
+  "0dfe59070757": 1798756691.1904747,
+  "83d7c0909d50": 1798756691.1904747,
+  "f3a8420a60c0": 1798756798.1315584,
+  "8e94c01f9bf7": 1798756799.8788986,
+  "b11707b3959b": 1798756801.6307294,
+  "2d9e7a1727ec": 1798756801.6308281,
+  "2fcf1d776c42": 1798756801.630837,
+  "8c7b0ae62507": 1798756801.6308432,
+  "547c225662b4": 1798756801.630849,
+  "ae00157f0901": 1798756801.6308537,
+  "4bfd7a686d39": 1798756928.6490505,
+  "baf87c617d08": 1798756928.6490858,
+  "766e4159186f": 1798756930.412743,
+  "ee36323ee79f": 1798756932.182955,
+  "eec411c86589": 1798756932.1830487,
+  "2a904d9ec3e9": 1798756932.1830606
  },
  "sent": [
-  {
-   "id": "31dac4b28872",
-   "ts": 1797528251.3118038,
-   "source": "IGN",
-   "title": "China Outright Bans GTA 6 From Livestreaming Sites, But Players Are Still Finding Workarounds",
-   "game": "Grand Theft Auto VI",
-   "event": "gta 6 banned from china livestreams",
-   "msg": 1907
-  },
-  {
-   "id": "a49d60fac5c2",
-   "ts": 1797528253.0729954,
-   "source": "IGN",
-   "title": "How Metro 2039’s Post-Apocalyptic Guns Are Built to Actually Work – IGN First",
-   "game": "Metro 2039",
-   "event": "metro 2039 weapon design details revealed",
-   "msg": 1908
-  },
-  {
-   "id": "13ac7dc055d5",
-   "ts": 1797528254.8168643,
-   "source": "GamesRadar",
-   "title": "OG KOTOR star says the remake is \"like the original, only way deeper, way more detailed\"",
-   "game": "Star Wars: Knights of the Old Republic Remake",
-   "event": "kotor remake bastila actress shares details",
-   "msg": 1909
-  },
-  {
-   "id": "862be882a690",
-   "ts": 1797528256.7184556,
-   "source": "Insider Gaming",
-   "title": "Sony in No Rush to Push Next-Gen PlayStation 6, CEO Says",
-   "game": "",
-   "event": "sony ceo no rush for playstation 6",
-   "msg": 1910
-  },
-  {
-   "id": "0174bee87e17",
-   "ts": 1797528329.4562352,
-   "source": "Eurogamer",
-   "title": "Clutch is a triple-threat: three racing games in one eccentric, story-led, open-world racing game - but is that enough to stand out from the pack?",
-   "game": "Clutch",
-   "event": "maverick games reveals clutch racing game details",
-   "msg": 1911
-  },
-  {
-   "id": "28430209b520",
-   "ts": 1797528331.229788,
-   "source": "Polygon",
-   "title": "The Game Awards 2026 Officially Set Massive New Viewership Record",
-   "game": "",
-   "event": "the game awards 2026 sets viewership record",
-   "msg": 1912
-  },
-  {
-   "id": "49933a666e9b",
-   "ts": 1797528337.727581,
-   "source": "Polygon",
-   "title": "Clutch’s Developers Want to Do Something Forza Horizon ‘Never’ Could",
-   "game": "Clutch",
-   "event": "maverick games explains clutch ambition interview",
-   "msg": 1913
-  },
-  {
-   "id": "2bba22f051a8",
-   "ts": 1797530561.918977,
-   "source": "Polygon",
-   "title": "After 3 Hours, Clutch Isn’t Quite the Forza Horizon Replacement We Expected Yet",
-   "game": "Clutch",
-   "event": "clutch preview impressions racing game",
-   "msg": 1914
-  },
-  {
-   "id": "9510b843d472",
-   "ts": 1797530563.6213398,
-   "source": "Eurogamer",
-   "title": "Following the reveal of Injustice 3, fighting game players are reminiscing about the series' best - and wackiest - moments",
-   "game": "Injustice 3",
-   "event": "injustice 3 fans reminisce best moments",
-   "msg": 1915
-  },
-  {
-   "id": "21f8e389a783",
-   "ts": 1797530565.3273983,
-   "source": "GamesRadar",
-   "title": "RPGs like Baldur's Gate 3 \"stand on the shoulders of what BioWare helped build,\" says Mass Effect and Dragon Age star",
-   "game": "Baldur's Gate 3",
-   "event": "bioware legacy discussed by rpg star",
-   "msg": 1916
-  },
-  {
-   "id": "316b46a67346",
-   "ts": 1797530567.2820485,
-   "source": "GamesRadar",
-   "title": "FF7 Revelation lead has 1 regret about the remake, even if the plot \"would have completely changed\"",
-   "game": "Final Fantasy VII Remake",
-   "event": "ff7 remake lead talks about plot regret",
-   "msg": 1917
-  },
-  {
-   "id": "be1477360cf3",
-   "ts": 1797530651.1591654,
-   "source": "GamesRadar",
-   "title": "The Witcher 4 is sticking with schools despite book author Andrzej Sapkowski's opinion, CDPR says",
-   "game": "The Witcher 4",
-   "event": "the witcher 4 keeps witcher schools",
-   "msg": 1918
-  },
-  {
-   "id": "7db6cda8f1e1",
-   "ts": 1797532161.6860383,
-   "source": "PC Gamer",
-   "title": "Phantom Blade Zero made me feel like a martial arts badass in a way few other games have—a panacea for any boss-battered soul",
-   "game": "Phantom Blade Zero",
-   "event": "phantom blade zero hands on preview impressions",
-   "msg": 1919
-  },
-  {
-   "id": "128804874215",
-   "ts": 1797532163.3249562,
-   "source": "GamesRadar",
-   "title": "Witcher 4 dev on Lady Gaga: \"She is Aurelia, she is, on all the layers, amazing\"",
-   "game": "The Witcher 4",
-   "event": "lady gaga character aurelia in the witcher 4",
-   "msg": 1920
-  },
-  {
-   "id": "442aeda20012",
-   "ts": 1797532164.8950744,
-   "source": "PC Gamer",
-   "title": "The Steam Winter Sale returns for 2026",
-   "game": "",
-   "event": "steam winter sale 2026 begins",
-   "msg": 1921
-  },
-  {
-   "id": "70872ca350fa",
-   "ts": 1797532166.62484,
-   "source": "PC Gamer",
-   "title": "A notorious puzzle stumped this roguelike's community for seven years, then it was solved using AI: 'It's like running a marathon 90% of the way and then I pick you up with a golf cart'",
-   "game": "Noita",
-   "event": "noita 7 year puzzle solved using ai",
-   "msg": 1922
-  },
-  {
-   "id": "9ce1abcd9d46",
-   "ts": 1797535144.652073,
-   "source": "Insider Gaming",
-   "title": "Until Dawn 2 Out of Development, Getting Ready for Physical Release",
-   "game": "Until Dawn 2",
-   "event": "until dawn 2 goes gold",
-   "msg": 1923
-  },
-  {
-   "id": "60af717c6920",
-   "ts": 1797535146.29424,
-   "source": "GamesRadar",
-   "title": "In the age of AI, Sony CEO knows \"people are drawn to the stories of the artists themselves\"",
-   "game": "",
-   "event": "sony ceo on ai and creators",
-   "msg": 1924
-  },
-  {
-   "id": "0dd5cc03c1c2",
-   "ts": 1797537323.59672,
-   "source": "IGN",
-   "title": "Inspired by Red Dead Redemption 2, CD Projekt Built a Team Just to Make Side Content in The Witcher 4",
-   "game": "The Witcher 4",
-   "event": "cdpr creates witcher 4 side content team",
-   "msg": 1925
-  },
-  {
-   "id": "fbc3453c1844",
-   "ts": 1797537325.2597299,
-   "source": "IGN",
-   "title": "World First Path of Exile 2 Level 100 Character Comes After 92 Hours of Grinding and Hundreds of Exalted Orbs",
-   "game": "Path of Exile 2",
-   "event": "path of exile 2 first level 100",
-   "msg": 1926
-  },
-  {
-   "id": "366db86d11da",
-   "ts": 1797537326.965444,
-   "source": "IGN",
-   "title": "The Duskbloods Will Be Fortnite for Goths (and Deep-Sea Divers)",
-   "game": "The Duskbloods",
-   "event": "fromsoftware the duskbloods preview details",
-   "msg": 1927
-  },
-  {
-   "id": "3a9a3c5b2774",
-   "ts": 1797541585.718963,
-   "source": "GamesRadar",
-   "title": "Onimusha: Way of the Sword director says \"if we do make another game\" it should keep \"core elements\"",
-   "game": "Onimusha",
-   "event": "onimusha director talks about core elements for potential sequel",
-   "msg": 1928
-  },
-  {
-   "id": "e41db41fa6a3",
-   "ts": 1797541587.5530078,
-   "source": "Insider Gaming",
-   "title": "Injustice 3 Teases New Reveal for January 2027",
-   "game": "Injustice 3",
-   "event": "injustice 3 new reveal teased for january 2027",
-   "msg": 1929
-  },
-  {
-   "id": "01ebb1de38e7",
-   "ts": 1797541589.388804,
-   "source": "Insider Gaming",
-   "title": "Guild Wars 3 Unveils New Playable Species",
-   "game": "Guild Wars 3",
-   "event": "guild wars 3 unveils new playable species vahti",
-   "msg": 1930
-  },
-  {
-   "id": "fe599f508bde",
-   "ts": 1797543754.4201744,
-   "source": "IGN",
-   "title": "Path of Exile 2 Patch Should Make Your Armies Much Less Expensive",
-   "game": "Path of Exile 2",
-   "event": "path of exile 2 patch reduces army costs",
-   "msg": 1931
-  },
-  {
-   "id": "7ac70dde2d11",
-   "ts": 1797543755.9889958,
-   "source": "PC Gamer",
-   "title": "Paradox employees told to embrace AI or else: 'Be ready to show where AI is part of your work and to explain where it is not'",
-   "game": "",
-   "event": "paradox mandates ai usage for employees",
-   "msg": 1932
-  },
-  {
-   "id": "c03cef7933a5",
-   "ts": 1797545912.5865152,
-   "source": "GamesRadar",
-   "title": "Epic COO who said AI could make a game like GTA doubles down, says it would take \"3 to 4 months\"",
-   "game": "Grand Theft Auto VI",
-   "event": "epic coo claims ai could make gta in months",
-   "msg": 1933
-  },
-  {
-   "id": "b6d6fab99d6f",
-   "ts": 1797545914.2677147,
-   "source": "GamesRadar",
-   "title": "Yakuza boss doesn't care if women drop the series \"as long as men were able to take their place\"",
-   "game": "Like a Dragon",
-   "event": "yakuza boss controversial comment on female players",
-   "msg": 1934
-  },
-  {
-   "id": "cebb42522780",
-   "ts": 1797545916.004886,
-   "source": "GamesRadar",
-   "title": "Pragmata producer agrees \"it has the possibility to continue\" as Capcom ponders a sequel",
-   "game": "Pragmata",
-   "event": "capcom ponders pragmata sequel possibilities",
-   "msg": 1935
-  },
   {
    "id": "49ba8dd978a9",
    "ts": 1797556778.4311023,
@@ -4044,229 +3730,45 @@
    "game": "Metro 2039",
    "event": "russia declares 4a games undesirable organization",
    "msg": 2259
+  },
+  {
+   "id": "f3a8420a60c0",
+   "ts": 1798756798.678745,
+   "source": "Polygon",
+   "title": "GTA 6 Update Quietly Hides a Highly-Requested Feature, but There’s a Catch",
+   "game": "Grand Theft Auto VI",
+   "event": "gta 6 datamine reveals vignette option",
+   "msg": 2260
+  },
+  {
+   "id": "8e94c01f9bf7",
+   "ts": 1798756800.4306307,
+   "source": "Eurogamer",
+   "title": "GTA 6 has sold over 65 million copies, according to new analyst estimates",
+   "game": "Grand Theft Auto VI",
+   "event": "gta 6 reaches 65 million sales",
+   "msg": 2261
+  },
+  {
+   "id": "baf87c617d08",
+   "ts": 1798756929.2126322,
+   "source": "Polygon",
+   "title": "5 Surprising Truths Hiding in Steam's Best-Selling Games of 2026",
+   "game": "",
+   "event": "steam best selling games trends report",
+   "msg": 2262
+  },
+  {
+   "id": "766e4159186f",
+   "ts": 1798756930.982835,
+   "source": "Polygon",
+   "title": "The Witcher 3 Director Spent 14 years in Geralt's World. His New RPG Needed To Get away from It",
+   "game": "The Blood of Dawnwalker",
+   "event": "the blood of dawnwalker director interview",
+   "msg": 2263
   }
  ],
  "pending": {
-  "2bba22f051a8": {
-   "url": "https://www.polygon.com/clutch-hands-on-preview/",
-   "source": "Polygon",
-   "title": "After 3 Hours, Clutch Isn’t Quite the Forza Horizon Replacement We Expected Yet",
-   "summary": "Clutch, Maverick Games' take on the Forza Horizon formula, is a promising racing game that needs a bit of tuning before launch.",
-   "content": "With a series as successful as Forza Horizon , there’s not much need to change. Developer Playground Games has found consistency repeating its winning open-world driving formula in new locations every few years. But a little competition is healthy every now and then to keep a series from stalling out. In that way, Clutch might just be the friendly rival Forza has always needed.",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/clutch-racing-cars.png",
-   "ts": 1797530561.9189832,
-   "msg": 1914
-  },
-  "9510b843d472": {
-   "url": "https://www.eurogamer.net/injustice-3-fighting-game-players-look-back-at-series",
-   "source": "Eurogamer",
-   "title": "Following the reveal of Injustice 3, fighting game players are reminiscing about the series' best - and wackiest - moments",
-   "summary": "One of the biggest reveals during The Game Awards 2026 was, of course, Injustice 3 , with NetherRealm chief creative officer Ed Boon walking on stage and giving the world the first official look at the studio's next DC fighter. In the wake of this announcement, fighting game fans are looking back at the series' most wild and madcap moments. Read more",
-   "content": "",
-   "image": "https://assetsio.gnwcdn.com/injustice-3-looking-back-custom-header.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "ts": 1797530563.6213453,
-   "msg": 1915
-  },
-  "21f8e389a783": {
-   "url": "https://www.gamesradar.com/games/rpg/rpgs-like-baldurs-gate-3-stand-on-the-shoulders-of-what-bioware-helped-build-says-mass-effect-and-dragon-age-star/",
-   "source": "GamesRadar",
-   "title": "RPGs like Baldur's Gate 3 \"stand on the shoulders of what BioWare helped build,\" says Mass Effect and Dragon Age star",
-   "summary": "She calls the EA studio's closure \"anticlimactic\" in the wake of its legacy",
-   "content": "<p>Jasmine is a Senior Staff Writer at GamesRadar+. Raised in Hong Kong and having graduated with an English Literature degree from Queen Mary, University of London, she started her games journalism career as a freelancer with TheGamer and Tech Radar Gaming before joining GamesRadar+ full-time in 2023. (You might also have seen a few of her shorter reviews printed in SFX Magazine!)</p><p>As part of the Features team, her duties include attending game previews and key international conferences such as Gamescom and Digital Dragons in between regular interviews, opinion pieces, and the occasional news or guides stint. In her spare time, you'll likely find Jasmine thinking/talking about Resident Evil, purchasing another book she's unlikely to read, or complaining about the weather.</p> Alix Wilton Regan of Tomb Raider, Mass Effect , and Dragon Age fame has spoken out on the unfortunate shuttering of BioWare, calling the studio's closure \"anti-climactic\", yet nevertheless influential. \"Studios like Larian and Remedy stand on the shoulders of what BioWare helped to build,\" she tells IGN in an interview . The actress says she \"genuinely cried\" when she heard the news, immediately calling up fellow Mass Effect alumni pals Alli Hillis (Liara) and Jennifer Hale (Commander Shepard) in shock. The trio were \"really gutted, really sad\", but she seemed to have mostly felt a profound sense of loss. \"It just felt like such an anticlimactic ending, such an anticlimactic ousting, of a studio that has been so important to video game culture,\" Wilton Regan said, specifically when it comes to its storylines. \"BioWare has been an absolute titan of the industry for the last 30 years, and studios like [ Baldur's Gate 3 developer] Larian or studios like [ Alan Wake 2 developer] Remedy stand on the shoulders of what BioWare helped to build. \"Of course they stand there on their own right,\" she clarifies, \"but BioWare really helped to build something in terms of narrative, in terms of player choice, in terms of the storyline, in terms of the depth and the quality on the Mass Effect games and the Dragon Age games.\" The loss was twofold; \"For me, a part of it was about losing [...] the incredible devs, those incredible minds, [but] it was also about the way they were shut[down]. It just seems so unjust.\" Wilton Regan is far from the only one who feels that way. BioWare's closure came with the dual sting of the cancellation of Mass Effect 5 , making for one of the year's biggest heartbreaks in the gaming industry. It's fair to point out the connective tissue between Larian and BioWare, too, considering that BioWare developed Baldur's Gate 2 and laid the foundation for Larian to work from. Mass Effect actor wants \"someone to buy\" the IP and bring the OG cast back, just like the KOTOR Remake: \"We would all step back in a heartbeat\"",
-   "image": "https://cdn.mos.cms.futurecdn.net/sNVjsSTFAEaGhD6nTpGSJT-1920-80.jpg",
-   "ts": 1797530565.3274024,
-   "msg": 1916
-  },
-  "316b46a67346": {
-   "url": "https://www.gamesradar.com/games/final-fantasy/final-fantasy-7-revelation-lead-has-1-regret-about-the-remake-trilogy-even-if-it-would-have-completely-changed-the-storyline/",
-   "source": "GamesRadar",
-   "title": "FF7 Revelation lead has 1 regret about the remake, even if the plot \"would have completely changed\"",
-   "summary": "Ultimately, he stands by his decision",
-   "content": "<p>Anthony is an Irish entertainment and games journalist, now based in Glasgow. He previously served as Senior Anime Writer at Dexerto and News Editor at The Digital Fix, on top of providing work for Variety, IGN, Den of Geek, PC Gamer, and many more. Besides Studio Ghibli, horror movies, and The Muppets, he enjoys action-RPGs, heavy metal, and pro-wrestling. He interviewed Animal once, not that he won’t stop going on about it or anything.</p> We're rapidly approaching Final Fantasy 7 Revelation right now, and the climax to Square Enix's mammoth redux of the genre-defining PS1 JRPG. It marks the end of what's been a decade of work for the development team, and although he's proud of everything they've accomplished, one lead has a particular area he'd revisit again if he could. Naoki Hamaguchi, co-director of Revelation and overseer of the new Final Fantasy 7 trilogy, talked about his regrets involving the three releases with French outlet JeuxVideo . An aspect he admits to wrestling with is putting \"more freedom in Remake's Midgar,\" where the first entry is largely set. \"You are a bit short on time [in Midgar] because it's essentially a race,\" he explains. \"So while I think it would have been good to give more freedom to players, if we had done that, it would have completely changed the storyline.\" It's somewhat of a surprising response, since Final Fantasy 7 Remake actually gives Midgar a lot more room in the overall story than in the original release. This is in large part due to, as Hamaguchi alludes to, the fact that you're hot-stepping through that entire portion. You've got Barrett, Cloud and Tifa destroying the Mako reactor, before Aerith is introduced in the slums, only to be kidnapped by the Turks. Cloud and the other two rescue her and they hightail it out of the dystopian metropolis before Shinra catches up to them again. There's a particular urgency to it that's less pronounced in Remake, letting it all breathe. Hamaguchi believes he \"made the right choice,\" in maintaining some sense of urgency and still pulling players away from the metal city for Rebirth and now Revelation. Perhaps we'll get to go back for the finale, even if it'll never quite be the same. Final Fantasy 7 Remake trilogy was so risky that it \"sends shivers down my spine,\" lead says, but he wouldn't change the JRPG's 3-part split: \"We would have had to cut too much\"",
-   "image": "https://cdn.mos.cms.futurecdn.net/u4VJrdiLWTwGdLq4vS9STK-1920-80.jpg",
-   "ts": 1797530567.2820518,
-   "msg": 1917
-  },
-  "be1477360cf3": {
-   "url": "https://www.gamesradar.com/games/the-witcher/the-witcher-4-is-sticking-with-schools-despite-book-author-andrzej-sapkowskis-opinion-on-them-cd-projekt-red-says-the-concept-of-schools-is-extremely-valuable/",
-   "source": "GamesRadar",
-   "title": "The Witcher 4 is sticking with schools despite book author Andrzej Sapkowski's opinion, CDPR says",
-   "summary": "Developers \"want to make schools a real thing\"",
-   "content": "<p><br></p> The Witcher 4 isn't shying away from the concept of schools – a concept that The Witcher books from Andrzej Sapkowski, CD Projekt Red's source material, don't actually include themselves. Well, not by the author's intention, anyway. Sapkowski himself has spoken out on the matter before , explaining that a line about the \"school of the wolf\" – Geralt's own, if you will – made its way into his book, The Last Wish, but it wasn't correct. That's why no other book mentions schools… but the games certainly do, and The Witcher 4 is shining the spotlight on witchers from various such schools. CD Pojekt Red doubles down on that choice in a new interview with PC Gamer . \"Introducing a new Witcher from School of Griffin is a big thing for us because we want to make schools a real thing,\" game director Sebastian Kalemba says. \"A school is not only a medallion, but it's everything else, too.\" It's a distinction – a marker of background, personality, and place within The Witcher's lore. For the Griffin school, which is tied with royalty and \"supported by the king, this means a royal duty. Their style of fighting depends on this unique background, too. As the Witchers under the Griffin school hail from Kovir, \"a hazardous place\" with formidable foes, their combat (and weaponry) reflects their experience. CD Projekt Red isn't put off by Sapkowski's opinion on schools in the series, either. Kalemba states as much, describing how the studio's canon is just that – its established canon, founded on the books, but not necessarily the same. \"Andrzej, I adore him, and he created an amazing world, but the way we approach the books and our games for us is canon,\" as Kalemba details. \"So, when Andrzej leaves us some breadcrumbs, it's great.\" What CD Projekt Red does with said breadcrumbs is up to the developers producing The Witcher RPGs – and when it boils down to the whole concept of schools, it's one they'd prefer to expand on. In fact, Kalemba concludes, \"The concept of schools is extremely valuable.\" There's plenty of world-building opportunity and more within it, so they're keen to work with it – and honestly, I'm excited to see where they take it in The Witcher 4 myself. The Witcher 4 star Lady Gaga \"actually played\" CD Projekt Red's RPG series before taking the role: \"I already knew the storytelling and the feeling of the world\"",
-   "image": "https://cdn.mos.cms.futurecdn.net/TZmf6q8XLhiK7EqdTm2zW5-1920-80.jpg",
-   "ts": 1797530651.159169,
-   "msg": 1918
-  },
-  "7db6cda8f1e1": {
-   "url": "https://www.pcgamer.com/games/action/phantom-blade-zero-made-me-feel-like-a-martial-arts-badass-in-a-way-few-other-games-have-a-panacea-for-any-boss-battered-soul/",
-   "source": "PC Gamer",
-   "title": "Phantom Blade Zero made me feel like a martial arts badass in a way few other games have—a panacea for any boss-battered soul",
-   "summary": "The rule of cool.",
-   "content": "null I played a lot of games in 2026—a pretty standard state of affairs as PC Gamer's primary writer of guides. From Zero Company, to The Blood of Dawnwalker, to Halo: Campaign Evolved, to Black Flag Resynced, to Palworld… you get the picture. But out of all the games I played this year, none impressed my action-loving sensibilities quite so much as Phantom Blade Zero. Personal Pick (Image credit: Future) In addition to our main Game of the Year Awards 2026 , each member of the PC Gamer team is shining a spotlight on a game they loved this year. We'll post new personal picks each day throughout the rest of the month. You can find them all here . It wowed me so much that after guiding the game and completing it, I also took on our review , feeling that it would, frankly, be a crime to let such a strong GOTY contender's praises go unsung. And when the site outvoted me and gave the action crown to Onimusha in our GOTY awards , I once again decided to go to bat. What makes Phantom Blade Zero so worthy of praise? For me it comes down to the idea of feel gud, not git gud. It's easy to make a hard action game. What's far more challenging is creating one that makes you feel skillful even when you're not: that conjures a skin-of-your-teeth fantasy where you just about drag yourself through each boss, taking everything it throws at you, before (usually) emerging triumphant. It's a game that recognises the value of momentum, and rather than insisting in that often boresome soulslike fashion that you bash your head against every encounter, it maintains pace, simply adding more bosses instead. Bosses with fun concepts, dramatic spectacle, plus cool weapons and tools to claim, each a delicious morsel for you to sample as you explore and push on through the game's world platter. S-Game Studios S-Game Studios S-Game Studios S-Game Studios S-Game Studios S-Game Studios S-Game Studios S-Game Studios S-Game Studios S-Game Studios Fundamentally, Phantom Blade Zero is a bloody good action game. And it's made even better for all the ways it isn't soulslike. You've got bells (bonfires), remnant echoes (souls), and Phantom Edges (Sekiro's shinobi tools), but it smartly does away with much of the tired old furniture. You don't lose remnant echoes when you die, enemies don't respawn if you rest, and bosses don't return to their first phase, to name a few. Phantom Blade Zero is a bloody good action game. And it's made even better for all the ways it isn't soulslike. And I was surprised by how excising these sacrosanct soulslike elements from the action formula makes for a better game. As someone who's played all Dark Souls, has over 850 hours in Elden Ring, and is even replaying Dark Souls 2 via Yui's excellent seamless co-op mod at the moment (because I like pain I guess), it made me ponder if perhaps Souls' influence on the action genre has gotten a little out of hand. For me, Phantom Blade Zero does what Black Myth Wukong failed to: It carves its own space in the action genre notably distinct from Souls and Sekiro. It also has a story that's significantly more parsable than Wukong ever was. While that game definitely had its moments of spectacle (and even some that PBZ cribs, like the animated cutscenes), I was barely able to comprehend what was going on, and I'm not someone unfamiliar with Chinese mythology. By comparison, Phantom Blade Zero is a classic kung fu revenge story. Soul, the protagonist, is betrayed by his sworn brother and the order he serves, so travels to the town of Pangzhen to confront them. Along the way, he learns the story of the region's martial sects trading their humanity for power, the mysterious cosmic entity known as the Lady of the Veil, and why everyone is also being turned into living puppets. It makes for a much darker, pulpier version of Wuxia than Black Myth Wukong, what the developer calls kungfupunk, channeling influence from kung fu movies and elements of wild west into a far dirtier yet more digestible form of the",
-   "image": "https://cdn.mos.cms.futurecdn.net/GfQp6tyYRLedtwVgd6u2gn-1920-80.jpg",
-   "ts": 1797532161.6860442,
-   "msg": 1919
-  },
-  "128804874215": {
-   "url": "https://www.gamesradar.com/games/the-witcher/quote-of-the-day-from-witcher-4-dev-on-lady-gaga-she-is-aurelia-she-is-on-all-the-layers-amazing/",
-   "source": "GamesRadar",
-   "title": "Witcher 4 dev on Lady Gaga: \"She is Aurelia, she is, on all the layers, amazing\"",
-   "summary": "Ooh la la",
-   "content": "null This is Quote of the Day, a daily column exclusive to GamesRadar+ members, highlighting the biggest talking points from major industry trends and our extensive magazine archive. Lady Gaga's presence in The Witcher 4 was arguably the moment of The Game Awards last week, but CD Projekt has spent the intervening days making it clear that this is no simple bit of stunt casting. Much like Keanu Reeves and Idris Elba before her, Gaga is set to play a significant part in the RPG - and it sounds as though she's determined to make her own mark on the character of Aurelia. Speaking with GamesRadar+ after the reveal, CDPR cinematic director Kajetan Kapuscinski explained that while you can never be sure how working with a big name actor will go, Lady Gaga was \"instantly\" invested in Aurelia; \"She started to ask questions, to put in her ideas,\" very early on, \"and from that moment, it just became a cool collaboration of how to make Aurelia Vanderhoff the best character we can.\" For production director Malgorzata Mitrega, that investment paid off quickly: \"She was doing the feedback for both the human form - the profile of the character, but then on the visual of the character, and then on the creature that is behind the character and some background for it.\" That feedback, Mitrega says \"was really amazing - a few times, we were like 'oh, this is actually a good question.\" So good, in fact, were Gaga's probing queries about Aurelia, that Mitrega says it made the developers \"think about the character a bit more as well.\" For Mitrega, the true moment of realization as to just how effective the casting was came when Lady Gaga stepped on stage at The Game Awards; \"She was so powerful on the stage, I though 'oh my god, she is Aurelia. She is, on all the layers, amazing. It's a really powerful character, and the creature part is something we tease, but it became more than that, and she's really nailing it down.\" Perhaps for long-time fans, that's the kind of behavior that's just expected of Lady Gaga. A consummate performer who seems to have thrown herself into her acting career as much as her music career, perhaps it's no real surprise that she'd so successfully embody a role in this new medium. But it's far from a guarantee - even from experienced actors, there have certainly been cameo roles that feel cheap, or expose their relative lack of experience working in performance capture or in the dialogue format of a game. I don't particularly care to name names, but I'll say there's at least one 'big' casting in 007: First Light that really didn't work for me, and that's a game that requires a lot less buy-in when it comes to understanding the lore of the world you're working in. As a big Witcher fan, I think Mitrega's effusive praise is a very good sign. I'm a little disappointed that we'll be waiting at least 12 more months to get a chance to see most of Gaga's performance for ourselves, but hey - at least there's Songs of the Past to look forward to in the meantime.",
-   "image": "https://cdn.mos.cms.futurecdn.net/LrR4yUNpygotVwyvxwoVoS-1920-80.jpg",
-   "ts": 1797532163.32496,
-   "msg": 1920
-  },
-  "442aeda20012": {
-   "url": "https://www.pcgamer.com/games/steam-winter-sale-2026-live/",
-   "source": "PC Gamer",
-   "title": "The Steam Winter Sale returns for 2026",
-   "summary": "Big discounts on thousands of games, plus Steam Award voting and more.",
-   "content": "null It's December 17, and you know what that means—at least, you do if you've been following along with our always-fresh, never-frozen guide to Steam sale dates : That's right, the 2026 Steam Winter Sale is live! All due respect to GOG and Epic , but this is the big one: Discounts on thousands of games, some of them very deep, on the biggest PC gaming store on the planet. It's downright discounty! (That will make more sense once you've watched the video.) We'll be cooking up a list of recommended dealios to help you get the ball rolling, once the inevitable opening-bell crush dies down. In the meantime, don't forget that the start of the Steam Winter Sale also means that Steam Awards voting is open, so you can go cast your ballots for your faves. Winners will be announced on January 2. For more amusements while you wait, be sure to check out your Steam Replay: PC Gamer's Jody Macgregor warned earlier this week that it will \"shame us with the number of hours we spent in idle and incremental games ,\" and hoo boy, he wasn't kidding: (Image credit: Steam) In my defense, this was for work. Mostly. You can't prove otherwise. A bigger-picture review of the year on Steam will be shared on December 29 with \"a by-the-numbers look at 2026\" on the platform: The most played games, top new releases, and \"a closer look at what everyone on Steam seemed to be playing across all different genres and themes, as well as how they played those games and which ones stood out.\" The 2026 Steam Winter Sale is live now and runs until 10 am PT/1 pm ET on January 4. Kwizly poll: How many games did you finish this year? Steam sale dates : When's the next event? Epic Store free games : What's free right now? Free PC games : The best freebies you can grab 2026 games : This year's upcoming releases Free Steam games : No purchase necessary",
-   "image": "https://cdn.mos.cms.futurecdn.net/G7NbZ2yghHahJFD5etbckd-1920-80.jpg",
-   "ts": 1797532164.895078,
-   "msg": 1921
-  },
-  "70872ca350fa": {
-   "url": "https://www.pcgamer.com/games/roguelike/a-notorious-puzzle-stumped-this-roguelikes-community-for-seven-years-then-it-was-solved-using-ai-its-like-running-a-marathon-90-percent-of-the-way-and-then-i-pick-you-up-with-a-golf-cart/",
-   "source": "PC Gamer",
-   "title": "A notorious puzzle stumped this roguelike's community for seven years, then it was solved using AI: 'It's like running a marathon 90% of the way and then I pick you up with a golf cart'",
-   "summary": "Noita's furiously complex Eye cipher has apparently been broken with the aid of LLMs.",
-   "content": "<p>Rick has been fascinated by PC gaming since he was seven years old, when he used to sneak into his dad's home office for covert sessions of Doom. He grew up on a diet of similarly unsuitable games, with favourites including Quake, Thief, Half-Life and Deus Ex. Between 2013 and 2022, Rick was games editor of Custom PC magazine and associated website <a href=\"http://bit-tech.net/\" target=\"_blank\">bit-tech.net</a>. But he's always kept one foot in freelance games journalism, writing for publications like Edge, Eurogamer, the Guardian and, naturally, PC Gamer. While he'll play anything that can be controlled with a keyboard and mouse, he has a particular passion for first-person shooters and immersive sims.</p> Noita , the 2020 roguelike where every pixel is simulated, is a game that's full of mysteries. Most of those mysteries boil down to saying \"Ooh, what does this wand do?\" before blowing yourself up. But others are much more involved. One of the most complex series of conundrums in Noita are its \"Eye\" puzzles, where patterns of pixel-y eyes can be found lining the walls in various locations. The patterns clearly represent some form of code. But figuring it out has proved tricky. So tricky, in fact, that the Noita community has spent years trying to solve it. The good news is, the puzzles now appear to have been solved. The, er, other news is—well, it's AI isn't it? It's always bloody AI now. The solution was detailed in a video by YouTuber Yapsome . I'm not going to give you the specifics, because the solution is preposterously complicated and my fingers would fall off trying to type it all out. But to give you the summary of the summary, each direction any given eye is looking represents a number from 1 to 4. These eyes are then separated into groups of three, from which point you [insert absurd cryptographic calculation process here]. This eventually reveals a bunch of philosophical sayings about knowledge and God, such as \"What is more valuable? Gold or the knowledge to make gold? The knowledge to make gold, of course.\" It's truly wild, the kind of thing that would seem impossible for a person to solve, were it not the fact that it took a person to come up with it in the first instance. And the community apparently came pretty close to solving it, working together in an exhaustive Google doc over the course of seven years. But then someone came along and threw an LLM at it, and the AI just farted out the answer. The Noita community is, shall we say, divided on how the puzzle was eventually solved. Some have interpreted AI cracking the puzzle as proof that it is \"miracle tech\", while others have pointed out that the community had already got most of the way there, and the tech had merely cribbed off this work to arrive at the final solution (a behaviour which generative AI certainly has precedent for). Another viewpoint, one described in detail by Reddit user FlakyMidnight5526, is that the solution to the puzzle wasn't really the point. It was the act of engaging with that puzzle in the first place. Using AI to solve it is like looking up the answers to a cryptic crossword. You can do that, but then why bother with the puzzle at all? User Uggroyahigi puts it another way. \"It's like running a marathon 90% of the way and then I pick you up with a golf cart.\" As FlakyMidnight points out, the apparent solutions to Noita's Eye puzzle are strangely apposite here—what is more valuable, gold, or the knowledge to make gold? The knowledge to make gold, of course. One perspective that's missing here is that of the developers—Nolla Games. Do they feel this is an appropriate method for solving their puzzle? Did they expect it to be solved? Is the solution actually accurate? I've sent them a request for comment and will update this article if I receive a response. 2027 games : All the upcoming games Best PC games : Our all-time favorites Free PC games : Freebie fest Best FPS games : Finest gunplay Best RPGs : Grand adventures Best co-",
-   "image": "https://cdn.mos.cms.futurecdn.net/hdSiuYBDAzk6Bo3VDpxYLD-1920-80.jpg",
-   "ts": 1797532166.6248496,
-   "msg": 1922
-  },
-  "9ce1abcd9d46": {
-   "url": "https://insider-gaming.com/until-dawn-2-out-of-development-getting-ready-for-physical-release/",
-   "source": "Insider Gaming",
-   "title": "Until Dawn 2 Out of Development, Getting Ready for Physical Release",
-   "summary": "Until Dawn 2 has officially gone gold and is getting ready for the physical release as the January 28 release date gets closer. The post Until Dawn 2 Out of Development, Getting Ready for Physical Release appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1797535144.6520803,
-   "msg": 1923
-  },
-  "60af717c6920": {
-   "url": "https://www.gamesradar.com/games/sony-ceo-knows-its-easy-to-believe-ai-will-disrupt-the-content-industry-but-people-are-drawn-to-the-stories-of-the-artists-themselves/",
-   "source": "GamesRadar",
-   "title": "In the age of AI, Sony CEO knows \"people are drawn to the stories of the artists themselves\"",
-   "summary": "\"I think that's very encouraging for people who create content\"",
-   "content": "null Where some media CEOs seem to believe that generative AI is a magic wand that can conjure free content that generates infinite money, Sony CEO Hiroki Totoki is more cautious in his estimation of the technology. While he's interested in AI's potential to streamline the creative process, he knows that gamers, filmgoers, and music listeners are already drowning in media and eager to see the human touch. \"There's no doubt that AI is a transformative technology,\" Totoki says in an interview with financial group Mizuho Securities. \"Many songwriters, artists and entertainment production teams are already using AI to create content more efficiently and creatively. But whether everything made with AI catches on or becomes popular is a different question altogether. People won't love the content unless it has something special.\" Content made by AI \"tends to become similar and lose what makes it distinctive,\" Totoki argues. \"Take a step back and there's already more than enough content. There's an enormous amount of music, games, films and shows out there. Out of all of that, our content has to be chosen. In order for it to be chosen, there has to be something special.\" Totoki says that \"we need to understand where that value comes from, then ask whether AI can help us create it more efficiently or give people room to be creative.\" Note that he's asking \" whether AI can help,\" and not \" how AI can help.\" He's not starting with the assumption that AI is absolutely helpful in creative fields – only that it might be. Look, I'm grasping at optimism here, but that's at least a more nuanced take than you see from a lot of CEOs of creative companies. \"It's easy to follow the logic that AI will disrupt the content industry,\" Totoki says. \"But for now, that strikes me as a little too simplistic. Take the Music business. Catalog recordings have continued to account for a growing share of total streaming. The music itself is certainly a factor, but it is also because of the stories behind them. People are drawn to the stories of the artists themselves. I think that's very encouraging for people who create content.\" Sony is a multimedia and technology company that reaches across a wide array of fields. Its gaming division has certainly acted more bullish on AI this year, with Sony Interactive Entertainment president and CEO Hideaki Nishino calling AI an \"important foundational technology supporting our strategy.\" The exact degree to which AI is affecting PlayStation's game creation is essentially invisible to us as players, but Totoki's comments suggest that the company is, at least, being cautious about deploying it in creative fields. Don't take that to mean Sony won't deploy generative AI anywhere if it feels there's some financial benefit, of course. \"We've been talking about music,\" Totoki says, \"but with AI, I think parts of the content production process could start to look similar, whether in music, film or games. That could let us create different kinds of content from a single IP and expand its touchpoints with audiences in various ways, more efficiently and at a lower cost. I think that could be a major benefit of using AI.\" AI matching GTA 6 is a question of when, not if, Tim Sweeney says as fellow Epic Games exec sparks controversy: \"A few weeks or a few months?\"",
-   "image": "https://cdn.mos.cms.futurecdn.net/Ew9bQTUUihnM5rx7nh6UHD-1920-80.jpg",
-   "ts": 1797535146.2942457,
-   "msg": 1924
-  },
-  "0dd5cc03c1c2": {
-   "url": "https://www.ign.com/articles/inspired-by-red-dead-redemption-2-the-witcher-4-side-content",
-   "source": "IGN",
-   "title": "Inspired by Red Dead Redemption 2, CD Projekt Built a Team Just to Make Side Content in The Witcher 4",
-   "summary": "CD Projekt Red built an entire team just to make The Witcher 4’s side activities as exciting and rewarding as the main quests. It’s all thanks to a certain cowboy.",
-   "content": "CD Projekt Red built an entire team just to make The Witcher 4 ’s side activities as exciting and rewarding as the main quests — and it’s all thanks to a certain cowboy. Red Dead Redemption 2 was a big influence on CDPR. Inspired by the way it rewards players who explore, the Polish developer splintered off a team to work on The Witcher 4’s side content. With a team of 500 compared to Rockstar’s 4,700, CDPR knows it can’t do everything. But a stronger sense of exploration is something that could really elevate its RPG series, and something that was lacking in The Witcher 3, which peppered its map with question marks and repeatable content. For us, it’s about picking our battles, choosing the right things,” narrative director Philipp Weber told Bloomberg . “We can’t do everything, so let’s do the things that are most important.\" Game director Sebastian Kalemba called Red Dead Redemption 2 one of his favorite games of all time, proving he has immaculate taste. “The game motivates me enough to not use any fast travel, just roam the world, because I know I’ll encounter something interesting,” Kalemba said. That’s the kind of feeling CDPR wants to bring to The Witcher 4, which features a similarly sweeping open world, where large swathes of natural landscape stretch for miles between towns and cities. Making a team dedicated to side content means they can fill that landscape with more organic encounters and discoveries, rather than relying on map markers, monsters, and Ubisoft-style clean-up activities. “In 2022, when we released the ‘Complete Edition’ of The Witcher 3, I pushed very hard that the default option on our map would turn off all of those question marks,” Weber said. “So maybe that’s a bit of a hint to where the journey is going.” Back in 2025, CDPR showed off a tech demo for The Witcher 4 , which highlighted bespoke tech the team was adding to Unreal Engine, as well as showing a hint of the kind of game the team was making. At one point, protagonist Ciri knocked into an NPC, spilling their basket of fruit on the ground. This prompted pigs to leave their pen to eat the fruit, and a couple of children ran over to grab some before running away. It should be a more reactive and surprising world for players to explore. If you want to know more about the game, check out IGN’s interview with Lady Gaga , who’s playing a monster in The Witcher 4. We also spoke to CDPR about The Witcher 4’s quest design , narrative, and how Ciri’s personality impacts what choices you can make.",
-   "image": "https://assets-prd.ignimgs.com/2026/12/17/ss-437540cf4ea0035d10614c90fade34233132dcb1-1920x1080-1797525899261.jpg",
-   "ts": 1797537323.5967278,
-   "msg": 1925
-  },
-  "fbc3453c1844": {
-   "url": "https://www.ign.com/articles/world-first-path-of-exile-2-level-100-character-comes-after-92-hours-of-grinding-and-hundreds-of-exalted-orbs",
-   "source": "IGN",
-   "title": "World First Path of Exile 2 Level 100 Character Comes After 92 Hours of Grinding and Hundreds of Exalted Orbs",
-   "summary": "Path of Exile 2 hasn't even been out a week, but the race to be the \"Herald of the First Edict\" finally ended last night as ResurrectEndlessFlame, piloted by heygyus#0416, became the first level 100 character at the tail end of a 24-hour stream.",
-   "content": "Path of Exile 2 hasn't even been out a week, but the race to be the \"Herald of the First Edict\" finally ended last night as ResurrectEndlessFlame, piloted by heygyus#0416, became the first level 100 character at the tail end of a 24-hour stream. In just around 5 days, player heygyus#0416 put in a little over 92 hours into his character, hitting level 100 on an Acolyte of Chayula Monk. And, while that would usually be a badge of honor in any ARPG or MMO, in Path of Exile 2, the first character to hit max level is given the option to sacrifice their character to give everyone else in the league a free skill point. And, of course, heygyus did just that. Once you become the first level 100 character in a given league, you can go to the Site of the Chosen and step into a big central chamber. Then, the game will greet you with a choice to become the 'Martyr of the First Edict,' giving you a dialogue box that says \"Your strength is unquestioned. Your resolve unbreakable. Are you ready, Martyr?\" Then, your character gets permanently destroyed and everyone else can then go to the Site of the Chosen and claim a free skill point. Heygyus streamed the event over on Twitch , and he hit max level about 23 hours into a marathon stream. However, he didn't throw himselves into the vat straight away, instead waiting for that 24th hour to tick over. In the meantime he stripped off all of his incredibly powerful gear and either stowed it in his stash or gave it away to his friends. He also took the time to strip all of his ability gems, shoving those in his stash as well, likely so that he could level another seasonal character with a bit less of the grind. Once that was all done, he invited a bunch of friends to his party so that they could warp to the same instance of the Site of the Chosen where he would ultimately sacrifice his character. By the time he actually stepped into the chamber it looked like there were dozens of characters running around in there, and they took the time to organize themselves to take screenshots, and some players even traded him some robes so that he looked like a proper martyr when he stepped into the chamber. But, scrolling back through the VOD, it's impressive just how expensive racing to max level is. Heygyus got there by grinding maps, which is to be expected, but he specifically stacked experience bonuses to do it. Near the end he was running out of the materials to guarantee that affix on his waystones and tablets, and so he went to the market to buy them from other players – and they were expensive . From what I could tell, some players were charging up to 120 Exalted Orbs for each stack, and heygyus was buying stacks of the things. To put that into perspective, I just beat the campaign last night and I have 26 Exalted Orbs. Though, I guess that's the difference between 92 hours of focused grinding and 30 hours of listening to the Hooded One repeatedly tell me that the world is doomed so I can soak up the lore. After heygyus hit max level, he checked his play time, deaths and kills, and it's surprising how many times he died in the process of his feat. Over the 92 hours he clocked so far this league, he died 190 times and killed 1,051,161 monsters. So, if you're playing through PoE 2 and you're worried that you're dying alot, that's just proof that everyone does. Path of Exile 2's full release is off to an excellent start. The game hit almost a million concurrent players when it first dropped, and even at the time of writing, it's holding strong at 467,976 concurrents on Steam alone . That makes it the third-most played game on Steam right now, right under Dota 2 and beating out PUBG. So, while there are some players who might be dreading replaying the campaign over and over in future seasons, things are looking good for Grinding Gear Games' huge ARPG. It doesn't hurt that the developer is already releasing huge fixes for the game .",
-   "image": "https://assets-prd.ignimgs.com/2026/11/06/pathofexile2areturntooriathacts5and6trailer-ign-blogroll-1794004065810.jpg",
-   "ts": 1797537325.2597353,
-   "msg": 1926
-  },
-  "366db86d11da": {
-   "url": "https://www.ign.com/articles/the-duskbloods-will-be-fortnite-for-goths-and-deep-sea-divers",
-   "source": "IGN",
-   "title": "The Duskbloods Will Be Fortnite for Goths (and Deep-Sea Divers)",
-   "summary": "The Duskbloods is FromSoftware's second go at a dedicated PvPvE game, but this time it looks much more full-blooded than Elden Ring Nightreign - will it be 2027's Fortnite for goths?",
-   "content": "FromSoftware is a dab hand at kicking players from all sides – a pastime we now call PvPvE. Demon’s Souls featured a boss controlled by a real person. Dark Souls and Elden Ring players still swap messages of encouragement ( among other things ). Some go further, visiting other worlds to kill their host or help them beat a boss. Elden Ring Nightreign embraced multiplayer entirely, putting players on the same side to face a gnarly roguelike – and although upcoming Switch 2 exclusive The Duskbloods shares many similarities to Nightreign’s ramping power fantasy, friendship is entirely optional. In The Duskbloods’ 30-minute matches, up to eight players compete to earn Virtue whilst hunting for gear and experience. There are plenty of avenues for gaining Virtue, as we found while playing : the PvP-inclined can target other players, whilst shyer folk can earn Virtue through exploration and taking on computer-controlled baddies. Whichever you prefer, what matters is staying ahead – players who fall behind on Virtue are eliminated until just three remain to duke it out, although director Hidetaka Miyazaki has teased an unseen co-operative finale . By embracing that broader spectrum, The Duskbloods promises to be more full-blooded than Nightreign. Git Gun Still, The Duskbloods leans much further into PvP than past FromSoftware titles. The two trailers we’ve seen so far have been packed with clashes between playable Bloodsworn; their vampire-esque powers allowing for lightning-fast dodges, blood magic, and gravity-defying fights above cobbled city streets. “As a general concept, they’re similar to vampires, but they are not portrayed as the horrifying monsters you might associate with traditional vampirism,” Miyazaki told Nintendo . “We tried to extract the sort of romantic aspects we found interesting from concepts such as vampires and ‘blood’ and reinterpreted them as the Bloodsworn [...] Their actions are more dramatic than anything seen in our previous titles.” By embracing a broader spectrum of playstyles, The Duskbloods promises to be more full-blooded than Nightreign. ‘Interesting’ is a heavy-lifter. There’s an old man who can transform into a dinosaur, a deep-sea diver with an old-timey jetpack, and an assassin with a giant snake. Each has their own unique abilities – the diver, Zork, can launch himself as a human missile – and can be customized further by dabbling in their ‘blood history’ to tweak abilities and appearance. They also offer a fair representation of FromSoftware’s looser PvP style, in which there is sometimes only so much you can do about a hitbox bigger than god. Each character could all have been plucked from Bloodborne’s Victorian Gothic style, but their range of archetypes suggest Nightreign was once again a springboard. I spent 40+ hours obsessed with Nightreign’s Raider, sharing a penchant for colossal weapons and poise-parrying bosses ten times his size, and adored the way these heroes squeezed end-game build fantasies into 30-odd minutes of hectic fun. The Duskbloods has an opportunity for all-new fantasies – Miyazaki is partial to Zork, whereas I already have my eye on dino-daddy Senator Samir Patres. By doubling down on player combat in that fresher setting – where players don’t risk being sent back to a distant bonfire or losing hours-worth of Runes – The Duskbloods will likely introduce whole new crowds to the silly thrills of PvP. I’m selfishly glad. I’ve spent hours ambushing players in Marathon, sneaking through Escape from Tarkov raids, and brawling in Dark Souls 3’s unofficial fight clubs. For me, PvPvE requires every letter of its convoluted initials to thrive – not because I want to engage with it every match, but because the unpredictability of real people adds an underlying thrill. FromSoftware knows the value of these mutual spaces like few others, but has rarely committed to them so entirely before – making The Duskbloods a real treat for newcomers and sickos alike. Toothless? If I still can’",
-   "image": "https://assets-prd.ignimgs.com/2026/12/16/lookback-lookforward-theduskbloods-blogroll-1797423453869.jpg",
-   "ts": 1797537326.965458,
-   "msg": 1927
-  },
-  "3a9a3c5b2774": {
-   "url": "https://www.gamesradar.com/games/action/onimusha-way-of-the-sword-director-says-if-we-do-make-another-game-it-should-keep-the-core-elements-of-the-ip-but-build-some-new-experience-around-them/",
-   "source": "GamesRadar",
-   "title": "Onimusha: Way of the Sword director says \"if we do make another game\" it should keep \"core elements\"",
-   "summary": "\"More regular releases would also be great from my point of view\"",
-   "content": "null Onimusha: Way of the Sword has already sold over 2 million copies, putting the long-sleeping series in what certainly seems like a strong position for more full-fat installments. Way of the Sword director Satoru Nihei, speaking with GamesRadar+ (via interpreter), reckons potential future Onimusha games should simultaneously preserve and build on what defined the series up to this point. As part of our big Onimusha: Way of the Sword interview , Nihei examines his personal hopes for the future of Onimusha, joined by producer Akihito Kadowaki. \"If we do make another game,\" Nihei begins, \"it would be important, personally, for us to keep the core elements of the IP intact. For instance, the gauntlet, those mechanics. But also to try and create some new experience for players that builds around that kind of stuff. That's something to hope to see in future titles, and hopefully it won't take another 20 years before we see that.\" Nihei also agrees with Kadowaki on one key point: \"More regular releases would also be great from my point of view.\" Kadowaki specified that he would also be happy to see Onimusha go beyond games with potential \"films or animation or something\" to keep the IP more \"on the forefront regularly.\" However, he says \"there's not necessarily anything in the works at the moment.\" Regarding a new game specifically, Kadowaki adds: \"Game development does take a long time. But next time, if we do have regular releases, we would hope not to take another six years to release the next title.\" Onimusha: Way of the Sword ended up among the gilded ranks of Phantom Blade Zero and Nioh 3 – masterworks, all, you can't go wrong – on Metacritic, right in line with the rest of Capcom's stellar 2026. Our Onimusha: Way of the Sword review praised its satisfying, reborn combat system, which stands out during this Soulslike-heavy time. Check out our best of 2026 coverage for more deep dives on all the year's best games",
-   "image": "https://cdn.mos.cms.futurecdn.net/zSzRuGjaskTLUkU4kC38j-1920-80.jpg",
-   "ts": 1797541585.7189748,
-   "msg": 1928
-  },
-  "e41db41fa6a3": {
-   "url": "https://insider-gaming.com/injustice-3-teases-january-2027-reveal/",
-   "source": "Insider Gaming",
-   "title": "Injustice 3 Teases New Reveal for January 2027",
-   "summary": "NetherRealm Studios shared a Brother Eye teaser for Injustice 3, confirming the next transmission and game details arrive in January 2027. The post Injustice 3 Teases New Reveal for January 2027 appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1797541587.5530128,
-   "msg": 1929
-  },
-  "01ebb1de38e7": {
-   "url": "https://insider-gaming.com/guild-wars-3-unveils-new-playable-species/",
-   "source": "Insider Gaming",
-   "title": "Guild Wars 3 Unveils New Playable Species",
-   "summary": "The vahti have been announced as the fourth playable species for Guild Wars 3, and upcoming MMORPG coming to PC and PS5 in 2027. The post Guild Wars 3 Unveils New Playable Species appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1797541589.3888083,
-   "msg": 1930
-  },
-  "fe599f508bde": {
-   "url": "https://www.ign.com/articles/path-of-exile-2-patch-should-make-your-armies-much-less-expensive",
-   "source": "IGN",
-   "title": "Path of Exile 2 Patch Should Make Your Armies Much Less Expensive",
-   "summary": "Path of Exile 2 is fresh off of a monumental launch, peaking at nearly a million concurrent players. After teasing some of the things it was working on, Grinding Gear Games released its first major patch of the 1.0 release late last night.",
-   "content": "Path of Exile 2 is fresh off of a monumental launch, peaking at nearly a million concurrent players. And after teasing some of the things it was working on , Grinding Gear Games released its first major patch of the 1.0 release late last night. Right off the bat, some of the biggest changes are coming to the league mechanic, where you recruit troops and use them for quasi-RTS battles that typically lead to mini dungeons. When 1.0 launched, some players noticed that recruiting troops was expensive, especially if they lost any battles. Grinding Gear Games responded by cutting the gold cost for recruiting and upgrading troops in half, also increasing the gold rewards at the end of each mission. Beyond the league mechanic, GGG has also re-enabled some of the maps it had to take out of the 1.0 launch due to various bugs, including the Cabaret, the Mezzanine, and a ton more. The developer has also added more enemies from acts five and six to various maps. Of course, there are a swath of bug fixes coming to the game, which is to be expected; while it's technically been in early access since December 2024, the 1.0 release added around 50% more content, most of which hasn't been tested nearly as much as everything in the first four acts. Path of Exile 2 is off to a great start, and if Grinding Gear Games keeps up its approach of listening to the community and fixing problems as they come up, it has a bright future, even if some players are dreading replaying the campaign every time a league launches . We don't have a full review of the game quite yet, as it's quite large, but our review in progress is quite positive. Reviewer Travis Northup says , \"I’m only just starting fresh with a new 1.0 character alongside everyone else today, but I’ve also put around 10 hours into this final version at various preview events leading up to launch, and everything I’ve seen so far has already made me feel like this might just be one of the best ARPGs of all time.\" Path of Exile 2 1.0.0c Patch Notes Conquerors of Wraeclast Changes Halved the Gold cost for recruiting and upgrading Troops in Endgame. Added a cache at the end of every Endgame Conquerors Mission that rewards a good chunk of Gold exclusively to the Map Owner to make up for units lost during the battle. Added \"Veteran\" and \"Elite\" troops that can be found at Recruitment Outposts on the Atlas. Veteran Units have 50% more Army Power, and Elites have 100% more. Conquerors of Wraeclast Reforging currencies have been renamed to distinguish the difference in behaviours in Reforging currencies between Acts 2 and 3: Crimson Copper has been renamed to Sanguar Resin. Crimson Leather has been renamed to Sanguar Thread. Crimson Silver has been renamed to Sanguar Oil. These have also received updated art. Supplies are now revealed alongside other content in an Endgame Map when the boss is defeated and checkpoints are found. Supplies chests now grant the full amount of supplies to all players up to the end of Act 5. Previously players who were not the owner of the area only received half of the supplies. Other areas still have this penalty. Commanders can now get Verisium Alloys from completing Maps while using Expedition Tablets. Conquerors Missions that require a Siege Weapon to attack now display this on their popups. Added info alerts to the Commanders UI to indicate when you are out of Troops. Adjusted the layout of buildings in Ezomyte's Last Bastion. This is just a display change. The Blood Marked Modifier that granted Physical Attack Damage Leeched as Life on Opening Blow now has a value of 30%, instead of 1%. Fixed a bug where Sevira, Sovereign of Silas did not grant credit for The Reaper challenge when killed. Speaking to Doryani in your Hideout will grant you the challenge of defeating Sevira for The Reaper Challenge, if you have previously defeated her. Alternatively you can use the chat-command /recheck_achievements to do so also. Fixed a bug with party play in the Sevira, Sovereign of Sila",
-   "image": "https://assets-prd.ignimgs.com/2026/12/16/poe-br-1797400418647.png",
-   "ts": 1797543754.4201825,
-   "msg": 1931
-  },
-  "7ac70dde2d11": {
-   "url": "https://www.pcgamer.com/software/ai/paradox-employees-told-to-embrace-ai-or-else-be-ready-to-show-where-ai-is-part-of-your-work-and-to-explain-where-it-is-not/",
-   "source": "PC Gamer",
-   "title": "Paradox employees told to embrace AI or else: 'Be ready to show where AI is part of your work and to explain where it is not'",
-   "summary": "Strategy publisher doubles down on AI use following recent controversy, mandating it company-wide.",
-   "content": "null Paradox Interactive is making AI usage mandatory for all employees, according to a Vertical Slice report, and warned that there will be \"consequences\" for employees who don't get in line: \"We will not let anyone opt out.\" The new Paradox policy was shared with employees during a town hall, which included a presentation slide viewed by the site and corroborated by multiple sources that said generative AI is \"a company direction, not a personal choice.\" The slide not just sanctions the use of AI by Paradox employees, but goes as far as to say that Paradox workers will need to \"be ready to show where AI is part of your work and to explain where it is not.\" Responding to employees who took the new marching orders as threatening, Serge de Gosson de Varennes, Paradox's vice president of data, analytics, and AI clarified in Paradox's Slack chat server that AI use would be treated as any other workplace expectation; he also acknowledged that \"the tone landed badly\" for some employees, which he said was \"useful feedback,\" but added that \"it would be dishonest not to make it clear that these expectations come with consequences.\" Understandably, some Paradox employees are not happy with the new mandate. One told Vertical Slice that the AI policy could be used \"to deny promotions and pay bumps,\" while another said they know employees \"who have asked Claude to just create absolutely useless stuff that is never implemented, just so there’s some token usage on their record.\" The use of generative AI at Paradox has been in the spotlight recently thanks to the discovery that AI tools were used extensively in the writing for Crusader King 3's Silk and Silver DLC , which it did not disclose until after the DLC was released and fans began to suspect the presence of gen AI writing. Other Paradox teams subsequently began admitting that, yes, they too are using gen AI for various purposes . Overall, that's gone about as you'd expect: The Silk and Silver DLC has been mauled with more than 1,000 negative Steam user reviews in December, following game director Alexander Oltner's admission that he used used AI to write events for it, which were then crammed into the game without further checks because, well, he's the game director . Crusader Kings 3 itself has seen a comparable influx of negative reviews over the same span, also resulting from the company's embrace of AI. Sources told Vertical Slice that there's been some pushback from employees, but management apparently isn't interested. \"The only thing the company cares about is the bottom line—review-bombing means nothing if people are still buying the games,\" one source said. Another added that responses from Paradox management to AI concerns \"have been extremely patronizing toward the employees asking them.\" Paradox, whose stock was approved for trading on Nasdaq Stockholm in June, played down its AI mandate in a statement provided to the site, saying, \"regrettably, some of the language and tone used in parts of the presentation was unnecessarily aggressive.\" The company said AI is \"a valuable tool,\" and employees are expected to explore how it can be used to \"add value to their work and benefit our players.\" Paradox teams have \"flexibility and freedom\" in how they go about that, but \"we do want them to utilize AI and have a plan for it, as we believe it is a tool that can support us.\" Kwizly poll: How many games did you finish this year? 2027 games : All the upcoming games Best PC games : Our all-time favorites Free PC games : Freebie fest Best FPS games : Finest gunplay Best RPGs : Grand adventures Best co-op games : Better together",
-   "image": "https://cdn.mos.cms.futurecdn.net/Pqk6BtPGwLE966WgdENbad-1920-80.jpg",
-   "ts": 1797543755.989,
-   "msg": 1932
-  },
-  "c03cef7933a5": {
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/epic-coo-who-said-ai-could-make-a-game-like-gta-doubles-down-in-2-000-word-post-my-bet-is-they-could-ship-a-large-single-player-open-world-game-in-3-to-4-months/",
-   "source": "GamesRadar",
-   "title": "Epic COO who said AI could make a game like GTA doubles down, says it would take \"3 to 4 months\"",
-   "summary": "\"The role of the people on the team is to set the direction and inject taste and judgment\"",
-   "content": "null Epic Games chief operating officer Daniel Vogel, who stoked headlines and controversy with recent claims that generative AI tools could produce a game like GTA 6 , has now posted a near-2,000-word argument doubling down. \"My recent remarks have gotten quite a bit of attention, and certainly their fair share of misinterpretation and misrepresentation,\" Vogel observes . \"So let’s answer the question of how AI could help us build a game like GTA. I’m picking GTA because I consider it the pinnacle of technological achievement and ambition.\" The post was shared by Epic CEO Tim Sweeney. Initially, Vogel reasoned that devs looking to use AI tools to build their own GTA would want to start in March, based on projected exponential improvements in frontline AI models, and partly anchored in the advancements demonstrated by OpenAI's GPT 6.3 Astra release. \"You want a small AI-pilled core team of people who deeply understand their respective domains, like engineering, design, animation, level design, art, writing, infrastructure, etc,\" he specifies in his diatribe. \"The role of the people on the team is to set the direction and inject taste and judgment,\" he adds, quietly reducing creators to shepherds guiding AI. \"I don’t think there’s a fundamental reason why AI can’t develop taste, I just don’t think it’s likely to happen in that timeframe.\" It really is hard to read Vogel's vision for game development as anything but a grim, product-above-all factory stamping out same-y versions of existing ideas. \"The human’s job changes,\" he reiterates. \"AI can take out everything that looks like a mistake. Taste is knowing which 'mistakes' to keep, the few risks worth taking. And the craft is protecting them so the AI doesn’t smooth them away.\" The implication here is that AI could, without human intervention, control and therefore optimize out anything interesting, so it would become the job of people to occasionally have a say. Whereas the entire history of human creativity up until a few years ago was about making new things – the same things that AI tools were trained on without permission. \"The craft\" was also in the crafting, not protecting the product from generative AI. (Image credit: Rockstar Games) And yet, Vogel argues, gen AI could be used to make \"a large, single-player, open-world sandbox built around a story and missions\" in a fraction of the eight years that thousands of developers under Rockstar Games spent in full production on GTA 6. But that estimate comes with some qualifiers. \"Give a small team of world-class developers a clear design, working infrastructure and playtesters in March 2027, and my bet is they could ship a large, single-player open-world game in three to four months,\" Vogel adds. \"Maybe I’m off by a few months on the start date or the duration, but I don’t think I’m off by a year.\" How could this not be an insult to the people who made GTA 6? The idea that they aren't In a reply, Vogel says \"no disrespect was intended\" toward Rockstar. \"The opposite actually as I consider GTA VI to be a masterpiece.\" Here it comes: the but. \"That doesn't change the fact though that I believe that AI in the future will allow dramatic acceleration of development of similar games,\" Vogel adds. \"And that future looking development is the topic of my posts.\" Indeed, he reckons AI can handle \"hard-surface modeling, character modeling, animation, world building / level design, 3Cs (character, camera, controls), combat, driving, physics, minigames and world interaction, story, missions and dialogue, voice performances, rendering, streaming, horizontal scaling, playtesting\" with varying degrees of efficacy. (Image credit: Rockstar Games) Vogel does concede that his timeline \"implicitly bakes in knowing what you want to build, which is often more than half of the battle.\" This is where would-be slop merchants often hit a wall. It turns out that when you make a game, you have to make the whole thing . That holds true even when you pay ",
-   "image": "https://cdn.mos.cms.futurecdn.net/DjHygAvVxq5SRXiCL2bj3i-1920-80.jpg",
-   "ts": 1797545912.5865276,
-   "msg": 1933
-  },
-  "b6d6fab99d6f": {
-   "url": "https://www.gamesradar.com/games/yakuza/yakuza-boss-doesnt-care-if-women-drop-the-series-as-long-as-men-were-able-to-take-their-place-and-sales-dont-decline/",
-   "source": "GamesRadar",
-   "title": "Yakuza boss doesn't care if women drop the series \"as long as men were able to take their place\"",
-   "summary": "\"If they were to all disappear it would be fine\"",
-   "content": "null Yakuza, now Like a Dragon, has been one of my favorite gaming franchises for years, but sadly it's been moving more and more toward guilty pleasure territory since series creator Toshihiro Nagoshi was replaced as Ryu Ga Gotoku studio head by Masayoshi Yokoyama in 2021. Don't get me wrong, the series' abysmal representation of women and the LGBTQ+ community has always been uncomfortable for even its most diehard fans, but for a while it seemed RGG was moving in the right direction, retroactively removing transphobic questlines, creating dynamic and powerful female characters, and improving depictions of marginalized communities. It was a little like being a Dragon Ball fan. You knew some of that early stuff was messed up, but you let it slide because the newer stuff is A-OK. Since Yokoyama took over, it's been one indefensible controversy after the next, including the abhorrent casting of a man accused by several women of sexual assault (he publicly admitted to and apologized for one of the incidents), and the apparent removal of a substory that portrayed a transgender woman in a positive light. I can't in good conscious say this latest kerfuffle we're talking about today is the most egregious of the Yokoyama-led RGG, but it is the most bewildering. It does not seem to be an exaggeration or mistranslation to say, during a recent interview, Yokoyama quite literally said he doesn't care if women stop playing Yakuza games, just as long as men replace them and sales don't decline. Again, as a longtime fan of the series, I've tried to find any possible alternate interpretation of this quote, but it seems to be reflective of Yokoyama's genuine intention. (Image credit: Ryu Ga Gotoku Studio) Thanks to Kotaku which obtained an independent, non-machine translation of recent comments first reported by The Nerd Stash , we can reliably report Yokoyama as saying the following in response to a question about whether Yakuza would begin catering more toward women: \"I don't pay it any mind; even now, if they were to all disappear it would be fine – as long as men were able to take their place, right? My real concern is sales declining in general.\" As Kotaku also points out, Japanese-fluent social media users aren't just backing up the earlier, machine-generated translation making the rounds, some of them are saying it might be a little generous. One Reddit user going by AnxiousTerminator , who claims to be fluent in written Japanese, says Yokoyama was talking about \"not wanting to attract women to the game and how all the women could leave right now and it'd be doing him a favour if it meant men would come instead and his sales wouldn't drop.\" Assuming these are accurate reads, this is a shocking and incredibly disappointing admission from Yokoyama, but it's also just downright confusing. Why in the world would the head of a game studio exclude half of the world's population so explicitly? It just doesn't make business sense. I'll be real eager to see what the response from RGG PR looks like, but in the meantime I'm not super proud of that Yakuza poster hanging in my office. I've reached out to Sega for comment, and will update this story if I hear back. Here are the best games of 2026 .",
-   "image": "https://cdn.mos.cms.futurecdn.net/wqjLQDJgoWa2kv4RVmFm8B-1920-80.jpg",
-   "ts": 1797545914.2677202,
-   "msg": 1934
-  },
-  "cebb42522780": {
-   "url": "https://www.gamesradar.com/games/action/pragmata-producer-agrees-it-has-the-possibility-to-continue-beyond-this-one-game-as-capcom-ponders-a-sequel/",
-   "source": "GamesRadar",
-   "title": "Pragmata producer agrees \"it has the possibility to continue\" as Capcom ponders a sequel",
-   "summary": "\"I don't know if there's going to be a sequel or not\"",
-   "content": "null The long road to a Pragmata sequel looks increasingly bright with producer Naoto Oyama now echoing company remarks regarding its franchise potential. Oyama spoke to GamesRadar+ (via interpreter) for our big year-end interview , and touched on the possibility of – whisper it – Pragmata 2. This follows multiple, increasingly definitive nods from other Capcom staff and bigwigs, including Pragmata director Yonghee Cho . In July, Yoshikazu Shimauchi, Capcom's head of finance, accounting, IT, PR, and IR, reasoned that the odds of a sequel are high . \"I definitely think it has the possibility to continue beyond just this one game,\" Oyama agrees. \"One thing I can personally state of my own opinion is that, if a sequel is made, I hope there won't be six years between the initial reveal and the actual release.\" \"I don't know if there's going to be a sequel or not, so I want everyone to imagine on their own, and enjoy imagining,\" he adds. \"I'm aware that many players who have cleared the game are wondering what happens after that ending.\" Having finished (and quite enjoyed) Pragmata myself, I did ask if there are any regrets regarding the ending to Pragmata. Oyama is quick to say that \"the development team had a very clear vision of what they wanted to do, what they wanted players to feel after completing the game that they made, and so they put everything into that, and that ending aligns with it. So, in that sense, I feel that they delivered what they wanted to deliver, so in that sense, again, no regrets there. If a sequel were to be made, I think that would be its own separate thing. So yeah, no regrets.\" For more on our favorite games of the year, check out our full list of the best games of 2026 .",
-   "image": "https://cdn.mos.cms.futurecdn.net/LckdF6Pg3UDLmUfFdwGLZC-1920-80.jpg",
-   "ts": 1797545916.0048914,
-   "msg": 1935
-  },
   "49ba8dd978a9": {
    "url": "https://www.gematsu.com/2026/12/ace-combat-8-wings-of-theve-demo-now-available",
    "source": "Gematsu",
@@ -7046,7 +6548,47 @@
    "image": "https://assetsio.gnwcdn.com/metro-2039_qZB5f9I.jpg?width=690&quality=85&format=jpg&auto=webp",
    "ts": 1798736958.2957945,
    "msg": 2259
+  },
+  "f3a8420a60c0": {
+   "url": "https://www.polygon.com/grand-theft-auto-6-update-reduce-vignette-feature-revealed-datamine/",
+   "source": "Polygon",
+   "title": "GTA 6 Update Quietly Hides a Highly-Requested Feature, but There’s a Catch",
+   "summary": "GTA 6 dataminer uncovers fan-requested option to reduce vignetting in latest updates, but you can’t use it yet",
+   "content": "Grand Theft Auto 6 was absolutely worth the wait of more than a decade . Rockstar's latest open-world extravaganza has been nothing short of amazing to experience since it was released in November. In addition to incredible commercial success, the game has also cleaned up at the end-of-year awards, even topping Polygon's list of the best games of 2026 . Leonida has so much to offer players, and the story of Jason and Lucia gives it all a strong heart. That isn't to say GTA 6 is perfect. Like any game, GTA 6 has its pain points, but one annoying feature fans have been begging Rockstar to fix may finally be a reality.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/jason_and_lucia_13.jpg",
+   "ts": 1798756798.6787493,
+   "msg": 2260
+  },
+  "8e94c01f9bf7": {
+   "url": "https://www.eurogamer.net/gta-6-sales-estimate-65-million-alinea",
+   "source": "Eurogamer",
+   "title": "GTA 6 has sold over 65 million copies, according to new analyst estimates",
+   "summary": "GTA 6 has reportedly sold more than 65 million copies since launch. Read more",
+   "content": "",
+   "image": "https://assetsio.gnwcdn.com/gta-6-jason-and-lucia-clubbing.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "ts": 1798756800.430634,
+   "msg": 2261
+  },
+  "baf87c617d08": {
+   "url": "https://www.polygon.com/steam-best-selling-top-played-2026-analysis/",
+   "source": "Polygon",
+   "title": "5 Surprising Truths Hiding in Steam's Best-Selling Games of 2026",
+   "summary": "Valve's best-selling games of 2026 charts illuminate unexpected trends for AI games, sport titles, and even GTA 6's PC port.",
+   "content": "Valve recently published an extensive look at Steam in 2026, and the data from its PC gaming platform seems straightforward at first glance. No one will be shocked to hear that Valve's own games, alongside hits like Meccha Chameleon and Peak — indies practically synonymous with its platform — were among the best-selling and most-played titles this year. The lists are full of older games that will probably never leave lists like this, including Cyberpunk 2077 and Red Dead Redemption 2 . Dive a little deeper, though, and you'll find some curious data points and narratives hiding among the heap of expected PC games.",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/22688609/InkeeWang_210625_ecl1087_Steam_0001.jpg",
+   "ts": 1798756929.2126358,
+   "msg": 2262
+  },
+  "766e4159186f": {
+   "url": "https://www.polygon.com/blood-dawnwalker-director-witcher-3-geralt-interview/",
+   "source": "Polygon",
+   "title": "The Witcher 3 Director Spent 14 years in Geralt's World. His New RPG Needed To Get away from It",
+   "summary": "The Blood of Dawnwalker's director spoke with Polygon about creating a new series and life after The Witcher 3.",
+   "content": "Rebel Wolves CEO Konrad Tomaszkiewicz spent so long working on CD Projekt Red’s The Witcher games, he couldn’t help but think of The White Wolf when directing the 2026 vampire RPG The Blood of Dawnwalker . “I sometimes, by mistake, [said], ‘What Geralt would do? How he would think?’” Tomaszkiewicz told Polygon during an interview for the site’s GOTY Talks series .",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/24285183/Witcher_3_Ciri.png",
+   "ts": 1798756930.9828396,
+   "msg": 2263
   }
  },
- "updated_at": "2026-12-31T17:13:14Z"
+ "updated_at": "2026-12-31T22:46:07Z"
 }
