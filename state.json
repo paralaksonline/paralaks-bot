@@ -1,20 +1,6 @@
 {
  "telegram_offset": 990434178,
  "seen": {
-  "3afe8e42da85": 1797547809.372402,
-  "7bba30a0f985": 1797548040.2867048,
-  "c2460b2ddb02": 1797549478.5371938,
-  "a40cabad01b8": 1797551173.5987265,
-  "1a8e7e35325b": 1797553028.172944,
-  "d54b36ac945a": 1797553028.1729805,
-  "f347b134a52e": 1797553028.1729949,
-  "3129788888ea": 1797553028.1730003,
-  "84624d226f00": 1797556777.8827858,
-  "af911d5975de": 1797556777.8828146,
-  "49ba8dd978a9": 1797556777.8828208,
-  "2f5c79c41639": 1797556779.6312203,
-  "bf11306b2a6e": 1797556779.6313052,
-  "fb89138955b8": 1797559582.5207577,
   "000d21c98d3f": 1797567554.2790911,
   "dff2e6259c49": 1797570366.4939332,
   "770113a97d58": 1797575182.366675,
@@ -1166,24 +1152,6 @@
   "2a904d9ec3e9": 1798756932.1830606
  },
  "sent": [
-  {
-   "id": "49ba8dd978a9",
-   "ts": 1797556778.4311023,
-   "source": "Gematsu",
-   "title": "Ace Combat 8: Wings of Theve demo now available",
-   "game": "Ace Combat 8: Wings of Theve",
-   "event": "ace combat 8 demo released",
-   "msg": 1936
-  },
-  {
-   "id": "fb89138955b8",
-   "ts": 1797559582.9961493,
-   "source": "Gematsu",
-   "title": "Touhou Project fighting game Touhou Niku Danmaku announced for PC",
-   "game": "Touhou Niku Danmaku",
-   "event": "touhou niku danmaku fighting game announced for pc",
-   "msg": 1937
-  },
   {
    "id": "770113a97d58",
    "ts": 1797575182.7366707,
@@ -3769,26 +3737,6 @@
   }
  ],
  "pending": {
-  "49ba8dd978a9": {
-   "url": "https://www.gematsu.com/2026/12/ace-combat-8-wings-of-theve-demo-now-available",
-   "source": "Gematsu",
-   "title": "Ace Combat 8: Wings of Theve demo now available",
-   "summary": "A demo for Ace Combat 8: Wings of Theve is now available for PlayStation 5, …",
-   "content": "A demo for Ace Combat 8: Wings of Theve is now available for PlayStation 5… Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/AC8-Demo_12-17-26.jpg",
-   "ts": 1797556778.4311142,
-   "msg": 1936
-  },
-  "fb89138955b8": {
-   "url": "https://www.gematsu.com/2026/12/touhou-project-fighting-game-touhou-niku-danmaku-announced-for-pc",
-   "source": "Gematsu",
-   "title": "Touhou Project fighting game Touhou Niku Danmaku announced for PC",
-   "summary": "Areazero has announced Touhou Niku Danmaku, a fighting game featuring muscled-up versions of Touhou Project …",
-   "content": "Areazero has announced Touhou Niku Danmaku, a fighting game featuring muscled-up versions of Touhou Project … Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Touhou-Niku-Danmaku-Ann_12-17-26.jpg",
-   "ts": 1797559582.99616,
-   "msg": 1937
-  },
   "770113a97d58": {
    "url": "https://www.gematsu.com/2026/12/persona-3-reload-shipments-and-digital-sales-top-four-million",
    "source": "Gematsu",
@@ -6590,5 +6538,5 @@
    "msg": 2263
   }
  },
- "updated_at": "2026-12-31T22:46:07Z"
+ "updated_at": "2027-01-01T03:17:26Z"
 }
