@@ -1,27 +1,6 @@
 {
  "telegram_offset": 990434179,
  "seen": {
-  "ca6ac60fb7d1": 1797668127.2239885,
-  "5ce0f5db020e": 1797668153.3885548,
-  "75c06c927fbb": 1797672424.847541,
-  "19f8cb39b17f": 1797676149.867725,
-  "60828a9686e7": 1797676149.867725,
-  "9f7be9eebf45": 1797677959.3782349,
-  "2ee0c696ee2a": 1797678007.1375115,
-  "fb242a5ed7a2": 1797679658.3709624,
-  "f2dd5f956e05": 1797679676.7889426,
-  "5b75d826fdd8": 1797681435.198453,
-  "934736b26d99": 1797681507.6158836,
-  "2f1f1cdf3d02": 1797683589.8385463,
-  "d2d492285b3b": 1797683779.4431143,
-  "9cc9a4bad473": 1797683781.1790516,
-  "b768363549bb": 1797683781.1791196,
-  "049647bf8dd7": 1797683781.1791265,
-  "cc1fb3f0f996": 1797686386.0438037,
-  "295c9c3fa2af": 1797686386.0438037,
-  "896fcbcb81bb": 1797686427.3876543,
-  "6b008d6a0f7e": 1797686427.3876827,
-  "9df041c8607a": 1797688491.0578618,
   "d25f5075302a": 1797690255.6741302,
   "29146d3adb59": 1797690257.3717482,
   "bec543f37734": 1797690257.3720288,
@@ -1035,63 +1014,30 @@
   "158f5d7ca4ba": 1798872935.8024306,
   "d41e9bf10eaa": 1798872937.4521022,
   "c50c47e36cad": 1798872939.0784264,
-  "6ed9058d3cd6": 1798872939.0785184
+  "6ed9058d3cd6": 1798872939.0785184,
+  "6838d1f2efc2": 1798899200.7352908,
+  "3c039898130e": 1798899200.7352908,
+  "57d664fab3f9": 1798899200.7352908,
+  "8d5031ace280": 1798899200.7352908,
+  "f3488fd6c276": 1798899200.7352908,
+  "56a37f2c0340": 1798899319.993767,
+  "9150434595f6": 1798899319.9938056,
+  "7c905eb911a9": 1798899319.9938183,
+  "c288affeb71b": 1798899321.5595937,
+  "2d4317641fec": 1798899323.1240296,
+  "5bfd083ff60f": 1798899323.1241333,
+  "a30c820aba36": 1798899324.8332098,
+  "ed1a6044c217": 1798899326.5248475,
+  "70dcd3d4e22a": 1798899446.5121331,
+  "9fcb15debb1c": 1798899446.5121624,
+  "1b591151eedb": 1798899448.0833251,
+  "cd5182712d29": 1798899448.0833874,
+  "73296713a173": 1798899448.083396,
+  "fcddc4b52d63": 1798899449.7396595,
+  "7da68ae29f45": 1798899449.7397177,
+  "602f06e6882f": 1798899451.2987182
  },
  "sent": [
-  {
-   "id": "5ce0f5db020e",
-   "ts": 1797668153.9729905,
-   "source": "Gematsu",
-   "title": "Jujutsu Kaisen Rumble: Survivaton adds Panda, Aoi Todo",
-   "game": "Jujutsu Kaisen Rumble: Survivaton",
-   "event": "jujutsu kaisen rumble survivaton adds panda aoi todo",
-   "msg": 1988
-  },
-  {
-   "id": "f2dd5f956e05",
-   "ts": 1797679677.208876,
-   "source": "PC Gamer",
-   "title": "Vampire Survivors dev surprise launches a party game where you throw rocks as each other, and it's free until Sunday",
-   "game": "Vampire Party",
-   "event": "vampire survivors dev launches vampire party",
-   "msg": 1989
-  },
-  {
-   "id": "934736b26d99",
-   "ts": 1797681507.9899552,
-   "source": "Eurogamer",
-   "title": "RGG Studio boss says it would be \"fine\" if Like a Dragon's growing female fanbase disappeared",
-   "game": "Like a Dragon",
-   "event": "rgg studio boss like a dragon female fanbase comments",
-   "msg": 1990
-  },
-  {
-   "id": "d2d492285b3b",
-   "ts": 1797683779.978958,
-   "source": "Polygon",
-   "title": "Nintendo Finally Cracks Down on Slop as Professor Layton Embraces It",
-   "game": "Professor Layton and the New World of Steam",
-   "event": "nintendo cracks down on eshop slop",
-   "msg": 1991
-  },
-  {
-   "id": "049647bf8dd7",
-   "ts": 1797683781.7528365,
-   "source": "PC Gamer",
-   "title": "Four years since it left early access, popular survival sim Raft is getting its first expansion",
-   "game": "Raft",
-   "event": "raft first expansion the deep announced",
-   "msg": 1992
-  },
-  {
-   "id": "6b008d6a0f7e",
-   "ts": 1797686427.8803403,
-   "source": "GamesRadar",
-   "title": "The Witcher 4 will tease future Witcher games, CD Projekt Red says",
-   "game": "The Witcher 4",
-   "event": "the witcher 4 will tease future games cd projekt red says",
-   "msg": 1993
-  },
   {
    "id": "d25f5075302a",
    "ts": 1797690256.1715047,
@@ -3296,69 +3242,72 @@
    "game": "The Legend of Zelda: Breath of the Wild",
    "event": "breath of the wild saved zelda franchise",
    "msg": 2272
+  },
+  {
+   "id": "7c905eb911a9",
+   "ts": 1798899320.3595028,
+   "source": "VGC",
+   "title": "PlayStation Plus’s Monthly Games for January 2027 include Ghost of Yotei Legends",
+   "game": "",
+   "event": "playstation plus monthly games january 2027 announced",
+   "msg": 2278
+  },
+  {
+   "id": "c288affeb71b",
+   "ts": 1798899321.9239128,
+   "source": "VGC",
+   "title": "Russia brands Metro 2039 studio 4A Games as ‘undesirable’ organization",
+   "game": "Metro 2039",
+   "event": "russia brands 4a games undesirable organization",
+   "msg": 2279
+  },
+  {
+   "id": "5bfd083ff60f",
+   "ts": 1798899323.633101,
+   "source": "Insider Gaming",
+   "title": "Every Player at VCT 2027 EMEA Kickoff",
+   "game": "Valorant",
+   "event": "every player at vct 2027 emea kickoff",
+   "msg": 2280
+  },
+  {
+   "id": "a30c820aba36",
+   "ts": 1798899325.3247516,
+   "source": "Insider Gaming",
+   "title": "10 Most Anticipated Games of 2027",
+   "game": "",
+   "event": "most anticipated video games of 2027",
+   "msg": 2281
+  },
+  {
+   "id": "9fcb15debb1c",
+   "ts": 1798899446.8832166,
+   "source": "Eurogamer",
+   "title": "Xbox CEO Asha Sharma believes gaming's \"bigger story\" in 2027 will be how it helps \"advance superintelligence\"",
+   "game": "",
+   "event": "xbox ceo asha sharma on ai in gaming",
+   "msg": 2282
+  },
+  {
+   "id": "73296713a173",
+   "ts": 1798899448.5395722,
+   "source": "Insider Gaming",
+   "title": "Tarkov Head Addresses SPT Situation: ‘We Don’t Want To Upset Anyone’",
+   "game": "Escape from Tarkov",
+   "event": "escape from tarkov head addresses spt situation",
+   "msg": 2283
+  },
+  {
+   "id": "7da68ae29f45",
+   "ts": 1798899450.0986156,
+   "source": "GamesRadar",
+   "title": "Hideo Kojima's mysterious horror game OD \"will enter a crucial phase\" this year",
+   "game": "OD",
+   "event": "hideo kojima od enters crucial phase",
+   "msg": 2284
   }
  ],
  "pending": {
-  "5ce0f5db020e": {
-   "url": "https://www.gematsu.com/2026/12/jujutsu-kaisen-rumble-survivaton-adds-panda-aoi-todo",
-   "source": "Gematsu",
-   "title": "Jujutsu Kaisen Rumble: Survivaton adds Panda, Aoi Todo",
-   "summary": "Panda and Aoi Todo will be playable characters in multiplayer survival game Jujutsu Kaisen Rumble: …",
-   "content": "Panda and Aoi Todo will be playable characters in multiplayer survival game Jujutsu Kaisen Rumble… Source",
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Jujutsu-Kaisen-PV_12-19-26.jpg",
-   "ts": 1797668153.9729948,
-   "msg": 1988
-  },
-  "f2dd5f956e05": {
-   "url": "https://www.pcgamer.com/games/vampire-survivors-dev-surprise-launches-a-party-game-where-you-throw-rocks-as-each-other-and-its-free-until-sunday/",
-   "source": "PC Gamer",
-   "title": "Vampire Survivors dev surprise launches a party game where you throw rocks as each other, and it's free until Sunday",
-   "summary": "Toss your friends in Vampire Party.",
-   "content": "<p>Rick has been fascinated by PC gaming since he was seven years old, when he used to sneak into his dad's home office for covert sessions of Doom. He grew up on a diet of similarly unsuitable games, with favourites including Quake, Thief, Half-Life and Deus Ex. Between 2013 and 2022, Rick was games editor of Custom PC magazine and associated website <a href=\"http://bit-tech.net/\" target=\"_blank\">bit-tech.net</a>. But he's always kept one foot in freelance games journalism, writing for publications like Edge, Eurogamer, the Guardian and, naturally, PC Gamer. While he'll play anything that can be controlled with a keyboard and mouse, he has a particular passion for first-person shooters and immersive sims.</p> Vampire Survivors developer poncle has an early Christmas gift for players—a madcap multiplayer party game all about throwing stuff at one another, and it's free over the weekend. Dropping unexpectedly from Steam's rafters on Friday, Vampire Party is a couch-competitive party game in which up to four players battle brawl by proxy through chucking objects. Any object that litters the battlefield can be used, from garlic-shaped rocks to explosive rockets. The 18 playable characters also have special weapons and can even use other opponents as projectiles. In a Steam post , poncle explained the origins of this peculiar spinoff: \"As a fan of local and multiplayer couch co-op games, I've been wanting to make something like Vampire Party for over 20 years\" the developer wrote, citing PS1 party games like Crash Bash and Poy Poy as inspirations. Vampire Party started out as an experiment at the studio. But it was seemingly placed to one side as poncle focussed on bigger projects like Vampire Crawlers . The developer has grown enormously since the release of Vampire Survivors back in 2022. Having opened numerous satellite studios in countries like Italy and Japan, poncle had over 15 projects on the go as of April this year (including DLC and updates) as of April this year. At some point, poncle retrieved Vampire Party from the prototype bin and handed it to one of these studios. \"Over the years we've accumulated quite a few prototypes and rogue projects,\" poncle explained. \"With several large prototypes already in production, it seemed like a good opportunity for one of our new teams to pick up one of those prototypes and actually finish something relatively small and lighthearted.\" Poncle also hopes that Vampire Party will \"bring more attention to this kind of game\", especially the recently released Crushed Nuts , which was published by poncle presents early this week. Perhaps for this reason, Vampire Crawlers is available for free until Sunday 4:00 PM GMT, after which it will be priced at $2 (£1.50). 2027 games : All the upcoming games Best PC games : Our all-time favorites Free PC games : Freebie fest Best FPS games : Finest gunplay Best RPGs : Grand adventures Best co-op games : Better together",
-   "image": "https://cdn.mos.cms.futurecdn.net/UEAAbV2C5EhTD7AMrgpUm6-1920-80.jpg",
-   "ts": 1797679677.2088802,
-   "msg": 1989
-  },
-  "934736b26d99": {
-   "url": "https://www.eurogamer.net/like-a-dragon-rgg-yokoyama-female-fans",
-   "source": "Eurogamer",
-   "title": "RGG Studio boss says it would be \"fine\" if Like a Dragon's growing female fanbase disappeared",
-   "summary": "RGG Studio head Masayoshi Yokoyama has said he won't change the Like a Dragon series to cater to its growing number of female fans, and that it would be \"fine\" if they all left. Read more",
-   "content": "",
-   "image": "https://assetsio.gnwcdn.com/LIKE-A-DRAGON_-INFINITE-WEALTH-_-LAUNCH-101-TRAILER-2-40-screenshot.png?width=690&quality=85&format=jpg&auto=webp",
-   "ts": 1797681507.9899638,
-   "msg": 1990
-  },
-  "d2d492285b3b": {
-   "url": "https://www.polygon.com/switchboard-nintendo-eshop-ai-slop-professor-layton/",
-   "source": "Polygon",
-   "title": "Nintendo Finally Cracks Down on Slop as Professor Layton Embraces It",
-   "summary": "Level-5's Professor Layton and the New World of Steam embraces AI as Nintendo issues strict new eShop guidelines",
-   "content": "Switchboard is Polygon's weekly newsletter for all things Nintendo, sent on Thursdays and published on the site on Saturdays. You can subscribe here .",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/nintendoswitch2_professor_layton_and_the_new_world_of_steam_screenshot-4.png",
-   "ts": 1797683779.978962,
-   "msg": 1991
-  },
-  "049647bf8dd7": {
-   "url": "https://www.pcgamer.com/games/survival-crafting/four-years-since-it-left-early-access-popular-survival-sim-raft-is-getting-its-first-expansion/",
-   "source": "PC Gamer",
-   "title": "Four years since it left early access, popular survival sim Raft is getting its first expansion",
-   "summary": "Redbeet Interactive invites players to explore The Deep early next year.",
-   "content": "<p>Rick has been fascinated by PC gaming since he was seven years old, when he used to sneak into his dad's home office for covert sessions of Doom. He grew up on a diet of similarly unsuitable games, with favourites including Quake, Thief, Half-Life and Deus Ex. Between 2013 and 2022, Rick was games editor of Custom PC magazine and associated website <a href=\"http://bit-tech.net/\" target=\"_blank\">bit-tech.net</a>. But he's always kept one foot in freelance games journalism, writing for publications like Edge, Eurogamer, the Guardian and, naturally, PC Gamer. While he'll play anything that can be controlled with a keyboard and mouse, he has a particular passion for first-person shooters and immersive sims.</p> Over four years since it launched out of Steam early access, popular survival sim Raft is getting an expansion. Simply titled Raft: The Deep, the DLC will see players venture further beneath the waves, exploring the ocean floor and strange underwater facilities in Raft's post-apocalyptic world. Developer Redbeet Interactive announced the expansion with a short trailer, showing a group of survivors descending into the depths inside a diving bell and exploring new subaquatic biomes. \"Let the diving bell submerse you and take you to waters filled with untold tales, perilous puzzles, and the sunken ruins of a hopeful past,\" the studio teased in a Steam post . Redbeet has been very quiet since the 1.0 launch of Raft in 2022, with The Deep representing the studio's first major announcement in that time. There seems to be no underlying reason for this, apart from the fact that Redbeet is a very small studio. But it is unusual relative to Raft's popularity. At the time of writing, Raft has over 14,000 Steam concurrents according to SteamDB. While significantly lower than its 1.0 launch, is still impressive for a game that's been virtually radio silent for years. I'm curious about how Raft's underwater adventure will fare compared to the dedicated subaquatic exploration of Subnautica 2 . Raft does feature some underwater exploration already, but I wouldn't say it's where the game is at its strongest, so it'll be interesting to see how the DLC expands and refines this. At the very least, the diving bell is a cool concept, one that should help differentiate the expansion from Unknown Worlds' monster hit. If you've yet to check out Raft, it's popular for a reason. It's essentially a survival game where you get to take your base with you, neatly resolving a nagging problem with the genre where you have to constantly backtrack to the same spot. Redbeet Games also spent years building out its early access, turning it into a sizeable game with loads of places to explore. Raft is currently a third off in Steam's winter sale, available at a very reasonable $13.40 (£12) . As for The Deep, Redbeet games says the expansion will launch sometime in early 2027. 2027 games : All the upcoming games Best PC games : Our all-time favorites Free PC games : Freebie fest Best FPS games : Finest gunplay Best RPGs : Grand adventures Best co-op games : Better together",
-   "image": "https://cdn.mos.cms.futurecdn.net/fp659X827t7HAfZqBQ8Wrf-1920-80.jpg",
-   "ts": 1797683781.7528403,
-   "msg": 1992
-  },
-  "6b008d6a0f7e": {
-   "url": "https://www.gamesradar.com/games/the-witcher/the-witcher-4-will-tease-future-witcher-games-cd-projekt-red-says-but-you-might-not-realize-when-you-see-it/",
-   "source": "GamesRadar",
-   "title": "The Witcher 4 will tease future Witcher games, CD Projekt Red says",
-   "summary": "\"We want to plan long term\"",
-   "content": "<p>Kaan freelances for various websites including Rock Paper Shotgun, Eurogamer, and this one, Gamesradar. He particularly enjoys writing about spooky indies, throwback RPGs, and anything that's vaguely silly. Also has an English Literature and Film Studies degree that he'll soon forget.</p> The Witcher 4 will tease future games coming in the rest of this new Witcher trilogy, but players might not even catch on to those teases until we eventually lay our eyes on The Witcher 5 and The Witcher 6 - or whatever those sequels are called. CD Projekt Red's Philipp Weber, narrative director on the upcoming fantasy RPG, said as much in an interview with Bloomberg . \"We want to plan long term,\" he explains. \"It was really important for us to have, in the back of our mind, some things that we might tease in [The Witcher 4] that you might not realize are important now but might be important down the line.\" A tease for a future tease that we may not realize is even a tease, I guess. While Weber's hints are vague, it's at least somewhat assuring to learn that CD Projekt Red has an overarching plan for its next trilogy of games and is laying the groundwork for future stories very early on. I imagine going back to replay The Witcher 4, after the trilogy is finished in 20XX, could be very enlightening. CD Projekt Red confirmed a new Witcher trilogy all the way back in 2022, before it became entirely clear that Ciri would be taking over in The Witcher 4. We've since learned that Geralt of Rivia won't be playable in the upcoming game , but there's probably room for more characters to step into the spotlight as the trilogy chugs forward. The Witcher 4 is currently set to release sometime in 2028 on PC, PS5 and Xbox Series X/S. After that's on store shelves, CDPR previously said it's aiming to wrap up the trilogy within a relatively short six year period - The Witcher 6 should be out by 2034, if everything goes to plan, then. \"We are not comparing ourselves to GTA 6\": The Witcher 4 leads say they're \"in awe\" of Rockstar's opus, but \"it's about picking our battles\"",
-   "image": "https://cdn.mos.cms.futurecdn.net/GBWUJEEqSPkCAGvUb4ekqK-1920-80.jpg",
-   "ts": 1797686427.8803523,
-   "msg": 1993
-  },
   "d25f5075302a": {
    "url": "https://www.pcgamer.com/games/fps/dooms-game-director-thinks-theres-still-potential-in-the-series-current-design-philosophy-theres-definitely-another-one-in-there-for-sure-probably-two-or-six/",
    "source": "PC Gamer",
@@ -5738,7 +5687,77 @@
    "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/ar4sz-1.jpg",
    "ts": 1798872937.8783147,
    "msg": 2272
+  },
+  "7c905eb911a9": {
+   "url": "https://www.videogameschronicle.com/news/playstation-pluss-monthly-games-for-january-2027/",
+   "source": "VGC",
+   "title": "PlayStation Plus’s Monthly Games for January 2027 include Ghost of Yotei Legends",
+   "summary": "Four more PS Plus games will be available to claim starting January 5",
+   "content": "Four more PS Plus games will be available to claim starting January 5… Source",
+   "image": "https://www.videogameschronicle.com/files/2026/03/ghostofyoteilegends84d00.webp",
+   "ts": 1798899320.359507,
+   "msg": 2278
+  },
+  "c288affeb71b": {
+   "url": "https://www.videogameschronicle.com/news/russia-brands-metro-2039-studio-4a-games-as-undesirable-organization/",
+   "source": "VGC",
+   "title": "Russia brands Metro 2039 studio 4A Games as ‘undesirable’ organization",
+   "summary": "Russian players and streamers are potentially at risk if they support Metro 2039",
+   "content": "Russian players and streamers are potentially at risk if they support Metro 2039… Source",
+   "image": "https://www.videogameschronicle.com/files/2026/04/M2039_KeyArt_3840x2160_Variant.jpg",
+   "ts": 1798899321.9239168,
+   "msg": 2279
+  },
+  "5bfd083ff60f": {
+   "url": "https://insider-gaming.com/every-player-at-vct-2027-emea-kickoff/",
+   "source": "Insider Gaming",
+   "title": "Every Player at VCT 2027 EMEA Kickoff",
+   "summary": "If you haven't kept up with all the Valorant roster moves, don't worry. We have every player on every roster at VCT 2027 EMEA Kickoff. The post Every Player at VCT 2027 EMEA Kickoff appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1798899323.6331048,
+   "msg": 2280
+  },
+  "a30c820aba36": {
+   "url": "https://insider-gaming.com/most-anticipated-games-2027/",
+   "source": "Insider Gaming",
+   "title": "10 Most Anticipated Games of 2027",
+   "summary": "2026 has wrapped up, so it's time to start looking forward. These are the ten most anticipated video games of 2027. The post 10 Most Anticipated Games of 2027 appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1798899325.3247557,
+   "msg": 2281
+  },
+  "9fcb15debb1c": {
+   "url": "https://www.eurogamer.net/xbox-asha-sharma-ai-superintelligence-new-year-2027",
+   "source": "Eurogamer",
+   "title": "Xbox CEO Asha Sharma believes gaming's \"bigger story\" in 2027 will be how it helps \"advance superintelligence\"",
+   "summary": "Xbox CEO Asha Sharma has used her New Year message to suggest that the \"bigger story\" for gaming in 2027 will be how it \"continues to advance superintelligence\". Read more",
+   "content": "",
+   "image": "https://assetsio.gnwcdn.com/asha-sharma-xbox_ETUJlFF.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "ts": 1798899446.8832207,
+   "msg": 2282
+  },
+  "73296713a173": {
+   "url": "https://insider-gaming.com/nikita-tarkov-head-spt-situation/",
+   "source": "Insider Gaming",
+   "title": "Tarkov Head Addresses SPT Situation: ‘We Don’t Want To Upset Anyone’",
+   "summary": "Nikita Buyanov, Battlestate's head, has addressed the 'Tarkov SPT' situation on social media, offering his two cents. The post Tarkov Head Addresses SPT Situation: ‘We Don’t Want To Upset Anyone’ appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1798899448.5395758,
+   "msg": 2283
+  },
+  "7da68ae29f45": {
+   "url": "https://www.gamesradar.com/games/horror/hideo-kojimas-mysterious-horror-game-od-will-enter-a-crucial-phase-this-year-but-physint-seems-like-its-still-a-long-way-out/",
+   "source": "GamesRadar",
+   "title": "Hideo Kojima's mysterious horror game OD \"will enter a crucial phase\" this year",
+   "summary": "\"We still have a little more recording to do\"",
+   "content": "<p>Kaan freelances for various websites including Rock Paper Shotgun, Eurogamer, and this one, Gamesradar. He particularly enjoys writing about spooky indies, throwback RPGs, and anything that's vaguely silly. Also has an English Literature and Film Studies degree that he'll soon forget.</p> Professional multitasker and famed game director Hideo Kojima has loads of pots on the stove, and he's given us a small update on his various upcoming games. OD seems like it's nearing the finish line, those Death Stranding adaptations are chugging along, and there's still a lot more work to do on Physint . \"Happy New Year! I look forward to your continued support in 2027, the Year of the Sheep,\" Kojima tweets , before turning his gaze to his ever mysterious horror game OD. Starring Hunter Schafer and Sophia Lillis, the game seems like another claustrophobic fright night in the vein of PT and the good news is that Kojima Productions is almost done with recording. \"We still have a little more recording to do, but this year, OD will enter a crucial phase as we begin assembling the game on actual hardware,\" he continues. Next up is Physint, the developer's spiritual successor to Metal Gear Solid's action espionage gameplay. \"In parallel, we'll continue working on Physint, including concept development, planning, design, writing the script, casting, modeling, location scouting, scanning, systems building, and various experiments and production work.\" Last we heard, Physint had recruited Bill Skarsgard in the lead role while Charlee Fraser, Don Lee and Miname Hamabe round out the rest of the cast. As Kojima has suggested in the past , we probably shouldn't expect the game to be out any time soon, especially since it recently moved from PlayStation to Xbox in a high-profile deal . \"The two Death Stranding animated projects (a film and a series), as well as the live-action film with A24, are also moving forward. We also have several exhibitions and events planned for overseas. On a personal note, I'm hoping to launch a new essay series and revive KOJI10. And above all, I hope this will finally be a year of peace for the world.\" Hear, hear, Kojima. Hideo Kojima wants to release horror game OD without revealing anything so that it's as scary as possible",
+   "image": "https://cdn.mos.cms.futurecdn.net/xKjhPrLHCQzW5pDFpAPx2D-1920-80.jpg",
+   "ts": 1798899450.098619,
+   "msg": 2284
   }
  },
- "updated_at": "2027-01-02T06:59:34Z"
+ "updated_at": "2027-01-02T14:21:25Z"
 }
