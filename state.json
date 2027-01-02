@@ -1,34 +1,6 @@
 {
  "telegram_offset": 990434178,
  "seen": {
-  "65e965bbf85c": 1797622224.637793,
-  "139d6ca9d039": 1797622566.9253986,
-  "26b9cd1d0443": 1797622566.925428,
-  "fba009ca31dc": 1797622566.925441,
-  "fbaf83306f19": 1797622566.9254475,
-  "800fdff65506": 1797622566.9254527,
-  "90bc0a61eca7": 1797622566.9254577,
-  "be1dd42e4eea": 1797622566.9254649,
-  "9d3948e78aeb": 1797622568.8470044,
-  "f55bc392c7fb": 1797624818.3032417,
-  "79824bef8ce4": 1797625068.161143,
-  "e74b576eb221": 1797625068.1611762,
-  "0108dfe20c0c": 1797625069.827749,
-  "a233a988e304": 1797629088.857027,
-  "9f7eb29d2deb": 1797629088.857027,
-  "4f0228a2067b": 1797629304.8723302,
-  "052f25ee4cfc": 1797629304.8723652,
-  "6a518c07d2b0": 1797629304.8723702,
-  "90da5dd336af": 1797629304.8723745,
-  "7889bc0eb2da": 1797631382.8434508,
-  "ac20472dbf43": 1797632930.4380221,
-  "b016d7a9db57": 1797632930.438058,
-  "d21163ba593f": 1797632930.4380698,
-  "8a71763c4a82": 1797632930.438078,
-  "46bdba8573a2": 1797634928.831933,
-  "8c2dce53c7a9": 1797634928.831962,
-  "a97ca4d55ae3": 1797636276.6606843,
-  "b67f5e81cfd3": 1797638221.357076,
   "277014c49ec2": 1797640523.3831656,
   "aa0b546ebd78": 1797644116.9544244,
   "02a7c17362c6": 1797644116.9544244,
@@ -1060,54 +1032,15 @@
   "3546f5bd3cd8": 1798829660.8694975,
   "05e1d4af6e5e": 1798829662.6247623,
   "4319531f1143": 1798829662.6248562,
-  "14ef675eee6a": 1798829662.6248853
+  "14ef675eee6a": 1798829662.6248853,
+  "cd439f2d6fa9": 1798849500.5149827,
+  "0491aef1c8cb": 1798849500.5149827,
+  "16a5734e630f": 1798849500.5149827,
+  "0cbfed24af35": 1798849617.714388,
+  "c731ed2c643f": 1798849619.5717936,
+  "271a6fa7ed68": 1798849619.5718687
  },
  "sent": [
-  {
-   "id": "be1dd42e4eea",
-   "ts": 1797622567.6469078,
-   "source": "Insider Gaming",
-   "title": "1047 Games Shifts Away From Live-Service Shooters",
-   "game": "",
-   "event": "1047 games shifts away from live service",
-   "msg": 1981
-  },
-  {
-   "id": "e74b576eb221",
-   "ts": 1797625068.627646,
-   "source": "GamesRadar",
-   "title": "Capcom doesn't want you to wait so long for the next Onimusha: \"Hopefully it won't take another 20 years\"",
-   "game": "Onimusha",
-   "event": "capcom on future of onimusha series",
-   "msg": 1982
-  },
-  {
-   "id": "90da5dd336af",
-   "ts": 1797629305.42761,
-   "source": "GamesRadar",
-   "title": "Hacker turns GTA 6's in-game console into a real PS2 emulator so Jason can play Vice City Stories",
-   "game": "Grand Theft Auto VI",
-   "event": "hacker turns gta 6 in game console into ps2 emulator",
-   "msg": 1983
-  },
-  {
-   "id": "7889bc0eb2da",
-   "ts": 1797631383.4430048,
-   "source": "Insider Gaming",
-   "title": "Valve Won’t Accept Demo Events Post-Next Fest Cancellation",
-   "game": "Steam",
-   "event": "valve wont accept demo events post next fest cancellation",
-   "msg": 1984
-  },
-  {
-   "id": "8c2dce53c7a9",
-   "ts": 1797634929.5205574,
-   "source": "Insider Gaming",
-   "title": "Steam Goes Down Globally as Winter Sale Kicks Off",
-   "game": "Steam",
-   "event": "steam goes down globally as winter sale kicks off",
-   "msg": 1985
-  },
   {
    "id": "277014c49ec2",
    "ts": 1797640523.7895947,
@@ -3357,59 +3290,18 @@
    "game": "Skyblivion",
    "event": "skyblivion release date announced",
    "msg": 2269
+  },
+  {
+   "id": "0cbfed24af35",
+   "ts": 1798849618.371657,
+   "source": "Insider Gaming",
+   "title": "SPT Shutting Down As Battlestate Games Serves Cease-and-Desist Order",
+   "game": "Escape from Tarkov",
+   "event": "spt single player tarkov shut down cease and desist",
+   "msg": 2270
   }
  ],
  "pending": {
-  "be1dd42e4eea": {
-   "url": "https://insider-gaming.com/1047-games-shifts-away-from-live-service-shooters/",
-   "source": "Insider Gaming",
-   "title": "1047 Games Shifts Away From Live-Service Shooters",
-   "summary": "After sharing what was learned from the last year's events, 1047 Games has a new direction on where it is going with its games in the future. The post 1047 Games Shifts Away From Live-Service Shooters appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1797622567.6469154,
-   "msg": 1981
-  },
-  "e74b576eb221": {
-   "url": "https://www.gamesradar.com/games/action/capcom-doesnt-want-you-to-wait-so-long-for-the-next-onimusha-hopefully-it-wont-take-another-20-years/",
-   "source": "GamesRadar",
-   "title": "Capcom doesn't want you to wait so long for the next Onimusha: \"Hopefully it won't take another 20 years\"",
-   "summary": "\"Having Onimusha on the forefront regularly would be really, really great for the series\"",
-   "content": "null Onimusha: Way of the Sword is one of the best games of 2026 and a triumphant return for Capcom's dark fantasy action-adventure series, but boy did it take its sweet time getting here. It's been 20 years since the last mainline Onimusha game before Way of the Sword, but thankfully it sounds like we won't have to wait until 2046 for the next one. Talking to GamesRadar+ via interpreter, Onimusha: Way of the Sword game director Satoru Nihei and producer Akihito Kadowaki say they want a more regular cadence of Onimusha releases, be it games, movies, or something else. Even the six years it took to make Way of the Sword is too long, says Kadowaki. \"For the Onimusha series or the brand, just having more regular releases would be fantastic,\" he says. \"Whether it's a game, film, animation, just having Onimusha on the forefront regularly would be really, really great for the series. Obviously there's not necessarily anything in the works at the moment, and in terms of the games as well, game development does take a long time. But next time, if we do have regular releases, we would hope not to take another six years.\" As Kadowaki points out, Capcom has yet to confirm plans for another Onimusha, and after the 20 year wait for Way of the Sword, it would be naive to assume we're definitely getting another one, but Nihei has very, very vague ideas for what a follow-up could look like . \"If we do make another game, it would be important, personally, for us to keep the core elements of the IP intact,\" he says. \"For instance, the gauntlet, those mechanics. But also to try and create some new experience for players that builds around that kind of stuff. \"That's something to hope to see in future titles, and hopefully it won't take another 20 years before we see that.\" Let's hope not. Capcom wanted \"another core pillar\" for its gaming franchises, and it's found one in Onimusha: Way of the Sword – \"Having more regular releases would be fantastic\"",
-   "image": "https://cdn.mos.cms.futurecdn.net/w5pgQTBQE4F4CrSPzqk8pV-1920-80.jpg",
-   "ts": 1797625068.627652,
-   "msg": 1982
-  },
-  "90da5dd336af": {
-   "url": "https://www.gamesradar.com/games/grand-theft-auto/hacker-turns-gta-6s-in-game-console-into-a-real-ps2-emulator-so-jason-can-play-grand-theft-auto-vice-city-stories/",
-   "source": "GamesRadar",
-   "title": "Hacker turns GTA 6's in-game console into a real PS2 emulator so Jason can play Vice City Stories",
-   "summary": "PS6SX2 is coming to JoySystem",
-   "content": "null Of the myriad \"they didn't have to do this\" details in GTA 6, one of the most impressive is the in-game JoySystem console. It already features a selection of small games that Rockstar could probably have charged $10 a pop for on Steam, but leave it to the hackers – the console is now a real PS2 emulator that lets Jason take a trip through Grand Theft Auto history for a bit of Vice City Stories. PS6SX2 is a GTA 6-specific version of PS5SX2, which in turn is a port of PCSX2 that runs on jailbroken PS5s. All that alphabet soup boils down to this: it's a real PS2 emulator that runs \"beside\" GTA 6, playing over the JoySystem display in-game. From there, you can select from a list of installed PS2 games and simply play. Obviously, there's no practical purpose for this when PS5SX2 already lets you run PS2 games on PS5, but there's a certain charm to seeing Jason pick up the controller for some retro gaming. Naturally, the first game being shown running through the hack is the PS2 port of Vice City Stories, which was originally released on PSP. Vice City… inside Vice City. 🌴That's GTA: Vice City Stories running on the in-game console in GTA VI. It's not a video file: it's a real PS2 emulator, PS6SX2, playing the real disc while you play as Jason.Jason has been a PS6SX2 fan since day one, and now he finally has something to do between missions.🎮 How it works• Our PS2 core runs beside GTA VI on a jailbroken PS5 Pro• The PS2's graphics are drawn on GTA's own GPU, straight onto the console's screen in the world• Your controller and the game's sound go through GTA itself📀 What you get• PS6SX2 on the in-game console's Games page• A shelf with your PS2 games and their covers: pick a disc, press X, it boots• Hold L2 + ↓ in a game to get back to the shelf, with the game paused• L2 + R2 + touchpad to put the controller down and get back to crime• Pause, resume, and memory card savesSpeed is still being tuned, so this is just the start.Rockstar gave us a console in GTA VI, so we gave it games. 🌴📼Coming soon... 👀#GTA6 #PS6SX2 December 12, 2026 \"Speed is still being tuned, so this is just the start,\" Sword, who created PS6SX2 \"with Claude,\" explains. Currently, the only other game tested is Ratchet & Clank: Up Your Arsenal. You can get the full details on the project via its GitHub page , and install it yourself if you've got a jailbroken PS5 Pro to run it on. New PS5 update drops days after hackers apparently jailbroke the previous firmware, amid dwindling motivation to keep up with Sony's patches",
-   "image": "https://cdn.mos.cms.futurecdn.net/4h7yFHUnFmZ9dYBmpQEMyP-1920-80.jpg",
-   "ts": 1797629305.4276202,
-   "msg": 1983
-  },
-  "7889bc0eb2da": {
-   "url": "https://insider-gaming.com/valve-not-accepting-steam-demo-events/",
-   "source": "Insider Gaming",
-   "title": "Valve Won’t Accept Demo Events Post-Next Fest Cancellation",
-   "summary": "In the wake of the Steam Next Fest cancellation, Valve has shared more news. Third-party demo events won't be accepted. The post Valve Won’t Accept Demo Events Post-Next Fest Cancellation appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1797631383.4430094,
-   "msg": 1984
-  },
-  "8c2dce53c7a9": {
-   "url": "https://insider-gaming.com/steam-down-globally-winter-sale-starts/",
-   "source": "Insider Gaming",
-   "title": "Steam Goes Down Globally as Winter Sale Kicks Off",
-   "summary": "Steam has dropped offline globally, impacting potentially millions of users as the platform's huge winter sale starts. The post Steam Goes Down Globally as Winter Sale Kicks Off appeared first on Insider Gaming .",
-   "content": "",
-   "image": null,
-   "ts": 1797634929.5205612,
-   "msg": 1985
-  },
   "277014c49ec2": {
    "url": "https://www.pcgamer.com/games/survival-crafting/dean-hall-has-a-new-submarine-management-game-out-and-a-new-games-platform-to-launch-it-on/",
    "source": "PC Gamer",
@@ -5849,7 +5741,17 @@
    "image": null,
    "ts": 1798829661.4246297,
    "msg": 2269
+  },
+  "0cbfed24af35": {
+   "url": "https://insider-gaming.com/spt-shut-down-battlestate-cease-and-desist/",
+   "source": "Insider Gaming",
+   "title": "SPT Shutting Down As Battlestate Games Serves Cease-and-Desist Order",
+   "summary": "Battlestate Games has reportedly issued a cease-and-desist notice to the team behind SPT, leading to the project shutting down (again). The post SPT Shutting Down As Battlestate Games Serves Cease-and-Desist Order appeared first on Insider Gaming .",
+   "content": "",
+   "image": null,
+   "ts": 1798849618.3716645,
+   "msg": 2270
   }
  },
- "updated_at": "2027-01-01T18:58:17Z"
+ "updated_at": "2027-01-02T00:30:54Z"
 }
