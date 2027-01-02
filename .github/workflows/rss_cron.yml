@@ -1,11 +1,8 @@
 name: PARALAKS Haber Masası
 
 on:
-  schedule:
-    # Repo PUBLIC olduğu için Actions dakikası sınırsız -> 10 dakikada bir.
-    # (Private repoya taşınırsa 2000 dk/ay sınırı için "*/30 * * * *" yapın.)
-    # Not: GitHub zamanlanmış işleri yoğunlukta 5-20 dk geciktirebilir.
-    - cron: "*/10 * * * *"
+  # Saatlik tetikleme cron-job.org üzerinden workflow_dispatch API çağrısıyla yapılır.
+  # GitHub'ın kendi schedule'ı günde 3-5 çalıştırmaya düştüğü için kapatıldı.
   workflow_dispatch: {}
 
 permissions:

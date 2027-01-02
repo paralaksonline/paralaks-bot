@@ -11,7 +11,7 @@ GitHub Actions üzerinde periyodik çalışan, oyun haberlerini tarayıp Telegra
 | `content_generator.py` | Gemini / Claude sağlayıcı katmanı, AI bağlam filtresi + Türkçe özet, tam metin + görsel çekme, içerik paketi |
 | `state.json` | Görülen haberler, gönderilenler, bekleyen kartlar, Telegram ofseti (workflow commit'ler). 14 günden eski kayıtlar her kayıtta otomatik silinir (`state_retention_days`) |
 | `config.example.json` | Tüm ayarlar ve varsayılanlar. Yerelde `config.json` olarak kopyalayın (git'e girmez) |
-| `.github/workflows/rss_cron.yml` | Zamanlayıcı (varsayılan 30 dk) |
+| `.github/workflows/rss_cron.yml` | Botu çalıştıran iş akışı; cron-job.org saatte bir `workflow_dispatch` ile tetikler |
 
 ## `[Haberi Hazırla]` çıktısı
 Kapak görseli (dosya) → 🅰️ Admin paneli (başlık, kısa özet, ana metin) → 🅱️ X metni → 📸 Instagram özeti (3-4 madde, @paralaksonline)
@@ -31,7 +31,7 @@ Ortam değişkenleri / GitHub Secrets  >  `.env`  >  `config.json`  >  `config.e
 `AI_PROVIDER` = `gemini` veya `claude`.
 
 ## Bilinen sınırlar
-- Butonlar bir sonraki çalıştırmada işlenir (cron aralığı + GitHub gecikmesi). Daha hızlı tepki için
+- Butonlar bir sonraki çalıştırmada işlenir (cron-job.org, saatte bir). Daha hızlı tepki için
   `LISTEN_SECONDS` değişkenini artırın (Actions dakikası harcar).
 - Gematsu ve VGC makale sayfaları Cloudflare ile otomatik erişimi engelliyor; bu sitelerde içerik RSS özetinden
   üretilir ve bot bunu mesajda belirtir.
