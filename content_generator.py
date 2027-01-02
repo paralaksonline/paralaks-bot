@@ -187,7 +187,9 @@ Sana numaralı İngilizce haber başlıkları ve özetleri gelecek. Her biri iç
 - "tekrar": Bu haber, "DAHA ÖNCE GÖNDERİLENLER" listesindeki bir haberle ya da bu listede kendisinden
   ÖNCE gelen bir haberle AYNI GELİŞMEYİ mi anlatıyor? (farklı site, farklı kelimeler olabilir; ör. iki sitenin
   aynı mahkeme kararı, aynı fragman, aynı çıkış tarihi duyurusu haberi -> true). Aynı oyunun FARKLI bir
-  gelişmesi (ör. biri yama, diğeri satış rakamı) -> false.
+  gelişmesi (ör. biri yama, diğeri satış rakamı) -> false. İlk haber günler önce gönderilmiş olsa bile,
+  yeni ve somut bir bilgi yoksa (yalnızca başka bir site aynı olayı yazmışsa) -> true. Aynı olayda yeni bir
+  aşama varsa (ör. resmi açıklama, yanıt, karar, kesinleşen tarih) -> false.
 - "onem": Türk oyuncu kitlesi için haberin önemi, 1-3 arası tam sayı:
   3 = büyük haber: yeni oyun duyurusu, büyük oyunun çıkış tarihi/ertelemesi, büyük fragman/oynanış gösterimi,
       çok konuşulacak sektör gelişmesi (satın alma, kapanış, toplu işten çıkarma, büyük skandal), büyük ücretsiz oyun.
@@ -202,7 +204,7 @@ Her girdi için tam olarak bir sonuç döndür."""
 def triage(ai: _BaseAI, items: list[NewsItem], recent_titles: list[str] | None = None) -> list[dict]:
     lines = []
     if recent_titles:
-        lines.append("DAHA ÖNCE GÖNDERİLENLER (son saatler):\n" + "\n".join(f"- {t}" for t in recent_titles[-60:]))
+        lines.append("DAHA ÖNCE GÖNDERİLENLER (son günler):\n" + "\n".join(f"- {t}" for t in recent_titles[-250:]))
         lines.append("DEĞERLENDİRİLECEK HABERLER:")
     for idx, it in enumerate(items):
         lines.append(

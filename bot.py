@@ -528,8 +528,8 @@ def run_rss(tg: Telegram, ai, cfg, state) -> None:
             break
         group = fresh[start:start + batch]
         try:
-            cutoff = time.time() - cfg["dedupe_hours"] * 3600
-            recent = [f"[{r.get('source')}] {r.get('title')}" for r in state["sent"] if r.get("ts", 0) >= cutoff]
+            cutoff = time.time() - cfg.get("ai_dedupe_hours", 96) * 3600
+            recent = [f"[{r.get('source')}] {r.get('title')} ({r.get('event', '')})" for r in state["sent"] if r.get("ts", 0) >= cutoff]
             results = cg.triage(ai, group, recent)
         except Exception as exc:
             log(f"[AI] ön eleme başarısız, bu grup sonraki çalıştırmada denenecek: {exc}")
