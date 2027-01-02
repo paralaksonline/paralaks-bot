@@ -1,8 +1,10 @@
 name: PARALAKS Haber Masası
 
 on:
-  # Saatlik tetikleme cron-job.org üzerinden workflow_dispatch API çağrısıyla yapılır.
-  # GitHub'ın kendi schedule'ı günde 3-5 çalıştırmaya düştüğü için kapatıldı.
+  # GEÇİCİ: cron-job.org kurulunca schedule kaldırılacak, yalnızca workflow_dispatch kalacak.
+  # GitHub bu zamanlamayı seyreltebiliyor (Aralık 2026 sonundan beri günde 3-5 çalıştırma).
+  schedule:
+    - cron: "*/10 * * * *"
   workflow_dispatch: {}
 
 permissions:
